@@ -1,0 +1,114 @@
+# ntfy_notifier.py
+# Shared push-notification helper for all E:\Claudes automation scripts.
+# Uses ntfy.sh — zero dependencies beyond the Python standard library.
+#
+# Mobile setup:
+#   Android / iOS: install the free "ntfy" app → Subscribe → topic: Internsafar_Progress
+#   Web:           https://ntfy.sh/Internsafar_Progress
+#
+# Usage from any script:
+#   from ntfy_notifier import notify, notify_start, notify_progress, notify_done, notify_error
+#
+#   notify_start("LinkedIn Hiring Post Emailer")
+#   notify_progress("LinkedIn Hiring Post Emailer", "3 of 10 profiles scanned")
+#   notify_done("LinkedIn Hiring Post Emailer", "3 emails sent")
+#   notify_error("LinkedIn Hiring Post Emailer", "Firefox could not connect")
+
+import urllib.request
+import urllib.error
+import ssl
+import os
+
+# Bypass SSL verification for ntfy.sh only — Python's cert store may be stale
+# and ntfy.sh is a well-known public push-notification server (no secrets sent).
+_SSL_CTX = ssl.create_default_context()
+_SSL_CTX.check_hostname = False
+_SSL_CTX.verify_mode = ssl.CERT_NONE
+
+# ── Configuration ────────────────────────────────────────────────────────────
+NTFY_SERVER = "https://ntfy.sh"
+NTFY_TOPIC  = "Internsafar_Progress"
+NTFY_TOKEN  = ""   # leave blank for public topic; set to your token for private topics
+TIMEOUT     = 8    # seconds — short so a network failure never blocks a script
+
+# Priority levels understood by ntfy
+PRIORITY_LOW     = "low"
+PRIORITY_DEFAULT = "default"
+PRIORITY_HIGH    = "high"
+PRIORITY_URGENT  = "urgent"
+
+# Emoji tags understood by ntfy (shown as icon on phone)
+TAG_START    = "rocket"
+TAG_PROGRESS = "hourglass_flowing_sand"
+TAG_DONE     = "white_check_mark"
+TAG_ERROR    = "x"
+TAG_WARNING  = "warning"
+TAG_INFO     = "information_source"
+
+
+# ── Core send function ────────────────────────────────────────────────────────
+
+def notify(message: str,
+           title: str = "Internsafar",
+           priority: str = PRIORITY_DEFAULT,
+           tags: list[str] | None = None) -> bool:
+    """
+    Send a push notification to the ntfy topic.
+    Returns True on success, False on any network / HTTP error.
+    Never raises — a notification failure must never crash a script.
+    """
+    url = f"{NTFY_SERVER}/{NTFY_TOPIC}"
+    headers = {
+        "Title":    title.encode("utf-8"),
+        "Priority": priority.encode("utf-8"),
+    }
+    if tags:
+        headers["Tags"] = ",".join(tags).encode("utf-8")
+    if NTFY_TOKEN:
+        headers["Authorization"] = f"Bearer {NTFY_TOKEN}".encode("utf-8")
+
+    try:
+        req = urllib.request.Request(
+            url,
+            data=message.encode("utf-8"),
+            headers=headers,
+            method="POST",
+        )
+        with urllib.request.urlopen(req, timeout=TIMEOUT, context=_SSL_CTX) as resp:
+            return resp.status == 200
+    except Exception as e:
+        # Silently swallow — never let a notification failure affect the script
+        try:
+            print(f"  [ntfy] Notification failed (non-fatal): {e}")
+        except Exception:
+            pass
+        return False
+
+
+# ── Convenience wrappers ──────────────────────────────────────────────────────
+
+def notify_start(script_name: str, detail: str = "") -> bool:
+    """Call once when a script/cycle begins."""
+    msg = f"{script_name} started" + (f" — {detail}" if detail else "")
+    return notify(msg, title=f"▶ {script_name}", priority=PRIORITY_DEFAULT, tags=[TAG_START])
+
+
+def notify_progress(script_name: str, detail: str) -> bool:
+    """Call for intermittent progress updates during a long run."""
+    return notify(detail, title=f"⏳ {script_name}", priority=PRIORITY_LOW, tags=[TAG_PROGRESS])
+
+
+def notify_done(script_name: str, summary: str = "") -> bool:
+    """Call when a script/cycle completes successfully."""
+    msg = summary or f"{script_name} finished"
+    return notify(msg, title=f"✅ {script_name}", priority=PRIORITY_DEFAULT, tags=[TAG_DONE])
+
+
+def notify_error(script_name: str, error: str) -> bool:
+    """Call on errors or failures — delivered at high priority."""
+    return notify(error, title=f"❌ {script_name} ERROR", priority=PRIORITY_HIGH, tags=[TAG_ERROR])
+
+
+def notify_warning(script_name: str, warning: str) -> bool:
+    """Call for non-fatal warnings worth knowing about."""
+    return notify(warning, title=f"⚠️ {script_name}", priority=PRIORITY_DEFAULT, tags=[TAG_WARNING])

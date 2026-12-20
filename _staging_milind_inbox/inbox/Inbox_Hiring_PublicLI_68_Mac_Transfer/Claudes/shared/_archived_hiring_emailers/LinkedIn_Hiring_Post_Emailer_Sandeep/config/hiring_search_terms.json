@@ -1,0 +1,40 @@
+{
+  "search_terms": [
+    "hiring PMO",
+    "hiring program manager",
+    "hiring delivery manager",
+    "hiring GCC India",
+    "hiring OSS BSS",
+    "hiring delivery head",
+    "hiring project manager",
+    "hiring generative AI",
+    "hiring GenAI",
+    "hiring IT manager",
+    "hiring AI product manager",
+    "hiring director delivery",
+    "program manager send CV",
+    "project manager send CV",
+    "\"looking for\" \"director\"",
+    "\"seeking\" \"director\"",
+    "\"join our team\" \"technology\"",
+    "hiring programme manager",
+    "hiring product manager",
+    "hiring product owner",
+    "hiring head of IT",
+    "hiring head of operations",
+    "hiring telecom billing",
+    "hiring VP delivery",
+    "delivery manager send CV",
+    "PMO send CV"
+  ],
+  "term_minutes": {
+    "\"looking for\" \"director\"": 3,
+    "\"seeking\" \"director\"": 3,
+    "\"join our team\" \"technology\"": 3
+  },
+  "_comments": {
+    "rotation": "The terms are serial numbers 1..N in the order listed. Odd days of the month search only the odd serials (1, 3, 5, ...); even days search only the even serials, so each run uses about half the list and the other half runs the next day. Within that day's half, the run continues in sequence (wrapping) after the last term the previous normal run of the same day-parity searched (saved in the database; not updated by --dry-run or --term). max_search_minutes covers only about two terms of that half per run.",
+    "search_terms": "Searches run by Zhiring_search_suite.py. Each day uses only half of this list (see rotation); within that half, terms run in the order listed, continuing after the previous same-day run. Each term gets minutes_per_term (hiring_search.json); if it does not produce an application in that time (or runs out of results), the next term is searched. The run stops at max_applications_per_cycle applications (hiring_search.json) or when max_search_minutes is used up. A post is considered only if its text contains every word of the term (case-insensitive). Words in double quotes are searched on LinkedIn as an exact phrase (write them as \\\"...\\\" in this file); avoid apostrophes (we're) since posts often use a curly one. Can be overridden for one run with --term.",
+    "term_minutes": "Optional per-term time in minutes, overriding minutes_per_term (hiring_search.json) for that term only. The key must match the term in search_terms exactly; terms not listed here get minutes_per_term."
+  }
+}

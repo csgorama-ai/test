@@ -1,0 +1,19 @@
+﻿{
+    "browser_id":  "inbox_hiring_public_linkedin",
+    "label":  "Logged-out Edge InPrivate for Inbox Hiring Emailer post opens",
+    "browser":  "edge",
+    "private_mode":  true,
+    "chrome_exe":  "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+    "firefox_exe":  "C:\\Program Files\\Mozilla Firefox\\firefox.exe",
+    "chrome_user_data_dir":  "E:\\Claudes\\LinkedIn_Inbox_Hiring_Emailer_PublicLI\\public_linkedin_edge_user_data",
+    "firefox_user_data_dir":  "E:\\Claudes\\LinkedIn_Inbox_Hiring_Emailer_PublicLI\\public_linkedin_firefox_user_data",
+    "chrome_profile_directory":  "Default",
+    "remote_debugging_port":  9342,
+    "duckduckgo_note":  "Post bodies are scraped in Edge InPrivate with a dedicated empty user-data dir. Never click Sign in / Join / Confirm credentials. Chrome Profile 2 is only for scanning activity/search lists.",
+    "_comments":  {
+                      "browser":  "edge | firefox — Edge InPrivate is default so LinkedIn post opens never use the logged-in Chrome Profile 2 session.",
+                      "private_mode":  "true = Edge --inprivate / Firefox -private-window so LinkedIn stays logged out.",
+                      "remote_debugging_port":  "9341 — avoids clashing with protocoljobs Edge on 9340.",
+                      "why_edge":  "Opens post permalinks without saved LinkedIn credentials to reduce account warnings/suspensions on the main LinkedIn login."
+                  }
+}

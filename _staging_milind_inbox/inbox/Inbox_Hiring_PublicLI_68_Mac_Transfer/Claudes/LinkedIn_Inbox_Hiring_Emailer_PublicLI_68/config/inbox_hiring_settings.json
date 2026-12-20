@@ -1,0 +1,14 @@
+{
+  "subject_exact": "Jobs",
+  "include_blank_subject": true,
+  "max_applications_per_run": 0,
+  "lookback_days": 14,
+  "_comments": {
+    "subject_exact": "Only INBOX messages whose subject equals this word (any capitalisation) are used. Comparison ignores surrounding spaces.",
+    "include_blank_subject": "true = a missing or empty subject is also used. A subject of any other text is ignored.",
+    "max_applications_per_run": "0 = no extra cap for this run. A positive number caps Gmail / Easy Apply sends only (same idea as the hiring suite's max_applications_per_cycle of 3). Brevo bulk / email-collection posts are never limited by this — every address in those posts is sent in the same cycle.",
+    "lookback_days": "Maximum first-run / fallback window (default 14). After a successful read, data/inbox_mail_read.db stores read_through_date; later runs IMAP-search only from the day after that (or from today only if a successful run already happened today). Failed runs do not advance the watermark.",
+    "inbox": "The mailbox is sender_email in LinkedIn_Hiring_Post_Emailer\\config\\hiring_email_settings.json. Login uses the Gmail app password in that file's email_config_path. IMAP window is watermark-based (see lookback_days). Sending is separate from the read watermark.",
+    "linkedin_session": "LinkedIn uses secondary account sandeepjain200019 (Chrome Profile 2, port 9333). Browser stays open only while posts are scraped into temp/inbox_posts_*.json, then closes. AI judging and Gmail/Brevo sends run from that file with LinkedIn closed. /jobs/view/ Easy Apply links get a short separate LinkedIn reopen at the end."
+  }
+}

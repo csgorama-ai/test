@@ -1,0 +1,116 @@
+{
+  "sender_email": "jainsandeep729@gmail.com",
+  "sender_name": "Sandeep Jain",
+  "email_config_path": "E:\\Claudes\\Job_Application_FAQs\\email_config729.json",
+  "cv_path": "E:\\Claudes\\Job_Application_FAQs\\Profile Sandeep Sep26.docx",
+  "cv_attachment_name": "Sandeep_Jain_CV.pdf",
+  "tailor_cv_per_post": true,
+  "generated_cv_dir": "E:\\Claudes\\LinkedIn_Hiring_Post_Emailer\\generated_cvs",
+  "reply_to": "",
+  "test_recipient": "csgorama@gmail.com",
+  "summary_email_to": "jainsandeep729@gmail.com",
+  "brevo_mail_config_path": "E:\\Claudes\\Brevo\\Brevo\\quizsandeep@gmail.com\\mail_config.json",
+  "signature": [
+    "Sandeep Jain",
+    "+91-98600-90620",
+    "linkedin.com/in/jain35"
+  ],
+  "max_applications_per_cycle": 3,
+  "same_email_cooldown_days": 2,
+  "max_posts_to_scan_per_source": 10,
+  "max_scroll_rounds": 6,
+  "dry_run": false,
+  "ai_second_opinion": false,
+  "candidate_preferences": {
+    "current_location": "Pune, India",
+    "notice_period": "As per mutual agreement with my current employer but expected time less than 30 days",
+    "salary_expectations": "Negotiable, depending on the role, location, and overall compensation package, (current CTC 40,000 USD appx)",
+    "citizenship": "Indian",
+    "work_authorization": "Authorised to work in India only. Holds no work permit / visa for any other country.",
+    "languages": ["English", "Hindi"],
+    "relevant_roles": [
+      "Program Manager / Programme Manager",
+      "Project Manager / IT Project Manager / Technical Project Manager",
+      "Delivery Manager / Delivery Head / Global Delivery Manager",
+      "PMO Lead / PMO Head",
+      "Technical Program Manager",
+      "Product Manager / Product Owner / Head of Product",
+      "GCC / Global Capability Centre setup or operations leadership",
+      "Operations Manager / Head of Operations (technology or IT services)",
+      "IT Manager / Head of IT",
+      "Telecom OSS/BSS / Billing program or delivery roles",
+      "AI / GenAI product or program leadership",
+      "Director / VP / Head of Delivery, Programs, Projects or Technology"
+    ],
+    "not_relevant_roles": [
+      "Hands-on individual-contributor coding roles (software engineer, developer, data scientist, ML engineer, DevOps engineer)",
+      "Legal / counsel / lawyer",
+      "Sales / business development / account executive",
+      "Recruiter / HR generalist / talent acquisition executive",
+      "Finance / accounting / audit / tax",
+      "Design / UX / creative / marketing content",
+      "Medical / clinical / pharma",
+      "Teaching / academic",
+      "Hardware / embedded / VLSI / mechanical / civil / electrical",
+      "Interns / freshers / junior or entry-level roles",
+      "AI data-annotation / AI-training gig tasks (labelling, rating, expert-review gigs)"
+    ]
+  },
+  "blocked_email_domains": [
+    "linkedin.com",
+    "example.com",
+    "sentry.io"
+  ],
+  "own_emails": [
+    "jainsandeep729@gmail.com",
+    "sandeepjain200019@gmail.com"
+  ],
+  "feed_hiring_hints": [
+    "hiring",
+    "we are looking for",
+    "we're looking for",
+    "job opening",
+    "vacancy",
+    "send your cv",
+    "send your resume",
+    "share your cv",
+    "share your resume",
+    "apply",
+    "@"
+  ],
+  "language_hint_words": [
+    "arabic", "french", "german", "spanish", "portuguese", "italian", "dutch",
+    "japanese", "mandarin", "chinese", "cantonese", "korean", "russian", "turkish",
+    "polish", "swedish", "norwegian", "danish", "finnish", "hebrew", "persian", "farsi",
+    "malay", "bahasa", "indonesian", "thai", "vietnamese", "greek", "czech", "hungarian",
+    "romanian", "bilingual", "native speaker", "fluent in", "fluency in", "proficiency in",
+    "language skills", "speaking"
+  ],
+  "location_restriction_hints": [
+    "citizen", "citizenship", "nationals", "national only", "nationality",
+    "permanent resident", "green card", "pr holder", "resident of", "residents only",
+    "must be based in", "must be located in", "must reside", "currently residing",
+    "currently based in", "local candidates", "locals only", "local hire", "in-country",
+    "right to work", "work permit", "work visa", "work authorization", "work authorisation",
+    "authorized to work", "authorised to work", "legally eligible to work", "eligible to work in",
+    "visa sponsorship", "no sponsorship", "sponsorship not", "without sponsorship", "valid visa",
+    "residence visa", "iqama", "transferable visa", "emirati", "saudization", "saudisation",
+    "omanisation", "emiratisation", "qatarization", "security clearance", "clearance required",
+    "us only", "usa only", "uk only", "eu only", "canada only", "w2", "w-2", "no c2c"
+  ],
+  "_comments": {
+    "info": "Settings for LinkedIn_Hiring_Post_Emailer. The Gmail app password is read from email_config_path (profiles -> sender_email).",
+    "candidate_preferences": "Used by the AI relevance check. A post is rejected when (a) any language other than English is mandatory, or (b) the post explicitly requires the candidate to already be in / be a citizen or resident of / hold a work permit or visa for the job's country (unless that country is India). A job merely located abroad, with no such requirement stated, is not rejected. current_location, notice_period and salary_expectations are appended to every application email.",
+    "language_hint_words / location_restriction_hints": "Keyword hits are passed to the AI as hints; the AI decides whether the requirement is mandatory or only nice-to-have.",
+    "max_posts_to_scan_per_source": "Posts WITH an email ID collected per source. Posts without an email ID (e.g. apply-link-only posts) are skipped on the activity page itself, are not opened and do not count. max_scroll_rounds limits how far down the page is read.",
+    "same_email_cooldown_days": "No second application to the same email ID within this many calendar days, counting the day it was sent (2 = an email sent on 9-Oct blocks 9-Oct and 10-Oct; the address is free again on 11-Oct). Such posts are recorded as 'email_cooldown' and not opened again. 0 = off. Applies to both scripts (shared database).",
+    "dry_run": "true = do everything except sending the email and writing to the database. Can also be forced with --dry-run.",
+    "summary_email_to": "At the end of every normal run (both scripts) the run summary is emailed here from sender_email, with the log file attached. Empty = no summary email.",
+    "ai_second_opinion": "false = DeepSeek judges each post and drafts the email; NVIDIA is used only if a DeepSeek call fails. true = DeepSeek also re-checks a verdict that did not come from DeepSeek, and must confirm a relevant one before applying.",
+    "test_recipient": "--test-email sends an AI-composed sample application (CV attached) to this address instead of a recruiter. With --test-post URL, the composed email for that real post is sent here instead of to the post's email.",
+    "brevo_mail_config_path": "Used only for LinkedIn posts that list multiple recruiter emails (Inbox collection path). Sends all addresses in that post in one cycle via Brevo SMTP with the CV attached. Single-email posts keep using Gmail (sender_email). Reply-To stays sender_email so replies land in that inbox.",
+    "tailor_cv_per_post": "true = DeepSeek rewrites the CV tagline + professional summary for each post (weaving post keywords for ATS), saves a .docx named 'Sandeep Jain {title} {location|companyFirstWord}' under generated_cv_dir, converts it to PDF via Word, and attaches that PDF under the same label. Company uses only the first word when present; omitted when the post has no company/location. Duplicates get _2, _3 suffixes. Untailored fallback attachment uses cv_attachment_name.",
+    "generated_cv_dir": "Folder for saved per-post CV copies (name + title + attribute .docx/.pdf). Shared by Hiring Post Emailer and Inbox Hiring Emailer.",
+    "cv_attachment_name": "Fallback attachment filename when CV tailoring is off or fails before a labeled copy is built. Tailored sends use 'Sandeep Jain {title} {attr}.pdf' instead. Always sent as PDF."
+  }
+}
