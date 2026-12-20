@@ -1,0 +1,103 @@
+College competition DMs - Internsafar account (Edge, port 9227)
+PROJECT_ROOT=/Volumes/Seagate/Claudes/Instagram_College_Comments
+PROFILE_DIR=/Volumes/Seagate/Claudes/Instagram_College_Comments/edge_profile_internsafar  (Marionette port 9227)
+LAUNCH_LOG=/Volumes/Seagate/Claudes/Instagram_College_Comments/logs_and_reports/launcher_internsafar_dm_20261209_185509.log
+Started at 2026-12-09 18:55:09
+Closing any leftover Edge using this Instagram profile (e.g. the login window)...
+Running Python script (it opens Edge on this profile and attaches via remote debugging)...
+2026-12-09 18:55:14 - INFO - 
+============================================================
+
+2026-12-09 18:55:14 - INFO - 🚀 RUNNING: Instagram College DMs (PlacementHub Inter-College Business Case Competition 2026) — Edge (Internsafar DMs)
+
+2026-12-09 18:55:14 - INFO - ============================================================
+
+2026-12-09 18:55:14 - INFO -   📝 Log file: /Volumes/Seagate/Claudes/Instagram_College_Comments/campaigns/placementhub_bcc_2026/logs_and_reports/college_messages_20261209_185513.log
+
+2026-12-09 18:55:14 - INFO -   ⚙️  Settings: /Volumes/Seagate/Claudes/Instagram_College_Comments/campaigns/placementhub_bcc_2026/campaign.json
+
+2026-12-09 18:55:14 - INFO -   ⚙️  Messages per run: 1
+
+2026-12-09 18:55:15 - INFO -   AI provider : DeepSeek (deepseek-chat) — deepseek_key.json (priority)
+
+2026-12-09 18:55:15 - INFO -   AI fallback : HeyRoute (gpt-5.6-sol) — heyroute.json
+
+2026-12-09 18:55:15 - INFO -   AI fallback : NVIDIA NIM (meta/llama-3.2-11b-vision-instruct)
+
+2026-12-09 18:55:15 - INFO -   Keys folder : /Volumes/Seagate/Claudes/shared/nvidia keys2
+
+2026-12-09 18:55:15 - INFO -   Keys pool   : 32 file(s) — key-01.json, key-02.json, key-03.json, key-04.json, key-05.json, key-06.json, key-07.json, key-08.json, key-09.json, key-10.json, key-11.json, key-12.json, key-13.json, key-14.json, key-15.json, key-16.json, key-17.json, key-18.json, key-19.json, key-20.json, key-21.json, key-22.json, key-23.json, key-24.json, key-25.json, key-26.json, key-27.json, key-28.json, key-29.json, key-30.json, key-31.json, key-32.json
+
+2026-12-09 18:55:15 - INFO -   📝 Each DM = AI institute intro (from recent post captions) + competition pitch below:
+Dear Training & Placement Officers (TPOs)! 👋
+Looking for an exciting opportunity to engage your students in innovation, entrepreneurship and real-world problem-solving?
+Invite your UG/PG students to participate in the PlacementHub Inter-College Business Case Competition 2026!
+🏆 Cash prizes up to ₹5,000
+🎓 Open to students across all disciplines
+💡 Completely FREE participation!
+Only 10 colleges will be selected, on a first-come, first-served basis.
+TPOs, connect with PlacementHub to get your institution participating!
+
+🌐 Website: https://placementhub.online
+📩 Contact: support@placementhub.online
+📩 Contact: placementhubsupport@gmail.com
+
+
+2026-12-09 18:55:15 - INFO -   📄 Loaded 2048 college handle(s) from /Volumes/Seagate/Claudes/Instagram_College_Comments/college_instagram_handles.csv
+
+2026-12-09 18:55:15 - INFO -   📄 Rows filtered out — not primary: 2484, low match score: 204, duplicate handle: 126 (primary_handles_only=True, min_match_score=0.8)
+
+2026-12-09 18:55:16 - INFO -   ⏭ Skipping 781 college(s) already attempted for DMs (continuing sequence)
+
+2026-12-09 18:55:16 - INFO -   ⏭ Skipping 9 private / not-found college(s)
+
+2026-12-09 18:55:16 - INFO -   📋 1258 college(s) eligible for messaging (CSV order, comments-limited first)
+
+2026-12-09 18:55:16 - INFO - 
+
+2026-12-09 18:55:16 - INFO - ......................................................................
+
+2026-12-09 18:55:16 - INFO - ───────── 📊  PROGRESS: 0/3 colleges completed (0% complete) ──────────
+
+2026-12-09 18:55:16 - INFO - ......................................................................
+
+2026-12-09 18:55:16 - INFO - 
+
+2026-12-09 18:55:16 - INFO -   🚀 Launching Edge (Internsafar DMs) with remote debugging on port 9227...
+
+
+DevTools listening on ws://127.0.0.1:9227/devtools/browser/9e25006d-3cdd-4374-84e0-cda4c3e3a013
+2026-12-09 18:55:18 - INFO -   ✅ Edge (Internsafar DMs) remote debugging port is up
+
+2026-12-09 18:55:20 - ERROR -   ❌ Failed to attach to Edge (Internsafar DMs) on port 9227: Message: session not created: cannot connect to chrome at 127.0.0.1:9227
+from unknown error: unrecognized Chrome version: Edg/158.0.4370.61; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+0   chromedriver                        0x00000001010ad744 chromedriver + 3086148
+1   chromedriver                        0x0000000101406f50 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 145532
+2   chromedriver                        0x00000001013ecb9c __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 38088
+3   chromedriver                        0x00000001013ed264 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 39824
+4   chromedriver                        0x00000001013fe698 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 110532
+5   chromedriver                        0x0000000101432728 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 323668
+6   chromedriver                        0x000000010142ce10 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 300860
+7   chromedriver                        0x00000001014632e8 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 523284
+8   chromedriver                        0x00000001013ec37c __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 36008
+9   chromedriver                        0x0000000101435798 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 336068
+10  chromedriver                        0x000000010107c8c8 chromedriver + 2885832
+11  chromedriver                        0x000000010107fb90 chromedriver + 2898832
+12  chromedriver                        0x00000001010660c4 chromedriver + 2793668
+13  chromedriver                        0x0000000101080458 chromedriver + 2901080
+14  chromedriver                        0x0000000101059ca8 chromedriver + 2743464
+15  chromedriver                        0x000000010109be34 chromedriver + 3014196
+16  chromedriver                        0x000000010109bf94 chromedriver + 3014548
+17  chromedriver                        0x00000001010ad3f4 chromedriver + 3085300
+18  libsystem_pthread.dylib             0x000000018709bbc4 _pthread_start + 132
+19  libsystem_pthread.dylib             0x0000000187096b7c thread_start + 4
+
+
+2026-12-09 18:55:20 - ERROR - ❌ Fatal: Could not launch or connect Edge (Internsafar DMs) for Instagram.
+
+Closing this project's Edge window...
+
+Python exit code: 1  (0 ok, 1 error, 2 stopped by an Instagram block, 3 block cool-down still active)
+Finished at 2026-12-09 18:55:21
+Full log: /Volumes/Seagate/Claudes/Instagram_College_Comments/logs_and_reports/launcher_internsafar_dm_20261209_185509.log
