@@ -1,0 +1,71 @@
+# MacBook transfer — Twitter_Campaigns (InternSafar)
+
+Zip **this folder only** and copy it to the Mac. External Windows deps were vendored under `shared/` so you do not need the rest of `E:\Claudes`.
+
+Scripts are still Windows-oriented. This README is the porting checklist — nothing was rewritten for macOS yet.
+
+## What this project is
+
+Posts **InternSafar** tweets on X/Twitter (Firefox + Marionette).
+
+| Campaign file | Purpose | Active |
+|---------------|---------|--------|
+| `campaigns/internsafar_cascade_to_colleges.json` | Tag govt/org handles; ask them to cascade to colleges | yes |
+| `campaigns/internsafar_colleges.json` | Tag college handles directly | yes |
+| `campaigns/internsafar_merchandiser_navi_mumbai.json` | Older Merchandiser Intern (Navi Mumbai) angle | no |
+
+Windows cycle launchers (replace with shell scripts on Mac):
+
+- Cascade: `Batch_Runners/05_Campaign-2-NonMah_POST_2_TWEETS_16.bat` → `run_other_states_campaign.py --campaign internsafar_cascade_to_colleges`
+- Colleges: `twitter_colleges/08_Campaign-3-Colleges_POST_10_TWEETS_46.bat`
+
+## What to zip / bring to the Mac
+
+| Include | Why |
+|---------|-----|
+| `Python_Scripts/`, `campaigns/`, `handles/`, `config.json` | Core runner |
+| `Database/campaigns.db` | Already-tagged handle progress |
+| `shared/ntfy_notifier.py` | Progress push notifications |
+| `shared/keysai/` | DeepSeek key (gitignored — must be on disk when zipping) |
+| `shared/nvidia_keys/` | NVIDIA + HeyRoute keys (gitignored — must be on disk when zipping) |
+| `shared/Brevo/.../mail_config.json` | Present for completeness (gitignored secrets; current email reporter is a no-op) |
+| `Batch_Runners/`, `twitter_colleges/` | Reference for rewriting launchers |
+
+Not required on Mac: sibling `E:\Claudes\*` folders, empty `logs/screenshots/`, root duplicate CSVs.
+
+Inventory of `shared/`: see `shared/README_FOR_MAC.md`.
+
+## Retarget these paths on Mac
+
+| Windows path still in code/config | Use instead |
+|-----------------------------------|-------------|
+| `E:\Claudes\nvidia_keys` | `shared/nvidia_keys` |
+| `E:\Claudes\nvidia_keys\heyroute.json` | `shared/nvidia_keys/heyroute.json` |
+| `E:\Claudes\keysai\deepseek_key.json` | `shared/keysai/deepseek_key.json` |
+| `E:\Claudes` on `sys.path` for `ntfy_notifier` | Put `shared/` on `sys.path` (or import that file) |
+| `E:\Claudes\Brevo\Brevo\quizsandeep@gmail.com\mail_config.json` | `shared/Brevo/Brevo/quizsandeep@gmail.com/mail_config.json` |
+| `E:\Claudes\Mumbai_Colleges_RCS\Launchers\register_runners.py` | Optional; only for Windows daily-suite registration |
+| Desktop Firefox `.lnk`, `taskkill`, PowerShell clipboard, `winsound` | macOS Firefox + `pbcopy` / process kill / beep equivalents |
+| `Batch_Runners/*.bat`, `twitter_colleges/*.bat` | `.command` / shell scripts |
+
+Marionette port: **2828** (`config.json` → `firefox_marionette_port`).
+
+## Suggested Mac port order
+
+1. Point `config.json` key paths at `shared/nvidia_keys` and `shared/keysai/...`.
+2. Point ntfy import at `shared/ntfy_notifier.py` (remove hardcoded `E:\Claudes`).
+3. Port `Python_Scripts/x_poster.py` (Firefox launch/attach, clipboard, beep, kill).
+4. Neutralize Windows-only `ctypes.windll` console tweak in `run_other_states_campaign.py`.
+5. Replace `.bat` runners with shell scripts.
+6. Smoke-test: `python run_campaign_tweet.py --dry-run`, then one real post with Firefox already logged into X.
+
+## Python modules used (expect on Mac)
+
+- `selenium`, Firefox geckodriver / webdriver-manager
+- `openai` (NVIDIA NIM / HeyRoute / DeepSeek clients)
+- stdlib only for `ntfy_notifier.py`
+
+## Notes
+
+- Progress notifications go to ntfy topic **Internsafar_Progress** (not Gmail). `report_email.py` is intentionally a no-op.
+- Screenshots under `logs/screenshots/` were cleared on Windows before transfer (~734 MB removed). New runs may recreate that folder.
