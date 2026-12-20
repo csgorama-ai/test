@@ -1,0 +1,173 @@
+2026-04-03 19:20:58 - INFO - 📄 Log file for this run: /Users/sandeepjain/Downloads/Claudes/LinkedIn_Like/like_logs/like_run_2026-04-03_19-20-58.log
+2026-04-03 19:20:58 - INFO - ============================================================
+2026-04-03 19:20:58 - INFO - 👍 LinkedIn Advocate Liker Bot Starting...
+2026-04-03 19:20:58 - INFO - ============================================================
+2026-04-03 19:20:58 - INFO - 📱 Using Profile  : DvUA0K9i.Profile 2
+2026-04-03 19:20:58 - INFO - 📧 Email          : jainsandeep729@gmail.com
+2026-04-03 19:20:58 - INFO - 📍 Profile Path   : C:\Users\sandeep\AppData\Roaming\Mozilla\Firefox\Profiles\DvUA0K9i.Profile 2
+2026-04-03 19:20:58 - INFO - 🔗 Search URL     : https://www.linkedin.com/search/results/content/?keywords=advocate&origin=SWITCH_SEARCH_VERTICAL&datePosted=past-month
+2026-04-03 19:20:58 - INFO - 🎯 Total targets  : 25 (Likes: 20, Comments: 15)
+2026-04-03 19:20:58 - INFO - ============================================================
+2026-04-03 19:20:58 - INFO -   🔧 DB migration: added missing column 'commented_at'
+2026-04-03 19:20:58 - INFO -   🔧 DB migration: added missing column 'action_type'
+2026-04-03 19:20:58 - INFO - ✓ Database initialized: linkedin_likes.db
+2026-04-03 19:20:58 - INFO - 📁 Copying Firefox profile to temp dir to avoid lock issues...
+2026-04-03 19:20:59 - INFO - 📍 Temp profile: C:\Users\sandeep\AppData\Local\Temp\ff_linkedin_liker_2dvuy3rs
+2026-04-03 19:21:00 - INFO - ====== WebDriver manager ======
+2026-04-03 19:21:01 - INFO - Get LATEST geckodriver version for 149.0 firefox
+2026-04-03 19:21:02 - INFO - Get LATEST geckodriver version for 149.0 firefox
+2026-04-03 19:21:02 - INFO - Driver [C:\Users\sandeep\.wdm\drivers\geckodriver\win64\v0.36.0\geckodriver.exe] found in cache
+2026-04-03 19:21:18 - INFO - ✓ Firefox driver initialized with stealth settings
+2026-04-03 19:21:18 - INFO - 🔍 Checking login status...
+2026-04-03 19:21:28 - INFO - ✓ Successfully logged in to LinkedIn
+2026-04-03 19:21:28 - INFO - 
+📱 Navigating to advocate search URL...
+2026-04-03 19:21:31 - INFO - ⏳ Waiting for page to settle...
+2026-04-03 19:21:41 - INFO - ✓ Page loaded — starting scan...
+2026-04-03 19:21:41 - INFO - Current URL : https://www.linkedin.com/search/results/content/?keywords=advocate&origin=SWITCH_SEARCH_VERTICAL&datePosted=%22past-month%22
+2026-04-03 19:21:41 - INFO - Page title  : Search | LinkedIn
+2026-04-03 19:21:41 - INFO - ⏳ Waiting for posts to load...
+2026-04-03 19:21:41 - INFO - ✓ Found 10 post containers
+2026-04-03 19:21:41 - INFO - 
+👍 Starting to interact with advocate posts (Target: 25)...
+2026-04-03 19:21:41 - INFO - 
+  Total posts visible: 10 | Scanned so far: 0
+2026-04-03 19:21:41 - INFO - 
+  ── Post #1 ──
+2026-04-03 19:21:41 - INFO -   🔗 URL: Not found
+2026-04-03 19:21:41 - INFO -   👤 Author   : Unknown...
+2026-04-03 19:21:41 - INFO -   📝 Text     : ...
+2026-04-03 19:21:41 - INFO -   🎯 Chosen Action for this post: LIKE
+2026-04-03 19:21:41 - INFO -   📖 Reading post for 4.1s...
+2026-04-03 19:21:47 - INFO -   🔍 Scanning 66 page-level buttons for Like action...
+2026-04-03 19:21:48 - INFO -   👍 CANDIDATE: label='Reaction button state: no reaction' text='Like'
+2026-04-03 19:21:48 - INFO -   ↩️  ALREADY LIKED CANDIDATE: label='Reaction button state: Like'
+2026-04-03 19:21:48 - INFO -   ↩️  ALREADY LIKED CANDIDATE: label='Reaction button state: Like'
+2026-04-03 19:21:49 - INFO -   ↩️  ALREADY LIKED CANDIDATE: label='Reaction button state: Like'
+2026-04-03 19:21:49 - INFO -   👍 CANDIDATE: label='Reaction button state: no reaction' text='Like'
+2026-04-03 19:21:49 - INFO -   ↩️  ALREADY LIKED CANDIDATE: label='Reaction button state: Like'
+2026-04-03 19:21:49 - INFO -   🎯 Clicking: label='Reaction button state: no reaction' text='Like'
+2026-04-03 19:21:51 - INFO -   ✅ Clicked Like button (ActionChains)
+2026-04-03 19:21:51 - INFO -   💾 Saved to DB (like) — key: https://www.linkedin.com/search/results/content/?keywords=advocate&origin=SWITCH
+2026-04-03 19:21:51 - INFO - 
+  🎉 SUCCESS! (1/25) — https://www.linkedin.com/search/results/content/?keywords=advocate&origin=SWITCH_SEARCH_VERTICAL&datePosted=%22past-month%22
+2026-04-03 19:21:51 - INFO -   ⏸️  Pausing 126.8s before next interaction...
+2026-04-03 19:21:51 - INFO -   ⏳ Sleeping roughly 2 minutes. Don't close the browser...
+2026-04-03 19:23:59 - INFO - 
+  ── Post #2 ──
+2026-04-03 19:23:59 - INFO -   🔗 URL: Not found
+2026-04-03 19:23:59 - INFO -   👤 Author   : Unknown...
+2026-04-03 19:23:59 - INFO -   📝 Text     : ...
+2026-04-03 19:23:59 - INFO -   🎯 Chosen Action for this post: BOTH
+2026-04-03 19:23:59 - INFO -   📖 Reading post for 3.8s...
+2026-04-03 19:24:04 - INFO -   🔍 Scanning 68 page-level buttons for Like action...
+2026-04-03 19:24:05 - INFO -   ↩️  ALREADY LIKED CANDIDATE: label='Reaction button state: Like'
+2026-04-03 19:24:05 - INFO -   ↩️  ALREADY LIKED CANDIDATE: label='Reaction button state: Like'
+2026-04-03 19:24:05 - INFO -   ↩️  ALREADY LIKED CANDIDATE: label='Reaction button state: Like'
+2026-04-03 19:24:05 - INFO -   ↩️  ALREADY LIKED CANDIDATE: label='Reaction button state: Like'
+2026-04-03 19:24:06 - INFO -   👍 CANDIDATE: label='Reaction button state: no reaction' text='Like'
+2026-04-03 19:24:06 - INFO -   ↩️  ALREADY LIKED CANDIDATE: label='Reaction button state: Like'
+2026-04-03 19:24:06 - INFO -   ↩️  Closest reaction button indicates post is already liked.
+2026-04-03 19:24:06 - INFO -   ⏭️  Post already liked on page. Moving on.
+2026-04-03 19:24:06 - INFO - 
+  ── Post #3 ──
+2026-04-03 19:24:06 - INFO -   🔗 URL: Not found
+2026-04-03 19:24:06 - INFO -   👤 Author   : Unknown...
+2026-04-03 19:24:06 - INFO -   📝 Text     : ...
+2026-04-03 19:24:06 - INFO -   🎯 Chosen Action for this post: COMMENT
+2026-04-03 19:24:06 - INFO -   📖 Reading post for 4.9s...
+2026-04-03 19:24:11 - INFO -   💬 Generated Comment: 'Great post! Always look forward to seeing your updates on my feed.'
+2026-04-03 19:24:13 - INFO -   🔍 Searching 68 page-level buttons for comment action...
+2026-04-03 19:24:13 - INFO -   👁️ Candidate: label='' text='comment' icon=False
+2026-04-03 19:24:14 - INFO -   ✅ Clicked comment button (native)
+2026-04-03 19:24:17 - INFO -   Found comment box, label='Text editor for creating comment'
+2026-04-03 19:24:23 - INFO -   ✅ Clicked submit button by text (in form): 'comment'
+2026-04-03 19:24:28 - INFO -   💾 Saved to DB (comment) — key: https://www.linkedin.com/search/results/content/?keywords=advocate&origin=SWITCH
+2026-04-03 19:24:28 - INFO - 
+  🎉 SUCCESS! (2/25) — https://www.linkedin.com/search/results/content/?keywords=advocate&origin=SWITCH_SEARCH_VERTICAL&datePosted=%22past-month%22
+2026-04-03 19:24:28 - INFO -   ⏸️  Pausing 203.3s before next interaction...
+2026-04-03 19:24:28 - INFO -   ⏳ Sleeping roughly 3 minutes. Don't close the browser...
+2026-04-03 19:27:52 - INFO - 
+  ── Post #4 ──
+2026-04-03 19:27:52 - INFO -   🔗 URL: Not found
+2026-04-03 19:27:52 - INFO -   👤 Author   : Unknown...
+2026-04-03 19:27:52 - INFO -   📝 Text     : ...
+2026-04-03 19:27:52 - INFO -   🎯 Chosen Action for this post: COMMENT
+2026-04-03 19:27:52 - INFO -   📖 Reading post for 4.4s...
+2026-04-03 19:27:57 - INFO -   💬 Generated Comment: 'Really appreciate you putting this together. Fantastic read and very insightful!'
+2026-04-03 19:27:58 - INFO -   🔍 Searching 69 page-level buttons for comment action...
+2026-04-03 19:27:59 - INFO -   👁️ Candidate: label='' text='comment' icon=False
+2026-04-03 19:28:00 - INFO -   ✅ Clicked comment button (native)
+2026-04-03 19:28:02 - INFO -   Found comment box, label='Text editor for creating comment'
+2026-04-03 19:28:09 - INFO -   ✅ Clicked submit button by text (in form): 'comment'
+2026-04-03 19:28:14 - INFO -   💾 Saved to DB (comment) — key: https://www.linkedin.com/search/results/content/?keywords=advocate&origin=SWITCH
+2026-04-03 19:28:14 - INFO - 
+  🎉 SUCCESS! (3/25) — https://www.linkedin.com/search/results/content/?keywords=advocate&origin=SWITCH_SEARCH_VERTICAL&datePosted=%22past-month%22
+2026-04-03 19:28:14 - INFO -   ⏸️  Pausing 209.8s before next interaction...
+2026-04-03 19:28:14 - INFO -   ⏳ Sleeping roughly 3 minutes. Don't close the browser...
+2026-04-03 19:31:44 - INFO - 
+  ── Post #5 ──
+2026-04-03 19:31:44 - INFO -   🔗 URL: Not found
+2026-04-03 19:31:44 - INFO -   👤 Author   : Unknown...
+2026-04-03 19:31:44 - INFO -   📝 Text     : ...
+2026-04-03 19:31:44 - INFO -   🎯 Chosen Action for this post: LIKE
+2026-04-03 19:31:44 - INFO -   📖 Reading post for 3.5s...
+2026-04-03 19:31:50 - INFO -   🔍 Scanning 74 page-level buttons for Like action...
+2026-04-03 19:31:50 - INFO -   ↩️  ALREADY LIKED CANDIDATE: label='Reaction button state: Like'
+2026-04-03 19:31:51 - INFO -   ↩️  ALREADY LIKED CANDIDATE: label='Reaction button state: Like'
+2026-04-03 19:31:51 - INFO -   ↩️  ALREADY LIKED CANDIDATE: label='Reaction button state: Like'
+2026-04-03 19:31:51 - INFO -   ↩️  ALREADY LIKED CANDIDATE: label='Reaction button state: Like'
+2026-04-03 19:31:52 - INFO -   👍 CANDIDATE: label='Reaction button state: no reaction' text='Like'
+2026-04-03 19:31:52 - INFO -   ↩️  ALREADY LIKED CANDIDATE: label='Reaction button state: Like'
+2026-04-03 19:31:52 - INFO -   ↩️  Closest reaction button indicates post is already liked.
+2026-04-03 19:31:52 - INFO -   ⏭️  Post already liked on page. Moving on.
+2026-04-03 19:31:52 - INFO - 
+  ── Post #6 ──
+2026-04-03 19:31:52 - INFO -   🔗 URL: Not found
+2026-04-03 19:31:52 - INFO -   👤 Author   : Unknown...
+2026-04-03 19:31:52 - INFO -   📝 Text     : ...
+2026-04-03 19:31:52 - INFO -   🎯 Chosen Action for this post: LIKE
+2026-04-03 19:31:52 - INFO -   📖 Reading post for 4.8s...
+2026-04-03 19:31:59 - INFO -   🔍 Scanning 100 page-level buttons for Like action...
+2026-04-03 19:32:00 - INFO -   ↩️  ALREADY LIKED CANDIDATE: label='Reaction button state: Like'
+2026-04-03 19:32:00 - INFO -   ↩️  ALREADY LIKED CANDIDATE: label='Reaction button state: Like'
+2026-04-03 19:32:01 - INFO -   ↩️  ALREADY LIKED CANDIDATE: label='Reaction button state: Like'
+2026-04-03 19:32:01 - INFO -   ↩️  ALREADY LIKED CANDIDATE: label='Reaction button state: Like'
+2026-04-03 19:32:01 - INFO -   👍 CANDIDATE: label='Reaction button state: no reaction' text='Like'
+2026-04-03 19:32:01 - INFO -   ↩️  ALREADY LIKED CANDIDATE: label='Reaction button state: Like'
+2026-04-03 19:32:02 - INFO -   ↩️  ALREADY LIKED CANDIDATE: label='Reaction button state: Like'
+2026-04-03 19:32:02 - INFO -   ↩️  ALREADY LIKED CANDIDATE: label='Reaction button state: Like'
+2026-04-03 19:32:02 - INFO -   👍 CANDIDATE: label='Reaction button state: no reaction' text='Like'
+2026-04-03 19:32:02 - INFO -   ↩️  Closest reaction button indicates post is already liked.
+2026-04-03 19:32:02 - INFO -   ⏭️  Post already liked on page. Moving on.
+2026-04-03 19:32:02 - INFO - 
+  ── Post #7 ──
+2026-04-03 19:32:02 - INFO -   🔗 URL: Not found
+2026-04-03 19:32:02 - INFO -   👤 Author   : Unknown...
+2026-04-03 19:32:02 - INFO -   📝 Text     : ...
+2026-04-03 19:32:02 - INFO -   🎯 Chosen Action for this post: BOTH
+2026-04-03 19:32:02 - INFO -   📖 Reading post for 3.8s...
+2026-04-03 19:32:08 - INFO -   🔍 Scanning 100 page-level buttons for Like action...
+2026-04-03 19:32:09 - INFO -   ↩️  ALREADY LIKED CANDIDATE: label='Reaction button state: Like'
+2026-04-03 19:32:09 - INFO -   ↩️  ALREADY LIKED CANDIDATE: label='Reaction button state: Like'
+2026-04-03 19:32:10 - INFO -   ↩️  ALREADY LIKED CANDIDATE: label='Reaction button state: Like'
+2026-04-03 19:32:10 - INFO -   ↩️  ALREADY LIKED CANDIDATE: label='Reaction button state: Like'
+2026-04-03 19:32:10 - INFO -   👍 CANDIDATE: label='Reaction button state: no reaction' text='Like'
+2026-04-03 19:32:11 - INFO -   ↩️  ALREADY LIKED CANDIDATE: label='Reaction button state: Like'
+2026-04-03 19:32:11 - INFO -   ↩️  ALREADY LIKED CANDIDATE: label='Reaction button state: Like'
+2026-04-03 19:32:11 - INFO -   ↩️  ALREADY LIKED CANDIDATE: label='Reaction button state: Like'
+2026-04-03 19:32:11 - INFO -   👍 CANDIDATE: label='Reaction button state: no reaction' text='Like'
+2026-04-03 19:32:12 - INFO -   🎯 Clicking: label='Reaction button state: no reaction' text='Like'
+2026-04-03 19:32:13 - INFO -   ✅ Clicked Like button (ActionChains)
+2026-04-03 19:32:13 - INFO -   💬 Generated Comment: 'Thank you for sharing this with the community. Very interesting thoughts indeed!'
+2026-04-03 19:32:15 - INFO -   🔍 Searching 108 page-level buttons for comment action...
+2026-04-03 19:32:15 - INFO -   👁️ Candidate: label='' text='1 comment
+1 comment' icon=False
+2026-04-03 19:32:16 - INFO -   ✅ Clicked comment button (native)
+2026-04-03 19:32:18 - INFO -   Found comment box, label='Text editor for creating comment'
+2026-04-03 19:32:25 - INFO -   ✅ Clicked submit button by text (in form): 'comment'
+2026-04-03 19:32:29 - INFO -   💾 Saved to DB (both) — key: https://www.linkedin.com/search/results/content/?keywords=advocate&origin=SWITCH
+2026-04-03 19:32:29 - INFO - 
+  🎉 SUCCESS! (4/25) — https://www.linkedin.com/search/results/content/?keywords=advocate&origin=SWITCH_SEARCH_VERTICAL&datePosted=%22past-month%22
+2026-04-03 19:32:29 - INFO -   ⏸️  Pausing 131.9s before next interaction...
+2026-04-03 19:32:29 - INFO -   ⏳ Sleeping roughly 2 minutes. Don't close the browser...
