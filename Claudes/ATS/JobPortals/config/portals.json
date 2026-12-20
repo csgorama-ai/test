@@ -1,0 +1,336 @@
+{
+  "_note": "Job portals applied to like LinkedIn / Naukri (search + apply inside the portal, no job pull). User 2026-12-10: very low volume, daily_minutes per portal per day (Dice terms forbid automation). Email = ATS applicant email (codes readable by IMAP); password = the Naukri password (CRM/Configs/naukri_config.json), per-site override in ATS/data/ats_credentials.json when a portal needs a stronger one. order = run order; enabled false = not run.",
+  "daily_minutes": 12,
+  "keywords": [
+    "Program Manager",
+    "Delivery Manager",
+    "Project Manager"
+  ],
+  "portals": [
+    {
+      "key": "dice",
+      "name": "Dice (US)",
+      "enabled": false,
+      "region": "us",
+      "home": "https://www.dice.com/",
+      "search": "https://www.dice.com/jobs?q={q}&filters.easyApply=true",
+      "login": "https://www.dice.com/dashboard/login",
+      "job_link": "/job-detail/",
+      "parked": "reCAPTCHA on the new-profile form (2026-12-10 18:11) - profile to be created by hand later",
+      "excluded": true
+    },
+    {
+      "key": "naukrigulf",
+      "name": "NaukriGulf (Gulf)",
+      "enabled": true,
+      "region": "gulf",
+      "home": "https://www.naukrigulf.com/",
+      "search": "https://www.naukrigulf.com/{slug}-jobs",
+      "login": "https://www.naukrigulf.com/jobseeker/login",
+      "job_link": "-jid-",
+      "dns_pin": [
+        "www.naukrigulf.com",
+        "naukrigulf.com"
+      ],
+      "one_click_apply": true
+    },
+    {
+      "key": "bayt",
+      "name": "Bayt (Middle East)",
+      "enabled": true,
+      "region": "gulf",
+      "home": "https://www.bayt.com/en/",
+      "search": "https://www.bayt.com/en/international/jobs/{slug}-jobs/",
+      "login": "https://www.bayt.com/en/login/",
+      "job_link": "/en/.+/jobs/.+-\\d+/$",
+      "dns_pin": [
+        "www.bayt.com",
+        "bayt.com"
+      ],
+      "signin_each_run": true
+    },
+    {
+      "key": "jobstreet_sg",
+      "name": "JobStreet Singapore",
+      "enabled": false,
+      "region": "sg",
+      "home": "https://sg.jobstreet.com/",
+      "search": "https://sg.jobstreet.com/{slug}-jobs",
+      "parked": "Cloudflare check on first visit (2026-12-10 18:06)",
+      "excluded": true
+    },
+    {
+      "key": "jobstreet_my",
+      "name": "JobStreet Malaysia",
+      "enabled": false,
+      "region": "my",
+      "home": "https://my.jobstreet.com/",
+      "search": "https://my.jobstreet.com/{slug}-jobs",
+      "parked": "Cloudflare check on first visit (2026-12-10 18:06)",
+      "excluded": true
+    },
+    {
+      "key": "hiredly",
+      "name": "Hiredly (Malaysia)",
+      "enabled": true,
+      "region": "my",
+      "home": "https://my.hiredly.com/jobs",
+      "search": "https://my.hiredly.com/jobs?search={q}",
+      "login": "https://my.hiredly.com/login",
+      "job_link": "/jobs/jobs-[a-z]+-",
+      "search_box": "input[placeholder='Search Jobs']",
+      "dns_pin": [
+        "my.hiredly.com"
+      ]
+    },
+    {
+      "key": "reed",
+      "name": "Reed (UK)",
+      "enabled": false,
+      "region": "uk",
+      "home": "https://www.reed.co.uk/",
+      "search": "https://www.reed.co.uk/jobs/{slug}-jobs",
+      "login": "https://secure.reed.co.uk/login",
+      "job_link": "/jobs/.+/\\d+",
+      "parked": "2026-12-10: registration needs a Town/City its address lookup accepts - Pune (country India) rejected as 'not a valid address'; Indian mobile only accepted with +91 typed. Account not created. CV uploaded, password saved.",
+      "excluded": true
+    },
+    {
+      "key": "totaljobs",
+      "name": "Totaljobs (UK)",
+      "enabled": false,
+      "region": "uk",
+      "home": "https://www.totaljobs.com/",
+      "search": "https://www.totaljobs.com/jobs/{slug}",
+      "parked": "Access Denied on first visit (2026-12-10 18:08)",
+      "excluded": true
+    },
+    {
+      "key": "cvlibrary",
+      "name": "CV-Library (UK)",
+      "enabled": false,
+      "region": "uk",
+      "home": "https://www.cv-library.co.uk/",
+      "search": "https://www.cv-library.co.uk/{slug}-jobs",
+      "login": "https://www.cv-library.co.uk/candidate/login",
+      "job_link": "/job/\\d+",
+      "dns_pin": [
+        "www.cv-library.co.uk",
+        "cv-library.co.uk"
+      ],
+      "parked": "Blocked page on first visit (2026-12-10 18:30)",
+      "excluded": true
+    },
+    {
+      "key": "stepstone",
+      "name": "StepStone (Germany)",
+      "enabled": false,
+      "region": "de",
+      "home": "https://www.stepstone.de/",
+      "search": "https://www.stepstone.de/jobs/{slug}",
+      "parked": "Access Denied on first visit (2026-12-10 18:08)",
+      "excluded": true
+    },
+    {
+      "key": "seek_au",
+      "name": "SEEK (Australia)",
+      "enabled": false,
+      "region": "au",
+      "home": "https://www.seek.com.au/",
+      "search": "https://www.seek.com.au/{slug}-jobs",
+      "parked": "Cloudflare check on first visit (2026-12-10 18:09)",
+      "excluded": true
+    },
+    {
+      "key": "karriere_at",
+      "name": "karriere.at (Austria)",
+      "enabled": false,
+      "region": "at",
+      "home": "https://www.karriere.at/",
+      "search": "https://www.karriere.at/jobs/{slug}",
+      "job_link": "karriere\\.at/jobs/\\d{5,}",
+      "login": "https://www.karriere.at/login",
+      "collect": true,
+      "_collect_note": "2026-12-11: board sends applicants to the company's own ATS - its Apply links are collected (collect_portal_links.py) and routed to the ATS scripts; no account."
+    },
+    {
+      "key": "willhaben_at",
+      "name": "willhaben Jobs (Austria)",
+      "enabled": false,
+      "region": "at",
+      "home": "https://www.willhaben.at/jobs/",
+      "search": "https://www.willhaben.at/jobs/suche?keyword={q}",
+      "job_link": "willhaben\\.at/jobs/(job|jobboerse)/.+\\d{5,}",
+      "login": "https://www.willhaben.at/iad/myprofile/login",
+      "collect": true,
+      "_collect_note": "2026-12-11: board sends applicants to the company's own ATS - its Apply links are collected (collect_portal_links.py) and routed to the ATS scripts; no account."
+    },
+    {
+      "key": "pracuj_pl",
+      "name": "Pracuj.pl (Poland)",
+      "enabled": false,
+      "region": "pl",
+      "home": "https://www.pracuj.pl/",
+      "search": "https://www.pracuj.pl/praca/{q};kw",
+      "probe": "added 2026-12-10 (user): first read-only check pending",
+      "excluded": true,
+      "parked": "403 on first visit (2026-12-10)"
+    },
+    {
+      "key": "justjoin_pl",
+      "name": "Just Join IT (Poland)",
+      "enabled": false,
+      "region": "pl",
+      "home": "https://justjoin.it/",
+      "search": "https://justjoin.it/job-offers/all-locations?keyword={q}",
+      "probe": "added 2026-12-10 (user): first read-only check pending"
+    },
+    {
+      "key": "nofluff_pl",
+      "name": "No Fluff Jobs (Poland)",
+      "enabled": false,
+      "region": "pl",
+      "home": "https://nofluffjobs.com/",
+      "search": "https://nofluffjobs.com/?criteria=keyword%3D{q}",
+      "probe": "added 2026-12-10 (user): first read-only check pending"
+    },
+    {
+      "key": "finn_no",
+      "name": "FINN Jobb (Norway)",
+      "enabled": false,
+      "region": "no",
+      "home": "https://www.finn.no/job/",
+      "search": "https://www.finn.no/job/search?q={q}",
+      "job_link": "finn\\.no/job/ad/\\d{6,}",
+      "login": "https://login.vend.no/",
+      "collect": false,
+      "_collect_note": "2026-12-11: board sends applicants to the company's own ATS - its Apply links are collected (collect_portal_links.py) and routed to the ATS scripts; no account.",
+      "pending": "2026-12-11: collector found no Apply link on its job pages (FINN short-ad pages, The Hub titles, Jobat/StepStone 'I'm interested' flow) - revisit later",
+      "excluded": true,
+      "excluded_note": "user decision 2026-12-12 after market research: low suitable volume / local language or work rights needed"
+    },
+    {
+      "key": "nav_no",
+      "name": "Arbeidsplassen NAV (Norway)",
+      "enabled": false,
+      "region": "no",
+      "home": "https://arbeidsplassen.nav.no/",
+      "search": "https://arbeidsplassen.nav.no/stillinger?q={q}",
+      "probe": "added 2026-12-10 (user): first read-only check pending"
+    },
+    {
+      "key": "platsbanken_se",
+      "name": "Platsbanken (Sweden)",
+      "enabled": false,
+      "region": "se",
+      "home": "https://arbetsformedlingen.se/platsbanken/",
+      "search": "https://arbetsformedlingen.se/platsbanken/annonser?q={q}",
+      "probe": "added 2026-12-10 (user): first read-only check pending"
+    },
+    {
+      "key": "duunitori_fi",
+      "name": "Duunitori (Finland)",
+      "enabled": false,
+      "region": "fi",
+      "home": "https://duunitori.fi/",
+      "search": "https://duunitori.fi/tyopaikat?haku={q}",
+      "probe": "added 2026-12-10 (user): first read-only check pending"
+    },
+    {
+      "key": "oikotie_fi",
+      "name": "Oikotie Tyopaikat (Finland)",
+      "enabled": false,
+      "region": "fi",
+      "home": "https://tyopaikat.oikotie.fi/",
+      "search": "https://tyopaikat.oikotie.fi/tyopaikat?hakusana={q}",
+      "probe": "added 2026-12-10 (user): first read-only check pending"
+    },
+    {
+      "key": "jobindex_dk",
+      "name": "Jobindex (Denmark)",
+      "enabled": false,
+      "region": "dk",
+      "home": "https://www.jobindex.dk/",
+      "search": "https://www.jobindex.dk/jobsoegning?q={q}",
+      "job_link": "jobindex\\.dk/(jobannonce|vis-job)/",
+      "login": "https://www.jobindex.dk/bruger/log-ind",
+      "collect": true,
+      "_collect_note": "2026-12-11: board sends applicants to the company's own ATS - its Apply links are collected (collect_portal_links.py) and routed to the ATS scripts; no account."
+    },
+    {
+      "key": "thehub_nordic",
+      "name": "The Hub (Nordic startups)",
+      "enabled": false,
+      "region": "dk",
+      "home": "https://thehub.io/",
+      "search": "https://thehub.io/jobs?search={q}",
+      "job_link": "thehub\\.io/jobs/[0-9a-f]{20,}",
+      "login": "https://thehub.io/login",
+      "collect": false,
+      "_collect_note": "2026-12-11: board sends applicants to the company's own ATS - its Apply links are collected (collect_portal_links.py) and routed to the ATS scripts; no account.",
+      "pending": "2026-12-11: collector found no Apply link on its job pages (FINN short-ad pages, The Hub titles, Jobat/StepStone 'I'm interested' flow) - revisit later",
+      "excluded": true,
+      "excluded_note": "user decision 2026-12-12 after market research: low suitable volume / local language or work rights needed"
+    },
+    {
+      "key": "jobat_be",
+      "name": "Jobat (Belgium)",
+      "enabled": false,
+      "region": "be",
+      "home": "https://www.jobat.be/en",
+      "search": "https://www.jobat.be/en/jobs/results?keyword={q}",
+      "job_link": "jobat\\.be/en/jobs?/.+\\d{6,}",
+      "login": "https://www.jobat.be/en/secure/login",
+      "collect": false,
+      "_collect_note": "2026-12-11: board sends applicants to the company's own ATS - its Apply links are collected (collect_portal_links.py) and routed to the ATS scripts; no account.",
+      "pending": "2026-12-11: collector found no Apply link on its job pages (FINN short-ad pages, The Hub titles, Jobat/StepStone 'I'm interested' flow) - revisit later",
+      "excluded": true,
+      "excluded_note": "user decision 2026-12-12 after market research: low suitable volume / local language or work rights needed"
+    },
+    {
+      "key": "stepstone_be",
+      "name": "StepStone Belgium",
+      "enabled": false,
+      "region": "be",
+      "home": "https://www.stepstone.be/",
+      "search": "https://www.stepstone.be/jobs/{slug}",
+      "job_link": "stepstone\\.be/(emplois|jobs|vacatures)--.+--\\d{6,}",
+      "login": "https://www.stepstone.be/candidate/login",
+      "collect": false,
+      "_collect_note": "2026-12-11: board sends applicants to the company's own ATS - its Apply links are collected (collect_portal_links.py) and routed to the ATS scripts; no account.",
+      "pending": "2026-12-11: collector found no Apply link on its job pages (FINN short-ad pages, The Hub titles, Jobat/StepStone 'I'm interested' flow) - revisit later",
+      "excluded": true,
+      "excluded_note": "user decision 2026-12-12 after market research: low suitable volume / local language or work rights needed"
+    }
+  ],
+  "_parked_note": "User 2026-12-10: portals that showed a captcha / bot check are parked (enabled false) and revisited later - a check seen on a first visit may not appear on later visits.",
+  "title_exclude": [
+    "civil",
+    "construction",
+    "fit-out",
+    "fit out",
+    "fitout",
+    "interior",
+    "roads",
+    "road ",
+    "infrastructure",
+    "site ",
+    "mep",
+    "hvac",
+    "electrical",
+    "mechanical",
+    "plumbing",
+    "foreman",
+    "landscap",
+    "real estate",
+    "oil",
+    "gas",
+    "drilling",
+    "marine",
+    "facade",
+    "joinery",
+    "architect"
+  ],
+  "_title_exclude_note": "Extra title words skipped on the portals (on top of ATS search_terms apply_title_exclude): construction / engineering project roles that do not match an IT / GCC programme profile (Gulf boards are full of them).",
+  "_excluded_note": "User 2026-12-11: portals that showed a captcha / bot check / block (or need a UK address) are excluded permanently - never attempted by any script (excluded true)."
+}
