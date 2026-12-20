@@ -1,0 +1,18 @@
+2026-09-18 21:30:19,859 - INFO - Starting Naukri Jobs Automation...
+2026-09-18 21:30:19,859 - INFO - 🔊 VERBAL AUDIO ALERT: Starting Automation Run
+2026-09-18 21:30:20,306 - INFO - Loaded Naukri config from E:\Claudes\CRM\Configs\naukri_config.json
+2026-09-18 21:30:22,836 - INFO - Successfully loaded CV text for AI form filling.
+2026-09-18 21:30:23,510 - INFO - Successfully connected to existing Chrome browser on port 9222.
+2026-09-18 21:30:23,533 - INFO - Current URL: https://www.naukri.com/head-or-vp-or-director-or-president-jobs?k=head%20or%20vp%20or%20director%20or%20president&nignbevent_src=jobsearchDeskGNB&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-18 21:30:23,535 - INFO - Opening fresh tab for search URL: https://www.naukri.com/head-or-vp-or-director-or-president-jobs?k=head%20or%20vp%20or%20director%20or%20president&nignbevent_src=jobsearchDeskGNB&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-18 21:30:30,830 - INFO - Waiting for page to load...
+2026-09-18 21:30:35,847 - INFO - Already logged in. Proceeding...
+2026-09-18 21:30:35,868 - INFO - Setting: Applying up to 500 jobs per cycle.
+2026-09-18 21:30:35,869 - INFO - Using Active Search Combinations (Multi-Keyword): ['Director', 'Vice President', 'Head', 'Delivery', 'Operations', 'GCC', 'AI']
+2026-09-18 21:30:35,873 - ERROR - Failed during execution: name 'urllib' is not defined
+Traceback (most recent call last):
+  File "E:\Claudes\Naukri_Automation\src\naukri_apply_jobs.py", line 409, in main
+    kw_encoded = urllib.parse.quote(combination_query)
+                 ^^^^^^
+NameError: name 'urllib' is not defined. Did you forget to import 'urllib'?
+2026-09-18 21:30:35,878 - INFO - Automation finished. Leaving browser open.

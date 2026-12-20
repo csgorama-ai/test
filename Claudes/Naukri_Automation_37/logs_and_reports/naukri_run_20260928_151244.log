@@ -1,0 +1,278 @@
+2026-09-28 15:12:44,906 - INFO - Starting Naukri Jobs Automation...
+
+2026-09-28 15:12:44,907 - INFO - 🔊 VERBAL AUDIO ALERT: Starting Automation Run
+
+2026-09-28 15:12:45,356 - INFO - Loaded Naukri config from E:\Claudes\CRM\Configs\naukri_config.json
+
+2026-09-28 15:12:47,826 - INFO - Successfully loaded CV text for AI form filling.
+
+2026-09-28 15:12:48,515 - INFO - Successfully connected to existing Chrome browser on port 9222.
+
+2026-09-28 15:12:48,536 - INFO - Current URL: https://www.naukri.com/head-or-vp-or-director-or-president-jobs?k=head%20or%20vp%20or%20director%20or%20president&nignbevent_src=jobsearchDeskGNB&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+
+2026-09-28 15:12:48,538 - INFO - Opening fresh tab for search URL: https://www.naukri.com/head-or-vp-or-director-or-president-jobs?k=head%20or%20vp%20or%20director%20or%20president&nignbevent_src=jobsearchDeskGNB&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+
+2026-09-28 15:12:55,949 - INFO - Waiting for page to load...
+
+2026-09-28 15:13:00,964 - INFO - Already logged in. Proceeding...
+
+2026-09-28 15:13:01,003 - INFO - Setting: Applying up to 500 jobs per cycle.
+
+2026-09-28 15:13:01,005 - INFO - Using Active Search Combinations (Multi-Keyword): ['President OR "Vice President" OR VP', 'Director', 'GCC OR "Global Capability Center" OR "Global Capability Centre" OR GBS OR "Global Business Services" OR "Captive Center" OR "Shared Services"', 'COO OR "Chief Operating Officer" OR CIO OR "Chief Information Officer" OR CEO OR "Chief Executive Officer" OR CHRO OR "Chief Human Resources Officer" OR CPO OR "Chief People Officer"', 'AI OR "Artificial Intelligence" OR GenAI OR "Generative AI" OR LLM']
+
+2026-09-28 15:13:01,009 - INFO - 
+    ============================================================
+
+2026-09-28 15:13:01,010 - INFO - 🔍 SEARCH COMBINATION [3/5]: 'GCC OR "Global Capability Center" OR "Global Capability Centre" OR GBS OR "Global Business Services" OR "Captive Center" OR "Shared Services"'
+
+2026-09-28 15:13:01,011 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 1
+
+2026-09-28 15:13:01,012 - INFO - ============================================================
+
+2026-09-28 15:13:01,013 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 1 for GCC OR "Global Capability Center" OR "Global Capability Centre" OR GBS OR "Global Business Services" OR "Captive Center" OR "Shared Services"
+
+2026-09-28 15:13:01,452 - INFO - 🌐 Navigating to Target Page 1: https://www.naukri.com/gcc-or-global-capability-center-or-global-capability-centre-or-gbs-or-global-business-services-or-captive-center-or-shared-services-jobs?k=GCC%20OR%20%22Global%20Capability%20Center%22%20OR%20%22Global%20Capability%20Centre%22%20OR%20GBS%20OR%20%22Global%20Business%20Services%22%20OR%20%22Captive%20Center%22%20OR%20%22Shared%20Services%22
+
+2026-09-28 15:13:06,860 - INFO - Confirmed UI Page: Page 1 (matches DB)
+
+2026-09-28 15:13:06,876 - INFO - Combination 'GCC OR "Global Capability Center" OR "Global Capability Centre" OR GBS OR "Global Business Services" OR "Captive Center" OR "Shared Services"' - Page 1: Found 20 total job cards.
+
+2026-09-28 15:13:06,933 - INFO - ❌ SKIPPED [Page 1/5 - 20.0%]: Definite Exclusion: 'engineer' ('Senior Software Engineer')
+
+2026-09-28 15:13:06,970 - INFO - ❌ SKIPPED [Page 1/5 - 20.0%]: Definite Exclusion: 'engineer' ('Senior Software Engineer')
+
+2026-09-28 15:13:42,713 - INFO - ❌ SKIPPED [Page 1/5 - 20.0%]: AI check error: Request timed out. ('Account Manager')
+
+2026-09-28 15:14:16,861 - INFO - ❌ SKIPPED [Page 1/5 - 20.0%]: AI check error: Request timed out. ('Corporate Development M&A Professional')
+
+2026-09-28 15:14:16,934 - INFO - ❌ SKIPPED [Page 1/5 - 20.0%]: Definite Exclusion: 'engineer' ('Software Engineer (Data Systems/ETL)')
+
+2026-09-28 15:14:22,330 - INFO - ❌ SKIPPED [Page 1/5 - 20.0%]: AI Decision: Sandeep Jain's extensive experience lies in IT Delivery Management, Program Management, and Digital/... ('Senior Software Developer')
+
+2026-09-28 15:14:29,056 - INFO - ❌ SKIPPED [Page 1/5 - 20.0%]: AI Decision: This role primarily requires deep technical platform/tooling expertise in HRIS systems, which is not... ('Sr HRIS Analyst')
+
+2026-09-28 15:14:35,047 - INFO - ❌ SKIPPED [Page 1/5 - 20.0%]: AI Decision: The job title "Proc Reg Category Mgmt Analyst" primarily requires expertise in procurement regulatio... ('Proc Reg Category Mgmt Analyst')
+
+2026-09-28 15:14:39,354 - INFO - ❌ SKIPPED [Page 1/5 - 20.0%]: AI Decision: The job title of "Analyst" typically represents a junior role, which is not aligned with Sandeep Jai... ('Analyst')
+
+2026-09-28 15:15:11,925 - INFO - ❌ SKIPPED [Page 1/5 - 20.0%]: AI Decision: The job title International RGM Future Capabilities Director implies a focus on Regional Growth Mana... ('International RGM Future Capabilities Director')
+
+2026-09-28 15:15:15,804 - INFO - ❌ SKIPPED [Page 1/5 - 20.0%]: AI Decision: The job title Senior Analyst typically requires junior to mid-level technical or analytical expertis... ('Senior Analyst')
+
+2026-09-28 15:15:29,965 - INFO - ❌ SKIPPED [Page 1/5 - 20.0%]: AI Decision: The job title, Deputy Director - Global Procurement, does not directly align with Sandeep Jain's 25+... ('Deputy Director - Global Procurement')
+
+2026-09-28 15:15:30,008 - INFO - ❌ SKIPPED [Page 1/5 - 20.0%]: Definite Exclusion: 'executive' ('Executive Manager -Material Supply Chain Planning Domain Steward')
+
+2026-09-28 15:15:30,052 - INFO - ❌ SKIPPED [Page 1/5 - 20.0%]: Definite Exclusion: 'sales' ('Manager - Sales')
+
+2026-09-28 15:15:30,105 - INFO - ❌ SKIPPED [Page 1/5 - 20.0%]: Definite Exclusion: 'sales' ('Sales Support Assoc Analyst')
+
+2026-09-28 15:15:33,352 - INFO - ❌ SKIPPED [Page 1/5 - 20.0%]: AI Decision: The job title and description likely require hands-on experience with specific technical platform/to... ('R2P - Supplier Enablement Analyst')
+
+2026-09-28 15:15:33,422 - INFO - ❌ SKIPPED [Page 1/5 - 20.0%]: Definite Exclusion: 'executive' ('Sr. Executive -Claims')
+
+2026-09-28 15:16:14,007 - INFO - ❌ SKIPPED [Page 1/5 - 20.0%]: AI Decision: This role primarily requires deep technical expertise in DX (Digital Experience) transformation, whi... ('Assistant Manager - DX Transformation')
+
+2026-09-28 15:16:14,073 - INFO - ❌ SKIPPED [Page 1/5 - 20.0%]: Definite Exclusion: 'architect' ('Workplace-Agentic AI Architect')
+
+2026-09-28 15:16:14,073 - INFO - Combination 'GCC OR "Global Capability Center" OR "Global Capability Centre" OR GBS OR "Global Business Services" OR "Captive Center" OR "Shared Services"' - Page 1: Extracted 1 suitable job URLs to process.
+
+2026-09-28 15:16:15,058 - INFO - 📄 PAGE ADVANCED EARLY: 'GCC OR "Global Capability Center" OR "Global Capability Centre" OR GBS OR "Global Business Services" OR "Captive Center" OR "Shared Services"' Page 1 -> next cycle Page 3
+
+2026-09-28 15:16:15,083 - INFO - [Page 1/5 - 20.0%] Navigating to job: https://www.naukri.com/job-listings-project-manager-pepsico-global-business-services-india-llp-hyderabad-6-to-11-years-280926903813
+
+2026-09-28 15:16:15,084 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-project-manager-pepsico-global-business-services-india-llp-hyderabad-6-to-11-years-280926903813
+
+2026-09-28 15:16:20,243 - INFO - Found Apply Button: 'Apply'
+
+2026-09-28 15:16:20,245 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Project Manager
+
+2026-09-28 15:16:23,727 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-09-28 15:16:27,075 - INFO - ✅ Submission successful (applied-internal). [Page 1/5 - 20.0%]
+
+2026-09-28 15:16:27,075 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 1/5 - 20.0%]: Project Manager
+
+2026-09-28 15:16:27,512 - INFO - PAGE COMPLETED: 'GCC OR "Global Capability Center" OR "Global Capability Centre" OR GBS OR "Global Business Services" OR "Captive Center" OR "Shared Services"' Page 1 (Page 1 of 1) done -> next cycle starts Page 3
+
+2026-09-28 15:16:27,513 - INFO - [94mProgress Update: Automation is 20% complete.[0m
+
+2026-09-28 15:16:27,514 - INFO - 🔊 VERBAL AUDIO ALERT: Automation is 20 percent complete
+
+2026-09-28 15:16:27,948 - INFO - 🔊 VERBAL AUDIO ALERT: Page 1 completed. Next cycle will use Page 3.
+
+2026-09-28 15:16:28,383 - INFO - 
+    ============================================================
+
+2026-09-28 15:16:28,386 - INFO - 🔍 SEARCH COMBINATION [4/5]: 'COO OR "Chief Operating Officer" OR CIO OR "Chief Information Officer" OR CEO OR "Chief Executive Officer" OR CHRO OR "Chief Human Resources Officer" OR CPO OR "Chief People Officer"'
+
+2026-09-28 15:16:28,387 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 1
+
+2026-09-28 15:16:28,387 - INFO - ============================================================
+
+2026-09-28 15:16:28,387 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 1 for COO OR "Chief Operating Officer" OR CIO OR "Chief Information Officer" OR CEO OR "Chief Executive Officer" OR CHRO OR "Chief Human Resources Officer" OR CPO OR "Chief People Officer"
+
+2026-09-28 15:16:28,821 - INFO - 🌐 Navigating to Target Page 1: https://www.naukri.com/coo-or-chief-operating-officer-or-cio-or-chief-information-officer-or-ceo-or-chief-executive-officer-or-chro-or-chief-human-resources-officer-or-cpo-or-chief-people-officer-jobs?k=COO%20OR%20%22Chief%20Operating%20Officer%22%20OR%20CIO%20OR%20%22Chief%20Information%20Officer%22%20OR%20CEO%20OR%20%22Chief%20Executive%20Officer%22%20OR%20CHRO%20OR%20%22Chief%20Human%20Resources%20Officer%22%20OR%20CPO%20OR%20%22Chief%20People%20Officer%22
+
+2026-09-28 15:16:34,346 - INFO - Confirmed UI Page: Page 1 (matches DB)
+
+2026-09-28 15:16:34,371 - INFO - Combination 'COO OR "Chief Operating Officer" OR CIO OR "Chief Information Officer" OR CEO OR "Chief Executive Officer" OR CHRO OR "Chief Human Resources Officer" OR CPO OR "Chief People Officer"' - Page 1: Found 20 total job cards.
+
+2026-09-28 15:16:57,390 - INFO - ❌ SKIPPED [Page 2/5 - 40.0%]: AI Decision: The job title "Safety Officer" is not aligned with Sandeep Jain's 25+ years of experience in IT Deli... ('Safety Officer ,MNC .Pune chakan MNC , Furnace COMP')
+
+2026-09-28 15:16:59,900 - INFO - ❌ SKIPPED [Page 2/5 - 40.0%]: AI Decision: Sandeep Jain's extensive experience in senior leadership roles, program management, IT operations, a... ('Officer Logistics')
+
+2026-09-28 15:16:59,973 - INFO - ❌ SKIPPED [Page 2/5 - 40.0%]: Definite Exclusion: 'telecaller' ('Urgent Hiring For Poonawalla Fincorp - Telecaller Executive / HSC Pass')
+
+2026-09-28 15:17:00,023 - INFO - ❌ SKIPPED [Page 2/5 - 40.0%]: Definite Exclusion: 'call center' ('Bulk Hiring For Telecaller Executive / HSC Fresher / Call Center @Pune')
+
+2026-09-28 15:17:00,065 - INFO - ❌ SKIPPED [Page 2/5 - 40.0%]: Definite Exclusion: 'Marketing' ('Tele Marketing Executive @Justdial')
+
+2026-09-28 15:17:00,106 - INFO - ❌ SKIPPED [Page 2/5 - 40.0%]: Definite Exclusion: 'bpo' ('Telecaller / Call Center Executive - BPO Executive / 12th Pass @Pune')
+
+2026-09-28 15:17:00,146 - INFO - ❌ SKIPPED [Page 2/5 - 40.0%]: Definite Exclusion: 'customer care' ('Customer Care Executive / Call Center / BPO Jobs in Pune / Day Shift')
+
+2026-09-28 15:17:00,187 - INFO - ❌ SKIPPED [Page 2/5 - 40.0%]: Definite Exclusion: 'executive' ('Walk-in || Front Office Executive')
+
+2026-09-28 15:17:00,229 - INFO - ❌ SKIPPED [Page 2/5 - 40.0%]: Definite Exclusion: 'recruiter' ('Bulk Hiring For HR Recruiter - HSC / Graduate | Day Shift | Apply Now')
+
+2026-09-28 15:17:00,270 - INFO - ❌ SKIPPED [Page 2/5 - 40.0%]: Definite Exclusion: 'bpo' ('Opening For Call Center BPO - Telecaller Executive / 12th Pass Fresher')
+
+2026-09-28 15:17:00,309 - INFO - ❌ SKIPPED [Page 2/5 - 40.0%]: Definite Exclusion: 'executive' ('Guest Relation Executive')
+
+2026-09-28 15:17:16,899 - INFO - ❌ SKIPPED [Page 2/5 - 40.0%]: AI Decision: Sandeep Jain's career background primarily focuses on IT Delivery Management, Telecom OSS/BSS, Progr... ('Senior Human resource')
+
+2026-09-28 15:17:16,964 - INFO - ❌ SKIPPED [Page 2/5 - 40.0%]: Definite Exclusion: 'executive' ('Admin Executive - Billing & Compliance')
+
+2026-09-28 15:17:17,011 - INFO - ❌ SKIPPED [Page 2/5 - 40.0%]: Definite Exclusion: 'sales' ('Sales & Customer Success Exec or Internship For Financial Services')
+
+2026-09-28 15:17:37,429 - INFO - ❌ SKIPPED [Page 2/5 - 40.0%]: AI Decision: The job title "Sr. Store Officer" is not aligned with Sandeep Jain's 25+ years of experience in IT D... ('Sr. Store Officer -Pune chakan Wasuli Fabrit')
+
+2026-09-28 15:17:49,259 - INFO - ❌ SKIPPED [Page 2/5 - 40.0%]: AI Decision: This role primarily requires deep technical platform/tooling expertise not present in Sandeep Jain's... ('Walk-in || Relationship Officer')
+
+2026-09-28 15:17:52,317 - INFO - ❌ SKIPPED [Page 2/5 - 40.0%]: AI Decision: This job is outside Sandeep Jain's career experience as a senior leader in IT delivery management, t... ('Onboarding Officer')
+
+2026-09-28 15:17:52,364 - INFO - ❌ SKIPPED [Page 2/5 - 40.0%]: Definite Exclusion: 'bpo' ('Domestic BPO - Tele caller Executive | Call Center | Day Shift @Pune')
+
+2026-09-28 15:17:52,412 - INFO - ❌ SKIPPED [Page 2/5 - 40.0%]: Definite Exclusion: 'customer care' ('Customer Care Executive | Bajaj Finserv - Voice Process | @Pune')
+
+2026-09-28 15:17:52,465 - INFO - ❌ SKIPPED [Page 2/5 - 40.0%]: Definite Exclusion: 'telecaller' ('Vacancy For Poonawalla - Telecaller Executive | 12th Pass | Day Shift')
+
+2026-09-28 15:17:52,465 - INFO - Combination 'COO OR "Chief Operating Officer" OR CIO OR "Chief Information Officer" OR CEO OR "Chief Executive Officer" OR CHRO OR "Chief Human Resources Officer" OR CPO OR "Chief People Officer"' - Page 1: Extracted 0 suitable job URLs to process.
+
+2026-09-28 15:17:52,571 - INFO - 📄 PAGE ADVANCED EARLY: 'COO OR "Chief Operating Officer" OR CIO OR "Chief Information Officer" OR CEO OR "Chief Executive Officer" OR CHRO OR "Chief Human Resources Officer" OR CPO OR "Chief People Officer"' Page 1 -> next cycle Page 3
+
+2026-09-28 15:17:52,572 - INFO - PAGE COMPLETED: 'COO OR "Chief Operating Officer" OR CIO OR "Chief Information Officer" OR CEO OR "Chief Executive Officer" OR CHRO OR "Chief Human Resources Officer" OR CPO OR "Chief People Officer"' Page 1 (Page 1 of 1) done -> next cycle starts Page 3
+
+2026-09-28 15:17:52,573 - INFO - [94mProgress Update: Automation is 40% complete.[0m
+
+2026-09-28 15:17:52,575 - INFO - 🔊 VERBAL AUDIO ALERT: Automation is 40 percent complete
+
+2026-09-28 15:17:53,034 - INFO - 🔊 VERBAL AUDIO ALERT: Page 1 completed. Next cycle will use Page 3.
+
+2026-09-28 15:17:53,457 - INFO - 
+    ============================================================
+
+2026-09-28 15:17:53,461 - INFO - 🔍 SEARCH COMBINATION [5/5]: 'AI OR "Artificial Intelligence" OR GenAI OR "Generative AI" OR LLM'
+
+2026-09-28 15:17:53,462 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 1
+
+2026-09-28 15:17:53,462 - INFO - ============================================================
+
+2026-09-28 15:17:53,463 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 1 for AI OR "Artificial Intelligence" OR GenAI OR "Generative AI" OR LLM
+
+2026-09-28 15:17:53,905 - INFO - 🌐 Navigating to Target Page 1: https://www.naukri.com/ai-or-artificial-intelligence-or-genai-or-generative-ai-or-llm-jobs?k=AI%20OR%20%22Artificial%20Intelligence%22%20OR%20GenAI%20OR%20%22Generative%20AI%22%20OR%20LLM
+
+2026-09-28 15:17:59,352 - INFO - Confirmed UI Page: Page 1 (matches DB)
+
+2026-09-28 15:17:59,362 - INFO - Combination 'AI OR "Artificial Intelligence" OR GenAI OR "Generative AI" OR LLM' - Page 1: Found 20 total job cards.
+
+2026-09-28 15:18:27,602 - INFO - ❌ SKIPPED [Page 3/5 - 60.0%]: AI Decision: The job primarily requires deep technical expertise in GenAI/Agentic AI development, which is not pr... ('Senior AI Agent Developer (GenAI / Agentic AI)')
+
+2026-09-28 15:18:27,664 - INFO - ❌ SKIPPED [Page 3/5 - 60.0%]: Definite Exclusion: 'architect' ('AI Architect - 3 Month Extendable Contract')
+
+2026-09-28 15:18:31,172 - INFO - ❌ SKIPPED [Page 3/5 - 60.0%]: AI Decision: Sandeep Jain's resume lacks hands-on experience with LLM fine-tuning, MLOps pipelines, or data engin... ('AI Engineer - Generative AI')
+
+2026-09-28 15:18:31,195 - INFO - Combination 'AI OR "Artificial Intelligence" OR GenAI OR "Generative AI" OR LLM' - Page 1: Extracted 0 suitable job URLs to process.
+
+2026-09-28 15:18:31,670 - INFO - 📄 PAGE ADVANCED EARLY: 'AI OR "Artificial Intelligence" OR GenAI OR "Generative AI" OR LLM' Page 1 -> next cycle Page 3
+
+2026-09-28 15:18:31,673 - INFO - PAGE COMPLETED: 'AI OR "Artificial Intelligence" OR GenAI OR "Generative AI" OR LLM' Page 1 (Page 1 of 1) done -> next cycle starts Page 3
+
+2026-09-28 15:18:31,674 - INFO - [94mProgress Update: Automation is 60% complete.[0m
+
+2026-09-28 15:18:31,675 - INFO - 🔊 VERBAL AUDIO ALERT: Automation is 60 percent complete
+
+2026-09-28 15:18:32,121 - INFO - 🔊 VERBAL AUDIO ALERT: Page 1 completed. Next cycle will use Page 3.
+
+2026-09-28 15:18:32,543 - INFO - 
+    ============================================================
+
+2026-09-28 15:18:32,545 - INFO - 🔍 SEARCH COMBINATION [1/5]: 'President OR "Vice President" OR VP'
+
+2026-09-28 15:18:32,547 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 1
+
+2026-09-28 15:18:32,549 - INFO - ============================================================
+
+2026-09-28 15:18:32,552 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 1 for President OR "Vice President" OR VP
+
+2026-09-28 15:18:32,988 - INFO - 🌐 Navigating to Target Page 1: https://www.naukri.com/president-or-vice-president-or-vp-jobs?k=President%20OR%20%22Vice%20President%22%20OR%20VP
+
+2026-09-28 15:18:32,991 - ERROR - Failed during execution: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff70cab1035+5a95]
+	chromedriver!(No symbol) [0x7ff70c9d2c70]
+	chromedriver!(No symbol) [0x7ff70c7f4876]
+	chromedriver!(No symbol) [0x7ff70c840e03]
+	chromedriver!(No symbol) [0x7ff70c8792f2]
+	chromedriver!(No symbol) [0x7ff70c8730c2]
+	chromedriver!(No symbol) [0x7ff70c872843]
+	chromedriver!(No symbol) [0x7ff70c7bcdcb]
+	chromedriver!(No symbol) [0x7ff70c7bd422]
+	chromedriver!(No symbol) [0x7ff70c7bda55]
+	chromedriver!GetHandleVerifier [0x7ff70ced1411+425e71]
+	chromedriver!GetHandleVerifier [0x7ff70cefca47+4514a7]
+	chromedriver!GetHandleVerifier [0x7ff70cef094e+4453ae]
+	chromedriver!GetHandleVerifier [0x7ff70cbabf6e+1009ce]
+	chromedriver!(No symbol) [0x7ff70c9e0a05]
+	chromedriver!(No symbol) [0x7ff70c7bc20a]
+	chromedriver!GetHandleVerifier [0x7ff70cf52f9f+4a79ff]
+	KERNEL32!BaseThreadInitThunk [0x7ff990cf7374+14]
+	ntdll!RtlUserThreadStart [0x7ff99239cc91+21]
+
+Traceback (most recent call last):
+  File "E:\Claudes\Naukri_Automation\src\naukri_apply_jobs.py", line 453, in main
+    time.sleep(5)
+    ~~~~~~~~~~^^^
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 483, in get
+    self.execute(Command.GET, {"url": url})
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 233, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff70cab1035+5a95]
+	chromedriver!(No symbol) [0x7ff70c9d2c70]
+	chromedriver!(No symbol) [0x7ff70c7f4876]
+	chromedriver!(No symbol) [0x7ff70c840e03]
+	chromedriver!(No symbol) [0x7ff70c8792f2]
+	chromedriver!(No symbol) [0x7ff70c8730c2]
+	chromedriver!(No symbol) [0x7ff70c872843]
+	chromedriver!(No symbol) [0x7ff70c7bcdcb]
+	chromedriver!(No symbol) [0x7ff70c7bd422]
+	chromedriver!(No symbol) [0x7ff70c7bda55]
+	chromedriver!GetHandleVerifier [0x7ff70ced1411+425e71]
+	chromedriver!GetHandleVerifier [0x7ff70cefca47+4514a7]
+	chromedriver!GetHandleVerifier [0x7ff70cef094e+4453ae]
+	chromedriver!GetHandleVerifier [0x7ff70cbabf6e+1009ce]
+	chromedriver!(No symbol) [0x7ff70c9e0a05]
+	chromedriver!(No symbol) [0x7ff70c7bc20a]
+	chromedriver!GetHandleVerifier [0x7ff70cf52f9f+4a79ff]
+	KERNEL32!BaseThreadInitThunk [0x7ff990cf7374+14]
+	ntdll!RtlUserThreadStart [0x7ff99239cc91+21]
+
+2026-09-28 15:18:32,998 - INFO - Automation finished. Leaving browser open.
+

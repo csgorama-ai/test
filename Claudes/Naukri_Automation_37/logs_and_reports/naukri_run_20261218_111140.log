@@ -1,0 +1,2696 @@
+2026-12-18 11:11:40,700 - INFO - Starting Naukri Jobs Automation...
+
+2026-12-18 11:11:40,700 - INFO - 🔊 VERBAL AUDIO ALERT: Starting Automation Run
+
+2026-12-18 11:11:40,837 - INFO - Loaded Naukri config from /Volumes/Seagate/Claudes/CRM/Configs/naukri_config.json
+
+2026-12-18 11:11:41,586 - INFO - Successfully loaded CV text for AI form filling.
+
+2026-12-18 11:11:41,588 - INFO - Launching Firefox with Marionette (profile: /Volumes/Seagate/Claudes/Naukri_Automation_37/firefox_profile)...
+
+2026-12-18 11:11:43,602 - INFO - Marionette port 2828 is up.
+
+2026-12-18 11:11:57,031 - INFO - Attached Selenium to Firefox (Marionette 2828).
+
+2026-12-18 11:11:57,034 - INFO - Current URL: https://www.naukri.com/mnjuser/homepage
+
+2026-12-18 11:11:57,037 - INFO - Opening fresh tab for search URL: https://www.naukri.com/
+
+2026-12-18 11:12:04,089 - INFO - Waiting for page to load...
+
+2026-12-18 11:12:09,112 - INFO - Already logged in. Proceeding...
+
+2026-12-18 11:12:09,367 - INFO - Setting: Applying up to 500 jobs per cycle.
+
+2026-12-18 11:12:09,367 - INFO - Setting: Cycle time limit 60 minutes (leave inventory for tomorrow).
+
+2026-12-18 11:12:09,367 - INFO - Setting: pages_per_cycle=10.
+
+2026-12-18 11:12:09,367 - INFO - Setting: First 20 in-portal (Naukri-only) jobs will be applied irrespective of suitability/match percentage.
+
+2026-12-18 11:12:09,368 - INFO - 4-way keyword rotation: list-2 (day%4==2), day=18, rem=2, using 17/66 keywords.
+
+2026-12-18 11:12:09,368 - INFO - Using Active Search Combinations (Multi-Keyword): ['VP Operations', 'Operations Director', 'Service Delivery Director', 'Head of India Delivery', 'Head of Business Operations', 'GCC Director', 'GCC India Head', 'GBS Head', 'Shared Services Director', 'Head of India Operations', 'Head of Offshore Delivery', 'Head of PMO', 'Technical Program Director', 'GenAI Program Director', 'CIO', 'CHRO', 'Digital Transformation Head']
+
+2026-12-18 11:12:09,386 - INFO - 
+    ============================================================
+
+2026-12-18 11:12:09,386 - INFO - 🔍 SEARCH COMBINATION [4/17]: 'Head of India Delivery'
+
+2026-12-18 11:12:09,386 - INFO - 📑 PERSISTENT PAGINATION: Resuming from DB page 2 -> Page 2
+
+2026-12-18 11:12:09,386 - INFO - ============================================================
+
+2026-12-18 11:12:09,386 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 2 for Head of India Delivery
+
+2026-12-18 11:12:09,391 - INFO - 🌐 Navigating to Target Page 2: https://www.naukri.com/head-of-india-delivery-jobs-2?k=Head%20of%20India%20Delivery
+
+2026-12-18 11:12:21,360 - WARNING - UI mismatch: Naukri served Page 1, DB expected Page 2. Correcting DB.
+
+2026-12-18 11:12:21,495 - INFO - Combination 'Head of India Delivery' - Page 1: Found 20 total job cards.
+
+2026-12-18 11:12:21,511 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'GenAI Architect Delivery Head' irrespective of suitability/match.
+
+2026-12-18 11:12:21,528 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'DELIVERY HEAD' irrespective of suitability/match.
+
+2026-12-18 11:12:21,544 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Delivery Head : Automotive' irrespective of suitability/match.
+
+2026-12-18 11:12:21,560 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Head - Delivery ( Ai & Automation )' irrespective of suitability/match.
+
+2026-12-18 11:12:21,576 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Delivery Head - Telecom' irrespective of suitability/match.
+
+2026-12-18 11:12:21,593 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Head of Talent Delivery' irrespective of suitability/match.
+
+2026-12-18 11:12:21,609 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Job Openings in HRO Delivery Head in Chennai location' irrespective of suitability/match.
+
+2026-12-18 11:12:21,624 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Zone Delivery Head' irrespective of suitability/match.
+
+2026-12-18 11:12:21,640 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Delivery head' irrespective of suitability/match.
+
+2026-12-18 11:12:21,656 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Delivery Head' irrespective of suitability/match.
+
+2026-12-18 11:12:21,677 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Head of Delivery' irrespective of suitability/match.
+
+2026-12-18 11:12:21,693 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Delivery Head' irrespective of suitability/match.
+
+2026-12-18 11:12:21,708 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Delivery Head - Energy & Utilities' irrespective of suitability/match.
+
+2026-12-18 11:12:21,724 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Technical Delivery Head' irrespective of suitability/match.
+
+2026-12-18 11:12:21,740 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Head – North America Delivery Success, Talent & AI' irrespective of suitability/match.
+
+2026-12-18 11:12:21,756 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Delivery Head' irrespective of suitability/match.
+
+2026-12-18 11:12:21,772 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Delivery Head' irrespective of suitability/match.
+
+2026-12-18 11:12:21,787 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'PPC Delivery Head' irrespective of suitability/match.
+
+2026-12-18 11:12:21,803 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Training Delivery Head:' irrespective of suitability/match.
+
+2026-12-18 11:12:21,819 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Delivery Head (CPL)' irrespective of suitability/match.
+
+2026-12-18 11:12:21,821 - INFO - Combination 'Head of India Delivery' - Page 1: Extracted 20 suitable job URLs to process.
+
+2026-12-18 11:12:21,832 - INFO - 📄 PAGE ADVANCED EARLY: 'Head of India Delivery' Page 1 -> next cycle Page 2
+
+2026-12-18 11:12:22,062 - INFO - Already applied to job ID 141126004364 / URL https://www.naukri.com/job-listings-genai-architect-delivery-head-turing-global-india-bengaluru-15-to-20-years-141126004364. Skipping.
+
+2026-12-18 11:12:23,842 - INFO - [Page 1/170 - 0.6%] Navigating to job: https://www.naukri.com/job-listings-delivery-head-alpharithm-technologies-pvt-ltd-mumbai-pune-14-to-16-years-250325501164
+
+2026-12-18 11:12:23,842 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-head-alpharithm-technologies-pvt-ltd-mumbai-pune-14-to-16-years-250325501164
+
+2026-12-18 11:12:38,494 - INFO - ⚡ FORCE-APPLY [1/20]: bypassing suitability/match for 'DELIVERY HEAD' at 'Alpharithm Technologies'.
+
+2026-12-18 11:12:38,503 - INFO - ❓ NO BUTTON [Page 1/170 - 0.6%]: No Apply button found. Skipping.
+
+2026-12-18 11:12:38,503 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: DELIVERY HEAD
+
+2026-12-18 11:12:38,519 - INFO - [Page 1/170 - 0.6%] Navigating to job: https://www.naukri.com/job-listings-delivery-head-automotive-cyient-bengaluru-18-to-25-years-161126001972
+
+2026-12-18 11:12:38,520 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-head-automotive-cyient-bengaluru-18-to-25-years-161126001972
+
+2026-12-18 11:12:45,939 - INFO - ⚡ FORCE-APPLY [1/20]: bypassing suitability/match for 'Delivery Head : Automotive' at 'Cyient'.
+
+2026-12-18 11:12:46,003 - INFO - Found Apply Button: 'Apply'
+
+2026-12-18 11:12:46,003 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Delivery Head : Automotive
+
+2026-12-18 11:12:49,050 - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-18 11:12:49,050 - INFO - Processing chatbot step 1...
+
+2026-12-18 11:12:49,050 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Delivery Head : Automotive
+
+2026-12-18 11:12:53,658 - INFO - AI Answer for 'What is your functional area?...': marketing
+
+2026-12-18 11:12:53,659 - INFO - [CHATBOT Q&A] Job: Delivery Head : Automotive @ Cyient
+
+2026-12-18 11:12:53,659 - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+2026-12-18 11:12:53,659 - INFO - [CHATBOT Q&A] A: marketing
+
+2026-12-18 11:12:53,669 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:12:55,076 - INFO - Skipping unmatched skill chips (12) for Q: What is your functional area?
+
+2026-12-18 11:12:55,077 - INFO - PAUSING 15 seconds at step 1 - please verify answers on screen...
+
+2026-12-18 11:13:10,087 - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-18 11:13:10,112 - INFO - No Save/Next at step 1; chatbot still open — continuing.
+
+2026-12-18 11:13:12,141 - INFO - Chatbot UI present without Save/Next at step 2 — answering radios/inputs first.
+
+2026-12-18 11:13:12,141 - INFO - Processing chatbot step 2...
+
+2026-12-18 11:13:12,142 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 2 for Delivery Head : Automotive
+
+2026-12-18 11:13:15,327 - INFO - AI Answer for 'What is your functional area?...': marketing
+
+2026-12-18 11:13:15,328 - INFO - [CHATBOT Q&A] Job: Delivery Head : Automotive @ Cyient
+
+2026-12-18 11:13:15,328 - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+2026-12-18 11:13:15,328 - INFO - [CHATBOT Q&A] A: marketing
+
+2026-12-18 11:13:15,339 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:13:17,264 - INFO - Skipping unmatched skill chips (12) for Q: What is your functional area?
+
+2026-12-18 11:13:17,350 - INFO - PAUSING 15 seconds at step 2 - please verify answers on screen...
+
+2026-12-18 11:13:32,360 - INFO - Resuming - clicking save/next button at step 2
+
+2026-12-18 11:13:32,380 - INFO - No Save/Next at step 2; chatbot still open — continuing.
+
+2026-12-18 11:13:34,412 - INFO - Chatbot UI present without Save/Next at step 3 — answering radios/inputs first.
+
+2026-12-18 11:13:34,412 - INFO - Processing chatbot step 3...
+
+2026-12-18 11:13:34,412 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 3 for Delivery Head : Automotive
+
+2026-12-18 11:13:37,598 - INFO - AI Answer for 'What is your functional area?...': marketing
+
+2026-12-18 11:13:37,599 - INFO - [CHATBOT Q&A] Job: Delivery Head : Automotive @ Cyient
+
+2026-12-18 11:13:37,599 - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+2026-12-18 11:13:37,600 - INFO - [CHATBOT Q&A] A: marketing
+
+2026-12-18 11:13:37,610 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:13:39,483 - INFO - Skipping unmatched skill chips (12) for Q: What is your functional area?
+
+2026-12-18 11:13:39,484 - INFO - PAUSING 15 seconds at step 3 - please verify answers on screen...
+
+2026-12-18 11:13:54,494 - INFO - Resuming - clicking save/next button at step 3
+
+2026-12-18 11:13:54,515 - INFO - No Save/Next at step 3; chatbot still open — continuing.
+
+2026-12-18 11:13:56,547 - INFO - Chatbot UI present without Save/Next at step 4 — answering radios/inputs first.
+
+2026-12-18 11:13:56,547 - INFO - Processing chatbot step 4...
+
+2026-12-18 11:13:56,548 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 4 for Delivery Head : Automotive
+
+2026-12-18 11:13:59,727 - INFO - AI Answer for 'What is your functional area?...': marketing
+
+2026-12-18 11:13:59,728 - INFO - [CHATBOT Q&A] Job: Delivery Head : Automotive @ Cyient
+
+2026-12-18 11:13:59,728 - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+2026-12-18 11:13:59,728 - INFO - [CHATBOT Q&A] A: marketing
+
+2026-12-18 11:13:59,739 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:14:01,141 - INFO - Skipping unmatched skill chips (12) for Q: What is your functional area?
+
+2026-12-18 11:14:01,141 - INFO - PAUSING 15 seconds at step 4 - please verify answers on screen...
+
+2026-12-18 11:14:16,151 - INFO - Resuming - clicking save/next button at step 4
+
+2026-12-18 11:14:16,172 - INFO - No Save/Next at step 4; chatbot still open — continuing.
+
+2026-12-18 11:14:18,200 - INFO - Chatbot UI present without Save/Next at step 5 — answering radios/inputs first.
+
+2026-12-18 11:14:18,201 - INFO - Processing chatbot step 5...
+
+2026-12-18 11:14:18,201 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 5 for Delivery Head : Automotive
+
+2026-12-18 11:14:21,377 - INFO - AI Answer for 'What is your functional area?...': marketing
+
+2026-12-18 11:14:21,378 - INFO - [CHATBOT Q&A] Job: Delivery Head : Automotive @ Cyient
+
+2026-12-18 11:14:21,378 - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+2026-12-18 11:14:21,378 - INFO - [CHATBOT Q&A] A: marketing
+
+2026-12-18 11:14:21,392 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:14:23,620 - INFO - Skipping unmatched skill chips (12) for Q: What is your functional area?
+
+2026-12-18 11:14:23,620 - INFO - PAUSING 15 seconds at step 5 - please verify answers on screen...
+
+2026-12-18 11:14:38,630 - INFO - Resuming - clicking save/next button at step 5
+
+2026-12-18 11:14:39,276 - INFO - No Save/Next at step 5; chatbot still open — continuing.
+
+2026-12-18 11:14:41,307 - INFO - Chatbot UI present without Save/Next at step 6 — answering radios/inputs first.
+
+2026-12-18 11:14:41,307 - INFO - Processing chatbot step 6...
+
+2026-12-18 11:14:41,307 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 6 for Delivery Head : Automotive
+
+2026-12-18 11:14:44,479 - INFO - AI Answer for 'What is your functional area?...': marketing
+
+2026-12-18 11:14:44,480 - INFO - [CHATBOT Q&A] Job: Delivery Head : Automotive @ Cyient
+
+2026-12-18 11:14:44,480 - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+2026-12-18 11:14:44,480 - INFO - [CHATBOT Q&A] A: marketing
+
+2026-12-18 11:14:44,488 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:14:46,254 - INFO - Skipping unmatched skill chips (12) for Q: What is your functional area?
+
+2026-12-18 11:14:46,255 - INFO - PAUSING 15 seconds at step 6 - please verify answers on screen...
+
+2026-12-18 11:15:01,265 - INFO - Resuming - clicking save/next button at step 6
+
+2026-12-18 11:15:01,279 - INFO - No Save/Next at step 6; chatbot still open — continuing.
+
+2026-12-18 11:15:03,308 - INFO - Chatbot UI present without Save/Next at step 7 — answering radios/inputs first.
+
+2026-12-18 11:15:03,308 - INFO - Processing chatbot step 7...
+
+2026-12-18 11:15:03,308 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 7 for Delivery Head : Automotive
+
+2026-12-18 11:15:06,493 - INFO - AI Answer for 'What is your functional area?...': marketing
+
+2026-12-18 11:15:06,494 - INFO - [CHATBOT Q&A] Job: Delivery Head : Automotive @ Cyient
+
+2026-12-18 11:15:06,494 - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+2026-12-18 11:15:06,494 - INFO - [CHATBOT Q&A] A: marketing
+
+2026-12-18 11:15:06,504 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:15:08,388 - INFO - Skipping unmatched skill chips (12) for Q: What is your functional area?
+
+2026-12-18 11:15:08,389 - INFO - PAUSING 15 seconds at step 7 - please verify answers on screen...
+
+2026-12-18 11:15:23,395 - INFO - Resuming - clicking save/next button at step 7
+
+2026-12-18 11:15:23,507 - INFO - No Save/Next at step 7; chatbot still open — continuing.
+
+2026-12-18 11:15:25,538 - INFO - Chatbot UI present without Save/Next at step 8 — answering radios/inputs first.
+
+2026-12-18 11:15:25,539 - INFO - Processing chatbot step 8...
+
+2026-12-18 11:15:25,539 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 8 for Delivery Head : Automotive
+
+2026-12-18 11:15:28,720 - INFO - AI Answer for 'What is your functional area?...': marketing
+
+2026-12-18 11:15:28,721 - INFO - [CHATBOT Q&A] Job: Delivery Head : Automotive @ Cyient
+
+2026-12-18 11:15:28,721 - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+2026-12-18 11:15:28,721 - INFO - [CHATBOT Q&A] A: marketing
+
+2026-12-18 11:15:28,731 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:15:31,308 - INFO - Skipping unmatched skill chips (12) for Q: What is your functional area?
+
+2026-12-18 11:15:31,309 - INFO - PAUSING 15 seconds at step 8 - please verify answers on screen...
+
+2026-12-18 11:15:46,314 - INFO - Resuming - clicking save/next button at step 8
+
+2026-12-18 11:15:46,435 - INFO - No Save/Next at step 8; chatbot still open — continuing.
+
+2026-12-18 11:15:48,461 - INFO - Chatbot UI present without Save/Next at step 9 — answering radios/inputs first.
+
+2026-12-18 11:15:48,461 - INFO - Processing chatbot step 9...
+
+2026-12-18 11:15:48,461 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 9 for Delivery Head : Automotive
+
+2026-12-18 11:15:51,643 - INFO - AI Answer for 'What is your functional area?...': marketing
+
+2026-12-18 11:15:51,644 - INFO - [CHATBOT Q&A] Job: Delivery Head : Automotive @ Cyient
+
+2026-12-18 11:15:51,644 - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+2026-12-18 11:15:51,644 - INFO - [CHATBOT Q&A] A: marketing
+
+2026-12-18 11:15:51,653 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:15:53,737 - INFO - Skipping unmatched skill chips (12) for Q: What is your functional area?
+
+2026-12-18 11:15:53,739 - INFO - PAUSING 15 seconds at step 9 - please verify answers on screen...
+
+2026-12-18 11:16:08,749 - INFO - Resuming - clicking save/next button at step 9
+
+2026-12-18 11:16:09,024 - INFO - No Save/Next at step 9; chatbot still open — continuing.
+
+2026-12-18 11:16:11,059 - INFO - Chatbot UI present without Save/Next at step 10 — answering radios/inputs first.
+
+2026-12-18 11:16:11,060 - INFO - Processing chatbot step 10...
+
+2026-12-18 11:16:11,060 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 10 for Delivery Head : Automotive
+
+2026-12-18 11:16:14,243 - INFO - AI Answer for 'What is your functional area?...': marketing
+
+2026-12-18 11:16:14,244 - INFO - [CHATBOT Q&A] Job: Delivery Head : Automotive @ Cyient
+
+2026-12-18 11:16:14,244 - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+2026-12-18 11:16:14,244 - INFO - [CHATBOT Q&A] A: marketing
+
+2026-12-18 11:16:14,255 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:16:15,875 - INFO - Skipping unmatched skill chips (12) for Q: What is your functional area?
+
+2026-12-18 11:16:15,876 - INFO - PAUSING 15 seconds at step 10 - please verify answers on screen...
+
+2026-12-18 11:16:30,877 - INFO - Resuming - clicking save/next button at step 10
+
+2026-12-18 11:16:30,995 - INFO - No Save/Next at step 10; chatbot still open — continuing.
+
+2026-12-18 11:16:33,026 - INFO - Chatbot UI present without Save/Next at step 11 — answering radios/inputs first.
+
+2026-12-18 11:16:33,026 - INFO - Processing chatbot step 11...
+
+2026-12-18 11:16:33,026 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 11 for Delivery Head : Automotive
+
+2026-12-18 11:16:36,206 - INFO - AI Answer for 'What is your functional area?...': marketing
+
+2026-12-18 11:16:36,207 - INFO - [CHATBOT Q&A] Job: Delivery Head : Automotive @ Cyient
+
+2026-12-18 11:16:36,207 - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+2026-12-18 11:16:36,207 - INFO - [CHATBOT Q&A] A: marketing
+
+2026-12-18 11:16:36,219 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:16:37,975 - INFO - Skipping unmatched skill chips (12) for Q: What is your functional area?
+
+2026-12-18 11:16:37,977 - INFO - PAUSING 15 seconds at step 11 - please verify answers on screen...
+
+2026-12-18 11:16:52,986 - INFO - Resuming - clicking save/next button at step 11
+
+2026-12-18 11:16:53,020 - INFO - No Save/Next at step 11; chatbot still open — continuing.
+
+2026-12-18 11:16:55,052 - INFO - Chatbot UI present without Save/Next at step 12 — answering radios/inputs first.
+
+2026-12-18 11:16:55,053 - INFO - Processing chatbot step 12...
+
+2026-12-18 11:16:55,053 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 12 for Delivery Head : Automotive
+
+2026-12-18 11:16:58,235 - INFO - AI Answer for 'What is your functional area?...': marketing
+
+2026-12-18 11:16:58,236 - INFO - [CHATBOT Q&A] Job: Delivery Head : Automotive @ Cyient
+
+2026-12-18 11:16:58,236 - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+2026-12-18 11:16:58,236 - INFO - [CHATBOT Q&A] A: marketing
+
+2026-12-18 11:16:58,245 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:17:00,399 - INFO - Skipping unmatched skill chips (12) for Q: What is your functional area?
+
+2026-12-18 11:17:00,399 - INFO - PAUSING 15 seconds at step 12 - please verify answers on screen...
+
+2026-12-18 11:17:15,409 - INFO - Resuming - clicking save/next button at step 12
+
+2026-12-18 11:17:15,437 - INFO - No Save/Next at step 12; chatbot still open — continuing.
+
+2026-12-18 11:17:17,464 - INFO - Chatbot UI present without Save/Next at step 13 — answering radios/inputs first.
+
+2026-12-18 11:17:17,464 - INFO - Processing chatbot step 13...
+
+2026-12-18 11:17:17,465 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 13 for Delivery Head : Automotive
+
+2026-12-18 11:17:20,643 - INFO - AI Answer for 'What is your functional area?...': marketing
+
+2026-12-18 11:17:20,644 - INFO - [CHATBOT Q&A] Job: Delivery Head : Automotive @ Cyient
+
+2026-12-18 11:17:20,644 - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+2026-12-18 11:17:20,644 - INFO - [CHATBOT Q&A] A: marketing
+
+2026-12-18 11:17:20,657 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:17:22,621 - INFO - Skipping unmatched skill chips (12) for Q: What is your functional area?
+
+2026-12-18 11:17:22,622 - INFO - PAUSING 15 seconds at step 13 - please verify answers on screen...
+
+2026-12-18 11:17:37,632 - INFO - Resuming - clicking save/next button at step 13
+
+2026-12-18 11:17:37,652 - INFO - No Save/Next at step 13; chatbot still open — continuing.
+
+2026-12-18 11:17:39,680 - INFO - Chatbot UI present without Save/Next at step 14 — answering radios/inputs first.
+
+2026-12-18 11:17:39,680 - INFO - Processing chatbot step 14...
+
+2026-12-18 11:17:39,680 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 14 for Delivery Head : Automotive
+
+2026-12-18 11:17:42,860 - INFO - AI Answer for 'What is your functional area?...': marketing
+
+2026-12-18 11:17:42,860 - INFO - [CHATBOT Q&A] Job: Delivery Head : Automotive @ Cyient
+
+2026-12-18 11:17:42,861 - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+2026-12-18 11:17:42,861 - INFO - [CHATBOT Q&A] A: marketing
+
+2026-12-18 11:17:42,871 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:17:44,535 - INFO - Skipping unmatched skill chips (12) for Q: What is your functional area?
+
+2026-12-18 11:17:44,536 - INFO - PAUSING 15 seconds at step 14 - please verify answers on screen...
+
+2026-12-18 11:17:59,543 - INFO - Resuming - clicking save/next button at step 14
+
+2026-12-18 11:17:59,564 - INFO - No Save/Next at step 14; chatbot still open — continuing.
+
+2026-12-18 11:18:01,599 - INFO - Chatbot UI present without Save/Next at step 15 — answering radios/inputs first.
+
+2026-12-18 11:18:01,599 - INFO - Processing chatbot step 15...
+
+2026-12-18 11:18:01,600 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 15 for Delivery Head : Automotive
+
+2026-12-18 11:18:04,784 - INFO - AI Answer for 'What is your functional area?...': marketing
+
+2026-12-18 11:18:04,784 - INFO - [CHATBOT Q&A] Job: Delivery Head : Automotive @ Cyient
+
+2026-12-18 11:18:04,785 - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+2026-12-18 11:18:04,785 - INFO - [CHATBOT Q&A] A: marketing
+
+2026-12-18 11:18:04,793 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:18:06,449 - INFO - Skipping unmatched skill chips (12) for Q: What is your functional area?
+
+2026-12-18 11:18:06,450 - INFO - PAUSING 15 seconds at step 15 - please verify answers on screen...
+
+2026-12-18 11:18:21,452 - INFO - Resuming - clicking save/next button at step 15
+
+2026-12-18 11:18:21,475 - INFO - No Save/Next at step 15; chatbot still open — continuing.
+
+2026-12-18 11:18:26,998 - INFO - ⚡ FORCE-APPLY progress: 1/20 in-portal applications completed.
+
+2026-12-18 11:18:26,998 - INFO - ✅ Submission successful (applied-internal). [Page 1/170 - 0.6%]
+
+2026-12-18 11:18:26,998 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 1/170 - 0.6%]: Delivery Head : Automotive
+
+2026-12-18 11:18:27,052 - INFO - [Page 1/170 - 0.6%] Navigating to job: https://www.naukri.com/job-listings-head-delivery-ai-automation-golden-opportunities-pvt-ltd-pune-chennai-bengaluru-7-to-12-years-231126911975
+
+2026-12-18 11:18:27,052 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-head-delivery-ai-automation-golden-opportunities-pvt-ltd-pune-chennai-bengaluru-7-to-12-years-231126911975
+
+2026-12-18 11:18:27,056 - INFO - Human pace: waiting 81s before the next job (after an application)
+
+2026-12-18 11:20:00,982 - INFO - ⚡ FORCE-APPLY [2/20]: bypassing suitability/match for 'Head - Delivery ( Ai & Automation )' at 'Leading Client'.
+
+2026-12-18 11:20:01,003 - INFO - Found Apply Button: 'Apply'
+
+2026-12-18 11:20:01,003 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Head - Delivery ( Ai & Automation )
+
+2026-12-18 11:20:06,085 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-12-18 11:20:09,200 - INFO - ⚡ FORCE-APPLY progress: 2/20 in-portal applications completed.
+
+2026-12-18 11:20:09,200 - INFO - ✅ Submission successful (applied-internal). [Page 1/170 - 0.6%]
+
+2026-12-18 11:20:09,200 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 1/170 - 0.6%]: Head - Delivery ( Ai & Automation )
+
+2026-12-18 11:20:09,206 - INFO - 
+
+2026-12-18 11:20:09,208 - INFO - [Page 1/170 - 0.6%] Navigating to job: https://www.naukri.com/job-listings-delivery-head-telecom-capgemini-technology-services-india-limited-hyderabad-20-to-25-years-281026912465
+
+2026-12-18 11:20:09,208 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-head-telecom-capgemini-technology-services-india-limited-hyderabad-20-to-25-years-281026912465
+
+2026-12-18 11:20:09,212 - INFO - Human pace: waiting 148s before the next job (after an application)
+
+2026-12-18 11:22:48,642 - INFO - ⚡ FORCE-APPLY [3/20]: bypassing suitability/match for 'Delivery Head - Telecom' at 'Capgemini'.
+
+2026-12-18 11:22:48,721 - INFO - Found Apply Button: 'Apply'
+
+2026-12-18 11:22:48,721 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Delivery Head - Telecom
+
+2026-12-18 11:22:53,806 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-12-18 11:22:57,099 - INFO - ⚡ FORCE-APPLY progress: 3/20 in-portal applications completed.
+
+2026-12-18 11:22:57,100 - INFO - ✅ Submission successful (applied-internal). [Page 1/170 - 0.6%]
+
+2026-12-18 11:22:57,100 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 1/170 - 0.6%]: Delivery Head - Telecom
+
+2026-12-18 11:22:57,134 - INFO - Already applied to job ID 031126001962 / URL https://www.naukri.com/job-listings-head-of-talent-delivery-net-connect-bengaluru-15-to-20-years-031126001962. Skipping.
+
+2026-12-18 11:22:57,203 - INFO - Already applied to job ID 301126007991 / URL https://www.naukri.com/job-listings-openings-in-hro-delivery-head-in-chennai-location-enrich-and-enlight-business-consulting-chennai-15-to-24-years-301126007991. Skipping.
+
+2026-12-18 11:22:57,204 - INFO - [Page 1/170 - 0.6%] Navigating to job: https://www.naukri.com/job-listings-zone-delivery-head-capgemini-technology-services-india-limited-hyderabad-10-to-20-years-151226932535
+
+2026-12-18 11:22:57,204 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-zone-delivery-head-capgemini-technology-services-india-limited-hyderabad-10-to-20-years-151226932535
+
+2026-12-18 11:22:57,207 - INFO - Human pace: waiting 131s before the next job (after an application)
+
+2026-12-18 11:25:22,381 - INFO - ⚡ FORCE-APPLY [4/20]: bypassing suitability/match for 'Zone Delivery Head' at 'Capgemini'.
+
+2026-12-18 11:25:22,421 - INFO - ❓ NO BUTTON [Page 1/170 - 0.6%]: No Apply button found. Skipping.
+
+2026-12-18 11:25:22,421 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Zone Delivery Head
+
+2026-12-18 11:25:22,507 - INFO - [Page 1/170 - 0.6%] Navigating to job: https://www.naukri.com/job-listings-delivery-head-vrinda-global-pune-chennai-bengaluru-8-to-13-years-151226010815
+
+2026-12-18 11:25:22,507 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-head-vrinda-global-pune-chennai-bengaluru-8-to-13-years-151226010815
+
+2026-12-18 11:25:32,203 - INFO - ⚡ FORCE-APPLY [4/20]: bypassing suitability/match for 'Delivery head' at 'Vrinda Global'.
+
+2026-12-18 11:25:32,241 - INFO - Found Apply Button: 'Apply'
+
+2026-12-18 11:25:32,241 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Delivery head
+
+2026-12-18 11:25:35,296 - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-18 11:25:35,296 - INFO - Processing chatbot step 1...
+
+2026-12-18 11:25:35,297 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Delivery head
+
+2026-12-18 11:25:47,796 - INFO - AI Answer for 'Which financial planning or treasury tools have yo...': Record to Report
+
+2026-12-18 11:25:47,910 - INFO - [CHATBOT Q&A] Job: Delivery head @ Vrinda Global
+
+2026-12-18 11:25:47,910 - INFO - [CHATBOT Q&A] Q: Which financial planning or treasury tools have you used?
+
+2026-12-18 11:25:47,910 - INFO - [CHATBOT Q&A] A: Record to Report
+
+2026-12-18 11:25:47,913 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:25:49,274 - INFO - Skipping unmatched skill chips (14) for Q: Which financial planning or treasury tools have you used?
+
+2026-12-18 11:25:49,274 - INFO - PAUSING 15 seconds at step 1 - please verify answers on screen...
+
+2026-12-18 11:26:04,284 - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-18 11:26:04,405 - INFO - No Save/Next at step 1; chatbot still open — continuing.
+
+2026-12-18 11:26:06,433 - INFO - Chatbot UI present without Save/Next at step 2 — answering radios/inputs first.
+
+2026-12-18 11:26:06,433 - INFO - Processing chatbot step 2...
+
+2026-12-18 11:26:06,433 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 2 for Delivery head
+
+2026-12-18 11:26:13,125 - INFO - AI Answer for 'Which financial planning or treasury tools have yo...': Record to Report
+
+2026-12-18 11:26:13,259 - INFO - [CHATBOT Q&A] Job: Delivery head @ Vrinda Global
+
+2026-12-18 11:26:13,259 - INFO - [CHATBOT Q&A] Q: Which financial planning or treasury tools have you used?
+
+2026-12-18 11:26:13,259 - INFO - [CHATBOT Q&A] A: Record to Report
+
+2026-12-18 11:26:13,261 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:26:14,772 - INFO - Skipping unmatched skill chips (14) for Q: Which financial planning or treasury tools have you used?
+
+2026-12-18 11:26:14,772 - INFO - PAUSING 15 seconds at step 2 - please verify answers on screen...
+
+2026-12-18 11:26:29,776 - INFO - Resuming - clicking save/next button at step 2
+
+2026-12-18 11:26:29,811 - INFO - No Save/Next at step 2; chatbot still open — continuing.
+
+2026-12-18 11:26:31,842 - INFO - Chatbot UI present without Save/Next at step 3 — answering radios/inputs first.
+
+2026-12-18 11:26:31,843 - INFO - Processing chatbot step 3...
+
+2026-12-18 11:26:31,843 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 3 for Delivery head
+
+2026-12-18 11:26:37,951 - INFO - AI Answer for 'Which financial planning or treasury tools have yo...': Record to Report
+
+2026-12-18 11:26:38,142 - INFO - [CHATBOT Q&A] Job: Delivery head @ Vrinda Global
+
+2026-12-18 11:26:38,142 - INFO - [CHATBOT Q&A] Q: Which financial planning or treasury tools have you used?
+
+2026-12-18 11:26:38,142 - INFO - [CHATBOT Q&A] A: Record to Report
+
+2026-12-18 11:26:38,145 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:26:40,092 - INFO - Skipping unmatched skill chips (14) for Q: Which financial planning or treasury tools have you used?
+
+2026-12-18 11:26:40,092 - INFO - PAUSING 15 seconds at step 3 - please verify answers on screen...
+
+2026-12-18 11:26:55,100 - INFO - Resuming - clicking save/next button at step 3
+
+2026-12-18 11:26:55,214 - INFO - No Save/Next at step 3; chatbot still open — continuing.
+
+2026-12-18 11:26:57,245 - INFO - Chatbot UI present without Save/Next at step 4 — answering radios/inputs first.
+
+2026-12-18 11:26:57,245 - INFO - Processing chatbot step 4...
+
+2026-12-18 11:26:57,246 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 4 for Delivery head
+
+2026-12-18 11:27:03,775 - INFO - AI Answer for 'Which financial planning or treasury tools have yo...': Record to Report
+
+2026-12-18 11:27:03,776 - INFO - [CHATBOT Q&A] Job: Delivery head @ Vrinda Global
+
+2026-12-18 11:27:03,776 - INFO - [CHATBOT Q&A] Q: Which financial planning or treasury tools have you used?
+
+2026-12-18 11:27:03,776 - INFO - [CHATBOT Q&A] A: Record to Report
+
+2026-12-18 11:27:03,787 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:27:05,884 - INFO - Skipping unmatched skill chips (14) for Q: Which financial planning or treasury tools have you used?
+
+2026-12-18 11:27:05,885 - INFO - PAUSING 15 seconds at step 4 - please verify answers on screen...
+
+2026-12-18 11:27:20,895 - INFO - Resuming - clicking save/next button at step 4
+
+2026-12-18 11:27:20,930 - INFO - No Save/Next at step 4; chatbot still open — continuing.
+
+2026-12-18 11:27:22,961 - INFO - Chatbot UI present without Save/Next at step 5 — answering radios/inputs first.
+
+2026-12-18 11:27:22,961 - INFO - Processing chatbot step 5...
+
+2026-12-18 11:27:22,961 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 5 for Delivery head
+
+2026-12-18 11:27:30,046 - INFO - AI Answer for 'Which financial planning or treasury tools have yo...': Record to Report
+
+2026-12-18 11:27:30,047 - INFO - [CHATBOT Q&A] Job: Delivery head @ Vrinda Global
+
+2026-12-18 11:27:30,047 - INFO - [CHATBOT Q&A] Q: Which financial planning or treasury tools have you used?
+
+2026-12-18 11:27:30,048 - INFO - [CHATBOT Q&A] A: Record to Report
+
+2026-12-18 11:27:30,056 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:27:33,357 - INFO - Skipping unmatched skill chips (14) for Q: Which financial planning or treasury tools have you used?
+
+2026-12-18 11:27:33,358 - INFO - PAUSING 15 seconds at step 5 - please verify answers on screen...
+
+2026-12-18 11:27:48,358 - INFO - Resuming - clicking save/next button at step 5
+
+2026-12-18 11:27:48,376 - INFO - No Save/Next at step 5; chatbot still open — continuing.
+
+2026-12-18 11:27:50,404 - INFO - Chatbot UI present without Save/Next at step 6 — answering radios/inputs first.
+
+2026-12-18 11:27:50,404 - INFO - Processing chatbot step 6...
+
+2026-12-18 11:27:50,404 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 6 for Delivery head
+
+2026-12-18 11:27:56,268 - INFO - AI Answer for 'Which financial planning or treasury tools have yo...': Record to Report
+
+2026-12-18 11:27:56,268 - INFO - [CHATBOT Q&A] Job: Delivery head @ Vrinda Global
+
+2026-12-18 11:27:56,269 - INFO - [CHATBOT Q&A] Q: Which financial planning or treasury tools have you used?
+
+2026-12-18 11:27:56,269 - INFO - [CHATBOT Q&A] A: Record to Report
+
+2026-12-18 11:27:56,277 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:27:58,628 - INFO - Skipping unmatched skill chips (14) for Q: Which financial planning or treasury tools have you used?
+
+2026-12-18 11:27:58,629 - INFO - PAUSING 15 seconds at step 6 - please verify answers on screen...
+
+2026-12-18 11:28:13,636 - INFO - Resuming - clicking save/next button at step 6
+
+2026-12-18 11:28:13,654 - INFO - No Save/Next at step 6; chatbot still open — continuing.
+
+2026-12-18 11:28:15,677 - INFO - Chatbot UI present without Save/Next at step 7 — answering radios/inputs first.
+
+2026-12-18 11:28:15,677 - INFO - Processing chatbot step 7...
+
+2026-12-18 11:28:15,677 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 7 for Delivery head
+
+2026-12-18 11:28:22,218 - INFO - AI Answer for 'Which financial planning or treasury tools have yo...': Record to Report
+
+2026-12-18 11:28:22,219 - INFO - [CHATBOT Q&A] Job: Delivery head @ Vrinda Global
+
+2026-12-18 11:28:22,219 - INFO - [CHATBOT Q&A] Q: Which financial planning or treasury tools have you used?
+
+2026-12-18 11:28:22,219 - INFO - [CHATBOT Q&A] A: Record to Report
+
+2026-12-18 11:28:22,227 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:28:24,864 - INFO - Skipping unmatched skill chips (14) for Q: Which financial planning or treasury tools have you used?
+
+2026-12-18 11:28:24,865 - INFO - PAUSING 15 seconds at step 7 - please verify answers on screen...
+
+2026-12-18 11:28:39,874 - INFO - Resuming - clicking save/next button at step 7
+
+2026-12-18 11:28:39,898 - INFO - No Save/Next at step 7; chatbot still open — continuing.
+
+2026-12-18 11:28:41,917 - INFO - Chatbot UI present without Save/Next at step 8 — answering radios/inputs first.
+
+2026-12-18 11:28:41,917 - INFO - Processing chatbot step 8...
+
+2026-12-18 11:28:41,917 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 8 for Delivery head
+
+2026-12-18 11:28:48,302 - INFO - AI Answer for 'Which financial planning or treasury tools have yo...': Record to Report
+
+2026-12-18 11:28:48,303 - INFO - [CHATBOT Q&A] Job: Delivery head @ Vrinda Global
+
+2026-12-18 11:28:48,303 - INFO - [CHATBOT Q&A] Q: Which financial planning or treasury tools have you used?
+
+2026-12-18 11:28:48,303 - INFO - [CHATBOT Q&A] A: Record to Report
+
+2026-12-18 11:28:48,314 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:28:49,834 - INFO - Skipping unmatched skill chips (14) for Q: Which financial planning or treasury tools have you used?
+
+2026-12-18 11:28:49,835 - INFO - PAUSING 15 seconds at step 8 - please verify answers on screen...
+
+2026-12-18 11:29:04,845 - INFO - Resuming - clicking save/next button at step 8
+
+2026-12-18 11:29:04,863 - INFO - No Save/Next at step 8; chatbot still open — continuing.
+
+2026-12-18 11:29:06,893 - INFO - Chatbot UI present without Save/Next at step 9 — answering radios/inputs first.
+
+2026-12-18 11:29:06,893 - INFO - Processing chatbot step 9...
+
+2026-12-18 11:29:06,894 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 9 for Delivery head
+
+2026-12-18 11:29:12,861 - INFO - AI Answer for 'Which financial planning or treasury tools have yo...': Record to Report
+
+2026-12-18 11:29:12,862 - INFO - [CHATBOT Q&A] Job: Delivery head @ Vrinda Global
+
+2026-12-18 11:29:12,862 - INFO - [CHATBOT Q&A] Q: Which financial planning or treasury tools have you used?
+
+2026-12-18 11:29:12,863 - INFO - [CHATBOT Q&A] A: Record to Report
+
+2026-12-18 11:29:12,870 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:29:15,228 - INFO - Skipping unmatched skill chips (14) for Q: Which financial planning or treasury tools have you used?
+
+2026-12-18 11:29:15,228 - INFO - PAUSING 15 seconds at step 9 - please verify answers on screen...
+
+2026-12-18 11:29:30,233 - INFO - Resuming - clicking save/next button at step 9
+
+2026-12-18 11:29:30,257 - INFO - No Save/Next at step 9; chatbot still open — continuing.
+
+2026-12-18 11:29:32,287 - INFO - Chatbot UI present without Save/Next at step 10 — answering radios/inputs first.
+
+2026-12-18 11:29:32,287 - INFO - Processing chatbot step 10...
+
+2026-12-18 11:29:32,287 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 10 for Delivery head
+
+2026-12-18 11:29:39,039 - INFO - AI Answer for 'Which financial planning or treasury tools have yo...': Record to Report
+
+2026-12-18 11:29:39,040 - INFO - [CHATBOT Q&A] Job: Delivery head @ Vrinda Global
+
+2026-12-18 11:29:39,040 - INFO - [CHATBOT Q&A] Q: Which financial planning or treasury tools have you used?
+
+2026-12-18 11:29:39,040 - INFO - [CHATBOT Q&A] A: Record to Report
+
+2026-12-18 11:29:39,048 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:29:41,137 - INFO - Skipping unmatched skill chips (14) for Q: Which financial planning or treasury tools have you used?
+
+2026-12-18 11:29:41,138 - INFO - PAUSING 15 seconds at step 10 - please verify answers on screen...
+
+2026-12-18 11:29:56,144 - INFO - Resuming - clicking save/next button at step 10
+
+2026-12-18 11:29:56,160 - INFO - No Save/Next at step 10; chatbot still open — continuing.
+
+2026-12-18 11:29:58,189 - INFO - Chatbot UI present without Save/Next at step 11 — answering radios/inputs first.
+
+2026-12-18 11:29:58,190 - INFO - Processing chatbot step 11...
+
+2026-12-18 11:29:58,190 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 11 for Delivery head
+
+2026-12-18 11:30:04,722 - INFO - AI Answer for 'Which financial planning or treasury tools have yo...': Record to Report
+
+2026-12-18 11:30:04,723 - INFO - [CHATBOT Q&A] Job: Delivery head @ Vrinda Global
+
+2026-12-18 11:30:04,723 - INFO - [CHATBOT Q&A] Q: Which financial planning or treasury tools have you used?
+
+2026-12-18 11:30:04,724 - INFO - [CHATBOT Q&A] A: Record to Report
+
+2026-12-18 11:30:04,733 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:30:08,068 - INFO - Skipping unmatched skill chips (14) for Q: Which financial planning or treasury tools have you used?
+
+2026-12-18 11:30:08,068 - INFO - PAUSING 15 seconds at step 11 - please verify answers on screen...
+
+2026-12-18 11:30:23,070 - INFO - Resuming - clicking save/next button at step 11
+
+2026-12-18 11:30:23,095 - INFO - No Save/Next at step 11; chatbot still open — continuing.
+
+2026-12-18 11:30:25,114 - INFO - Chatbot UI present without Save/Next at step 12 — answering radios/inputs first.
+
+2026-12-18 11:30:25,115 - INFO - Processing chatbot step 12...
+
+2026-12-18 11:30:25,115 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 12 for Delivery head
+
+2026-12-18 11:30:32,108 - INFO - AI Answer for 'Which financial planning or treasury tools have yo...': Record to Report
+
+2026-12-18 11:30:32,210 - INFO - [CHATBOT Q&A] Job: Delivery head @ Vrinda Global
+
+2026-12-18 11:30:32,210 - INFO - [CHATBOT Q&A] Q: Which financial planning or treasury tools have you used?
+
+2026-12-18 11:30:32,210 - INFO - [CHATBOT Q&A] A: Record to Report
+
+2026-12-18 11:30:32,213 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:30:34,900 - INFO - Skipping unmatched skill chips (14) for Q: Which financial planning or treasury tools have you used?
+
+2026-12-18 11:30:34,901 - INFO - PAUSING 15 seconds at step 12 - please verify answers on screen...
+
+2026-12-18 11:30:49,909 - INFO - Resuming - clicking save/next button at step 12
+
+2026-12-18 11:30:49,934 - INFO - No Save/Next at step 12; chatbot still open — continuing.
+
+2026-12-18 11:30:51,963 - INFO - Chatbot UI present without Save/Next at step 13 — answering radios/inputs first.
+
+2026-12-18 11:30:51,963 - INFO - Processing chatbot step 13...
+
+2026-12-18 11:30:51,963 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 13 for Delivery head
+
+2026-12-18 11:30:57,397 - INFO - AI Answer for 'Which financial planning or treasury tools have yo...': Record to Report
+
+2026-12-18 11:30:57,398 - INFO - [CHATBOT Q&A] Job: Delivery head @ Vrinda Global
+
+2026-12-18 11:30:57,399 - INFO - [CHATBOT Q&A] Q: Which financial planning or treasury tools have you used?
+
+2026-12-18 11:30:57,399 - INFO - [CHATBOT Q&A] A: Record to Report
+
+2026-12-18 11:30:57,406 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:31:00,188 - INFO - Skipping unmatched skill chips (14) for Q: Which financial planning or treasury tools have you used?
+
+2026-12-18 11:31:00,189 - INFO - PAUSING 15 seconds at step 13 - please verify answers on screen...
+
+2026-12-18 11:31:15,198 - INFO - Resuming - clicking save/next button at step 13
+
+2026-12-18 11:31:15,216 - INFO - No Save/Next at step 13; chatbot still open — continuing.
+
+2026-12-18 11:31:17,240 - INFO - Chatbot UI present without Save/Next at step 14 — answering radios/inputs first.
+
+2026-12-18 11:31:17,240 - INFO - Processing chatbot step 14...
+
+2026-12-18 11:31:17,240 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 14 for Delivery head
+
+2026-12-18 11:31:23,120 - INFO - AI Answer for 'Which financial planning or treasury tools have yo...': Record to Report
+
+2026-12-18 11:31:23,121 - INFO - [CHATBOT Q&A] Job: Delivery head @ Vrinda Global
+
+2026-12-18 11:31:23,121 - INFO - [CHATBOT Q&A] Q: Which financial planning or treasury tools have you used?
+
+2026-12-18 11:31:23,122 - INFO - [CHATBOT Q&A] A: Record to Report
+
+2026-12-18 11:31:23,130 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:31:24,873 - INFO - Skipping unmatched skill chips (14) for Q: Which financial planning or treasury tools have you used?
+
+2026-12-18 11:31:24,874 - INFO - PAUSING 15 seconds at step 14 - please verify answers on screen...
+
+2026-12-18 11:31:39,883 - INFO - Resuming - clicking save/next button at step 14
+
+2026-12-18 11:31:39,903 - INFO - No Save/Next at step 14; chatbot still open — continuing.
+
+2026-12-18 11:31:41,922 - INFO - Chatbot UI present without Save/Next at step 15 — answering radios/inputs first.
+
+2026-12-18 11:31:41,923 - INFO - Processing chatbot step 15...
+
+2026-12-18 11:31:41,923 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 15 for Delivery head
+
+2026-12-18 11:31:48,137 - INFO - AI Answer for 'Which financial planning or treasury tools have yo...': Record to Report
+
+2026-12-18 11:31:48,138 - INFO - [CHATBOT Q&A] Job: Delivery head @ Vrinda Global
+
+2026-12-18 11:31:48,138 - INFO - [CHATBOT Q&A] Q: Which financial planning or treasury tools have you used?
+
+2026-12-18 11:31:48,138 - INFO - [CHATBOT Q&A] A: Record to Report
+
+2026-12-18 11:31:48,146 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:31:50,773 - INFO - Skipping unmatched skill chips (14) for Q: Which financial planning or treasury tools have you used?
+
+2026-12-18 11:31:50,774 - INFO - PAUSING 15 seconds at step 15 - please verify answers on screen...
+
+2026-12-18 11:32:05,780 - INFO - Resuming - clicking save/next button at step 15
+
+2026-12-18 11:32:05,794 - INFO - No Save/Next at step 15; chatbot still open — continuing.
+
+2026-12-18 11:32:11,316 - INFO - ⚡ FORCE-APPLY progress: 4/20 in-portal applications completed.
+
+2026-12-18 11:32:11,316 - INFO - ✅ Submission successful (applied-internal). [Page 1/170 - 0.6%]
+
+2026-12-18 11:32:11,316 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 1/170 - 0.6%]: Delivery head
+
+2026-12-18 11:32:11,323 - INFO - 
+
+2026-12-18 11:32:11,327 - INFO - [Page 1/170 - 0.6%] Navigating to job: https://www.naukri.com/job-listings-delivery-head-airo-digital-labs-pune-12-to-17-years-100426503248
+
+2026-12-18 11:32:11,327 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-head-airo-digital-labs-pune-12-to-17-years-100426503248
+
+2026-12-18 11:32:11,330 - INFO - Human pace: waiting 136s before the next job (after an application)
+
+2026-12-18 11:34:45,935 - INFO - ⚡ FORCE-APPLY [5/20]: bypassing suitability/match for 'Delivery Head' at 'Airo Digital Labs'.
+
+2026-12-18 11:34:46,604 - INFO - ❓ NO BUTTON [Page 1/170 - 0.6%]: No Apply button found. Skipping.
+
+2026-12-18 11:34:46,604 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Delivery Head
+
+2026-12-18 11:34:46,778 - INFO - [Page 1/170 - 0.6%] Navigating to job: https://www.naukri.com/job-listings-head-of-delivery-msh-business-consulting-kolkata-bengaluru-8-to-13-years-171226018052
+
+2026-12-18 11:34:46,778 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-head-of-delivery-msh-business-consulting-kolkata-bengaluru-8-to-13-years-171226018052
+
+2026-12-18 11:34:58,376 - INFO - ⚡ FORCE-APPLY [5/20]: bypassing suitability/match for 'Head of Delivery' at 'Msh Business Consulting'.
+
+2026-12-18 11:34:58,399 - INFO - Found Apply Button: 'Apply'
+
+2026-12-18 11:34:58,399 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Head of Delivery
+
+2026-12-18 11:35:03,478 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-12-18 11:35:06,829 - INFO - ⚡ FORCE-APPLY progress: 5/20 in-portal applications completed.
+
+2026-12-18 11:35:06,829 - INFO - ✅ Submission successful (applied-internal). [Page 1/170 - 0.6%]
+
+2026-12-18 11:35:06,829 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 1/170 - 0.6%]: Head of Delivery
+
+2026-12-18 11:35:06,858 - INFO - Already applied to job ID 041126009558 / URL https://www.naukri.com/job-listings-delivery-head-spectrum-talent-management-noida-10-to-20-years-041126009558. Skipping.
+
+2026-12-18 11:35:06,858 - INFO - [Page 1/170 - 0.6%] Navigating to job: https://www.naukri.com/job-listings-delivery-head-energy-utilities-capgemini-technology-services-india-limited-gurugram-12-to-16-years-281026912433
+
+2026-12-18 11:35:06,859 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-head-energy-utilities-capgemini-technology-services-india-limited-gurugram-12-to-16-years-281026912433
+
+2026-12-18 11:35:06,861 - INFO - Human pace: waiting 65s before the next job (after an application)
+
+2026-12-18 11:36:20,043 - INFO - ⚡ FORCE-APPLY [6/20]: bypassing suitability/match for 'Delivery Head - Energy & Utilities' at 'Capgemini'.
+
+2026-12-18 11:36:20,170 - INFO - Found Apply Button: 'Apply'
+
+2026-12-18 11:36:20,170 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Delivery Head - Energy & Utilities
+
+2026-12-18 11:36:25,243 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-12-18 11:36:28,458 - INFO - ⚡ FORCE-APPLY progress: 6/20 in-portal applications completed.
+
+2026-12-18 11:36:28,458 - INFO - ✅ Submission successful (applied-internal). [Page 1/170 - 0.6%]
+
+2026-12-18 11:36:28,458 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 1/170 - 0.6%]: Delivery Head - Energy & Utilities
+
+2026-12-18 11:36:28,463 - INFO - 
+
+2026-12-18 11:36:28,465 - INFO - [Page 1/170 - 0.6%] Navigating to job: https://www.naukri.com/job-listings-technical-delivery-head-talentship-india-pvt-ltd-chennai-18-to-20-years-041125504638
+
+2026-12-18 11:36:28,465 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-technical-delivery-head-talentship-india-pvt-ltd-chennai-18-to-20-years-041125504638
+
+2026-12-18 11:36:28,467 - INFO - Human pace: waiting 79s before the next job (after an application)
+
+2026-12-18 11:38:01,292 - INFO - ⚡ FORCE-APPLY [7/20]: bypassing suitability/match for 'Technical Delivery Head' at 'Talentship'.
+
+2026-12-18 11:38:01,399 - INFO - ❓ NO BUTTON [Page 1/170 - 0.6%]: No Apply button found. Skipping.
+
+2026-12-18 11:38:01,399 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Technical Delivery Head
+
+2026-12-18 11:38:01,445 - INFO - [Page 1/170 - 0.6%] Navigating to job: https://www.naukri.com/job-listings-head-north-america-delivery-success-talent-ai-saasworx-noida-10-to-15-years-110326501570
+
+2026-12-18 11:38:01,445 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-head-north-america-delivery-success-talent-ai-saasworx-noida-10-to-15-years-110326501570
+
+2026-12-18 11:38:16,159 - INFO - ⚡ FORCE-APPLY [7/20]: bypassing suitability/match for 'Head – North America Delivery Success, Talent & AI' at 'Saasworx Consulting'.
+
+2026-12-18 11:38:16,276 - INFO - ❓ NO BUTTON [Page 1/170 - 0.6%]: No Apply button found. Skipping.
+
+2026-12-18 11:38:16,276 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Head – North America Delivery Success, Talent & AI
+
+2026-12-18 11:38:16,340 - INFO - [Page 1/170 - 0.6%] Navigating to job: https://www.naukri.com/job-listings-delivery-head-airo-digital-labs-pune-12-to-17-years-220525503892
+
+2026-12-18 11:38:16,341 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-head-airo-digital-labs-pune-12-to-17-years-220525503892
+
+2026-12-18 11:38:26,014 - INFO - ⚡ FORCE-APPLY [7/20]: bypassing suitability/match for 'Delivery Head' at 'Airo Digital Labs'.
+
+2026-12-18 11:38:26,035 - INFO - ❓ NO BUTTON [Page 1/170 - 0.6%]: No Apply button found. Skipping.
+
+2026-12-18 11:38:26,035 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Delivery Head
+
+2026-12-18 11:38:26,055 - INFO - [Page 1/170 - 0.6%] Navigating to job: https://www.naukri.com/job-listings-delivery-head-telemerge-it-services-pvt-ltd-pune-12-to-17-years-180226500886
+
+2026-12-18 11:38:26,055 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-head-telemerge-it-services-pvt-ltd-pune-12-to-17-years-180226500886
+
+2026-12-18 11:38:33,121 - INFO - ⚡ FORCE-APPLY [7/20]: bypassing suitability/match for 'Delivery Head' at 'Telemerge It Services'.
+
+2026-12-18 11:38:33,230 - INFO - ❓ NO BUTTON [Page 1/170 - 0.6%]: No Apply button found. Skipping.
+
+2026-12-18 11:38:33,231 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Delivery Head
+
+2026-12-18 11:38:33,311 - INFO - [Page 1/170 - 0.6%] Navigating to job: https://www.naukri.com/job-listings-ppc-delivery-head-e2m-solutions-ahmedabad-6-to-11-years-270326505238
+
+2026-12-18 11:38:33,311 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-ppc-delivery-head-e2m-solutions-ahmedabad-6-to-11-years-270326505238
+
+2026-12-18 11:38:43,146 - INFO - ⚡ FORCE-APPLY [7/20]: bypassing suitability/match for 'PPC Delivery Head' at 'E2M Solutions'.
+
+2026-12-18 11:38:43,165 - INFO - ❓ NO BUTTON [Page 1/170 - 0.6%]: No Apply button found. Skipping.
+
+2026-12-18 11:38:43,165 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: PPC Delivery Head
+
+2026-12-18 11:38:43,184 - INFO - [Page 1/170 - 0.6%] Navigating to job: https://www.naukri.com/job-listings-training-delivery-head-sgsa-india-mumbai-hyderabad-new-delhi-chennai-bengaluru-10-to-15-years-301224502893
+
+2026-12-18 11:38:43,185 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-training-delivery-head-sgsa-india-mumbai-hyderabad-new-delhi-chennai-bengaluru-10-to-15-years-301224502893
+
+2026-12-18 11:38:54,795 - INFO - ⚡ FORCE-APPLY [7/20]: bypassing suitability/match for 'Training Delivery Head:' at 'Sgsa India'.
+
+2026-12-18 11:38:54,816 - INFO - ❓ NO BUTTON [Page 1/170 - 0.6%]: No Apply button found. Skipping.
+
+2026-12-18 11:38:54,816 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Training Delivery Head:
+
+2026-12-18 11:38:54,932 - INFO - [Page 1/170 - 0.6%] Navigating to job: https://www.naukri.com/job-listings-delivery-head-cpl-adz-junction-media-gurugram-3-to-8-years-301224505292
+
+2026-12-18 11:38:54,933 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-head-cpl-adz-junction-media-gurugram-3-to-8-years-301224505292
+
+2026-12-18 11:39:05,938 - INFO - ⚡ FORCE-APPLY [7/20]: bypassing suitability/match for 'Delivery Head (CPL)' at 'Adz Junction Media'.
+
+2026-12-18 11:39:05,956 - INFO - ❓ NO BUTTON [Page 1/170 - 0.6%]: No Apply button found. Skipping.
+
+2026-12-18 11:39:05,956 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Delivery Head (CPL)
+
+2026-12-18 11:39:06,074 - INFO - PAGE COMPLETED: 'Head of India Delivery' Page 1 (Page 1 of 10) done -> next cycle starts Page 2
+
+2026-12-18 11:39:06,075 - INFO - 
+    ============================================================
+
+2026-12-18 11:39:06,075 - INFO - 🔍 SEARCH COMBINATION [4/17]: 'Head of India Delivery'
+
+2026-12-18 11:39:06,075 - INFO - 📑 PERSISTENT PAGINATION: Resuming from DB page 1 -> Page 2
+
+2026-12-18 11:39:06,075 - INFO - ============================================================
+
+2026-12-18 11:39:06,075 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 2 for Head of India Delivery
+
+2026-12-18 11:39:06,079 - INFO - 🌐 Navigating to Target Page 2: https://www.naukri.com/head-of-india-delivery-jobs-2?k=Head%20of%20India%20Delivery
+
+2026-12-18 11:39:16,401 - WARNING - UI mismatch: Naukri served Page 1, DB expected Page 2. Correcting DB.
+
+2026-12-18 11:39:16,747 - INFO - Combination 'Head of India Delivery' - Page 1: Found 20 total job cards.
+
+2026-12-18 11:39:16,763 - INFO - ⚡ FORCE-APPLY QUEUE [6/20 in-portal done]: keeping 'GenAI Architect Delivery Head' irrespective of suitability/match.
+
+2026-12-18 11:39:16,778 - INFO - ⚡ FORCE-APPLY QUEUE [6/20 in-portal done]: keeping 'AVP - SCM Delivery Head' irrespective of suitability/match.
+
+2026-12-18 11:39:16,794 - INFO - ⚡ FORCE-APPLY QUEUE [6/20 in-portal done]: keeping 'DELIVERY HEAD' irrespective of suitability/match.
+
+2026-12-18 11:39:16,810 - INFO - ⚡ FORCE-APPLY QUEUE [6/20 in-portal done]: keeping 'Head Of Delivery' irrespective of suitability/match.
+
+2026-12-18 11:39:16,826 - INFO - ⚡ FORCE-APPLY QUEUE [6/20 in-portal done]: keeping 'HRO Delivery Head' irrespective of suitability/match.
+
+2026-12-18 11:39:16,842 - INFO - ⚡ FORCE-APPLY QUEUE [6/20 in-portal done]: keeping 'Head of Talent Delivery' irrespective of suitability/match.
+
+2026-12-18 11:39:16,858 - INFO - ⚡ FORCE-APPLY QUEUE [6/20 in-portal done]: keeping 'Job Openings in HRO Delivery Head in Chennai location' irrespective of suitability/match.
+
+2026-12-18 11:39:16,874 - INFO - ⚡ FORCE-APPLY QUEUE [6/20 in-portal done]: keeping 'Zone Delivery Head' irrespective of suitability/match.
+
+2026-12-18 11:39:16,889 - INFO - ⚡ FORCE-APPLY QUEUE [6/20 in-portal done]: keeping 'Delivery head' irrespective of suitability/match.
+
+2026-12-18 11:39:16,905 - INFO - ⚡ FORCE-APPLY QUEUE [6/20 in-portal done]: keeping 'Delivery Head' irrespective of suitability/match.
+
+2026-12-18 11:39:16,919 - INFO - ⚡ FORCE-APPLY QUEUE [6/20 in-portal done]: keeping 'Delivery Head' irrespective of suitability/match.
+
+2026-12-18 11:39:16,935 - INFO - ⚡ FORCE-APPLY QUEUE [6/20 in-portal done]: keeping 'Technical Delivery Head' irrespective of suitability/match.
+
+2026-12-18 11:39:16,950 - INFO - ⚡ FORCE-APPLY QUEUE [6/20 in-portal done]: keeping 'Head – North America Delivery Success, Talent & AI' irrespective of suitability/match.
+
+2026-12-18 11:39:16,965 - INFO - ⚡ FORCE-APPLY QUEUE [6/20 in-portal done]: keeping 'Delivery Head' irrespective of suitability/match.
+
+2026-12-18 11:39:16,987 - INFO - ⚡ FORCE-APPLY QUEUE [6/20 in-portal done]: keeping 'Delivery Head' irrespective of suitability/match.
+
+2026-12-18 11:39:17,002 - INFO - ⚡ FORCE-APPLY QUEUE [6/20 in-portal done]: keeping 'Delivery Head- US staffing' irrespective of suitability/match.
+
+2026-12-18 11:39:17,017 - INFO - ⚡ FORCE-APPLY QUEUE [6/20 in-portal done]: keeping 'Delivery Head- US staffing' irrespective of suitability/match.
+
+2026-12-18 11:39:17,033 - INFO - ⚡ FORCE-APPLY QUEUE [6/20 in-portal done]: keeping 'PPC Delivery Head' irrespective of suitability/match.
+
+2026-12-18 11:39:17,049 - INFO - ⚡ FORCE-APPLY QUEUE [6/20 in-portal done]: keeping 'Training Delivery Head:' irrespective of suitability/match.
+
+2026-12-18 11:39:17,064 - INFO - ⚡ FORCE-APPLY QUEUE [6/20 in-portal done]: keeping 'Delivery Head (CPL)' irrespective of suitability/match.
+
+2026-12-18 11:39:17,066 - INFO - Combination 'Head of India Delivery' - Page 1: Extracted 20 suitable job URLs to process.
+
+2026-12-18 11:39:17,076 - INFO - 📄 PAGE ADVANCED EARLY: 'Head of India Delivery' Page 1 -> next cycle Page 2
+
+2026-12-18 11:39:17,077 - INFO - Already applied to job ID 141126004364 / URL https://www.naukri.com/job-listings-genai-architect-delivery-head-turing-global-india-bengaluru-15-to-20-years-141126004364. Skipping.
+
+2026-12-18 11:39:17,200 - INFO - [Page 2/170 - 1.2%] Navigating to job: https://www.naukri.com/job-listings-avp-scm-delivery-head-golden-opportunities-pvt-ltd-chennai-bengaluru-greater-noida-15-to-25-years-111126913019
+
+2026-12-18 11:39:17,201 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-avp-scm-delivery-head-golden-opportunities-pvt-ltd-chennai-bengaluru-greater-noida-15-to-25-years-111126913019
+
+2026-12-18 11:39:27,695 - INFO - ⚡ FORCE-APPLY [7/20]: bypassing suitability/match for 'AVP - SCM Delivery Head' at 'Leading Client'.
+
+2026-12-18 11:39:27,735 - INFO - Found Apply Button: 'Apply'
+
+2026-12-18 11:39:27,735 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for AVP - SCM Delivery Head
+
+2026-12-18 11:39:32,839 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-12-18 11:39:36,003 - INFO - ⚡ FORCE-APPLY progress: 7/20 in-portal applications completed.
+
+2026-12-18 11:39:36,007 - INFO - ✅ Submission successful (applied-internal). [Page 2/170 - 1.2%]
+
+2026-12-18 11:39:36,007 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 2/170 - 1.2%]: AVP - SCM Delivery Head
+
+2026-12-18 11:39:36,013 - INFO - [Page 2/170 - 1.2%] Navigating to job: https://www.naukri.com/job-listings-delivery-head-alpharithm-technologies-pvt-ltd-mumbai-pune-14-to-16-years-250325501164
+
+2026-12-18 11:39:36,013 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-head-alpharithm-technologies-pvt-ltd-mumbai-pune-14-to-16-years-250325501164
+
+2026-12-18 11:39:36,016 - INFO - Human pace: waiting 65s before the next job (after an application)
+
+2026-12-18 11:40:54,096 - INFO - ⚡ FORCE-APPLY [8/20]: bypassing suitability/match for 'DELIVERY HEAD' at 'Alpharithm Technologies'.
+
+2026-12-18 11:40:54,212 - INFO - ❓ NO BUTTON [Page 2/170 - 1.2%]: No Apply button found. Skipping.
+
+2026-12-18 11:40:54,212 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: DELIVERY HEAD
+
+2026-12-18 11:40:54,289 - INFO - [Page 2/170 - 1.2%] Navigating to job: https://www.naukri.com/job-listings-head-of-delivery-trootech-ahmedabad-12-to-22-years-181226012686
+
+2026-12-18 11:40:54,289 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-head-of-delivery-trootech-ahmedabad-12-to-22-years-181226012686
+
+2026-12-18 11:41:05,448 - INFO - ⚡ FORCE-APPLY [8/20]: bypassing suitability/match for 'Head Of Delivery' at 'TRooTech'.
+
+2026-12-18 11:41:05,471 - INFO - Found Apply Button: 'Apply'
+
+2026-12-18 11:41:05,471 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Head Of Delivery
+
+2026-12-18 11:41:08,534 - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-18 11:41:08,535 - INFO - Processing chatbot step 1...
+
+2026-12-18 11:41:08,535 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Head Of Delivery
+
+2026-12-18 11:41:19,423 - INFO - AI Answer for 'How Many years of experience do you have with lead...': 20
+
+2026-12-18 11:41:19,525 - INFO - [CHATBOT Q&A] Job: Head Of Delivery @ TRooTech
+
+2026-12-18 11:41:19,525 - INFO - [CHATBOT Q&A] Q: How Many years of experience do you have with leading delivery across multiple client accounts ?
+
+2026-12-18 11:41:19,525 - INFO - [CHATBOT Q&A] A: 20
+
+2026-12-18 11:41:19,530 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:41:21,643 - INFO - Skipping unmatched skill chips (7) for Q: How Many years of experience do you have with leading delivery across multiple c
+
+2026-12-18 11:41:21,644 - INFO - PAUSING 15 seconds at step 1 - please verify answers on screen...
+
+2026-12-18 11:41:36,646 - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-18 11:41:36,664 - INFO - No Save/Next at step 1; chatbot still open — continuing.
+
+2026-12-18 11:41:38,687 - INFO - Chatbot UI present without Save/Next at step 2 — answering radios/inputs first.
+
+2026-12-18 11:41:38,688 - INFO - Processing chatbot step 2...
+
+2026-12-18 11:41:38,688 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 2 for Head Of Delivery
+
+2026-12-18 11:41:45,910 - INFO - AI Answer for 'How Many years of experience do you have with lead...': 20
+
+2026-12-18 11:41:45,911 - INFO - [CHATBOT Q&A] Job: Head Of Delivery @ TRooTech
+
+2026-12-18 11:41:45,912 - INFO - [CHATBOT Q&A] Q: How Many years of experience do you have with leading delivery across multiple client accounts ?
+
+2026-12-18 11:41:45,912 - INFO - [CHATBOT Q&A] A: 20
+
+2026-12-18 11:41:45,923 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:41:47,859 - INFO - Skipping unmatched skill chips (7) for Q: How Many years of experience do you have with leading delivery across multiple c
+
+2026-12-18 11:41:47,860 - INFO - PAUSING 15 seconds at step 2 - please verify answers on screen...
+
+2026-12-18 11:42:02,869 - INFO - Resuming - clicking save/next button at step 2
+
+2026-12-18 11:42:02,887 - INFO - No Save/Next at step 2; chatbot still open — continuing.
+
+2026-12-18 11:42:04,911 - INFO - Chatbot UI present without Save/Next at step 3 — answering radios/inputs first.
+
+2026-12-18 11:42:04,912 - INFO - Processing chatbot step 3...
+
+2026-12-18 11:42:04,912 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 3 for Head Of Delivery
+
+2026-12-18 11:42:09,500 - INFO - AI Answer for 'How Many years of experience do you have with lead...': 18
+
+2026-12-18 11:42:09,500 - INFO - [CHATBOT Q&A] Job: Head Of Delivery @ TRooTech
+
+2026-12-18 11:42:09,501 - INFO - [CHATBOT Q&A] Q: How Many years of experience do you have with leading delivery across multiple client accounts ?
+
+2026-12-18 11:42:09,501 - INFO - [CHATBOT Q&A] A: 18
+
+2026-12-18 11:42:09,515 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:42:11,102 - INFO - Skipping unmatched skill chips (7) for Q: How Many years of experience do you have with leading delivery across multiple c
+
+2026-12-18 11:42:11,102 - INFO - PAUSING 15 seconds at step 3 - please verify answers on screen...
+
+2026-12-18 11:42:26,108 - INFO - Resuming - clicking save/next button at step 3
+
+2026-12-18 11:42:26,132 - INFO - No Save/Next at step 3; chatbot still open — continuing.
+
+2026-12-18 11:42:28,158 - INFO - Chatbot UI present without Save/Next at step 4 — answering radios/inputs first.
+
+2026-12-18 11:42:28,159 - INFO - Processing chatbot step 4...
+
+2026-12-18 11:42:28,159 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 4 for Head Of Delivery
+
+2026-12-18 11:42:51,351 - INFO - AI Answer for 'How Many years of experience do you have with lead...': 20
+
+2026-12-18 11:42:51,352 - INFO - [CHATBOT Q&A] Job: Head Of Delivery @ TRooTech
+
+2026-12-18 11:42:51,353 - INFO - [CHATBOT Q&A] Q: How Many years of experience do you have with leading delivery across multiple client accounts ?
+
+2026-12-18 11:42:51,353 - INFO - [CHATBOT Q&A] A: 20
+
+2026-12-18 11:42:51,367 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:43:03,938 - INFO - Skipping unmatched skill chips (7) for Q: How Many years of experience do you have with leading delivery across multiple c
+
+2026-12-18 11:43:03,958 - INFO - PAUSING 15 seconds at step 4 - please verify answers on screen...
+
+2026-12-18 11:43:18,968 - INFO - Resuming - clicking save/next button at step 4
+
+2026-12-18 11:43:19,084 - INFO - No Save/Next at step 4; chatbot still open — continuing.
+
+2026-12-18 11:43:21,113 - INFO - Chatbot UI present without Save/Next at step 5 — answering radios/inputs first.
+
+2026-12-18 11:43:21,114 - INFO - Processing chatbot step 5...
+
+2026-12-18 11:43:21,114 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 5 for Head Of Delivery
+
+2026-12-18 11:43:27,221 - INFO - AI Answer for 'How Many years of experience do you have with lead...': 18
+
+2026-12-18 11:43:27,221 - INFO - [CHATBOT Q&A] Job: Head Of Delivery @ TRooTech
+
+2026-12-18 11:43:27,222 - INFO - [CHATBOT Q&A] Q: How Many years of experience do you have with leading delivery across multiple client accounts ?
+
+2026-12-18 11:43:27,222 - INFO - [CHATBOT Q&A] A: 18
+
+2026-12-18 11:43:27,234 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:43:31,493 - INFO - Skipping unmatched skill chips (7) for Q: How Many years of experience do you have with leading delivery across multiple c
+
+2026-12-18 11:43:31,593 - INFO - PAUSING 15 seconds at step 5 - please verify answers on screen...
+
+2026-12-18 11:43:46,603 - INFO - Resuming - clicking save/next button at step 5
+
+2026-12-18 11:43:46,624 - INFO - No Save/Next at step 5; chatbot still open — continuing.
+
+2026-12-18 11:43:48,641 - INFO - Chatbot UI present without Save/Next at step 6 — answering radios/inputs first.
+
+2026-12-18 11:43:48,684 - INFO - Processing chatbot step 6...
+
+2026-12-18 11:43:48,684 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 6 for Head Of Delivery
+
+2026-12-18 11:43:53,618 - INFO - AI Answer for 'How Many years of experience do you have with lead...': 20
+
+2026-12-18 11:43:53,618 - INFO - [CHATBOT Q&A] Job: Head Of Delivery @ TRooTech
+
+2026-12-18 11:43:53,618 - INFO - [CHATBOT Q&A] Q: How Many years of experience do you have with leading delivery across multiple client accounts ?
+
+2026-12-18 11:43:53,619 - INFO - [CHATBOT Q&A] A: 20
+
+2026-12-18 11:43:53,628 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:43:55,298 - INFO - Skipping unmatched skill chips (7) for Q: How Many years of experience do you have with leading delivery across multiple c
+
+2026-12-18 11:43:55,299 - INFO - PAUSING 15 seconds at step 6 - please verify answers on screen...
+
+2026-12-18 11:44:10,307 - INFO - Resuming - clicking save/next button at step 6
+
+2026-12-18 11:44:10,327 - INFO - No Save/Next at step 6; chatbot still open — continuing.
+
+2026-12-18 11:44:12,346 - INFO - Chatbot UI present without Save/Next at step 7 — answering radios/inputs first.
+
+2026-12-18 11:44:12,346 - INFO - Processing chatbot step 7...
+
+2026-12-18 11:44:12,347 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 7 for Head Of Delivery
+
+2026-12-18 11:44:27,928 - INFO - AI Answer for 'How Many years of experience do you have with lead...': 20
+
+2026-12-18 11:44:27,929 - INFO - [CHATBOT Q&A] Job: Head Of Delivery @ TRooTech
+
+2026-12-18 11:44:27,929 - INFO - [CHATBOT Q&A] Q: How Many years of experience do you have with leading delivery across multiple client accounts ?
+
+2026-12-18 11:44:27,930 - INFO - [CHATBOT Q&A] A: 20
+
+2026-12-18 11:44:27,950 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:44:36,209 - INFO - Skipping unmatched skill chips (7) for Q: How Many years of experience do you have with leading delivery across multiple c
+
+2026-12-18 11:44:36,210 - INFO - PAUSING 15 seconds at step 7 - please verify answers on screen...
+
+2026-12-18 11:44:51,218 - INFO - Resuming - clicking save/next button at step 7
+
+2026-12-18 11:44:51,238 - INFO - No Save/Next at step 7; chatbot still open — continuing.
+
+2026-12-18 11:44:53,265 - INFO - Chatbot UI present without Save/Next at step 8 — answering radios/inputs first.
+
+2026-12-18 11:44:53,266 - INFO - Processing chatbot step 8...
+
+2026-12-18 11:44:53,266 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 8 for Head Of Delivery
+
+2026-12-18 11:44:59,039 - INFO - AI Answer for 'How Many years of experience do you have with lead...': 20
+
+2026-12-18 11:44:59,039 - INFO - [CHATBOT Q&A] Job: Head Of Delivery @ TRooTech
+
+2026-12-18 11:44:59,040 - INFO - [CHATBOT Q&A] Q: How Many years of experience do you have with leading delivery across multiple client accounts ?
+
+2026-12-18 11:44:59,040 - INFO - [CHATBOT Q&A] A: 20
+
+2026-12-18 11:44:59,051 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:45:00,678 - INFO - Skipping unmatched skill chips (7) for Q: How Many years of experience do you have with leading delivery across multiple c
+
+2026-12-18 11:45:00,679 - INFO - PAUSING 15 seconds at step 8 - please verify answers on screen...
+
+2026-12-18 11:45:15,689 - INFO - Resuming - clicking save/next button at step 8
+
+2026-12-18 11:45:15,708 - INFO - No Save/Next at step 8; chatbot still open — continuing.
+
+2026-12-18 11:45:17,725 - INFO - Chatbot UI present without Save/Next at step 9 — answering radios/inputs first.
+
+2026-12-18 11:45:17,726 - INFO - Processing chatbot step 9...
+
+2026-12-18 11:45:17,726 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 9 for Head Of Delivery
+
+2026-12-18 11:45:28,941 - INFO - AI Answer for 'How Many years of experience do you have with lead...': 20
+
+2026-12-18 11:45:29,366 - INFO - [CHATBOT Q&A] Job: Head Of Delivery @ TRooTech
+
+2026-12-18 11:45:29,366 - INFO - [CHATBOT Q&A] Q: How Many years of experience do you have with leading delivery across multiple client accounts ?
+
+2026-12-18 11:45:29,366 - INFO - [CHATBOT Q&A] A: 20
+
+2026-12-18 11:45:29,370 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:45:43,580 - INFO - Skipping unmatched skill chips (7) for Q: How Many years of experience do you have with leading delivery across multiple c
+
+2026-12-18 11:45:43,581 - INFO - PAUSING 15 seconds at step 9 - please verify answers on screen...
+
+2026-12-18 11:45:58,587 - INFO - Resuming - clicking save/next button at step 9
+
+2026-12-18 11:45:58,604 - INFO - No Save/Next at step 9; chatbot still open — continuing.
+
+2026-12-18 11:46:00,633 - INFO - Chatbot UI present without Save/Next at step 10 — answering radios/inputs first.
+
+2026-12-18 11:46:00,634 - INFO - Processing chatbot step 10...
+
+2026-12-18 11:46:00,635 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 10 for Head Of Delivery
+
+2026-12-18 11:46:07,881 - INFO - AI Answer for 'How Many years of experience do you have with lead...': 20
+
+2026-12-18 11:46:07,987 - INFO - [CHATBOT Q&A] Job: Head Of Delivery @ TRooTech
+
+2026-12-18 11:46:07,987 - INFO - [CHATBOT Q&A] Q: How Many years of experience do you have with leading delivery across multiple client accounts ?
+
+2026-12-18 11:46:07,987 - INFO - [CHATBOT Q&A] A: 20
+
+2026-12-18 11:46:07,990 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:46:13,180 - INFO - Skipping unmatched skill chips (7) for Q: How Many years of experience do you have with leading delivery across multiple c
+
+2026-12-18 11:46:13,181 - INFO - PAUSING 15 seconds at step 10 - please verify answers on screen...
+
+2026-12-18 11:46:28,189 - INFO - Resuming - clicking save/next button at step 10
+
+2026-12-18 11:46:28,210 - INFO - No Save/Next at step 10; chatbot still open — continuing.
+
+2026-12-18 11:46:30,238 - INFO - Chatbot UI present without Save/Next at step 11 — answering radios/inputs first.
+
+2026-12-18 11:46:30,238 - INFO - Processing chatbot step 11...
+
+2026-12-18 11:46:30,239 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 11 for Head Of Delivery
+
+2026-12-18 11:46:35,503 - INFO - AI Answer for 'How Many years of experience do you have with lead...': 20
+
+2026-12-18 11:46:35,504 - INFO - [CHATBOT Q&A] Job: Head Of Delivery @ TRooTech
+
+2026-12-18 11:46:35,504 - INFO - [CHATBOT Q&A] Q: How Many years of experience do you have with leading delivery across multiple client accounts ?
+
+2026-12-18 11:46:35,504 - INFO - [CHATBOT Q&A] A: 20
+
+2026-12-18 11:46:35,524 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:46:40,112 - INFO - Skipping unmatched skill chips (7) for Q: How Many years of experience do you have with leading delivery across multiple c
+
+2026-12-18 11:46:40,112 - INFO - PAUSING 15 seconds at step 11 - please verify answers on screen...
+
+2026-12-18 11:46:55,122 - INFO - Resuming - clicking save/next button at step 11
+
+2026-12-18 11:46:55,145 - INFO - No Save/Next at step 11; chatbot still open — continuing.
+
+2026-12-18 11:46:57,174 - INFO - Chatbot UI present without Save/Next at step 12 — answering radios/inputs first.
+
+2026-12-18 11:46:57,175 - INFO - Processing chatbot step 12...
+
+2026-12-18 11:46:57,175 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 12 for Head Of Delivery
+
+2026-12-18 11:47:04,691 - INFO - AI Answer for 'How Many years of experience do you have with lead...': 20
+
+2026-12-18 11:47:04,784 - INFO - [CHATBOT Q&A] Job: Head Of Delivery @ TRooTech
+
+2026-12-18 11:47:04,784 - INFO - [CHATBOT Q&A] Q: How Many years of experience do you have with leading delivery across multiple client accounts ?
+
+2026-12-18 11:47:04,784 - INFO - [CHATBOT Q&A] A: 20
+
+2026-12-18 11:47:04,787 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:47:10,724 - INFO - Skipping unmatched skill chips (7) for Q: How Many years of experience do you have with leading delivery across multiple c
+
+2026-12-18 11:47:10,724 - INFO - PAUSING 15 seconds at step 12 - please verify answers on screen...
+
+2026-12-18 11:47:25,731 - INFO - Resuming - clicking save/next button at step 12
+
+2026-12-18 11:47:25,749 - INFO - No Save/Next at step 12; chatbot still open — continuing.
+
+2026-12-18 11:47:27,777 - INFO - Chatbot UI present without Save/Next at step 13 — answering radios/inputs first.
+
+2026-12-18 11:47:27,777 - INFO - Processing chatbot step 13...
+
+2026-12-18 11:47:27,778 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 13 for Head Of Delivery
+
+2026-12-18 11:47:35,201 - INFO - AI Answer for 'How Many years of experience do you have with lead...': 20
+
+2026-12-18 11:47:35,300 - INFO - [CHATBOT Q&A] Job: Head Of Delivery @ TRooTech
+
+2026-12-18 11:47:35,300 - INFO - [CHATBOT Q&A] Q: How Many years of experience do you have with leading delivery across multiple client accounts ?
+
+2026-12-18 11:47:35,300 - INFO - [CHATBOT Q&A] A: 20
+
+2026-12-18 11:47:35,304 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:47:39,500 - INFO - Skipping unmatched skill chips (7) for Q: How Many years of experience do you have with leading delivery across multiple c
+
+2026-12-18 11:47:39,501 - INFO - PAUSING 15 seconds at step 13 - please verify answers on screen...
+
+2026-12-18 11:47:54,509 - INFO - Resuming - clicking save/next button at step 13
+
+2026-12-18 11:47:54,531 - INFO - No Save/Next at step 13; chatbot still open — continuing.
+
+2026-12-18 11:47:56,546 - INFO - Chatbot UI present without Save/Next at step 14 — answering radios/inputs first.
+
+2026-12-18 11:47:56,546 - INFO - Processing chatbot step 14...
+
+2026-12-18 11:47:56,547 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 14 for Head Of Delivery
+
+2026-12-18 11:48:03,975 - INFO - AI Answer for 'How Many years of experience do you have with lead...': 20
+
+2026-12-18 11:48:04,079 - INFO - [CHATBOT Q&A] Job: Head Of Delivery @ TRooTech
+
+2026-12-18 11:48:04,079 - INFO - [CHATBOT Q&A] Q: How Many years of experience do you have with leading delivery across multiple client accounts ?
+
+2026-12-18 11:48:04,079 - INFO - [CHATBOT Q&A] A: 20
+
+2026-12-18 11:48:04,082 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:48:09,406 - INFO - Skipping unmatched skill chips (7) for Q: How Many years of experience do you have with leading delivery across multiple c
+
+2026-12-18 11:48:09,407 - INFO - PAUSING 15 seconds at step 14 - please verify answers on screen...
+
+2026-12-18 11:48:24,417 - INFO - Resuming - clicking save/next button at step 14
+
+2026-12-18 11:48:24,736 - INFO - No Save/Next at step 14; chatbot still open — continuing.
+
+2026-12-18 11:48:26,766 - INFO - Chatbot UI present without Save/Next at step 15 — answering radios/inputs first.
+
+2026-12-18 11:48:26,767 - INFO - Processing chatbot step 15...
+
+2026-12-18 11:48:26,767 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 15 for Head Of Delivery
+
+2026-12-18 11:48:41,354 - INFO - AI Answer for 'How Many years of experience do you have with lead...': 20
+
+2026-12-18 11:48:41,354 - INFO - [CHATBOT Q&A] Job: Head Of Delivery @ TRooTech
+
+2026-12-18 11:48:41,354 - INFO - [CHATBOT Q&A] Q: How Many years of experience do you have with leading delivery across multiple client accounts ?
+
+2026-12-18 11:48:41,355 - INFO - [CHATBOT Q&A] A: 20
+
+2026-12-18 11:48:41,370 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 11:48:44,732 - INFO - Skipping unmatched skill chips (7) for Q: How Many years of experience do you have with leading delivery across multiple c
+
+2026-12-18 11:48:44,733 - INFO - PAUSING 15 seconds at step 15 - please verify answers on screen...
+
+2026-12-18 11:48:59,742 - INFO - Resuming - clicking save/next button at step 15
+
+2026-12-18 11:48:59,761 - INFO - No Save/Next at step 15; chatbot still open — continuing.
+
+2026-12-18 11:49:05,240 - INFO - ⚡ FORCE-APPLY progress: 8/20 in-portal applications completed.
+
+2026-12-18 11:49:05,240 - INFO - ✅ Submission successful (applied-internal). [Page 2/170 - 1.2%]
+
+2026-12-18 11:49:05,240 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 2/170 - 1.2%]: Head Of Delivery
+
+2026-12-18 11:49:05,246 - INFO - 
+
+2026-12-18 11:49:05,247 - INFO - Already applied to job ID 301126008027 / URL https://www.naukri.com/job-listings-hro-delivery-head-enrich-and-enlight-business-consulting-chennai-15-to-22-years-301126008027. Skipping.
+
+2026-12-18 11:49:05,247 - INFO - Already applied to job ID 031126001962 / URL https://www.naukri.com/job-listings-head-of-talent-delivery-net-connect-bengaluru-15-to-20-years-031126001962. Skipping.
+
+2026-12-18 11:49:05,247 - INFO - Already applied to job ID 301126007991 / URL https://www.naukri.com/job-listings-openings-in-hro-delivery-head-in-chennai-location-enrich-and-enlight-business-consulting-chennai-15-to-24-years-301126007991. Skipping.
+
+2026-12-18 11:49:05,248 - INFO - [Page 2/170 - 1.2%] Navigating to job: https://www.naukri.com/job-listings-zone-delivery-head-capgemini-technology-services-india-limited-hyderabad-10-to-20-years-151226932535
+
+2026-12-18 11:49:05,248 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-zone-delivery-head-capgemini-technology-services-india-limited-hyderabad-10-to-20-years-151226932535
+
+2026-12-18 11:49:05,251 - INFO - Human pace: waiting 129s before the next job (after an application)
+
+2026-12-18 11:51:25,530 - INFO - ⚡ FORCE-APPLY [9/20]: bypassing suitability/match for 'Zone Delivery Head' at 'Capgemini'.
+
+2026-12-18 11:51:25,620 - INFO - ❓ NO BUTTON [Page 2/170 - 1.2%]: No Apply button found. Skipping.
+
+2026-12-18 11:51:25,620 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Zone Delivery Head
+
+2026-12-18 11:51:25,783 - INFO - Already applied to job ID 151226010815 / URL https://www.naukri.com/job-listings-delivery-head-vrinda-global-pune-chennai-bengaluru-8-to-13-years-151226010815. Skipping.
+
+2026-12-18 11:51:25,784 - INFO - [Page 2/170 - 1.2%] Navigating to job: https://www.naukri.com/job-listings-delivery-head-airo-digital-labs-pune-12-to-17-years-100426503248
+
+2026-12-18 11:51:25,784 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-head-airo-digital-labs-pune-12-to-17-years-100426503248
+
+2026-12-18 11:51:35,383 - INFO - ⚡ FORCE-APPLY [9/20]: bypassing suitability/match for 'Delivery Head' at 'Airo Digital Labs'.
+
+2026-12-18 11:51:35,405 - INFO - ❓ NO BUTTON [Page 2/170 - 1.2%]: No Apply button found. Skipping.
+
+2026-12-18 11:51:35,405 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Delivery Head
+
+2026-12-18 11:51:35,518 - INFO - Already applied to job ID 041126009558 / URL https://www.naukri.com/job-listings-delivery-head-spectrum-talent-management-noida-10-to-20-years-041126009558. Skipping.
+
+2026-12-18 11:51:35,519 - INFO - [Page 2/170 - 1.2%] Navigating to job: https://www.naukri.com/job-listings-technical-delivery-head-talentship-india-pvt-ltd-chennai-18-to-20-years-041125504638
+
+2026-12-18 11:51:35,519 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-technical-delivery-head-talentship-india-pvt-ltd-chennai-18-to-20-years-041125504638
+
+2026-12-18 11:51:49,846 - INFO - ⚡ FORCE-APPLY [9/20]: bypassing suitability/match for 'Technical Delivery Head' at 'Talentship'.
+
+2026-12-18 11:51:49,954 - INFO - ❓ NO BUTTON [Page 2/170 - 1.2%]: No Apply button found. Skipping.
+
+2026-12-18 11:51:49,954 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Technical Delivery Head
+
+2026-12-18 11:51:50,013 - INFO - [Page 2/170 - 1.2%] Navigating to job: https://www.naukri.com/job-listings-head-north-america-delivery-success-talent-ai-saasworx-noida-10-to-15-years-110326501570
+
+2026-12-18 11:51:50,013 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-head-north-america-delivery-success-talent-ai-saasworx-noida-10-to-15-years-110326501570
+
+2026-12-18 11:52:02,774 - INFO - ⚡ FORCE-APPLY [9/20]: bypassing suitability/match for 'Head – North America Delivery Success, Talent & AI' at 'Saasworx Consulting'.
+
+2026-12-18 11:52:02,791 - INFO - ❓ NO BUTTON [Page 2/170 - 1.2%]: No Apply button found. Skipping.
+
+2026-12-18 11:52:02,791 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Head – North America Delivery Success, Talent & AI
+
+2026-12-18 11:52:02,814 - INFO - [Page 2/170 - 1.2%] Navigating to job: https://www.naukri.com/job-listings-delivery-head-airo-digital-labs-pune-12-to-17-years-220525503892
+
+2026-12-18 11:52:02,814 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-head-airo-digital-labs-pune-12-to-17-years-220525503892
+
+2026-12-18 11:52:10,611 - INFO - ⚡ FORCE-APPLY [9/20]: bypassing suitability/match for 'Delivery Head' at 'Airo Digital Labs'.
+
+2026-12-18 11:52:10,634 - INFO - ❓ NO BUTTON [Page 2/170 - 1.2%]: No Apply button found. Skipping.
+
+2026-12-18 11:52:10,634 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Delivery Head
+
+2026-12-18 11:52:10,786 - INFO - [Page 2/170 - 1.2%] Navigating to job: https://www.naukri.com/job-listings-delivery-head-telemerge-it-services-pvt-ltd-pune-12-to-17-years-180226500886
+
+2026-12-18 11:52:10,786 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-head-telemerge-it-services-pvt-ltd-pune-12-to-17-years-180226500886
+
+2026-12-18 11:52:19,695 - INFO - ⚡ FORCE-APPLY [9/20]: bypassing suitability/match for 'Delivery Head' at 'Telemerge It Services'.
+
+2026-12-18 11:52:19,895 - INFO - ❓ NO BUTTON [Page 2/170 - 1.2%]: No Apply button found. Skipping.
+
+2026-12-18 11:52:19,895 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Delivery Head
+
+2026-12-18 11:52:20,143 - INFO - [Page 2/170 - 1.2%] Navigating to job: https://www.naukri.com/job-listings-delivery-head-us-staffing-kaizen-sra-technologies-ahmedabad-15-to-20-years-111126921618
+
+2026-12-18 11:52:20,144 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-head-us-staffing-kaizen-sra-technologies-ahmedabad-15-to-20-years-111126921618
+
+2026-12-18 11:52:26,450 - INFO - ⚡ FORCE-APPLY [9/20]: bypassing suitability/match for 'Delivery Head- US staffing' at 'Kaizen internal'.
+
+2026-12-18 11:52:26,475 - INFO - Found Apply Button: 'Apply'
+
+2026-12-18 11:52:26,475 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Delivery Head- US staffing
+
+2026-12-18 11:52:31,553 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-12-18 11:52:34,831 - INFO - ⚡ FORCE-APPLY progress: 9/20 in-portal applications completed.
+
+2026-12-18 11:52:34,831 - INFO - ✅ Submission successful (applied-internal). [Page 2/170 - 1.2%]
+
+2026-12-18 11:52:34,831 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 2/170 - 1.2%]: Delivery Head- US staffing
+
+2026-12-18 11:52:34,837 - INFO - [Page 2/170 - 1.2%] Navigating to job: https://www.naukri.com/job-listings-delivery-head-us-staffing-kaizen-sra-technologies-mumbai-15-to-20-years-111126921624
+
+2026-12-18 11:52:34,838 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-head-us-staffing-kaizen-sra-technologies-mumbai-15-to-20-years-111126921624
+
+2026-12-18 11:52:34,840 - INFO - Human pace: waiting 82s before the next job (after an application)
+
+2026-12-18 11:54:07,427 - INFO - ⚡ FORCE-APPLY [10/20]: bypassing suitability/match for 'Delivery Head- US staffing' at 'Kaizen internal'.
+
+2026-12-18 11:54:07,540 - INFO - ⏭️ ALREADY DONE [Page 2/170 - 1.2%]: 'Delivery Head- US staffing' @ 'Kaizen internal'
+
+2026-12-18 11:54:07,588 - INFO - [Page 2/170 - 1.2%] Navigating to job: https://www.naukri.com/job-listings-ppc-delivery-head-e2m-solutions-ahmedabad-6-to-11-years-270326505238
+
+2026-12-18 11:54:07,588 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-ppc-delivery-head-e2m-solutions-ahmedabad-6-to-11-years-270326505238
+
+2026-12-18 11:54:18,524 - INFO - ⚡ FORCE-APPLY [10/20]: bypassing suitability/match for 'PPC Delivery Head' at 'E2M Solutions'.
+
+2026-12-18 11:54:18,649 - INFO - ❓ NO BUTTON [Page 2/170 - 1.2%]: No Apply button found. Skipping.
+
+2026-12-18 11:54:18,649 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: PPC Delivery Head
+
+2026-12-18 11:54:18,669 - INFO - [Page 2/170 - 1.2%] Navigating to job: https://www.naukri.com/job-listings-training-delivery-head-sgsa-india-mumbai-hyderabad-new-delhi-chennai-bengaluru-10-to-15-years-301224502893
+
+2026-12-18 11:54:18,669 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-training-delivery-head-sgsa-india-mumbai-hyderabad-new-delhi-chennai-bengaluru-10-to-15-years-301224502893
+
+2026-12-18 11:54:30,982 - INFO - ⚡ FORCE-APPLY [10/20]: bypassing suitability/match for 'Training Delivery Head:' at 'Sgsa India'.
+
+2026-12-18 11:54:31,001 - INFO - ❓ NO BUTTON [Page 2/170 - 1.2%]: No Apply button found. Skipping.
+
+2026-12-18 11:54:31,001 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Training Delivery Head:
+
+2026-12-18 11:54:31,119 - INFO - [Page 2/170 - 1.2%] Navigating to job: https://www.naukri.com/job-listings-delivery-head-cpl-adz-junction-media-gurugram-3-to-8-years-301224505292
+
+2026-12-18 11:54:31,119 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-head-cpl-adz-junction-media-gurugram-3-to-8-years-301224505292
+
+2026-12-18 11:54:38,444 - INFO - ⚡ FORCE-APPLY [10/20]: bypassing suitability/match for 'Delivery Head (CPL)' at 'Adz Junction Media'.
+
+2026-12-18 11:54:38,570 - INFO - ❓ NO BUTTON [Page 2/170 - 1.2%]: No Apply button found. Skipping.
+
+2026-12-18 11:54:38,570 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Delivery Head (CPL)
+
+2026-12-18 11:54:38,584 - INFO - PAGE COMPLETED: 'Head of India Delivery' Page 1 (Page 2 of 10) done -> next cycle starts Page 2
+
+2026-12-18 11:54:38,584 - INFO - 
+    ============================================================
+
+2026-12-18 11:54:38,585 - INFO - 🔍 SEARCH COMBINATION [4/17]: 'Head of India Delivery'
+
+2026-12-18 11:54:38,585 - INFO - 📑 PERSISTENT PAGINATION: Resuming from DB page 1 -> Page 3
+
+2026-12-18 11:54:38,585 - INFO - ============================================================
+
+2026-12-18 11:54:38,585 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 3 for Head of India Delivery
+
+2026-12-18 11:54:38,587 - INFO - 🌐 Navigating to Target Page 3: https://www.naukri.com/head-of-india-delivery-jobs-3?k=Head%20of%20India%20Delivery
+
+2026-12-18 11:54:47,231 - WARNING - UI mismatch: Naukri served Page 1, DB expected Page 3. Correcting DB.
+
+2026-12-18 11:54:47,498 - INFO - Combination 'Head of India Delivery' - Page 1: Found 20 total job cards.
+
+2026-12-18 11:54:47,513 - INFO - ⚡ FORCE-APPLY QUEUE [9/20 in-portal done]: keeping 'GenAI Architect Delivery Head' irrespective of suitability/match.
+
+2026-12-18 11:54:47,529 - INFO - ⚡ FORCE-APPLY QUEUE [9/20 in-portal done]: keeping 'DELIVERY HEAD' irrespective of suitability/match.
+
+2026-12-18 11:54:47,545 - INFO - ⚡ FORCE-APPLY QUEUE [9/20 in-portal done]: keeping 'HRO Delivery Head' irrespective of suitability/match.
+
+2026-12-18 11:54:47,562 - INFO - ⚡ FORCE-APPLY QUEUE [9/20 in-portal done]: keeping 'Head of Talent Delivery' irrespective of suitability/match.
+
+2026-12-18 11:54:47,577 - INFO - ⚡ FORCE-APPLY QUEUE [9/20 in-portal done]: keeping 'Job Openings in HRO Delivery Head in Chennai location' irrespective of suitability/match.
+
+2026-12-18 11:54:47,593 - INFO - ⚡ FORCE-APPLY QUEUE [9/20 in-portal done]: keeping 'Zone Delivery Head' irrespective of suitability/match.
+
+2026-12-18 11:54:47,608 - INFO - ⚡ FORCE-APPLY QUEUE [9/20 in-portal done]: keeping 'Delivery head' irrespective of suitability/match.
+
+2026-12-18 11:54:47,624 - INFO - ⚡ FORCE-APPLY QUEUE [9/20 in-portal done]: keeping 'Delivery Head' irrespective of suitability/match.
+
+2026-12-18 11:54:47,639 - INFO - ⚡ FORCE-APPLY QUEUE [9/20 in-portal done]: keeping 'Delivery Head' irrespective of suitability/match.
+
+2026-12-18 11:54:47,655 - INFO - ⚡ FORCE-APPLY QUEUE [9/20 in-portal done]: keeping 'Technical Delivery Head' irrespective of suitability/match.
+
+2026-12-18 11:54:47,671 - INFO - ⚡ FORCE-APPLY QUEUE [9/20 in-portal done]: keeping 'Head of Delivery AI Engineer' irrespective of suitability/match.
+
+2026-12-18 11:54:47,687 - INFO - ⚡ FORCE-APPLY QUEUE [9/20 in-portal done]: keeping 'Head – North America Delivery Success, Talent & AI' irrespective of suitability/match.
+
+2026-12-18 11:54:47,703 - INFO - ⚡ FORCE-APPLY QUEUE [9/20 in-portal done]: keeping 'Delivery Head' irrespective of suitability/match.
+
+2026-12-18 11:54:47,719 - INFO - ⚡ FORCE-APPLY QUEUE [9/20 in-portal done]: keeping 'Delivery Head' irrespective of suitability/match.
+
+2026-12-18 11:54:47,735 - INFO - ⚡ FORCE-APPLY QUEUE [9/20 in-portal done]: keeping 'LEAD - DELIVERY' irrespective of suitability/match.
+
+2026-12-18 11:54:47,750 - INFO - ⚡ FORCE-APPLY QUEUE [9/20 in-portal done]: keeping 'Delivery Head- US staffing' irrespective of suitability/match.
+
+2026-12-18 11:54:47,766 - INFO - ⚡ FORCE-APPLY QUEUE [9/20 in-portal done]: keeping 'LEAD - DELIVERY' irrespective of suitability/match.
+
+2026-12-18 11:54:47,783 - INFO - ⚡ FORCE-APPLY QUEUE [9/20 in-portal done]: keeping 'PPC Delivery Head' irrespective of suitability/match.
+
+2026-12-18 11:54:47,799 - INFO - ⚡ FORCE-APPLY QUEUE [9/20 in-portal done]: keeping 'Training Delivery Head:' irrespective of suitability/match.
+
+2026-12-18 11:54:47,815 - INFO - ⚡ FORCE-APPLY QUEUE [9/20 in-portal done]: keeping 'Delivery Head (CPL)' irrespective of suitability/match.
+
+2026-12-18 11:54:47,817 - INFO - Combination 'Head of India Delivery' - Page 1: Extracted 20 suitable job URLs to process.
+
+2026-12-18 11:54:47,831 - INFO - 📄 PAGE ADVANCED EARLY: 'Head of India Delivery' Page 1 -> next cycle Page 2
+
+2026-12-18 11:54:47,833 - INFO - Already applied to job ID 141126004364 / URL https://www.naukri.com/job-listings-genai-architect-delivery-head-turing-global-india-bengaluru-15-to-20-years-141126004364. Skipping.
+
+2026-12-18 11:54:47,834 - INFO - [Page 3/170 - 1.8%] Navigating to job: https://www.naukri.com/job-listings-delivery-head-alpharithm-technologies-pvt-ltd-mumbai-pune-14-to-16-years-250325501164
+
+2026-12-18 11:54:47,834 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-head-alpharithm-technologies-pvt-ltd-mumbai-pune-14-to-16-years-250325501164
+
+2026-12-18 11:54:58,838 - INFO - ⚡ FORCE-APPLY [10/20]: bypassing suitability/match for 'DELIVERY HEAD' at 'Alpharithm Technologies'.
+
+2026-12-18 11:54:58,981 - INFO - ❓ NO BUTTON [Page 3/170 - 1.8%]: No Apply button found. Skipping.
+
+2026-12-18 11:54:58,981 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: DELIVERY HEAD
+
+2026-12-18 11:54:59,125 - INFO - Already applied to job ID 301126008027 / URL https://www.naukri.com/job-listings-hro-delivery-head-enrich-and-enlight-business-consulting-chennai-15-to-22-years-301126008027. Skipping.
+
+2026-12-18 11:54:59,125 - INFO - Already applied to job ID 031126001962 / URL https://www.naukri.com/job-listings-head-of-talent-delivery-net-connect-bengaluru-15-to-20-years-031126001962. Skipping.
+
+2026-12-18 11:54:59,125 - INFO - Already applied to job ID 301126007991 / URL https://www.naukri.com/job-listings-openings-in-hro-delivery-head-in-chennai-location-enrich-and-enlight-business-consulting-chennai-15-to-24-years-301126007991. Skipping.
+
+2026-12-18 11:54:59,126 - INFO - [Page 3/170 - 1.8%] Navigating to job: https://www.naukri.com/job-listings-zone-delivery-head-capgemini-technology-services-india-limited-hyderabad-10-to-20-years-151226932535
+
+2026-12-18 11:54:59,126 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-zone-delivery-head-capgemini-technology-services-india-limited-hyderabad-10-to-20-years-151226932535
+
+2026-12-18 11:55:10,575 - INFO - ⚡ FORCE-APPLY [10/20]: bypassing suitability/match for 'Zone Delivery Head' at 'Capgemini'.
+
+2026-12-18 11:55:10,698 - INFO - ❓ NO BUTTON [Page 3/170 - 1.8%]: No Apply button found. Skipping.
+
+2026-12-18 11:55:10,698 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Zone Delivery Head
+
+2026-12-18 11:55:10,813 - INFO - Already applied to job ID 151226010815 / URL https://www.naukri.com/job-listings-delivery-head-vrinda-global-pune-chennai-bengaluru-8-to-13-years-151226010815. Skipping.
+
+2026-12-18 11:55:10,813 - INFO - [Page 3/170 - 1.8%] Navigating to job: https://www.naukri.com/job-listings-delivery-head-airo-digital-labs-pune-12-to-17-years-100426503248
+
+2026-12-18 11:55:10,814 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-head-airo-digital-labs-pune-12-to-17-years-100426503248
+
+2026-12-18 11:55:24,732 - INFO - ⚡ FORCE-APPLY [10/20]: bypassing suitability/match for 'Delivery Head' at 'Airo Digital Labs'.
+
+2026-12-18 11:55:24,744 - INFO - ❓ NO BUTTON [Page 3/170 - 1.8%]: No Apply button found. Skipping.
+
+2026-12-18 11:55:24,744 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Delivery Head
+
+2026-12-18 11:55:24,801 - INFO - Already applied to job ID 041126009558 / URL https://www.naukri.com/job-listings-delivery-head-spectrum-talent-management-noida-10-to-20-years-041126009558. Skipping.
+
+2026-12-18 11:55:24,802 - INFO - [Page 3/170 - 1.8%] Navigating to job: https://www.naukri.com/job-listings-technical-delivery-head-talentship-india-pvt-ltd-chennai-18-to-20-years-041125504638
+
+2026-12-18 11:55:24,802 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-technical-delivery-head-talentship-india-pvt-ltd-chennai-18-to-20-years-041125504638
+
+2026-12-18 11:55:37,396 - INFO - ⚡ FORCE-APPLY [10/20]: bypassing suitability/match for 'Technical Delivery Head' at 'Talentship'.
+
+2026-12-18 11:55:37,405 - INFO - ❓ NO BUTTON [Page 3/170 - 1.8%]: No Apply button found. Skipping.
+
+2026-12-18 11:55:37,405 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Technical Delivery Head
+
+2026-12-18 11:55:37,489 - INFO - [Page 3/170 - 1.8%] Navigating to job: https://www.naukri.com/job-listings-head-of-delivery-ai-engineer-novotree-minds-consulting-bengaluru-15-to-20-years-221126004156
+
+2026-12-18 11:55:37,490 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-head-of-delivery-ai-engineer-novotree-minds-consulting-bengaluru-15-to-20-years-221126004156
+
+2026-12-18 11:55:44,094 - INFO - ⚡ FORCE-APPLY [10/20]: bypassing suitability/match for 'Head of Delivery AI Engineer' at 'Novotree Minds Consulting'.
+
+2026-12-18 11:55:44,117 - INFO - Found Apply Button: 'Apply'
+
+2026-12-18 11:55:44,117 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Head of Delivery AI Engineer
+
+2026-12-18 11:55:49,191 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-12-18 11:55:52,346 - INFO - ⚡ FORCE-APPLY progress: 10/20 in-portal applications completed.
+
+2026-12-18 11:55:52,346 - INFO - ✅ Submission successful (applied-internal). [Page 3/170 - 1.8%]
+
+2026-12-18 11:55:52,346 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 3/170 - 1.8%]: Head of Delivery AI Engineer
+
+2026-12-18 11:55:52,351 - INFO - 
+
+2026-12-18 11:55:52,353 - INFO - [Page 3/170 - 1.8%] Navigating to job: https://www.naukri.com/job-listings-head-north-america-delivery-success-talent-ai-saasworx-noida-10-to-15-years-110326501570
+
+2026-12-18 11:55:52,353 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-head-north-america-delivery-success-talent-ai-saasworx-noida-10-to-15-years-110326501570
+
+2026-12-18 11:55:52,355 - INFO - Human pace: waiting 134s before the next job (after an application)
+
+2026-12-18 11:58:14,415 - INFO - ⚡ FORCE-APPLY [11/20]: bypassing suitability/match for 'Head – North America Delivery Success, Talent & AI' at 'Saasworx Consulting'.
+
+2026-12-18 11:58:14,477 - INFO - ❓ NO BUTTON [Page 3/170 - 1.8%]: No Apply button found. Skipping.
+
+2026-12-18 11:58:14,477 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Head – North America Delivery Success, Talent & AI
+
+2026-12-18 11:58:14,588 - INFO - [Page 3/170 - 1.8%] Navigating to job: https://www.naukri.com/job-listings-delivery-head-airo-digital-labs-pune-12-to-17-years-220525503892
+
+2026-12-18 11:58:14,588 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-head-airo-digital-labs-pune-12-to-17-years-220525503892
+
+2026-12-18 11:58:29,607 - INFO - ⚡ FORCE-APPLY [11/20]: bypassing suitability/match for 'Delivery Head' at 'Airo Digital Labs'.
+
+2026-12-18 11:58:29,630 - INFO - ❓ NO BUTTON [Page 3/170 - 1.8%]: No Apply button found. Skipping.
+
+2026-12-18 11:58:29,630 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Delivery Head
+
+2026-12-18 11:58:29,745 - INFO - [Page 3/170 - 1.8%] Navigating to job: https://www.naukri.com/job-listings-delivery-head-telemerge-it-services-pvt-ltd-pune-12-to-17-years-180226500886
+
+2026-12-18 11:58:29,746 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-head-telemerge-it-services-pvt-ltd-pune-12-to-17-years-180226500886
+
+2026-12-18 11:58:39,710 - INFO - ⚡ FORCE-APPLY [11/20]: bypassing suitability/match for 'Delivery Head' at 'Telemerge It Services'.
+
+2026-12-18 11:58:39,729 - INFO - ❓ NO BUTTON [Page 3/170 - 1.8%]: No Apply button found. Skipping.
+
+2026-12-18 11:58:39,729 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Delivery Head
+
+2026-12-18 11:58:39,851 - INFO - [Page 3/170 - 1.8%] Navigating to job: https://www.naukri.com/job-listings-lead-delivery-omega-healthcare-management-services-pvt-ltd-bengaluru-7-to-12-years-111226913508
+
+2026-12-18 11:58:39,851 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-lead-delivery-omega-healthcare-management-services-pvt-ltd-bengaluru-7-to-12-years-111226913508
+
+2026-12-18 11:58:47,251 - INFO - ⚡ FORCE-APPLY [11/20]: bypassing suitability/match for 'LEAD - DELIVERY' at 'Omega Healthcare'.
+
+2026-12-18 11:58:47,274 - INFO - Found Apply Button: 'Apply'
+
+2026-12-18 11:58:47,274 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for LEAD - DELIVERY
+
+2026-12-18 11:58:52,355 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-12-18 11:58:55,593 - INFO - ⚡ FORCE-APPLY progress: 11/20 in-portal applications completed.
+
+2026-12-18 11:58:55,593 - INFO - ✅ Submission successful (applied-internal). [Page 3/170 - 1.8%]
+
+2026-12-18 11:58:55,593 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 3/170 - 1.8%]: LEAD - DELIVERY
+
+2026-12-18 11:58:55,600 - INFO - [Page 3/170 - 1.8%] Navigating to job: https://www.naukri.com/job-listings-delivery-head-us-staffing-kaizen-sra-technologies-mumbai-15-to-20-years-111126921624
+
+2026-12-18 11:58:55,600 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-head-us-staffing-kaizen-sra-technologies-mumbai-15-to-20-years-111126921624
+
+2026-12-18 11:58:55,603 - INFO - Human pace: waiting 143s before the next job (after an application)
+
+2026-12-18 12:01:32,474 - INFO - ⚡ FORCE-APPLY [12/20]: bypassing suitability/match for 'Delivery Head- US staffing' at 'Kaizen internal'.
+
+2026-12-18 12:01:32,591 - INFO - ⏭️ ALREADY DONE [Page 3/170 - 1.8%]: 'Delivery Head- US staffing' @ 'Kaizen internal'
+
+2026-12-18 12:01:32,646 - INFO - [Page 3/170 - 1.8%] Navigating to job: https://www.naukri.com/job-listings-lead-delivery-omega-healthcare-management-services-pvt-ltd-bengaluru-5-to-8-years-111226916149
+
+2026-12-18 12:01:32,646 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-lead-delivery-omega-healthcare-management-services-pvt-ltd-bengaluru-5-to-8-years-111226916149
+
+2026-12-18 12:01:43,916 - INFO - ⚡ FORCE-APPLY [12/20]: bypassing suitability/match for 'LEAD - DELIVERY' at 'Omega Healthcare'.
+
+2026-12-18 12:01:43,916 - INFO - ⏭️ ALREADY DONE [Page 3/170 - 1.8%]: 'LEAD - DELIVERY' @ 'Omega Healthcare'
+
+2026-12-18 12:01:43,931 - INFO - [Page 3/170 - 1.8%] Navigating to job: https://www.naukri.com/job-listings-ppc-delivery-head-e2m-solutions-ahmedabad-6-to-11-years-270326505238
+
+2026-12-18 12:01:43,931 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-ppc-delivery-head-e2m-solutions-ahmedabad-6-to-11-years-270326505238
+
+2026-12-18 12:01:52,363 - INFO - ⚡ FORCE-APPLY [12/20]: bypassing suitability/match for 'PPC Delivery Head' at 'E2M Solutions'.
+
+2026-12-18 12:01:52,383 - INFO - ❓ NO BUTTON [Page 3/170 - 1.8%]: No Apply button found. Skipping.
+
+2026-12-18 12:01:52,383 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: PPC Delivery Head
+
+2026-12-18 12:01:52,401 - INFO - [Page 3/170 - 1.8%] Navigating to job: https://www.naukri.com/job-listings-training-delivery-head-sgsa-india-mumbai-hyderabad-new-delhi-chennai-bengaluru-10-to-15-years-301224502893
+
+2026-12-18 12:01:52,402 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-training-delivery-head-sgsa-india-mumbai-hyderabad-new-delhi-chennai-bengaluru-10-to-15-years-301224502893
+
+2026-12-18 12:02:03,236 - INFO - ⚡ FORCE-APPLY [12/20]: bypassing suitability/match for 'Training Delivery Head:' at 'Sgsa India'.
+
+2026-12-18 12:02:03,257 - INFO - ❓ NO BUTTON [Page 3/170 - 1.8%]: No Apply button found. Skipping.
+
+2026-12-18 12:02:03,257 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Training Delivery Head:
+
+2026-12-18 12:02:03,380 - INFO - [Page 3/170 - 1.8%] Navigating to job: https://www.naukri.com/job-listings-delivery-head-cpl-adz-junction-media-gurugram-3-to-8-years-301224505292
+
+2026-12-18 12:02:03,380 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-head-cpl-adz-junction-media-gurugram-3-to-8-years-301224505292
+
+2026-12-18 12:02:18,457 - INFO - ⚡ FORCE-APPLY [12/20]: bypassing suitability/match for 'Delivery Head (CPL)' at 'Adz Junction Media'.
+
+2026-12-18 12:02:18,564 - INFO - ❓ NO BUTTON [Page 3/170 - 1.8%]: No Apply button found. Skipping.
+
+2026-12-18 12:02:18,564 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Delivery Head (CPL)
+
+2026-12-18 12:02:18,581 - INFO - PAGE COMPLETED: 'Head of India Delivery' Page 1 (Page 3 of 10) done -> next cycle starts Page 2
+
+2026-12-18 12:02:18,582 - INFO - 
+    ============================================================
+
+2026-12-18 12:02:18,582 - INFO - 🔍 SEARCH COMBINATION [4/17]: 'Head of India Delivery'
+
+2026-12-18 12:02:18,582 - INFO - 📑 PERSISTENT PAGINATION: Resuming from DB page 1 -> Page 4
+
+2026-12-18 12:02:18,582 - INFO - ============================================================
+
+2026-12-18 12:02:18,582 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 4 for Head of India Delivery
+
+2026-12-18 12:02:18,584 - INFO - 🌐 Navigating to Target Page 4: https://www.naukri.com/head-of-india-delivery-jobs-4?k=Head%20of%20India%20Delivery
+
+2026-12-18 12:02:27,780 - WARNING - UI mismatch: Naukri served Page 1, DB expected Page 4. Correcting DB.
+
+2026-12-18 12:02:27,920 - INFO - Combination 'Head of India Delivery' - Page 1: Found 20 total job cards.
+
+2026-12-18 12:02:27,942 - INFO - ⚡ FORCE-APPLY QUEUE [11/20 in-portal done]: keeping 'GenAI Architect Delivery Head' irrespective of suitability/match.
+
+2026-12-18 12:02:27,988 - INFO - ⚡ FORCE-APPLY QUEUE [11/20 in-portal done]: keeping 'DELIVERY HEAD' irrespective of suitability/match.
+
+2026-12-18 12:02:28,004 - INFO - ⚡ FORCE-APPLY QUEUE [11/20 in-portal done]: keeping 'HRO Delivery Head' irrespective of suitability/match.
+
+2026-12-18 12:02:28,060 - INFO - ⚡ FORCE-APPLY QUEUE [11/20 in-portal done]: keeping 'Head of Talent Delivery' irrespective of suitability/match.
+
+2026-12-18 12:02:28,133 - INFO - ⚡ FORCE-APPLY QUEUE [11/20 in-portal done]: keeping 'Job Openings in HRO Delivery Head in Chennai location' irrespective of suitability/match.
+
+2026-12-18 12:02:28,169 - INFO - ⚡ FORCE-APPLY QUEUE [11/20 in-portal done]: keeping 'Zone Delivery Head' irrespective of suitability/match.
+
+2026-12-18 12:02:28,186 - INFO - ⚡ FORCE-APPLY QUEUE [11/20 in-portal done]: keeping 'Delivery head' irrespective of suitability/match.
+
+2026-12-18 12:02:28,204 - INFO - ⚡ FORCE-APPLY QUEUE [11/20 in-portal done]: keeping 'Delivery Head' irrespective of suitability/match.
+
+2026-12-18 12:02:28,219 - INFO - ⚡ FORCE-APPLY QUEUE [11/20 in-portal done]: keeping 'Delivery Head' irrespective of suitability/match.
+
+2026-12-18 12:02:28,235 - INFO - ⚡ FORCE-APPLY QUEUE [11/20 in-portal done]: keeping 'Technical Delivery Head' irrespective of suitability/match.
+
+2026-12-18 12:02:28,251 - INFO - ⚡ FORCE-APPLY QUEUE [11/20 in-portal done]: keeping 'Head – North America Delivery Success, Talent & AI' irrespective of suitability/match.
+
+2026-12-18 12:02:28,267 - INFO - ⚡ FORCE-APPLY QUEUE [11/20 in-portal done]: keeping 'Delivery Head' irrespective of suitability/match.
+
+2026-12-18 12:02:28,285 - INFO - ⚡ FORCE-APPLY QUEUE [11/20 in-portal done]: keeping 'Delivery Head' irrespective of suitability/match.
+
+2026-12-18 12:02:28,300 - INFO - ⚡ FORCE-APPLY QUEUE [11/20 in-portal done]: keeping 'Delivery Head- US staffing' irrespective of suitability/match.
+
+2026-12-18 12:02:28,315 - INFO - ⚡ FORCE-APPLY QUEUE [11/20 in-portal done]: keeping 'Project Manager' irrespective of suitability/match.
+
+2026-12-18 12:02:28,331 - INFO - ⚡ FORCE-APPLY QUEUE [11/20 in-portal done]: keeping 'LEAD - DELIVERY' irrespective of suitability/match.
+
+2026-12-18 12:02:28,346 - INFO - ⚡ FORCE-APPLY QUEUE [11/20 in-portal done]: keeping 'Delivery Head' irrespective of suitability/match.
+
+2026-12-18 12:02:28,362 - INFO - ⚡ FORCE-APPLY QUEUE [11/20 in-portal done]: keeping 'PPC Delivery Head' irrespective of suitability/match.
+
+2026-12-18 12:02:28,380 - INFO - ⚡ FORCE-APPLY QUEUE [11/20 in-portal done]: keeping 'Training Delivery Head:' irrespective of suitability/match.
+
+2026-12-18 12:02:28,395 - INFO - ⚡ FORCE-APPLY QUEUE [11/20 in-portal done]: keeping 'Delivery Head (CPL)' irrespective of suitability/match.
+
+2026-12-18 12:02:28,396 - INFO - Combination 'Head of India Delivery' - Page 1: Extracted 20 suitable job URLs to process.
+
+2026-12-18 12:02:28,411 - INFO - 📄 PAGE ADVANCED EARLY: 'Head of India Delivery' Page 1 -> next cycle Page 2
+
+2026-12-18 12:02:28,413 - INFO - Already applied to job ID 141126004364 / URL https://www.naukri.com/job-listings-genai-architect-delivery-head-turing-global-india-bengaluru-15-to-20-years-141126004364. Skipping.
+
+2026-12-18 12:02:28,413 - INFO - [Page 4/170 - 2.4%] Navigating to job: https://www.naukri.com/job-listings-delivery-head-alpharithm-technologies-pvt-ltd-mumbai-pune-14-to-16-years-250325501164
+
+2026-12-18 12:02:28,414 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-head-alpharithm-technologies-pvt-ltd-mumbai-pune-14-to-16-years-250325501164
+
+2026-12-18 12:02:41,630 - INFO - ⚡ FORCE-APPLY [12/20]: bypassing suitability/match for 'DELIVERY HEAD' at 'Alpharithm Technologies'.
+
+2026-12-18 12:02:41,648 - INFO - ❓ NO BUTTON [Page 4/170 - 2.4%]: No Apply button found. Skipping.
+
+2026-12-18 12:02:41,648 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: DELIVERY HEAD
+
+2026-12-18 12:02:41,770 - INFO - Already applied to job ID 301126008027 / URL https://www.naukri.com/job-listings-hro-delivery-head-enrich-and-enlight-business-consulting-chennai-15-to-22-years-301126008027. Skipping.
+
+2026-12-18 12:02:41,770 - INFO - Already applied to job ID 031126001962 / URL https://www.naukri.com/job-listings-head-of-talent-delivery-net-connect-bengaluru-15-to-20-years-031126001962. Skipping.
+
+2026-12-18 12:02:41,770 - INFO - Already applied to job ID 301126007991 / URL https://www.naukri.com/job-listings-openings-in-hro-delivery-head-in-chennai-location-enrich-and-enlight-business-consulting-chennai-15-to-24-years-301126007991. Skipping.
+
+2026-12-18 12:02:41,771 - INFO - [Page 4/170 - 2.4%] Navigating to job: https://www.naukri.com/job-listings-zone-delivery-head-capgemini-technology-services-india-limited-hyderabad-10-to-20-years-151226932535
+
+2026-12-18 12:02:41,771 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-zone-delivery-head-capgemini-technology-services-india-limited-hyderabad-10-to-20-years-151226932535
+
+2026-12-18 12:02:56,925 - INFO - ⚡ FORCE-APPLY [12/20]: bypassing suitability/match for 'Zone Delivery Head' at 'Capgemini'.
+
+2026-12-18 12:02:56,943 - INFO - ❓ NO BUTTON [Page 4/170 - 2.4%]: No Apply button found. Skipping.
+
+2026-12-18 12:02:56,943 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Zone Delivery Head
+
+2026-12-18 12:02:57,473 - INFO - Already applied to job ID 151226010815 / URL https://www.naukri.com/job-listings-delivery-head-vrinda-global-pune-chennai-bengaluru-8-to-13-years-151226010815. Skipping.
+
+2026-12-18 12:02:57,474 - INFO - [Page 4/170 - 2.4%] Navigating to job: https://www.naukri.com/job-listings-delivery-head-airo-digital-labs-pune-12-to-17-years-100426503248
+
+2026-12-18 12:02:57,474 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-head-airo-digital-labs-pune-12-to-17-years-100426503248
+
+2026-12-18 12:03:06,186 - INFO - ⚡ FORCE-APPLY [12/20]: bypassing suitability/match for 'Delivery Head' at 'Airo Digital Labs'.
+
+2026-12-18 12:03:06,318 - INFO - ❓ NO BUTTON [Page 4/170 - 2.4%]: No Apply button found. Skipping.
+
+2026-12-18 12:03:06,318 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Delivery Head
+
+2026-12-18 12:03:06,360 - INFO - Already applied to job ID 041126009558 / URL https://www.naukri.com/job-listings-delivery-head-spectrum-talent-management-noida-10-to-20-years-041126009558. Skipping.
+
+2026-12-18 12:03:06,361 - INFO - [Page 4/170 - 2.4%] Navigating to job: https://www.naukri.com/job-listings-technical-delivery-head-talentship-india-pvt-ltd-chennai-18-to-20-years-041125504638
+
+2026-12-18 12:03:06,361 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-technical-delivery-head-talentship-india-pvt-ltd-chennai-18-to-20-years-041125504638
+
+2026-12-18 12:03:17,009 - INFO - ⚡ FORCE-APPLY [12/20]: bypassing suitability/match for 'Technical Delivery Head' at 'Talentship'.
+
+2026-12-18 12:03:17,027 - INFO - ❓ NO BUTTON [Page 4/170 - 2.4%]: No Apply button found. Skipping.
+
+2026-12-18 12:03:17,027 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Technical Delivery Head
+
+2026-12-18 12:03:17,141 - INFO - [Page 4/170 - 2.4%] Navigating to job: https://www.naukri.com/job-listings-head-north-america-delivery-success-talent-ai-saasworx-noida-10-to-15-years-110326501570
+
+2026-12-18 12:03:17,141 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-head-north-america-delivery-success-talent-ai-saasworx-noida-10-to-15-years-110326501570
+
+2026-12-18 12:03:31,954 - INFO - ⚡ FORCE-APPLY [12/20]: bypassing suitability/match for 'Head – North America Delivery Success, Talent & AI' at 'Saasworx Consulting'.
+
+2026-12-18 12:03:32,072 - INFO - ❓ NO BUTTON [Page 4/170 - 2.4%]: No Apply button found. Skipping.
+
+2026-12-18 12:03:32,072 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Head – North America Delivery Success, Talent & AI
+
+2026-12-18 12:03:32,090 - INFO - [Page 4/170 - 2.4%] Navigating to job: https://www.naukri.com/job-listings-delivery-head-airo-digital-labs-pune-12-to-17-years-220525503892
+
+2026-12-18 12:03:32,090 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-head-airo-digital-labs-pune-12-to-17-years-220525503892
+
+2026-12-18 12:03:44,469 - INFO - ⚡ FORCE-APPLY [12/20]: bypassing suitability/match for 'Delivery Head' at 'Airo Digital Labs'.
+
+2026-12-18 12:03:44,491 - INFO - ❓ NO BUTTON [Page 4/170 - 2.4%]: No Apply button found. Skipping.
+
+2026-12-18 12:03:44,491 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Delivery Head
+
+2026-12-18 12:03:44,613 - INFO - [Page 4/170 - 2.4%] Navigating to job: https://www.naukri.com/job-listings-delivery-head-telemerge-it-services-pvt-ltd-pune-12-to-17-years-180226500886
+
+2026-12-18 12:03:44,613 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-head-telemerge-it-services-pvt-ltd-pune-12-to-17-years-180226500886
+
+2026-12-18 12:04:00,160 - INFO - ⚡ FORCE-APPLY [12/20]: bypassing suitability/match for 'Delivery Head' at 'Telemerge It Services'.
+
+2026-12-18 12:04:00,179 - INFO - ❓ NO BUTTON [Page 4/170 - 2.4%]: No Apply button found. Skipping.
+
+2026-12-18 12:04:00,179 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Delivery Head
+
+2026-12-18 12:04:00,305 - INFO - [Page 4/170 - 2.4%] Navigating to job: https://www.naukri.com/job-listings-delivery-head-us-staffing-kaizen-sra-technologies-mumbai-15-to-20-years-111126921624
+
+2026-12-18 12:04:00,305 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-head-us-staffing-kaizen-sra-technologies-mumbai-15-to-20-years-111126921624
+
+2026-12-18 12:04:14,571 - INFO - ⚡ FORCE-APPLY [12/20]: bypassing suitability/match for 'Delivery Head- US staffing' at 'Kaizen internal'.
+
+2026-12-18 12:04:14,678 - INFO - ⏭️ ALREADY DONE [Page 4/170 - 2.4%]: 'Delivery Head- US staffing' @ 'Kaizen internal'
+
+2026-12-18 12:04:14,696 - INFO - [Page 4/170 - 2.4%] Navigating to job: https://www.naukri.com/job-listings-project-manager-tetherfi-technologies-mangaluru-bengaluru-9-to-10-years-111226034324
+
+2026-12-18 12:04:14,697 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-project-manager-tetherfi-technologies-mangaluru-bengaluru-9-to-10-years-111226034324
+
+2026-12-18 12:04:28,356 - INFO - ⚡ FORCE-APPLY [12/20]: bypassing suitability/match for 'Project Manager' at 'Tetherfi Technologies'.
+
+2026-12-18 12:04:28,489 - INFO - Found Apply Button: 'Apply'
+
+2026-12-18 12:04:28,489 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Project Manager
+
+2026-12-18 12:04:31,542 - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-18 12:04:31,543 - INFO - Processing chatbot step 1...
+
+2026-12-18 12:04:31,544 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Project Manager
+
+2026-12-18 12:04:38,814 - INFO - AI Answer for 'How many years of experience do you have in .Net?...': 5
+
+2026-12-18 12:04:38,815 - INFO - [CHATBOT Q&A] Job: Project Manager @ Tetherfi Technologies
+
+2026-12-18 12:04:38,815 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in .Net?
+
+2026-12-18 12:04:38,815 - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-18 12:04:38,831 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 12:04:43,102 - INFO - Skipping unmatched skill chips (8) for Q: How many years of experience do you have in .Net?
+
+2026-12-18 12:04:43,102 - INFO - PAUSING 15 seconds at step 1 - please verify answers on screen...
+
+2026-12-18 12:04:58,112 - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-18 12:04:58,227 - INFO - No Save/Next at step 1; chatbot still open — continuing.
+
+2026-12-18 12:05:00,257 - INFO - Chatbot UI present without Save/Next at step 2 — answering radios/inputs first.
+
+2026-12-18 12:05:00,257 - INFO - Processing chatbot step 2...
+
+2026-12-18 12:05:00,258 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 2 for Project Manager
+
+2026-12-18 12:05:04,295 - INFO - AI Answer for 'How many years of experience do you have in .Net?...': 5
+
+2026-12-18 12:05:04,296 - INFO - [CHATBOT Q&A] Job: Project Manager @ Tetherfi Technologies
+
+2026-12-18 12:05:04,296 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in .Net?
+
+2026-12-18 12:05:04,296 - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-18 12:05:04,305 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 12:05:05,109 - INFO - Skipping unmatched skill chips (8) for Q: How many years of experience do you have in .Net?
+
+2026-12-18 12:05:05,110 - INFO - PAUSING 15 seconds at step 2 - please verify answers on screen...
+
+2026-12-18 12:05:20,120 - INFO - Resuming - clicking save/next button at step 2
+
+2026-12-18 12:05:20,235 - INFO - No Save/Next at step 2; chatbot still open — continuing.
+
+2026-12-18 12:05:22,261 - INFO - Chatbot UI present without Save/Next at step 3 — answering radios/inputs first.
+
+2026-12-18 12:05:22,262 - INFO - Processing chatbot step 3...
+
+2026-12-18 12:05:22,262 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 3 for Project Manager
+
+2026-12-18 12:05:26,113 - INFO - AI Answer for 'How many years of experience do you have in .Net?...': 5
+
+2026-12-18 12:05:26,114 - INFO - [CHATBOT Q&A] Job: Project Manager @ Tetherfi Technologies
+
+2026-12-18 12:05:26,114 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in .Net?
+
+2026-12-18 12:05:26,115 - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-18 12:05:26,125 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 12:05:26,820 - INFO - Skipping unmatched skill chips (8) for Q: How many years of experience do you have in .Net?
+
+2026-12-18 12:05:26,821 - INFO - PAUSING 15 seconds at step 3 - please verify answers on screen...
+
+2026-12-18 12:05:41,832 - INFO - Resuming - clicking save/next button at step 3
+
+2026-12-18 12:05:41,937 - INFO - No Save/Next at step 3; chatbot still open — continuing.
+
+2026-12-18 12:05:43,966 - INFO - Chatbot UI present without Save/Next at step 4 — answering radios/inputs first.
+
+2026-12-18 12:05:43,967 - INFO - Processing chatbot step 4...
+
+2026-12-18 12:05:43,967 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 4 for Project Manager
+
+2026-12-18 12:05:47,657 - INFO - AI Answer for 'How many years of experience do you have in .Net?...': 5
+
+2026-12-18 12:05:47,657 - INFO - [CHATBOT Q&A] Job: Project Manager @ Tetherfi Technologies
+
+2026-12-18 12:05:47,657 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in .Net?
+
+2026-12-18 12:05:47,657 - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-18 12:05:47,660 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 12:05:48,146 - INFO - Skipping unmatched skill chips (8) for Q: How many years of experience do you have in .Net?
+
+2026-12-18 12:05:48,147 - INFO - PAUSING 15 seconds at step 4 - please verify answers on screen...
+
+2026-12-18 12:06:03,149 - INFO - Resuming - clicking save/next button at step 4
+
+2026-12-18 12:06:03,175 - INFO - No Save/Next at step 4; chatbot still open — continuing.
+
+2026-12-18 12:06:05,207 - INFO - Chatbot UI present without Save/Next at step 5 — answering radios/inputs first.
+
+2026-12-18 12:06:05,208 - INFO - Processing chatbot step 5...
+
+2026-12-18 12:06:05,208 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 5 for Project Manager
+
+2026-12-18 12:06:08,850 - INFO - AI Answer for 'How many years of experience do you have in .Net?...': 5
+
+2026-12-18 12:06:08,851 - INFO - [CHATBOT Q&A] Job: Project Manager @ Tetherfi Technologies
+
+2026-12-18 12:06:08,851 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in .Net?
+
+2026-12-18 12:06:08,851 - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-18 12:06:08,864 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 12:06:09,524 - INFO - Skipping unmatched skill chips (8) for Q: How many years of experience do you have in .Net?
+
+2026-12-18 12:06:09,524 - INFO - PAUSING 15 seconds at step 5 - please verify answers on screen...
+
+2026-12-18 12:06:24,534 - INFO - Resuming - clicking save/next button at step 5
+
+2026-12-18 12:06:24,550 - INFO - No Save/Next at step 5; chatbot still open — continuing.
+
+2026-12-18 12:06:26,579 - INFO - Chatbot UI present without Save/Next at step 6 — answering radios/inputs first.
+
+2026-12-18 12:06:26,579 - INFO - Processing chatbot step 6...
+
+2026-12-18 12:06:26,580 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 6 for Project Manager
+
+2026-12-18 12:06:30,308 - INFO - AI Answer for 'How many years of experience do you have in .Net?...': 5
+
+2026-12-18 12:06:30,308 - INFO - [CHATBOT Q&A] Job: Project Manager @ Tetherfi Technologies
+
+2026-12-18 12:06:30,308 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in .Net?
+
+2026-12-18 12:06:30,309 - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-18 12:06:30,318 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 12:06:30,733 - INFO - Skipping unmatched skill chips (8) for Q: How many years of experience do you have in .Net?
+
+2026-12-18 12:06:30,734 - INFO - PAUSING 15 seconds at step 6 - please verify answers on screen...
+
+2026-12-18 12:06:45,742 - INFO - Resuming - clicking save/next button at step 6
+
+2026-12-18 12:06:45,766 - INFO - No Save/Next at step 6; chatbot still open — continuing.
+
+2026-12-18 12:06:47,798 - INFO - Chatbot UI present without Save/Next at step 7 — answering radios/inputs first.
+
+2026-12-18 12:06:47,798 - INFO - Processing chatbot step 7...
+
+2026-12-18 12:06:47,798 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 7 for Project Manager
+
+2026-12-18 12:06:51,954 - INFO - AI Answer for 'How many years of experience do you have in .Net?...': 5
+
+2026-12-18 12:06:51,955 - INFO - [CHATBOT Q&A] Job: Project Manager @ Tetherfi Technologies
+
+2026-12-18 12:06:51,955 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in .Net?
+
+2026-12-18 12:06:51,956 - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-18 12:06:51,979 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 12:06:52,634 - INFO - Skipping unmatched skill chips (8) for Q: How many years of experience do you have in .Net?
+
+2026-12-18 12:06:52,635 - INFO - PAUSING 15 seconds at step 7 - please verify answers on screen...
+
+2026-12-18 12:07:07,643 - INFO - Resuming - clicking save/next button at step 7
+
+2026-12-18 12:07:07,663 - INFO - No Save/Next at step 7; chatbot still open — continuing.
+
+2026-12-18 12:07:09,688 - INFO - Chatbot UI present without Save/Next at step 8 — answering radios/inputs first.
+
+2026-12-18 12:07:09,688 - INFO - Processing chatbot step 8...
+
+2026-12-18 12:07:09,689 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 8 for Project Manager
+
+2026-12-18 12:07:13,856 - INFO - AI Answer for 'How many years of experience do you have in .Net?...': 5
+
+2026-12-18 12:07:13,857 - INFO - [CHATBOT Q&A] Job: Project Manager @ Tetherfi Technologies
+
+2026-12-18 12:07:13,857 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in .Net?
+
+2026-12-18 12:07:13,858 - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-18 12:07:13,874 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 12:07:14,293 - INFO - Skipping unmatched skill chips (8) for Q: How many years of experience do you have in .Net?
+
+2026-12-18 12:07:14,293 - INFO - PAUSING 15 seconds at step 8 - please verify answers on screen...
+
+2026-12-18 12:07:29,296 - INFO - Resuming - clicking save/next button at step 8
+
+2026-12-18 12:07:29,317 - INFO - No Save/Next at step 8; chatbot still open — continuing.
+
+2026-12-18 12:07:31,339 - INFO - Chatbot UI present without Save/Next at step 9 — answering radios/inputs first.
+
+2026-12-18 12:07:31,339 - INFO - Processing chatbot step 9...
+
+2026-12-18 12:07:31,339 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 9 for Project Manager
+
+2026-12-18 12:07:36,055 - INFO - AI Answer for 'How many years of experience do you have in .Net?...': 5
+
+2026-12-18 12:07:36,056 - INFO - [CHATBOT Q&A] Job: Project Manager @ Tetherfi Technologies
+
+2026-12-18 12:07:36,057 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in .Net?
+
+2026-12-18 12:07:36,057 - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-18 12:07:36,069 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 12:07:37,382 - INFO - Skipping unmatched skill chips (8) for Q: How many years of experience do you have in .Net?
+
+2026-12-18 12:07:37,383 - INFO - PAUSING 15 seconds at step 9 - please verify answers on screen...
+
+2026-12-18 12:07:52,383 - INFO - Resuming - clicking save/next button at step 9
+
+2026-12-18 12:07:52,511 - INFO - No Save/Next at step 9; chatbot still open — continuing.
+
+2026-12-18 12:07:54,536 - INFO - Chatbot UI present without Save/Next at step 10 — answering radios/inputs first.
+
+2026-12-18 12:07:54,537 - INFO - Processing chatbot step 10...
+
+2026-12-18 12:07:54,537 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 10 for Project Manager
+
+2026-12-18 12:08:01,754 - INFO - AI Answer for 'How many years of experience do you have in .Net?...': 5
+
+2026-12-18 12:08:01,755 - INFO - [CHATBOT Q&A] Job: Project Manager @ Tetherfi Technologies
+
+2026-12-18 12:08:01,755 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in .Net?
+
+2026-12-18 12:08:01,755 - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-18 12:08:01,775 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 12:08:04,519 - INFO - Skipping unmatched skill chips (8) for Q: How many years of experience do you have in .Net?
+
+2026-12-18 12:08:04,519 - INFO - PAUSING 15 seconds at step 10 - please verify answers on screen...
+
+2026-12-18 12:08:19,525 - INFO - Resuming - clicking save/next button at step 10
+
+2026-12-18 12:08:19,629 - INFO - No Save/Next at step 10; chatbot still open — continuing.
+
+2026-12-18 12:08:21,659 - INFO - Chatbot UI present without Save/Next at step 11 — answering radios/inputs first.
+
+2026-12-18 12:08:21,660 - INFO - Processing chatbot step 11...
+
+2026-12-18 12:08:21,660 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 11 for Project Manager
+
+2026-12-18 12:08:27,662 - INFO - AI Answer for 'How many years of experience do you have in .Net?...': 5
+
+2026-12-18 12:08:27,663 - INFO - [CHATBOT Q&A] Job: Project Manager @ Tetherfi Technologies
+
+2026-12-18 12:08:27,663 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in .Net?
+
+2026-12-18 12:08:27,663 - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-18 12:08:27,676 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 12:08:30,432 - INFO - Skipping unmatched skill chips (8) for Q: How many years of experience do you have in .Net?
+
+2026-12-18 12:08:30,432 - INFO - PAUSING 15 seconds at step 11 - please verify answers on screen...
+
+2026-12-18 12:08:45,441 - INFO - Resuming - clicking save/next button at step 11
+
+2026-12-18 12:08:45,463 - INFO - No Save/Next at step 11; chatbot still open — continuing.
+
+2026-12-18 12:08:47,491 - INFO - Chatbot UI present without Save/Next at step 12 — answering radios/inputs first.
+
+2026-12-18 12:08:47,491 - INFO - Processing chatbot step 12...
+
+2026-12-18 12:08:47,492 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 12 for Project Manager
+
+2026-12-18 12:08:52,134 - INFO - AI Answer for 'How many years of experience do you have in .Net?...': 5
+
+2026-12-18 12:08:52,134 - INFO - [CHATBOT Q&A] Job: Project Manager @ Tetherfi Technologies
+
+2026-12-18 12:08:52,134 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in .Net?
+
+2026-12-18 12:08:52,135 - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-18 12:08:52,144 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 12:08:53,567 - INFO - Skipping unmatched skill chips (8) for Q: How many years of experience do you have in .Net?
+
+2026-12-18 12:08:53,568 - INFO - PAUSING 15 seconds at step 12 - please verify answers on screen...
+
+2026-12-18 12:09:08,575 - INFO - Resuming - clicking save/next button at step 12
+
+2026-12-18 12:09:08,615 - INFO - No Save/Next at step 12; chatbot still open — continuing.
+
+2026-12-18 12:09:10,645 - INFO - Chatbot UI present without Save/Next at step 13 — answering radios/inputs first.
+
+2026-12-18 12:09:10,646 - INFO - Processing chatbot step 13...
+
+2026-12-18 12:09:10,646 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 13 for Project Manager
+
+2026-12-18 12:09:15,898 - INFO - AI Answer for 'How many years of experience do you have in .Net?...': 5
+
+2026-12-18 12:09:15,899 - INFO - [CHATBOT Q&A] Job: Project Manager @ Tetherfi Technologies
+
+2026-12-18 12:09:15,899 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in .Net?
+
+2026-12-18 12:09:15,899 - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-18 12:09:15,912 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 12:09:17,430 - INFO - Skipping unmatched skill chips (8) for Q: How many years of experience do you have in .Net?
+
+2026-12-18 12:09:17,431 - INFO - PAUSING 15 seconds at step 13 - please verify answers on screen...
+
+2026-12-18 12:09:32,439 - INFO - Resuming - clicking save/next button at step 13
+
+2026-12-18 12:09:32,478 - INFO - No Save/Next at step 13; chatbot still open — continuing.
+
+2026-12-18 12:09:34,509 - INFO - Chatbot UI present without Save/Next at step 14 — answering radios/inputs first.
+
+2026-12-18 12:09:34,509 - INFO - Processing chatbot step 14...
+
+2026-12-18 12:09:34,509 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 14 for Project Manager
+
+2026-12-18 12:09:39,042 - INFO - AI Answer for 'How many years of experience do you have in .Net?...': 5
+
+2026-12-18 12:09:39,042 - INFO - [CHATBOT Q&A] Job: Project Manager @ Tetherfi Technologies
+
+2026-12-18 12:09:39,042 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in .Net?
+
+2026-12-18 12:09:39,043 - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-18 12:09:39,052 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 12:09:40,680 - INFO - Skipping unmatched skill chips (8) for Q: How many years of experience do you have in .Net?
+
+2026-12-18 12:09:40,681 - INFO - PAUSING 15 seconds at step 14 - please verify answers on screen...
+
+2026-12-18 12:09:55,685 - INFO - Resuming - clicking save/next button at step 14
+
+2026-12-18 12:09:55,701 - INFO - No Save/Next at step 14; chatbot still open — continuing.
+
+2026-12-18 12:09:57,726 - INFO - Chatbot UI present without Save/Next at step 15 — answering radios/inputs first.
+
+2026-12-18 12:09:57,727 - INFO - Processing chatbot step 15...
+
+2026-12-18 12:09:57,727 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 15 for Project Manager
+
+2026-12-18 12:10:01,875 - INFO - AI Answer for 'How many years of experience do you have in .Net?...': 5
+
+2026-12-18 12:10:01,902 - INFO - [CHATBOT Q&A] Job: Project Manager @ Tetherfi Technologies
+
+2026-12-18 12:10:01,902 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in .Net?
+
+2026-12-18 12:10:01,903 - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-18 12:10:01,909 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-18 12:10:03,016 - INFO - Skipping unmatched skill chips (8) for Q: How many years of experience do you have in .Net?
+
+2026-12-18 12:10:03,016 - INFO - PAUSING 15 seconds at step 15 - please verify answers on screen...
+
+2026-12-18 12:10:18,023 - INFO - Resuming - clicking save/next button at step 15
+
+2026-12-18 12:10:18,059 - INFO - No Save/Next at step 15; chatbot still open — continuing.
+
+2026-12-18 12:10:23,215 - INFO - ⚡ FORCE-APPLY progress: 12/20 in-portal applications completed.
+
+2026-12-18 12:10:23,215 - INFO - ✅ Submission successful (applied-internal). [Page 4/170 - 2.4%]
+
+2026-12-18 12:10:23,215 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 4/170 - 2.4%]: Project Manager
+
+2026-12-18 12:10:23,231 - INFO - 
+
+2026-12-18 12:10:23,233 - INFO - [Page 4/170 - 2.4%] Navigating to job: https://www.naukri.com/job-listings-lead-delivery-omega-healthcare-management-services-pvt-ltd-bengaluru-5-to-8-years-111226916149
+
+2026-12-18 12:10:23,233 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-lead-delivery-omega-healthcare-management-services-pvt-ltd-bengaluru-5-to-8-years-111226916149
+
+2026-12-18 12:10:23,236 - INFO - Human pace: waiting 119s before the next job (after an application)
+
+2026-12-18 12:12:32,072 - INFO - ⚡ FORCE-APPLY [13/20]: bypassing suitability/match for 'LEAD - DELIVERY' at 'Omega Healthcare'.
+
+2026-12-18 12:12:32,178 - INFO - ⏭️ ALREADY DONE [Page 4/170 - 2.4%]: 'LEAD - DELIVERY' @ 'Omega Healthcare'
+
+2026-12-18 12:12:32,193 - INFO - Reached 60-minute cycle limit. Stopping to leave jobs for tomorrow.
+
+2026-12-18 12:12:32,193 - INFO - PAGE COMPLETED: 'Head of India Delivery' Page 1 (Page 4 of 10) done -> next cycle starts Page 2
+
+2026-12-18 12:12:32,193 - INFO - Reached 60-minute cycle limit. Stopping to leave jobs for tomorrow.
+
+2026-12-18 12:12:32,193 - INFO - 🔊 VERBAL AUDIO ALERT: Page 1 completed. Next cycle will use Page 2.
+
+2026-12-18 12:12:32,198 - INFO - Reached 60-minute cycle limit. Stopping to leave jobs for tomorrow.
+
+2026-12-18 12:12:32,198 - INFO - Task completed.
+
+2026-12-18 12:12:32,198 - INFO - 🔊 VERBAL AUDIO ALERT: Execution cycle completed. Applied to 12 jobs.
+
+2026-12-18 12:12:32,201 - INFO - 
+============================================================
+           NAUKRI AUTOMATION EXECUTION SUMMARY           
+============================================================
+ Login Status            : Reused Active Session
+ NVIDIA AI Usage         : 120/120 Successful
+ Target Max Jobs / Cycle : 500
+ Pages Processed         : 2, 2, 3, 4
+ Keywords Searched       : Head of India Delivery (Page 2), Head of India Delivery (Page 2), Head of India Delivery (Page 3), Head of India Delivery (Page 4)
+ Total Job Cards Found   : 80
+ Valid Search URLs       : 80
+ Successfully Applied    : 12 (Internal: 12, External: 0)
+ Already Applied         : 27
+ Skipped / Filtered      : 37
+ Duplicates Blocked      : 5
+============================================================
+ APPLIED JOBS DETAILS:
+   1. DELIVERY HEAD @ Alpharithm Technologies [skipped-no-button]
+   2. Delivery Head : Automotive @ Cyient [applied-internal]
+   3. Head - Delivery ( Ai & Automation ) @ Leading Client [applied-internal]
+   4. Delivery Head - Telecom @ Capgemini [applied-internal]
+   5. Zone Delivery Head @ Capgemini [skipped-no-button]
+   6. Delivery head @ Vrinda Global [applied-internal]
+   7. Delivery Head @ Airo Digital Labs [skipped-no-button]
+   8. Head of Delivery @ Msh Business Consulting [applied-internal]
+   9. Delivery Head - Energy & Utilities @ Capgemini [applied-internal]
+   10. Technical Delivery Head @ Talentship [skipped-no-button]
+   11. Head – North America Delivery Success, Talent & AI @ Saasworx Consulting [skipped-no-button]
+   12. Delivery Head @ Airo Digital Labs [skipped-no-button]
+   13. Delivery Head @ Telemerge It Services [skipped-no-button]
+   14. PPC Delivery Head @ E2M Solutions [skipped-no-button]
+   15. Training Delivery Head: @ Sgsa India [skipped-no-button]
+   16. Delivery Head (CPL) @ Adz Junction Media [skipped-no-button]
+   17. AVP - SCM Delivery Head @ Leading Client [applied-internal]
+   18. DELIVERY HEAD @ Alpharithm Technologies [skipped-no-button]
+   19. Head Of Delivery @ TRooTech [applied-internal]
+   20. Zone Delivery Head @ Capgemini [skipped-no-button]
+   21. Delivery Head @ Airo Digital Labs [skipped-no-button]
+   22. Technical Delivery Head @ Talentship [skipped-no-button]
+   23. Head – North America Delivery Success, Talent & AI @ Saasworx Consulting [skipped-no-button]
+   24. Delivery Head @ Airo Digital Labs [skipped-no-button]
+   25. Delivery Head @ Telemerge It Services [skipped-no-button]
+   26. Delivery Head- US staffing @ Kaizen internal [applied-internal]
+   27. Delivery Head- US staffing @ Kaizen internal [skipped-duplicate]
+   28. PPC Delivery Head @ E2M Solutions [skipped-no-button]
+   29. Training Delivery Head: @ Sgsa India [skipped-no-button]
+   30. Delivery Head (CPL) @ Adz Junction Media [skipped-no-button]
+   31. DELIVERY HEAD @ Alpharithm Technologies [skipped-no-button]
+   32. Zone Delivery Head @ Capgemini [skipped-no-button]
+   33. Delivery Head @ Airo Digital Labs [skipped-no-button]
+   34. Technical Delivery Head @ Talentship [skipped-no-button]
+   35. Head of Delivery AI Engineer @ Novotree Minds Consulting [applied-internal]
+   36. Head – North America Delivery Success, Talent & AI @ Saasworx Consulting [skipped-no-button]
+   37. Delivery Head @ Airo Digital Labs [skipped-no-button]
+   38. Delivery Head @ Telemerge It Services [skipped-no-button]
+   39. LEAD - DELIVERY @ Omega Healthcare [applied-internal]
+   40. Delivery Head- US staffing @ Kaizen internal [skipped-duplicate]
+   41. LEAD - DELIVERY @ Omega Healthcare [skipped-duplicate]
+   42. PPC Delivery Head @ E2M Solutions [skipped-no-button]
+   43. Training Delivery Head: @ Sgsa India [skipped-no-button]
+   44. Delivery Head (CPL) @ Adz Junction Media [skipped-no-button]
+   45. DELIVERY HEAD @ Alpharithm Technologies [skipped-no-button]
+   46. Zone Delivery Head @ Capgemini [skipped-no-button]
+   47. Delivery Head @ Airo Digital Labs [skipped-no-button]
+   48. Technical Delivery Head @ Talentship [skipped-no-button]
+   49. Head – North America Delivery Success, Talent & AI @ Saasworx Consulting [skipped-no-button]
+   50. Delivery Head @ Airo Digital Labs [skipped-no-button]
+   51. Delivery Head @ Telemerge It Services [skipped-no-button]
+   52. Delivery Head- US staffing @ Kaizen internal [skipped-duplicate]
+   53. Project Manager @ Tetherfi Technologies [applied-internal]
+   54. LEAD - DELIVERY @ Omega Healthcare [skipped-duplicate]
+============================================================
+ CHATBOT QUESTIONS & ANSWERS:
+   1. [Delivery Head : Automotive @ Cyient]
+      Q: What is your functional area?
+      A: marketing
+   2. [Delivery Head : Automotive @ Cyient]
+      Q: What is your functional area?
+      A: marketing
+   3. [Delivery Head : Automotive @ Cyient]
+      Q: What is your functional area?
+      A: marketing
+   4. [Delivery Head : Automotive @ Cyient]
+      Q: What is your functional area?
+      A: marketing
+   5. [Delivery Head : Automotive @ Cyient]
+      Q: What is your functional area?
+      A: marketing
+   6. [Delivery Head : Automotive @ Cyient]
+      Q: What is your functional area?
+      A: marketing
+   7. [Delivery Head : Automotive @ Cyient]
+      Q: What is your functional area?
+      A: marketing
+   8. [Delivery Head : Automotive @ Cyient]
+      Q: What is your functional area?
+      A: marketing
+   9. [Delivery Head : Automotive @ Cyient]
+      Q: What is your functional area?
+      A: marketing
+   10. [Delivery Head : Automotive @ Cyient]
+      Q: What is your functional area?
+      A: marketing
+   11. [Delivery Head : Automotive @ Cyient]
+      Q: What is your functional area?
+      A: marketing
+   12. [Delivery Head : Automotive @ Cyient]
+      Q: What is your functional area?
+      A: marketing
+   13. [Delivery Head : Automotive @ Cyient]
+      Q: What is your functional area?
+      A: marketing
+   14. [Delivery Head : Automotive @ Cyient]
+      Q: What is your functional area?
+      A: marketing
+   15. [Delivery Head : Automotive @ Cyient]
+      Q: What is your functional area?
+      A: marketing
+   16. [Delivery head @ Vrinda Global]
+      Q: Which financial planning or treasury tools have you used?
+      A: Record to Report
+   17. [Delivery head @ Vrinda Global]
+      Q: Which financial planning or treasury tools have you used?
+      A: Record to Report
+   18. [Delivery head @ Vrinda Global]
+      Q: Which financial planning or treasury tools have you used?
+      A: Record to Report
+   19. [Delivery head @ Vrinda Global]
+      Q: Which financial planning or treasury tools have you used?
+      A: Record to Report
+   20. [Delivery head @ Vrinda Global]
+      Q: Which financial planning or treasury tools have you used?
+      A: Record to Report
+   21. [Delivery head @ Vrinda Global]
+      Q: Which financial planning or treasury tools have you used?
+      A: Record to Report
+   22. [Delivery head @ Vrinda Global]
+      Q: Which financial planning or treasury tools have you used?
+      A: Record to Report
+   23. [Delivery head @ Vrinda Global]
+      Q: Which financial planning or treasury tools have you used?
+      A: Record to Report
+   24. [Delivery head @ Vrinda Global]
+      Q: Which financial planning or treasury tools have you used?
+      A: Record to Report
+   25. [Delivery head @ Vrinda Global]
+      Q: Which financial planning or treasury tools have you used?
+      A: Record to Report
+   26. [Delivery head @ Vrinda Global]
+      Q: Which financial planning or treasury tools have you used?
+      A: Record to Report
+   27. [Delivery head @ Vrinda Global]
+      Q: Which financial planning or treasury tools have you used?
+      A: Record to Report
+   28. [Delivery head @ Vrinda Global]
+      Q: Which financial planning or treasury tools have you used?
+      A: Record to Report
+   29. [Delivery head @ Vrinda Global]
+      Q: Which financial planning or treasury tools have you used?
+      A: Record to Report
+   30. [Delivery head @ Vrinda Global]
+      Q: Which financial planning or treasury tools have you used?
+      A: Record to Report
+   31. [Head Of Delivery @ TRooTech]
+      Q: How Many years of experience do you have with leading delivery across multiple client accounts ?
+      A: 20
+   32. [Head Of Delivery @ TRooTech]
+      Q: How Many years of experience do you have with leading delivery across multiple client accounts ?
+      A: 20
+   33. [Head Of Delivery @ TRooTech]
+      Q: How Many years of experience do you have with leading delivery across multiple client accounts ?
+      A: 18
+   34. [Head Of Delivery @ TRooTech]
+      Q: How Many years of experience do you have with leading delivery across multiple client accounts ?
+      A: 20
+   35. [Head Of Delivery @ TRooTech]
+      Q: How Many years of experience do you have with leading delivery across multiple client accounts ?
+      A: 18
+   36. [Head Of Delivery @ TRooTech]
+      Q: How Many years of experience do you have with leading delivery across multiple client accounts ?
+      A: 20
+   37. [Head Of Delivery @ TRooTech]
+      Q: How Many years of experience do you have with leading delivery across multiple client accounts ?
+      A: 20
+   38. [Head Of Delivery @ TRooTech]
+      Q: How Many years of experience do you have with leading delivery across multiple client accounts ?
+      A: 20
+   39. [Head Of Delivery @ TRooTech]
+      Q: How Many years of experience do you have with leading delivery across multiple client accounts ?
+      A: 20
+   40. [Head Of Delivery @ TRooTech]
+      Q: How Many years of experience do you have with leading delivery across multiple client accounts ?
+      A: 20
+   41. [Head Of Delivery @ TRooTech]
+      Q: How Many years of experience do you have with leading delivery across multiple client accounts ?
+      A: 20
+   42. [Head Of Delivery @ TRooTech]
+      Q: How Many years of experience do you have with leading delivery across multiple client accounts ?
+      A: 20
+   43. [Head Of Delivery @ TRooTech]
+      Q: How Many years of experience do you have with leading delivery across multiple client accounts ?
+      A: 20
+   44. [Head Of Delivery @ TRooTech]
+      Q: How Many years of experience do you have with leading delivery across multiple client accounts ?
+      A: 20
+   45. [Head Of Delivery @ TRooTech]
+      Q: How Many years of experience do you have with leading delivery across multiple client accounts ?
+      A: 20
+   46. [Project Manager @ Tetherfi Technologies]
+      Q: How many years of experience do you have in .Net?
+      A: 5
+   47. [Project Manager @ Tetherfi Technologies]
+      Q: How many years of experience do you have in .Net?
+      A: 5
+   48. [Project Manager @ Tetherfi Technologies]
+      Q: How many years of experience do you have in .Net?
+      A: 5
+   49. [Project Manager @ Tetherfi Technologies]
+      Q: How many years of experience do you have in .Net?
+      A: 5
+   50. [Project Manager @ Tetherfi Technologies]
+      Q: How many years of experience do you have in .Net?
+      A: 5
+   51. [Project Manager @ Tetherfi Technologies]
+      Q: How many years of experience do you have in .Net?
+      A: 5
+   52. [Project Manager @ Tetherfi Technologies]
+      Q: How many years of experience do you have in .Net?
+      A: 5
+   53. [Project Manager @ Tetherfi Technologies]
+      Q: How many years of experience do you have in .Net?
+      A: 5
+   54. [Project Manager @ Tetherfi Technologies]
+      Q: How many years of experience do you have in .Net?
+      A: 5
+   55. [Project Manager @ Tetherfi Technologies]
+      Q: How many years of experience do you have in .Net?
+      A: 5
+   56. [Project Manager @ Tetherfi Technologies]
+      Q: How many years of experience do you have in .Net?
+      A: 5
+   57. [Project Manager @ Tetherfi Technologies]
+      Q: How many years of experience do you have in .Net?
+      A: 5
+   58. [Project Manager @ Tetherfi Technologies]
+      Q: How many years of experience do you have in .Net?
+      A: 5
+   59. [Project Manager @ Tetherfi Technologies]
+      Q: How many years of experience do you have in .Net?
+      A: 5
+   60. [Project Manager @ Tetherfi Technologies]
+      Q: How many years of experience do you have in .Net?
+      A: 5
+============================================================
+
+
+2026-12-18 12:12:32,202 - INFO - Navigating to application history page...
+
+2026-12-18 12:12:32,631 - INFO - Automation finished. Closing the browser.
+

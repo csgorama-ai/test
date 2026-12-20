@@ -1,0 +1,33 @@
+2026-09-23 17:35:29,706 - INFO - Starting Naukri Jobs Automation...
+2026-09-23 17:35:29,706 - INFO - 🔊 VERBAL AUDIO ALERT: Starting Automation Run
+2026-09-23 17:35:30,147 - INFO - Loaded Naukri config from E:\Claudes\CRM\Configs\naukri_config.json
+2026-09-23 17:35:30,152 - ERROR - Failed to load extract_cv_text: No module named 'LinkedIn_JobsAutomation.Zlinkedin_jobs_apply'
+2026-09-23 17:35:32,159 - WARNING - Port 9222 not available. Falling back to standalone Selenium Chrome...
+2026-09-23 17:35:33,551 - INFO - Launched standalone Selenium Chrome.
+2026-09-23 17:35:38,574 - INFO - Already logged in (session cached).
+2026-09-23 17:35:38,705 - INFO - Current URL: https://www.naukri.com/mnjuser/homepage
+2026-09-23 17:35:38,707 - INFO - Opening fresh tab for search URL: https://www.naukri.com/head-or-vp-or-director-or-president-jobs?k=head%20or%20vp%20or%20director%20or%20president&nignbevent_src=jobsearchDeskGNB&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-23 17:35:46,015 - INFO - Waiting for page to load...
+2026-09-23 17:35:56,042 - INFO - Already logged in. Proceeding...
+2026-09-23 17:36:01,104 - WARNING - Could not load category_limits from config: cannot access local variable 'json' where it is not associated with a value
+2026-09-23 17:36:01,104 - INFO - Setting: Applying up to 500 jobs per cycle.
+2026-09-23 17:36:01,104 - WARNING - Could not load search_keywords from common config: [Errno 2] No such file or directory: 'e:\\Claudes\\LinkedIn_JobsAutomation\\common_keywords.json'
+2026-09-23 17:36:01,104 - INFO - Using Active Search Combinations (Multi-Keyword): ['Director', 'Vice President', 'Head', 'Delivery', 'Operations', 'GCC', 'AI']
+2026-09-23 17:36:01,107 - INFO - 
+    ============================================================
+2026-09-23 17:36:01,107 - INFO - 🔍 SEARCH COMBINATION [2/7]: 'Vice President'
+2026-09-23 17:36:01,107 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 1
+2026-09-23 17:36:01,107 - INFO - ============================================================
+2026-09-23 17:36:01,108 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 1 for Vice President
+2026-09-23 17:36:01,541 - INFO - 🌐 Navigating to Target Page 1: https://www.naukri.com/vice-president-jobs?k=Vice%20President&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-23 17:36:07,381 - INFO - Confirmed UI Page: Page 1 (matches DB)
+2026-09-23 17:36:07,393 - INFO - Combination 'Vice President' - Page 1: Found 20 total job cards.
+2026-09-23 17:36:09,178 - INFO - Combination 'Vice President' - Page 1: Extracted 20 suitable job URLs to process.
+2026-09-23 17:36:09,325 - INFO - 📄 PAGE ADVANCED EARLY: 'Vice President' Page 1 -> next cycle Page 32
+2026-09-23 17:36:09,325 - ERROR - Failed during execution: name 'matched_limit' is not defined
+Traceback (most recent call last):
+  File "E:\Claudes\Naukri_Automation\src\naukri_apply_jobs.py", line 563, in main
+    if category_jobs_applied.get(combination_query, 0) >= matched_limit:
+                                                          ^^^^^^^^^^^^^
+NameError: name 'matched_limit' is not defined
+2026-09-23 17:36:09,328 - INFO - Automation finished. Leaving browser open.

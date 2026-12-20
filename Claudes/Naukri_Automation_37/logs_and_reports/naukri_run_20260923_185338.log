@@ -1,0 +1,29 @@
+2026-09-23 18:53:38,330 - INFO - Starting Naukri Jobs Automation...
+2026-09-23 18:53:38,331 - INFO - 🔊 VERBAL AUDIO ALERT: Starting Automation Run
+2026-09-23 18:53:38,771 - INFO - Loaded Naukri config from E:\Claudes\CRM\Configs\naukri_config.json
+2026-09-23 18:53:42,741 - INFO - Successfully loaded CV text for AI form filling.
+2026-09-23 18:53:44,747 - WARNING - Port 9222 not available. Falling back to standalone Selenium Chrome...
+2026-09-23 18:53:52,679 - ERROR - Failed to launch standalone Chrome: Message: session not created: Chrome failed to start: crashed.
+  (session not created: DevToolsActivePort file doesn't exist)
+  (The process started from chrome location C:\Program Files (x86)\Google\Chrome\Application\chrome.exe is no longer running, so ChromeDriver is assuming that Chrome has crashed.); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f3d11035+5a95]
+	chromedriver!(No symbol) [0x7ff6f3c32c70]
+	chromedriver!(No symbol) [0x7ff6f3a54a7d]
+	chromedriver!(No symbol) [0x7ff6f3a97818]
+	chromedriver!(No symbol) [0x7ff6f3a92943]
+	chromedriver!(No symbol) [0x7ff6f3ae795f]
+	chromedriver!(No symbol) [0x7ff6f3ae71c6]
+	chromedriver!(No symbol) [0x7ff6f3aa1d02]
+	chromedriver!(No symbol) [0x7ff6f3aa2b13]
+	chromedriver!GetHandleVerifier [0x7ff6f4131411+425e71]
+	chromedriver!GetHandleVerifier [0x7ff6f415ca47+4514a7]
+	chromedriver!GetHandleVerifier [0x7ff6f415094e+4453ae]
+	chromedriver!GetHandleVerifier [0x7ff6f3e0bf6e+1009ce]
+	chromedriver!(No symbol) [0x7ff6f3c40a05]
+	chromedriver!(No symbol) [0x7ff6f3c3bcf4]
+	chromedriver!(No symbol) [0x7ff6f3c3be84]
+	chromedriver!(No symbol) [0x7ff6f3c266ac]
+	KERNEL32!BaseThreadInitThunk [0x7ffe54107374+14]
+	ntdll!RtlUserThreadStart [0x7ffe54cbcc91+21]
+

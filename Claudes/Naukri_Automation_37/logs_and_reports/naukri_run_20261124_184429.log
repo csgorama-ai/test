@@ -1,0 +1,586 @@
+2026-11-24 18:44:29,855 - INFO - Starting Naukri Jobs Automation...
+
+2026-11-24 18:44:30,115 - INFO - 🔊 VERBAL AUDIO ALERT: Starting Automation Run
+
+2026-11-24 18:44:32,205 - INFO - Loaded Naukri config from E:\Claudes\CRM\Configs\naukri_config.json
+
+2026-11-24 18:45:18,733 - INFO - Successfully loaded CV text for AI form filling.
+
+2026-11-24 18:45:18,906 - INFO - Firefox Marionette already listening on port 2828; attaching.
+
+2026-11-24 18:46:09,942 - INFO - Attached Selenium to Firefox (Marionette 2828).
+
+2026-11-24 18:46:09,980 - INFO - Current URL: https://www.naukri.com/mnjuser/homepage
+
+2026-11-24 18:46:10,072 - INFO - Opening fresh tab for search URL: https://www.naukri.com/
+
+2026-11-24 18:46:17,789 - INFO - Waiting for page to load...
+
+2026-11-24 18:46:23,212 - INFO - Already logged in. Proceeding...
+
+2026-11-24 18:46:23,331 - INFO - Setting: Applying up to 500 jobs per cycle.
+
+2026-11-24 18:46:23,831 - INFO - Setting: Cycle time limit 60 minutes (leave inventory for tomorrow).
+
+2026-11-24 18:46:24,436 - INFO - Setting: First 20 in-portal (Naukri-only) jobs will be applied irrespective of suitability/match percentage.
+
+2026-11-24 18:46:25,034 - INFO - Using Active Search Combinations (Multi-Keyword): ['Vice President Operations', 'VP Operations', 'Director Operations', 'Head of Operations', 'Delivery Director', 'Director of Delivery', 'Head of Delivery', 'Service Delivery Director', 'Program Director', 'Director Program Management', 'Portfolio Director', 'Head of PMO', 'PMO Head', 'PMO Director', 'Head of GCC', 'GCC Director', 'GCC Head', 'Head of Global Capability Center', 'Head of Global Capability Centre', 'GCC India Head', 'Offshore Delivery Head', 'Head of GBS', 'GBS Director', 'GBS Head', 'Head of Global Business Services', 'Global Business Services Director', 'Head of Shared Services', 'Shared Services Director', 'Head of Captive Center', 'Captive Center Head', 'Chief Operating Officer', 'COO', 'Chief Information Officer', 'CIO', 'Chief Executive Officer', 'CEO', 'Chief Human Resources Officer', 'CHRO', 'Chief People Officer', 'CPO', 'AI Practice Head', 'Head of AI', 'AI Delivery Director', 'GenAI Program Director', 'Head of Generative AI', 'Practice Head']
+
+2026-11-24 18:46:25,409 - INFO - 
+    ============================================================
+
+2026-11-24 18:46:25,444 - INFO - 🔍 SEARCH COMBINATION [1/46]: 'Vice President Operations'
+
+2026-11-24 18:46:25,447 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 1
+
+2026-11-24 18:46:25,453 - INFO - ============================================================
+
+2026-11-24 18:46:25,456 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 1 for Vice President Operations
+
+2026-11-24 18:46:26,147 - INFO - 🌐 Navigating to Target Page 1: https://www.naukri.com/vice-president-operations-jobs?k=Vice%20President%20Operations
+
+2026-11-24 18:46:32,449 - INFO - Confirmed UI Page: Page 1 (matches DB)
+
+2026-11-24 18:46:32,611 - INFO - Combination 'Vice President Operations' - Page 1: Found 20 total job cards.
+
+2026-11-24 18:46:33,014 - INFO - ❌ SKIPPED [Page 1/46 - 2.2%]: Definite Exclusion: 'operations' ('Vice President (VP)- Operations')
+
+2026-11-24 18:46:33,245 - INFO - ❌ SKIPPED [Page 1/46 - 2.2%]: Definite Exclusion: 'operations' ('Vice President Operations (Knits Garments) @ Karnataka')
+
+2026-11-24 18:46:33,779 - INFO - ❌ SKIPPED [Page 1/46 - 2.2%]: Definite Exclusion: 'operations' ('Vice President Operations')
+
+2026-11-24 18:46:34,362 - INFO - ❌ SKIPPED [Page 1/46 - 2.2%]: Definite Exclusion: 'operations' ('Vice President- Operations')
+
+2026-11-24 18:46:34,590 - INFO - ❌ SKIPPED [Page 1/46 - 2.2%]: Definite Exclusion: 'operations' ('Vice President- Operations')
+
+2026-11-24 18:46:34,901 - INFO - ❌ SKIPPED [Page 1/46 - 2.2%]: Definite Exclusion: 'operations' ('Operations Client Operations Vice President')
+
+2026-11-24 18:46:35,187 - INFO - ❌ SKIPPED [Page 1/46 - 2.2%]: Definite Exclusion: 'medical' ('Assistant Vice President / Manager - Medical Business Operation')
+
+2026-11-24 18:46:35,404 - INFO - ❌ SKIPPED [Page 1/46 - 2.2%]: Definite Exclusion: 'medical' ('Assistant Vice President / Manager - Medical Business Operation')
+
+2026-11-24 18:46:35,605 - INFO - ❌ SKIPPED [Page 1/46 - 2.2%]: Definite Exclusion: 'medical' ('Assistant Vice President/Manager - Medical Business Operation')
+
+2026-11-24 18:46:35,841 - INFO - ❌ SKIPPED [Page 1/46 - 2.2%]: Definite Exclusion: 'medical' ('Assistant Vice President / Manager - Medical Business Operation')
+
+2026-11-24 18:46:36,035 - INFO - ❌ SKIPPED [Page 1/46 - 2.2%]: Definite Exclusion: 'medical' ('Assistant Vice President/Manager - Medical Business Operation')
+
+2026-11-24 18:46:36,218 - INFO - ❌ SKIPPED [Page 1/46 - 2.2%]: Definite Exclusion: 'medical' ('Assistant Vice President/Manager - Medical Business Operation')
+
+2026-11-24 18:46:36,427 - INFO - ❌ SKIPPED [Page 1/46 - 2.2%]: Definite Exclusion: 'operations' ('Vice President /Associate Vice President -Operations')
+
+2026-11-24 18:46:36,706 - INFO - ❌ SKIPPED [Page 1/46 - 2.2%]: Definite Exclusion: 'medical' ('Assistant Vice President/Manager - Medical Business Operation')
+
+2026-11-24 18:46:36,844 - INFO - ❌ SKIPPED [Page 1/46 - 2.2%]: Definite Exclusion: 'medical' ('Associate Vice President Operations - Medical Coding')
+
+2026-11-24 18:46:37,149 - INFO - ❌ SKIPPED [Page 1/46 - 2.2%]: Definite Exclusion: 'operations' ('Senior Vice President, Operations & Business Excellence')
+
+2026-11-24 18:47:08,489 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Customer Operation - Utility (Vice President)' (gatekeeper passed).
+
+2026-11-24 18:47:08,598 - INFO - ❌ SKIPPED [Page 1/46 - 2.2%]: Definite Exclusion: 'operations' ('Vice President Operations')
+
+2026-11-24 18:47:08,741 - INFO - ❌ SKIPPED [Page 1/46 - 2.2%]: Definite Exclusion: 'medical' ('Assistant Vice President/Manager - Medical Business Operation')
+
+2026-11-24 18:47:08,874 - INFO - ❌ SKIPPED [Page 1/46 - 2.2%]: Definite Exclusion: 'medical' ('Assistant Vice President/Manager - Medical Business Operation')
+
+2026-11-24 18:47:08,927 - INFO - Combination 'Vice President Operations' - Page 1: Extracted 1 suitable job URLs to process.
+
+2026-11-24 18:47:09,279 - INFO - 📄 PAGE ADVANCED EARLY: 'Vice President Operations' Page 1 -> next cycle Page 6
+
+2026-11-24 18:47:09,334 - INFO - Already applied to job ID 181126031111 / URL https://www.naukri.com/job-listings-customer-operation-utility-vice-president-mancer-consulting-services-noida-pune-14-to-22-years-181126031111. Skipping.
+
+2026-11-24 18:47:09,346 - INFO - PAGE COMPLETED: 'Vice President Operations' Page 1 (Page 1 of 1) done -> next cycle starts Page 6
+
+2026-11-24 18:47:09,488 - INFO - 🔊 VERBAL AUDIO ALERT: Page 1 completed. Next cycle will use Page 6.
+
+2026-11-24 18:47:10,075 - INFO - 
+    ============================================================
+
+2026-11-24 18:47:10,239 - INFO - 🔍 SEARCH COMBINATION [2/46]: 'VP Operations'
+
+2026-11-24 18:47:10,315 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 1
+
+2026-11-24 18:47:10,458 - INFO - ============================================================
+
+2026-11-24 18:47:10,551 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 1 for VP Operations
+
+2026-11-24 18:47:11,160 - INFO - 🌐 Navigating to Target Page 1: https://www.naukri.com/vp-operations-jobs?k=VP%20Operations
+
+2026-11-24 18:47:17,409 - INFO - Confirmed UI Page: Page 1 (matches DB)
+
+2026-11-24 18:47:18,315 - INFO - Combination 'VP Operations' - Page 1: Found 20 total job cards.
+
+2026-11-24 18:47:18,773 - INFO - ❌ SKIPPED [Page 2/46 - 4.3%]: Definite Exclusion: 'operations' ('Vice President (VP)- Operations')
+
+2026-11-24 18:47:19,943 - INFO - ❌ SKIPPED [Page 2/46 - 4.3%]: Definite Exclusion: 'operations' ('General Manager Operations / VP Operation')
+
+2026-11-24 18:47:20,192 - INFO - ❌ SKIPPED [Page 2/46 - 4.3%]: Definite Exclusion: 'operations' ('AVP / VP Operations & Training')
+
+2026-11-24 18:47:20,415 - INFO - ❌ SKIPPED [Page 2/46 - 4.3%]: Definite Exclusion: 'operations' ('VP/GM/DGM - Operations')
+
+2026-11-24 18:47:20,980 - INFO - ❌ SKIPPED [Page 2/46 - 4.3%]: Definite Exclusion: 'operations' ('VP - Operations')
+
+2026-11-24 18:47:21,255 - INFO - ❌ SKIPPED [Page 2/46 - 4.3%]: Definite Exclusion: 'operations' ('VP - Operations HR Lifecycle')
+
+2026-11-24 18:47:22,009 - INFO - ❌ SKIPPED [Page 2/46 - 4.3%]: Definite Exclusion: 'operations' ('VP - US Mortgage (Title Operations)')
+
+2026-11-24 18:47:23,855 - INFO - ❌ SKIPPED [Page 2/46 - 4.3%]: Definite Exclusion: 'operations' ('Operations Expert, VP')
+
+2026-11-24 18:47:24,402 - INFO - ❌ SKIPPED [Page 2/46 - 4.3%]: Definite Exclusion: 'operations' ('VP Operations (Plant's Operations), For NCR')
+
+2026-11-24 18:47:27,710 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'VP - Operation' (gatekeeper passed).
+
+2026-11-24 18:47:28,488 - INFO - ❌ SKIPPED [Page 2/46 - 4.3%]: Definite Exclusion: 'operations' ('CEO / VP Operations / COO / Plant Head Solar')
+
+2026-11-24 18:47:28,708 - INFO - ❌ SKIPPED [Page 2/46 - 4.3%]: Definite Exclusion: 'engineering' ('VP Operations & Engineering -(Textile & Apparel)')
+
+2026-11-24 18:47:29,355 - INFO - ❌ SKIPPED [Page 2/46 - 4.3%]: Definite Exclusion: 'operations' ('TAS Operations, VP')
+
+2026-11-24 18:47:29,622 - INFO - ❌ SKIPPED [Page 2/46 - 4.3%]: Definite Exclusion: 'operations' ('Operations Operations Head')
+
+2026-11-24 18:47:30,009 - INFO - ❌ SKIPPED [Page 2/46 - 4.3%]: Definite Exclusion: 'operations' ('GM - Operations')
+
+2026-11-24 18:47:30,227 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Customer Operation - Utility (Vice President)' (gatekeeper passed).
+
+2026-11-24 18:47:30,806 - INFO - ❌ SKIPPED [Page 2/46 - 4.3%]: Definite Exclusion: 'operations' ('Vice President Operations')
+
+2026-11-24 18:47:34,027 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'General Manager' (gatekeeper passed).
+
+2026-11-24 18:47:34,406 - INFO - ❌ SKIPPED [Page 2/46 - 4.3%]: Definite Exclusion: 'hr manager' ('HR Manager')
+
+2026-11-24 18:47:34,650 - INFO - ❌ SKIPPED [Page 2/46 - 4.3%]: Definite Exclusion: 'operations' ('Head of Operations')
+
+2026-11-24 18:47:34,792 - INFO - Combination 'VP Operations' - Page 1: Extracted 3 suitable job URLs to process.
+
+2026-11-24 18:47:35,457 - INFO - 📄 PAGE ADVANCED EARLY: 'VP Operations' Page 1 -> next cycle Page 6
+
+2026-11-24 18:47:36,133 - INFO - Already applied to job ID 280126504954 / URL https://www.naukri.com/job-listings-vp-operation-plastemartjobs-mumbai-15-to-20-years-280126504954. Skipping.
+
+2026-11-24 18:47:36,556 - INFO - Already applied to job ID 181126031111 / URL https://www.naukri.com/job-listings-customer-operation-utility-vice-president-mancer-consulting-services-noida-pune-14-to-22-years-181126031111. Skipping.
+
+2026-11-24 18:47:37,141 - INFO - [Page 2/46 - 4.3%] Navigating to job: https://www.naukri.com/job-listings-general-manager-zamp-bengaluru-3-to-8-years-050226500775
+
+2026-11-24 18:47:37,737 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-general-manager-zamp-bengaluru-3-to-8-years-050226500775
+
+2026-11-24 18:47:44,397 - INFO - ⚡ FORCE-APPLY [1/20]: suitable 'General Manager' at 'Zamp' (gatekeeper passed).
+
+2026-11-24 18:47:45,353 - INFO - ❓ NO BUTTON [Page 2/46 - 4.3%]: No Apply button found. Skipping.
+
+2026-11-24 18:47:45,457 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: General Manager
+
+2026-11-24 18:47:46,829 - INFO - PAGE COMPLETED: 'VP Operations' Page 1 (Page 1 of 1) done -> next cycle starts Page 6
+
+2026-11-24 18:47:47,539 - INFO - 🔊 VERBAL AUDIO ALERT: Page 1 completed. Next cycle will use Page 6.
+
+2026-11-24 18:47:49,107 - INFO - 
+    ============================================================
+
+2026-11-24 18:47:50,178 - INFO - 🔍 SEARCH COMBINATION [3/46]: 'Director Operations'
+
+2026-11-24 18:47:50,678 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 1
+
+2026-11-24 18:47:51,656 - INFO - ============================================================
+
+2026-11-24 18:47:52,359 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 1 for Director Operations
+
+2026-11-24 18:47:54,111 - INFO - 🌐 Navigating to Target Page 1: https://www.naukri.com/director-operations-jobs?k=Director%20Operations
+
+2026-11-24 18:48:00,926 - INFO - Confirmed UI Page: Page 1 (matches DB)
+
+2026-11-24 18:48:00,999 - INFO - Combination 'Director Operations' - Page 1: Found 20 total job cards.
+
+2026-11-24 18:48:01,212 - INFO - ❌ SKIPPED [Page 3/46 - 6.5%]: Definite Exclusion: 'operations' ('Operations Director')
+
+2026-11-24 18:48:01,466 - INFO - ❌ SKIPPED [Page 3/46 - 6.5%]: Definite Exclusion: 'operations' ('Operations Director')
+
+2026-11-24 18:48:01,682 - INFO - ❌ SKIPPED [Page 3/46 - 6.5%]: Definite Exclusion: 'electronics' ('Director-Operations-Electronics-MNC- KOCHI')
+
+2026-11-24 18:48:01,993 - INFO - ❌ SKIPPED [Page 3/46 - 6.5%]: Definite Exclusion: 'operations' ('Director Events Operations')
+
+2026-11-24 18:48:02,517 - INFO - ❌ SKIPPED [Page 3/46 - 6.5%]: Definite Exclusion: 'operations' ('Director Of Operations')
+
+2026-11-24 18:48:03,092 - INFO - ❌ SKIPPED [Page 3/46 - 6.5%]: Definite Exclusion: 'medical' ('Founding Leadership Member/ Director/ Sr. Consultant-Medical Operation')
+
+2026-11-24 18:48:03,412 - INFO - ❌ SKIPPED [Page 3/46 - 6.5%]: Definite Exclusion: 'medical' ('Director/Senior Consultant - Medical Operation/Medical Affairs')
+
+2026-11-24 18:48:03,837 - INFO - ❌ SKIPPED [Page 3/46 - 6.5%]: Definite Exclusion: 'operations' ('Director Operations (BFSI US Voice Process)')
+
+2026-11-24 18:48:04,030 - INFO - ❌ SKIPPED [Page 3/46 - 6.5%]: Definite Exclusion: 'medical' ('Founding Leadership Member/Director/Sr Consultant - Medical Operation')
+
+2026-11-24 18:48:04,303 - INFO - ❌ SKIPPED [Page 3/46 - 6.5%]: Definite Exclusion: 'operations' ('Procure To Pay Operations Assoc Director')
+
+2026-11-24 18:48:04,486 - INFO - ❌ SKIPPED [Page 3/46 - 6.5%]: Definite Exclusion: 'operations' ('Director Operations / Head Operations')
+
+2026-11-24 18:48:05,230 - INFO - ❌ SKIPPED [Page 3/46 - 6.5%]: Definite Exclusion: 'operations' ('Associate Director - Operations')
+
+2026-11-24 18:48:05,388 - INFO - ❌ SKIPPED [Page 3/46 - 6.5%]: Definite Exclusion: 'medical' ('Director - Medical Operation')
+
+2026-11-24 18:48:05,733 - INFO - ❌ SKIPPED [Page 3/46 - 6.5%]: Definite Exclusion: 'medical' ('Founding Leadership Member/Director/Sr Consultant - Medical Operation')
+
+2026-11-24 18:48:07,371 - INFO - ❌ SKIPPED [Page 3/46 - 6.5%]: Definite Exclusion: 'medical' ('Director/Senior Consultant - Medical Operation/Medical Affairs')
+
+2026-11-24 18:48:07,697 - INFO - ❌ SKIPPED [Page 3/46 - 6.5%]: Definite Exclusion: 'medical' ('Director/Senior Consultant - Medical Operation/Medical Affairs')
+
+2026-11-24 18:48:07,849 - INFO - ❌ SKIPPED [Page 3/46 - 6.5%]: Definite Exclusion: 'operations' ('Openings For Director | DME Resupply Operations | Up To 38 Lpa')
+
+2026-11-24 18:48:08,007 - INFO - ❌ SKIPPED [Page 3/46 - 6.5%]: Definite Exclusion: 'operations' ('Director of Operations')
+
+2026-11-24 18:48:08,191 - INFO - ❌ SKIPPED [Page 3/46 - 6.5%]: Definite Exclusion: 'medical' ('Director/Senior Consultant - Medical Operation/Medical Affairs')
+
+2026-11-24 18:48:08,609 - INFO - ❌ SKIPPED [Page 3/46 - 6.5%]: Definite Exclusion: 'operations' ('Hiring Alert | Director || US Healthcare RCM Operations || UPTO 38LPA')
+
+2026-11-24 18:48:08,685 - INFO - Combination 'Director Operations' - Page 1: Extracted 0 suitable job URLs to process.
+
+2026-11-24 18:48:09,318 - INFO - 📄 PAGE ADVANCED EARLY: 'Director Operations' Page 1 -> next cycle Page 6
+
+2026-11-24 18:48:09,824 - INFO - PAGE COMPLETED: 'Director Operations' Page 1 (Page 1 of 1) done -> next cycle starts Page 6
+
+2026-11-24 18:48:10,276 - INFO - 🔊 VERBAL AUDIO ALERT: Page 1 completed. Next cycle will use Page 6.
+
+2026-11-24 18:48:11,594 - INFO - 
+    ============================================================
+
+2026-11-24 18:48:12,094 - INFO - 🔍 SEARCH COMBINATION [4/46]: 'Head of Operations'
+
+2026-11-24 18:48:12,494 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 1
+
+2026-11-24 18:48:12,843 - INFO - ============================================================
+
+2026-11-24 18:48:13,494 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 1 for Head of Operations
+
+2026-11-24 18:48:14,650 - INFO - 🌐 Navigating to Target Page 1: https://www.naukri.com/head-of-operations-jobs?k=Head%20of%20Operations
+
+2026-11-24 18:48:20,805 - INFO - Confirmed UI Page: Page 1 (matches DB)
+
+2026-11-24 18:48:21,017 - INFO - Combination 'Head of Operations' - Page 1: Found 20 total job cards.
+
+2026-11-24 18:48:21,300 - INFO - ❌ SKIPPED [Page 4/46 - 8.7%]: Definite Exclusion: 'operations' ('Head Operations EPC')
+
+2026-11-24 18:48:21,526 - INFO - ❌ SKIPPED [Page 4/46 - 8.7%]: Definite Exclusion: 'operations' ('Head of Operations IQ/0326')
+
+2026-11-24 18:48:21,695 - INFO - ❌ SKIPPED [Page 4/46 - 8.7%]: Definite Exclusion: 'operations' ('Head Operations')
+
+2026-11-24 18:48:24,140 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'HEAD OPERATION' (gatekeeper passed).
+
+2026-11-24 18:48:24,454 - INFO - ❌ SKIPPED [Page 4/46 - 8.7%]: Definite Exclusion: 'operations' ('Head Of Operations')
+
+2026-11-24 18:48:24,691 - INFO - ❌ SKIPPED [Page 4/46 - 8.7%]: Definite Exclusion: 'operations' ('Head of Operations')
+
+2026-11-24 18:48:24,923 - INFO - ❌ SKIPPED [Page 4/46 - 8.7%]: Definite Exclusion: 'operations' ('Operations Operations Head')
+
+2026-11-24 18:48:25,180 - INFO - ❌ SKIPPED [Page 4/46 - 8.7%]: Definite Exclusion: 'operations' ('Head Of Operations')
+
+2026-11-24 18:48:26,587 - INFO - ❌ SKIPPED [Page 4/46 - 8.7%]: Definite Exclusion: 'civil' ('Operations Head - Civil')
+
+2026-11-24 18:48:26,854 - INFO - ❌ SKIPPED [Page 4/46 - 8.7%]: Definite Exclusion: 'operations' ('HEAD OF OPERATIONS')
+
+2026-11-24 18:48:27,144 - INFO - ❌ SKIPPED [Page 4/46 - 8.7%]: Definite Exclusion: 'operations' ('Head of Operations')
+
+2026-11-24 18:48:27,414 - INFO - ❌ SKIPPED [Page 4/46 - 8.7%]: Definite Exclusion: 'operations' ('Head Operations')
+
+2026-11-24 18:48:27,547 - INFO - ❌ SKIPPED [Page 4/46 - 8.7%]: Definite Exclusion: 'operations' ('Head Operations')
+
+2026-11-24 18:48:27,744 - INFO - ❌ SKIPPED [Page 4/46 - 8.7%]: Definite Exclusion: 'operations' ('Head Operations')
+
+2026-11-24 18:48:28,233 - INFO - ❌ SKIPPED [Page 4/46 - 8.7%]: Definite Exclusion: 'operations' ('Head Operations')
+
+2026-11-24 18:48:28,620 - INFO - ❌ SKIPPED [Page 4/46 - 8.7%]: Definite Exclusion: 'operations' ('Head Operations')
+
+2026-11-24 18:48:28,829 - INFO - ❌ SKIPPED [Page 4/46 - 8.7%]: Definite Exclusion: 'operations' ('Head Operations')
+
+2026-11-24 18:48:29,290 - INFO - ❌ SKIPPED [Page 4/46 - 8.7%]: Definite Exclusion: 'operations' ('Head Operations')
+
+2026-11-24 18:48:29,565 - INFO - ❌ SKIPPED [Page 4/46 - 8.7%]: Definite Exclusion: 'operations' ('Head Operations')
+
+2026-11-24 18:48:30,004 - INFO - ❌ SKIPPED [Page 4/46 - 8.7%]: Definite Exclusion: 'operations' ('Head Operations')
+
+2026-11-24 18:48:30,056 - INFO - Combination 'Head of Operations' - Page 1: Extracted 1 suitable job URLs to process.
+
+2026-11-24 18:48:30,594 - INFO - 📄 PAGE ADVANCED EARLY: 'Head of Operations' Page 1 -> next cycle Page 6
+
+2026-11-24 18:48:31,105 - INFO - [Page 4/46 - 8.7%] Navigating to job: https://www.naukri.com/job-listings-head-operation-aactive-hr-plus-pvt-ltd-surat-7-to-11-years-090226505157
+
+2026-11-24 18:48:31,679 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-head-operation-aactive-hr-plus-pvt-ltd-surat-7-to-11-years-090226505157
+
+2026-11-24 18:48:38,668 - INFO - ⚡ FORCE-APPLY [1/20]: suitable 'HEAD OPERATION' at 'Aactive Hr Plus' (gatekeeper passed).
+
+2026-11-24 18:48:38,778 - INFO - ❓ NO BUTTON [Page 4/46 - 8.7%]: No Apply button found. Skipping.
+
+2026-11-24 18:48:39,402 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: HEAD OPERATION
+
+2026-11-24 18:48:41,849 - INFO - PAGE COMPLETED: 'Head of Operations' Page 1 (Page 1 of 1) done -> next cycle starts Page 6
+
+2026-11-24 18:48:42,614 - INFO - 🔊 VERBAL AUDIO ALERT: Page 1 completed. Next cycle will use Page 6.
+
+2026-11-24 18:48:43,959 - INFO - 
+    ============================================================
+
+2026-11-24 18:48:44,875 - INFO - 🔍 SEARCH COMBINATION [5/46]: 'Delivery Director'
+
+2026-11-24 18:48:45,376 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 1
+
+2026-11-24 18:48:46,048 - INFO - ============================================================
+
+2026-11-24 18:48:46,584 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 1 for Delivery Director
+
+2026-11-24 18:48:48,288 - INFO - 🌐 Navigating to Target Page 1: https://www.naukri.com/delivery-director-jobs?k=Delivery%20Director
+
+2026-11-24 18:48:54,943 - INFO - Confirmed UI Page: Page 1 (matches DB)
+
+2026-11-24 18:48:55,097 - INFO - Combination 'Delivery Director' - Page 1: Found 20 total job cards.
+
+2026-11-24 18:48:55,830 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Delivery Director (Utilities)' (gatekeeper passed).
+
+2026-11-24 18:48:59,600 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Director, Consulting Delivery, VCA-X' (gatekeeper passed).
+
+2026-11-24 18:48:59,981 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Delivery Director - Utilities' (gatekeeper passed).
+
+2026-11-24 18:49:01,448 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Delivery Director' (gatekeeper passed).
+
+2026-11-24 18:49:01,936 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Director - Delivery' (gatekeeper passed).
+
+2026-11-24 18:49:02,739 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Director - Delivery' (gatekeeper passed).
+
+2026-11-24 18:49:03,208 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Delivery Director' (gatekeeper passed).
+
+2026-11-24 18:49:07,152 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Director Conuseling Delivery' (gatekeeper passed).
+
+2026-11-24 18:49:07,461 - INFO - ❌ SKIPPED [Page 5/46 - 10.9%]: Definite Exclusion: 'tax' ('Associate Director - UAE Tax Delivery')
+
+2026-11-24 18:49:07,779 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Delivery Director' (gatekeeper passed).
+
+2026-11-24 18:49:11,639 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Manager / Director Delivery' (gatekeeper passed).
+
+2026-11-24 18:49:11,897 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Sr. Delivery Director - SLED/FED (Public Sector Staffing & Delivery)' (gatekeeper passed).
+
+2026-11-24 18:49:15,933 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Delivery Lead Associate Director' (gatekeeper passed).
+
+2026-11-24 18:49:16,263 - INFO - ❌ SKIPPED [Page 5/46 - 10.9%]: Definite Exclusion: 'medical' ('Director - Delivery, Medical coding- Multi Specialty')
+
+2026-11-24 18:49:19,723 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Director, Website (AEM) Delivery & Implementation' (gatekeeper passed).
+
+2026-11-24 18:49:20,359 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Delivery Lead Associate Director' (gatekeeper passed).
+
+2026-11-24 18:49:20,654 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Delivery Lead Associate Director' (gatekeeper passed).
+
+2026-11-24 18:49:21,019 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Delivery Lead Associate Director' (gatekeeper passed).
+
+2026-11-24 18:49:24,949 - INFO - ❌ SKIPPED [Page 5/46 - 10.9%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a regulatory/compliance-focused leadership role (likely in a regulato... ('Director/Potential Partner - Regulatory')
+
+2026-11-24 18:49:25,275 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Delivery Lead Associate Director' (gatekeeper passed).
+
+2026-11-24 18:49:25,454 - INFO - Combination 'Delivery Director' - Page 1: Extracted 17 suitable job URLs to process.
+
+2026-11-24 18:49:25,991 - INFO - 📄 PAGE ADVANCED EARLY: 'Delivery Director' Page 1 -> next cycle Page 7
+
+2026-11-24 18:49:26,466 - INFO - [Page 5/46 - 10.9%] Navigating to job: https://www.naukri.com/job-listings-delivery-director-utilities-cyient-limited-hyderabad-18-to-28-years-261026017037
+
+2026-11-24 18:49:26,777 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-director-utilities-cyient-limited-hyderabad-18-to-28-years-261026017037
+
+2026-11-24 18:49:32,658 - INFO - ❌ SKIPPED [Page 5/46 - 10.9%]: Company Excluded: 'Cyient' ('Delivery Director (Utilities)' at 'Cyient')
+
+2026-11-24 18:49:32,691 - INFO - [Page 5/46 - 10.9%] Navigating to job: https://www.naukri.com/job-listings-director-consulting-delivery-vca-x-visa-consolidated-support-services-india-pvt-ltd-bengaluru-12-to-17-years-061026917150
+
+2026-11-24 18:49:32,692 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-director-consulting-delivery-vca-x-visa-consolidated-support-services-india-pvt-ltd-bengaluru-12-to-17-years-061026917150
+
+2026-11-24 18:49:37,929 - INFO - ⚡ FORCE-APPLY [1/20]: suitable 'Director, Consulting Delivery, VCA-X' at 'Visa Consolidated Support Services India' (gatekeeper passed).
+
+2026-11-24 18:49:38,093 - INFO - ❓ NO BUTTON [Page 5/46 - 10.9%]: No Apply button found. Skipping.
+
+2026-11-24 18:49:38,133 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Director, Consulting Delivery, VCA-X
+
+2026-11-24 18:49:39,055 - INFO - [Page 5/46 - 10.9%] Navigating to job: https://www.naukri.com/job-listings-delivery-director-utilities-cyient-hyderabad-14-to-21-years-271026011798
+
+2026-11-24 18:49:39,310 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-director-utilities-cyient-hyderabad-14-to-21-years-271026011798
+
+2026-11-24 18:49:45,293 - INFO - ❌ SKIPPED [Page 5/46 - 10.9%]: Company Excluded: 'Cyient' ('Delivery Director - Utilities' at 'Cyient')
+
+2026-11-24 18:49:45,382 - INFO - Already applied to job ID 040826011152 / URL https://www.naukri.com/job-listings-delivery-director-highradius-technologies-pvt-ltd-hyderabad-15-to-20-years-040826011152. Skipping.
+
+2026-11-24 18:49:45,387 - INFO - Already applied to job ID 021126025141 / URL https://www.naukri.com/job-listings-director-delivery-everforth-quinnox-bengaluru-15-to-23-years-021126025141. Skipping.
+
+2026-11-24 18:49:46,055 - INFO - Already applied to job ID 021126025104 / URL https://www.naukri.com/job-listings-director-delivery-everforth-quinnox-bengaluru-15-to-24-years-021126025104. Skipping.
+
+2026-11-24 18:49:46,458 - INFO - Already applied to job ID 110526504710 / URL https://www.naukri.com/job-listings-delivery-director-highradius-hyderabad-15-to-20-years-110526504710. Skipping.
+
+2026-11-24 18:49:47,240 - INFO - [Page 5/46 - 10.9%] Navigating to job: https://www.naukri.com/job-listings-director-conuseling-delivery-han-digital-solution-warangal-hyderabad-nizamabad-15-to-20-years-221125501916
+
+2026-11-24 18:49:47,813 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-director-conuseling-delivery-han-digital-solution-warangal-hyderabad-nizamabad-15-to-20-years-221125501916
+
+2026-11-24 18:49:54,420 - INFO - ⚡ FORCE-APPLY [1/20]: suitable 'Director Conuseling Delivery' at 'Han Digital Solution' (gatekeeper passed).
+
+2026-11-24 18:49:55,126 - INFO - ❓ NO BUTTON [Page 5/46 - 10.9%]: No Apply button found. Skipping.
+
+2026-11-24 18:49:55,217 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Director Conuseling Delivery
+
+2026-11-24 18:49:56,544 - INFO - Already applied to job ID 111126032850 / URL https://www.naukri.com/job-listings-delivery-director-bounteous-gurugram-15-to-24-years-111126032850. Skipping.
+
+2026-11-24 18:49:57,047 - INFO - Already applied to job ID 301026037610 / URL https://www.naukri.com/job-listings-manager-director-delivery-capsource-talent-services-bangalore-rural-bengaluru-12-to-20-years-301026037610. Skipping.
+
+2026-11-24 18:49:57,561 - INFO - [Page 5/46 - 10.9%] Navigating to job: https://www.naukri.com/job-listings-sr-delivery-director-sled-fed-public-sector-staffing-delivery-cynet-group-noida-5-to-10-years-160226503450
+
+2026-11-24 18:49:58,183 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-sr-delivery-director-sled-fed-public-sector-staffing-delivery-cynet-group-noida-5-to-10-years-160226503450
+
+2026-11-24 18:50:04,530 - INFO - ⚡ FORCE-APPLY [1/20]: suitable 'Sr. Delivery Director - SLED/FED (Public Sector Staffing & Delivery)' at 'Cynet' (gatekeeper passed).
+
+2026-11-24 18:50:04,683 - INFO - ❓ NO BUTTON [Page 5/46 - 10.9%]: No Apply button found. Skipping.
+
+2026-11-24 18:50:05,054 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Sr. Delivery Director - SLED/FED (Public Sector Staffing & Delivery)
+
+2026-11-24 18:50:07,093 - INFO - [Page 5/46 - 10.9%] Navigating to job: https://www.naukri.com/job-listings-delivery-lead-associate-director-accenture-solutions-pvt-ltd-bengaluru-18-to-28-years-191026916975
+
+2026-11-24 18:50:07,789 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-lead-associate-director-accenture-solutions-pvt-ltd-bengaluru-18-to-28-years-191026916975
+
+2026-11-24 18:50:13,753 - INFO - ❌ SKIPPED [Page 5/46 - 10.9%]: Company Excluded: 'Accenture' ('Delivery Lead Associate Director' at 'Accenture')
+
+2026-11-24 18:50:13,791 - INFO - Already applied to job ID 131026033289 / URL https://www.naukri.com/job-listings-director-website-aem-delivery-implementation-labcorp-bengaluru-mumbai-all-areas-12-to-19-years-131026033289. Skipping.
+
+2026-11-24 18:50:13,794 - INFO - [Page 5/46 - 10.9%] Navigating to job: https://www.naukri.com/job-listings-delivery-lead-associate-director-accenture-solutions-pvt-ltd-bengaluru-18-to-28-years-121026919852
+
+2026-11-24 18:50:13,797 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-lead-associate-director-accenture-solutions-pvt-ltd-bengaluru-18-to-28-years-121026919852
+
+2026-11-24 18:50:19,522 - INFO - ❌ SKIPPED [Page 5/46 - 10.9%]: Company Excluded: 'Accenture' ('Delivery Lead Associate Director' at 'Accenture')
+
+2026-11-24 18:50:19,596 - INFO - [Page 5/46 - 10.9%] Navigating to job: https://www.naukri.com/job-listings-delivery-lead-associate-director-accenture-solutions-pvt-ltd-bengaluru-18-to-28-years-181126919722
+
+2026-11-24 18:50:20,359 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-lead-associate-director-accenture-solutions-pvt-ltd-bengaluru-18-to-28-years-181126919722
+
+2026-11-24 18:50:26,487 - INFO - ❌ SKIPPED [Page 5/46 - 10.9%]: Company Excluded: 'Accenture' ('Delivery Lead Associate Director' at 'Accenture')
+
+2026-11-24 18:50:26,536 - INFO - [Page 5/46 - 10.9%] Navigating to job: https://www.naukri.com/job-listings-delivery-lead-associate-director-accenture-solutions-pvt-ltd-bengaluru-18-to-28-years-181126919605
+
+2026-11-24 18:50:26,537 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-lead-associate-director-accenture-solutions-pvt-ltd-bengaluru-18-to-28-years-181126919605
+
+2026-11-24 18:50:33,758 - INFO - ❌ SKIPPED [Page 5/46 - 10.9%]: Company Excluded: 'Accenture' ('Delivery Lead Associate Director' at 'Accenture')
+
+2026-11-24 18:50:33,860 - INFO - [Page 5/46 - 10.9%] Navigating to job: https://www.naukri.com/job-listings-delivery-lead-associate-director-accenture-solutions-pvt-ltd-bengaluru-18-to-28-years-121126916066
+
+2026-11-24 18:50:33,862 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-lead-associate-director-accenture-solutions-pvt-ltd-bengaluru-18-to-28-years-121126916066
+
+2026-11-24 18:50:40,631 - INFO - ❌ SKIPPED [Page 5/46 - 10.9%]: Company Excluded: 'Accenture' ('Delivery Lead Associate Director' at 'Accenture')
+
+2026-11-24 18:50:40,752 - INFO - PAGE COMPLETED: 'Delivery Director' Page 1 (Page 1 of 1) done -> next cycle starts Page 7
+
+2026-11-24 18:50:40,760 - INFO - [94mProgress Update: Automation is 10% complete.[0m
+
+2026-11-24 18:50:40,762 - INFO - 🔊 VERBAL AUDIO ALERT: Automation is 10 percent complete
+
+2026-11-24 18:50:41,706 - INFO - 🔊 VERBAL AUDIO ALERT: Page 1 completed. Next cycle will use Page 7.
+
+2026-11-24 18:50:43,873 - INFO - 
+    ============================================================
+
+2026-11-24 18:50:45,050 - INFO - 🔍 SEARCH COMBINATION [6/46]: 'Director of Delivery'
+
+2026-11-24 18:50:45,951 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 1
+
+2026-11-24 18:50:46,719 - INFO - ============================================================
+
+2026-11-24 18:50:47,937 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 1 for Director of Delivery
+
+2026-11-24 18:50:50,249 - INFO - 🌐 Navigating to Target Page 1: https://www.naukri.com/director-of-delivery-jobs?k=Director%20of%20Delivery
+
+2026-11-24 18:50:59,591 - INFO - Confirmed UI Page: Page 1 (matches DB)
+
+2026-11-24 18:50:59,749 - INFO - Combination 'Director of Delivery' - Page 1: Found 20 total job cards.
+
+2026-11-24 18:51:00,264 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Delivery Director (Utilities)' (gatekeeper passed).
+
+2026-11-24 18:51:01,050 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Director, Consulting Delivery, VCA-X' (gatekeeper passed).
+
+2026-11-24 18:51:01,306 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Director - Delivery' (gatekeeper passed).
+
+2026-11-24 18:51:01,736 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Director - Delivery' (gatekeeper passed).
+
+2026-11-24 18:51:03,399 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Delivery Director - Utilities' (gatekeeper passed).
+
+2026-11-24 18:51:03,887 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Director Conuseling Delivery' (gatekeeper passed).
+
+2026-11-24 18:51:04,480 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Manager / Director Delivery' (gatekeeper passed).
+
+2026-11-24 18:51:04,690 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Delivery Director' (gatekeeper passed).
+
+2026-11-24 18:51:05,219 - INFO - ❌ SKIPPED [Page 6/46 - 13.0%]: Definite Exclusion: 'medical' ('Director - Delivery, Medical coding- Multi Specialty')
+
+2026-11-24 18:51:05,600 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Delivery Director' (gatekeeper passed).
+
+2026-11-24 18:51:06,907 - INFO - ❌ SKIPPED [Page 6/46 - 13.0%]: Definite Exclusion: 'tax' ('Associate Director - UAE Tax Delivery')
+
+2026-11-24 18:51:07,277 - INFO - ❌ SKIPPED [Page 6/46 - 13.0%]: Definite Exclusion: 'medical' ('Hiring For Director - Delivery _Medical Coding ( US Healthcare )')
+
+2026-11-24 18:51:07,903 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Director - Delivery Management' (gatekeeper passed).
+
+2026-11-24 18:51:08,342 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Delivery Lead Associate Director' (gatekeeper passed).
+
+2026-11-24 18:51:09,099 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Director, Website (AEM) Delivery & Implementation' (gatekeeper passed).
+
+2026-11-24 18:51:09,504 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Delivery Lead Associate Director' (gatekeeper passed).
+
+2026-11-24 18:51:10,026 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Delivery Lead Associate Director' (gatekeeper passed).
+
+2026-11-24 18:51:10,248 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Delivery Lead Associate Director' (gatekeeper passed).
+
+2026-11-24 18:51:10,491 - INFO - ❌ SKIPPED [Page 6/46 - 13.0%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a regulatory/compliance-focused leadership role (likely in a regulato... ('Director/Potential Partner - Regulatory')
+
+2026-11-24 18:51:10,845 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping suitable 'Delivery Lead Associate Director' (gatekeeper passed).
+
+2026-11-24 18:51:11,054 - INFO - Combination 'Director of Delivery' - Page 1: Extracted 16 suitable job URLs to process.
+
+2026-11-24 18:51:11,828 - INFO - 📄 PAGE ADVANCED EARLY: 'Director of Delivery' Page 1 -> next cycle Page 6
+
+2026-11-24 18:51:12,647 - INFO - [Page 6/46 - 13.0%] Navigating to job: https://www.naukri.com/job-listings-delivery-director-utilities-cyient-limited-hyderabad-18-to-28-years-261026017037
+
+2026-11-24 18:51:13,477 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-director-utilities-cyient-limited-hyderabad-18-to-28-years-261026017037
+
+2026-11-24 18:51:21,644 - INFO - ❌ SKIPPED [Page 6/46 - 13.0%]: Company Excluded: 'Cyient' ('Delivery Director (Utilities)' at 'Cyient')
+
+2026-11-24 18:51:21,809 - INFO - [Page 6/46 - 13.0%] Navigating to job: https://www.naukri.com/job-listings-director-consulting-delivery-vca-x-visa-consolidated-support-services-india-pvt-ltd-bengaluru-12-to-17-years-061026917150
+
+2026-11-24 18:51:21,824 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-director-consulting-delivery-vca-x-visa-consolidated-support-services-india-pvt-ltd-bengaluru-12-to-17-years-061026917150
+
+2026-11-24 18:51:22,983 - ERROR - Failed during execution: Message: Browsing context has been discarded
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchWindowError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:781:5
+assert.that/<@chrome://remote/content/shared/webdriver/Assert.sys.mjs:581:13
+assert.open@chrome://remote/content/shared/webdriver/Assert.sys.mjs:169:4
+navigateTo@chrome://remote/content/marionette/driver.sys.mjs:2556:41
+dispatch@chrome://remote/content/marionette/server.sys.mjs:317:49
+execute@chrome://remote/content/marionette/server.sys.mjs:289:16
+onPacket/<@chrome://remote/content/marionette/server.sys.mjs:262:20
+onPacket@chrome://remote/content/marionette/server.sys.mjs:263:9
+_onJSONObjectReady/<@chrome://remote/content/marionette/transport.sys.mjs:493:20
+#onQuitApplicationGranted@moz-src:///browser/components/sessionstore/SessionStore.sys.mjs:2685:19
+observe@moz-src:///browser/components/sessionstore/SessionStore.sys.mjs:1203:39
+
+Traceback (most recent call last):
+  File "E:\Claudes\Naukri_Automation_37\src\naukri_apply_jobs.py", line 710, in main
+    driver.get(url)
+    ~~~~~~~~~~^^^^^
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 483, in get
+    self.execute(Command.GET, {"url": url})
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 233, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchWindowException: Message: Browsing context has been discarded
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchWindowError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:781:5
+assert.that/<@chrome://remote/content/shared/webdriver/Assert.sys.mjs:581:13
+assert.open@chrome://remote/content/shared/webdriver/Assert.sys.mjs:169:4
+navigateTo@chrome://remote/content/marionette/driver.sys.mjs:2556:41
+dispatch@chrome://remote/content/marionette/server.sys.mjs:317:49
+execute@chrome://remote/content/marionette/server.sys.mjs:289:16
+onPacket/<@chrome://remote/content/marionette/server.sys.mjs:262:20
+onPacket@chrome://remote/content/marionette/server.sys.mjs:263:9
+_onJSONObjectReady/<@chrome://remote/content/marionette/transport.sys.mjs:493:20
+#onQuitApplicationGranted@moz-src:///browser/components/sessionstore/SessionStore.sys.mjs:2685:19
+observe@moz-src:///browser/components/sessionstore/SessionStore.sys.mjs:1203:39
+
+2026-11-24 18:51:23,158 - INFO - Automation finished. Closing the browser.
+

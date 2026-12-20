@@ -1,0 +1,577 @@
+2026-09-17 22:16:50,010 - INFO - Starting Naukri Jobs Automation...
+2026-09-17 22:16:50,012 - INFO - 🔊 VERBAL AUDIO ALERT: Starting Automation Run
+2026-09-17 22:16:50,586 - INFO - Loaded Naukri config from E:\Claudes\CRM\Configs\naukri_config.json
+2026-09-17 22:17:00,844 - INFO - Successfully loaded CV text for AI form filling.
+2026-09-17 22:17:02,456 - INFO - Successfully connected to existing Chrome browser on port 9222.
+2026-09-17 22:17:02,474 - INFO - Current URL: https://www.naukri.com/head-or-vp-or-director-or-president-jobs?k=head%20or%20vp%20or%20director%20or%20president&nignbevent_src=jobsearchDeskGNB&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-17 22:17:02,476 - INFO - Opening fresh tab for search URL: https://www.naukri.com/head-or-vp-or-director-or-president-jobs?k=head%20or%20vp%20or%20director%20or%20president&nignbevent_src=jobsearchDeskGNB&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-17 22:17:09,670 - INFO - Waiting for page to load...
+2026-09-17 22:17:14,690 - INFO - Already logged in. Proceeding...
+2026-09-17 22:17:14,798 - INFO - Setting: Applying up to 500 jobs per cycle.
+2026-09-17 22:17:14,801 - INFO - Using Active Search Combination from Environment/URL: 'head or vp or director or president'
+2026-09-17 22:17:14,805 - INFO - 
+    ============================================================
+2026-09-17 22:17:14,805 - INFO - 🔍 SEARCH COMBINATION [1/1]: 'head or vp or director or president'
+2026-09-17 22:17:14,806 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 1
+2026-09-17 22:17:14,807 - INFO - ============================================================
+2026-09-17 22:17:14,808 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 1 for head or vp or director or president
+2026-09-17 22:17:15,236 - INFO - 🌐 Navigating to Target Page 1: https://www.naukri.com/head-or-vp-or-director-or-president-jobs?k=head%20or%20vp%20or%20director%20or%20president&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-17 22:17:20,541 - INFO - Confirmed UI Page: Page 1 (matches DB)
+2026-09-17 22:17:20,554 - INFO - Combination 'head or vp or director or president' - Page 1: Found 20 total job cards.
+2026-09-17 22:17:25,951 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('SAP - Sales Head India')
+2026-09-17 22:17:25,987 - INFO - Skipping job on card: Definite Exclusion: 'marketing' ('Vice President ( Marketing )')
+2026-09-17 22:17:28,489 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume does not demonstrate hands-on experience with Scala, Spark, Data Pipeline, or ... ('Director, Software Engineering (Scala, Spark, Data Pipeline, GenAI)')
+2026-09-17 22:17:30,837 - INFO - Skipping job on card: AI Decision: This role primarily requires deep technical platform/tooling expertise in SAP, which is not present ... ('Director Enterprise Solutions SAP')
+2026-09-17 22:17:35,343 - INFO - Skipping job on card: AI Decision: The job title does not directly align with Sandeep Jain's 25+ years of experience in IT Delivery Man... ('Director Commercial Insights and Analytics')
+2026-09-17 22:17:40,340 - INFO - Skipping job on card: AI Decision: This job requires deep technical platform/tooling expertise in Performance Engineering, which is not... ('Director - Performance Engineering')
+2026-09-17 22:17:43,756 - INFO - Skipping job on card: AI Decision: The job title primarily requires deep technical expertise in data engineering/AI research, as indica... ('Director - Enterprise Risk')
+2026-09-17 22:17:51,401 - INFO - Skipping job on card: Definite Exclusion: 'pharma' ('HEAD-Supply CHAIN, Distribution, Warehouse Operations-Pharma')
+2026-09-17 22:17:54,651 - INFO - Skipping job on card: AI Decision: The job title and description do not align with Sandeep Jain's 25+ years of experience in IT Deliver... ('R&D Integration Engineering - Sr. Director')
+2026-09-17 22:17:58,500 - INFO - Skipping job on card: AI Decision: The job title "Director, Advertiser Solutions" primarily requires deep technical expertise in ad-tec... ('Director, Advertiser Solutions')
+2026-09-17 22:17:58,557 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Head Inside Sales')
+2026-09-17 22:18:04,870 - INFO - Skipping job on card: AI Decision: The job title "Head of Debt Capital Markets" does not align with Sandeep Jain's 25+ years of experie... ('Head of Debt Capital Markets')
+2026-09-17 22:18:12,881 - INFO - Combination 'head or vp or director or president' - Page 1: Extracted 8 suitable job URLs to process.
+2026-09-17 22:18:13,019 - INFO - 📄 PAGE ADVANCED EARLY: 'head or vp or director or president' Page 1 -> next cycle Page 81
+2026-09-17 22:18:13,040 - INFO - Already applied to job ID 150926038388 / URL https://www.naukri.com/job-listings-vice-president-it-infrastructure-vikingcloud-vadodara-12-to-22-years-150926038388. Skipping.
+2026-09-17 22:18:13,064 - INFO - Navigating to job: https://www.naukri.com/job-listings-service-delivery-director-fujitsu-consulting-india-pvt-ltd-noida-pune-20-to-26-years-150926923050
+2026-09-17 22:18:13,067 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-service-delivery-director-fujitsu-consulting-india-pvt-ltd-noida-pune-20-to-26-years-150926923050
+2026-09-17 22:18:17,985 - INFO - No Apply button found. Skipping.
+2026-09-17 22:18:17,987 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Service Delivery Director
+2026-09-17 22:18:18,592 - INFO - Already applied to job ID 150926035972 / URL https://www.naukri.com/job-listings-director-technology-zuci-systems-india-chennai-16-to-25-years-150926035972. Skipping.
+2026-09-17 22:18:18,594 - INFO - Navigating to job: https://www.naukri.com/job-listings-program-director-large-transformational-programs-portfolios-infosys-hyderabad-pune-bengaluru-20-to-30-years-170926029911
+2026-09-17 22:18:18,596 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-program-director-large-transformational-programs-portfolios-infosys-hyderabad-pune-bengaluru-20-to-30-years-170926029911
+2026-09-17 22:18:23,323 - INFO - Found Apply Button: 'Apply'
+2026-09-17 22:18:23,325 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Program Director - Large Transformational Programs & Portfolios
+2026-09-17 22:18:26,792 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-17 22:18:30,182 - INFO - ✅ Submission successful (applied-internal). (1/500)
+2026-09-17 22:18:30,187 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (1/500): Program Director - Large Transformational Programs & Portfolios
+2026-09-17 22:18:30,617 - INFO - Navigating to job: https://www.naukri.com/job-listings-head-of-engineering-remote-profex-tech-bengaluru-delhi-ncr-mumbai-all-areas-10-to-16-years-170926026423
+2026-09-17 22:18:30,619 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-head-of-engineering-remote-profex-tech-bengaluru-delhi-ncr-mumbai-all-areas-10-to-16-years-170926026423
+2026-09-17 22:18:35,346 - INFO - Found Apply Button: 'Apply'
+2026-09-17 22:18:35,348 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Head of Engineering || Remote
+2026-09-17 22:18:38,813 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-17 22:18:42,370 - INFO - ✅ Submission successful (applied-internal). (2/500)
+2026-09-17 22:18:42,373 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (2/500): Head of Engineering || Remote
+2026-09-17 22:18:42,822 - INFO - 
+2026-09-17 22:18:42,825 - INFO - Navigating to job: https://www.naukri.com/job-listings-head-of-engineering-remote-profex-tech-remote-10-to-16-years-170926026362
+2026-09-17 22:18:42,827 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-head-of-engineering-remote-profex-tech-remote-10-to-16-years-170926026362
+2026-09-17 22:18:47,648 - INFO - Found Apply Button: 'Apply'
+2026-09-17 22:18:47,649 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Head of Engineering || Remote
+2026-09-17 22:18:51,114 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-17 22:18:54,422 - INFO - ✅ Submission successful (applied-internal). (3/500)
+2026-09-17 22:18:54,423 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (3/500): Head of Engineering || Remote
+2026-09-17 22:18:54,885 - INFO - Navigating to job: https://www.naukri.com/job-listings-digital-product-management-director-wells-fargo-international-solutions-private-ltd-bengaluru-10-to-15-years-150926904844
+2026-09-17 22:18:54,887 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-digital-product-management-director-wells-fargo-international-solutions-private-ltd-bengaluru-10-to-15-years-150926904844
+2026-09-17 22:18:59,667 - INFO - No Apply button found. Skipping.
+2026-09-17 22:18:59,669 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Digital Product Management Director
+2026-09-17 22:19:00,222 - INFO - Already applied to job ID 150926020443 / URL https://www.naukri.com/job-listings-director-strategic-business-corporate-affairs-matrix-hr-technologies-bengaluru-16-to-26-years-150926020443. Skipping.
+2026-09-17 22:19:00,229 - INFO - PAGE COMPLETED: 'head or vp or director or president' Page 1 (Page 1 of 10) done -> next cycle starts Page 81
+2026-09-17 22:19:00,232 - INFO - 
+    ============================================================
+2026-09-17 22:19:00,232 - INFO - 🔍 SEARCH COMBINATION [1/1]: 'head or vp or director or president'
+2026-09-17 22:19:00,233 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 2
+2026-09-17 22:19:00,234 - INFO - ============================================================
+2026-09-17 22:19:00,235 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 2 for head or vp or director or president
+2026-09-17 22:19:00,674 - INFO - 🌐 Navigating to Target Page 2: https://www.naukri.com/head-or-vp-or-director-or-president-jobs-2?k=head%20or%20vp%20or%20director%20or%20president&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-17 22:19:06,034 - INFO - Confirmed UI Page: Page 2 (matches DB)
+2026-09-17 22:19:06,044 - INFO - Combination 'head or vp or director or president' - Page 2: Found 20 total job cards.
+2026-09-17 22:19:16,634 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical platform/tooling expertise in database administration, spe... ('Head of Database Administration')
+2026-09-17 22:19:16,673 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Vice President- IT Sales')
+2026-09-17 22:19:26,697 - INFO - Skipping job on card: AI Decision: The job title "Head of Business - Surveillance Business" is outside Sandeep Jain's career experience... ('Head of Business - Surveillance Business.')
+2026-09-17 22:19:32,090 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical platform/tooling expertise in AI/ML, specifically hands-on... ('Director AI/ML Engineering')
+2026-09-17 22:19:35,407 - INFO - Skipping job on card: AI Decision: The job title requires expertise in Java, which is not mentioned in Sandeep Jain's resume, and the j... ('Java - Associate Director')
+2026-09-17 22:19:46,757 - INFO - Skipping job on card: Definite Exclusion: 'treasury' ('Head of Treasury & Banking')
+2026-09-17 22:19:48,346 - INFO - Skipping job on card: AI Decision: Sandeep Jain's extensive experience is primarily in IT Delivery Management, Program Management, and ... ('Head HR')
+2026-09-17 22:19:51,852 - INFO - Skipping job on card: AI Decision: The job title "Head of Data Operations" typically requires deep technical expertise in data engineer... ('Head of Data Operation')
+2026-09-17 22:19:56,297 - INFO - Skipping job on card: AI Decision: The job title "Plant Head - Wires and Cables - Copper Downstream" requires a deep understanding of t... ('Plant Head - Wires and Cables - Copper Downstream')
+2026-09-17 22:19:56,333 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Sr. Zone Sales Head - SVP- Premium Agency Channel- Life Insurance Comp')
+2026-09-17 22:20:03,106 - INFO - Skipping job on card: AI Decision: This role is primarily focused on sales and a specific vertical technology, whereas Sandeep Jain's e... ('Senior Salesperson/Head (Police Vertical Technology)')
+2026-09-17 22:20:05,668 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume primarily highlights his technical expertise and leadership experience in IT d... ('Director, Business Development')
+2026-09-17 22:20:05,711 - INFO - Combination 'head or vp or director or president' - Page 2: Extracted 8 suitable job URLs to process.
+2026-09-17 22:20:05,813 - INFO - 📄 PAGE ADVANCED EARLY: 'head or vp or director or president' Page 2 -> next cycle Page 82
+2026-09-17 22:20:05,817 - INFO - Already applied to job ID 120926013195 / URL https://www.naukri.com/job-listings-vice-president-engineering-ipi-technolab-singapore-canada-united-kingdom-uk-7-to-12-years-120926013195. Skipping.
+2026-09-17 22:20:05,818 - INFO - Already applied to job ID 110926024856 / URL https://www.naukri.com/job-listings-vice-president-engineering-hiringeye-solutions-bengaluru-11-to-17-years-110926024856. Skipping.
+2026-09-17 22:20:05,819 - INFO - Navigating to job: https://www.naukri.com/job-listings-delivery-lead-associate-director-accenture-solutions-pvt-ltd-bengaluru-18-to-28-years-140926918879
+2026-09-17 22:20:05,820 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-lead-associate-director-accenture-solutions-pvt-ltd-bengaluru-18-to-28-years-140926918879
+2026-09-17 22:20:10,653 - INFO - No Apply button found. Skipping.
+2026-09-17 22:20:10,656 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Delivery Lead Associate Director
+2026-09-17 22:20:11,199 - INFO - Already applied to job ID 100926024301 / URL https://www.naukri.com/job-listings-engineering-head-acl-digital-bengaluru-18-to-28-years-100926024301. Skipping.
+2026-09-17 22:20:11,202 - INFO - Already applied to job ID 020926030243 / URL https://www.naukri.com/job-listings-director-mobile-engineering-mancer-consulting-services-bengaluru-18-to-25-years-020926030243. Skipping.
+2026-09-17 22:20:11,205 - INFO - Already applied to job ID 140926019655 / URL https://www.naukri.com/job-listings-director-product-management-good-co-india-india-7-to-12-years-140926019655. Skipping.
+2026-09-17 22:20:11,207 - INFO - Already applied to job ID 140926019058 / URL https://www.naukri.com/job-listings-director-technology-good-co-india-india-7-to-12-years-140926019058. Skipping.
+2026-09-17 22:20:11,209 - INFO - Navigating to job: https://www.naukri.com/job-listings-delivery-lead-associate-director-accenture-solutions-pvt-ltd-gurugram-18-to-28-years-140926915215
+2026-09-17 22:20:11,210 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-lead-associate-director-accenture-solutions-pvt-ltd-gurugram-18-to-28-years-140926915215
+2026-09-17 22:20:16,154 - INFO - No Apply button found. Skipping.
+2026-09-17 22:20:16,156 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Delivery Lead Associate Director
+2026-09-17 22:20:16,714 - INFO - PAGE COMPLETED: 'head or vp or director or president' Page 2 (Page 2 of 10) done -> next cycle starts Page 82
+2026-09-17 22:20:16,720 - INFO - 
+    ============================================================
+2026-09-17 22:20:16,721 - INFO - 🔍 SEARCH COMBINATION [1/1]: 'head or vp or director or president'
+2026-09-17 22:20:16,722 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 3
+2026-09-17 22:20:16,723 - INFO - ============================================================
+2026-09-17 22:20:16,723 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 3 for head or vp or director or president
+2026-09-17 22:20:17,157 - INFO - 🌐 Navigating to Target Page 3: https://www.naukri.com/head-or-vp-or-director-or-president-jobs-3?k=head%20or%20vp%20or%20director%20or%20president&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-17 22:20:22,760 - INFO - Confirmed UI Page: Page 3 (matches DB)
+2026-09-17 22:20:22,771 - INFO - Combination 'head or vp or director or president' - Page 3: Found 20 total job cards.
+2026-09-17 22:20:24,863 - INFO - Skipping job on card: AI Decision: This job is outside Sandeep Jain's career experience in IT Delivery Management, Telecom OSS/BSS, Pro... ('Public Sector Director')
+2026-09-17 22:20:45,771 - INFO - Skipping job on card: AI Decision: Sandeep Jain lacks direct experience in HR and recruitment management as his core competencies and p... ('Head of HR and TA (General Manager)')
+2026-09-17 22:20:49,541 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical platform expertise in data engineering/AI research, specif... ('Accordion India (Formerly Merilytics) - Director- Data & Analytics')
+2026-09-17 22:20:51,328 - INFO - Skipping job on card: AI Decision: The job title "Func & Ind Intelligence Assoc Director" does not explicitly indicate senior leadershi... ('Func & Ind Intelligence Assoc Director')
+2026-09-17 22:20:51,378 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Sales Head')
+2026-09-17 22:20:53,688 - INFO - Skipping job on card: AI Decision: The job requires expertise in Premier League markets, which is outside Sandeep Jain's career experie... ('Head of Premier League Markets - XO Market')
+2026-09-17 22:20:53,761 - INFO - Skipping job on card: Definite Exclusion: 'finance' ('Vice President Finance')
+2026-09-17 22:21:02,143 - INFO - Skipping job on card: AI Decision: The job primarily focuses on HR management, which is not a core aspect of Sandeep Jain's career back... ('Head Human Resource')
+2026-09-17 22:21:02,237 - INFO - Skipping job on card: Definite Exclusion: 'executive assistant' ('Executive Assistant To Managing Director')
+2026-09-17 22:21:14,563 - INFO - Skipping job on card: AI Decision: The job title mentions a requirement for AWS Cloud expertise, but Sandeep Jain's resume does not exp... ('Cloud Technology Consultant - AWS Cloud, Director')
+2026-09-17 22:21:14,616 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Director Sales')
+2026-09-17 22:21:14,657 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Director - Oracle CX Sales Cloud')
+2026-09-17 22:21:14,695 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Corporate Sales AVP/VP/SVP EB/NON EB Insurance Broking')
+2026-09-17 22:21:14,696 - INFO - Combination 'head or vp or director or president' - Page 3: Extracted 7 suitable job URLs to process.
+2026-09-17 22:21:14,823 - INFO - 📄 PAGE ADVANCED EARLY: 'head or vp or director or president' Page 3 -> next cycle Page 83
+2026-09-17 22:21:14,829 - INFO - Navigating to job: https://www.naukri.com/job-listings-delivery-lead-associate-director-accenture-solutions-pvt-ltd-bengaluru-18-to-28-years-140926914819
+2026-09-17 22:21:14,831 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-lead-associate-director-accenture-solutions-pvt-ltd-bengaluru-18-to-28-years-140926914819
+2026-09-17 22:21:19,635 - INFO - No Apply button found. Skipping.
+2026-09-17 22:21:19,637 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Delivery Lead Associate Director
+2026-09-17 22:21:20,197 - INFO - Already applied to job ID 130726014955 / URL https://www.naukri.com/job-listings-associate-director-jpm-djm-enterprises-services-navi-mumbai-13-to-18-years-130726014955. Skipping.
+2026-09-17 22:21:20,208 - INFO - Already applied to job ID 120926012899 / URL https://www.naukri.com/job-listings-product-head-ipi-technolab-singapore-united-arab-emirates-7-to-12-years-120926012899. Skipping.
+2026-09-17 22:21:20,210 - INFO - Already applied to job ID 090926018881 / URL https://www.naukri.com/job-listings-vp-corporate-technologies-success-booster-mumbai-14-to-24-years-090926018881. Skipping.
+2026-09-17 22:21:20,212 - INFO - Already applied to job ID 050125001423 / URL https://www.naukri.com/job-listings-vice-president-operations-vhr-professional-services-australia-canada-united-kingdom-uk-8-to-13-years-050125001423. Skipping.
+2026-09-17 22:21:20,213 - INFO - Already applied to job ID 120826043816 / URL https://www.naukri.com/job-listings-senior-manager-director-network-operations-24-7-ai-bengaluru-16-to-19-years-120826043816. Skipping.
+2026-09-17 22:21:20,222 - INFO - Already applied to job ID 090926034821 / URL https://www.naukri.com/job-listings-guidewire-practice-head-hexaware-technologies-chennai-bengaluru-mumbai-all-areas-18-to-26-years-090926034821. Skipping.
+2026-09-17 22:21:20,224 - INFO - PAGE COMPLETED: 'head or vp or director or president' Page 3 (Page 3 of 10) done -> next cycle starts Page 83
+2026-09-17 22:21:20,227 - INFO - 
+    ============================================================
+2026-09-17 22:21:20,228 - INFO - 🔍 SEARCH COMBINATION [1/1]: 'head or vp or director or president'
+2026-09-17 22:21:20,229 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 4
+2026-09-17 22:21:20,233 - INFO - ============================================================
+2026-09-17 22:21:20,234 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 4 for head or vp or director or president
+2026-09-17 22:21:20,665 - INFO - 🌐 Navigating to Target Page 4: https://www.naukri.com/head-or-vp-or-director-or-president-jobs-4?k=head%20or%20vp%20or%20director%20or%20president&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-17 22:21:25,933 - INFO - Confirmed UI Page: Page 4 (matches DB)
+2026-09-17 22:21:25,944 - INFO - Combination 'head or vp or director or president' - Page 4: Found 20 total job cards.
+2026-09-17 22:21:25,979 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('VP - Business Development B2B - Enterprise Sales - Fintech/Loyalty/E-C')
+2026-09-17 22:21:26,016 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('VP Sales-MEP & Industrial Projects')
+2026-09-17 22:21:26,052 - INFO - Skipping job on card: Definite Exclusion: 'investment banking' ('Senior Business Development Head - Investment Banking - Mumbai')
+2026-09-17 22:21:26,087 - INFO - Skipping job on card: Definite Exclusion: 'legal' ('Senior Legal Head - US BPO Firm')
+2026-09-17 22:21:28,233 - INFO - Skipping job on card: AI Decision: The job requires 5+ years of experience with LLM fine-tuning, MLOps pipelines, and/or data engineeri... ('Data Science and AI Engineering Lead, VP')
+2026-09-17 22:21:33,654 - INFO - Skipping job on card: AI Decision: The job title "Head IT Operations Infrastructure" primarily requires deep technical platform/tooling... ('Head IT Operations Infrastructure')
+2026-09-17 22:21:35,530 - INFO - Skipping job on card: AI Decision: Sandeep Jain lacks direct experience in cybersecurity, and his resume does not highlight any specifi... ('Director Cyber Security')
+2026-09-17 22:21:39,527 - INFO - Skipping job on card: AI Decision: The job requires deep technical expertise in Motor Underwriting, which is not present in Sandeep Jai... ('Head - Motor Underwriting - 15+ Years - Mumbai')
+2026-09-17 22:21:39,567 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Sales Head - Cyber Security & Blockchain Solutions Sales')
+2026-09-17 22:21:42,862 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical platform/tooling expertise in health and benefits consulti... ('Director, Health and Benefits Consulting')
+2026-09-17 22:21:51,809 - INFO - Skipping job on card: Definite Exclusion: 'manufacturing' ('Plant Head Manufacturing: HVAC')
+2026-09-17 22:21:51,884 - INFO - Skipping job on card: Definite Exclusion: 'legal' ('Head Legal & Compliance')
+2026-09-17 22:21:59,016 - INFO - Skipping job on card: AI Decision: The job requires expertise in specific technical platforms such as Snowflake, Databricks, dbt, Spark... ('Head Data Center/ IT Infrastructure - (Max 60 Days Joiner)-Mumbai')
+2026-09-17 22:22:01,940 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical platform/tooling expertise in data engineering/AI research... ('Director Quality Engineering')
+2026-09-17 22:22:01,987 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Sales Director')
+2026-09-17 22:22:06,134 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume lacks direct experience in HR or BPO/Insurance domains, and the job title is n... ('Head HR - US BPO/Insurance')
+2026-09-17 22:22:09,434 - INFO - Combination 'head or vp or director or president' - Page 4: Extracted 4 suitable job URLs to process.
+2026-09-17 22:22:09,563 - INFO - 📄 PAGE ADVANCED EARLY: 'head or vp or director or president' Page 4 -> next cycle Page 84
+2026-09-17 22:22:09,566 - INFO - Already applied to job ID 180826023237 / URL https://www.naukri.com/job-listings-engagement-director-ais-business-solution-gurugram-10-to-18-years-180826023237. Skipping.
+2026-09-17 22:22:09,567 - INFO - Already applied to job ID 140826032774 / URL https://www.naukri.com/job-listings-director-operations-ust-chennai-20-to-30-years-140826032774. Skipping.
+2026-09-17 22:22:09,569 - INFO - Already applied to job ID 120424003257 / URL https://www.naukri.com/job-listings-practice-head-ai-engineering-services-immediate-joiners-only-choice-consultants-new-delhi-bengaluru-10-to-15-years-120424003257. Skipping.
+2026-09-17 22:22:09,570 - INFO - Already applied to job ID 080926034964 / URL https://www.naukri.com/job-listings-head-human-resource-global-16-20-years-it-services-mnc-vme-vhire-solutions-chennai-16-to-21-years-080926034964. Skipping.
+2026-09-17 22:22:09,573 - INFO - PAGE COMPLETED: 'head or vp or director or president' Page 4 (Page 4 of 10) done -> next cycle starts Page 84
+2026-09-17 22:22:09,574 - INFO - 
+    ============================================================
+2026-09-17 22:22:09,575 - INFO - 🔍 SEARCH COMBINATION [1/1]: 'head or vp or director or president'
+2026-09-17 22:22:09,576 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 5
+2026-09-17 22:22:09,577 - INFO - ============================================================
+2026-09-17 22:22:09,578 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 5 for head or vp or director or president
+2026-09-17 22:22:10,019 - INFO - 🌐 Navigating to Target Page 5: https://www.naukri.com/head-or-vp-or-director-or-president-jobs-5?k=head%20or%20vp%20or%20director%20or%20president&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-17 22:22:15,378 - INFO - Confirmed UI Page: Page 5 (matches DB)
+2026-09-17 22:22:15,387 - INFO - Combination 'head or vp or director or president' - Page 5: Found 20 total job cards.
+2026-09-17 22:22:15,420 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Sales Head - Advisory')
+2026-09-17 22:22:22,878 - INFO - Skipping job on card: AI Decision: This job primarily requires hands-on experience with quality assurance frameworks, testing methodolo... ('Head - Quality')
+2026-09-17 22:22:31,515 - INFO - Skipping job on card: AI Decision: The job title Mobilization Associate Director implies a role in sales or business development, where... ('Mobilization Associate Director')
+2026-09-17 22:22:31,584 - INFO - Skipping job on card: Definite Exclusion: 'finance' ('Head Project Finance')
+2026-09-17 22:22:31,627 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Vice President - IT Sales ( Products & Services)')
+2026-09-17 22:22:31,669 - INFO - Skipping job on card: Definite Exclusion: 'principal' ('IMU Strategy Innovation Principal Director')
+2026-09-17 22:22:36,133 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume highlights his extensive experience in IT delivery management, telecom OSS/BSS... ('Head- IT Infrastructure')
+2026-09-17 22:22:38,206 - INFO - Skipping job on card: AI Decision: The job title "Hiring Director - Software Engineering" primarily requires deep technical expertise i... ('Hiring Director - Software Engineering- Unify Energy')
+2026-09-17 22:22:38,312 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Head - Sales&Matketing (India/APAC-Japan)')
+2026-09-17 22:22:43,615 - INFO - Skipping job on card: AI Decision: Reason: The job title "INDIA -HEAD HR" primarily requires expertise in Human Resources management, t... ('INDIA -HEAD HR')
+2026-09-17 22:22:43,667 - INFO - Skipping job on card: Definite Exclusion: 'legal' ('Legal Head')
+2026-09-17 22:22:47,807 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Sales Head-Government Projects')
+2026-09-17 22:22:53,595 - INFO - Skipping job on card: AI Decision: The job title "Director Duckcreek Policy" does not directly align with Sandeep Jain's 25+ years of e... ('Director Duckcreek Policy')
+2026-09-17 22:22:53,649 - INFO - Skipping job on card: Definite Exclusion: 'marketing' ('Head of Brand & Marketing')
+2026-09-17 22:22:53,686 - INFO - Skipping job on card: Definite Exclusion: 'legal' ('Head - Collections and Legal')
+2026-09-17 22:22:53,721 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('PSU Sales Head')
+2026-09-17 22:22:53,756 - INFO - Skipping job on card: Definite Exclusion: 'investment banking' ('Head Execution & Syndication - Investment Banking - Mumbai')
+2026-09-17 22:22:58,277 - INFO - Skipping job on card: AI Decision: The job title does not explicitly require technical or domain expertise in IT Delivery Management, T... ('Learning & Development- Senior Manager/Head')
+2026-09-17 22:22:58,279 - INFO - Combination 'head or vp or director or president' - Page 5: Extracted 2 suitable job URLs to process.
+2026-09-17 22:22:58,414 - INFO - 📄 PAGE ADVANCED EARLY: 'head or vp or director or president' Page 5 -> next cycle Page 85
+2026-09-17 22:22:58,416 - INFO - Already applied to job ID 040926007995 / URL https://www.naukri.com/job-listings-branch-head-chennai-si-business-hitachi-systems-chennai-11-to-18-years-040926007995. Skipping.
+2026-09-17 22:22:58,417 - INFO - Already applied to job ID 030926029826 / URL https://www.naukri.com/job-listings-it-head-good-co-india-india-8-to-13-years-030926029826. Skipping.
+2026-09-17 22:22:58,418 - INFO - PAGE COMPLETED: 'head or vp or director or president' Page 5 (Page 5 of 10) done -> next cycle starts Page 85
+2026-09-17 22:22:58,419 - INFO - 
+    ============================================================
+2026-09-17 22:22:58,420 - INFO - 🔍 SEARCH COMBINATION [1/1]: 'head or vp or director or president'
+2026-09-17 22:22:58,421 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 6
+2026-09-17 22:22:58,422 - INFO - ============================================================
+2026-09-17 22:22:58,423 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 6 for head or vp or director or president
+2026-09-17 22:22:58,857 - INFO - 🌐 Navigating to Target Page 6: https://www.naukri.com/head-or-vp-or-director-or-president-jobs-6?k=head%20or%20vp%20or%20director%20or%20president&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-17 22:23:04,233 - INFO - Confirmed UI Page: Page 6 (matches DB)
+2026-09-17 22:23:04,244 - INFO - Combination 'head or vp or director or president' - Page 6: Found 19 total job cards.
+2026-09-17 22:23:11,811 - INFO - Skipping job on card: AI Decision: The job title "Senior Director, Data and Intelligence" primarily requires deep technical expertise i... ('Senior Director , Data and Intelligence')
+2026-09-17 22:23:13,586 - INFO - Skipping job on card: AI Decision: The job primarily requires hands-on experience with IoT, Mobile Apps, and Android, which are not exp... ('VP Engineering : Applications :IOT,Mobile Apps,Android')
+2026-09-17 22:23:19,902 - INFO - Skipping job on card: AI Decision: The job title primarily requires deep technical platform expertise in areas such as data engineering... ('Risk- Vice President - Operational Risk')
+2026-09-17 22:23:19,962 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Vice President Sales')
+2026-09-17 22:23:37,824 - INFO - Skipping job on card: Definite Exclusion: 'finance' ('Vice President Finance')
+2026-09-17 22:23:37,861 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Sr. VP, Head Tele Sales & Customer Success')
+2026-09-17 22:23:41,980 - INFO - Skipping job on card: AI Decision: The job title requires expertise in AI Solutions, which implies a strong focus on deep technical pla... ('Vice President of Engineering AI Solutions')
+2026-09-17 22:23:45,211 - INFO - Skipping job on card: AI Decision: This job primarily requires deep technical expertise in Data Engineering/AI Research, specifically d... ('Director Professional Services-Architecture & Data Engineering Service')
+2026-09-17 22:23:45,273 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Associate Director - Sales')
+2026-09-17 22:23:45,351 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Sales Head Marketing')
+2026-09-17 22:23:47,571 - INFO - Skipping job on card: AI Decision: The job title requires specific experience in Health & Benefits, which is outside Sandeep Jain's car... ('Senior Vice President - Branch Head (Hyderabad) - Health & Benefits')
+2026-09-17 22:23:47,631 - INFO - Combination 'head or vp or director or president' - Page 6: Extracted 8 suitable job URLs to process.
+2026-09-17 22:23:47,757 - INFO - 📄 PAGE ADVANCED EARLY: 'head or vp or director or president' Page 6 -> next cycle Page 86
+2026-09-17 22:23:47,759 - INFO - Already applied to job ID 050325500016 / URL https://www.naukri.com/job-listings-vice-president-empower-english-academy-mumbai-8-to-13-years-050325500016. Skipping.
+2026-09-17 22:23:47,761 - INFO - Already applied to job ID 280126504954 / URL https://www.naukri.com/job-listings-vp-operation-plastemartjobs-mumbai-15-to-20-years-280126504954. Skipping.
+2026-09-17 22:23:47,763 - INFO - Already applied to job ID 290126505921 / URL https://www.naukri.com/job-listings-director-knowledge-park-pvt-ltd-ahmedabad-15-to-20-years-290126505921. Skipping.
+2026-09-17 22:23:47,765 - INFO - Navigating to job: https://www.naukri.com/job-listings-director-of-business-development-bottle-lab-technologies-pvt-ltd-smartq-new-delhi-bengaluru-14-to-19-years-160925503278
+2026-09-17 22:23:47,766 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-director-of-business-development-bottle-lab-technologies-pvt-ltd-smartq-new-delhi-bengaluru-14-to-19-years-160925503278
+2026-09-17 22:23:52,544 - INFO - No Apply button found. Skipping.
+2026-09-17 22:23:52,545 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Director of Business Development
+2026-09-17 22:23:53,126 - INFO - Navigating to job: https://www.naukri.com/job-listings-associate-director-business-development-director-happiest-minds-technologies-pvt-ltd-bengaluru-8-to-12-years-100226503073
+2026-09-17 22:23:53,127 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-associate-director-business-development-director-happiest-minds-technologies-pvt-ltd-bengaluru-8-to-12-years-100226503073
+2026-09-17 22:23:57,934 - INFO - No Apply button found. Skipping.
+2026-09-17 22:23:57,935 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: ASSOCIATE DIRECTOR BUSINESS DEVELOPMENT - DIRECTOR
+2026-09-17 22:23:58,566 - INFO - Navigating to job: https://www.naukri.com/job-listings-head-of-engineering-plate-iq-bengaluru-2-to-7-years-080525501055
+2026-09-17 22:23:58,567 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-head-of-engineering-plate-iq-bengaluru-2-to-7-years-080525501055
+2026-09-17 22:24:03,377 - INFO - No Apply button found. Skipping.
+2026-09-17 22:24:03,378 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Head Of Engineering
+2026-09-17 22:24:03,952 - INFO - Already applied to job ID 240826914272 / URL https://www.naukri.com/job-listings-delivery-lead-associate-director-accenture-solutions-pvt-ltd-navi-mumbai-18-to-28-years-240826914272. Skipping.
+2026-09-17 22:24:03,953 - INFO - Already applied to job ID 210726031623 / URL https://www.naukri.com/job-listings-director-qentelli-hyderabad-17-to-25-years-210726031623. Skipping.
+2026-09-17 22:24:03,954 - INFO - PAGE COMPLETED: 'head or vp or director or president' Page 6 (Page 6 of 10) done -> next cycle starts Page 86
+2026-09-17 22:24:03,955 - INFO - 
+    ============================================================
+2026-09-17 22:24:03,956 - INFO - 🔍 SEARCH COMBINATION [1/1]: 'head or vp or director or president'
+2026-09-17 22:24:03,956 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 7
+2026-09-17 22:24:03,957 - INFO - ============================================================
+2026-09-17 22:24:03,957 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 7 for head or vp or director or president
+2026-09-17 22:24:04,386 - INFO - 🌐 Navigating to Target Page 7: https://www.naukri.com/head-or-vp-or-director-or-president-jobs-7?k=head%20or%20vp%20or%20director%20or%20president&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-17 22:24:09,669 - INFO - Confirmed UI Page: Page 7 (matches DB)
+2026-09-17 22:24:09,680 - INFO - Combination 'head or vp or director or president' - Page 7: Found 19 total job cards.
+2026-09-17 22:24:09,724 - INFO - Skipping job on card: AI Decision: The job primarily focuses on HR management, which is not a core aspect of Sandeep Jain's career back... ('Head Human Resource')
+2026-09-17 22:24:09,764 - INFO - Skipping job on card: AI Decision: The job primarily focuses on HR management, which is not a core aspect of Sandeep Jain's career back... ('Head Human Resource')
+2026-09-17 22:24:09,799 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Head of Sales - Paper Chemical')
+2026-09-17 22:24:17,614 - INFO - Skipping job on card: AI Decision: Sandeep Jain's extensive experience in senior leadership roles, IT delivery management, and program ... ('Associate Director, Talent Acquisition')
+2026-09-17 22:24:20,088 - INFO - Skipping job on card: AI Decision: The job title demands hands-on experience with AI/LLM fine-tuning, MLOps pipelines, or data engineer... ('Director Software Engineering- Agentic AI (Product)')
+2026-09-17 22:24:20,179 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Vice President (VP) Sales')
+2026-09-17 22:24:24,701 - INFO - Skipping job on card: Definite Exclusion: 'associate' ('Forward Deployed Manager/ Associate Delivery Director')
+2026-09-17 22:24:24,776 - INFO - Skipping job on card: Definite Exclusion: 'audit' ('SR. Director US AUDIT & Assurance')
+2026-09-17 22:24:30,235 - INFO - Skipping job on card: AI Decision: Sandeep Jain's extensive background in IT Delivery Management, Telecom OSS/BSS, Program Management, ... ('Director - Labor & Employee Relations')
+2026-09-17 22:24:32,778 - INFO - Skipping job on card: AI Decision: The job title of Director Product Management: Gaming does not align with Sandeep Jain's 25+ years of... ('Director Product Management : Gaming')
+2026-09-17 22:24:32,833 - INFO - Skipping job on card: Definite Exclusion: 'manufacturing' ('Manufacturing Head')
+2026-09-17 22:24:34,474 - INFO - Skipping job on card: AI Decision: The job title UK Mortgage Operations Head requires deep technical knowledge of mortgage operations, ... ('UK Mortgage Operations Head')
+2026-09-17 22:24:45,356 - INFO - Skipping job on card: AI Decision: The job title "Head Quality" is not directly aligned with Sandeep Jain's 25+ years of experience in ... ('Head Quality')
+2026-09-17 22:24:45,358 - INFO - Combination 'head or vp or director or president' - Page 7: Extracted 6 suitable job URLs to process.
+2026-09-17 22:24:45,503 - INFO - 📄 PAGE ADVANCED EARLY: 'head or vp or director or president' Page 7 -> next cycle Page 87
+2026-09-17 22:24:45,505 - INFO - Already applied to job ID 190826015680 / URL https://www.naukri.com/job-listings-head-of-engineering-digit-insurance-bengaluru-15-to-25-years-190826015680. Skipping.
+2026-09-17 22:24:45,506 - INFO - Already applied to job ID 170826929364 / URL https://www.naukri.com/job-listings-director-global-innovation-centre-operations-strategy-experian-services-india-private-limited-hyderabad-10-to-14-years-170826929364. Skipping.
+2026-09-17 22:24:45,508 - INFO - Already applied to job ID 130826032674 / URL https://www.naukri.com/job-listings-it-head-quadrangle-kolkata-10-to-20-years-130826032674. Skipping.
+2026-09-17 22:24:45,509 - INFO - Already applied to job ID 110526504710 / URL https://www.naukri.com/job-listings-delivery-director-highradius-hyderabad-15-to-20-years-110526504710. Skipping.
+2026-09-17 22:24:45,511 - INFO - Already applied to job ID 040826011152 / URL https://www.naukri.com/job-listings-delivery-director-highradius-hyderabad-0-to-0-years-040826011152. Skipping.
+2026-09-17 22:24:45,513 - INFO - Navigating to job: https://www.naukri.com/job-listings-senior-director-of-business-development-infinx-services-pvt-ltd-remote-12-to-20-years-030626505199
+2026-09-17 22:24:45,514 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-senior-director-of-business-development-infinx-services-pvt-ltd-remote-12-to-20-years-030626505199
+2026-09-17 22:24:50,374 - INFO - No Apply button found. Skipping.
+2026-09-17 22:24:50,375 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Senior Director of Business Development
+2026-09-17 22:24:50,958 - INFO - PAGE COMPLETED: 'head or vp or director or president' Page 7 (Page 7 of 10) done -> next cycle starts Page 87
+2026-09-17 22:24:50,960 - INFO - 
+    ============================================================
+2026-09-17 22:24:50,960 - INFO - 🔍 SEARCH COMBINATION [1/1]: 'head or vp or director or president'
+2026-09-17 22:24:50,961 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 8
+2026-09-17 22:24:50,962 - INFO - ============================================================
+2026-09-17 22:24:50,963 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 8 for head or vp or director or president
+2026-09-17 22:24:51,405 - INFO - 🌐 Navigating to Target Page 8: https://www.naukri.com/head-or-vp-or-director-or-president-jobs-8?k=head%20or%20vp%20or%20director%20or%20president&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-17 22:24:56,762 - INFO - Confirmed UI Page: Page 8 (matches DB)
+2026-09-17 22:24:56,779 - INFO - Combination 'head or vp or director or president' - Page 8: Found 20 total job cards.
+2026-09-17 22:24:56,823 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Sales Head')
+2026-09-17 22:25:21,733 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Director/VP CSP Partner Sales')
+2026-09-17 22:25:32,274 - INFO - Skipping job on card: AI Decision: The job requires deep technical platform expertise in Java, Spring Boot, and Kafka, which is not pre... ('Director - Software Engineering (Java, Spring Boot, Kafka)')
+2026-09-17 22:25:34,899 - INFO - Skipping job on card: AI Decision: The job title requires deep technical platform expertise in AI, which is not a core requirement in S... ('Senior Director Software Engineering - Digital Transformation, AI')
+2026-09-17 22:25:34,999 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Head - Sponsorship & Partnership Sales')
+2026-09-17 22:25:52,224 - INFO - Skipping job on card: AI Decision: Sandeep Jain's career background is primarily focused on IT delivery management, telecom OSS/BSS, pr... ('Vice President Investments')
+2026-09-17 22:25:52,281 - INFO - Skipping job on card: Definite Exclusion: 'finance' ('Finance Head')
+2026-09-17 22:26:00,484 - INFO - Skipping job on card: AI Decision: The job requires deep technical platform/tooling expertise in areas such as LLM fine-tuning, MLOps p... ('Vice President- Cybersecurity Engineering & Operations')
+2026-09-17 22:26:07,091 - INFO - Skipping job on card: AI Decision: Sandeep Jain's background primarily focuses on IT Delivery Management, Telecom OSS/BSS, Program Mana... ('Design Verification Director')
+2026-09-17 22:26:09,449 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical expertise in security asset inventory platforms, which is ... ('Director, Software Engineering - Security Asset Inventory Platform')
+2026-09-17 22:26:16,305 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Corporate Sales AVP/VP/SVP EB/NON EB Insurance Broking')
+2026-09-17 22:26:16,306 - INFO - Combination 'head or vp or director or president' - Page 8: Extracted 9 suitable job URLs to process.
+2026-09-17 22:26:16,424 - INFO - 📄 PAGE ADVANCED EARLY: 'head or vp or director or president' Page 8 -> next cycle Page 88
+2026-09-17 22:26:16,427 - INFO - Navigating to job: https://www.naukri.com/job-listings-associate-vice-president-enterprise-computing-tata-aia-life-insurance-company-ltd-thane-15-to-20-years-260226503273
+2026-09-17 22:26:16,428 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-associate-vice-president-enterprise-computing-tata-aia-life-insurance-company-ltd-thane-15-to-20-years-260226503273
+2026-09-17 22:26:21,210 - INFO - No Apply button found. Skipping.
+2026-09-17 22:26:21,211 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Associate Vice President Enterprise Computing
+2026-09-17 22:26:21,760 - INFO - Already applied to job ID 250826020336 / URL https://www.naukri.com/job-listings-director-engineering-belwo-mohali-chandigarh-15-to-20-years-250826020336. Skipping.
+2026-09-17 22:26:21,762 - INFO - Navigating to job: https://www.naukri.com/job-listings-head-of-projects-staffice-global-chennai-20-to-25-years-250325504322
+2026-09-17 22:26:21,762 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-head-of-projects-staffice-global-chennai-20-to-25-years-250325504322
+2026-09-17 22:26:26,509 - INFO - No Apply button found. Skipping.
+2026-09-17 22:26:26,510 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Head of Projects
+2026-09-17 22:26:27,095 - INFO - Already applied to job ID 240826919395 / URL https://www.naukri.com/job-listings-sap-quality-engineering-program-director-capgemini-technology-services-india-limited-mumbai-14-to-19-years-240826919395. Skipping.
+2026-09-17 22:26:27,097 - INFO - Already applied to job ID 210826034721 / URL https://www.naukri.com/job-listings-director-enterprise-business-development-careerfit-ai-bengaluru-10-to-12-years-210826034721. Skipping.
+2026-09-17 22:26:27,098 - INFO - Navigating to job: https://www.naukri.com/job-listings-delivery-head-avp-logicplanet-it-services-noida-20-to-22-years-200226502237
+2026-09-17 22:26:27,098 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-head-avp-logicplanet-it-services-noida-20-to-22-years-200226502237
+2026-09-17 22:26:31,862 - INFO - No Apply button found. Skipping.
+2026-09-17 22:26:31,863 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Delivery Head (AVP)
+2026-09-17 22:26:32,410 - INFO - Navigating to job: https://www.naukri.com/job-listings-director-it-product-management-oliver-wyman-pune-15-to-20-years-120326502890
+2026-09-17 22:26:32,411 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-director-it-product-management-oliver-wyman-pune-15-to-20-years-120326502890
+2026-09-17 22:26:37,162 - INFO - No Apply button found. Skipping.
+2026-09-17 22:26:37,163 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Director IT Product Management
+2026-09-17 22:26:37,832 - INFO - Already applied to job ID 070826018649 / URL https://www.naukri.com/job-listings-vp-operations-strategy-benchire-gurugram-12-to-18-years-070826018649. Skipping.
+2026-09-17 22:26:37,833 - INFO - Already applied to job ID 070726010919 / URL https://www.naukri.com/job-listings-regional-director-hyderabad-indiamart-indiamart-hyderabad-9-to-14-years-070726010919. Skipping.
+2026-09-17 22:26:37,834 - INFO - PAGE COMPLETED: 'head or vp or director or president' Page 8 (Page 8 of 10) done -> next cycle starts Page 88
+2026-09-17 22:26:37,834 - INFO - 
+    ============================================================
+2026-09-17 22:26:37,835 - INFO - 🔍 SEARCH COMBINATION [1/1]: 'head or vp or director or president'
+2026-09-17 22:26:37,835 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 9
+2026-09-17 22:26:37,835 - INFO - ============================================================
+2026-09-17 22:26:37,836 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 9 for head or vp or director or president
+2026-09-17 22:26:38,288 - INFO - 🌐 Navigating to Target Page 9: https://www.naukri.com/head-or-vp-or-director-or-president-jobs-9?k=head%20or%20vp%20or%20director%20or%20president&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-17 22:26:43,595 - INFO - Confirmed UI Page: Page 9 (matches DB)
+2026-09-17 22:26:43,605 - INFO - Combination 'head or vp or director or president' - Page 9: Found 20 total job cards.
+2026-09-17 22:26:43,638 - INFO - Skipping job on card: Definite Exclusion: 'supply chain' ('Head - Supply Chain Management')
+2026-09-17 22:26:50,703 - INFO - Skipping job on card: AI Decision: This job title lacks the senior leadership and technical program management aspects that align with ... ('Admin Head')
+2026-09-17 22:26:54,459 - INFO - Skipping job on card: AI Decision: The job title requires a strong background in the insurance industry, specifically life insurance, w... ('Regional Director of Agency - Variable Agency Channel - Life Insurance')
+2026-09-17 22:26:57,202 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('President - Sales & Operations PVC Stabilizers')
+2026-09-17 22:26:57,245 - INFO - Skipping job on card: Definite Exclusion: 'human capital' ('Human Capital Management-Vice President-Employee Relations')
+2026-09-17 22:26:59,565 - INFO - Skipping job on card: AI Decision: The job title requires expertise in AI and Agentic Platform, which involves hands-on experience with... ('Associate Director, Product Management - AI and Agentic Platform')
+2026-09-17 22:27:02,942 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('VP, Sales, APJ')
+2026-09-17 22:27:15,344 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume does not demonstrate hands-on experience with the core technical requirements ... ('Director, AI & Data Science')
+2026-09-17 22:27:22,550 - INFO - Skipping job on card: AI Decision: The job title mentions "Software Engineering" as a core requirement, which implies hands-on technica... ('Engineering-L2 -Vice President-Software Engineering')
+2026-09-17 22:27:30,917 - INFO - Skipping job on card: AI Decision: The job title of VP Band 4 Claims Operations primarily requires deep technical expertise in claims p... ('VP Band 4 Claims Operations')
+2026-09-17 22:27:35,139 - INFO - Skipping job on card: AI Decision: The job primarily requires expertise in technical risk management, governance, and compliance, which... ('Engineering- Tech Risk - - Vice President - Risk Governance')
+2026-09-17 22:27:35,185 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('GM/ Director - Sales')
+2026-09-17 22:27:37,069 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume lacks direct experience in the insurance industry, and his career background i... ('AVP/ VP Speciality Insurance')
+2026-09-17 22:27:38,810 - INFO - Combination 'head or vp or director or president' - Page 9: Extracted 7 suitable job URLs to process.
+2026-09-17 22:27:38,917 - INFO - 📄 PAGE ADVANCED EARLY: 'head or vp or director or president' Page 9 -> next cycle Page 89
+2026-09-17 22:27:38,919 - INFO - Navigating to job: https://www.naukri.com/job-listings-commercial-head-staffice-global-kolkata-20-to-24-years-050225504440
+2026-09-17 22:27:38,920 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-commercial-head-staffice-global-kolkata-20-to-24-years-050225504440
+2026-09-17 22:27:43,718 - INFO - No Apply button found. Skipping.
+2026-09-17 22:27:43,719 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Commercial Head
+2026-09-17 22:27:44,275 - INFO - Already applied to job ID 010926035768 / URL https://www.naukri.com/job-listings-assistant-vice-president-engineering-crescendo-global-leadership-hiring-india-bengaluru-15-to-24-years-010926035768. Skipping.
+2026-09-17 22:27:44,277 - INFO - Navigating to job: https://www.naukri.com/job-listings-associate-director-6-manager-logicplanet-it-services-hubli-mangaluru-mysuru-bengaluru-belgaum-15-to-20-years-240226505274
+2026-09-17 22:27:44,278 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-associate-director-6-manager-logicplanet-it-services-hubli-mangaluru-mysuru-bengaluru-belgaum-15-to-20-years-240226505274
+2026-09-17 22:27:49,048 - INFO - No Apply button found. Skipping.
+2026-09-17 22:27:49,049 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Associate Director/6-Manager
+2026-09-17 22:27:49,632 - INFO - Already applied to job ID 210826915350 / URL https://www.naukri.com/job-listings-talent-acquisition-senior-manager-director-level-diena-recruitment-services-dubai-8-to-13-years-210826915350. Skipping.
+2026-09-17 22:27:49,633 - INFO - Navigating to job: https://www.naukri.com/job-listings-associate-vice-president-loginext-solutions-mumbai-6-to-11-years-180620500225
+2026-09-17 22:27:49,634 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-associate-vice-president-loginext-solutions-mumbai-6-to-11-years-180620500225
+2026-09-17 22:27:54,403 - INFO - No Apply button found. Skipping.
+2026-09-17 22:27:54,403 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Associate Vice President
+2026-09-17 22:27:55,056 - INFO - Navigating to job: https://www.naukri.com/job-listings-position-vice-president-associate-vice-president-dewan-p-n-chopra-co-new-delhi-10-to-15-years-100326502430
+2026-09-17 22:27:55,056 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-position-vice-president-associate-vice-president-dewan-p-n-chopra-co-new-delhi-10-to-15-years-100326502430
+2026-09-17 22:27:59,755 - INFO - Skipping job on details page: Company Apply Limit Reached (8 times) ('Position Vice President Associate Vice President' at 'Leading Client')
+2026-09-17 22:27:59,756 - INFO - Already applied to job ID 310826922612 / URL https://www.naukri.com/job-listings-director-generative-ai-erm-placement-services-new-delhi-15-to-21-years-310826922612. Skipping.
+2026-09-17 22:27:59,757 - INFO - PAGE COMPLETED: 'head or vp or director or president' Page 9 (Page 9 of 10) done -> next cycle starts Page 89
+2026-09-17 22:27:59,758 - INFO - 
+    ============================================================
+2026-09-17 22:27:59,758 - INFO - 🔍 SEARCH COMBINATION [1/1]: 'head or vp or director or president'
+2026-09-17 22:27:59,759 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 10
+2026-09-17 22:27:59,759 - INFO - ============================================================
+2026-09-17 22:27:59,760 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 10 for head or vp or director or president
+2026-09-17 22:28:00,207 - INFO - 🌐 Navigating to Target Page 10: https://www.naukri.com/head-or-vp-or-director-or-president-jobs-10?k=head%20or%20vp%20or%20director%20or%20president&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-17 22:28:05,667 - INFO - Confirmed UI Page: Page 10 (matches DB)
+2026-09-17 22:28:05,685 - INFO - Combination 'head or vp or director or president' - Page 10: Found 20 total job cards.
+2026-09-17 22:28:05,854 - INFO - Skipping job on card: Definite Exclusion: 'supply chain' ('Director - Data Science -Supply Chain')
+2026-09-17 22:28:05,886 - INFO - Skipping job on card: Definite Exclusion: 'supply chain' ('Director - Data Science -Supply Chain')
+2026-09-17 22:28:05,920 - INFO - Skipping job on card: Definite Exclusion: 'supply chain' ('Director - Data Science -Supply Chain')
+2026-09-17 22:28:05,952 - INFO - Skipping job on card: Definite Exclusion: 'supply chain' ('Director - Data Science -Supply Chain')
+2026-09-17 22:28:05,985 - INFO - Skipping job on card: Definite Exclusion: 'supply chain' ('Director - Data Science -Supply Chain')
+2026-09-17 22:28:06,017 - INFO - Skipping job on card: Definite Exclusion: 'supply chain' ('Director - Data Science -Supply Chain')
+2026-09-17 22:28:06,050 - INFO - Skipping job on card: Definite Exclusion: 'supply chain' ('Director - Data Science -Supply Chain')
+2026-09-17 22:28:06,084 - INFO - Skipping job on card: Definite Exclusion: 'supply chain' ('Director - Data Science -Supply Chain')
+2026-09-17 22:28:06,118 - INFO - Skipping job on card: Definite Exclusion: 'supply chain' ('Director - Data Science -Supply Chain')
+2026-09-17 22:28:06,151 - INFO - Skipping job on card: Definite Exclusion: 'supply chain' ('Director - Data Science -Supply Chain')
+2026-09-17 22:28:06,184 - INFO - Skipping job on card: Definite Exclusion: 'supply chain' ('Director - Data Science -Supply Chain')
+2026-09-17 22:28:06,217 - INFO - Skipping job on card: Definite Exclusion: 'supply chain' ('Director - Data Science -Supply Chain')
+2026-09-17 22:28:06,250 - INFO - Skipping job on card: Definite Exclusion: 'supply chain' ('Director - Data Science -Supply Chain')
+2026-09-17 22:28:06,283 - INFO - Skipping job on card: Definite Exclusion: 'supply chain' ('Director - Data Science -Supply Chain')
+2026-09-17 22:28:06,316 - INFO - Skipping job on card: Definite Exclusion: 'supply chain' ('Director - Data Science -Supply Chain')
+2026-09-17 22:28:06,350 - INFO - Skipping job on card: Definite Exclusion: 'supply chain' ('Director - Data Science -Supply Chain')
+2026-09-17 22:28:06,384 - INFO - Skipping job on card: Definite Exclusion: 'supply chain' ('Director - Data Science -Supply Chain')
+2026-09-17 22:28:06,385 - INFO - Combination 'head or vp or director or president' - Page 10: Extracted 3 suitable job URLs to process.
+2026-09-17 22:28:06,513 - INFO - 📄 PAGE ADVANCED EARLY: 'head or vp or director or president' Page 10 -> next cycle Page 90
+2026-09-17 22:28:06,515 - INFO - Already applied to job ID 310826922611 / URL https://www.naukri.com/job-listings-director-generative-ai-erm-placement-services-gurugram-15-to-21-years-310826922611. Skipping.
+2026-09-17 22:28:06,516 - INFO - Already applied to job ID 310826922608 / URL https://www.naukri.com/job-listings-director-generative-ai-erm-placement-services-noida-15-to-21-years-310826922608. Skipping.
+2026-09-17 22:28:06,518 - INFO - Already applied to job ID 310826922605 / URL https://www.naukri.com/job-listings-director-generative-ai-erm-placement-services-nagpur-15-to-21-years-310826922605. Skipping.
+2026-09-17 22:28:06,519 - INFO - PAGE COMPLETED: 'head or vp or director or president' Page 10 (Page 10 of 10) done -> next cycle starts Page 90
+2026-09-17 22:28:06,520 - INFO - 🔊 VERBAL AUDIO ALERT: Page 10 completed. Next cycle will use Page 90.
+2026-09-17 22:28:06,962 - INFO - Task completed.
+2026-09-17 22:28:06,963 - INFO - 🔊 VERBAL AUDIO ALERT: Execution cycle completed. Applied to 3 jobs.
+2026-09-17 22:28:07,388 - INFO - 
+============================================================
+           NAUKRI AUTOMATION EXECUTION SUMMARY           
+============================================================
+ Login Status            : Reused Active Session
+ NVIDIA AI Usage         : Not Invoked (No Chatbots Encountered)
+ Target Max Jobs / Cycle : 500
+ Pages Processed         : 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+ Keywords Searched       : head or vp or director or president (Page 1), head or vp or director or president (Page 2), head or vp or director or president (Page 3), head or vp or director or president (Page 4), head or vp or director or president (Page 5), head or vp or director or president (Page 6), head or vp or director or president (Page 7), head or vp or director or president (Page 8), head or vp or director or president (Page 9), head or vp or director or president (Page 10)
+ Total Job Cards Found   : 198
+ Valid Search URLs       : 62
+ Successfully Applied    : 3 (Internal: 3, External: 0)
+ Already Applied         : 42
+ Skipped / Filtered      : 152
+ Duplicates Blocked      : 0
+============================================================
+ APPLIED JOBS DETAILS:
+   1. SAP - Sales Head India @ Unknown [skipped-unsuitable]
+   2. Vice President ( Marketing ) @ Unknown [skipped-unsuitable]
+   3. Director, Software Engineering (Scala, Spark, Data Pipeline, GenAI) @ Unknown [skipped-unsuitable]
+   4. Director Enterprise Solutions SAP @ Unknown [skipped-unsuitable]
+   5. Director Commercial Insights and Analytics @ Unknown [skipped-unsuitable]
+   6. Director - Performance Engineering @ Unknown [skipped-unsuitable]
+   7. Director - Enterprise Risk @ Unknown [skipped-unsuitable]
+   8. HEAD-Supply CHAIN, Distribution, Warehouse Operations-Pharma @ Unknown [skipped-unsuitable]
+   9. R&D Integration Engineering - Sr. Director @ Unknown [skipped-unsuitable]
+   10. Director, Advertiser Solutions @ Unknown [skipped-unsuitable]
+   11. Head Inside Sales @ Unknown [skipped-unsuitable]
+   12. Head of Debt Capital Markets @ Unknown [skipped-unsuitable]
+   13. Service Delivery Director @  [skipped-no-button]
+   14. Program Director - Large Transformational Programs & Portfolios @  [applied-internal]
+   15. Head of Engineering || Remote @  [applied-internal]
+   16. Head of Engineering || Remote @  [applied-internal]
+   17. Digital Product Management Director @  [skipped-no-button]
+   18. Head of Database Administration @ Unknown [skipped-unsuitable]
+   19. Vice President- IT Sales @ Unknown [skipped-unsuitable]
+   20. Head of Business - Surveillance Business. @ Unknown [skipped-unsuitable]
+   21. Director AI/ML Engineering @ Unknown [skipped-unsuitable]
+   22. Java - Associate Director @ Unknown [skipped-unsuitable]
+   23. Head of Treasury & Banking @ Unknown [skipped-unsuitable]
+   24. Head HR @ Unknown [skipped-unsuitable]
+   25. Head of Data Operation @ Unknown [skipped-unsuitable]
+   26. Plant Head - Wires and Cables - Copper Downstream @ Unknown [skipped-unsuitable]
+   27. Sr. Zone Sales Head - SVP- Premium Agency Channel- Life Insurance Comp @ Unknown [skipped-unsuitable]
+   28. Senior Salesperson/Head (Police Vertical Technology) @ Unknown [skipped-unsuitable]
+   29. Director, Business Development @ Unknown [skipped-unsuitable]
+   30. Delivery Lead Associate Director @ Apex Group [skipped-no-button]
+   31. Delivery Lead Associate Director @ GSPANN [skipped-no-button]
+   32. Public Sector Director @ Unknown [skipped-unsuitable]
+   33. Head of HR and TA (General Manager) @ Unknown [skipped-unsuitable]
+   34. Accordion India (Formerly Merilytics) - Director- Data & Analytics @ Unknown [skipped-unsuitable]
+   35. Func & Ind Intelligence Assoc Director @ Unknown [skipped-unsuitable]
+   36. Sales Head @ Unknown [skipped-unsuitable]
+   37. Head of Premier League Markets - XO Market @ Unknown [skipped-unsuitable]
+   38. Vice President Finance @ Unknown [skipped-unsuitable]
+   39. Head Human Resource @ Unknown [skipped-unsuitable]
+   40. Executive Assistant To Managing Director @ Unknown [skipped-unsuitable]
+   41. Cloud Technology Consultant - AWS Cloud, Director @ Unknown [skipped-unsuitable]
+   42. Director Sales @ Unknown [skipped-unsuitable]
+   43. Director - Oracle CX Sales Cloud @ Unknown [skipped-unsuitable]
+   44. Corporate Sales AVP/VP/SVP EB/NON EB Insurance Broking @ Unknown [skipped-unsuitable]
+   45. Delivery Lead Associate Director @ infinites HR Services [skipped-no-button]
+   46. VP - Business Development B2B - Enterprise Sales - Fintech/Loyalty/E-C @ Unknown [skipped-unsuitable]
+   47. VP Sales-MEP & Industrial Projects @ Unknown [skipped-unsuitable]
+   48. Senior Business Development Head - Investment Banking - Mumbai @ Unknown [skipped-unsuitable]
+   49. Senior Legal Head - US BPO Firm @ Unknown [skipped-unsuitable]
+   50. Data Science and AI Engineering Lead, VP @ Unknown [skipped-unsuitable]
+   51. Head IT Operations Infrastructure @ Unknown [skipped-unsuitable]
+   52. Director Cyber Security @ Unknown [skipped-unsuitable]
+   53. Head - Motor Underwriting - 15+ Years - Mumbai @ Unknown [skipped-unsuitable]
+   54. Sales Head - Cyber Security & Blockchain Solutions Sales @ Unknown [skipped-unsuitable]
+   55. Director, Health and Benefits Consulting @ Unknown [skipped-unsuitable]
+   56. Plant Head Manufacturing: HVAC @ Unknown [skipped-unsuitable]
+   57. Head Legal & Compliance @ Unknown [skipped-unsuitable]
+   58. Head Data Center/ IT Infrastructure - (Max 60 Days Joiner)-Mumbai @ Unknown [skipped-unsuitable]
+   59. Director Quality Engineering @ Unknown [skipped-unsuitable]
+   60. Sales Director @ Unknown [skipped-unsuitable]
+   61. Head HR - US BPO/Insurance @ Unknown [skipped-unsuitable]
+   62. Sales Head - Advisory @ Unknown [skipped-unsuitable]
+   63. Head - Quality @ Unknown [skipped-unsuitable]
+   64. Mobilization Associate Director @ Unknown [skipped-unsuitable]
+   65. Head Project Finance @ Unknown [skipped-unsuitable]
+   66. Vice President - IT Sales ( Products & Services) @ Unknown [skipped-unsuitable]
+   67. IMU Strategy Innovation Principal Director @ Unknown [skipped-unsuitable]
+   68. Head- IT Infrastructure @ Unknown [skipped-unsuitable]
+   69. Hiring Director - Software Engineering- Unify Energy @ Unknown [skipped-unsuitable]
+   70. Head - Sales&Matketing (India/APAC-Japan) @ Unknown [skipped-unsuitable]
+   71. INDIA -HEAD HR @ Unknown [skipped-unsuitable]
+   72. Legal Head @ Unknown [skipped-unsuitable]
+   73. Sales Head-Government Projects @ Unknown [skipped-unsuitable]
+   74. Director Duckcreek Policy @ Unknown [skipped-unsuitable]
+   75. Head of Brand & Marketing @ Unknown [skipped-unsuitable]
+   76. Head - Collections and Legal @ Unknown [skipped-unsuitable]
+   77. PSU Sales Head @ Unknown [skipped-unsuitable]
+   78. Head Execution & Syndication - Investment Banking - Mumbai @ Unknown [skipped-unsuitable]
+   79. Learning & Development- Senior Manager/Head @ Unknown [skipped-unsuitable]
+   80. Senior Director , Data and Intelligence @ Unknown [skipped-unsuitable]
+   81. VP Engineering : Applications :IOT,Mobile Apps,Android @ Unknown [skipped-unsuitable]
+   82. Risk- Vice President - Operational Risk @ Unknown [skipped-unsuitable]
+   83. Vice President Sales @ Unknown [skipped-unsuitable]
+   84. Vice President Finance @ Unknown [skipped-unsuitable]
+   85. Sr. VP, Head Tele Sales & Customer Success @ Unknown [skipped-unsuitable]
+   86. Vice President of Engineering AI Solutions @ Unknown [skipped-unsuitable]
+   87. Director Professional Services-Architecture & Data Engineering Service @ Unknown [skipped-unsuitable]
+   88. Associate Director - Sales @ Unknown [skipped-unsuitable]
+   89. Sales Head Marketing @ Unknown [skipped-unsuitable]
+   90. Senior Vice President - Branch Head (Hyderabad) - Health & Benefits @ Unknown [skipped-unsuitable]
+   91. Director of Business Development @ IT Services and Consultin... [skipped-no-button]
+   92. ASSOCIATE DIRECTOR BUSINESS DEVELOPMENT - DIRECTOR @  [skipped-no-button]
+   93. Head Of Engineering @ TE Connectivity [skipped-no-button]
+   94. Head Human Resource @ Unknown [skipped-unsuitable]
+   95. Head Human Resource @ Unknown [skipped-unsuitable]
+   96. Head of Sales - Paper Chemical @ Unknown [skipped-unsuitable]
+   97. Associate Director, Talent Acquisition @ Unknown [skipped-unsuitable]
+   98. Director Software Engineering- Agentic AI (Product) @ Unknown [skipped-unsuitable]
+   99. Vice President (VP) Sales @ Unknown [skipped-unsuitable]
+   100. Forward Deployed Manager/ Associate Delivery Director @ Unknown [skipped-unsuitable]
+   101. SR. Director US AUDIT & Assurance @ Unknown [skipped-unsuitable]
+   102. Director - Labor & Employee Relations @ Unknown [skipped-unsuitable]
+   103. Director Product Management : Gaming @ Unknown [skipped-unsuitable]
+   104. Manufacturing Head @ Unknown [skipped-unsuitable]
+   105. UK Mortgage Operations Head @ Unknown [skipped-unsuitable]
+   106. Head Quality @ Unknown [skipped-unsuitable]
+   107. Senior Director of Business Development @ Papigen [skipped-no-button]
+   108. Sales Head @ Unknown [skipped-unsuitable]
+   109. Director/VP CSP Partner Sales @ Unknown [skipped-unsuitable]
+   110. Director - Software Engineering (Java, Spring Boot, Kafka) @ Unknown [skipped-unsuitable]
+   111. Senior Director Software Engineering - Digital Transformation, AI @ Unknown [skipped-unsuitable]
+   112. Head - Sponsorship & Partnership Sales @ Unknown [skipped-unsuitable]
+   113. Vice President Investments @ Unknown [skipped-unsuitable]
+   114. Finance Head @ Unknown [skipped-unsuitable]
+   115. Vice President- Cybersecurity Engineering & Operations @ Unknown [skipped-unsuitable]
+   116. Design Verification Director @ Unknown [skipped-unsuitable]
+   117. Director, Software Engineering - Security Asset Inventory Platform @ Unknown [skipped-unsuitable]
+   118. Corporate Sales AVP/VP/SVP EB/NON EB Insurance Broking @ Unknown [skipped-unsuitable]
+   119. Associate Vice President Enterprise Computing @  [skipped-no-button]
+   120. Head of Projects @ Flipspaces [skipped-no-button]
+   121. Delivery Head (AVP) @ Academian India [skipped-no-button]
+   122. Director IT Product Management @ BNY [skipped-no-button]
+   123. Head - Supply Chain Management @ Unknown [skipped-unsuitable]
+   124. Admin Head @ Unknown [skipped-unsuitable]
+   125. Regional Director of Agency - Variable Agency Channel - Life Insurance @ Unknown [skipped-unsuitable]
+   126. President - Sales & Operations PVC Stabilizers @ Unknown [skipped-unsuitable]
+   127. Human Capital Management-Vice President-Employee Relations @ Unknown [skipped-unsuitable]
+   128. Associate Director, Product Management - AI and Agentic Platform @ Unknown [skipped-unsuitable]
+   129. VP, Sales, APJ @ Unknown [skipped-unsuitable]
+   130. Director, AI & Data Science @ Unknown [skipped-unsuitable]
+   131. Engineering-L2 -Vice President-Software Engineering @ Unknown [skipped-unsuitable]
+   132. VP Band 4 Claims Operations @ Unknown [skipped-unsuitable]
+   133. Engineering- Tech Risk - - Vice President - Risk Governance @ Unknown [skipped-unsuitable]
+   134. GM/ Director - Sales @ Unknown [skipped-unsuitable]
+   135. AVP/ VP Speciality Insurance @ Unknown [skipped-unsuitable]
+   136. Commercial Head @ EMKAY PLACEMENT [skipped-no-button]
+   137. Associate Director/6-Manager @ Norwin Technologies.. [skipped-no-button]
+   138. Associate Vice President @ Hurix [skipped-no-button]
+   139. Director - Data Science -Supply Chain @ Unknown [skipped-unsuitable]
+   140. Director - Data Science -Supply Chain @ Unknown [skipped-unsuitable]
+   141. Director - Data Science -Supply Chain @ Unknown [skipped-unsuitable]
+   142. Director - Data Science -Supply Chain @ Unknown [skipped-unsuitable]
+   143. Director - Data Science -Supply Chain @ Unknown [skipped-unsuitable]
+   144. Director - Data Science -Supply Chain @ Unknown [skipped-unsuitable]
+   145. Director - Data Science -Supply Chain @ Unknown [skipped-unsuitable]
+   146. Director - Data Science -Supply Chain @ Unknown [skipped-unsuitable]
+   147. Director - Data Science -Supply Chain @ Unknown [skipped-unsuitable]
+   148. Director - Data Science -Supply Chain @ Unknown [skipped-unsuitable]
+   149. Director - Data Science -Supply Chain @ Unknown [skipped-unsuitable]
+   150. Director - Data Science -Supply Chain @ Unknown [skipped-unsuitable]
+   151. Director - Data Science -Supply Chain @ Unknown [skipped-unsuitable]
+   152. Director - Data Science -Supply Chain @ Unknown [skipped-unsuitable]
+   153. Director - Data Science -Supply Chain @ Unknown [skipped-unsuitable]
+   154. Director - Data Science -Supply Chain @ Unknown [skipped-unsuitable]
+   155. Director - Data Science -Supply Chain @ Unknown [skipped-unsuitable]
+============================================================
+
+2026-09-17 22:28:07,396 - INFO - Navigating to application history page...
+2026-09-17 22:28:07,963 - INFO - Automation finished. Leaving browser open.

@@ -1,0 +1,128 @@
+2026-09-26 19:04:47,763 - INFO - Starting Naukri Jobs Automation...
+
+2026-09-26 19:04:47,763 - INFO - 🔊 VERBAL AUDIO ALERT: Starting Automation Run
+
+2026-09-26 19:04:48,192 - INFO - Loaded Naukri config from E:\Claudes\CRM\Configs\naukri_config.json
+
+2026-09-26 19:04:50,502 - INFO - Successfully loaded CV text for AI form filling.
+
+2026-09-26 19:04:51,161 - INFO - Successfully connected to existing Chrome browser on port 9222.
+
+2026-09-26 19:04:51,180 - INFO - Current URL: https://www.naukri.com/head-or-vp-or-director-or-president-jobs?k=head%20or%20vp%20or%20director%20or%20president&nignbevent_src=jobsearchDeskGNB&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+
+2026-09-26 19:04:53,546 - INFO - Opening fresh tab for search URL: https://www.naukri.com/head-or-vp-or-director-or-president-jobs?k=head%20or%20vp%20or%20director%20or%20president&nignbevent_src=jobsearchDeskGNB&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+
+2026-09-26 19:05:00,761 - INFO - Waiting for page to load...
+
+2026-09-26 19:05:05,778 - INFO - Already logged in. Proceeding...
+
+2026-09-26 19:05:05,806 - INFO - Setting: Applying up to 500 jobs per cycle.
+
+2026-09-26 19:05:05,807 - INFO - Using Active Search Combinations (Multi-Keyword): ['President OR "Vice President" OR VP', 'Director', 'GCC OR "Global Capability Center" OR "Global Capability Centre" OR GBS OR "Global Business Services" OR "Captive Center" OR "Shared Services"', 'COO OR "Chief Operating Officer" OR CIO OR "Chief Information Officer" OR CEO OR "Chief Executive Officer" OR CHRO OR "Chief Human Resources Officer" OR CPO OR "Chief People Officer"', 'AI OR "Artificial Intelligence" OR GenAI OR "Generative AI" OR LLM']
+
+2026-09-26 19:05:05,810 - INFO - 
+    ============================================================
+
+2026-09-26 19:05:05,811 - INFO - 🔍 SEARCH COMBINATION [1/5]: 'President OR "Vice President" OR VP'
+
+2026-09-26 19:05:05,813 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 1
+
+2026-09-26 19:05:05,814 - INFO - ============================================================
+
+2026-09-26 19:05:05,815 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 1 for President OR "Vice President" OR VP
+
+2026-09-26 19:05:06,261 - INFO - 🌐 Navigating to Target Page 1: https://www.naukri.com/president-or-vice-president-or-vp-jobs?k=President%20OR%20%22Vice%20President%22%20OR%20VP&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+
+2026-09-26 19:05:11,607 - INFO - Confirmed UI Page: Page 1 (matches DB)
+
+2026-09-26 19:05:11,620 - INFO - Combination 'President OR "Vice President" OR VP' - Page 1: Found 20 total job cards.
+
+2026-09-26 19:05:11,668 - INFO - ❌ SKIPPED [Page 1/100 - 1.0%]: Definite Exclusion: 'medical' ('Associate Vice President Operations - Medical Coding')
+
+2026-09-26 19:05:11,711 - INFO - ❌ SKIPPED [Page 1/100 - 1.0%]: Definite Exclusion: 'engineering' ('Vice President Engineering')
+
+2026-09-26 19:05:11,746 - INFO - ❌ SKIPPED [Page 1/100 - 1.0%]: Definite Exclusion: 'financial' ('VP – Financial Controller')
+
+2026-09-26 19:05:16,092 - INFO - ❌ SKIPPED [Page 1/100 - 1.0%]: AI Decision: The job title does not align with Sandeep Jain's 25+ years in IT Delivery Management, Telecom OSS/BS... ('VP - Finance Transformation (R2R / O2C)')
+
+2026-09-26 19:05:16,135 - INFO - ❌ SKIPPED [Page 1/100 - 1.0%]: Definite Exclusion: 'engineering' ('Vice President Engineering')
+
+2026-09-26 19:05:16,174 - INFO - ❌ SKIPPED [Page 1/100 - 1.0%]: Definite Exclusion: 'Marketing' ('Vice President ( Marketing )')
+
+2026-09-26 19:05:19,087 - INFO - ❌ SKIPPED [Page 1/100 - 1.0%]: Definite Exclusion: 'engineering' ('Vice President Engineering')
+
+2026-09-26 19:05:19,127 - INFO - ❌ SKIPPED [Page 1/100 - 1.0%]: Definite Exclusion: 'engineering' ('Vice President Engineering')
+
+2026-09-26 19:05:19,168 - INFO - ❌ SKIPPED [Page 1/100 - 1.0%]: Definite Exclusion: 'sales' ('Vice President (VP) Sales')
+
+2026-09-26 19:05:32,204 - INFO - ❌ SKIPPED [Page 1/100 - 1.0%]: AI Decision: This role primarily requires deep technical platform/tooling expertise in Risk Management and Operat... ('Risk- Vice President - Operational Risk')
+
+2026-09-26 19:05:40,647 - INFO - ❌ SKIPPED [Page 1/100 - 1.0%]: Definite Exclusion: 'operations' ('Vice President Operations')
+
+2026-09-26 19:05:40,688 - INFO - ❌ SKIPPED [Page 1/100 - 1.0%]: Definite Exclusion: 'engineering' ('VP Engineering : Applications :IOT,Mobile Apps,Android')
+
+2026-09-26 19:05:40,730 - INFO - ❌ SKIPPED [Page 1/100 - 1.0%]: Definite Exclusion: 'sales' ('Vice President- IT Sales')
+
+2026-09-26 19:05:44,553 - INFO - ❌ SKIPPED [Page 1/100 - 1.0%]: AI Decision: Reason: The job title "Vice President Finance" primarily requires deep expertise in financial manage... ('Vice President Finance')
+
+2026-09-26 19:05:46,957 - INFO - ❌ SKIPPED [Page 1/100 - 1.0%]: Definite Exclusion: 'sales' ('Vice President - IT Sales ( Products & Services)')
+
+2026-09-26 19:05:46,998 - INFO - ❌ SKIPPED [Page 1/100 - 1.0%]: Definite Exclusion: 'operations' ('VP - Operations & Strategy')
+
+2026-09-26 19:05:47,037 - INFO - ❌ SKIPPED [Page 1/100 - 1.0%]: Definite Exclusion: 'business development' ('Associate Vice President (AVP) Business Development')
+
+2026-09-26 19:05:47,040 - INFO - Combination 'President OR "Vice President" OR VP' - Page 1: Extracted 3 suitable job URLs to process.
+
+2026-09-26 19:05:47,189 - INFO - 📄 PAGE ADVANCED EARLY: 'President OR "Vice President" OR VP' Page 1 -> next cycle Page 91
+
+2026-09-26 19:05:47,197 - INFO - Already applied to job ID 150926038388 / URL https://www.naukri.com/job-listings-vice-president-it-infrastructure-vikingcloud-vadodara-12-to-22-years-150926038388. Skipping.
+
+2026-09-26 19:05:47,199 - INFO - Already applied to job ID 050325500016 / URL https://www.naukri.com/job-listings-vice-president-empower-english-academy-mumbai-8-to-13-years-050325500016. Skipping.
+
+2026-09-26 19:05:47,206 - INFO - Already applied to job ID 090926018881 / URL https://www.naukri.com/job-listings-vp-corporate-technologies-success-booster-mumbai-14-to-24-years-090926018881. Skipping.
+
+2026-09-26 19:05:47,207 - INFO - PAGE COMPLETED: 'President OR "Vice President" OR VP' Page 1 (Page 1 of 20) done -> next cycle starts Page 91
+
+2026-09-26 19:05:47,209 - INFO - 
+    ============================================================
+
+2026-09-26 19:05:47,211 - INFO - 🔍 SEARCH COMBINATION [1/5]: 'President OR "Vice President" OR VP'
+
+2026-09-26 19:05:47,213 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 2
+
+2026-09-26 19:05:47,220 - INFO - ============================================================
+
+2026-09-26 19:05:47,222 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 2 for President OR "Vice President" OR VP
+
+2026-09-26 19:05:47,663 - INFO - 🌐 Navigating to Target Page 2: https://www.naukri.com/president-or-vice-president-or-vp-jobs-2?k=President%20OR%20%22Vice%20President%22%20OR%20VP&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+
+2026-09-26 19:05:53,069 - INFO - Confirmed UI Page: Page 2 (matches DB)
+
+2026-09-26 19:05:53,080 - INFO - Combination 'President OR "Vice President" OR VP' - Page 2: Found 20 total job cards.
+
+2026-09-26 19:06:00,291 - INFO - ❌ SKIPPED [Page 2/100 - 2.0%]: Definite Exclusion: 'business development' ('Associate Vice President (AVP) Business Development')
+
+2026-09-26 19:06:00,332 - INFO - ❌ SKIPPED [Page 2/100 - 2.0%]: Definite Exclusion: 'business development' ('Associate Vice President (AVP) Business Development')
+
+2026-09-26 19:06:00,410 - INFO - ❌ SKIPPED [Page 2/100 - 2.0%]: Definite Exclusion: 'business development' ('Associate Vice President (AVP) Business Development')
+
+2026-09-26 19:06:00,449 - INFO - ❌ SKIPPED [Page 2/100 - 2.0%]: Definite Exclusion: 'business development' ('Associate Vice President (AVP) Business Development')
+
+2026-09-26 19:06:06,741 - INFO - ❌ SKIPPED [Page 2/100 - 2.0%]: Definite Exclusion: 'engineering' ('Vice President of Engineering AI Solutions')
+
+2026-09-26 19:06:09,932 - INFO - ❌ SKIPPED [Page 2/100 - 2.0%]: Definite Exclusion: 'insurance' ('AVP/ VP Speciality Insurance')
+
+2026-09-26 19:06:09,974 - INFO - ❌ SKIPPED [Page 2/100 - 2.0%]: Definite Exclusion: 'sales' ('Sr. VP, Head Tele Sales & Customer Success')
+
+2026-09-26 19:06:27,393 - INFO - ❌ SKIPPED [Page 2/100 - 2.0%]: AI Decision: The job title "VP Senior Technical Developer" implies a strong focus on hands-on technical expertise... ('VP Senior Technical Developer')
+
+2026-09-26 19:06:27,457 - INFO - ❌ SKIPPED [Page 2/100 - 2.0%]: Definite Exclusion: 'sales' ('Director/VP CSP Partner Sales')
+
+2026-09-26 19:06:27,497 - INFO - ❌ SKIPPED [Page 2/100 - 2.0%]: AI Decision: Reason: The job title "Vice President Finance" primarily requires deep expertise in financial manage... ('Vice President Finance')
+
+2026-09-26 19:06:27,537 - INFO - ❌ SKIPPED [Page 2/100 - 2.0%]: AI Decision: Reason: The job title "Vice President Finance" primarily requires deep expertise in financial manage... ('Vice President Finance')
+
+2026-09-26 19:06:27,578 - INFO - ❌ SKIPPED [Page 2/100 - 2.0%]: Definite Exclusion: 'operations' ('Associate Vice President Operations - US Healthcare')
+
+2026-09-26 19:06:30,715 - INFO - ❌ SKIPPED [Page 2/100 - 2.0%]: AI Decision: The job requires expertise in Financial Planning and Analysis (FP&A), which is not explicitly mentio... ('Senior Vice President - FP&A')
+

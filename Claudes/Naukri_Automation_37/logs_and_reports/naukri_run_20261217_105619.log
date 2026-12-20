@@ -1,0 +1,871 @@
+2026-12-17 10:56:19,217 - INFO - Starting Naukri Jobs Automation...
+
+2026-12-17 10:56:19,218 - INFO - 🔊 VERBAL AUDIO ALERT: Starting Automation Run
+
+2026-12-17 10:56:19,323 - INFO - Loaded Naukri config from /Volumes/Seagate/Claudes/CRM/Configs/naukri_config.json
+
+2026-12-17 10:56:20,019 - INFO - Successfully loaded CV text for AI form filling.
+
+2026-12-17 10:56:20,020 - INFO - Launching Firefox with Marionette (profile: /Volumes/Seagate/Claudes/Naukri_Automation_37/firefox_profile)...
+
+2026-12-17 10:56:22,026 - INFO - Marionette port 2828 is up.
+
+2026-12-17 10:56:32,709 - INFO - Attached Selenium to Firefox (Marionette 2828).
+
+2026-12-17 10:56:33,070 - INFO - Current URL: https://www.naukri.com/mnjuser/homepage
+
+2026-12-17 10:56:33,072 - INFO - Opening fresh tab for search URL: https://www.naukri.com/
+
+2026-12-17 10:56:40,153 - INFO - Waiting for page to load...
+
+2026-12-17 10:56:45,176 - INFO - Already logged in. Proceeding...
+
+2026-12-17 10:56:45,486 - INFO - Setting: Applying up to 500 jobs per cycle.
+
+2026-12-17 10:56:45,486 - INFO - Setting: Cycle time limit 60 minutes (leave inventory for tomorrow).
+
+2026-12-17 10:56:45,486 - INFO - Setting: pages_per_cycle=10.
+
+2026-12-17 10:56:45,486 - INFO - Setting: First 20 in-portal (Naukri-only) jobs will be applied irrespective of suitability/match percentage.
+
+2026-12-17 10:56:45,486 - INFO - 4-way keyword rotation: list-1 (day%4==1), day=17, rem=1, using 17/66 keywords.
+
+2026-12-17 10:56:45,486 - INFO - Using Active Search Combinations (Multi-Keyword): ['Vice President Operations', 'General Manager Operations', 'Head of Delivery', 'Delivery Head', 'Director Service Delivery', 'Head of GCC', 'Head of Global Capability Centre', 'GBS Director', 'Head of Shared Services', 'India Center Head', 'Captive Operations Head', 'Portfolio Director', 'Director Project Management', 'AI Delivery Director', 'Chief Information Officer', 'Chief Human Resources Officer', 'Transformation Director']
+
+2026-12-17 10:56:45,499 - INFO - 
+    ============================================================
+
+2026-12-17 10:56:45,499 - INFO - 🔍 SEARCH COMBINATION [3/17]: 'Head of Delivery'
+
+2026-12-17 10:56:45,499 - INFO - 📑 PERSISTENT PAGINATION: Resuming from DB page 12 -> Page 12
+
+2026-12-17 10:56:45,499 - INFO - ============================================================
+
+2026-12-17 10:56:45,499 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 12 for Head of Delivery
+
+2026-12-17 10:56:45,504 - INFO - 🌐 Navigating to Target Page 12: https://www.naukri.com/head-of-delivery-jobs-12?k=Head%20of%20Delivery
+
+2026-12-17 10:56:57,500 - INFO - Confirmed UI Page: Page 12 (matches DB)
+
+2026-12-17 10:56:57,710 - INFO - Combination 'Head of Delivery' - Page 12: Found 20 total job cards.
+
+2026-12-17 10:56:57,726 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Software Engineering Leader (Delivery & Presales)' irrespective of suitability/match.
+
+2026-12-17 10:56:57,743 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Delivery Manager' irrespective of suitability/match.
+
+2026-12-17 10:56:57,759 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Senior Service Manager Corp Tech' irrespective of suitability/match.
+
+2026-12-17 10:56:57,775 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Senior Solution Architect - Salesforce' irrespective of suitability/match.
+
+2026-12-17 10:56:57,792 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Assistant Manager - Service Operations (Appliances' irrespective of suitability/match.
+
+2026-12-17 10:56:57,808 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'People Services Operations Manager' irrespective of suitability/match.
+
+2026-12-17 10:56:57,824 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'General Manager' irrespective of suitability/match.
+
+2026-12-17 10:56:57,842 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Design Researcher / Design Strategist' irrespective of suitability/match.
+
+2026-12-17 10:56:57,859 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'City GM' irrespective of suitability/match.
+
+2026-12-17 10:56:57,875 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Line Producer' irrespective of suitability/match.
+
+2026-12-17 10:56:57,891 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Sales Head' irrespective of suitability/match.
+
+2026-12-17 10:56:57,905 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Head of Academics' irrespective of suitability/match.
+
+2026-12-17 10:56:57,922 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Regional Sales Lead SAP Solutions' irrespective of suitability/match.
+
+2026-12-17 10:56:57,946 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'MANAGER - CORPORATE SALES' irrespective of suitability/match.
+
+2026-12-17 10:56:57,961 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Manager-Direct Tax' irrespective of suitability/match.
+
+2026-12-17 10:56:57,977 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'SAP SF Deliver Manager' irrespective of suitability/match.
+
+2026-12-17 10:56:57,996 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'AREA SALES MANAGER' irrespective of suitability/match.
+
+2026-12-17 10:56:58,011 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Delivery Manager' irrespective of suitability/match.
+
+2026-12-17 10:56:58,027 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Warehouse Manager' irrespective of suitability/match.
+
+2026-12-17 10:56:58,043 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Area Business Manager' irrespective of suitability/match.
+
+2026-12-17 10:56:58,045 - INFO - Combination 'Head of Delivery' - Page 12: Extracted 20 suitable job URLs to process.
+
+2026-12-17 10:56:58,062 - INFO - 📄 PAGE ADVANCED EARLY: 'Head of Delivery' Page 12 -> next cycle Page 13
+
+2026-12-17 10:56:58,065 - INFO - Already applied to job ID 020725029048 / URL https://www.naukri.com/job-listings-software-engineering-leader-delivery-presales-agiliad-pune-15-to-22-years-020725029048. Skipping.
+
+2026-12-17 10:56:58,196 - INFO - [Page 1/170 - 0.6%] Navigating to job: https://www.naukri.com/job-listings-delivery-manager-srijan-gurugram-14-to-20-years-091226054635
+
+2026-12-17 10:56:58,196 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-manager-srijan-gurugram-14-to-20-years-091226054635
+
+2026-12-17 10:57:12,291 - INFO - ⚡ FORCE-APPLY [1/20]: bypassing suitability/match for 'Delivery Manager' at 'Srijan'.
+
+2026-12-17 10:57:12,313 - INFO - Found Apply Button: 'Apply'
+
+2026-12-17 10:57:12,314 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Delivery Manager
+
+2026-12-17 10:57:15,373 - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-17 10:57:15,418 - INFO - Processing chatbot step 1...
+
+2026-12-17 10:57:15,418 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Delivery Manager
+
+2026-12-17 10:57:18,752 - INFO - AI Answer for 'What is your functional area?...': marketing
+
+2026-12-17 10:57:18,752 - INFO - [CHATBOT Q&A] Job: Delivery Manager @ Srijan
+
+2026-12-17 10:57:18,753 - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+2026-12-17 10:57:18,753 - INFO - [CHATBOT Q&A] A: marketing
+
+2026-12-17 10:57:18,760 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-17 10:57:19,900 - INFO - Skipping unmatched skill chips (3) for Q: What is your functional area?
+
+2026-12-17 10:57:19,900 - INFO - PAUSING 15 seconds at step 1 - please verify answers on screen...
+
+2026-12-17 10:57:34,905 - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-17 10:57:34,979 - INFO - No Save/Next at step 1; chatbot still open — continuing.
+
+2026-12-17 10:57:36,999 - INFO - Chatbot UI present without Save/Next at step 2 — answering radios/inputs first.
+
+2026-12-17 10:57:36,999 - INFO - Processing chatbot step 2...
+
+2026-12-17 10:57:36,999 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 2 for Delivery Manager
+
+2026-12-17 10:57:40,253 - INFO - AI Answer for 'What is your functional area?...': marketing
+
+2026-12-17 10:57:40,253 - INFO - [CHATBOT Q&A] Job: Delivery Manager @ Srijan
+
+2026-12-17 10:57:40,253 - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+2026-12-17 10:57:40,254 - INFO - [CHATBOT Q&A] A: marketing
+
+2026-12-17 10:57:40,260 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-17 10:57:41,581 - INFO - Skipping unmatched skill chips (3) for Q: What is your functional area?
+
+2026-12-17 10:57:41,663 - INFO - PAUSING 15 seconds at step 2 - please verify answers on screen...
+
+2026-12-17 10:57:56,665 - INFO - Resuming - clicking save/next button at step 2
+
+2026-12-17 10:57:56,686 - INFO - No Save/Next at step 2; chatbot still open — continuing.
+
+2026-12-17 10:57:58,709 - INFO - Chatbot UI present without Save/Next at step 3 — answering radios/inputs first.
+
+2026-12-17 10:57:58,709 - INFO - Processing chatbot step 3...
+
+2026-12-17 10:57:58,709 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 3 for Delivery Manager
+
+2026-12-17 10:58:01,958 - INFO - AI Answer for 'What is your functional area?...': marketing
+
+2026-12-17 10:58:01,958 - INFO - [CHATBOT Q&A] Job: Delivery Manager @ Srijan
+
+2026-12-17 10:58:01,959 - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+2026-12-17 10:58:01,959 - INFO - [CHATBOT Q&A] A: marketing
+
+2026-12-17 10:58:01,971 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-17 10:58:05,487 - INFO - Skipping unmatched skill chips (3) for Q: What is your functional area?
+
+2026-12-17 10:58:05,586 - INFO - PAUSING 15 seconds at step 3 - please verify answers on screen...
+
+2026-12-17 10:58:20,586 - INFO - Resuming - clicking save/next button at step 3
+
+2026-12-17 10:58:20,603 - INFO - No Save/Next at step 3; chatbot still open — continuing.
+
+2026-12-17 10:58:22,628 - INFO - Chatbot UI present without Save/Next at step 4 — answering radios/inputs first.
+
+2026-12-17 10:58:22,629 - INFO - Processing chatbot step 4...
+
+2026-12-17 10:58:22,629 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 4 for Delivery Manager
+
+2026-12-17 10:58:25,887 - INFO - AI Answer for 'What is your functional area?...': marketing
+
+2026-12-17 10:58:26,065 - INFO - [CHATBOT Q&A] Job: Delivery Manager @ Srijan
+
+2026-12-17 10:58:26,065 - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+2026-12-17 10:58:26,065 - INFO - [CHATBOT Q&A] A: marketing
+
+2026-12-17 10:58:26,068 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-17 10:58:27,307 - INFO - Skipping unmatched skill chips (3) for Q: What is your functional area?
+
+2026-12-17 10:58:27,308 - INFO - PAUSING 15 seconds at step 4 - please verify answers on screen...
+
+2026-12-17 10:58:42,312 - INFO - Resuming - clicking save/next button at step 4
+
+2026-12-17 10:58:42,330 - INFO - No Save/Next at step 4; chatbot still open — continuing.
+
+2026-12-17 10:58:44,357 - INFO - Chatbot UI present without Save/Next at step 5 — answering radios/inputs first.
+
+2026-12-17 10:58:44,358 - INFO - Processing chatbot step 5...
+
+2026-12-17 10:58:44,358 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 5 for Delivery Manager
+
+2026-12-17 10:58:47,615 - INFO - AI Answer for 'What is your functional area?...': marketing
+
+2026-12-17 10:58:47,616 - INFO - [CHATBOT Q&A] Job: Delivery Manager @ Srijan
+
+2026-12-17 10:58:47,616 - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+2026-12-17 10:58:47,616 - INFO - [CHATBOT Q&A] A: marketing
+
+2026-12-17 10:58:47,626 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-17 10:58:48,801 - INFO - Skipping unmatched skill chips (3) for Q: What is your functional area?
+
+2026-12-17 10:58:48,801 - INFO - PAUSING 15 seconds at step 5 - please verify answers on screen...
+
+2026-12-17 10:59:03,811 - INFO - Resuming - clicking save/next button at step 5
+
+2026-12-17 10:59:03,829 - INFO - No Save/Next at step 5; chatbot still open — continuing.
+
+2026-12-17 10:59:05,856 - INFO - Chatbot UI present without Save/Next at step 6 — answering radios/inputs first.
+
+2026-12-17 10:59:05,857 - INFO - Processing chatbot step 6...
+
+2026-12-17 10:59:05,857 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 6 for Delivery Manager
+
+2026-12-17 10:59:09,107 - INFO - AI Answer for 'What is your functional area?...': marketing
+
+2026-12-17 10:59:09,108 - INFO - [CHATBOT Q&A] Job: Delivery Manager @ Srijan
+
+2026-12-17 10:59:09,108 - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+2026-12-17 10:59:09,108 - INFO - [CHATBOT Q&A] A: marketing
+
+2026-12-17 10:59:09,117 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-17 10:59:11,226 - INFO - Skipping unmatched skill chips (3) for Q: What is your functional area?
+
+2026-12-17 10:59:11,227 - INFO - PAUSING 15 seconds at step 6 - please verify answers on screen...
+
+2026-12-17 10:59:26,234 - INFO - Resuming - clicking save/next button at step 6
+
+2026-12-17 10:59:26,256 - INFO - No Save/Next at step 6; chatbot still open — continuing.
+
+2026-12-17 10:59:28,280 - INFO - Chatbot UI present without Save/Next at step 7 — answering radios/inputs first.
+
+2026-12-17 10:59:28,280 - INFO - Processing chatbot step 7...
+
+2026-12-17 10:59:28,281 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 7 for Delivery Manager
+
+2026-12-17 10:59:31,534 - INFO - AI Answer for 'What is your functional area?...': marketing
+
+2026-12-17 10:59:31,536 - INFO - [CHATBOT Q&A] Job: Delivery Manager @ Srijan
+
+2026-12-17 10:59:31,536 - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+2026-12-17 10:59:31,536 - INFO - [CHATBOT Q&A] A: marketing
+
+2026-12-17 10:59:31,545 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-17 10:59:32,863 - INFO - Skipping unmatched skill chips (3) for Q: What is your functional area?
+
+2026-12-17 10:59:32,864 - INFO - PAUSING 15 seconds at step 7 - please verify answers on screen...
+
+2026-12-17 10:59:47,866 - INFO - Resuming - clicking save/next button at step 7
+
+2026-12-17 10:59:47,892 - INFO - No Save/Next at step 7; chatbot still open — continuing.
+
+2026-12-17 10:59:49,923 - INFO - Chatbot UI present without Save/Next at step 8 — answering radios/inputs first.
+
+2026-12-17 10:59:49,924 - INFO - Processing chatbot step 8...
+
+2026-12-17 10:59:49,924 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 8 for Delivery Manager
+
+2026-12-17 10:59:53,163 - INFO - AI Answer for 'What is your functional area?...': marketing
+
+2026-12-17 10:59:53,164 - INFO - [CHATBOT Q&A] Job: Delivery Manager @ Srijan
+
+2026-12-17 10:59:53,164 - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+2026-12-17 10:59:53,164 - INFO - [CHATBOT Q&A] A: marketing
+
+2026-12-17 10:59:53,177 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-17 10:59:54,972 - INFO - Skipping unmatched skill chips (3) for Q: What is your functional area?
+
+2026-12-17 10:59:54,972 - INFO - PAUSING 15 seconds at step 8 - please verify answers on screen...
+
+2026-12-17 11:00:09,978 - INFO - Resuming - clicking save/next button at step 8
+
+2026-12-17 11:00:10,094 - INFO - No Save/Next at step 8; chatbot still open — continuing.
+
+2026-12-17 11:00:12,112 - INFO - Chatbot UI present without Save/Next at step 9 — answering radios/inputs first.
+
+2026-12-17 11:00:12,112 - INFO - Processing chatbot step 9...
+
+2026-12-17 11:00:12,112 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 9 for Delivery Manager
+
+2026-12-17 11:00:15,355 - INFO - AI Answer for 'What is your functional area?...': marketing
+
+2026-12-17 11:00:15,355 - INFO - [CHATBOT Q&A] Job: Delivery Manager @ Srijan
+
+2026-12-17 11:00:15,355 - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+2026-12-17 11:00:15,355 - INFO - [CHATBOT Q&A] A: marketing
+
+2026-12-17 11:00:15,361 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-17 11:00:17,151 - INFO - Skipping unmatched skill chips (3) for Q: What is your functional area?
+
+2026-12-17 11:00:17,152 - INFO - PAUSING 15 seconds at step 9 - please verify answers on screen...
+
+2026-12-17 11:00:32,154 - INFO - Resuming - clicking save/next button at step 9
+
+2026-12-17 11:00:32,174 - INFO - No Save/Next at step 9; chatbot still open — continuing.
+
+2026-12-17 11:00:34,202 - INFO - Chatbot UI present without Save/Next at step 10 — answering radios/inputs first.
+
+2026-12-17 11:00:34,203 - INFO - Processing chatbot step 10...
+
+2026-12-17 11:00:34,203 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 10 for Delivery Manager
+
+2026-12-17 11:00:37,453 - INFO - AI Answer for 'What is your functional area?...': marketing
+
+2026-12-17 11:00:37,646 - INFO - [CHATBOT Q&A] Job: Delivery Manager @ Srijan
+
+2026-12-17 11:00:37,646 - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+2026-12-17 11:00:37,646 - INFO - [CHATBOT Q&A] A: marketing
+
+2026-12-17 11:00:37,650 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-17 11:00:38,990 - INFO - Skipping unmatched skill chips (3) for Q: What is your functional area?
+
+2026-12-17 11:00:38,991 - INFO - PAUSING 15 seconds at step 10 - please verify answers on screen...
+
+2026-12-17 11:00:54,000 - INFO - Resuming - clicking save/next button at step 10
+
+2026-12-17 11:00:54,104 - INFO - No Save/Next at step 10; chatbot still open — continuing.
+
+2026-12-17 11:00:56,132 - INFO - Chatbot UI present without Save/Next at step 11 — answering radios/inputs first.
+
+2026-12-17 11:00:56,132 - INFO - Processing chatbot step 11...
+
+2026-12-17 11:00:56,132 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 11 for Delivery Manager
+
+2026-12-17 11:00:59,363 - INFO - AI Answer for 'What is your functional area?...': marketing
+
+2026-12-17 11:00:59,363 - INFO - [CHATBOT Q&A] Job: Delivery Manager @ Srijan
+
+2026-12-17 11:00:59,363 - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+2026-12-17 11:00:59,364 - INFO - [CHATBOT Q&A] A: marketing
+
+2026-12-17 11:00:59,373 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-17 11:01:01,138 - INFO - Skipping unmatched skill chips (3) for Q: What is your functional area?
+
+2026-12-17 11:01:01,138 - INFO - PAUSING 15 seconds at step 11 - please verify answers on screen...
+
+2026-12-17 11:01:16,144 - INFO - Resuming - clicking save/next button at step 11
+
+2026-12-17 11:01:16,160 - INFO - No Save/Next at step 11; chatbot still open — continuing.
+
+2026-12-17 11:01:18,192 - INFO - Chatbot UI present without Save/Next at step 12 — answering radios/inputs first.
+
+2026-12-17 11:01:18,193 - INFO - Processing chatbot step 12...
+
+2026-12-17 11:01:18,194 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 12 for Delivery Manager
+
+2026-12-17 11:01:21,445 - INFO - AI Answer for 'What is your functional area?...': marketing
+
+2026-12-17 11:01:21,446 - INFO - [CHATBOT Q&A] Job: Delivery Manager @ Srijan
+
+2026-12-17 11:01:21,446 - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+2026-12-17 11:01:21,446 - INFO - [CHATBOT Q&A] A: marketing
+
+2026-12-17 11:01:21,453 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-17 11:01:23,195 - INFO - Skipping unmatched skill chips (3) for Q: What is your functional area?
+
+2026-12-17 11:01:23,196 - INFO - PAUSING 15 seconds at step 12 - please verify answers on screen...
+
+2026-12-17 11:01:38,203 - INFO - Resuming - clicking save/next button at step 12
+
+2026-12-17 11:01:38,619 - INFO - No Save/Next at step 12; chatbot still open — continuing.
+
+2026-12-17 11:01:40,653 - INFO - Chatbot UI present without Save/Next at step 13 — answering radios/inputs first.
+
+2026-12-17 11:01:40,653 - INFO - Processing chatbot step 13...
+
+2026-12-17 11:01:40,653 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 13 for Delivery Manager
+
+2026-12-17 11:01:43,903 - INFO - AI Answer for 'What is your functional area?...': marketing
+
+2026-12-17 11:01:43,904 - INFO - [CHATBOT Q&A] Job: Delivery Manager @ Srijan
+
+2026-12-17 11:01:43,904 - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+2026-12-17 11:01:43,904 - INFO - [CHATBOT Q&A] A: marketing
+
+2026-12-17 11:01:43,913 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-17 11:01:45,935 - INFO - Skipping unmatched skill chips (3) for Q: What is your functional area?
+
+2026-12-17 11:01:45,936 - INFO - PAUSING 15 seconds at step 13 - please verify answers on screen...
+
+2026-12-17 11:02:00,945 - INFO - Resuming - clicking save/next button at step 13
+
+2026-12-17 11:02:01,021 - INFO - No Save/Next at step 13; chatbot still open — continuing.
+
+2026-12-17 11:02:03,054 - INFO - Chatbot UI present without Save/Next at step 14 — answering radios/inputs first.
+
+2026-12-17 11:02:03,054 - INFO - Processing chatbot step 14...
+
+2026-12-17 11:02:03,054 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 14 for Delivery Manager
+
+2026-12-17 11:02:06,306 - INFO - AI Answer for 'What is your functional area?...': marketing
+
+2026-12-17 11:02:06,307 - INFO - [CHATBOT Q&A] Job: Delivery Manager @ Srijan
+
+2026-12-17 11:02:06,307 - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+2026-12-17 11:02:06,307 - INFO - [CHATBOT Q&A] A: marketing
+
+2026-12-17 11:02:06,319 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-17 11:02:08,142 - INFO - Skipping unmatched skill chips (3) for Q: What is your functional area?
+
+2026-12-17 11:02:08,143 - INFO - PAUSING 15 seconds at step 14 - please verify answers on screen...
+
+2026-12-17 11:02:23,153 - INFO - Resuming - clicking save/next button at step 14
+
+2026-12-17 11:02:23,266 - INFO - No Save/Next at step 14; chatbot still open — continuing.
+
+2026-12-17 11:02:25,285 - INFO - Chatbot UI present without Save/Next at step 15 — answering radios/inputs first.
+
+2026-12-17 11:02:25,286 - INFO - Processing chatbot step 15...
+
+2026-12-17 11:02:25,286 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 15 for Delivery Manager
+
+2026-12-17 11:02:28,543 - INFO - AI Answer for 'What is your functional area?...': marketing
+
+2026-12-17 11:02:28,544 - INFO - [CHATBOT Q&A] Job: Delivery Manager @ Srijan
+
+2026-12-17 11:02:28,544 - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+2026-12-17 11:02:28,544 - INFO - [CHATBOT Q&A] A: marketing
+
+2026-12-17 11:02:28,551 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-17 11:02:31,241 - INFO - Skipping unmatched skill chips (3) for Q: What is your functional area?
+
+2026-12-17 11:02:31,254 - INFO - PAUSING 15 seconds at step 15 - please verify answers on screen...
+
+2026-12-17 11:02:46,262 - INFO - Resuming - clicking save/next button at step 15
+
+2026-12-17 11:02:46,371 - INFO - No Save/Next at step 15; chatbot still open — continuing.
+
+2026-12-17 11:02:51,688 - INFO - ⚡ FORCE-APPLY progress: 1/20 in-portal applications completed.
+
+2026-12-17 11:02:51,689 - INFO - ✅ Submission successful (applied-internal). [Page 1/170 - 0.6%]
+
+2026-12-17 11:02:51,689 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 1/170 - 0.6%]: Delivery Manager
+
+2026-12-17 11:02:51,695 - INFO - [Page 1/170 - 0.6%] Navigating to job: https://www.naukri.com/job-listings-senior-service-manager-corp-tech-haleon-bengaluru-8-to-13-years-151226500338
+
+2026-12-17 11:02:51,695 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-senior-service-manager-corp-tech-haleon-bengaluru-8-to-13-years-151226500338
+
+2026-12-17 11:02:51,698 - INFO - Human pace: waiting 64s before the next job (after an application)
+
+2026-12-17 11:04:06,054 - INFO - ⚡ FORCE-APPLY [2/20]: bypassing suitability/match for 'Senior Service Manager Corp Tech' at 'Haleon'.
+
+2026-12-17 11:04:06,157 - INFO - ❓ NO BUTTON [Page 1/170 - 0.6%]: No Apply button found. Skipping.
+
+2026-12-17 11:04:06,157 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Senior Service Manager Corp Tech
+
+2026-12-17 11:04:06,408 - INFO - Already applied to job ID 040926019969 / URL https://www.naukri.com/job-listings-senior-solution-architect-salesforce-epam-systems-hyderabad-chennai-bengaluru-12-to-18-years-040926019969. Skipping.
+
+2026-12-17 11:04:06,409 - INFO - [Page 1/170 - 0.6%] Navigating to job: https://www.naukri.com/job-listings-assistant-manager-service-operations-appliances-house-of-kieraya-bengaluru-3-to-8-years-151226037304
+
+2026-12-17 11:04:06,409 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-assistant-manager-service-operations-appliances-house-of-kieraya-bengaluru-3-to-8-years-151226037304
+
+2026-12-17 11:04:21,369 - INFO - ⚡ FORCE-APPLY [2/20]: bypassing suitability/match for 'Assistant Manager - Service Operations (Appliances' at 'House Of Kieraya'.
+
+2026-12-17 11:04:21,393 - INFO - Found Apply Button: 'Apply'
+
+2026-12-17 11:04:21,393 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Assistant Manager - Service Operations (Appliances
+
+2026-12-17 11:04:24,450 - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-17 11:04:24,450 - INFO - Processing chatbot step 1...
+
+2026-12-17 11:04:24,451 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Assistant Manager - Service Operations (Appliances
+
+2026-12-17 11:04:28,191 - INFO - AI Answer for 'How many years of experience do you have?...': 25
+
+2026-12-17 11:04:28,275 - INFO - [CHATBOT Q&A] Job: Assistant Manager - Service Operations (Appliances @ House Of Kieraya
+
+2026-12-17 11:04:28,275 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have?
+
+2026-12-17 11:04:28,275 - INFO - [CHATBOT Q&A] A: 25
+
+2026-12-17 11:04:28,281 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-17 11:04:28,955 - INFO - Skipping unmatched skill chips (3) for Q: How many years of experience do you have?
+
+2026-12-17 11:04:28,955 - INFO - PAUSING 15 seconds at step 1 - please verify answers on screen...
+
+2026-12-17 11:04:43,965 - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-17 11:04:44,077 - INFO - No Save/Next at step 1; chatbot still open — continuing.
+
+2026-12-17 11:04:46,105 - INFO - Chatbot UI present without Save/Next at step 2 — answering radios/inputs first.
+
+2026-12-17 11:04:46,106 - INFO - Processing chatbot step 2...
+
+2026-12-17 11:04:46,106 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 2 for Assistant Manager - Service Operations (Appliances
+
+2026-12-17 11:04:49,812 - INFO - AI Answer for 'How many years of experience do you have?...': 25
+
+2026-12-17 11:04:49,813 - INFO - [CHATBOT Q&A] Job: Assistant Manager - Service Operations (Appliances @ House Of Kieraya
+
+2026-12-17 11:04:49,813 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have?
+
+2026-12-17 11:04:49,814 - INFO - [CHATBOT Q&A] A: 25
+
+2026-12-17 11:04:49,826 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-17 11:04:50,480 - INFO - Skipping unmatched skill chips (3) for Q: How many years of experience do you have?
+
+2026-12-17 11:04:50,480 - INFO - PAUSING 15 seconds at step 2 - please verify answers on screen...
+
+2026-12-17 11:05:05,481 - INFO - Resuming - clicking save/next button at step 2
+
+2026-12-17 11:05:05,516 - INFO - No Save/Next at step 2; chatbot still open — continuing.
+
+2026-12-17 11:05:07,537 - INFO - Chatbot UI present without Save/Next at step 3 — answering radios/inputs first.
+
+2026-12-17 11:05:07,538 - INFO - Processing chatbot step 3...
+
+2026-12-17 11:05:07,538 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 3 for Assistant Manager - Service Operations (Appliances
+
+2026-12-17 11:05:11,249 - INFO - AI Answer for 'How many years of experience do you have?...': 20
+
+2026-12-17 11:05:11,250 - INFO - [CHATBOT Q&A] Job: Assistant Manager - Service Operations (Appliances @ House Of Kieraya
+
+2026-12-17 11:05:11,250 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have?
+
+2026-12-17 11:05:11,250 - INFO - [CHATBOT Q&A] A: 20
+
+2026-12-17 11:05:11,261 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-17 11:05:11,960 - INFO - Skipping unmatched skill chips (3) for Q: How many years of experience do you have?
+
+2026-12-17 11:05:11,961 - INFO - PAUSING 15 seconds at step 3 - please verify answers on screen...
+
+2026-12-17 11:05:26,961 - INFO - Resuming - clicking save/next button at step 3
+
+2026-12-17 11:05:27,066 - INFO - No Save/Next at step 3; chatbot still open — continuing.
+
+2026-12-17 11:05:29,093 - INFO - Chatbot UI present without Save/Next at step 4 — answering radios/inputs first.
+
+2026-12-17 11:05:29,093 - INFO - Processing chatbot step 4...
+
+2026-12-17 11:05:29,093 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 4 for Assistant Manager - Service Operations (Appliances
+
+2026-12-17 11:05:32,803 - INFO - AI Answer for 'How many years of experience do you have?...': 25
+
+2026-12-17 11:05:32,815 - INFO - [CHATBOT Q&A] Job: Assistant Manager - Service Operations (Appliances @ House Of Kieraya
+
+2026-12-17 11:05:32,815 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have?
+
+2026-12-17 11:05:32,816 - INFO - [CHATBOT Q&A] A: 25
+
+2026-12-17 11:05:32,824 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-17 11:05:33,512 - INFO - Skipping unmatched skill chips (3) for Q: How many years of experience do you have?
+
+2026-12-17 11:05:33,512 - INFO - PAUSING 15 seconds at step 4 - please verify answers on screen...
+
+2026-12-17 11:05:48,516 - INFO - Resuming - clicking save/next button at step 4
+
+2026-12-17 11:05:48,536 - INFO - No Save/Next at step 4; chatbot still open — continuing.
+
+2026-12-17 11:05:50,562 - INFO - Chatbot UI present without Save/Next at step 5 — answering radios/inputs first.
+
+2026-12-17 11:05:50,562 - INFO - Processing chatbot step 5...
+
+2026-12-17 11:05:50,562 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 5 for Assistant Manager - Service Operations (Appliances
+
+2026-12-17 11:05:54,302 - INFO - AI Answer for 'How many years of experience do you have?...': 25
+
+2026-12-17 11:05:54,303 - INFO - [CHATBOT Q&A] Job: Assistant Manager - Service Operations (Appliances @ House Of Kieraya
+
+2026-12-17 11:05:54,303 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have?
+
+2026-12-17 11:05:54,303 - INFO - [CHATBOT Q&A] A: 25
+
+2026-12-17 11:05:54,318 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-17 11:05:55,067 - INFO - Skipping unmatched skill chips (3) for Q: How many years of experience do you have?
+
+2026-12-17 11:05:55,068 - INFO - PAUSING 15 seconds at step 5 - please verify answers on screen...
+
+2026-12-17 11:06:10,070 - INFO - Resuming - clicking save/next button at step 5
+
+2026-12-17 11:06:10,091 - INFO - No Save/Next at step 5; chatbot still open — continuing.
+
+2026-12-17 11:06:12,118 - INFO - Chatbot UI present without Save/Next at step 6 — answering radios/inputs first.
+
+2026-12-17 11:06:12,119 - INFO - Processing chatbot step 6...
+
+2026-12-17 11:06:12,119 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 6 for Assistant Manager - Service Operations (Appliances
+
+2026-12-17 11:06:16,172 - INFO - AI Answer for 'How many years of experience do you have?...': 25
+
+2026-12-17 11:06:16,172 - INFO - [CHATBOT Q&A] Job: Assistant Manager - Service Operations (Appliances @ House Of Kieraya
+
+2026-12-17 11:06:16,173 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have?
+
+2026-12-17 11:06:16,173 - INFO - [CHATBOT Q&A] A: 25
+
+2026-12-17 11:06:16,184 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-17 11:06:16,663 - INFO - Skipping unmatched skill chips (3) for Q: How many years of experience do you have?
+
+2026-12-17 11:06:16,664 - INFO - PAUSING 15 seconds at step 6 - please verify answers on screen...
+
+2026-12-17 11:06:31,666 - INFO - Resuming - clicking save/next button at step 6
+
+2026-12-17 11:06:31,687 - INFO - No Save/Next at step 6; chatbot still open — continuing.
+
+2026-12-17 11:06:33,717 - INFO - Chatbot UI present without Save/Next at step 7 — answering radios/inputs first.
+
+2026-12-17 11:06:33,717 - INFO - Processing chatbot step 7...
+
+2026-12-17 11:06:33,718 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 7 for Assistant Manager - Service Operations (Appliances
+
+2026-12-17 11:06:37,871 - INFO - AI Answer for 'How many years of experience do you have?...': 25
+
+2026-12-17 11:06:37,871 - INFO - [CHATBOT Q&A] Job: Assistant Manager - Service Operations (Appliances @ House Of Kieraya
+
+2026-12-17 11:06:37,871 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have?
+
+2026-12-17 11:06:37,872 - INFO - [CHATBOT Q&A] A: 25
+
+2026-12-17 11:06:37,885 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-17 11:06:38,391 - INFO - Skipping unmatched skill chips (3) for Q: How many years of experience do you have?
+
+2026-12-17 11:06:38,391 - INFO - PAUSING 15 seconds at step 7 - please verify answers on screen...
+
+2026-12-17 11:06:53,397 - INFO - Resuming - clicking save/next button at step 7
+
+2026-12-17 11:06:53,512 - INFO - No Save/Next at step 7; chatbot still open — continuing.
+
+2026-12-17 11:06:55,537 - INFO - Chatbot UI present without Save/Next at step 8 — answering radios/inputs first.
+
+2026-12-17 11:06:55,537 - INFO - Processing chatbot step 8...
+
+2026-12-17 11:06:55,537 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 8 for Assistant Manager - Service Operations (Appliances
+
+2026-12-17 11:06:59,476 - INFO - AI Answer for 'How many years of experience do you have?...': 25
+
+2026-12-17 11:06:59,476 - INFO - [CHATBOT Q&A] Job: Assistant Manager - Service Operations (Appliances @ House Of Kieraya
+
+2026-12-17 11:06:59,477 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have?
+
+2026-12-17 11:06:59,477 - INFO - [CHATBOT Q&A] A: 25
+
+2026-12-17 11:06:59,489 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-17 11:06:59,925 - INFO - Skipping unmatched skill chips (3) for Q: How many years of experience do you have?
+
+2026-12-17 11:06:59,925 - INFO - PAUSING 15 seconds at step 8 - please verify answers on screen...
+
+2026-12-17 11:07:14,927 - INFO - Resuming - clicking save/next button at step 8
+
+2026-12-17 11:07:15,022 - INFO - No Save/Next at step 8; chatbot still open — continuing.
+
+2026-12-17 11:07:17,051 - INFO - Chatbot UI present without Save/Next at step 9 — answering radios/inputs first.
+
+2026-12-17 11:07:17,052 - INFO - Processing chatbot step 9...
+
+2026-12-17 11:07:17,052 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 9 for Assistant Manager - Service Operations (Appliances
+
+2026-12-17 11:07:20,769 - INFO - AI Answer for 'How many years of experience do you have?...': 25
+
+2026-12-17 11:07:20,770 - INFO - [CHATBOT Q&A] Job: Assistant Manager - Service Operations (Appliances @ House Of Kieraya
+
+2026-12-17 11:07:20,770 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have?
+
+2026-12-17 11:07:20,770 - INFO - [CHATBOT Q&A] A: 25
+
+2026-12-17 11:07:20,786 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-17 11:07:21,494 - INFO - Skipping unmatched skill chips (3) for Q: How many years of experience do you have?
+
+2026-12-17 11:07:21,495 - INFO - PAUSING 15 seconds at step 9 - please verify answers on screen...
+
+2026-12-17 11:07:36,505 - INFO - Resuming - clicking save/next button at step 9
+
+2026-12-17 11:07:36,525 - INFO - No Save/Next at step 9; chatbot still open — continuing.
+
+2026-12-17 11:07:38,549 - INFO - Chatbot UI present without Save/Next at step 10 — answering radios/inputs first.
+
+2026-12-17 11:07:38,549 - INFO - Processing chatbot step 10...
+
+2026-12-17 11:07:38,549 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 10 for Assistant Manager - Service Operations (Appliances
+
+2026-12-17 11:07:42,246 - INFO - AI Answer for 'How many years of experience do you have?...': 25
+
+2026-12-17 11:07:42,507 - INFO - [CHATBOT Q&A] Job: Assistant Manager - Service Operations (Appliances @ House Of Kieraya
+
+2026-12-17 11:07:42,508 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have?
+
+2026-12-17 11:07:42,508 - INFO - [CHATBOT Q&A] A: 25
+
+2026-12-17 11:07:42,510 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-17 11:07:42,948 - INFO - Skipping unmatched skill chips (3) for Q: How many years of experience do you have?
+
+2026-12-17 11:07:42,949 - INFO - PAUSING 15 seconds at step 10 - please verify answers on screen...
+
+2026-12-17 11:07:57,952 - INFO - Resuming - clicking save/next button at step 10
+
+2026-12-17 11:07:58,062 - INFO - No Save/Next at step 10; chatbot still open — continuing.
+
+2026-12-17 11:08:00,093 - INFO - Chatbot UI present without Save/Next at step 11 — answering radios/inputs first.
+
+2026-12-17 11:08:00,093 - INFO - Processing chatbot step 11...
+
+2026-12-17 11:08:00,094 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 11 for Assistant Manager - Service Operations (Appliances
+
+2026-12-17 11:08:04,097 - INFO - AI Answer for 'How many years of experience do you have?...': 25
+
+2026-12-17 11:08:04,098 - INFO - [CHATBOT Q&A] Job: Assistant Manager - Service Operations (Appliances @ House Of Kieraya
+
+2026-12-17 11:08:04,098 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have?
+
+2026-12-17 11:08:04,099 - INFO - [CHATBOT Q&A] A: 25
+
+2026-12-17 11:08:04,111 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-17 11:08:04,532 - INFO - Skipping unmatched skill chips (3) for Q: How many years of experience do you have?
+
+2026-12-17 11:08:04,533 - INFO - PAUSING 15 seconds at step 11 - please verify answers on screen...
+
+2026-12-17 11:08:19,543 - INFO - Resuming - clicking save/next button at step 11
+
+2026-12-17 11:08:19,577 - INFO - No Save/Next at step 11; chatbot still open — continuing.
+
+2026-12-17 11:08:21,597 - INFO - Chatbot UI present without Save/Next at step 12 — answering radios/inputs first.
+
+2026-12-17 11:08:21,597 - INFO - Processing chatbot step 12...
+
+2026-12-17 11:08:21,597 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 12 for Assistant Manager - Service Operations (Appliances
+
+2026-12-17 11:08:25,226 - INFO - AI Answer for 'How many years of experience do you have?...': 25
+
+2026-12-17 11:08:25,227 - INFO - [CHATBOT Q&A] Job: Assistant Manager - Service Operations (Appliances @ House Of Kieraya
+
+2026-12-17 11:08:25,227 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have?
+
+2026-12-17 11:08:25,227 - INFO - [CHATBOT Q&A] A: 25
+
+2026-12-17 11:08:25,238 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-17 11:08:26,619 - INFO - Skipping unmatched skill chips (3) for Q: How many years of experience do you have?
+
+2026-12-17 11:08:26,620 - INFO - PAUSING 15 seconds at step 12 - please verify answers on screen...
+
+2026-12-17 11:08:41,629 - INFO - Resuming - clicking save/next button at step 12
+
+2026-12-17 11:08:41,742 - INFO - No Save/Next at step 12; chatbot still open — continuing.
+
+2026-12-17 11:08:43,768 - INFO - Chatbot UI present without Save/Next at step 13 — answering radios/inputs first.
+
+2026-12-17 11:08:43,769 - INFO - Processing chatbot step 13...
+
+2026-12-17 11:08:43,769 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 13 for Assistant Manager - Service Operations (Appliances
+
+2026-12-17 11:08:47,611 - INFO - AI Answer for 'How many years of experience do you have?...': 25
+
+2026-12-17 11:08:47,612 - INFO - [CHATBOT Q&A] Job: Assistant Manager - Service Operations (Appliances @ House Of Kieraya
+
+2026-12-17 11:08:47,612 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have?
+
+2026-12-17 11:08:47,612 - INFO - [CHATBOT Q&A] A: 25
+
+2026-12-17 11:08:47,623 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-17 11:08:48,431 - INFO - Skipping unmatched skill chips (3) for Q: How many years of experience do you have?
+
+2026-12-17 11:08:48,432 - INFO - PAUSING 15 seconds at step 13 - please verify answers on screen...
+
+2026-12-17 11:09:03,434 - INFO - Resuming - clicking save/next button at step 13
+
+2026-12-17 11:09:03,548 - INFO - No Save/Next at step 13; chatbot still open — continuing.
+
+2026-12-17 11:09:05,583 - INFO - Chatbot UI present without Save/Next at step 14 — answering radios/inputs first.
+
+2026-12-17 11:09:05,583 - INFO - Processing chatbot step 14...
+
+2026-12-17 11:09:05,583 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 14 for Assistant Manager - Service Operations (Appliances
+
+2026-12-17 11:09:09,691 - INFO - AI Answer for 'How many years of experience do you have?...': 25
+
+2026-12-17 11:09:09,693 - INFO - [CHATBOT Q&A] Job: Assistant Manager - Service Operations (Appliances @ House Of Kieraya
+
+2026-12-17 11:09:09,693 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have?
+
+2026-12-17 11:09:09,693 - INFO - [CHATBOT Q&A] A: 25
+
+2026-12-17 11:09:09,706 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-17 11:09:10,083 - INFO - Skipping unmatched skill chips (3) for Q: How many years of experience do you have?
+
+2026-12-17 11:09:10,083 - INFO - PAUSING 15 seconds at step 14 - please verify answers on screen...
+
+2026-12-17 11:09:25,084 - INFO - Resuming - clicking save/next button at step 14
+
+2026-12-17 11:09:25,109 - INFO - No Save/Next at step 14; chatbot still open — continuing.
+
+2026-12-17 11:09:27,121 - INFO - Chatbot UI present without Save/Next at step 15 — answering radios/inputs first.
+
+2026-12-17 11:09:27,121 - INFO - Processing chatbot step 15...
+
+2026-12-17 11:09:27,121 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 15 for Assistant Manager - Service Operations (Appliances
+
+2026-12-17 11:09:30,925 - INFO - AI Answer for 'How many years of experience do you have?...': 25
+
+2026-12-17 11:09:30,926 - INFO - [CHATBOT Q&A] Job: Assistant Manager - Service Operations (Appliances @ House Of Kieraya
+
+2026-12-17 11:09:30,926 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have?
+
+2026-12-17 11:09:30,926 - INFO - [CHATBOT Q&A] A: 25
+
+2026-12-17 11:09:30,934 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-17 11:09:31,547 - INFO - Skipping unmatched skill chips (3) for Q: How many years of experience do you have?
+
+2026-12-17 11:09:31,548 - INFO - PAUSING 15 seconds at step 15 - please verify answers on screen...
+
+2026-12-17 11:09:46,553 - INFO - Resuming - clicking save/next button at step 15
+
+2026-12-17 11:09:46,610 - INFO - No Save/Next at step 15; chatbot still open — continuing.
+
+2026-12-17 11:09:52,224 - INFO - ⚡ FORCE-APPLY progress: 2/20 in-portal applications completed.
+
+2026-12-17 11:09:52,224 - INFO - ✅ Submission successful (applied-internal). [Page 1/170 - 0.6%]
+
+2026-12-17 11:09:52,224 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 1/170 - 0.6%]: Assistant Manager - Service Operations (Appliances
+
+2026-12-17 11:09:52,230 - INFO - 
+
+2026-12-17 11:09:52,233 - INFO - [Page 1/170 - 0.6%] Navigating to job: https://www.naukri.com/job-listings-people-services-operations-manager-opteamix-bengaluru-7-to-10-years-151226025815
+
+2026-12-17 11:09:52,233 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-people-services-operations-manager-opteamix-bengaluru-7-to-10-years-151226025815
+
+2026-12-17 11:09:52,238 - INFO - Human pace: waiting 86s before the next job (after an application)
+

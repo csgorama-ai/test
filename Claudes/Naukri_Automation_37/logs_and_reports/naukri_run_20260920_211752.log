@@ -1,0 +1,1223 @@
+2026-09-20 21:17:52,308 - INFO - Starting Naukri Jobs Automation...
+2026-09-20 21:17:52,308 - INFO - 🔊 VERBAL AUDIO ALERT: Starting Automation Run
+2026-09-20 21:17:52,793 - INFO - Loaded Naukri config from E:\Claudes\CRM\Configs\naukri_config.json
+2026-09-20 21:17:58,894 - INFO - Successfully loaded CV text for AI form filling.
+2026-09-20 21:18:00,390 - INFO - Successfully connected to existing Chrome browser on port 9222.
+2026-09-20 21:18:00,410 - INFO - Current URL: https://www.naukri.com/head-or-vp-or-director-or-president-jobs?k=head%20or%20vp%20or%20director%20or%20president&nignbevent_src=jobsearchDeskGNB&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-20 21:18:00,411 - INFO - Opening fresh tab for search URL: https://www.naukri.com/head-or-vp-or-director-or-president-jobs?k=head%20or%20vp%20or%20director%20or%20president&nignbevent_src=jobsearchDeskGNB&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-20 21:18:07,752 - INFO - Waiting for page to load...
+2026-09-20 21:18:12,775 - INFO - Already logged in. Proceeding...
+2026-09-20 21:18:12,793 - INFO - Setting: Applying up to 500 jobs per cycle.
+2026-09-20 21:18:12,794 - INFO - Using Active Search Combinations (Multi-Keyword): ['Director', 'Vice President', 'Head', 'Delivery', 'Operations', 'GCC', 'AI']
+2026-09-20 21:18:12,797 - INFO - 
+    ============================================================
+2026-09-20 21:18:12,798 - INFO - 🔍 SEARCH COMBINATION [3/7]: 'Head'
+2026-09-20 21:18:12,800 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 11
+2026-09-20 21:18:12,802 - INFO - ============================================================
+2026-09-20 21:18:12,803 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 11 for Head
+2026-09-20 21:18:13,245 - INFO - 🌐 Navigating to Target Page 11: https://www.naukri.com/head-jobs-11?k=Head&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-20 21:18:18,473 - INFO - Confirmed UI Page: Page 11 (matches DB)
+2026-09-20 21:18:18,487 - INFO - Combination 'Head' - Page 11: Found 20 total job cards.
+2026-09-20 21:18:43,483 - INFO - Skipping job on card: AI Decision: This role requires 5+ years of experience with Snowflake, which is not present in Sandeep Jain's res... ('Engineering Lead Head IT WealthTech & Investment Dat')
+2026-09-20 21:18:47,448 - INFO - Skipping job on card: AI Decision: The job primarily requires hands-on experience with Snowflake, Databricks, dbt, Spark, GCP BigQuery,... ('Rigid Packaging Factory Head')
+2026-09-20 21:18:47,503 - INFO - Skipping job on card: Definite Exclusion: 'manufacturing' ('Manufacturing Head')
+2026-09-20 21:18:47,544 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Sales Head')
+2026-09-20 21:18:47,579 - INFO - Skipping job on card: Definite Exclusion: 'legal' ('Head-Legal & Secretarial Department')
+2026-09-20 21:18:49,895 - INFO - Skipping job on card: Definite Exclusion: 'taxation' ('Group Head - Direct Taxation')
+2026-09-20 21:18:52,417 - INFO - Skipping job on card: AI Decision: The job title of Group Insurance Head is outside of Sandeep Jain's career experience in IT Delivery ... ('Group Insurance Head')
+2026-09-20 21:18:54,855 - INFO - Skipping job on card: AI Decision: The job title Head Customer Engagement implies a role focused on customer-facing interactions and re... ('Head Customer Engagement')
+2026-09-20 21:19:11,761 - INFO - Skipping job on card: AI Decision: The job title Collection Head primarily requires deep technical platform/tooling expertise, specific... ('Collection Head')
+2026-09-20 21:19:25,627 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Sales Head / Manager (Corporate / Institutional Sales)')
+2026-09-20 21:19:25,674 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Head Direct Sales')
+2026-09-20 21:19:37,934 - INFO - Skipping job on card: AI Decision: The job title Head - Agency Strategy (SVP) seems to require a deep understanding of agency operation... ('Head - Agency Strategy (SVP)')
+2026-09-20 21:19:38,004 - INFO - Skipping job on card: Definite Exclusion: 'supply chain' ('Head - Supply Chain Management')
+2026-09-20 21:19:43,319 - INFO - Skipping job on card: AI Decision: Sandeep Jain's career background focuses primarily on IT Delivery Management, Telecom OSS/BSS, Progr... ('Business head B2C')
+2026-09-20 21:19:49,329 - INFO - Skipping job on card: AI Decision: This job title does not align with Sandeep Jain's senior leadership roles, as the Admin Head positio... ('Admin Head')
+2026-09-20 21:19:49,387 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Head Sales & Marketing Gauging Systems')
+2026-09-20 21:19:49,389 - INFO - Combination 'Head' - Page 11: Extracted 4 suitable job URLs to process.
+2026-09-20 21:19:49,518 - INFO - 📄 PAGE ADVANCED EARLY: 'Head' Page 11 -> next cycle Page 12
+2026-09-20 21:19:49,525 - INFO - Already applied to job ID 010926010188 / URL https://www.naukri.com/job-listings-engineering-head-intellectual-capital-hr-consulting-mumbai-all-areas-10-to-20-years-010926010188. Skipping.
+2026-09-20 21:19:49,531 - INFO - Navigating to job: https://www.naukri.com/job-listings-head-of-projects-staffice-global-chennai-20-to-25-years-250325504322
+2026-09-20 21:19:49,535 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-head-of-projects-staffice-global-chennai-20-to-25-years-250325504322
+2026-09-20 21:19:54,547 - INFO - No Apply button found. Skipping.
+2026-09-20 21:19:54,550 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Head of Projects
+2026-09-20 21:19:55,105 - INFO - Navigating to job: https://www.naukri.com/job-listings-business-head-dark-bear-web-solutions-pvt-ltd-jaipur-8-to-13-years-210325501230
+2026-09-20 21:19:55,107 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-business-head-dark-bear-web-solutions-pvt-ltd-jaipur-8-to-13-years-210325501230
+2026-09-20 21:19:59,868 - INFO - No Apply button found. Skipping.
+2026-09-20 21:19:59,870 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Business Head
+2026-09-20 21:20:00,485 - INFO - Navigating to job: https://www.naukri.com/job-listings-commercial-head-staffice-global-kolkata-20-to-24-years-050225504440
+2026-09-20 21:20:00,487 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-commercial-head-staffice-global-kolkata-20-to-24-years-050225504440
+2026-09-20 21:20:05,497 - INFO - No Apply button found. Skipping.
+2026-09-20 21:20:05,499 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Commercial Head
+2026-09-20 21:20:06,070 - INFO - PAGE COMPLETED: 'Head' Page 11 (Page 1 of 10) done -> next cycle starts Page 12
+2026-09-20 21:20:06,076 - INFO - 
+    ============================================================
+2026-09-20 21:20:06,078 - INFO - 🔍 SEARCH COMBINATION [3/7]: 'Head'
+2026-09-20 21:20:06,079 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 12
+2026-09-20 21:20:06,080 - INFO - ============================================================
+2026-09-20 21:20:06,080 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 12 for Head
+2026-09-20 21:20:06,514 - INFO - 🌐 Navigating to Target Page 12: https://www.naukri.com/head-jobs-12?k=Head&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-20 21:20:11,929 - INFO - Confirmed UI Page: Page 12 (matches DB)
+2026-09-20 21:20:11,941 - INFO - Combination 'Head' - Page 12: Found 20 total job cards.
+2026-09-20 21:20:23,112 - INFO - Skipping job on card: AI Decision: The job title requires deep technical expertise in Network Operations, which is not present in Sande... ('Technical Delivery Manager- Network Operations')
+2026-09-20 21:20:25,253 - INFO - Skipping job on card: AI Decision: The job title requires expertise in workplace engineering and architecture services, which is not ex... ('Workplace Engineering and Architecture Services Manager')
+2026-09-20 21:20:36,593 - INFO - Skipping job on card: AI Decision: Sandeep Jain's extensive experience in IT Delivery Management, Telecom OSS/BSS, and Program Manageme... ('Lead AI Engineer')
+2026-09-20 21:20:38,335 - INFO - Skipping job on card: AI Decision: The job title of UI Architect primarily requires deep technical platform/tooling expertise in UI des... ('UI Architect')
+2026-09-20 21:20:40,932 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical platform/tooling expertise in LLM fine-tuning, MLOps pipel... ('Enterprise AI & Data Value Strategy - Sr. Manager')
+2026-09-20 21:20:41,009 - INFO - Skipping job on card: Definite Exclusion: 'Business Development' ('Director of Business Development')
+2026-09-20 21:20:46,674 - INFO - Skipping job on card: AI Decision: The job title, Lead Software Engineer, requires deep technical platform/tooling expertise not presen... ('Lead Software Engineer')
+2026-09-20 21:20:49,063 - INFO - Skipping job on card: AI Decision: This job primarily requires deep expertise in SAP CO (Controlling) platform, which is not mentioned ... ('SAP CO Lead')
+2026-09-20 21:20:49,138 - INFO - Skipping job on card: Definite Exclusion: 'marketing' ('Senior Director /Director Performance Marketing')
+2026-09-20 21:20:49,201 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Sales Leader - (Industrial Automation/ Product Engineering)')
+2026-09-20 21:20:49,245 - INFO - Skipping job on card: Definite Exclusion: 'principal' ('Principal Engineer II (SaaS Control Plane)')
+2026-09-20 21:20:52,068 - INFO - Skipping job on card: AI Decision: The job requires 5+ years of experience with LLM fine-tuning, MLOps pipelines, or data engineering/A... ('Vice President of Engineering AI Solutions')
+2026-09-20 21:20:52,127 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Sr. Zone Sales Head - SVP- Premium Agency Channel- Life Insurance Comp')
+2026-09-20 21:20:54,446 - INFO - Skipping job on card: AI Decision: The job title of HR Head (ER / IR) primarily involves Human Resources responsibilities, such as Empl... ('HR Head (ER / IR) - Chennai')
+2026-09-20 21:21:22,196 - INFO - Skipping job on card: AI Decision: This role primarily requires deep expertise in healthcare strategy, transformation, and policy, whic... ('Head Health Strategy & Transformation')
+2026-09-20 21:21:33,737 - INFO - Skipping job on card: AI Decision: The job title Head Customer Success- SAAS Platform requires deep technical platform/tooling expertis... ('Head Customer Success- SAAS Platform')
+2026-09-20 21:21:36,998 - INFO - Skipping job on card: AI Decision: The job title does not explicitly require technical skills or experience in Telecom OSS/BSS, Program... ('Urgently Hiring For RM Wealth / Cluster Head/ Regional Head - Wealth')
+2026-09-20 21:21:52,498 - INFO - Skipping job on card: AI Decision: This role primarily requires deep technical platform/tooling expertise in life insurance and variabl... ('Regional Director of Agency - Variable Agency Channel - Life Insurance')
+2026-09-20 21:21:52,499 - INFO - Combination 'Head' - Page 12: Extracted 2 suitable job URLs to process.
+2026-09-20 21:21:52,610 - INFO - 📄 PAGE ADVANCED EARLY: 'Head' Page 12 -> next cycle Page 13
+2026-09-20 21:21:52,612 - INFO - Already applied to job ID 010926036616 / URL https://www.naukri.com/job-listings-regional-head-asia-pacific-apac-mx-service-solutions-meera-hr-verticals-pune-15-to-20-years-010926036616. Skipping.
+2026-09-20 21:21:52,614 - INFO - Already applied to job ID 010926021091 / URL https://www.naukri.com/job-listings-head-it-infrastructure-and-operations-synoris-mumbai-all-areas-15-to-20-years-010926021091. Skipping.
+2026-09-20 21:21:52,615 - INFO - PAGE COMPLETED: 'Head' Page 12 (Page 2 of 10) done -> next cycle starts Page 13
+2026-09-20 21:21:52,616 - INFO - 
+    ============================================================
+2026-09-20 21:21:52,617 - INFO - 🔍 SEARCH COMBINATION [3/7]: 'Head'
+2026-09-20 21:21:52,618 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 13
+2026-09-20 21:21:52,619 - INFO - ============================================================
+2026-09-20 21:21:52,620 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 13 for Head
+2026-09-20 21:21:53,059 - INFO - 🌐 Navigating to Target Page 13: https://www.naukri.com/head-jobs-13?k=Head&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-20 21:21:58,393 - INFO - Confirmed UI Page: Page 13 (matches DB)
+2026-09-20 21:21:58,404 - INFO - Combination 'Head' - Page 13: Found 20 total job cards.
+2026-09-20 21:22:03,360 - INFO - Skipping job on card: AI Decision: The job title requires hands-on experience with software engineering, which is outside Sandeep Jain'... ('STAFF, SOFTWARE ENGINEER')
+2026-09-20 21:22:03,399 - INFO - Skipping job on card: AI Decision: The job title requires hands-on experience with software engineering, which is outside Sandeep Jain'... ('Staff, Software Engineer')
+2026-09-20 21:22:12,698 - INFO - Skipping job on card: AI Decision: Sandeep Jain's career background is primarily focused on IT Delivery Management, Telecom OSS/BSS, Pr... ('Account Manager - Life Sciences')
+2026-09-20 21:22:15,372 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Pre-Sales AI Solution Architect (Enterprise AI Platforms)')
+2026-09-20 21:22:18,084 - INFO - Skipping job on card: AI Decision: This job requires 5+ years of experience with Snowflake, Databricks, dbt, Spark, GCP BigQuery, Azure... ('Director, Software Engineering (Scala, Spark, Data Pipeline, GenAI)')
+2026-09-20 21:22:25,763 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical expertise in frontend development, which is not a core par... ('Frontend Engineer Lead')
+2026-09-20 21:22:27,791 - INFO - Skipping job on card: AI Decision: This job primarily requires expertise in MEAN/MERN technologies, which is not mentioned in Sandeep J... ('Senior Technologist MEAN/MERN- Q2 FY 26')
+2026-09-20 21:22:27,869 - INFO - Skipping job on card: Definite Exclusion: 'dft' ('CPU DFT Manager')
+2026-09-20 21:22:31,210 - INFO - Skipping job on card: AI Decision: The job title "Director - Performance Engineering" requires deep technical platform expertise, speci... ('Director - Performance Engineering')
+2026-09-20 21:22:35,755 - INFO - Skipping job on card: AI Decision: The job title "Project Manager- Data" implies a strong focus on data engineering/AI research, which ... ('Project Manager- Data')
+2026-09-20 21:22:40,119 - INFO - Skipping job on card: AI Decision: The job title "Enterprise Architect" requires deep technical platform/tooling expertise, specificall... ('Enterprise Architect')
+2026-09-20 21:22:40,179 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Player-Coach Sales Leader')
+2026-09-20 21:22:40,223 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Vice President- IT Sales')
+2026-09-20 21:22:45,853 - INFO - Skipping job on card: AI Decision: The job requires deep technical platform/tooling expertise in AI tools, specifically hands-on experi... ('Software Development Manager - Automation and AI Tools')
+2026-09-20 21:22:45,855 - INFO - Combination 'Head' - Page 13: Extracted 6 suitable job URLs to process.
+2026-09-20 21:22:45,977 - INFO - 📄 PAGE ADVANCED EARLY: 'Head' Page 13 -> next cycle Page 14
+2026-09-20 21:22:45,981 - INFO - Navigating to job: https://www.naukri.com/job-listings-associate-director-6-manager-logicplanet-it-services-hubli-mangaluru-mysuru-bengaluru-belgaum-15-to-20-years-240226505274
+2026-09-20 21:22:45,982 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-associate-director-6-manager-logicplanet-it-services-hubli-mangaluru-mysuru-bengaluru-belgaum-15-to-20-years-240226505274
+2026-09-20 21:22:50,799 - INFO - No Apply button found. Skipping.
+2026-09-20 21:22:50,799 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Associate Director/6-Manager
+2026-09-20 21:22:51,378 - INFO - Already applied to job ID 070926001385 / URL https://www.naukri.com/job-listings-dgm-talent-acquisition-and-talent-attraction-bosch-limited-bengaluru-12-to-18-years-070926001385. Skipping.
+2026-09-20 21:22:51,380 - INFO - Navigating to job: https://www.naukri.com/job-listings-technology-delivery-lead-accenture-solutions-pvt-ltd-bengaluru-2-to-7-years-100926932274
+2026-09-20 21:22:51,381 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-technology-delivery-lead-accenture-solutions-pvt-ltd-bengaluru-2-to-7-years-100926932274
+2026-09-20 21:22:56,009 - INFO - Skipping job on details page: Company Apply Limit Reached (3 times) ('Technology Delivery Lead' at 'Accenture')
+2026-09-20 21:22:56,011 - INFO - Navigating to job: https://www.naukri.com/job-listings-zonal-manager-south-npcpl-hyderabad-bengaluru-15-to-24-years-250826018298
+2026-09-20 21:22:56,012 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-zonal-manager-south-npcpl-hyderabad-bengaluru-15-to-24-years-250826018298
+2026-09-20 21:23:00,808 - INFO - Found Apply Button: 'Apply'
+2026-09-20 21:23:00,809 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Zonal Manager-South
+2026-09-20 21:23:04,265 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-20 21:23:07,725 - INFO - ✅ Submission successful (applied-internal). (1/500)
+2026-09-20 21:23:07,726 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (1/500): Zonal Manager-South
+2026-09-20 21:23:08,157 - INFO - Navigating to job: https://www.naukri.com/job-listings-delivery-lead-senior-manager-accenture-solutions-pvt-ltd-bengaluru-16-to-25-years-150926906822
+2026-09-20 21:23:08,158 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-lead-senior-manager-accenture-solutions-pvt-ltd-bengaluru-16-to-25-years-150926906822
+2026-09-20 21:23:12,869 - INFO - Skipping job on details page: Company Apply Limit Reached (3 times) ('Delivery Lead Senior Manager' at 'Accenture')
+2026-09-20 21:23:12,870 - INFO - Already applied to job ID 120826043816 / URL https://www.naukri.com/job-listings-senior-manager-director-network-operations-24-7-ai-bengaluru-16-to-19-years-120826043816. Skipping.
+2026-09-20 21:23:12,871 - INFO - PAGE COMPLETED: 'Head' Page 13 (Page 3 of 10) done -> next cycle starts Page 14
+2026-09-20 21:23:12,872 - INFO - 
+    ============================================================
+2026-09-20 21:23:12,872 - INFO - 🔍 SEARCH COMBINATION [3/7]: 'Head'
+2026-09-20 21:23:12,873 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 14
+2026-09-20 21:23:12,874 - INFO - ============================================================
+2026-09-20 21:23:12,874 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 14 for Head
+2026-09-20 21:23:13,305 - INFO - 🌐 Navigating to Target Page 14: https://www.naukri.com/head-jobs-14?k=Head&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-20 21:23:18,790 - INFO - Confirmed UI Page: Page 14 (matches DB)
+2026-09-20 21:23:18,800 - INFO - Combination 'Head' - Page 14: Found 20 total job cards.
+2026-09-20 21:23:21,296 - INFO - Skipping job on card: AI Decision: The job title of Staff Software Engineer primarily requires deep technical platform/tooling expertis... ('Staff Software Engineer')
+2026-09-20 21:23:21,358 - INFO - Skipping job on card: Definite Exclusion: 'sre' ('Sr Engineering Manager - SRE')
+2026-09-20 21:23:35,604 - INFO - Skipping job on card: AI Decision: The job title requires deep technical expertise in AI/ML platform development and deployment, which ... ('Looking For Senior Agentic AI Engineer')
+2026-09-20 21:23:37,247 - INFO - Skipping job on card: AI Decision: The job requires deep technical platform expertise with Snowflake and Databricks, which is not prese... ('Euromonitor- Platform Engineering Manager')
+2026-09-20 21:23:39,311 - INFO - Skipping job on card: AI Decision: This role demands hands-on experience with technical platform/tooling expertise (Snowflake, Databric... ('Software Engineer - Sr. Consultant level-4')
+2026-09-20 21:23:41,705 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical expertise in AI/LLM fine-tuning, MLOps pipelines, and data... ('Google AI & Agentic Practice Lead')
+2026-09-20 21:23:52,751 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical expertise in MarTech platforms and tooling, such as Snowfl... ('Practice Lead MarTech Architecture')
+2026-09-20 21:23:55,223 - INFO - Skipping job on card: AI Decision: This job title is too junior and does not match Sandeep Jain's 25+ years of experience in senior lea... ('Engineering')
+2026-09-20 21:24:11,934 - INFO - Skipping job on card: AI Decision: The job title of Enterprise Technology Architect primarily requires deep technical platform/tooling ... ('Enterprise Technology Architect')
+2026-09-20 21:24:11,989 - INFO - Skipping job on card: AI Decision: The job title of Enterprise Technology Architect primarily requires deep technical platform/tooling ... ('Enterprise Technology Architect')
+2026-09-20 21:24:13,795 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume highlights his extensive experience in IT Delivery Management, Program Managem... ('SOFTWARE ENGINEER')
+2026-09-20 21:24:15,858 - INFO - Skipping job on card: Definite Exclusion: 'principal' ('Principal Engineer')
+2026-09-20 21:24:15,895 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Microsoft Channel sales manager')
+2026-09-20 21:24:15,930 - INFO - Skipping job on card: Definite Exclusion: 'principal' ('Industry Principal')
+2026-09-20 21:24:15,967 - INFO - Skipping job on card: Definite Exclusion: 'sre' ('Senior Technologist SRE- Q2 FY 27')
+2026-09-20 21:24:16,021 - INFO - Skipping job on card: Definite Exclusion: 'principal' ('Principal Technology Architect - Q2- FY 26')
+2026-09-20 21:24:17,941 - INFO - Skipping job on card: AI Decision: This role primarily requires deep technical platform/tooling expertise, specifically in Snowflake, D... ('Senior technologist')
+2026-09-20 21:24:18,013 - INFO - Skipping job on card: AI Decision: This role primarily requires deep technical platform/tooling expertise, specifically in Snowflake, D... ('Senior Technologist')
+2026-09-20 21:24:18,014 - INFO - Combination 'Head' - Page 14: Extracted 2 suitable job URLs to process.
+2026-09-20 21:24:18,210 - INFO - 📄 PAGE ADVANCED EARLY: 'Head' Page 14 -> next cycle Page 15
+2026-09-20 21:24:18,212 - INFO - Already applied to job ID 110926024856 / URL https://www.naukri.com/job-listings-vice-president-engineering-hiringeye-solutions-bengaluru-11-to-17-years-110926024856. Skipping.
+2026-09-20 21:24:18,215 - INFO - Navigating to job: https://www.naukri.com/job-listings-engineering-excellence-ai-adoption-lead-veripark-bengaluru-15-to-20-years-090926016794
+2026-09-20 21:24:18,216 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-engineering-excellence-ai-adoption-lead-veripark-bengaluru-15-to-20-years-090926016794
+2026-09-20 21:24:23,041 - INFO - Found Apply Button: 'Apply'
+2026-09-20 21:24:23,042 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Engineering Excellence & AI Adoption Lead
+2026-09-20 21:24:26,524 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-20 21:24:30,041 - INFO - ✅ Submission successful (applied-internal). (2/500)
+2026-09-20 21:24:30,041 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (2/500): Engineering Excellence & AI Adoption Lead
+2026-09-20 21:24:30,479 - INFO - 
+2026-09-20 21:24:30,480 - INFO - PAGE COMPLETED: 'Head' Page 14 (Page 4 of 10) done -> next cycle starts Page 15
+2026-09-20 21:24:30,481 - INFO - 
+    ============================================================
+2026-09-20 21:24:30,481 - INFO - 🔍 SEARCH COMBINATION [3/7]: 'Head'
+2026-09-20 21:24:30,482 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 15
+2026-09-20 21:24:30,482 - INFO - ============================================================
+2026-09-20 21:24:30,483 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 15 for Head
+2026-09-20 21:24:30,906 - INFO - 🌐 Navigating to Target Page 15: https://www.naukri.com/head-jobs-15?k=Head&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-20 21:24:36,250 - INFO - Confirmed UI Page: Page 15 (matches DB)
+2026-09-20 21:24:36,261 - INFO - Combination 'Head' - Page 15: Found 20 total job cards.
+2026-09-20 21:24:38,636 - INFO - Skipping job on card: AI Decision: Reason: The job title, Staff Backend Engineer, primarily requires deep technical platform/tooling ex... ('Staff Backend Engineer')
+2026-09-20 21:24:41,150 - INFO - Skipping job on card: AI Decision: The job title requires 5+ years of experience with specific AI/ML platforms (e.g., LLM fine-tuning, ... ('Data Science and AI Engineering Lead, VP')
+2026-09-20 21:24:46,101 - INFO - Skipping job on card: AI Decision: Reason: The job title of QA Manager does not align with Sandeep Jain's senior leadership roles and e... ('QA Manager - Leading Bank - Bangalore')
+2026-09-20 21:24:46,177 - INFO - Skipping job on card: Definite Exclusion: 'principal' ('Senior Principal engineer')
+2026-09-20 21:24:48,716 - INFO - Skipping job on card: AI Decision: The job title Senior Delivery Manager - Energy does not explicitly indicate a strong alignment with ... ('Senior Delivery Manager - Energy')
+2026-09-20 21:24:50,427 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume does not demonstrate hands-on experience with Java Full Stack development, whi... ('Senior Technologist - Java Full Stack- Q2 FY 27')
+2026-09-20 21:24:54,926 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical platform/tooling expertise in Java Full Stack, which is no... ('Power Programmer - Senior Technologist Java Full Stack')
+2026-09-20 21:24:57,399 - INFO - Skipping job on card: AI Decision: This job primarily requires deep expertise in benefits administration, compensation planning, and re... ('Total Rewards Manager')
+2026-09-20 21:25:02,232 - INFO - Skipping job on card: AI Decision: The job title requires hands-on experience with software engineering, which is outside Sandeep Jain'... ('STAFF, SOFTWARE ENGINEER')
+2026-09-20 21:25:02,271 - INFO - Skipping job on card: AI Decision: The job title requires hands-on experience with software engineering, which is outside Sandeep Jain'... ('STAFF, SOFTWARE ENGINEER')
+2026-09-20 21:25:02,308 - INFO - Skipping job on card: AI Decision: The job title requires hands-on experience with software engineering, which is outside Sandeep Jain'... ('STAFF, SOFTWARE ENGINEER')
+2026-09-20 21:25:02,343 - INFO - Skipping job on card: AI Decision: The job title requires hands-on experience with software engineering, which is outside Sandeep Jain'... ('Staff, Software Engineer')
+2026-09-20 21:25:02,378 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('VP, Sales, APJ')
+2026-09-20 21:25:04,881 - INFO - Skipping job on card: AI Decision: This role is primarily focused on operational risk management, which requires deep expertise in risk... ('Risk- Vice President - Operational Risk')
+2026-09-20 21:25:07,518 - INFO - Skipping job on card: AI Decision: This role primarily requires deep technical platform/tooling expertise, specifically hands-on experi... ('Staff Software Engineer - Lifecycle Management')
+2026-09-20 21:25:07,592 - INFO - Skipping job on card: AI Decision: The job title requires hands-on experience with software engineering, which is outside Sandeep Jain'... ('STAFF, SOFTWARE ENGINEER')
+2026-09-20 21:25:09,963 - INFO - Skipping job on card: AI Decision: The job title ACN GN- T&O- HRT - Sr. Manager does not explicitly align with Sandeep Jain's career ba... ('ACN GN- T&O- HRT - Sr. Manager')
+2026-09-20 21:25:11,925 - INFO - Skipping job on card: AI Decision: The job title is not a senior leadership role typically aligned with Sandeep Jain's 25+ years of exp... ('Partner (Hiring ) - Entrepreneurial - Remote (Full Revenue Share Role)')
+2026-09-20 21:25:11,926 - INFO - Combination 'Head' - Page 15: Extracted 2 suitable job URLs to process.
+2026-09-20 21:25:12,031 - INFO - 📄 PAGE ADVANCED EARLY: 'Head' Page 15 -> next cycle Page 16
+2026-09-20 21:25:12,033 - INFO - Already applied to job ID 020926030243 / URL https://www.naukri.com/job-listings-director-mobile-engineering-mancer-consulting-services-bengaluru-18-to-25-years-020926030243. Skipping.
+2026-09-20 21:25:12,036 - INFO - Navigating to job: https://www.naukri.com/job-listings-technical-program-manager-ucp-commerce-operations-and-configuration-nvidia-bengaluru-8-to-10-years-300126506279
+2026-09-20 21:25:12,037 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-technical-program-manager-ucp-commerce-operations-and-configuration-nvidia-bengaluru-8-to-10-years-300126506279
+2026-09-20 21:25:16,822 - INFO - No Apply button found. Skipping.
+2026-09-20 21:25:16,823 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Technical Program Manager, UCP Commerce Operations and Configuration
+2026-09-20 21:25:17,400 - INFO - PAGE COMPLETED: 'Head' Page 15 (Page 5 of 10) done -> next cycle starts Page 16
+2026-09-20 21:25:17,404 - INFO - 
+    ============================================================
+2026-09-20 21:25:17,405 - INFO - 🔍 SEARCH COMBINATION [3/7]: 'Head'
+2026-09-20 21:25:17,406 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 16
+2026-09-20 21:25:17,406 - INFO - ============================================================
+2026-09-20 21:25:17,407 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 16 for Head
+2026-09-20 21:25:17,825 - INFO - 🌐 Navigating to Target Page 16: https://www.naukri.com/head-jobs-16?k=Head&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-20 21:25:22,991 - INFO - Confirmed UI Page: Page 16 (matches DB)
+2026-09-20 21:25:23,001 - INFO - Combination 'Head' - Page 16: Found 20 total job cards.
+2026-09-20 21:25:23,039 - INFO - Skipping job on card: Definite Exclusion: 'principal' ('Principal Engineer - AI Research')
+2026-09-20 21:25:23,075 - INFO - Skipping job on card: Definite Exclusion: 'Security' ('Chief Technical Offier (ai security and research)')
+2026-09-20 21:25:23,110 - INFO - Skipping job on card: Definite Exclusion: 'associate' ('State Content & Training Associate, Inclusive Education')
+2026-09-20 21:25:25,933 - INFO - Skipping job on card: AI Decision: The job title Data Engineering Lead requires deep technical platform/tooling expertise in data engin... ('Data Engineering Lead')
+2026-09-20 21:25:28,497 - INFO - Skipping job on card: AI Decision: The job title requires a strong background in medical billing and revenue cycle management, which is... ('Mid RevCycle Tech Leader(AVP)')
+2026-09-20 21:25:31,281 - INFO - Skipping job on card: AI Decision: Sandeep Jain's career background and resume highlight his expertise in senior leadership roles, prog... ('Staff Engineer')
+2026-09-20 21:25:31,336 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Associate Director - Sales')
+2026-09-20 21:25:33,849 - INFO - Skipping job on card: AI Decision: This role primarily requires deep technical platform/tooling expertise in GenAI, Java, and Python, w... ('Senior Software Engineer - Java/Python AWS GenAI')
+2026-09-20 21:25:35,914 - INFO - Skipping job on card: AI Decision: This role primarily requires hands-on experience with specific technical platform/tooling expertise ... ('Staff Software Engineer, Core Infrastructure')
+2026-09-20 21:25:35,960 - INFO - Skipping job on card: AI Decision: This job primarily requires deep expertise in benefits administration, compensation planning, and re... ('Total Rewards Manager')
+2026-09-20 21:25:57,660 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume does not indicate hands-on experience with Java, Spring Boot, or Kafka, which ... ('Director - Software Engineering (Java, Spring Boot, Kafka)')
+2026-09-20 21:26:00,618 - INFO - Skipping job on card: AI Decision: The job title "Software Engineer - Sr Consultant Level" typically requires deep technical platform/t... ('Software Engineer - Sr Consultant Level')
+2026-09-20 21:26:02,472 - INFO - Skipping job on card: AI Decision: The job title of Domain Solution Architect primarily requires deep technical platform expertise, spe... ('Domain Solution Architect')
+2026-09-20 21:26:02,525 - INFO - Skipping job on card: Definite Exclusion: 'Business Development' ('Director - Enterprise Business Development')
+2026-09-20 21:26:04,342 - INFO - Skipping job on card: AI Decision: This job title primarily requires deep technical expertise, which is not the primary focus of Sandee... ('Lead Engineer')
+2026-09-20 21:26:04,415 - INFO - Skipping job on card: AI Decision: This job title primarily requires deep technical expertise, which is not the primary focus of Sandee... ('Lead Engineer')
+2026-09-20 21:26:15,232 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical platform expertise in banking and payments solutions, whic... ('Banking & Payments Solution Architect - Presales & Customer Engagement')
+2026-09-20 21:26:17,043 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical expertise in logic design and verification, which is not p... ('Logic design and Verification Architect')
+2026-09-20 21:26:20,993 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical expertise in Windows OS, which is not a key area of focus ... ('Sr. Staff Engineer - Windows OS -Client')
+2026-09-20 21:26:20,995 - INFO - Combination 'Head' - Page 16: Extracted 1 suitable job URLs to process.
+2026-09-20 21:26:21,106 - INFO - 📄 PAGE ADVANCED EARLY: 'Head' Page 16 -> next cycle Page 17
+2026-09-20 21:26:21,109 - INFO - Navigating to job: https://www.naukri.com/job-listings-lead-staff-product-manager-saas-ai-uberlife-consulting-bengaluru-7-to-11-years-260826013787
+2026-09-20 21:26:21,110 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-lead-staff-product-manager-saas-ai-uberlife-consulting-bengaluru-7-to-11-years-260826013787
+2026-09-20 21:26:25,812 - INFO - Found Apply Button: 'Apply'
+2026-09-20 21:26:25,813 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Lead / Staff Product Manager SAAS + AI
+2026-09-20 21:26:29,278 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-20 21:26:32,616 - INFO - ✅ Submission successful (applied-internal). (3/500)
+2026-09-20 21:26:32,617 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (3/500): Lead / Staff Product Manager SAAS + AI
+2026-09-20 21:26:33,058 - INFO - PAGE COMPLETED: 'Head' Page 16 (Page 6 of 10) done -> next cycle starts Page 17
+2026-09-20 21:26:33,059 - INFO - 
+    ============================================================
+2026-09-20 21:26:33,060 - INFO - 🔍 SEARCH COMBINATION [3/7]: 'Head'
+2026-09-20 21:26:33,061 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 17
+2026-09-20 21:26:33,061 - INFO - ============================================================
+2026-09-20 21:26:33,061 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 17 for Head
+2026-09-20 21:26:33,484 - INFO - 🌐 Navigating to Target Page 17: https://www.naukri.com/head-jobs-17?k=Head&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-20 21:26:38,891 - INFO - Confirmed UI Page: Page 17 (matches DB)
+2026-09-20 21:26:38,907 - INFO - Combination 'Head' - Page 17: Found 20 total job cards.
+2026-09-20 21:26:38,971 - INFO - Skipping job on card: Definite Exclusion: 'taxation' ('Group Corporate Account & Taxation AVP (Leadership role reports To CFO')
+2026-09-20 21:26:40,750 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical platform/tooling expertise, specifically hands-on experien... ('Senior Partner Solutions Architect')
+2026-09-20 21:26:52,147 - INFO - Skipping job on card: AI Decision: The job title of CFO Professional does not align with Sandeep Jain's 25+ years of experience in IT D... ('CFO Professional')
+2026-09-20 21:27:02,516 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical platform/tooling expertise in data engineering/AI research... ('Senior Director , Data and Intelligence')
+2026-09-20 21:27:02,570 - INFO - Skipping job on card: Definite Exclusion: 'chef' ('Pizza Chef')
+2026-09-20 21:27:02,618 - INFO - Skipping job on card: Definite Exclusion: 'principal' ('Principal Engineer')
+2026-09-20 21:27:02,665 - INFO - Skipping job on card: Definite Exclusion: 'marketing' ('Delivery Lead - Professional Services (Digital Marketing & AI Search)')
+2026-09-20 21:27:02,702 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Director Sales')
+2026-09-20 21:27:05,212 - INFO - Skipping job on card: AI Decision: The job title of Software Engineer - Sr. Consultant level is junior to Sandeep Jain's leadership exp... ('Software Engineer - Sr. Consultant level')
+2026-09-20 21:27:05,264 - INFO - Skipping job on card: Definite Exclusion: 'principal' ('Principal Engineer')
+2026-09-20 21:27:08,678 - INFO - Skipping job on card: AI Decision: This role primarily requires deep technical platform/tooling expertise in full-stack development, an... ('Staff Fullstack Engineer')
+2026-09-20 21:27:08,735 - INFO - Skipping job on card: Definite Exclusion: 'finance' ('AVP Finance - Finance Controller')
+2026-09-20 21:27:08,771 - INFO - Skipping job on card: Definite Exclusion: 'principal' ('Principal Engineer')
+2026-09-20 21:27:08,806 - INFO - Skipping job on card: AI Decision: This job primarily requires deep expertise in benefits administration, compensation planning, and re... ('Total Rewards Manager')
+2026-09-20 21:27:11,959 - INFO - Skipping job on card: Definite Exclusion: 'dft' ('Lead - DFT')
+2026-09-20 21:27:14,041 - INFO - Skipping job on card: AI Decision: Sandeep Jain's career background and resume highlight his expertise in senior leadership roles, prog... ('Staff Engineer')
+2026-09-20 21:27:15,918 - INFO - Skipping job on card: AI Decision: This job requires hands-on experience with deep technical platform/tooling expertise such as data en... ('Capability Lead Data Science & Analytics')
+2026-09-20 21:27:15,971 - INFO - Skipping job on card: Definite Exclusion: 'human capital' ('Human Capital Management-Vice President-Employee Relations')
+2026-09-20 21:27:15,972 - INFO - Combination 'Head' - Page 17: Extracted 2 suitable job URLs to process.
+2026-09-20 21:27:16,167 - INFO - 📄 PAGE ADVANCED EARLY: 'Head' Page 17 -> next cycle Page 18
+2026-09-20 21:27:16,169 - INFO - Already applied to job ID 010926035768 / URL https://www.naukri.com/job-listings-assistant-vice-president-engineering-crescendo-global-leadership-hiring-india-bengaluru-15-to-24-years-010926035768. Skipping.
+2026-09-20 21:27:16,172 - INFO - Navigating to job: https://www.naukri.com/job-listings-engineering-lead-swiss-re-bengaluru-4-to-8-years-280126506089
+2026-09-20 21:27:16,173 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-engineering-lead-swiss-re-bengaluru-4-to-8-years-280126506089
+2026-09-20 21:27:21,139 - INFO - No Apply button found. Skipping.
+2026-09-20 21:27:21,139 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Engineering Lead
+2026-09-20 21:27:21,657 - INFO - PAGE COMPLETED: 'Head' Page 17 (Page 7 of 10) done -> next cycle starts Page 18
+2026-09-20 21:27:21,658 - INFO - Progress Update: Automation is 10% complete.
+2026-09-20 21:27:21,658 - INFO - 🔊 VERBAL AUDIO ALERT: Automation is 10 percent complete
+2026-09-20 21:27:22,100 - INFO - 
+    ============================================================
+2026-09-20 21:27:22,101 - INFO - 🔍 SEARCH COMBINATION [3/7]: 'Head'
+2026-09-20 21:27:22,101 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 18
+2026-09-20 21:27:22,102 - INFO - ============================================================
+2026-09-20 21:27:22,102 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 18 for Head
+2026-09-20 21:27:22,527 - INFO - 🌐 Navigating to Target Page 18: https://www.naukri.com/head-jobs-18?k=Head&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-20 21:27:27,848 - INFO - Confirmed UI Page: Page 18 (matches DB)
+2026-09-20 21:27:27,858 - INFO - Combination 'Head' - Page 18: Found 20 total job cards.
+2026-09-20 21:27:31,886 - INFO - Skipping job on card: AI Decision: The job title "RMO" is not explicitly mentioned in the resume, but assuming it stands for "Regional ... ('RMO')
+2026-09-20 21:27:33,850 - INFO - Skipping job on card: AI Decision: Reason: The job title NOC (Network Operations Center) Manager primarily focuses on technical network... ('NOC Manager')
+2026-09-20 21:27:33,903 - INFO - Skipping job on card: Definite Exclusion: 'principal' ('Principal Engineer')
+2026-09-20 21:27:33,939 - INFO - Skipping job on card: Definite Exclusion: 'Business Development' ('Business Development Manager')
+2026-09-20 21:27:36,238 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical platform expertise in the Oracle Endeca Search Platform, w... ('Oracle Endeca Search Platform Engineer')
+2026-09-20 21:27:38,537 - INFO - Skipping job on card: AI Decision: This role primarily requires deep technical platform/tooling expertise in AI research, MLOps pipelin... ('Senior AI Research Engineer')
+2026-09-20 21:27:40,792 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume lacks hands-on experience with machine learning platforms and tools, specifica... ('Senior Machine Learning Engineer')
+2026-09-20 21:27:40,865 - INFO - Skipping job on card: Definite Exclusion: 'principal' ('Principal Design Engineer')
+2026-09-20 21:27:40,923 - INFO - Skipping job on card: AI Decision: The job title of Staff Software Engineer primarily requires deep technical platform/tooling expertis... ('Staff Software Engineer')
+2026-09-20 21:27:42,782 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume does not showcase hands-on experience with backend engineering, but rather hig... ('Senior Staff Backend Engineer')
+2026-09-20 21:27:46,100 - INFO - Skipping job on card: AI Decision: The job title "Agentforce Solution Architect" does not explicitly mention leadership roles or senior... ('Agentforce Solution Architect')
+2026-09-20 21:27:48,525 - INFO - Skipping job on card: AI Decision: The job title "Director, AI & Data Science" requires deep technical expertise in AI/ML and data engi... ('Director, AI & Data Science')
+2026-09-20 21:27:51,227 - INFO - Skipping job on card: AI Decision: This job primarily requires hands-on experience with Snowflake, which is not mentioned in Sandeep Ja... ('Engineering-L2 -Vice President-Software Engineering')
+2026-09-20 21:27:51,282 - INFO - Skipping job on card: Definite Exclusion: 'Business Development' ('ASSOCIATE DIRECTOR BUSINESS DEVELOPMENT - DIRECTOR')
+2026-09-20 21:27:53,594 - INFO - Skipping job on card: AI Decision: The job title "Design Verification Director" requires expertise in design verification, testing, and... ('Design Verification Director')
+2026-09-20 21:27:55,496 - INFO - Skipping job on card: AI Decision: This role primarily requires deep technical platform/tooling expertise in Risk Governance, which is ... ('Engineering- Tech Risk - - Vice President - Risk Governance')
+2026-09-20 21:27:58,294 - INFO - Skipping job on card: AI Decision: The job title "Senior Process Assurance Professional" is more focused on a specialized domain of aud... ('Senior Process Assurance Professional')
+2026-09-20 21:28:00,851 - INFO - Skipping job on card: AI Decision: The job title primarily focuses on client servicing and brand management, which does not align with ... ('BRAND SERVICE MANAGER (CLIENT SERVICING)')
+2026-09-20 21:28:02,818 - INFO - Skipping job on card: Definite Exclusion: 'principal' ('Principal Scientist - Synthetic Chemistry')
+2026-09-20 21:28:02,819 - INFO - Combination 'Head' - Page 18: Extracted 1 suitable job URLs to process.
+2026-09-20 21:28:02,926 - INFO - 📄 PAGE ADVANCED EARLY: 'Head' Page 18 -> next cycle Page 19
+2026-09-20 21:28:02,928 - INFO - Already applied to job ID 070726010919 / URL https://www.naukri.com/job-listings-regional-director-hyderabad-indiamart-indiamart-hyderabad-9-to-14-years-070726010919. Skipping.
+2026-09-20 21:28:02,929 - INFO - PAGE COMPLETED: 'Head' Page 18 (Page 8 of 10) done -> next cycle starts Page 19
+2026-09-20 21:28:02,930 - INFO - 
+    ============================================================
+2026-09-20 21:28:02,931 - INFO - 🔍 SEARCH COMBINATION [3/7]: 'Head'
+2026-09-20 21:28:02,932 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 19
+2026-09-20 21:28:02,933 - INFO - ============================================================
+2026-09-20 21:28:02,934 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 19 for Head
+2026-09-20 21:28:03,375 - INFO - 🌐 Navigating to Target Page 19: https://www.naukri.com/head-jobs-19?k=Head&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-20 21:28:09,009 - INFO - Confirmed UI Page: Page 19 (matches DB)
+2026-09-20 21:28:09,021 - INFO - Combination 'Head' - Page 19: Found 20 total job cards.
+2026-09-20 21:28:09,061 - INFO - Skipping job on card: Definite Exclusion: 'principal' ('Principal Design Engineer')
+2026-09-20 21:28:11,216 - INFO - Skipping job on card: AI Decision: Sandeep Jain's extensive experience in senior leadership roles, program management, and IT delivery ... ('Senior Software Engineer')
+2026-09-20 21:28:13,841 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume does not indicate hands-on experience with technical platform/tooling expertis... ('Sr Computer Scientist')
+2026-09-20 21:28:18,808 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume does not demonstrate extensive hands-on experience with deep technical platfor... ('Director AI/ML Engineering')
+2026-09-20 21:28:24,450 - INFO - Skipping job on card: AI Decision: Sandeep Jain's extensive experience in IT Delivery Management, Program Management, and Senior Leader... ('Recruitment Manager')
+2026-09-20 21:28:27,071 - INFO - Skipping job on card: AI Decision: The job title, SM - International Markets Professional, seems to be more aligned with sales or busin... ('SM - International Markets Professional')
+2026-09-20 21:28:29,012 - INFO - Skipping job on card: AI Decision: This role primarily focuses on Learning & Development, which is not explicitly mentioned in Sandeep ... ('Manager-Learning & Development')
+2026-09-20 21:28:29,074 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Corporate Sales AVP/VP/SVP EB/NON EB Insurance Broking')
+2026-09-20 21:28:31,445 - INFO - Skipping job on card: AI Decision: Sandeep Jain's career background focuses on leadership, program management, and IT operations, rathe... ('Senior Staff Engineer')
+2026-09-20 21:28:33,307 - INFO - Skipping job on card: AI Decision: This role primarily requires deep technical platform expertise in SAP, which is not present in Sande... ('Director Enterprise Solutions SAP')
+2026-09-20 21:28:44,763 - INFO - Skipping job on card: AI Decision: This role primarily requires hands-on experience with Snowflake, which is not mentioned in Sandeep J... ('Staff Forward Deployed Engineer')
+2026-09-20 21:28:58,256 - INFO - Skipping job on card: AI Decision: The job primarily requires expertise in deep technical platform/tooling expertise in AI, specificall... ('Director Software Engineering- Agentic AI (Product)')
+2026-09-20 21:29:12,148 - INFO - Combination 'Head' - Page 19: Extracted 8 suitable job URLs to process.
+2026-09-20 21:29:12,245 - INFO - 📄 PAGE ADVANCED EARLY: 'Head' Page 19 -> next cycle Page 20
+2026-09-20 21:29:12,248 - INFO - Navigating to job: https://www.naukri.com/job-listings-partner-leadership-hiring-remote-full-revenue-share-role-the-gurugram-13-to-19-years-230326002056
+2026-09-20 21:29:12,249 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-partner-leadership-hiring-remote-full-revenue-share-role-the-gurugram-13-to-19-years-230326002056
+2026-09-20 21:29:17,113 - INFO - Found Apply Button: 'Apply'
+2026-09-20 21:29:17,114 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Partner (Leadership Hiring ) - Remote (Full Revenue Share Role)
+2026-09-20 21:29:20,592 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-20 21:29:23,998 - INFO - ✅ Submission successful (applied-internal). (4/500)
+2026-09-20 21:29:23,999 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (4/500): Partner (Leadership Hiring ) - Remote (Full Revenue Share Role)
+2026-09-20 21:29:24,449 - INFO - 
+2026-09-20 21:29:24,453 - INFO - Already applied to job ID 040826011152 / URL https://www.naukri.com/job-listings-delivery-director-highradius-hyderabad-0-to-0-years-040826011152. Skipping.
+2026-09-20 21:29:24,455 - INFO - Navigating to job: https://www.naukri.com/job-listings-service-delivery-director-fujitsu-consulting-india-pvt-ltd-noida-pune-20-to-26-years-150926923050
+2026-09-20 21:29:24,458 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-service-delivery-director-fujitsu-consulting-india-pvt-ltd-noida-pune-20-to-26-years-150926923050
+2026-09-20 21:29:29,227 - INFO - No Apply button found. Skipping.
+2026-09-20 21:29:29,227 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Service Delivery Director
+2026-09-20 21:29:29,785 - INFO - Already applied to job ID 210726031623 / URL https://www.naukri.com/job-listings-director-qentelli-hyderabad-17-to-25-years-210726031623. Skipping.
+2026-09-20 21:29:29,787 - INFO - Already applied to job ID 200826005420 / URL https://www.naukri.com/job-listings-associate-director-talent-acquisition-milestone-technologies-hyderabad-0-to-0-years-200826005420. Skipping.
+2026-09-20 21:29:29,788 - INFO - Navigating to job: https://www.naukri.com/job-listings-product-engineering-leader-parkar-global-technologies-pvt-ltd-hyderabad-16-to-20-years-170726502132
+2026-09-20 21:29:29,789 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-product-engineering-leader-parkar-global-technologies-pvt-ltd-hyderabad-16-to-20-years-170726502132
+2026-09-20 21:29:34,555 - INFO - No Apply button found. Skipping.
+2026-09-20 21:29:34,556 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Product Engineering Leader
+2026-09-20 21:29:35,161 - INFO - Already applied to job ID 110526504710 / URL https://www.naukri.com/job-listings-delivery-director-highradius-hyderabad-15-to-20-years-110526504710. Skipping.
+2026-09-20 21:29:35,163 - INFO - Navigating to job: https://www.naukri.com/job-listings-position-vice-president-associate-vice-president-dewan-p-n-chopra-co-new-delhi-10-to-15-years-100326502430
+2026-09-20 21:29:35,163 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-position-vice-president-associate-vice-president-dewan-p-n-chopra-co-new-delhi-10-to-15-years-100326502430
+2026-09-20 21:29:39,935 - INFO - Skipping job on details page: Company Apply Limit Reached (8 times) ('Position Vice President Associate Vice President' at 'Leading Client')
+2026-09-20 21:29:39,936 - INFO - PAGE COMPLETED: 'Head' Page 19 (Page 9 of 10) done -> next cycle starts Page 20
+2026-09-20 21:29:39,936 - INFO - 
+    ============================================================
+2026-09-20 21:29:39,937 - INFO - 🔍 SEARCH COMBINATION [3/7]: 'Head'
+2026-09-20 21:29:39,938 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 20
+2026-09-20 21:29:39,939 - INFO - ============================================================
+2026-09-20 21:29:39,940 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 20 for Head
+2026-09-20 21:29:40,394 - INFO - 🌐 Navigating to Target Page 20: https://www.naukri.com/head-jobs-20?k=Head&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-20 21:29:45,672 - INFO - Confirmed UI Page: Page 20 (matches DB)
+2026-09-20 21:29:45,683 - INFO - Combination 'Head' - Page 20: Found 20 total job cards.
+2026-09-20 21:29:45,756 - INFO - Skipping job on card: Definite Exclusion: 'asic' ('Principal ASIC Design Engineer')
+2026-09-20 21:29:47,341 - INFO - Skipping job on card: AI Decision: This job title primarily requires deep expertise in education and literacy programs, which is outsid... ('Manager, Literacy')
+2026-09-20 21:29:47,402 - INFO - Skipping job on card: AI Decision: This job title primarily requires deep expertise in education and literacy programs, which is outsid... ('Manager, Literacy')
+2026-09-20 21:29:47,444 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Corporate Sales AVP/VP/SVP EB/NON EB Insurance Broking')
+2026-09-20 21:29:49,062 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical expertise in Java, which is not explicitly mentioned in Sa... ('Java - Associate Director')
+2026-09-20 21:29:49,116 - INFO - Skipping job on card: AI Decision: The job title of Enterprise Technology Architect primarily requires deep technical platform/tooling ... ('Enterprise Technology Architect')
+2026-09-20 21:29:49,153 - INFO - Skipping job on card: AI Decision: The job title of Enterprise Technology Architect primarily requires deep technical platform/tooling ... ('Enterprise Technology Architect')
+2026-09-20 21:29:49,189 - INFO - Skipping job on card: AI Decision: Sandeep Jain's career background and resume highlight his expertise in senior leadership roles, prog... ('Staff Engineer')
+2026-09-20 21:29:49,225 - INFO - Skipping job on card: Definite Exclusion: 'finance' ('Finance Manager - CA - ( from GCC, FMCG or Beverage Industry only)')
+2026-09-20 21:29:49,261 - INFO - Skipping job on card: AI Decision: The job title of Enterprise Technology Architect primarily requires deep technical platform/tooling ... ('Enterprise Technology Architect')
+2026-09-20 21:29:54,842 - INFO - Skipping job on card: AI Decision: The job title SDM-IOA Delivery appears to be focused on delivery management within a specific domain... ('SDM-IOA Delivery')
+2026-09-20 21:29:54,906 - INFO - Skipping job on card: Definite Exclusion: 'associate' ('Associate Program Manager')
+2026-09-20 21:29:56,981 - INFO - Skipping job on card: AI Decision: The job title "Manager - Student Community" primarily requires hands-on experience with student-rela... ('Manager - Student Community')
+2026-09-20 21:30:17,862 - INFO - Skipping job on card: AI Decision: The job primarily requires expertise in labor and employee relations, which is not a core area of fo... ('Director - Labor & Employee Relations')
+2026-09-20 21:30:19,735 - INFO - Skipping job on card: AI Decision: Sandeep Jain's background is heavily focused on IT, program management, and leadership roles in the ... ('EVP Facilities')
+2026-09-20 21:30:21,638 - INFO - Skipping job on card: AI Decision: The job title "Software Engineer 3" is a junior-level role, which does not align with Sandeep Jain's... ('Software Engineer 3')
+2026-09-20 21:30:21,696 - INFO - Skipping job on card: Definite Exclusion: 'ui/ux' ('UI/UX Lead - Digital Financial Products')
+2026-09-20 21:30:21,737 - INFO - Skipping job on card: Definite Exclusion: 'principal' ('Principal AI Product manager')
+2026-09-20 21:30:21,738 - INFO - Combination 'Head' - Page 20: Extracted 2 suitable job URLs to process.
+2026-09-20 21:30:21,841 - INFO - 📄 PAGE ADVANCED EARLY: 'Head' Page 20 -> next cycle Page 21
+2026-09-20 21:30:21,844 - INFO - Navigating to job: https://www.naukri.com/job-listings-position-vice-president-associate-vice-president-dewan-p-n-chopra-co-new-delhi-10-to-15-years-100326502430
+2026-09-20 21:30:21,845 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-position-vice-president-associate-vice-president-dewan-p-n-chopra-co-new-delhi-10-to-15-years-100326502430
+2026-09-20 21:30:26,478 - INFO - Skipping job on details page: Company Apply Limit Reached (8 times) ('Position Vice President Associate Vice President' at 'Leading Client')
+2026-09-20 21:30:26,480 - INFO - Already applied to job ID 010926034217 / URL https://www.naukri.com/job-listings-general-manager-human-resource-confluence-consulting-mumbai-mumbai-suburban-new-delhi-navi-mumbai-gurugram-delhi-ncr-mumbai-all-areas-12-to-20-years-010926034217. Skipping.
+2026-09-20 21:30:26,481 - INFO - PAGE COMPLETED: 'Head' Page 20 (Page 10 of 10) done -> next cycle starts Page 21
+2026-09-20 21:30:26,482 - INFO - 🔊 VERBAL AUDIO ALERT: Page 20 completed. Next cycle will use Page 21.
+2026-09-20 21:30:26,914 - INFO - 
+    ============================================================
+2026-09-20 21:30:26,916 - INFO - 🔍 SEARCH COMBINATION [4/7]: 'Delivery'
+2026-09-20 21:30:26,917 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 11
+2026-09-20 21:30:26,917 - INFO - ============================================================
+2026-09-20 21:30:26,918 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 11 for Delivery
+2026-09-20 21:30:27,341 - INFO - 🌐 Navigating to Target Page 11: https://www.naukri.com/delivery-jobs-11?k=Delivery&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-20 21:30:32,614 - INFO - Confirmed UI Page: Page 11 (matches DB)
+2026-09-20 21:30:32,624 - INFO - Combination 'Delivery' - Page 11: Found 20 total job cards.
+2026-09-20 21:30:32,663 - INFO - Skipping job on card: Definite Exclusion: 'associate' ('Associate, Program Operations')
+2026-09-20 21:30:44,258 - INFO - Skipping job on card: AI Decision: This job is not suitable for Sandeep Jain as the title of Deputy Project Manager does not align with... ('Deputy Project Manager')
+2026-09-20 21:30:54,662 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical platform expertise in Salesforce, which is not present in ... ('Salesforce Project Manager')
+2026-09-20 21:31:10,006 - INFO - Skipping job on card: AI Decision: The job title "Director Duckcreek Policy" seems to be related to insurance and policy management, wh... ('Director Duckcreek Policy')
+2026-09-20 21:31:17,770 - INFO - Skipping job on card: AI Decision: The job title mentions SAP COE, which requires deep technical platform expertise in SAP, specificall... ('ACN GN - PLATFORM - SAP COE - MC Senior Manager')
+2026-09-20 21:31:17,823 - INFO - Skipping job on card: AI Decision: The job title mentions SAP COE, which requires deep technical platform expertise in SAP, specificall... ('ACN GN - PLATFORM - SAP COE - MC Senior Manager')
+2026-09-20 21:31:17,858 - INFO - Skipping job on card: Definite Exclusion: 'civil' ('General Manager MEP & Civil')
+2026-09-20 21:31:17,894 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical platform expertise in Salesforce, which is not present in ... ('Salesforce Project Manager')
+2026-09-20 21:31:17,928 - INFO - Skipping job on card: Definite Exclusion: 'associate' ('Associate Program Manager')
+2026-09-20 21:31:19,662 - INFO - Skipping job on card: AI Decision: The job title is a technical lead role that requires hands-on expertise in architecting technical so... ('Technical Lead (Architect)')
+2026-09-20 21:31:21,319 - INFO - Skipping job on card: AI Decision: The job title of "Forward Deployed Engineer- Insurance Domain" primarily requires deep technical pla... ('Forward Deployed Engineer- Insurance Domain')
+2026-09-20 21:31:25,683 - INFO - Skipping job on card: AI Decision: The job primarily requires expertise in Forecast Science & Policy, which is outside Sandeep Jain's c... ('Program Manager - Forecast Science & Policy')
+2026-09-20 21:31:44,852 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume does not indicate hands-on experience with specific cloud infrastructure platf... ('Senior Cloud Architect')
+2026-09-20 21:31:46,623 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume lacks hands-on experience with specific OT (Operational Technology) security p... ('Senior OT Cybersecurity Architect Asia Pacific')
+2026-09-20 21:31:46,625 - INFO - Combination 'Delivery' - Page 11: Extracted 6 suitable job URLs to process.
+2026-09-20 21:31:47,133 - INFO - 📄 PAGE ADVANCED EARLY: 'Delivery' Page 11 -> next cycle Page 12
+2026-09-20 21:31:47,136 - INFO - Navigating to job: https://www.naukri.com/job-listings-senior-project-manager-experian-services-india-private-limited-hyderabad-7-to-12-years-240826921476
+2026-09-20 21:31:47,137 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-senior-project-manager-experian-services-india-private-limited-hyderabad-7-to-12-years-240826921476
+2026-09-20 21:31:51,936 - INFO - Found Apply Button: 'Apply'
+2026-09-20 21:31:51,937 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Senior Project Manager
+2026-09-20 21:31:55,413 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-20 21:31:58,800 - INFO - ✅ Submission successful (applied-internal). (5/500)
+2026-09-20 21:31:58,802 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (5/500): Senior Project Manager
+2026-09-20 21:31:59,252 - INFO - Navigating to job: https://www.naukri.com/job-listings-program-director-edge-executive-search-hyderabad-pune-bengaluru-20-to-30-years-190926017243
+2026-09-20 21:31:59,253 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-program-director-edge-executive-search-hyderabad-pune-bengaluru-20-to-30-years-190926017243
+2026-09-20 21:32:04,061 - INFO - Found Apply Button: 'Apply'
+2026-09-20 21:32:04,062 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Program Director
+2026-09-20 21:32:07,525 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-20 21:32:11,481 - INFO - ✅ Submission successful (applied-internal). (6/500)
+2026-09-20 21:32:11,482 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (6/500): Program Director
+2026-09-20 21:32:11,902 - INFO - 
+2026-09-20 21:32:11,908 - INFO - Navigating to job: https://www.naukri.com/job-listings-ai-artificial-intelligence-practice-manager-gspann-hyderabad-gurugram-bengaluru-20-to-25-years-040726016312
+2026-09-20 21:32:11,914 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-ai-artificial-intelligence-practice-manager-gspann-hyderabad-gurugram-bengaluru-20-to-25-years-040726016312
+2026-09-20 21:32:16,908 - INFO - Found Apply Button: 'Apply'
+2026-09-20 21:32:16,909 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for AI / Artificial Intelligence Practice Manager
+2026-09-20 21:32:20,380 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-20 21:32:23,826 - INFO - ✅ Submission successful (applied-internal). (7/500)
+2026-09-20 21:32:23,827 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (7/500): AI / Artificial Intelligence Practice Manager
+2026-09-20 21:32:24,250 - INFO - Navigating to job: https://www.naukri.com/job-listings-technical-lead-hackajob-pune-gurugram-delhi-ncr-8-to-13-years-310826027536
+2026-09-20 21:32:24,251 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-technical-lead-hackajob-pune-gurugram-delhi-ncr-8-to-13-years-310826027536
+2026-09-20 21:32:29,010 - INFO - Skipping job on details page: Company Apply Limit Reached (3 times) ('Technical Lead' at 'Accenture')
+2026-09-20 21:32:29,012 - INFO - Navigating to job: https://www.naukri.com/job-listings-senior-engineering-manager-innefu-labs-new-delhi-15-to-20-years-270726503712
+2026-09-20 21:32:29,013 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-senior-engineering-manager-innefu-labs-new-delhi-15-to-20-years-270726503712
+2026-09-20 21:32:33,884 - INFO - No Apply button found. Skipping.
+2026-09-20 21:32:33,885 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Senior Engineering Manager
+2026-09-20 21:32:34,434 - INFO - Navigating to job: https://www.naukri.com/job-listings-engineering-manager-shipsy-gurugram-5-to-10-years-200726505006
+2026-09-20 21:32:34,435 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-engineering-manager-shipsy-gurugram-5-to-10-years-200726505006
+2026-09-20 21:32:39,232 - INFO - No Apply button found. Skipping.
+2026-09-20 21:32:39,233 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Engineering Manager
+2026-09-20 21:32:39,813 - INFO - PAGE COMPLETED: 'Delivery' Page 11 (Page 1 of 10) done -> next cycle starts Page 12
+2026-09-20 21:32:39,814 - INFO - 
+    ============================================================
+2026-09-20 21:32:39,814 - INFO - 🔍 SEARCH COMBINATION [4/7]: 'Delivery'
+2026-09-20 21:32:39,815 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 12
+2026-09-20 21:32:39,816 - INFO - ============================================================
+2026-09-20 21:32:39,816 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 12 for Delivery
+2026-09-20 21:32:40,267 - INFO - 🌐 Navigating to Target Page 12: https://www.naukri.com/delivery-jobs-12?k=Delivery&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-20 21:32:45,608 - INFO - Confirmed UI Page: Page 12 (matches DB)
+2026-09-20 21:32:45,618 - INFO - Combination 'Delivery' - Page 12: Found 20 total job cards.
+2026-09-20 21:32:47,521 - INFO - Skipping job on card: AI Decision: The job title requires deep technical expertise in AI/ML engineering, which is not a primary focus i... ('Senior Director AI ML Engineering')
+2026-09-20 21:33:07,324 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical expertise in AI/LLM fine-tuning, MLOps pipelines, and data... ('Enterprise Architect - Innovation')
+2026-09-20 21:33:09,058 - INFO - Skipping job on card: AI Decision: This job primarily requires deep technical platform/tooling expertise in R&D, which is not present i... ('R & D Software Engineer')
+2026-09-20 21:33:11,072 - INFO - Skipping job on card: AI Decision: The job title, Sr. Manager Business Consulting, does not directly align with Sandeep Jain's 25+ year... ('Sr. Manager Business Consulting')
+2026-09-20 21:33:11,117 - INFO - Skipping job on card: Definite Exclusion: 'medical' ('BU Head - Software : Healthcasre\/Medical Devices')
+2026-09-20 21:33:23,196 - INFO - Skipping job on card: AI Decision: The job title and industry (Specialty Insurance) do not match Sandeep Jain's career background, whic... ('AVP/ VP Speciality Insurance')
+2026-09-20 21:33:25,258 - INFO - Skipping job on card: AI Decision: Sandeep Jain's career background does not match the job requirements of a Senior Manager, Software E... ('Senior Manager, Software Engineering')
+2026-09-20 21:33:32,956 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume lacks hands-on experience with ServiceNow, which is a critical requirement for... ('Servicenow Architect')
+2026-09-20 21:33:33,013 - INFO - Skipping job on card: Definite Exclusion: 'financial' ('Financial Due diligence- Manager & Senior Manager')
+2026-09-20 21:33:46,993 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume indicates a strong background in IT Delivery Management, Telecom OSS/BSS, Prog... ('Generative AI Full stack Engineer')
+2026-09-20 21:33:49,965 - INFO - Skipping job on card: AI Decision: The job title "It Project Manager Lead" is junior to Sandeep Jain's experience level, as he has held... ('It Project Manager Lead')
+2026-09-20 21:34:09,523 - INFO - Skipping job on card: AI Decision: Sandeep Jain's extensive experience in IT delivery management, program management, and leadership ro... ('Software Engineers')
+2026-09-20 21:34:31,290 - INFO - Skipping job on card: AI Decision: The job primarily requires expertise in SAP ERP support, which is not present in Sandeep Jain's resu... ('Programme Manager - SAP ERP Support')
+2026-09-20 21:34:31,421 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Practice Sales Lead - Cloud Infrastructure')
+2026-09-20 21:34:31,422 - INFO - Combination 'Delivery' - Page 12: Extracted 6 suitable job URLs to process.
+2026-09-20 21:34:31,928 - INFO - 📄 PAGE ADVANCED EARLY: 'Delivery' Page 12 -> next cycle Page 13
+2026-09-20 21:34:31,930 - INFO - Already applied to job ID 150626032711 / URL https://www.naukri.com/job-listings-senior-manager-hiringhood-hyderabad-12-to-16-years-150626032711. Skipping.
+2026-09-20 21:34:31,933 - INFO - Navigating to job: https://www.naukri.com/job-listings-vp-engineering-remote-india-byteridge-hyderabad-15-to-24-years-060826026256
+2026-09-20 21:34:31,934 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-vp-engineering-remote-india-byteridge-hyderabad-15-to-24-years-060826026256
+2026-09-20 21:34:36,808 - INFO - Found Apply Button: 'Apply'
+2026-09-20 21:34:36,809 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for VP - Engineering (Remote: India)
+2026-09-20 21:34:40,289 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-20 21:34:43,662 - INFO - ✅ Submission successful (applied-internal). (8/500)
+2026-09-20 21:34:43,663 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (8/500): VP - Engineering (Remote: India)
+2026-09-20 21:34:44,103 - INFO - 
+2026-09-20 21:34:44,106 - INFO - Navigating to job: https://www.naukri.com/job-listings-project-manager-vhr-professional-services-united-states-usa-3-to-8-years-070125000244
+2026-09-20 21:34:44,107 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-project-manager-vhr-professional-services-united-states-usa-3-to-8-years-070125000244
+2026-09-20 21:34:49,091 - INFO - Found Apply Button: 'Apply'
+2026-09-20 21:34:49,092 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Project Manager
+2026-09-20 21:34:52,740 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-20 21:34:56,533 - INFO - ✅ Submission successful (applied-internal). (9/500)
+2026-09-20 21:34:56,534 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (9/500): Project Manager
+2026-09-20 21:34:56,967 - INFO - Navigating to job: https://www.naukri.com/job-listings-senior-project-manager-cognizant-mumbai-20-to-24-years-110926024025
+2026-09-20 21:34:56,968 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-senior-project-manager-cognizant-mumbai-20-to-24-years-110926024025
+2026-09-20 21:35:01,903 - INFO - Found Apply Button: 'Apply'
+2026-09-20 21:35:01,904 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Senior Project Manager
+2026-09-20 21:35:05,364 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-20 21:35:08,724 - INFO - ✅ Submission successful (applied-internal). (10/500)
+2026-09-20 21:35:08,725 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (10/500): Senior Project Manager
+2026-09-20 21:35:09,160 - INFO - 
+2026-09-20 21:35:09,162 - INFO - Navigating to job: https://www.naukri.com/job-listings-technical-project-manager-avig-business-solutions-chennai-9-to-15-years-050926008061
+2026-09-20 21:35:09,164 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-technical-project-manager-avig-business-solutions-chennai-9-to-15-years-050926008061
+2026-09-20 21:35:13,953 - INFO - Found Apply Button: 'Apply'
+2026-09-20 21:35:13,954 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Technical Project Manager
+2026-09-20 21:35:17,418 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-20 21:35:20,821 - INFO - ✅ Submission successful (applied-internal). (11/500)
+2026-09-20 21:35:20,823 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (11/500): Technical Project Manager
+2026-09-20 21:35:21,254 - INFO - Navigating to job: https://www.naukri.com/job-listings-project-manager-impact-hr-n-km-solutions-nashik-15-to-20-years-190326501298
+2026-09-20 21:35:21,257 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-project-manager-impact-hr-n-km-solutions-nashik-15-to-20-years-190326501298
+2026-09-20 21:35:26,052 - INFO - No Apply button found. Skipping.
+2026-09-20 21:35:26,053 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Project Manager
+2026-09-20 21:35:26,585 - INFO - PAGE COMPLETED: 'Delivery' Page 12 (Page 2 of 10) done -> next cycle starts Page 13
+2026-09-20 21:35:26,586 - INFO - 
+    ============================================================
+2026-09-20 21:35:26,587 - INFO - 🔍 SEARCH COMBINATION [4/7]: 'Delivery'
+2026-09-20 21:35:26,587 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 13
+2026-09-20 21:35:26,587 - INFO - ============================================================
+2026-09-20 21:35:26,588 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 13 for Delivery
+2026-09-20 21:35:27,024 - INFO - 🌐 Navigating to Target Page 13: https://www.naukri.com/delivery-jobs-13?k=Delivery&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-20 21:35:32,348 - INFO - Confirmed UI Page: Page 13 (matches DB)
+2026-09-20 21:35:32,358 - INFO - Combination 'Delivery' - Page 13: Found 20 total job cards.
+2026-09-20 21:35:48,749 - INFO - Skipping job on card: AI Decision: This role primarily requires deep technical platform/tooling expertise in Snowflake, Databricks, dbt... ('Master Frontier Engineer')
+2026-09-20 21:36:04,549 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume primarily highlights leadership and delivery roles in IT, telecom, and GCC ope... ('Senior/Lead Solution Architect- Node.js')
+2026-09-20 21:36:15,143 - INFO - Skipping job on card: AI Decision: The job title "Sr. Consultant" does not necessarily align with Sandeep Jain's 25+ years of experienc... ('Sr. Consultant')
+2026-09-20 21:36:15,245 - INFO - Skipping job on card: AI Decision: This job is not suitable for Sandeep Jain as the title of Deputy Project Manager does not align with... ('Deputy Project Manager')
+2026-09-20 21:36:15,280 - INFO - Skipping job on card: AI Decision: The job title mentions SAP COE, which requires deep technical platform expertise in SAP, specificall... ('ACN GN - PLATFORM - SAP COE - MC Senior Manager')
+2026-09-20 21:36:17,868 - INFO - Skipping job on card: Definite Exclusion: 'supply chain' ('Solution Architect - SAP Integration ( MM, SD, supply chain modules )')
+2026-09-20 21:36:37,330 - INFO - Skipping job on card: AI Decision: This job primarily requires deep technical expertise in SAP, which is not present in Sandeep Jain's ... ('Manager - SAP')
+2026-09-20 21:36:37,391 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical platform expertise in Salesforce, which is not present in ... ('Salesforce Project Manager')
+2026-09-20 21:36:39,987 - INFO - Skipping job on card: AI Decision: The job title "Manager, Engineering - Features" does not align with Sandeep Jain's 25+ years of expe... ('Manager, Engineering - Features')
+2026-09-20 21:36:52,815 - INFO - Skipping job on card: AI Decision: This job is not suitable for Sandeep Jain as it requires hands-on experience with Snowflake, which i... ('Senior Manager - Transitions')
+2026-09-20 21:36:57,092 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical expertise with Salesforce, which is not mentioned in Sande... ('Salesforce Program Manager')
+2026-09-20 21:36:59,323 - INFO - Skipping job on card: AI Decision: The job requires deep technical platform/tooling expertise in Generative AI and Data Science, partic... ('Generative ai Architect - Lead Data Scientist')
+2026-09-20 21:37:01,353 - INFO - Skipping job on card: AI Decision: This role primarily requires deep technical platform/tooling expertise in LLM fine-tuning, MLOps pip... ('Generative AI Architect (Data Scientist)-Senior Manager')
+2026-09-20 21:37:11,847 - INFO - Skipping job on card: AI Decision: The job title of Technology Evangelist typically requires hands-on technical expertise and platform/... ('Technology Evangelist')
+2026-09-20 21:37:11,848 - INFO - Combination 'Delivery' - Page 13: Extracted 6 suitable job URLs to process.
+2026-09-20 21:37:11,931 - INFO - 📄 PAGE ADVANCED EARLY: 'Delivery' Page 13 -> next cycle Page 14
+2026-09-20 21:37:11,933 - INFO - Already applied to job ID 080926030888 / URL https://www.naukri.com/job-listings-svp-global-solutioning-americas-bean-hr-consulting-pune-gurugram-bengaluru-18-to-28-years-080926030888. Skipping.
+2026-09-20 21:37:11,934 - INFO - Already applied to job ID 040926023152 / URL https://www.naukri.com/job-listings-cloud-technology-consultant-aws-cloud-director-epam-systems-hyderabad-chennai-bengaluru-20-to-30-years-040926023152. Skipping.
+2026-09-20 21:37:11,936 - INFO - Navigating to job: https://www.naukri.com/job-listings-engineering-manager-tech-stalwart-solution-private-limited-kolkata-mumbai-new-delhi-hyderabad-pune-chennai-bengaluru-12-to-15-years-030125501920
+2026-09-20 21:37:11,937 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-engineering-manager-tech-stalwart-solution-private-limited-kolkata-mumbai-new-delhi-hyderabad-pune-chennai-bengaluru-12-to-15-years-030125501920
+2026-09-20 21:37:16,922 - INFO - No Apply button found. Skipping.
+2026-09-20 21:37:16,923 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Engineering Manager
+2026-09-20 21:37:17,432 - INFO - Navigating to job: https://www.naukri.com/job-listings-project-manager-engineering-kbr-chennai-15-to-20-years-090726504005
+2026-09-20 21:37:17,440 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-project-manager-engineering-kbr-chennai-15-to-20-years-090726504005
+2026-09-20 21:37:22,313 - INFO - No Apply button found. Skipping.
+2026-09-20 21:37:22,314 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Project Manager - Engineering
+2026-09-20 21:37:22,852 - INFO - Navigating to job: https://www.naukri.com/job-listings-project-manager-pm-programming-com-pune-5-to-8-years-030426505088
+2026-09-20 21:37:22,852 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-project-manager-pm-programming-com-pune-5-to-8-years-030426505088
+2026-09-20 21:37:27,637 - INFO - No Apply button found. Skipping.
+2026-09-20 21:37:27,638 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Project Manager (PM)
+2026-09-20 21:37:28,165 - INFO - Navigating to job: https://www.naukri.com/job-listings-program-manager-operations-rocket-learning-shillong-13-to-18-years-230626505307
+2026-09-20 21:37:28,167 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-program-manager-operations-rocket-learning-shillong-13-to-18-years-230626505307
+2026-09-20 21:37:32,825 - INFO - No Apply button found. Skipping.
+2026-09-20 21:37:32,826 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Program Manager - Operations
+2026-09-20 21:37:33,379 - INFO - PAGE COMPLETED: 'Delivery' Page 13 (Page 3 of 10) done -> next cycle starts Page 14
+2026-09-20 21:37:33,380 - INFO - 
+    ============================================================
+2026-09-20 21:37:33,381 - INFO - 🔍 SEARCH COMBINATION [4/7]: 'Delivery'
+2026-09-20 21:37:33,381 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 14
+2026-09-20 21:37:33,381 - INFO - ============================================================
+2026-09-20 21:37:33,382 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 14 for Delivery
+2026-09-20 21:37:33,827 - INFO - 🌐 Navigating to Target Page 14: https://www.naukri.com/delivery-jobs-14?k=Delivery&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-20 21:37:39,128 - INFO - Confirmed UI Page: Page 14 (matches DB)
+2026-09-20 21:37:39,138 - INFO - Combination 'Delivery' - Page 14: Found 20 total job cards.
+2026-09-20 21:37:39,174 - INFO - Skipping job on card: Definite Exclusion: 'finance' ('Finance - Senior Manager - Process Excellence')
+2026-09-20 21:37:59,893 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical platform/tooling expertise (hands-on experience with speci... ('Software Engineer/ Senior Software Engineer')
+2026-09-20 21:38:02,465 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume does not demonstrate hands-on experience with LLM fine-tuning, MLOps pipelines... ('Artificial Intelligence Consultant')
+2026-09-20 21:38:02,521 - INFO - Skipping job on card: Definite Exclusion: 'healthcare' ('US Healthcare Business Analyst')
+2026-09-20 21:38:04,173 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume does not indicate any experience or expertise in SAP QM (Quality Management) o... ('SAP QM Consultant')
+2026-09-20 21:38:07,229 - INFO - Skipping job on card: AI Decision: The job title Associate Director - IT Infrastructure does not align with Sandeep Jain's senior leade... ('Associate Director - IT Infrastructure')
+2026-09-20 21:38:10,048 - INFO - Skipping job on card: AI Decision: The job title, "AI enterprise head," implies a primary focus on AI strategy, LLM fine-tuning, and da... ('Hiring For AI enterprise head')
+2026-09-20 21:38:14,608 - INFO - Skipping job on card: AI Decision: This role requires deep technical platform/tooling expertise in data engineering/AI research (e.g., ... ('Chief Architect')
+2026-09-20 21:38:16,574 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical platform/tooling expertise in data engineering/AI research... ('Data & Analytics Leader - Zuci Systems')
+2026-09-20 21:38:19,296 - INFO - Skipping job on card: Definite Exclusion: 'accounting' ('Manager - Fund Accounting - Bangalore')
+2026-09-20 21:38:23,952 - INFO - Skipping job on card: AI Decision: The job title of Solution Architect requires deep technical platform/tooling expertise, particularly... ('Solution Architect')
+2026-09-20 21:38:31,327 - INFO - Skipping job on card: AI Decision: This job requires deep technical expertise in platforms like Snowflake, Databricks, or AWS Redshift/... ('Senior Manager- Procurement & Transformation Leader')
+2026-09-20 21:38:33,285 - INFO - Skipping job on card: AI Decision: This role primarily requires deep technical expertise in Snowflake, which is not present in Sandeep ... ('Snowflake COE Lead')
+2026-09-20 21:38:35,728 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical expertise in MuleSoft, which is not mentioned in Sandeep J... ('Mulesoft Technical Manager')
+2026-09-20 21:38:38,713 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical platform expertise in Salesforce, which is not explicitly ... ('Director, Technical Consulting (Salesforce Enterprise Architect)')
+2026-09-20 21:38:40,728 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume does not show any direct experience or expertise in Salesforce development, wh... ('Senior Salesforce Developer')
+2026-09-20 21:38:40,729 - INFO - Combination 'Delivery' - Page 14: Extracted 4 suitable job URLs to process.
+2026-09-20 21:38:40,832 - INFO - 📄 PAGE ADVANCED EARLY: 'Delivery' Page 14 -> next cycle Page 15
+2026-09-20 21:38:40,833 - INFO - Already applied to job ID 170926026423 / URL https://www.naukri.com/job-listings-head-of-engineering-remote-profex-tech-bengaluru-delhi-ncr-mumbai-all-areas-10-to-16-years-170926026423. Skipping.
+2026-09-20 21:38:40,835 - INFO - Navigating to job: https://www.naukri.com/job-listings-senior-product-manager-cvent-gurugram-bengaluru-12-to-15-years-040626018615
+2026-09-20 21:38:40,835 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-senior-product-manager-cvent-gurugram-bengaluru-12-to-15-years-040626018615
+2026-09-20 21:38:45,596 - INFO - Found Apply Button: 'Apply'
+2026-09-20 21:38:45,597 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Senior Product Manager
+2026-09-20 21:38:49,090 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-20 21:38:52,518 - INFO - ✅ Submission successful (applied-internal). (12/500)
+2026-09-20 21:38:52,519 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (12/500): Senior Product Manager
+2026-09-20 21:38:52,955 - INFO - 
+2026-09-20 21:38:52,957 - INFO - Navigating to job: https://www.naukri.com/job-listings-avp-vp-techno-functional-leader-neeta-bablu-sircilla-mumbai-all-areas-12-to-20-years-200926009143
+2026-09-20 21:38:52,957 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-avp-vp-techno-functional-leader-neeta-bablu-sircilla-mumbai-all-areas-12-to-20-years-200926009143
+2026-09-20 21:38:57,684 - INFO - Found Apply Button: 'Apply'
+2026-09-20 21:38:57,685 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for AVP / VP, Techno Functional Leader
+2026-09-20 21:39:01,160 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-20 21:39:04,518 - INFO - ✅ Submission successful (applied-internal). (13/500)
+2026-09-20 21:39:04,520 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (13/500): AVP / VP, Techno Functional Leader
+2026-09-20 21:39:04,953 - INFO - Navigating to job: https://www.naukri.com/job-listings-engineering-manager-epam-systems-pune-13-to-19-years-160926027731
+2026-09-20 21:39:04,954 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-engineering-manager-epam-systems-pune-13-to-19-years-160926027731
+2026-09-20 21:39:09,814 - INFO - Found Apply Button: 'Apply'
+2026-09-20 21:39:09,815 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Engineering Manager
+2026-09-20 21:39:13,271 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-20 21:39:16,638 - INFO - ✅ Submission successful (applied-internal). (14/500)
+2026-09-20 21:39:16,639 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (14/500): Engineering Manager
+2026-09-20 21:39:17,068 - INFO - 
+2026-09-20 21:39:17,069 - INFO - PAGE COMPLETED: 'Delivery' Page 14 (Page 4 of 10) done -> next cycle starts Page 15
+2026-09-20 21:39:17,070 - INFO - Progress Update: Automation is 20% complete.
+2026-09-20 21:39:17,071 - INFO - 🔊 VERBAL AUDIO ALERT: Automation is 20 percent complete
+2026-09-20 21:39:17,496 - INFO - 
+    ============================================================
+2026-09-20 21:39:17,498 - INFO - 🔍 SEARCH COMBINATION [4/7]: 'Delivery'
+2026-09-20 21:39:17,500 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 15
+2026-09-20 21:39:17,500 - INFO - ============================================================
+2026-09-20 21:39:17,501 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 15 for Delivery
+2026-09-20 21:39:17,919 - INFO - 🌐 Navigating to Target Page 15: https://www.naukri.com/delivery-jobs-15?k=Delivery&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-20 21:39:23,235 - INFO - Confirmed UI Page: Page 15 (matches DB)
+2026-09-20 21:39:23,245 - INFO - Combination 'Delivery' - Page 15: Found 20 total job cards.
+2026-09-20 21:39:24,870 - INFO - Skipping job on card: AI Decision: The job requires deep technical expertise in .Net, React.js/Angular, and Azure, which are not presen... ('Technical Architect - .Net + React.js/Angular + Azure')
+2026-09-20 21:39:27,277 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume does not showcase hands-on experience with data engineering or AI research, wh... ('Data Engineer')
+2026-09-20 21:39:29,659 - INFO - Skipping job on card: AI Decision: This role primarily requires deep technical expertise in Dotmatics, a platform not mentioned in Sand... ('Dotmatics Developer')
+2026-09-20 21:39:31,840 - INFO - Skipping job on card: AI Decision: Sandeep Jain lacks hands-on experience with Java and full-stack development, as well as deep technic... ('Opportunity with Wells Fargo For Java Full Stack- Generative AI.')
+2026-09-20 21:39:38,092 - INFO - Skipping job on card: AI Decision: The job title "Manager" is too junior and general, given Sandeep Jain's 25+ years of experience in s... ('Manager')
+2026-09-20 21:39:40,876 - INFO - Skipping job on card: AI Decision: The job title Manager II, Engineering - Confluent likely requires technical expertise in Confluent-s... ('Manager II, Engineering - Confluent')
+2026-09-20 21:39:40,918 - INFO - Skipping job on card: AI Decision: The job title, Lead Software Engineer, requires deep technical platform/tooling expertise not presen... ('Lead Software Engineer')
+2026-09-20 21:39:43,236 - INFO - Skipping job on card: AI Decision: The job title "Innovation Lab Lead" may be a leadership role, but the required skills and expertise ... ('Innovation Lab Lead')
+2026-09-20 21:39:45,918 - INFO - Skipping job on card: AI Decision: Sandeep Jain's extensive experience in IT Delivery Management, Telecom OSS/BSS, Program Management, ... ('Sr. Software Engineer B3')
+2026-09-20 21:39:52,715 - INFO - Skipping job on card: AI Decision: The job title "Lead Business Analyst - Telecom with Salesforce" requires deep technical platform exp... ('Lead Business Analyst - Telecom with Salesforce')
+2026-09-20 21:39:52,773 - INFO - Skipping job on card: AI Decision: The job title "Lead Business Analyst - Telecom with Salesforce" requires deep technical platform exp... ('Lead Business Analyst - Telecom with Salesforce')
+2026-09-20 21:39:54,725 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume lacks hands-on experience with Java and .NET platforms, and his technical expe... ('IT Project Manager - Java/.NET')
+2026-09-20 21:40:05,530 - INFO - Skipping job on card: AI Decision: The job title primarily requires deep technical platform expertise in Salesforce, which is not prese... ('Lead/Senior Business Analyst - Telecom with Salesforce')
+2026-09-20 21:40:19,965 - INFO - Skipping job on card: AI Decision: The job primarily requires hands-on experience with MERN stack (MongoDB, Express, React, Node.js) wh... ('Solution Architect - MERN')
+2026-09-20 21:40:20,015 - INFO - Skipping job on card: AI Decision: The job title "Lead Business Analyst - Telecom with Salesforce" requires deep technical platform exp... ('Lead Business Analyst - Telecom with Salesforce')
+2026-09-20 21:40:22,110 - INFO - Skipping job on card: AI Decision: Sandeep Jain lacks direct experience with ServiceNow, which is a core requirement for this role, and... ('ServiceNow Project Manager')
+2026-09-20 21:40:32,497 - INFO - Skipping job on card: AI Decision: The job title requires deep technical platform/tooling expertise in data engineering/AI research, sp... ('Enterprise Solution Architect')
+2026-09-20 21:40:37,596 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume lacks hands-on experience with technical platform/tooling expertise specifical... ('Software Architect')
+2026-09-20 21:40:39,436 - INFO - Skipping job on card: AI Decision: The job primarily requires expertise in health and benefits consulting, which is outside Sandeep Jai... ('Director, Health and Benefits Consulting')
+2026-09-20 21:40:39,438 - INFO - Combination 'Delivery' - Page 15: Extracted 1 suitable job URLs to process.
+2026-09-20 21:40:39,556 - INFO - 📄 PAGE ADVANCED EARLY: 'Delivery' Page 15 -> next cycle Page 16
+2026-09-20 21:40:39,557 - INFO - Already applied to job ID 050125001423 / URL https://www.naukri.com/job-listings-vice-president-operations-vhr-professional-services-australia-canada-united-kingdom-uk-8-to-13-years-050125001423. Skipping.
+2026-09-20 21:40:39,557 - INFO - PAGE COMPLETED: 'Delivery' Page 15 (Page 5 of 10) done -> next cycle starts Page 16
+2026-09-20 21:40:39,558 - INFO - 
+    ============================================================
+2026-09-20 21:40:39,558 - INFO - 🔍 SEARCH COMBINATION [4/7]: 'Delivery'
+2026-09-20 21:40:39,559 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 16
+2026-09-20 21:40:39,560 - INFO - ============================================================
+2026-09-20 21:40:39,561 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 16 for Delivery
+2026-09-20 21:40:40,001 - INFO - 🌐 Navigating to Target Page 16: https://www.naukri.com/delivery-jobs-16?k=Delivery&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-20 21:40:45,251 - INFO - Confirmed UI Page: Page 16 (matches DB)
+2026-09-20 21:40:45,262 - INFO - Combination 'Delivery' - Page 16: Found 20 total job cards.
+2026-09-20 21:40:53,304 - INFO - Skipping job on card: AI Decision: The job requires deep technical expertise in S4 Hana, which is not mentioned in Sandeep Jain's resum... ('S4 Hana Presales Architect.')
+2026-09-20 21:40:55,670 - INFO - Skipping job on card: AI Decision: The job requires deep technical expertise in SAP BTP, which is not mentioned in Sandeep Jain's resum... ('SAP BTP Practice Leader')
+2026-09-20 21:40:55,722 - INFO - Skipping job on card: Definite Exclusion: 'finance' ('Solution Architect - Trade Finance Domain')
+2026-09-20 21:40:57,618 - INFO - Skipping job on card: AI Decision: The job requires hands-on experience with Databricks, which is not present in Sandeep Jain's resume,... ('Databricks architect')
+2026-09-20 21:41:08,025 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume lacks hands-on experience with SAP, and there is no mention of SAP migration o... ('SAP Migration Architect')
+2026-09-20 21:41:10,176 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume lacks hands-on experience with fine-tuning Large Language Models (LLM) or buil... ('Gen AI Architect')
+2026-09-20 21:41:12,349 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical expertise in AI engineering, specifically with LLM fine-tu... ('Head of AI Engineering')
+2026-09-20 21:41:14,047 - INFO - Skipping job on card: AI Decision: The job title AI Architect requires deep technical expertise in AI/ML and data engineering, which is... ('AI Architect')
+2026-09-20 21:41:16,208 - INFO - Skipping job on card: AI Decision: The job requires deep technical platform expertise in areas such as data engineering/AI research, an... ('Lead/ Senior Business Analyst – Insurance with Scrum Master')
+2026-09-20 21:41:16,273 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Director - Oracle CX Sales Cloud')
+2026-09-20 21:41:24,224 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical platform/tooling expertise in LLM fine-tuning, MLOps pipel... ('Product AI Architect')
+2026-09-20 21:41:30,127 - INFO - Skipping job on card: AI Decision: The job primarily requires hands-on experience with Snowflake, Databricks, dbt, Spark, and other dat... ('Apigee Platform Architect')
+2026-09-20 21:41:32,668 - INFO - Skipping job on card: AI Decision: This role primarily requires deep technical platform/tooling expertise, specifically in data enginee... ('Engagement Manager Consultant')
+2026-09-20 21:41:32,724 - INFO - Skipping job on card: Definite Exclusion: 'devops engineer' ('Lead MLOps DevOps Engineer | Bangalore | 8-12 Years')
+2026-09-20 21:41:40,240 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical expertise in AI/ML development, fine-tuning, and MLOps pip... ('Artificial Intelligence Engineer')
+2026-09-20 21:41:42,584 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume lacks explicit experience in enterprise architecture consulting, and while he ... ('Enterprise Architecture Consultant')
+2026-09-20 21:41:44,550 - INFO - Skipping job on card: AI Decision: This role primarily requires deep technical platform/tooling expertise in areas such as Snowflake, D... ('Manager Technical Consulting')
+2026-09-20 21:41:55,215 - INFO - Skipping job on card: AI Decision: The job title primarily requires deep technical platform/tooling expertise, specifically hands-on ex... ('Senior Software Engineering Manager')
+2026-09-20 21:41:55,216 - INFO - Combination 'Delivery' - Page 16: Extracted 2 suitable job URLs to process.
+2026-09-20 21:41:55,323 - INFO - 📄 PAGE ADVANCED EARLY: 'Delivery' Page 16 -> next cycle Page 17
+2026-09-20 21:41:55,324 - INFO - Already applied to job ID 120424003257 / URL https://www.naukri.com/job-listings-practice-head-ai-engineering-services-immediate-joiners-only-choice-consultants-new-delhi-bengaluru-10-to-15-years-120424003257. Skipping.
+2026-09-20 21:41:55,325 - INFO - Already applied to job ID 080926013012 / URL https://www.naukri.com/job-listings-senior-manager-logic-planet-pune-delhi-ncr-bengaluru-15-to-22-years-080926013012. Skipping.
+2026-09-20 21:41:55,326 - INFO - PAGE COMPLETED: 'Delivery' Page 16 (Page 6 of 10) done -> next cycle starts Page 17
+2026-09-20 21:41:55,326 - INFO - 
+    ============================================================
+2026-09-20 21:41:55,327 - INFO - 🔍 SEARCH COMBINATION [4/7]: 'Delivery'
+2026-09-20 21:41:55,327 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 17
+2026-09-20 21:41:55,328 - INFO - ============================================================
+2026-09-20 21:41:55,328 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 17 for Delivery
+2026-09-20 21:41:55,771 - INFO - 🌐 Navigating to Target Page 17: https://www.naukri.com/delivery-jobs-17?k=Delivery&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-20 21:42:01,189 - INFO - Confirmed UI Page: Page 17 (matches DB)
+2026-09-20 21:42:01,201 - INFO - Combination 'Delivery' - Page 17: Found 20 total job cards.
+2026-09-20 21:42:08,788 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume lacks hands-on experience with specific GenAI and MLOps platforms such as LLM ... ('Solution Architect – Python with GenAI')
+2026-09-20 21:42:10,480 - INFO - Skipping job on card: AI Decision: This role primarily requires deep technical expertise with Benchling, a platform for life science R&... ('Benchling Consultant / Developer')
+2026-09-20 21:42:10,541 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume lacks hands-on experience with specific GenAI and MLOps platforms such as LLM ... ('Solution Architect – Python with GenAI')
+2026-09-20 21:42:23,536 - INFO - Skipping job on card: AI Decision: The job title of Lead/Senior Business Analyst- Asset Management primarily requires a deep understand... ('Lead/Senior Business Analyst- Asset Management')
+2026-09-20 21:42:39,649 - INFO - Skipping job on card: AI Decision: The job requires deep technical expertise in insurance domain and hands-on experience with Scrum Mas... ('Lead/Senior Business Analyst - Insurance with Scrum Master')
+2026-09-20 21:42:44,948 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical platform/tooling expertise in AI/LLM fine-tuning, MLOps pi... ('Data Technology Consultant (AI Consultant)')
+2026-09-20 21:42:49,456 - INFO - Skipping job on card: AI Decision: This role requires deep technical platform/tooling expertise in Java and AI, which is not present in... ('Senior Solution Architect/Solution Architect: Java with AI')
+2026-09-20 21:42:51,758 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical expertise in Salesforce, which is not present in Sandeep J... ('Senior Solution Architect - Salesforce')
+2026-09-20 21:42:53,969 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume indicates a strong focus on leadership, program management, and delivery manag... ('Solution Architect – Java Full Stack')
+2026-09-20 21:42:55,725 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical platform expertise in .NET with Azure, React, and AI Nativ... ('Solution Architect - .NET with Azure, React and AI Native')
+2026-09-20 21:43:06,638 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume does not indicate hands-on experience with Azure or AI, specifically lacking m... ('Solution Architect - Azure with AI')
+2026-09-20 21:43:06,692 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume lacks hands-on experience with specific GenAI and MLOps platforms such as LLM ... ('Solution Architect – Python with GenAI')
+2026-09-20 21:43:06,742 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume lacks hands-on experience with specific GenAI and MLOps platforms such as LLM ... ('Solution Architect – Python with GenAI')
+2026-09-20 21:43:06,785 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume lacks hands-on experience with specific GenAI and MLOps platforms such as LLM ... ('Solution Architect – Python with GenAI')
+2026-09-20 21:43:08,645 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical platform/tooling expertise in AI, specifically fine-tuning... ('Hiring Artificial Intelligence (AI) Practice Manager')
+2026-09-20 21:43:10,750 - INFO - Skipping job on card: AI Decision: The job title "EYP - CDD - Manager" suggests a focus on Credit Decisioning, which requires deep tech... ('EYP - CDD - Manager')
+2026-09-20 21:43:10,808 - INFO - Skipping job on card: Definite Exclusion: 'mechanical' ('Lead Mechanical Engineer')
+2026-09-20 21:43:10,809 - INFO - Combination 'Delivery' - Page 17: Extracted 3 suitable job URLs to process.
+2026-09-20 21:43:10,924 - INFO - 📄 PAGE ADVANCED EARLY: 'Delivery' Page 17 -> next cycle Page 18
+2026-09-20 21:43:10,925 - INFO - Already applied to job ID 040926022817 / URL https://www.naukri.com/job-listings-product-manager-ai-epam-systems-hyderabad-chennai-bengaluru-10-to-13-years-040926022817. Skipping.
+2026-09-20 21:43:10,929 - INFO - Navigating to job: https://www.naukri.com/job-listings-product-manager-epam-systems-hyderabad-chennai-bengaluru-14-to-18-years-040926020444
+2026-09-20 21:43:10,930 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-product-manager-epam-systems-hyderabad-chennai-bengaluru-14-to-18-years-040926020444
+2026-09-20 21:43:15,849 - INFO - Found Apply Button: 'Apply'
+2026-09-20 21:43:15,850 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Product Manager
+2026-09-20 21:43:19,339 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-20 21:43:22,730 - INFO - ✅ Submission successful (applied-internal). (15/500)
+2026-09-20 21:43:22,731 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (15/500): Product Manager
+2026-09-20 21:43:23,161 - INFO - Already applied to job ID 100926024301 / URL https://www.naukri.com/job-listings-engineering-head-acl-digital-bengaluru-18-to-28-years-100926024301. Skipping.
+2026-09-20 21:43:23,162 - INFO - PAGE COMPLETED: 'Delivery' Page 17 (Page 7 of 10) done -> next cycle starts Page 18
+2026-09-20 21:43:23,163 - INFO - 
+    ============================================================
+2026-09-20 21:43:23,163 - INFO - 🔍 SEARCH COMBINATION [4/7]: 'Delivery'
+2026-09-20 21:43:23,164 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 18
+2026-09-20 21:43:23,164 - INFO - ============================================================
+2026-09-20 21:43:23,165 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 18 for Delivery
+2026-09-20 21:43:23,588 - INFO - 🌐 Navigating to Target Page 18: https://www.naukri.com/delivery-jobs-18?k=Delivery&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-20 21:43:28,942 - INFO - Confirmed UI Page: Page 18 (matches DB)
+2026-09-20 21:43:28,953 - INFO - Combination 'Delivery' - Page 18: Found 20 total job cards.
+2026-09-20 21:43:28,994 - INFO - Skipping job on card: Definite Exclusion: 'mechanical' ('Lead Mechanical Engineer')
+2026-09-20 21:43:29,033 - INFO - Skipping job on card: AI Decision: The job title "Enterprise Architect" requires deep technical platform/tooling expertise, specificall... ('Enterprise Architect')
+2026-09-20 21:43:36,472 - INFO - Skipping job on card: AI Decision: Gynecologists require a medical degree, clinical experience, and specific medical training, which ar... ('GYNECOLOGIST')
+2026-09-20 21:43:36,549 - INFO - Skipping job on card: AI Decision: The job title requires deep technical platform/tooling expertise in data engineering/AI research, sp... ('Enterprise Solution Architect')
+2026-09-20 21:43:38,921 - INFO - Skipping job on card: AI Decision: The job title and responsibilities do not align with Sandeep Jain's 25+ years of experience in IT de... ('GM/DGM- L&D - Learning and Development')
+2026-09-20 21:43:49,414 - INFO - Skipping job on card: AI Decision: The job primarily requires hands-on experience with ServiceNow platform as a core requirement, which... ('Senior ServiceNow Solution Architect')
+2026-09-20 21:43:49,480 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume lacks hands-on experience with ServiceNow, which is a critical requirement for... ('Servicenow Architect')
+2026-09-20 21:43:49,722 - INFO - Skipping job on card: Definite Exclusion: 'business development executive' ('Business Development Executive (Freshers)')
+2026-09-20 21:43:49,763 - INFO - Skipping job on card: Definite Exclusion: 'mechanical' ('Lead Mechanical Engineer')
+2026-09-20 21:43:49,802 - INFO - Skipping job on card: Definite Exclusion: 'mechanical' ('Lead Mechanical Engineer')
+2026-09-20 21:44:00,712 - INFO - Skipping job on card: Definite Exclusion: 'finance' ('Finance Lead')
+2026-09-20 21:44:00,757 - INFO - Skipping job on card: Definite Exclusion: 'principal' ('Principal Engineer (FrameWork)')
+2026-09-20 21:44:11,060 - INFO - Skipping job on card: AI Decision: This job requires expertise in medical sciences, specifically in gynecology, which is outside Sandee... ('Gynecologist Professional')
+2026-09-20 21:44:22,004 - INFO - Skipping job on card: AI Decision: The job primarily requires deep medical expertise and hands-on experience in obstetrics and gynecolo... ('Obstetrician & Gynecologist')
+2026-09-20 21:44:22,077 - INFO - Skipping job on card: AI Decision: The job primarily requires deep medical expertise and hands-on experience in obstetrics and gynecolo... ('Obstetrician & Gynecologist')
+2026-09-20 21:44:22,124 - INFO - Skipping job on card: Definite Exclusion: 'property' ('Head - Property & Casualty Insurance')
+2026-09-20 21:44:34,343 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume does not demonstrate hands-on experience with Salesforce, which is a core requ... ('Salesforce Senior Technical Manager')
+2026-09-20 21:44:34,401 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume lacks hands-on experience with Java and .NET platforms, and his technical expe... ('IT Project Manager - Java/.Net')
+2026-09-20 21:44:34,402 - INFO - Combination 'Delivery' - Page 18: Extracted 2 suitable job URLs to process.
+2026-09-20 21:44:34,499 - INFO - 📄 PAGE ADVANCED EARLY: 'Delivery' Page 18 -> next cycle Page 19
+2026-09-20 21:44:34,501 - INFO - Navigating to job: https://www.naukri.com/job-listings-deputy-general-manager-tata-communications-ltd-mumbai-12-to-14-years-250826921885
+2026-09-20 21:44:34,502 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-deputy-general-manager-tata-communications-ltd-mumbai-12-to-14-years-250826921885
+2026-09-20 21:44:39,215 - INFO - Found Apply Button: 'Apply'
+2026-09-20 21:44:39,216 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Deputy General Manager
+2026-09-20 21:44:42,713 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-20 21:44:45,986 - INFO - ✅ Submission successful (applied-internal). (16/500)
+2026-09-20 21:44:45,987 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (16/500): Deputy General Manager
+2026-09-20 21:44:46,439 - INFO - 
+2026-09-20 21:44:46,441 - INFO - Already applied to job ID 280826002893 / URL https://www.naukri.com/job-listings-dgm-it-operations-infrastructure-20-years-navi-mumbai-crescendo-global-leadership-hiring-india-chennai-20-to-26-years-280826002893. Skipping.
+2026-09-20 21:44:46,443 - INFO - PAGE COMPLETED: 'Delivery' Page 18 (Page 8 of 10) done -> next cycle starts Page 19
+2026-09-20 21:44:46,444 - INFO - 
+    ============================================================
+2026-09-20 21:44:46,445 - INFO - 🔍 SEARCH COMBINATION [4/7]: 'Delivery'
+2026-09-20 21:44:46,445 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 19
+2026-09-20 21:44:46,446 - INFO - ============================================================
+2026-09-20 21:44:46,447 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 19 for Delivery
+2026-09-20 21:44:46,872 - INFO - 🌐 Navigating to Target Page 19: https://www.naukri.com/delivery-jobs-19?k=Delivery&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-20 21:44:52,355 - INFO - Confirmed UI Page: Page 19 (matches DB)
+2026-09-20 21:44:52,366 - INFO - Combination 'Delivery' - Page 19: Found 20 total job cards.
+2026-09-20 21:44:54,142 - INFO - Skipping job on card: AI Decision: The job title is too vague and doesn't align with Sandeep Jain's 25+ years of experience in senior l... ('Excellent Opportunity For Data Engineers')
+2026-09-20 21:44:54,204 - INFO - Skipping job on card: Definite Exclusion: 'supply chain' ('Solution Architect-Oracle Supply Chain Functional')
+2026-09-20 21:44:54,248 - INFO - Skipping job on card: Definite Exclusion: 'principal' ('Principal Engineer, AI Architect')
+2026-09-20 21:44:54,297 - INFO - Skipping job on card: Definite Exclusion: 'principal' ('Principal Architect (AI-Assisted Engineering)')
+2026-09-20 21:44:55,875 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume lacks hands-on experience with Salesforce, a key requirement for a Salesforce ... ('Salesforce Architect')
+2026-09-20 21:45:02,339 - INFO - Skipping job on card: AI Decision: The job title "Forward Deployed Engineer" does not align with Sandeep Jain's 25+ years of experience... ('Forward Deployed Engineer - 5 -12 Years - Pan India')
+2026-09-20 21:45:04,894 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical expertise with Google Cloud Platform (GCP) BigQuery, which... ('GCP Solution Architect')
+2026-09-20 21:45:04,937 - INFO - Skipping job on card: Definite Exclusion: 'principal' ('Principal Test Architect ( AI & Playwright Automation)')
+2026-09-20 21:45:39,292 - INFO - Skipping job on card: AI check error: Request timed out. ('AML/CFT Manager')
+2026-09-20 21:45:50,534 - INFO - Skipping job on card: AI Decision: This job requires hands-on experience with Salesforce as a core requirement, which is not present in... ('Salesforce Technical Architect')
+2026-09-20 21:45:57,685 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical expertise in AI/ML platforms and tools, specifically menti... ('AI Manager - Life Sciences R&D')
+2026-09-20 21:46:07,506 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical expertise in AI Accelerator Development, which is not a co... ('AI Solutions Architect - AI Accelerator Development')
+2026-09-20 21:46:07,626 - INFO - Skipping job on card: AI Decision: Sandeep Jain's extensive experience in IT Delivery Management, Telecom OSS/BSS, and Program Manageme... ('Lead AI Engineer')
+2026-09-20 21:46:07,665 - INFO - Skipping job on card: Definite Exclusion: 'Business Development' ('Business Development - Head')
+2026-09-20 21:46:09,332 - INFO - Skipping job on card: AI Decision: This role primarily requires deep technical platform/tooling expertise, specifically hands-on experi... ('Senior Lead Software Engineer')
+2026-09-20 21:46:11,635 - INFO - Skipping job on card: AI Decision: Reason: The job requires specific expertise in SF Architecture (Salesforce) as a mandatory requireme... ('Senior Manager (SF Architecture mandatory & Telcom/Comms Cloud)')
+2026-09-20 21:46:22,061 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical platform expertise in Salesforce, specifically in SFMC or ... ('Salesforce Architect( SFMC or Data cloud)')
+2026-09-20 21:46:22,128 - INFO - Skipping job on card: AI Decision: This job requires hands-on experience with Salesforce as a core requirement, which is not present in... ('Salesforce Technical Architect')
+2026-09-20 21:46:22,130 - INFO - Combination 'Delivery' - Page 19: Extracted 2 suitable job URLs to process.
+2026-09-20 21:46:22,241 - INFO - 📄 PAGE ADVANCED EARLY: 'Delivery' Page 19 -> next cycle Page 20
+2026-09-20 21:46:22,242 - INFO - Already applied to job ID 080726036335 / URL https://www.naukri.com/job-listings-director-solutions-banking-capital-markets-spencer-n-hills-consulting-noida-pune-bengaluru-14-to-24-years-080726036335. Skipping.
+2026-09-20 21:46:22,243 - INFO - Already applied to job ID 020926022854 / URL https://www.naukri.com/job-listings-senior-manager-ey-gurugram-bengaluru-15-to-22-years-020926022854. Skipping.
+2026-09-20 21:46:22,244 - INFO - PAGE COMPLETED: 'Delivery' Page 19 (Page 9 of 10) done -> next cycle starts Page 20
+2026-09-20 21:46:22,244 - INFO - 
+    ============================================================
+2026-09-20 21:46:22,245 - INFO - 🔍 SEARCH COMBINATION [4/7]: 'Delivery'
+2026-09-20 21:46:22,245 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 20
+2026-09-20 21:46:22,246 - INFO - ============================================================
+2026-09-20 21:46:22,246 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 20 for Delivery
+2026-09-20 21:46:22,665 - INFO - 🌐 Navigating to Target Page 20: https://www.naukri.com/delivery-jobs-20?k=Delivery&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-20 21:46:28,096 - INFO - Confirmed UI Page: Page 20 (matches DB)
+2026-09-20 21:46:28,111 - INFO - Combination 'Delivery' - Page 20: Found 20 total job cards.
+2026-09-20 21:46:29,964 - INFO - Skipping job on card: AI Decision: The job requires in-depth technical expertise with ServiceNow, which is not mentioned in Sandeep Jai... ('ServiceNow Technical Architect')
+2026-09-20 21:46:31,766 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical platform/tooling expertise in Copilot Studio and Microsoft... ('Microsoft AI Lead with Copilot Studio')
+2026-09-20 21:46:33,750 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical expertise with AWS, specifically with platforms like AWS S... ('Devops Architect with AWS')
+2026-09-20 21:46:35,643 - INFO - Skipping job on card: AI Decision: This job primarily requires deep technical expertise in GCP/Google Cloud, which is not mentioned in ... ('Presales Solution Architect (GCP / Google Cloud)')
+2026-09-20 21:46:50,285 - INFO - Skipping job on card: AI Decision: The job title Senior Manager, Workplace Experience does not align with Sandeep Jain's 25+ years of e... ('Senior Manager, Workplace Experience')
+2026-09-20 21:46:50,360 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume does not demonstrate hands-on experience with Salesforce, which is a core requ... ('Salesforce Senior Technical Manager')
+2026-09-20 21:47:26,914 - INFO - Skipping job on card: AI check error: Request timed out. ('Software Engineering Senior Manager')
+2026-09-20 21:47:39,261 - INFO - Skipping job on card: AI Decision: The job title of Solution Architect requires deep technical platform/tooling expertise, particularly... ('Solution Architect')
+2026-09-20 21:47:39,314 - INFO - Skipping job on card: Definite Exclusion: 'Business Development' ('Director of Business Development')
+2026-09-20 21:47:42,190 - INFO - Skipping job on card: AI Decision: The job title "Senior Product Manager (Integrations)" may seem aligned with Sandeep Jain's experienc... ('Senior Product Manager (Integrations)')
+2026-09-20 21:47:44,275 - INFO - Skipping job on card: AI Decision: This job primarily requires deep technical expertise with Node JS, which is not mentioned in Sandeep... ('Lead /Senior Solution Architect-Enterprise (Node JS)')
+2026-09-20 21:48:04,017 - INFO - Skipping job on card: AI Decision: Rust Developer roles typically require deep technical expertise with the Rust programming language, ... ('Rust Developer')
+2026-09-20 21:48:22,692 - INFO - Skipping job on card: AI Decision: The job title of AWS Solution Architect Director requires deep technical expertise in AWS, which is ... ('AWS Solution Architect Director')
+2026-09-20 21:48:24,335 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume does not demonstrate hands-on experience with AWS as a core technical platform... ('AWS Solution Architect_SM Role_Expertise with cloud architecture')
+2026-09-20 21:48:32,456 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume lacks hands-on experience with deep technical platform/tooling expertise in ne... ('Network Solution Architect')
+2026-09-20 21:48:35,489 - INFO - Skipping job on card: AI Decision: The job primarily requires expertise in AWS Data Migration and a deep understanding of platforms lik... ('AWS Data Migration Solution Architect | Immediate joiners')
+2026-09-20 21:48:35,491 - INFO - Combination 'Delivery' - Page 20: Extracted 4 suitable job URLs to process.
+2026-09-20 21:48:35,599 - INFO - 📄 PAGE ADVANCED EARLY: 'Delivery' Page 20 -> next cycle Page 21
+2026-09-20 21:48:35,603 - INFO - Navigating to job: https://www.naukri.com/job-listings-software-engineering-manager-careernet-hyderabad-bengaluru-10-to-13-years-190826026393
+2026-09-20 21:48:35,605 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-software-engineering-manager-careernet-hyderabad-bengaluru-10-to-13-years-190826026393
+2026-09-20 21:48:40,442 - INFO - Found Apply Button: 'Apply'
+2026-09-20 21:48:40,443 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Software Engineering Manager
+2026-09-20 21:48:43,920 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-20 21:48:47,219 - INFO - ✅ Submission successful (applied-internal). (17/500)
+2026-09-20 21:48:47,220 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (17/500): Software Engineering Manager
+2026-09-20 21:48:47,653 - INFO - Navigating to job: https://www.naukri.com/job-listings-solution-architect-senior-manager-pwc-hyderabad-bengaluru-10-to-20-years-190826016782
+2026-09-20 21:48:47,655 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-solution-architect-senior-manager-pwc-hyderabad-bengaluru-10-to-20-years-190826016782
+2026-09-20 21:48:52,439 - INFO - Found Apply Button: 'Apply'
+2026-09-20 21:48:52,439 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Solution Architect Senior Manager
+2026-09-20 21:48:55,917 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-20 21:48:59,352 - INFO - ✅ Submission successful (applied-internal). (18/500)
+2026-09-20 21:48:59,354 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (18/500): Solution Architect Senior Manager
+2026-09-20 21:48:59,784 - INFO - 
+2026-09-20 21:48:59,787 - INFO - Navigating to job: https://www.naukri.com/job-listings-engineering-manager-recruise-india-consulting-hyderabad-bengaluru-14-to-19-years-050226038710
+2026-09-20 21:48:59,788 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-engineering-manager-recruise-india-consulting-hyderabad-bengaluru-14-to-19-years-050226038710
+2026-09-20 21:49:04,677 - INFO - Found Apply Button: 'Apply'
+2026-09-20 21:49:04,678 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Engineering Manager
+2026-09-20 21:49:08,144 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-20 21:49:11,427 - INFO - ✅ Submission successful (applied-internal). (19/500)
+2026-09-20 21:49:11,428 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (19/500): Engineering Manager
+2026-09-20 21:49:11,868 - INFO - Navigating to job: https://www.naukri.com/job-listings-product-manager-kpi-partners-hyderabad-pune-bengaluru-10-to-16-years-030926021915
+2026-09-20 21:49:11,869 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-product-manager-kpi-partners-hyderabad-pune-bengaluru-10-to-16-years-030926021915
+2026-09-20 21:49:16,778 - INFO - Found Apply Button: 'Apply'
+2026-09-20 21:49:16,779 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Product Manager
+2026-09-20 21:49:20,233 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-20 21:49:23,648 - INFO - ✅ Submission successful (applied-internal). (20/500)
+2026-09-20 21:49:23,648 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (20/500): Product Manager
+2026-09-20 21:49:24,088 - INFO - 
+2026-09-20 21:49:24,091 - INFO - PAGE COMPLETED: 'Delivery' Page 20 (Page 10 of 10) done -> next cycle starts Page 21
+2026-09-20 21:49:24,091 - INFO - 🔊 VERBAL AUDIO ALERT: Page 20 completed. Next cycle will use Page 21.
+2026-09-20 21:49:24,506 - INFO - 
+    ============================================================
+2026-09-20 21:49:24,509 - INFO - 🔍 SEARCH COMBINATION [5/7]: 'Operations'
+2026-09-20 21:49:24,510 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 11
+2026-09-20 21:49:24,513 - INFO - ============================================================
+2026-09-20 21:49:24,513 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 11 for Operations
+2026-09-20 21:49:24,955 - INFO - 🌐 Navigating to Target Page 11: https://www.naukri.com/operations-jobs-11?k=Operations&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-20 21:49:30,363 - INFO - Confirmed UI Page: Page 11 (matches DB)
+2026-09-20 21:49:30,378 - INFO - Combination 'Operations' - Page 11: Found 20 total job cards.
+2026-09-20 21:49:41,041 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume shows extensive experience in senior leadership roles, program management, IT ... ('Service Manager')
+2026-09-20 21:49:43,030 - INFO - Skipping job on card: AI Decision: The job title requires a deep technical focus on quality engineering, which is not evident in Sandee... ('Senior Quality Engineer')
+2026-09-20 21:49:43,153 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('IMU Sales Capture Senior Manager')
+2026-09-20 21:49:43,210 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('IMU Sales Capture Senior Manager')
+2026-09-20 21:49:43,260 - INFO - Skipping job on card: AI Decision: The job title, Lead Software Engineer, requires deep technical platform/tooling expertise not presen... ('Lead Software Engineer')
+2026-09-20 21:49:47,281 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical expertise in AI platform/tooling, specifically mentioning ... ('Project Manager - AI Solution')
+2026-09-20 21:49:49,237 - INFO - Skipping job on card: AI Decision: This role primarily requires deep technical platform/tooling expertise, specifically data engineerin... ('Assistant Manager Strategy & Growth')
+2026-09-20 21:49:52,169 - INFO - Skipping job on card: Definite Exclusion: 'finance' ('Assistant Vice President Finance')
+2026-09-20 21:49:52,254 - INFO - Skipping job on card: AI Decision: The job title "Enterprise Architect" requires deep technical platform/tooling expertise, specificall... ('Enterprise Architect')
+2026-09-20 21:50:03,270 - INFO - Skipping job on card: AI Decision: The job title "Func & Ind Intelligence Senior Manager" appears to require deep technical expertise i... ('Func & Ind Intelligence Senior Manager')
+2026-09-20 21:50:03,342 - INFO - Skipping job on card: AI Decision: The job title "Func & Ind Intelligence Senior Manager" appears to require deep technical expertise i... ('Func & Ind Intelligence Senior Manager')
+2026-09-20 21:50:03,394 - INFO - Skipping job on card: AI Decision: The job title "Func & Ind Intelligence Senior Manager" appears to require deep technical expertise i... ('Func & Ind Intelligence Senior Manager')
+2026-09-20 21:50:03,447 - INFO - Skipping job on card: Definite Exclusion: 'principal' ('IMU Strategy Innovation Principal Director')
+2026-09-20 21:50:03,448 - INFO - Combination 'Operations' - Page 11: Extracted 7 suitable job URLs to process.
+2026-09-20 21:50:03,570 - INFO - 📄 PAGE ADVANCED EARLY: 'Operations' Page 11 -> next cycle Page 12
+2026-09-20 21:50:03,572 - INFO - Navigating to job: https://www.naukri.com/job-listings-senior-program-manager-service-management-orange-gurugram-15-to-20-years-300626501820
+2026-09-20 21:50:03,572 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-senior-program-manager-service-management-orange-gurugram-15-to-20-years-300626501820
+2026-09-20 21:50:08,270 - INFO - No Apply button found. Skipping.
+2026-09-20 21:50:08,271 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Senior Program Manager - Service Management
+2026-09-20 21:50:08,830 - INFO - Navigating to job: https://www.naukri.com/job-listings-project-manager-managed-services-epam-systems-hyderabad-14-to-18-years-040926022767
+2026-09-20 21:50:08,834 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-project-manager-managed-services-epam-systems-hyderabad-14-to-18-years-040926022767
+2026-09-20 21:50:13,608 - INFO - Found Apply Button: 'Apply'
+2026-09-20 21:50:13,609 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Project Manager - Managed Services
+2026-09-20 21:50:17,103 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-20 21:50:20,459 - INFO - ✅ Submission successful (applied-internal). (21/500)
+2026-09-20 21:50:20,460 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (21/500): Project Manager - Managed Services
+2026-09-20 21:50:20,912 - INFO - Already applied to job ID 040926021583 / URL https://www.naukri.com/job-listings-project-manager-managed-services-epam-systems-hyderabad-14-to-18-years-040926021583. Skipping.
+2026-09-20 21:50:20,914 - INFO - Navigating to job: https://www.naukri.com/job-listings-project-manager-managed-services-epam-systems-hyderabad-14-to-18-years-040926019690
+2026-09-20 21:50:20,915 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-project-manager-managed-services-epam-systems-hyderabad-14-to-18-years-040926019690
+2026-09-20 21:50:25,601 - INFO - Found Apply Button: 'Apply'
+2026-09-20 21:50:25,602 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Project Manager - Managed Services
+2026-09-20 21:50:29,068 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-20 21:50:32,380 - INFO - ✅ Submission successful (applied-internal). (22/500)
+2026-09-20 21:50:32,381 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (22/500): Project Manager - Managed Services
+2026-09-20 21:50:32,813 - INFO - 
+2026-09-20 21:50:32,816 - INFO - Navigating to job: https://www.naukri.com/job-listings-project-manager-managed-services-epam-systems-hyderabad-14-to-18-years-040926018365
+2026-09-20 21:50:32,817 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-project-manager-managed-services-epam-systems-hyderabad-14-to-18-years-040926018365
+2026-09-20 21:50:37,843 - INFO - Found Apply Button: 'Apply'
+2026-09-20 21:50:37,844 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Project Manager - Managed Services
+2026-09-20 21:50:41,315 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-20 21:50:44,656 - INFO - ✅ Submission successful (applied-internal). (23/500)
+2026-09-20 21:50:44,657 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (23/500): Project Manager - Managed Services
+2026-09-20 21:50:45,079 - INFO - Navigating to job: https://www.naukri.com/job-listings-associate-vice-president-avp-recruitment-services-cx25ww-new-delhi-5-to-10-years-290626506002
+2026-09-20 21:50:45,080 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-associate-vice-president-avp-recruitment-services-cx25ww-new-delhi-5-to-10-years-290626506002
+2026-09-20 21:50:50,099 - INFO - No Apply button found. Skipping.
+2026-09-20 21:50:50,100 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Associate Vice President (AVP) Recruitment Services
+2026-09-20 21:50:50,657 - INFO - Navigating to job: https://www.naukri.com/job-listings-delivery-lead-senior-manager-accenture-solutions-pvt-ltd-gurugram-18-to-22-years-070926917665
+2026-09-20 21:50:50,659 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-lead-senior-manager-accenture-solutions-pvt-ltd-gurugram-18-to-22-years-070926917665
+2026-09-20 21:50:55,453 - INFO - Skipping job on details page: Company Apply Limit Reached (3 times) ('Delivery Lead Senior Manager' at 'Accenture')
+2026-09-20 21:50:55,454 - INFO - PAGE COMPLETED: 'Operations' Page 11 (Page 1 of 10) done -> next cycle starts Page 12
+2026-09-20 21:50:55,455 - INFO - Progress Update: Automation is 30% complete.
+2026-09-20 21:50:55,455 - INFO - 🔊 VERBAL AUDIO ALERT: Automation is 30 percent complete
+2026-09-20 21:50:55,899 - INFO - 
+    ============================================================
+2026-09-20 21:50:55,902 - INFO - 🔍 SEARCH COMBINATION [5/7]: 'Operations'
+2026-09-20 21:50:55,903 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 12
+2026-09-20 21:50:55,904 - INFO - ============================================================
+2026-09-20 21:50:55,905 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 12 for Operations
+2026-09-20 21:50:56,344 - INFO - 🌐 Navigating to Target Page 12: https://www.naukri.com/operations-jobs-12?k=Operations&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-20 21:51:01,706 - INFO - Confirmed UI Page: Page 12 (matches DB)
+2026-09-20 21:51:01,716 - INFO - Combination 'Operations' - Page 12: Found 20 total job cards.
+2026-09-20 21:51:01,763 - INFO - Skipping job on card: Definite Exclusion: 'Security' ('Security Automation Engineer')
+2026-09-20 21:51:03,856 - INFO - Skipping job on card: AI Decision: The job title "Learning Architecture Lead" may seem related to Sandeep Jain's experience, but upon c... ('Learning Architecture Lead')
+2026-09-20 21:51:05,774 - INFO - Skipping job on card: AI Decision: The job title of System Admin does not align with Sandeep Jain's senior leadership roles, and his re... ('System Admin')
+2026-09-20 21:51:08,988 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical platform/tooling expertise in AI, which is not explicitly ... ('Business process improvement and automation consultant (AI)')
+2026-09-20 21:51:09,042 - INFO - Skipping job on card: AI Decision: The job title "Enterprise Architect" requires deep technical platform/tooling expertise, specificall... ('Enterprise Architect')
+2026-09-20 21:51:11,786 - INFO - Skipping job on card: AI Decision: The job requires deep technical platform/tooling expertise in specific areas such as self-service/on... ('Self-Service/Onboarding Fulfillment Specialist')
+2026-09-20 21:51:14,003 - INFO - Skipping job on card: AI Decision: The job title is focused on process transformation, which is a domain outside Sandeep Jain's career ... ('Sr Manager - Process Transformation')
+2026-09-20 21:51:17,372 - INFO - Skipping job on card: AI Decision: Sandeep Jain lacks direct HR experience in his resume, with his expertise primarily focused on IT De... ('INDIA -HEAD HR')
+2026-09-20 21:51:36,570 - INFO - Skipping job on card: AI Decision: The job title "Senior Staff Engineer Cloud" requires deep technical expertise in cloud platforms suc... ('Senior Staff Engineer Cloud')
+2026-09-20 21:51:36,634 - INFO - Skipping job on card: Definite Exclusion: 'ui/ux' ('Senior UI/UX Designer')
+2026-09-20 21:51:36,674 - INFO - Skipping job on card: Definite Exclusion: 'marketing' ('Customer Success Manager -Marketing Cloud')
+2026-09-20 21:51:36,714 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume does not showcase hands-on experience with data engineering or AI research, wh... ('Data Engineer')
+2026-09-20 21:51:38,467 - INFO - Skipping job on card: AI Decision: This job primarily requires deep technical platform expertise in data engineering/AI research, speci... ('Application Technology Management Practitioner')
+2026-09-20 21:51:38,519 - INFO - Skipping job on card: Definite Exclusion: 'principal' ('Principal Lead, Implementation')
+2026-09-20 21:51:55,131 - INFO - Skipping job on card: AI Decision: The job title "Senior Process Re-engineering Consultant" requires deep expertise in a specific techn... ('Senior Process Re-engineering Consultant')
+2026-09-20 21:51:55,214 - INFO - Skipping job on card: Definite Exclusion: 'principal' ('Principal Lead, Implementation')
+2026-09-20 21:51:59,862 - INFO - Skipping job on card: AI Decision: The job title requires expertise in HR and TA (General Manager), which is not a direct match with Sa... ('Head of HR and TA (General Manager)')
+2026-09-20 21:51:59,863 - INFO - Combination 'Operations' - Page 12: Extracted 3 suitable job URLs to process.
+2026-09-20 21:51:59,969 - INFO - 📄 PAGE ADVANCED EARLY: 'Operations' Page 12 -> next cycle Page 13
+2026-09-20 21:51:59,972 - INFO - Navigating to job: https://www.naukri.com/job-listings-delivery-lead-senior-manager-accenture-solutions-pvt-ltd-mumbai-16-to-25-years-170926917700
+2026-09-20 21:51:59,973 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-lead-senior-manager-accenture-solutions-pvt-ltd-mumbai-16-to-25-years-170926917700
+2026-09-20 21:52:04,805 - INFO - No Apply button found. Skipping.
+2026-09-20 21:52:04,805 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Delivery Lead Senior Manager
+2026-09-20 21:52:05,360 - INFO - Navigating to job: https://www.naukri.com/job-listings-director-client-engagement-and-digital-transformation-aeries-technology-group-hyderabad-15-to-20-years-110326504068
+2026-09-20 21:52:05,361 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-director-client-engagement-and-digital-transformation-aeries-technology-group-hyderabad-15-to-20-years-110326504068
+2026-09-20 21:52:10,226 - INFO - No Apply button found. Skipping.
+2026-09-20 21:52:10,226 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Director - Client Engagement and Digital Transformation
+2026-09-20 21:52:10,768 - INFO - Already applied to job ID 010926034217 / URL https://www.naukri.com/job-listings-general-manager-human-resource-confluence-consulting-mumbai-mumbai-suburban-new-delhi-navi-mumbai-gurugram-delhi-ncr-mumbai-all-areas-12-to-20-years-010926034217. Skipping.
+2026-09-20 21:52:10,769 - INFO - PAGE COMPLETED: 'Operations' Page 12 (Page 2 of 10) done -> next cycle starts Page 13
+2026-09-20 21:52:10,770 - INFO - 
+    ============================================================
+2026-09-20 21:52:10,771 - INFO - 🔍 SEARCH COMBINATION [5/7]: 'Operations'
+2026-09-20 21:52:10,771 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 13
+2026-09-20 21:52:10,773 - INFO - ============================================================
+2026-09-20 21:52:10,773 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 13 for Operations
+2026-09-20 21:52:11,204 - INFO - 🌐 Navigating to Target Page 13: https://www.naukri.com/operations-jobs-13?k=Operations&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-20 21:52:16,554 - INFO - Confirmed UI Page: Page 13 (matches DB)
+2026-09-20 21:52:16,564 - INFO - Combination 'Operations' - Page 13: Found 20 total job cards.
+2026-09-20 21:52:21,820 - INFO - Skipping job on card: AI Decision: The job title "STAFF, TECHNICAL PROGRAM MANAGER" does not match the senior leadership roles typicall... ('STAFF, TECHNICAL PROGRAM MANAGER')
+2026-09-20 21:52:21,884 - INFO - Skipping job on card: AI Decision: The job title of "Forward Deployed Engineer- Insurance Domain" primarily requires deep technical pla... ('Forward Deployed Engineer- Insurance Domain')
+2026-09-20 21:52:21,931 - INFO - Skipping job on card: Definite Exclusion: 'finance' ('Manager - Finance Business Partner')
+2026-09-20 21:52:21,970 - INFO - Skipping job on card: Definite Exclusion: 'associate' ('Pricing Optimization Associate Manager')
+2026-09-20 21:52:25,369 - INFO - Skipping job on card: AI Decision: Sandeep Jain's experience is primarily in IT Delivery Management, Telecom OSS/BSS, Program Managemen... ('Service Delivery Head - Life Insurance')
+2026-09-20 21:52:25,421 - INFO - Skipping job on card: AI Decision: Sandeep Jain's background is heavily focused on IT, program management, and leadership roles in the ... ('EVP Facilities')
+2026-09-20 21:52:27,389 - INFO - Skipping job on card: AI Decision: The job title "Head Production" does not directly align with Sandeep Jain's 25+ years of experience ... ('Head Production')
+2026-09-20 21:52:27,456 - INFO - Skipping job on card: AI Decision: The job title "Head Production" does not directly align with Sandeep Jain's 25+ years of experience ... ('Head Production')
+2026-09-20 21:52:27,497 - INFO - Skipping job on card: Definite Exclusion: 'associate' ('Associate Strategic Initiatives')
+2026-09-20 21:52:30,338 - INFO - Skipping job on card: Definite Exclusion: 'finance' ('Finance Lead')
+2026-09-20 21:52:30,379 - INFO - Skipping job on card: AI Decision: The job title "Func & Ind Intelligence Senior Manager" appears to require deep technical expertise i... ('Func & Ind Intelligence Senior Manager')
+2026-09-20 21:52:30,429 - INFO - Skipping job on card: AI Decision: The job title "Enterprise Architect" requires deep technical platform/tooling expertise, specificall... ('Enterprise Architect')
+2026-09-20 21:52:35,822 - INFO - Skipping job on card: AI Decision: The job title "Manager-Learning Services" does not align with Sandeep Jain's 25+ years of experience... ('Manager-Learning Services')
+2026-09-20 21:52:35,892 - INFO - Skipping job on card: AI Decision: The job title "Enterprise Architect" requires deep technical platform/tooling expertise, specificall... ('Enterprise Architect')
+2026-09-20 21:52:35,931 - INFO - Skipping job on card: Definite Exclusion: 'principal' ('Principal Technical Architect')
+2026-09-20 21:52:35,971 - INFO - Skipping job on card: Definite Exclusion: 'Security' ('Senior Data Security Specialist')
+2026-09-20 21:52:36,009 - INFO - Skipping job on card: Definite Exclusion: 'finance' ('Manager - Finance Business Partner')
+2026-09-20 21:52:36,010 - INFO - Combination 'Operations' - Page 13: Extracted 3 suitable job URLs to process.
+2026-09-20 21:52:36,123 - INFO - 📄 PAGE ADVANCED EARLY: 'Operations' Page 13 -> next cycle Page 14
+2026-09-20 21:52:36,126 - INFO - Navigating to job: https://www.naukri.com/job-listings-senior-staff-technical-program-manager-greyorange-gurugram-10-to-15-years-010926025550
+2026-09-20 21:52:36,127 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-senior-staff-technical-program-manager-greyorange-gurugram-10-to-15-years-010926025550
+2026-09-20 21:52:40,836 - INFO - Skipping job on details page: Company Apply Limit Reached (3 times) ('Senior Staff Technical Program Manager' at 'Accenture')
+2026-09-20 21:52:40,838 - INFO - Navigating to job: https://www.naukri.com/job-listings-senior-manager-engineering-akamai-technologies-new-delhi-14-to-19-years-030926500318
+2026-09-20 21:52:40,839 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-senior-manager-engineering-akamai-technologies-new-delhi-14-to-19-years-030926500318
+2026-09-20 21:52:45,670 - INFO - No Apply button found. Skipping.
+2026-09-20 21:52:45,672 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Senior Manager Engineering
+2026-09-20 21:52:46,225 - INFO - Navigating to job: https://www.naukri.com/job-listings-delivery-lead-senior-manager-accenture-solutions-pvt-ltd-gurugram-16-to-25-years-010926923380
+2026-09-20 21:52:46,226 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-lead-senior-manager-accenture-solutions-pvt-ltd-gurugram-16-to-25-years-010926923380
+2026-09-20 21:52:50,984 - INFO - No Apply button found. Skipping.
+2026-09-20 21:52:50,985 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Delivery Lead Senior Manager
+2026-09-20 21:52:51,504 - INFO - PAGE COMPLETED: 'Operations' Page 13 (Page 3 of 10) done -> next cycle starts Page 14
+2026-09-20 21:52:51,505 - INFO - 
+    ============================================================
+2026-09-20 21:52:51,506 - INFO - 🔍 SEARCH COMBINATION [5/7]: 'Operations'
+2026-09-20 21:52:51,506 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 14
+2026-09-20 21:52:51,507 - INFO - ============================================================
+2026-09-20 21:52:51,507 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 14 for Operations
+2026-09-20 21:52:51,929 - INFO - 🌐 Navigating to Target Page 14: https://www.naukri.com/operations-jobs-14?k=Operations&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-20 21:52:57,374 - INFO - Confirmed UI Page: Page 14 (matches DB)
+2026-09-20 21:52:57,383 - INFO - Combination 'Operations' - Page 14: Found 20 total job cards.
+2026-09-20 21:52:57,430 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume lacks hands-on experience with specific OT (Operational Technology) security p... ('Senior OT Cybersecurity Architect Asia Pacific')
+2026-09-20 21:52:57,476 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Sales Manager')
+2026-09-20 21:52:59,908 - INFO - Skipping job on card: AI Decision: This role primarily requires deep technical platform/tooling expertise in data engineering/AI resear... ('Senior Product Manager/Lead Product Manager - Data Science')
+2026-09-20 21:53:04,874 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume does not demonstrate hands-on experience with technical platform/tooling exper... ('Solutions Architect')
+2026-09-20 21:53:04,918 - INFO - Skipping job on card: AI Decision: Reason: The job title, Staff Backend Engineer, primarily requires deep technical platform/tooling ex... ('Staff Backend Engineer')
+2026-09-20 21:53:11,942 - INFO - Skipping job on card: Definite Exclusion: 'property' ('Head - Property & Casualty Insurance')
+2026-09-20 21:53:14,052 - INFO - Skipping job on card: AI Decision: This role primarily requires deep technical expertise in Dynamics 365 (D365) Financials and Operatio... ('D365 F&O Functional Solution Architect')
+2026-09-20 21:53:18,101 - INFO - Skipping job on card: AI Decision: This job primarily requires deep involvement in academic operations and administration, which is out... ('Academic Coordinator')
+2026-09-20 21:53:26,502 - INFO - Skipping job on card: AI Decision: Sandeep Jain's extensive experience in senior leadership roles, IT delivery management, and program ... ('Housekeeping Supervisor')
+2026-09-20 21:53:29,900 - INFO - Skipping job on card: AI Decision: The job title "Virtual Insurance Partner" does not align with Sandeep Jain's 25+ years of experience... ('Virtual Insurance Partner')
+2026-09-20 21:53:31,489 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume does not indicate any direct experience in the insurance industry, which is a ... ('Senior Virtual Insurance Partner')
+2026-09-20 21:53:36,751 - INFO - Skipping job on card: AI Decision: Sandeep Jain's career background is primarily in IT Delivery Management, Telecom OSS/BSS, Program Ma... ('data scientist - biotechnology')
+2026-09-20 21:53:56,202 - INFO - Skipping job on card: AI Decision: The job title Senior Manager - Administration does not align with Sandeep Jain's 25+ years of experi... ('Senior Manager - Administration')
+2026-09-20 21:53:59,264 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('General Manager-Sales- Surveillance Products')
+2026-09-20 21:54:07,199 - INFO - Skipping job on card: AI Decision: The job title "Staff Engineer (Platform)" typically requires hands-on experience with specific techn... ('Staff Engineer (Platform)')
+2026-09-20 21:54:07,200 - INFO - Combination 'Operations' - Page 14: Extracted 5 suitable job URLs to process.
+2026-09-20 21:54:07,411 - INFO - 📄 PAGE ADVANCED EARLY: 'Operations' Page 14 -> next cycle Page 15
+2026-09-20 21:54:07,412 - INFO - Navigating to job: https://www.naukri.com/job-listings-product-manager-product-management-data-science-optum-global-solutions-india-private-limited-hyderabad-6-to-11-years-240826930708
+2026-09-20 21:54:07,413 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-product-manager-product-management-data-science-optum-global-solutions-india-private-limited-hyderabad-6-to-11-years-240826930708
+2026-09-20 21:54:12,114 - INFO - No Apply button found. Skipping.
+2026-09-20 21:54:12,115 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Product Manager - Product Management, Data Science
+2026-09-20 21:54:12,646 - INFO - Navigating to job: https://www.naukri.com/job-listings-delivery-head-avp-logicplanet-it-services-noida-20-to-22-years-200226502237
+2026-09-20 21:54:12,647 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-head-avp-logicplanet-it-services-noida-20-to-22-years-200226502237
+2026-09-20 21:54:17,507 - INFO - No Apply button found. Skipping.
+2026-09-20 21:54:17,508 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Delivery Head (AVP)
+2026-09-20 21:54:18,056 - INFO - Navigating to job: https://www.naukri.com/job-listings-r-d-senior-manager-product-development-aveva-solutions-india-llp-hyderabad-10-to-15-years-190826933287
+2026-09-20 21:54:18,057 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-r-d-senior-manager-product-development-aveva-solutions-india-llp-hyderabad-10-to-15-years-190826933287
+2026-09-20 21:54:22,813 - INFO - Found Apply Button: 'Apply'
+2026-09-20 21:54:22,814 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for R&D Senior Manager - Product Development
+2026-09-20 21:54:26,321 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-20 21:54:29,696 - INFO - ✅ Submission successful (applied-internal). (24/500)
+2026-09-20 21:54:29,697 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (24/500): R&D Senior Manager - Product Development
+2026-09-20 21:54:30,119 - INFO - 
+2026-09-20 21:54:30,121 - INFO - Navigating to job: https://www.naukri.com/job-listings-senior-manager-product-management-ai-workflows-zenoti-hyderabad-10-to-15-years-120526501995
+2026-09-20 21:54:30,121 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-senior-manager-product-management-ai-workflows-zenoti-hyderabad-10-to-15-years-120526501995
+2026-09-20 21:54:34,783 - INFO - Skipping job on details page: Company Apply Limit Reached (3 times) ('Senior Manager - Product Management (AI Workflows)' at 'Epam Systems')
+2026-09-20 21:54:34,785 - INFO - Navigating to job: https://www.naukri.com/job-listings-process-re-engineering-automation-senior-leader-triniti-advanced-software-labs-pvt-ltd-hyderabad-15-to-20-years-100726504394
+2026-09-20 21:54:34,786 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-process-re-engineering-automation-senior-leader-triniti-advanced-software-labs-pvt-ltd-hyderabad-15-to-20-years-100726504394
+2026-09-20 21:54:39,415 - INFO - No Apply button found. Skipping.
+2026-09-20 21:54:39,416 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Process Re-Engineering & Automation-Senior Leader
+2026-09-20 21:54:39,955 - INFO - PAGE COMPLETED: 'Operations' Page 14 (Page 4 of 10) done -> next cycle starts Page 15
+2026-09-20 21:54:39,956 - INFO - 
+    ============================================================
+2026-09-20 21:54:39,957 - INFO - 🔍 SEARCH COMBINATION [5/7]: 'Operations'
+2026-09-20 21:54:39,957 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 15
+2026-09-20 21:54:39,958 - INFO - ============================================================
+2026-09-20 21:54:39,958 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 15 for Operations
+2026-09-20 21:54:40,400 - INFO - 🌐 Navigating to Target Page 15: https://www.naukri.com/operations-jobs-15?k=Operations&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-20 21:54:45,699 - INFO - Confirmed UI Page: Page 15 (matches DB)
+2026-09-20 21:54:45,709 - INFO - Combination 'Operations' - Page 15: Found 20 total job cards.
+2026-09-20 21:54:45,751 - INFO - Skipping job on card: AI Decision: Sandeep Jain's career background does not match the job requirements of a Senior Manager, Software E... ('Senior Manager, Software Engineering')
+2026-09-20 21:54:45,801 - INFO - Skipping job on card: Definite Exclusion: 'Security' ('Senior Data Security Specialist')
+2026-09-20 21:54:57,127 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical expertise in cloud platforms such as Snowflake, Databricks... ('Data Architect (Cloud Architect)')
+2026-09-20 21:55:00,156 - INFO - Skipping job on card: AI Decision: Sandeep Jain's extensive experience in senior leadership roles, program management, and IT delivery ... ('Account Manager')
+2026-09-20 21:55:02,095 - INFO - Skipping job on card: AI Decision: The job primarily requires deep technical platform expertise in Mainframe Systems Programming and DB... ('Senior Mainframe Systems Programmer - DB2 Logical')
+2026-09-20 21:55:02,139 - INFO - Skipping job on card: Definite Exclusion: 'Security' ('Director - Cyber Security')
+2026-09-20 21:55:05,849 - INFO - Skipping job on card: AI Decision: The job title GM Production implies a focus on manufacturing production operations, which is outside... ('GM Production')
+2026-09-20 21:55:08,075 - INFO - Skipping job on card: AI Decision: Sandeep Jain's resume shows a lack of direct experience in Human Resource Management, with his core ... ('Human Resource Manager')
+2026-09-20 21:55:08,132 - INFO - Skipping job on card: Definite Exclusion: 'hr manager' ('HR Manager')
+2026-09-20 21:55:08,175 - INFO - Skipping job on card: Definite Exclusion: 'plant manager' ('HR-Plant Manager')
+2026-09-20 21:55:10,166 - INFO - Skipping job on card: AI Decision: This job primarily requires deep expertise in medical care, specifically pediatrics, which is outsid... ('PAEDIATRICIAN Professional')
+2026-09-20 21:55:10,210 - INFO - Skipping job on card: Definite Exclusion: 'physician' ('EMERGENCY PHYSICIAN Professional')
+2026-09-20 21:55:24,889 - INFO - Skipping job on card: AI Decision: The job title and description do not match Sandeep Jain's career background, as the required skills ... ('PM/APM DMS-SFA Professional')
+2026-09-20 21:55:24,947 - INFO - Skipping job on card: AI Decision: The job title and description do not match Sandeep Jain's career background, as the required skills ... ('PM/APM DMS-SFA Professional')
+2026-09-20 21:55:24,997 - INFO - Skipping job on card: AI Decision: The job title "It Project Manager Lead" is junior to Sandeep Jain's experience level, as he has held... ('It Project Manager Lead')
+2026-09-20 21:55:25,084 - INFO - Skipping job on card: Definite Exclusion: 'sales' ('Regional Sales Manager')
+2026-09-20 21:55:25,085 - INFO - Combination 'Operations' - Page 15: Extracted 4 suitable job URLs to process.
+2026-09-20 21:55:25,191 - INFO - 📄 PAGE ADVANCED EARLY: 'Operations' Page 15 -> next cycle Page 16
+2026-09-20 21:55:25,192 - INFO - Already applied to job ID 260826912986 / URL https://www.naukri.com/job-listings-delivery-lead-associate-director-accenture-solutions-pvt-ltd-mumbai-18-to-28-years-260826912986. Skipping.
+2026-09-20 21:55:25,193 - INFO - Already applied to job ID 240826914272 / URL https://www.naukri.com/job-listings-delivery-lead-associate-director-accenture-solutions-pvt-ltd-navi-mumbai-18-to-28-years-240826914272. Skipping.
+2026-09-20 21:55:25,194 - INFO - Navigating to job: https://www.naukri.com/job-listings-project-manager-technogen-india-pvt-ltd-pune-3-to-8-years-080926501171
+2026-09-20 21:55:25,194 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-project-manager-technogen-india-pvt-ltd-pune-3-to-8-years-080926501171
+2026-09-20 21:55:30,192 - INFO - No Apply button found. Skipping.
+2026-09-20 21:55:30,193 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Project Manager
+2026-09-20 21:55:30,743 - INFO - Navigating to job: https://www.naukri.com/job-listings-chief-of-staff-confluence-consulting-mumbai-mumbai-suburban-new-delhi-navi-mumbai-gurugram-delhi-ncr-mumbai-all-areas-10-to-20-years-260826025251
+2026-09-20 21:55:30,745 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-chief-of-staff-confluence-consulting-mumbai-mumbai-suburban-new-delhi-navi-mumbai-gurugram-delhi-ncr-mumbai-all-areas-10-to-20-years-260826025251
+2026-09-20 21:55:35,399 - INFO - Found Apply Button: 'Apply'
+2026-09-20 21:55:35,400 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Chief of Staff
+2026-09-20 21:55:38,862 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-20 21:55:42,214 - INFO - ✅ Submission successful (applied-internal). (25/500)
+2026-09-20 21:55:42,215 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (25/500): Chief of Staff
+2026-09-20 21:55:42,640 - INFO - PAGE COMPLETED: 'Operations' Page 15 (Page 5 of 10) done -> next cycle starts Page 16
+2026-09-20 21:55:42,641 - INFO - 
+    ============================================================
+2026-09-20 21:55:42,641 - INFO - 🔍 SEARCH COMBINATION [5/7]: 'Operations'
+2026-09-20 21:55:42,642 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 16
+2026-09-20 21:55:42,642 - INFO - ============================================================
+2026-09-20 21:55:42,643 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 16 for Operations
+2026-09-20 21:55:43,074 - INFO - 🌐 Navigating to Target Page 16: https://www.naukri.com/operations-jobs-16?k=Operations&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-20 21:55:48,348 - INFO - Confirmed UI Page: Page 16 (matches DB)
+2026-09-20 21:55:48,358 - INFO - Combination 'Operations' - Page 16: Found 20 total job cards.
+2026-09-20 21:56:18,152 - INFO - Skipping job on card: AI Decision: This role primarily requires deep technical expertise in security operations, threat hunting, and in... ('Senior SOC Analyst | MDR')
+2026-09-20 21:56:20,807 - INFO - Skipping job on card: Definite Exclusion: 'construction manager' ('Construction Manager')
+2026-09-20 21:56:20,848 - INFO - Skipping job on card: Definite Exclusion: 'civil' ('Senior Engineer Civil')
+2026-09-20 21:56:23,580 - INFO - Skipping job on card: AI Decision: The job title and industry (Plant Head - Wires and Cables - Copper Downstream) is not aligned with S... ('Plant Head - Wires and Cables - Copper Downstream')
+2026-09-20 21:56:23,624 - INFO - Skipping job on card: AI Decision: The job primarily requires expertise in SAP ERP support, which is not present in Sandeep Jain's resu... ('Programme Manager - SAP ERP Support')
+2026-09-20 21:56:45,650 - INFO - Skipping job on card: AI Decision: Sandeep Jain's extensive experience is primarily in IT Delivery Management, Telecom OSS/BSS, Program... ('Procurement/ Contract Specialist')
+2026-09-20 21:56:56,433 - INFO - Skipping job on card: AI Decision: This job requires deep technical platform expertise, specifically in application engineering, which ... ('Solution / Enterprise Architect- Application Engineering')
+2026-09-20 21:56:56,482 - INFO - Skipping job on card: Definite Exclusion: 'finance' ('Finance Manager')
+2026-09-20 21:56:59,683 - INFO - Skipping job on card: AI Decision: The job title "Manager - Fund Controller" is not aligned with Sandeep Jain's 25+ years of experience... ('Manager - Fund Controller')
+2026-09-20 21:57:01,502 - INFO - Skipping job on card: AI Decision: The job title "Sr. Consultant" does not necessarily align with Sandeep Jain's 25+ years of experienc... ('Sr. Consultant')
+2026-09-20 21:57:01,502 - INFO - Combination 'Operations' - Page 16: Extracted 10 suitable job URLs to process.
+2026-09-20 21:57:01,608 - INFO - 📄 PAGE ADVANCED EARLY: 'Operations' Page 16 -> next cycle Page 17
+2026-09-20 21:57:01,609 - INFO - Already applied to job ID 080926034964 / URL https://www.naukri.com/job-listings-head-human-resource-global-16-20-years-it-services-mnc-vme-vhire-solutions-chennai-16-to-21-years-080926034964. Skipping.
+2026-09-20 21:57:01,611 - INFO - Navigating to job: https://www.naukri.com/job-listings-functional-lead-cognizant-chennai-15-to-18-years-100926034529
+2026-09-20 21:57:01,611 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-functional-lead-cognizant-chennai-15-to-18-years-100926034529
+2026-09-20 21:57:06,877 - INFO - Found Apply Button: 'Apply'
+2026-09-20 21:57:06,878 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Functional Lead
+2026-09-20 21:57:10,368 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-20 21:57:13,725 - INFO - ✅ Submission successful (applied-internal). (26/500)
+2026-09-20 21:57:13,729 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (26/500): Functional Lead
+2026-09-20 21:57:14,172 - INFO - 
+2026-09-20 21:57:14,176 - INFO - Navigating to job: https://www.naukri.com/job-listings-delivery-lead-senior-manager-accenture-solutions-pvt-ltd-mumbai-12-to-14-years-070926921062
+2026-09-20 21:57:14,179 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-delivery-lead-senior-manager-accenture-solutions-pvt-ltd-mumbai-12-to-14-years-070926921062
+2026-09-20 21:57:19,073 - INFO - No Apply button found. Skipping.
+2026-09-20 21:57:19,075 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Delivery Lead Senior Manager
+2026-09-20 21:57:19,615 - INFO - Navigating to job: https://www.naukri.com/job-listings-associate-vice-president-avp-recruitment-services-cx25ww-jaipur-5-to-10-years-290626506030
+2026-09-20 21:57:19,617 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-associate-vice-president-avp-recruitment-services-cx25ww-jaipur-5-to-10-years-290626506030
+2026-09-20 21:57:24,375 - INFO - No Apply button found. Skipping.
+2026-09-20 21:57:24,377 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Associate Vice President (AVP) Recruitment Services
+2026-09-20 21:57:24,928 - INFO - Navigating to job: https://www.naukri.com/job-listings-associate-vice-president-avp-recruitment-services-cx25ww-lucknow-5-to-10-years-290626505984
+2026-09-20 21:57:24,930 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-associate-vice-president-avp-recruitment-services-cx25ww-lucknow-5-to-10-years-290626505984
+2026-09-20 21:57:29,723 - INFO - No Apply button found. Skipping.
+2026-09-20 21:57:29,725 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Associate Vice President (AVP) Recruitment Services
+2026-09-20 21:57:30,341 - INFO - Navigating to job: https://www.naukri.com/job-listings-associate-vice-president-avp-recruitment-services-cx25ww-indore-5-to-10-years-290626502854
+2026-09-20 21:57:30,343 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-associate-vice-president-avp-recruitment-services-cx25ww-indore-5-to-10-years-290626502854
+2026-09-20 21:57:35,139 - INFO - No Apply button found. Skipping.
+2026-09-20 21:57:35,142 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Associate Vice President (AVP) Recruitment Services
+2026-09-20 21:57:35,677 - INFO - Navigating to job: https://www.naukri.com/job-listings-consulting-manager-cognizant-chennai-12-to-15-years-020926012861
+2026-09-20 21:57:35,679 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-consulting-manager-cognizant-chennai-12-to-15-years-020926012861
+2026-09-20 21:57:40,472 - INFO - Found Apply Button: 'Apply'
+2026-09-20 21:57:40,474 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Consulting Manager
+2026-09-20 21:57:43,960 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-20 21:57:47,322 - INFO - ✅ Submission successful (applied-internal). (27/500)
+2026-09-20 21:57:47,325 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (27/500): Consulting Manager
+2026-09-20 21:57:47,778 - INFO - Navigating to job: https://www.naukri.com/job-listings-consulting-manager-cognizant-chennai-12-to-15-years-020926012855
+2026-09-20 21:57:47,780 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-consulting-manager-cognizant-chennai-12-to-15-years-020926012855
+2026-09-20 21:57:52,585 - INFO - Found Apply Button: 'Apply'
+2026-09-20 21:57:52,586 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Consulting Manager
+2026-09-20 21:57:56,073 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-20 21:57:59,433 - INFO - ✅ Submission successful (applied-internal). (28/500)
+2026-09-20 21:57:59,436 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (28/500): Consulting Manager
+2026-09-20 21:57:59,886 - INFO - 
+2026-09-20 21:57:59,890 - INFO - Already applied to job ID 080926030888 / URL https://www.naukri.com/job-listings-svp-global-solutioning-americas-bean-hr-consulting-pune-gurugram-bengaluru-18-to-28-years-080926030888. Skipping.
+2026-09-20 21:57:59,896 - INFO - Navigating to job: https://www.naukri.com/job-listings-director-of-revops-aditadv-tech-ahmedabad-10-to-20-years-180926041840
+2026-09-20 21:57:59,897 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-director-of-revops-aditadv-tech-ahmedabad-10-to-20-years-180926041840
+2026-09-20 21:58:04,969 - INFO - Found Apply Button: 'Apply'
+2026-09-20 21:58:04,971 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Director of RevOps
+2026-09-20 21:58:08,471 - INFO - No chatbot questionnaire found - direct apply job.
+2026-09-20 21:58:11,821 - INFO - ✅ Submission successful (applied-internal). (29/500)
+2026-09-20 21:58:11,825 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application (29/500): Director of RevOps
+2026-09-20 21:58:12,264 - INFO - PAGE COMPLETED: 'Operations' Page 16 (Page 6 of 10) done -> next cycle starts Page 17
+2026-09-20 21:58:12,267 - INFO - 
+    ============================================================
+2026-09-20 21:58:12,271 - INFO - 🔍 SEARCH COMBINATION [5/7]: 'Operations'
+2026-09-20 21:58:12,274 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 17
+2026-09-20 21:58:12,275 - INFO - ============================================================
+2026-09-20 21:58:12,276 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 17 for Operations
+2026-09-20 21:58:12,707 - INFO - 🌐 Navigating to Target Page 17: https://www.naukri.com/operations-jobs-17?k=Operations&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-20 21:58:32,433 - ERROR - Failed during execution: Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=153.0.8010.48)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b8fd1035+5a95]
+	chromedriver!(No symbol) [0x7ff6b8ef2c70]
+	chromedriver!(No symbol) [0x7ff6b8d14a7d]
+	chromedriver!(No symbol) [0x7ff6b8d1186b]
+	chromedriver!(No symbol) [0x7ff6b8d01da1]
+	chromedriver!(No symbol) [0x7ff6b8d03be4]
+	chromedriver!(No symbol) [0x7ff6b8d02334]
+	chromedriver!(No symbol) [0x7ff6b8d01b0b]
+	chromedriver!(No symbol) [0x7ff6b8d017c1]
+	chromedriver!(No symbol) [0x7ff6b8cff490]
+	chromedriver!(No symbol) [0x7ff6b8cffc02]
+	chromedriver!(No symbol) [0x7ff6b8d18d67]
+	chromedriver!(No symbol) [0x7ff6b8dc0994]
+	chromedriver!(No symbol) [0x7ff6b8d993ea]
+	chromedriver!(No symbol) [0x7ff6b8dbfbea]
+	chromedriver!(No symbol) [0x7ff6b8d61d02]
+	chromedriver!(No symbol) [0x7ff6b8d62b13]
+	chromedriver!GetHandleVerifier [0x7ff6b93f1411+425e71]
+	chromedriver!GetHandleVerifier [0x7ff6b941ca47+4514a7]
+	chromedriver!GetHandleVerifier [0x7ff6b941094e+4453ae]
+	chromedriver!GetHandleVerifier [0x7ff6b90cbf6e+1009ce]
+	chromedriver!(No symbol) [0x7ff6b8f00a05]
+	chromedriver!(No symbol) [0x7ff6b8efbcf4]
+	chromedriver!(No symbol) [0x7ff6b8efbe84]
+	chromedriver!(No symbol) [0x7ff6b8ee66ac]
+	KERNEL32!BaseThreadInitThunk [0x7fff44c97374+14]
+	ntdll!RtlUserThreadStart [0x7fff4685cc91+21]
+Traceback (most recent call last):
+  File "E:\Claudes\Naukri_Automation\src\naukri_apply_jobs.py", line 448, in main
+    driver.get(current_page_url)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 483, in get
+    self.execute(Command.GET, {"url": url})
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 233, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.WebDriverException: Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=153.0.8010.48)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b8fd1035+5a95]
+	chromedriver!(No symbol) [0x7ff6b8ef2c70]
+	chromedriver!(No symbol) [0x7ff6b8d14a7d]
+	chromedriver!(No symbol) [0x7ff6b8d1186b]
+	chromedriver!(No symbol) [0x7ff6b8d01da1]
+	chromedriver!(No symbol) [0x7ff6b8d03be4]
+	chromedriver!(No symbol) [0x7ff6b8d02334]
+	chromedriver!(No symbol) [0x7ff6b8d01b0b]
+	chromedriver!(No symbol) [0x7ff6b8d017c1]
+	chromedriver!(No symbol) [0x7ff6b8cff490]
+	chromedriver!(No symbol) [0x7ff6b8cffc02]
+	chromedriver!(No symbol) [0x7ff6b8d18d67]
+	chromedriver!(No symbol) [0x7ff6b8dc0994]
+	chromedriver!(No symbol) [0x7ff6b8d993ea]
+	chromedriver!(No symbol) [0x7ff6b8dbfbea]
+	chromedriver!(No symbol) [0x7ff6b8d61d02]
+	chromedriver!(No symbol) [0x7ff6b8d62b13]
+	chromedriver!GetHandleVerifier [0x7ff6b93f1411+425e71]
+	chromedriver!GetHandleVerifier [0x7ff6b941ca47+4514a7]
+	chromedriver!GetHandleVerifier [0x7ff6b941094e+4453ae]
+	chromedriver!GetHandleVerifier [0x7ff6b90cbf6e+1009ce]
+	chromedriver!(No symbol) [0x7ff6b8f00a05]
+	chromedriver!(No symbol) [0x7ff6b8efbcf4]
+	chromedriver!(No symbol) [0x7ff6b8efbe84]
+	chromedriver!(No symbol) [0x7ff6b8ee66ac]
+	KERNEL32!BaseThreadInitThunk [0x7fff44c97374+14]
+	ntdll!RtlUserThreadStart [0x7fff4685cc91+21]
+
+2026-09-20 21:58:32,448 - INFO - Automation finished. Leaving browser open.

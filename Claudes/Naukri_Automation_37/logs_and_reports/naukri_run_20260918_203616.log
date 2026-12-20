@@ -1,0 +1,71 @@
+2026-09-18 20:36:16,108 - INFO - Starting Naukri Jobs Automation...
+2026-09-18 20:36:16,109 - INFO - 🔊 VERBAL AUDIO ALERT: Starting Automation Run
+2026-09-18 20:36:16,610 - INFO - Loaded Naukri config from E:\Claudes\CRM\Configs\naukri_config.json
+2026-09-18 20:36:22,946 - INFO - Successfully loaded CV text for AI form filling.
+2026-09-18 20:36:24,053 - INFO - Successfully connected to existing Chrome browser on port 9222.
+2026-09-18 20:36:24,378 - INFO - Current URL: https://www.naukri.com/head-or-vp-or-director-or-president-jobs?k=head%20or%20vp%20or%20director%20or%20president&nignbevent_src=jobsearchDeskGNB&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-18 20:36:24,380 - INFO - Opening fresh tab for search URL: https://www.naukri.com/head-or-vp-or-director-or-president-jobs?k=head%20or%20vp%20or%20director%20or%20president&nignbevent_src=jobsearchDeskGNB&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-09-18 20:36:31,498 - INFO - Waiting for page to load...
+2026-09-18 20:36:36,523 - INFO - Already logged in. Proceeding...
+2026-09-18 20:36:36,625 - INFO - Setting: Applying up to 500 jobs per cycle.
+2026-09-18 20:36:36,628 - INFO - Using Active Search Combination from Environment/URL: 'head or vp or director or president'
+2026-09-18 20:36:36,633 - ERROR - Failed during execution: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=153.0.8010.48); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff78313e035+5745]
+	chromedriver!(No symbol) [0x7ff783066a90]
+	chromedriver!(No symbol) [0x7ff782e95d7d]
+	chromedriver!(No symbol) [0x7ff782e81632]
+	chromedriver!(No symbol) [0x7ff782ea73ac]
+	chromedriver!(No symbol) [0x7ff782f20bd0]
+	chromedriver!(No symbol) [0x7ff782f2a930]
+	chromedriver!(No symbol) [0x7ff782ee2e4b]
+	chromedriver!(No symbol) [0x7ff782ee3d83]
+	chromedriver!GetHandleVerifier [0x7ff783552f8b+41a69b]
+	chromedriver!GetHandleVerifier [0x7ff783580132+447842]
+	chromedriver!GetHandleVerifier [0x7ff783573e7e+43b58e]
+	chromedriver!GetHandleVerifier [0x7ff783233f5e+fb66e]
+	chromedriver!(No symbol) [0x7ff78307419c]
+	chromedriver!(No symbol) [0x7ff78306fdd4]
+	chromedriver!(No symbol) [0x7ff78306ff64]
+	chromedriver!(No symbol) [0x7ff78305a91c]
+	KERNEL32!BaseThreadInitThunk [0x7fff44c97374+14]
+	ntdll!RtlUserThreadStart [0x7fff4685cc91+21]
+Traceback (most recent call last):
+  File "E:\Claudes\Naukri_Automation\src\naukri_apply_jobs.py", line 400, in main
+    main_search_window = driver.current_window_handle
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 630, in current_window_handle
+    return self.execute(Command.W3C_GET_CURRENT_WINDOW_HANDLE)["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 233, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=153.0.8010.48); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff78313e035+5745]
+	chromedriver!(No symbol) [0x7ff783066a90]
+	chromedriver!(No symbol) [0x7ff782e95d7d]
+	chromedriver!(No symbol) [0x7ff782e81632]
+	chromedriver!(No symbol) [0x7ff782ea73ac]
+	chromedriver!(No symbol) [0x7ff782f20bd0]
+	chromedriver!(No symbol) [0x7ff782f2a930]
+	chromedriver!(No symbol) [0x7ff782ee2e4b]
+	chromedriver!(No symbol) [0x7ff782ee3d83]
+	chromedriver!GetHandleVerifier [0x7ff783552f8b+41a69b]
+	chromedriver!GetHandleVerifier [0x7ff783580132+447842]
+	chromedriver!GetHandleVerifier [0x7ff783573e7e+43b58e]
+	chromedriver!GetHandleVerifier [0x7ff783233f5e+fb66e]
+	chromedriver!(No symbol) [0x7ff78307419c]
+	chromedriver!(No symbol) [0x7ff78306fdd4]
+	chromedriver!(No symbol) [0x7ff78306ff64]
+	chromedriver!(No symbol) [0x7ff78305a91c]
+	KERNEL32!BaseThreadInitThunk [0x7fff44c97374+14]
+	ntdll!RtlUserThreadStart [0x7fff4685cc91+21]
+
+2026-09-18 20:36:36,670 - INFO - Automation finished. Leaving browser open.
