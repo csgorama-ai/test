@@ -1,0 +1,37 @@
+{
+  "id": "karwaan_jaipur_20261212",
+  "name": "Karwaan Jaipur evening 12 Dec 2026 (PlacementHub sponsor)",
+  "brand": "PlacementHub",
+  "mode": "event",
+  "shuffle": false,
+  "recomment_days": 36500,
+  "input_csv": "campaigns/karwaan_jaipur_20261212/data/jaipur_colleges.csv",
+  "comments_per_run": 30,
+  "daily_increase": 0,
+  "comments_per_run_max": 30,
+  "primary_handles_only": true,
+  "min_match_score": 0.6,
+  "last_run_date": "",
+  "_note": "One-day special campaign (user, 2026-12-12, approved). Own comments DB in data/. Jaipur-district colleges only. AI opening per post + fixed event block (footer).",
+  "footer": "Karwaan, Jaipur: an enchanting evening of poetry, music and culture ✨\n📍 The Siras Haveli · today, 12th December\n🎤 Featuring Rohit Singh and Zoya Bhargava\nCurated by @qurated.official and proudly sponsored by @placementhubofficial. Students and faculty are warmly welcome!\n🔗 https://www.instagram.com/p/Dg1siHaE2rA/",
+  "event_prompt": {
+    "event": "a special cultural evening in the city today that their students and faculty are invited to (say only that; the details follow)",
+    "forbidden_words": [
+      "Siras",
+      "Haveli",
+      "Rohit",
+      "Zoya",
+      "Karwaan",
+      "PlacementHub",
+      "Qurated",
+      "December",
+      "poetry",
+      "music and culture"
+    ]
+  },
+  "fallbacks": [
+    "What a lovely glimpse of campus life! 🌟\n\nAnd if your students and faculty are looking for something special in the city this evening, here's an invitation:",
+    "Wonderful to see this from your campus!\n\nFor anyone at your college who enjoys poetry and music, there's a special evening in Jaipur today:",
+    "Great to see the energy on your campus! ✨\n\nHere's a warm invitation for your students and faculty to an evening of culture in the city today:"
+  ]
+}
