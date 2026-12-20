@@ -1,0 +1,55 @@
+{
+  "id": "placementhub_bcc_2026",
+  "name": "PlacementHub Inter-College Business Case Competition 2026",
+  "brand": "PlacementHub",
+  "mode": "ai",
+  "shuffle": false,
+  "recomment_days": 36500,
+  "input_csv": "college_instagram_handles.csv",
+  "comments_per_run": 60,
+  "primary_handles_only": true,
+  "min_match_score": 0.8,
+  "last_run_date": "",
+  "daily_increase": 0,
+  "about": "running the Inter-College Business Case Competition 2026 for UG/PG students across all disciplines. Participation is completely free, cash prizes go up to ₹5,000, and only 10 colleges will be selected on a first-come, first-served basis. The aim is to engage students in innovation, entrepreneurship and real-world problem-solving, and to invite Training & Placement Officers (TPOs) to connect and get their institution participating.",
+  "required_facts": [
+    "free to participate / completely free",
+    "cash prizes up to ₹5,000",
+    "open to UG/PG students across all disciplines",
+    "only 10 colleges selected, first-come first-served"
+  ],
+  "fallbacks": [
+    "A great chance for your students — PlacementHub's Inter-College Business Case Competition 2026 is free to enter, open to all UG/PG disciplines, with cash prizes up to ₹5,000. Only 10 colleges will be selected, first-come first-served. TPOs, connect with PlacementHub to get your institution participating!",
+    "Worth sharing with your students — the PlacementHub Inter-College Business Case Competition 2026 is free and open to all UG/PG disciplines, with cash prizes up to ₹5,000. Only 10 colleges selected, first-come first-served. TPOs, reach out to PlacementHub to take part!",
+    "An exciting opportunity for students to tackle real-world business problems — PlacementHub's Inter-College Business Case Competition 2026 is free to join and open across all disciplines, with cash prizes up to ₹5,000. Only 10 colleges will be selected. TPOs, connect with PlacementHub to participate!"
+  ],
+  "body": "Dear Training & Placement Officers (TPOs)! 👋\nLooking for an exciting opportunity to engage your students in innovation, entrepreneurship and real-world problem-solving?\nInvite your UG/PG students to participate in the PlacementHub Inter-College Business Case Competition 2026!\n🏆 Cash prizes up to ₹5,000\n🎓 Open to students across all disciplines\n💡 Completely FREE participation!\nOnly 10 colleges will be selected, on a first-come, first-served basis.\nTPOs, connect with PlacementHub to get your institution participating!",
+  "footer": "🌐 Website: https://placementhub.online\n📩 Contact: support@placementhub.online\n📩 Contact: placementhubsupport@gmail.com",
+  "_recomment_note": "user 2026-12-09: never comment twice on the same college - go strictly by the database (36500 days = never)",
+  "poster": {
+    "enabled": true,
+    "file": "media/BusinessPlanCompetition.png",
+    "attach_to": [
+      "dm"
+    ],
+    "_note": "Campaign poster. file is relative to this campaign folder; replace the file or change this path when the poster changes. attach_to: dm (Instagram web comments cannot carry images - tested 2026-12-09). dm_with_text true = two DMs: first the text (AI intro + dm.body + dm.footer), then the poster. false = poster only. enabled false = no poster.",
+    "dm_with_text": true,
+    "_status": "2026-12-10: poster DM works (internsafar -> jain35 test). Poster replaced with BIZATHON Business Plan Competition (user 2026-12-10); DM = text message, then poster."
+  },
+  "dm": {
+    "_note": "DM text only (comments keep using body / footer above). User draft 2026-12-10, edited for a professional tone with a 2-sentence note on the completed Business Case Competition and one LinkedIn presentation-review link. Sent as the first DM on day 2; the poster follows. ai_intro false = no AI-written opening line (the body has its own greeting). LinkedIn link shortened with is.gd (redirects straight to the post; TinyURL was rejected - it routes via an ad redirect).",
+    "ai_intro": false,
+    "body": "{greeting}\n\nWe are reaching out to introduce PlacementHub and to invite your students to BIZATHON – Business Plan Competition: From Campus to CEO.\n\n🎉 We recently concluded our Inter-College Business Case Competition, in which student teams from the participating colleges presented their business ideas and received detailed feedback from the judges. Reviews of all the presentations are available on our LinkedIn page; here is one of them:\n🔗 https://is.gd/6psUtI\n\n🌐 BIZATHON details: https://placementhub.online/competition\n\nWe would like to connect with the appropriate person at your college to take this forward, preferably from the Corporate Relations team, the Dean's office, an HOD or the Training & Placement Office (TPO).\n\n🙏 Could you kindly share their contact details with us by email or WhatsApp (details below)?\n\nThank you in advance.",
+    "footer": "📩 support@placementhub.online\n📱 WhatsApp: +91 724 907 2620",
+    "greeting": "Hello {college} team!",
+    "greeting_fallback": "Hello!",
+    "_greeting_note": "User 2026-12-10: {greeting} = 'Hello <college> team!' with the college name from the college list, cleaned (address / PIN / codes removed, ALL CAPS -> normal case) and shortened when very long; 'Hello!' when the name is missing or still too long. Footer: no 'Email' word (the icon is enough), 'WhatsApp' kept."
+  },
+  "dm_sequence": {
+    "enabled": true,
+    "colleges_per_cycle": 20,
+    "max_post_age_days": 36500,
+    "_note": "User 2026-12-10: DMs run as a 2-day cycle of colleges_per_cycle colleges. Day 1: a DeepSeek-written DM appreciating the college's most recent post (newest of the first 3 grid posts, not older than max_post_age_days). Day 2 (a later calendar day): the competition text (dm.body + dm.footer) then the poster. The next cycle starts the day after. enabled false = old single DM (text + poster) to new colleges.",
+    "_age_note": "User 2026-12-10: an old post is fine to appreciate (36500 = no age limit). No post at all -> general greeting."
+  }
+}

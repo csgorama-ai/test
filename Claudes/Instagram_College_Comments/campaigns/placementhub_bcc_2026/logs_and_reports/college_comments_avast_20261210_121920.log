@@ -1,0 +1,28 @@
+2026-12-10 12:20:22 - INFO -   … Brave (Internsafar DMs) not ready yet (attempt 1/3) - waiting 6s
+
+2026-12-10 12:21:28 - INFO -   … Brave (Internsafar DMs) not ready yet (attempt 2/3) - waiting 6s
+
+2026-12-10 12:22:34 - ERROR -   ❌ Failed to attach to Brave (Internsafar DMs) on port 9227: Message: session not created: cannot connect to chrome at 127.0.0.1:9227
+from unknown error: unable to discover open pages; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+0   chromedriver                        0x0000000100b8f944 chromedriver + 3012932
+1   chromedriver                        0x0000000100ef4e44 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 148224
+2   chromedriver                        0x0000000100f219a8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 331364
+3   chromedriver                        0x0000000100f1bf9c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 308312
+4   chromedriver                        0x0000000100f51dc8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 529028
+5   chromedriver                        0x0000000100ed9d7c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 37432
+6   chromedriver                        0x0000000100f24a78 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 343860
+7   chromedriver                        0x0000000100b4fc70 chromedriver + 2751600
+8   chromedriver                        0x0000000100b62030 chromedriver + 2826288
+9   chromedriver                        0x0000000100b479ec chromedriver + 2718188
+10  chromedriver                        0x0000000100b628f8 chromedriver + 2828536
+11  chromedriver                        0x0000000100b3b10c chromedriver + 2666764
+12  chromedriver                        0x0000000100b7e944 chromedriver + 2943300
+13  chromedriver                        0x0000000100b7eab8 chromedriver + 2943672
+14  chromedriver                        0x0000000100b8f4c4 chromedriver + 3011780
+15  libsystem_pthread.dylib             0x000000018709bbc4 _pthread_start + 132
+16  libsystem_pthread.dylib             0x0000000187096b7c thread_start + 4
+
+
+2026-12-10 12:22:34 - INFO - ✓ Browser closed
+
