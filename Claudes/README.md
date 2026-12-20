@@ -48,6 +48,7 @@ Last updated: 2026-12-14.
 | `WhatsApp_New_Message_Alerts` | every 2 hours |
 | Get alerts (Telegram only; ntfy stopped 2026-12-13) | `shared/ntfy_gate.py` | used by every script |
 | See what failed in scheduled runs | `/Volumes/Seagate/Launchers/daily_failure_report.py` | 09:00 daily |
+| Back up the whole Seagate disk to GitHub (csgorama-ai/test, public; no keys / passwords) | `/Volumes/Seagate/Launchers/github_backup` -> double-click `Backup_Seagate_to_GitHub.command` (README there) | on demand only |
 | Find lawyers' contact details (Pune etc.) | `Lawyer_Contacts_India` | by hand (parked) |
 
 ## 3. Project directory
@@ -188,6 +189,7 @@ Stopped (plist in `~/Library/LaunchAgents/_disabled/`): Instagram DMs 21:00 (`in
 Run scripts, waits and logs per job: `/Volumes/Seagate/Launchers/README.md`.
 
 ## 5. Rules every project follows
+- **Keys and passwords** (user 2026-12-20): never inside a script; keep them in a separate file that `/Volumes/Seagate/.gitignore` leaves out (`keysai/`, `nvidia_keys/`, `*credential*`, `.env`, `naukri_credentials.json` ...). The Seagate disk is backed up to a PUBLIC GitHub repo.
 - **Human speed** on every website and online service: 60-150 s between applications/posts/messages, 6-15 s between
   page loads, 3-7 s per form step, typing key by key; at most 4 sign-ins per site per hour; on "too many attempts",
   HTTP 429 or a block page: stop that site for 45 minutes. Captchas are never solved.
