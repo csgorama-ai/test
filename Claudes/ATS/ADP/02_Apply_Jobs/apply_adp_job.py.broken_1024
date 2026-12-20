@@ -1,0 +1,539 @@
+"""Apply to an ADP Recruiting job (myjobs.adp.com -> recruiting.adp.com).
+
+Flow: job page -> Apply -> email (shared ATS user id) -> one-time security code from Gmail (shared/otp.py)
+-> Employer Privacy Policy 'Agree' -> multi-step application on recruiting.adp.com:
+   each step: fill known fields (applicant.json), upload CV, answer questions (answers.json rule ->
+   DeepSeek -> best option, shared/guest_answers style), EEO = user's answers, then Next.
+Never clicks Submit unless --live. Stops with needs_review when a required field stays empty.
+Captchas are never solved: a captcha -> status 'captcha', skipped.
+
+Usage: python3 apply_adp_job.py --job URL [--job URL ...] [--from-links] [--max 5] [--live]
+Results: ADP/data/apply_results.jsonl; logs + screenshots: ADP/logs/<timestamp>/
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import json
+import re
+import sys
+import time
+from pathlib import Path
+
+from playwright.sync_api import Page, sync_playwright
+
+ROOT = Path(__file__).resolve().parents[1]
+ATS = ROOT.parent                               # ATS/ADP -> ATS
+sys.path.insert(0, str(ATS))
+from shared.llm_answer import ask_llm  # noqa: E402  DeepSeek for questions with no rule
+from shared.otp import find_code  # noqa: E402
+
+A = json.loads((ATS / "config" / "applicant.json").read_text(encoding="utf-8"))
+RULES = json.loads((ATS / "config" / "answers.json").read_text(encoding="utf-8"))["rules"]
+ST = json.loads((ATS / "config" / "search_terms.json").read_text(encoding="utf-8"))
+CREDS = json.loads((ATS / "data" / "ats_credentials.json").read_text(encoding="utf-8"))
+EMAIL = CREDS["user_id"]
+CV = (ATS / A["cv_path"]).resolve()
+COVER = (ATS / "config" / "cover_letter.md").read_text(encoding="utf-8").strip()
+RESULTS = ROOT / "data" / "apply_results.jsonl"
+RUN_DIR = ROOT / "logs" / dt.datetime.now().strftime("%Y%m%d_%H%M%S")
+RUN_DIR.mkdir(parents=True, exist_ok=True)
+DIGITS = re.sub(r"\D", "", A["phone"])[-10:]
+SHOT = 0
+
+
+def log(*a):
+    line = time.strftime("%H:%M:%S ") + " ".join(str(x) for x in a)
+    print(line, flush=True)
+    with open(RUN_DIR / "run.log", "a", encoding="utf-8") as f:
+        f.write(line + "\n")
+
+
+def shot(pg: Page, name: str):
+    global SHOT
+    SHOT += 1
+    try:
+        pg.screenshot(path=str(RUN_DIR / f"{SHOT:02d}_{name}.png"), full_page=True)
+    except Exception:
+        pass
+
+
+def captcha_present(pg: Page) -> list[str]:
+    found = []
+    for sel, name in (("iframe[src*='recaptcha']", "reCAPTCHA"), ("iframe[src*='hcaptcha']", "hCaptcha"),
+                      ("iframe[src*='turnstile']", "Turnstile"), (".g-recaptcha", "reCAPTCHA")):
+        try:
+            if pg.locator(sel).count():
+                found.append(name)
+        except Exception:
+            pass
+    return found
+
+
+# ------------------------------------------------------------------ fields (recruiting.adp.com step pages)
+# One snapshot of every visible control with its label, so each step can be filled and logged.
+FIELDS_JS = r"""() => {
+  const vis = e => e.getClientRects().length && getComputedStyle(e).visibility !== 'hidden';
+  const labelOf = e => {
+    if (e.id) { const l = document.querySelector(`label[for="${CSS.escape(e.id)}"]`); if (l) return l.innerText; }
+    const l = e.closest('label'); if (l) return l.innerText;
+    let p = e.parentElement;
+    for (let i = 0; i < 5 && p; i++, p = p.parentElement) {
+      const t = (p.innerText || '').trim();
+      if (t && t.length < 400) return t;
+    }
+    return e.getAttribute('aria-label') || e.name || '';
+  };
+  const out = [];
+  document.querySelectorAll('input, select, textarea').forEach((e, i) => {
+    if (['hidden', 'submit', 'button', 'image'].includes(e.type) || !vis(e) && e.type !== 'file') return;
+    e.setAttribute('data-adp-i', i);
+    const box = e.closest('div');
+    const req = e.required || e.getAttribute('aria-required') === 'true' ||
+                /\*/.test(((box && box.innerText) || '').slice(0, 200));
+    out.push({i, tag: e.tagName, type: e.type, name: e.name || '', id: e.id || '',
+              label: labelOf(e).replace(/\s+/g, ' ').trim().slice(0, 250), value: e.type === 'checkbox' || e.type === 'radio' ? (e.checked ? 'on' : '') : (e.value || ''),
+              req, options: e.tagName === 'SELECT' ? [...e.options].map(o => o.text.trim()) : undefined,
+              sel: e.tagName === 'SELECT' ? e.selectedIndex : undefined});
+  });
+  return out; }"""
+
+
+def rule_for(q: str) -> dict | None:
+    for r in RULES:
+        try:
+            if re.search(r["match"], q, re.I):
+                return r
+        except re.error:
+            continue
+    return None
+
+
+def rule_text(q: str, india: bool) -> str | None:
+    r = rule_for(q)
+    if not r or r.get("type") in ("skip", "file", "check"):
+        return None
+    src = r if india or not r.get("abroad") else {**r, **r["abroad"]}
+    ans = src.get("answer") if src.get("answer") is not None else src.get("text")
+    if ans is None:
+        return None
+    if r.get("type") == "date" and str(ans).startswith("+"):
+        return (dt.date.today() + dt.timedelta(days=int(re.sub(r"\D", "", str(ans)) or 14))).strftime("%m/%d/%Y")
+    return str(ans)
+
+
+def rule_choice(q: str, options: list[str]) -> str | None:
+    r = rule_for(q)
+    if not r:
+        return None
+    rx = r.get("answer_regex") or (re.escape(str(r["answer"])) if r.get("answer") not in (None, "") else None)
+    if not rx:
+        return None
+    return next((o for o in options if o and re.search(rx, o, re.I)), None)
+
+
+def best_option(q: str, options: list[str]) -> str | None:
+    """Option that maximises the chance of being considered (user decision 2026-12-07)."""
+    opts = [o for o in options if o and not re.match(r"^\s*(select|choose|--|please select)", o, re.I)]
+    if not opts:
+        return None
+    ql = q.lower()
+    pref = []
+    if re.search(r"gender|sex\b", ql):
+        pref = [r"^male$", r"\bmale\b"]
+    elif re.search(r"race|ethnic", ql):
+        pref = [r"asian"]
+    elif re.search(r"hispanic|latino", ql):
+        pref = [r"^no\b", r"not hispanic"]
+    elif re.search(r"veteran", ql):
+        pref = [r"not a (protected )?veteran", r"i am not", r"^no\b"]
+    elif re.search(r"disab", ql):
+        pref = [r"no,? i (do not|don.t) have", r"^no\b"]
+    elif re.search(r"sponsor", ql):
+        pref = [r"^no\b"]
+    elif re.search(r"relative|related|convict|felony|criminal|non-?compete|terminated|dismissed", ql):
+        pref = [r"^no\b"]
+    elif re.search(r"agree|acknowledge|consent|certify|confirm|understand", ql):
+        pref = [r"agree|acknowledge|accept|^yes\b|i do\b|confirm"]
+    else:
+        pref = [r"^yes\b", r"willing|able|can\b"]
+    for p in pref:
+        for o in opts:
+            if re.search(p, o, re.I):
+                return o
+    return opts[0] if len(opts) <= 2 else None
+
+
+# ------------------------------------------------------------------ sign-in (email + one-time code)
+def sign_in(pg: Page, job: str) -> str:
+    """Job page -> Apply -> email -> Gmail code -> privacy Agree -> recruiting.adp.com. Returns '' on
+    success or a reason."""
+    pg.goto(job, wait_until="domcontentloaded", timeout=60000)
+    try:                                   # the job page renders slowly (web components)
+        pg.get_by_role("button", name="Apply", exact=True).first.wait_for(state="visible", timeout=30000)
+    except Exception:
+        pass
+    pg.wait_for_timeout(1500)
+    body = pg.locator("body").inner_text()
+    if re.search(r"problem with the service|no longer (available|accepting)|job (has been )?(closed|filled)", body, re.I) \
+            and not pg.get_by_role("button", name="Apply", exact=True).count():
+        return "posting closed / not available"
+    apply_btn = pg.get_by_role("button", name="Apply", exact=True)
+    if not apply_btn.count():
+        return "no Apply button"
+    apply_btn.first.click()
+    pg.wait_for_timeout(7000)
+    if "/auth" in pg.url:
+        box = pg.locator("input:visible").first
+        box.fill(EMAIL)
+        t0 = time.time()
+        pg.get_by_role("button", name="Continue").first.click()
+        pg.wait_for_timeout(5000)
+        if re.search(r"security code|verification code", pg.locator("body").inner_text(), re.I):
+            code = find_code(t0, sender=r"adp", timeout=180)
+            if not code:
+                return "no ADP security code email within 3 min"
+            pg.locator("input:visible").first.fill(code)
+            pg.wait_for_timeout(800)
+            for name in ("Verify", "Continue", "Submit"):
+                b = pg.get_by_role("button", name=name)
+                if b.count():
+                    b.first.click()
+                    break
+            log("  signed in with emailed security code")
+            pg.wait_for_timeout(8000)
+        agree = pg.locator("#accept-button")
+        if agree.count():
+            agree.first.click()
+            log("  employer privacy policy: Agree")
+    for _ in range(24):          # recruiting.adp.com: spinner / "Please wait ..."
+        pg.wait_for_timeout(5000)
+        if "recruiting.adp.com" in pg.url and pg.locator("input:visible, select:visible").count() \
+                and not pg.get_by_text("Please wait").first.is_visible():
+            return ""
+    return f"application form did not load ({pg.url[:80]})"
+
+
+# ------------------------------------------------------------------ step filling
+def wait_ready(pg: Page):
+    for _ in range(30):
+        try:
+            if not pg.get_by_text("Please wait", exact=False).first.is_visible():
+                return
+        except Exception:
+            return
+        pg.wait_for_timeout(1000)
+
+
+def set_value(pg: Page, i: int, val: str):
+    el = pg.locator(f"[data-adp-i='{i}']").first
+    el.click()
+    el.fill(val)
+    el.press("Tab")
+
+
+def pick_select(pg: Page, i: int, opt: str):
+    pg.locator(f"[data-adp-i='{i}']").first.select_option(label=opt)
+
+
+KNOWN = [  # (label regex, value)  - contact / address step
+    (r"^email", lambda: EMAIL),
+    (r"^first name", lambda: A["first_name"]),
+    (r"^last name", lambda: A["last_name"]),
+    (r"^(mobile |cell |primary )?phone", lambda: DIGITS),
+    (r"^address 1|^address line 1|^street", lambda: A["address_line1"]),
+    (r"^address 2|^address line 2", lambda: A.get("address_line2", "")),
+    (r"^city", lambda: A["city"]),
+    (r"^zip|^postal|^post ?code|^pin ?code", lambda: A["postal_code"]),   # 'Postcode' once Country = Indiabda: A["postal_code"]),   # 'Postcode' once Country = India
+    (r"linkedin", lambda: A.get("linkedin_url", "")),
+]
+
+
+def fill_step(pg: Page, job: str, india: bool) -> list[str]:
+    """Fill every visible empty field of the current step. Returns required fields left empty."""
+    left = []
+    fields = pg.evaluate(FIELDS_JS)
+    radios_done = set()
+    for f in fields:
+        lab = f["label"]
+        first_line = lab.split("  ")[0]
+        if f["type"] == "file":
+            try:
+                pg.locator(f"[data-adp-i='{f['i']}']").set_input_files(str(CV))
+                log(f"  CV uploaded: {CV.name}")
+                pg.wait_for_timeout(6000); wait_ready(pg)
+            except Exception as e:
+                log("  CV upload failed:", str(e)[:80])
+            continue
+        if f["tag"] == "SELECT":
+            opts = f["options"] or []
+            chosen = opts[f["sel"]] if opts and f["sel"] is not None and f["sel"] >= 0 else ""
+            if chosen and not re.match(r"^\s*(select|choose|--|please)", chosen, re.I):
+                continue                                    # already answered (prefilled or by us)
+            if re.search(r"^country", lab, re.I):
+                opt = next((o for o in opts if re.fullmatch(r"india", o.strip(), re.I)), None)
+            elif re.search(r"^state|province", lab, re.I):
+                opt = next((o for o in opts if re.search(A.get("state_regex", "maharashtra"), o, re.I)), None)
+            else:
+                opt = rule_choice(lab, opts) or ask_llm(lab, "select", opts, job) or best_option(lab, opts)
+            if opt and opt in opts:
+                try:
+                    pick_select(pg, f["i"], opt); log(f"  select {lab[:60]!r} -> {opt!r}")
+                except Exception as e:
+                    log("  select failed:", lab[:50], str(e)[:60])
+            elif f["req"]:
+                left.append(lab[:90])
+            continue
+        if f["type"] in ("radio", "checkbox"):
+            key = f["name"] or lab
+            if f["type"] == "radio":
+                if key in radios_done:
+                    continue
+                radios_done.add(key)
+                group = [g for g in fields if g["type"] == "radio" and (g["name"] or g["label"]) == key]
+                if any(g["value"] for g in group):
+                    continue
+                # option text = the radio's own label; question = text above the group
+                opts = [g["label"] for g in group]
+                q = pg.locator(f"[data-adp-i='{f['i']}']").evaluate(
+                    "e => { let p = e.closest('fieldset, [role=radiogroup]') || e.parentElement.parentElement.parentElement; return (p.innerText || '').slice(0, 300); }")
+                opt = rule_choice(q, opts) or ask_llm(q, "radio", opts, job) or best_option(q, opts)
+                if opt:
+                    g = group[opts.index(opt)]
+                    pg.locator(f"[data-adp-i='{g['i']}']").check(force=True)
+                    log(f"  radio {q[:60]!r} -> {opt[:40]!r}")
+                elif f["req"]:
+                    left.append(q[:90])
+            else:
+                if not f["value"] and not re.search(r"opt out", lab, re.I) and \
+                        re.search(r"agree|acknowledge|certify|consent|confirm|attest|i have read", lab, re.I):
+                    pg.locator(f"[data-adp-i='{f['i']}']").check(force=True)
+                    log(f"  ticked: {lab[:60]!r}")
+            continue
+        if (f["value"] or "").strip():
+            continue
+        val = None
+        for rx, fn in KNOWN:
+            if re.search(rx, first_line.strip(), re.I):
+                val = fn(); break
+        if val is None and re.search(r"preferred first name|middle name|alternate phone", lab, re.I):
+            continue                                       # optional, leave empty (site asks for blank)
+        if val is None:
+            val = rule_text(lab, india)
+        if val is None and f["req"]:
+            val = ask_llm(lab, "text", None, job) or ("Please see my CV for details; happy to discuss."
+                                                     if f["tag"] == "TEXTAREA" else None)
+        if val:
+            try:
+                set_value(pg, f["i"], val[:1500]); log(f"  {lab[:60]!r} -> {val[:50]!r}")
+            except Exception as e:
+                log("  fill failed:", lab[:50], str(e)[:60])
+        elif f["req"]:
+            left.append(lab[:90])
+    return left
+
+
+# Dojo dijitSelect widgets (Country, State, most dropdown questions): a <table class=dijitSelect> showing
+# the current text; click opens a popup menu of <tr role=option> rows.
+DIJIT_JS = r"""() => [...document.querySelectorAll('table.dijitSelect')].filter(t => t.getClientRects().length).map((t, k) => {
+  t.setAttribute('data-adp-sel', k);
+  let p = t.parentElement, lab = '';
+  for (let i = 0; i < 6 && p && !lab; i++, p = p.parentElement) {
+    const l = p.querySelector('label, .label, legend');
+    if (l && l.innerText.trim()) lab = l.innerText;
+    else if (i >= 2) lab = (p.innerText || '').replace(t.innerText, '');
+  }
+  const hid = t.querySelector('input[type=hidden]') || (t.parentElement && t.parentElement.querySelector('input[type=hidden]'));
+  return {k, label: lab.replace(/\s+/g, ' ').trim().slice(0, 250), current: t.innerText.replace(/[\u200b\u00a0]/g, ' ').trim(),
+          name: hid ? hid.name : '', req: /\*/.test((t.closest('div') || t).innerText.slice(0, 200)) || /\*/.test(lab)}; })"""
+
+
+def dijit_options(pg: Page, k: int) -> list[str]:
+    pg.locator(f"[data-adp-sel='{k}']").click()
+    pg.wait_for_timeout(1200)
+    return [o.replace("\u200b", "").replace("\u00a0", " ").strip()
+            for o in pg.locator(".dijitPopup:visible tr[role=option]").all_inner_texts()]
+
+
+def dijit_pick(pg: Page, opt: str) -> bool:
+    row = pg.locator(".dijitPopup:visible tr[role=option]").filter(
+        has_text=re.compile(rf"^\W*{re.escape(opt)}\W*$", re.I)).first
+    if not row.count():
+        pg.keyboard.press("Escape"); return False
+    row.scroll_into_view_if_needed()
+    row.click()
+    pg.wait_for_timeout(1500); wait_ready(pg)
+    return True
+
+
+def fill_dijit_selects(pg: Page, job: str) -> list[str]:
+    left = []
+    for _ in range(2):              # second pass: State options appear after Country changes
+        for s in pg.evaluate(DIJIT_JS):
+            lab, cur = s["label"], s["current"]
+            is_country = re.search(r"^country", lab, re.I) or s["name"] == "country"
+            is_state = re.search(r"^state|province", lab, re.I) or s["name"] == "state"
+            if cur and not re.search(r"please specify|select|choose|^-+$", cur, re.I):
+                if not (is_country and not re.fullmatch(r"india", cur, re.I)):
+                    continue                            # answered (country must become India)
+            opts = dijit_options(pg, s["k"])
+            if is_country:
+                opt = next((o for o in opts if re.fullmatch(r"india", o, re.I)), None)
+            elif is_state:
+                opt = next((o for o in opts if re.search(A.get("state_regex", "maharashtra"), o, re.I)), None)
+            else:
+                real = [o for o in opts if not re.search(r"please specify|^-+$", o, re.I)]
+                opt = rule_choice(lab, real) or ask_llm(lab, "select", real, job) or best_option(lab, real)
+            if opt and dijit_pick(pg, opt):
+                log(f"  dropdown {lab[:60]!r} -> {opt!r}")
+            else:
+                pg.keyboard.press("Escape")
+                if s["req"]:
+                    left.append(lab[:90])
+    return list(dict.fromkeys(left))
+
+
+def step_title(pg: Page) -> str:
+    t = pg.evaluate("""() => { const h = [...document.querySelectorAll('h1,h2,h3,legend,[class*=step][class*=title],[class*=header]')]
+                         .filter(e => e.getClientRects().length).map(e => e.innerText.trim()).filter(Boolean);
+                         return h.slice(0, 3).join(' / '); }""")
+    return (t or pg.locator("body").inner_text()[:80]).replace("\n", " ")[:120]
+
+
+def nav_button(pg: Page, names: list[str]):
+    for n in names:
+        b = pg.get_by_role("button", name=re.compile(rf"^\s*{n}\s*$", re.I))
+        if b.count() and b.first.is_visible():
+            return b.first
+        b = pg.locator(f"input[type=button][value='{n}']:visible, input[type=submit][value='{n}']:visible, a:visible:text-is('{n}')")
+        if b.count():
+            return b.first
+    return None
+
+
+def page_errors(pg: Page) -> list[str]:
+    """ADP rejects a step with an 'Errors Found' popup and red-outlined fields. Returns the labels of
+    the flagged fields (popup closed), or [] when the step was accepted."""
+    if not pg.get_by_text("Errors Found", exact=True).first.is_visible():
+        return []
+    flagged = pg.evaluate(r"""() => [...document.querySelectorAll('.dijitError, .dijitTextBoxError, [aria-invalid=true]')]
+        .filter(e => e.getClientRects().length).map(e => { let p = e.parentElement, t = '';
+          for (let i = 0; i < 5 && p && !t; i++, p = p.parentElement) { const l = p.querySelector('label'); if (l) t = l.innerText; }
+          return (t || e.id || 'field').replace(/\s+/g, ' ').trim().slice(0, 80); })""")
+    close = pg.locator(".dijitDialogCloseIcon:visible, [class*=close]:visible").first
+    if close.count():
+        try:
+            close.click(timeout=3000)
+        except Exception:
+            pg.keyboard.press("Escape")
+    return list(dict.fromkeys(flagged)) or ["Errors Found (field not identified)"]
+
+
+def apply_one(pg: Page, job: str, live: bool) -> dict:
+    res = {"job": job, "live": live, "company": (re.search(r"adp\.com/([^/]+)/", job) or [None, ""])[1]}
+    why = sign_in(pg, job)
+    if why:
+        res["status"] = "skipped" if re.search(r"closed|no Apply", why) else "failed"
+        res["error"] = why; log("  ", why); return res
+    cap = captcha_present(pg)
+    if cap:
+        res["status"] = "captcha"; res["captcha"] = cap; return res
+    india = bool(re.search(r"\bindia\b", pg.locator("body").inner_text()[:3000], re.I))
+    seen = []
+    for step in range(15):
+        wait_ready(pg)
+        title = step_title(pg)
+        log(f"  -- step {step + 1}: {title}")
+        jobctx = f"{res.get('title', '')} | {res['company']}"
+        left = fill_dijit_selects(pg, jobctx)          # Country first: it reloads State
+        left += fill_step(pg, jobctx, india)
+        shot(pg, f"step{step + 1}")
+        submit = nav_button(pg, ["Submit", "Submit Application", "Apply", "Finish"])
+        nxt = nav_button(pg, ["Next", "Continue", "Save and Continue", "Save & Continue", "Save and Next"])
+        if nxt is None and pg.locator(".appGo:visible").count():
+            nxt = pg.locator(".appGo:visible").first        # ADP's round arrow 'next' button
+        if left:
+            res.update(status="needs_review", missing=left, step=title); log("  NOT continuing - required left empty:", left); return res
+        if submit and not nxt:
+            if not live:
+        nxt.click()
+        pg.wait_for_timeout(4000); wait_ready(pg)
+        errs = page_errors(pg)
+        if errs:
+                txt = pg.locator("body").inner_text()
+                if re.search(r"thank you|application (has been |was )?(submitted|received)|successfully (submitted|applied)", txt, re.I):
+                    res["status"] = "applied"
+                    res["confirmation"] = (re.search(r".{0,60}(thank you|submitted|received).{0,100}", txt, re.I | re.S) or [""])[0].replace("\n", " ")[:200]
+                    shot(pg, "confirmation"); log("  result: applied", res["confirmation"][:100]); return res
+                if captcha_present(pg):
+                    res["status"] = "captcha_at_submit"; return res
+            res["status"] = "unconfirmed"; shot(pg, "after_submit"); return res
+        if not nxt:
+            res.update(status="needs_review", error="no Next/Submit button", step=title); return res
+        nxt.click()
+        pg.wait_for_timeout(4000); wait_ready(pg)
+        errs = page_errors(pg)
+        if step_title(pg) == title and errs:
+            res.update(status="needs_review", error="; ".join(errs)[:250], step=title); log("  step rejected:", errs[:3]); shot(pg, "rejected"); return res
+        seen.append(title)
+    res.update(status="needs_review", error="more than 15 steps"); return res
+
+
+def title_ok(title: str) -> bool:
+    t = title.lower()
+    inc = [k.lower() for k in ST.get("apply_title_keywords", [])]
+    exc = [k.lower() for k in ST.get("apply_title_exclude", [])]
+    return (not inc or any(k in t for k in inc)) and not any(k in t for k in exc)
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--job", action="append", default=[])
+    ap.add_argument("--from-links", action="store_true", help="use ATS/Survey/links_adp.txt")
+    ap.add_argument("--links-file")
+    ap.add_argument("--max", type=int, default=5)
+    ap.add_argument("--live", action="store_true")
+    a = ap.parse_args()
+    done = set()
+    if RESULTS.exists():
+        for l in RESULTS.read_text(encoding="utf-8").splitlines():
+            r = json.loads(l)
+            if r.get("status") == "applied":
+                done.add(r["job"])
+    jobs = list(a.job)
+    if a.from_links:
+        jobs += [l.strip() for l in (ATS / "Survey" / "links_adp.txt").read_text().splitlines() if l.strip()]
+    if a.links_file:
+        jobs += [l.strip() for l in Path(a.links_file).read_text().splitlines() if l.strip()]
+    jobs = [j for j in dict.fromkeys(jobs) if j not in done]
+    log(f"{len(jobs)} candidate job(s), max {a.max}, live={a.live}, logs={RUN_DIR}")
+    out = []
+    with sync_playwright() as p:
+        b = p.chromium.launch(channel="chrome", headless=False, timeout=60000)
+        ctx = b.new_context(viewport={"width": 1280, "height": 1000})
+        pg = ctx.new_page()
+        pg.set_default_timeout(15000)
+        for job in jobs:
+            if sum(r["status"] in ("applied", "dry_run_ok") for r in out) >= a.max:
+                break
+            log(f"=== {job}")
+            try:
+                r = apply_one(pg, job, a.live)
+            except Exception as e:
+                r = {"job": job, "live": a.live, "status": "failed", "error": str(e).splitlines()[0][:200]}
+                log("  ERROR:", r["error"]); shot(pg, "error")
+            r["finished"] = dt.datetime.now().isoformat(timespec="seconds")
+            out.append(r)
+            for extra in ctx.pages[1:]:
+                extra.close()
+        b.close()
+    RESULTS.parent.mkdir(exist_ok=True)
+    with open(RESULTS, "a", encoding="utf-8") as f:
+        for r in out:
+            f.write(json.dumps(r, ensure_ascii=False) + "\n")
+    log("SUMMARY:", [(r.get("company", ""), r["status"], r.get("error", "")[:60]) for r in out])
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
