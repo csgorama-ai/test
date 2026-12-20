@@ -1,0 +1,543 @@
+================ 2026-12-09 04:30:05 scheduled ATS pull (hard stop 45 min)
+Before: 139 companies, 6671 jobs, 5640 pending, 43 you can apply to
+
+--- run_searches_in_brave.py 
+5 queries on brave, up to 1 page(s) each
+
+>> site:myworkdayjobs.com "Program Manager" "India"
+   page 1: 11 Workday links -> Workday-Search - site_myworkdayjobs.com _Program Manager_ _India_ - brave p1 (09_12_2026 04_30_22).html
+   pausing 118s
+
+>> site:myworkdayjobs.com "Delivery Manager" "Pune"
+   page 1: 10 Workday links -> Workday-Search - site_myworkdayjobs.com _Delivery Manager_ _Pune_ - brave p1 (09_12_2026 04_32_29).html
+   pausing 84s
+
+>> site:myworkdayjobs.com "Delivery Manager" "Bengaluru"
+   page 1: 10 Workday links -> Workday-Search - site_myworkdayjobs.com _Delivery Manager_ _Bengaluru_ - brave p1 (09_12_2026 04_34_03).html
+   pausing 77s
+
+>> site:myworkdayjobs.com "Delivery Manager" "Hyderabad"
+   page 1: 10 Workday links -> Workday-Search - site_myworkdayjobs.com _Delivery Manager_ _Hyderabad_ - brave p1 (09_12_2026 04_35_29).html
+   pausing 56s
+
+>> site:myworkdayjobs.com "Delivery Manager" "Mumbai"
+   page 1: 10 Workday links -> Workday-Search - site_myworkdayjobs.com _Delivery Manager_ _Mumbai_ - brave p1 (09_12_2026 04_36_35).html
+
+Saved 5 result page(s) to downloaded\.
+Next: run the pipeline (RUN_00 ... LIVE or DRY_RUN) to import and apply.
+
+--- import_workday_sites.py --expand-all
+Workday-Search - site_myworkdayjobs.com _Program Manager_ _India_ - brave p1 (09_12_2026 04_30_22).html: 17 urls, 17 sites (6 new), 0 new jobs
+Workday-Search - site_myworkdayjobs.com _Delivery Manager_ _Pune_ - brave p1 (09_12_2026 04_32_29).html: 5 urls, 5 sites (3 new), 0 new jobs
+Workday-Search - site_myworkdayjobs.com _Delivery Manager_ _Bengaluru_ - brave p1 (09_12_2026 04_34_03).html: 6 urls, 6 sites (4 new), 0 new jobs
+Workday-Search - site_myworkdayjobs.com _Delivery Manager_ _Hyderabad_ - brave p1 (09_12_2026 04_35_29).html: 10 urls, 10 sites (6 new), 0 new jobs
+Workday-Search - site_myworkdayjobs.com _Delivery Manager_ _Mumbai_ - brave p1 (09_12_2026 04_36_35).html: 1 urls, 1 sites (1 new), 0 new jobs
+ expanded gsk.wd5.myworkdayjobs.com/GSKCareers: +55 jobs
+ expanded msfg.wd3.myworkdayjobs.com/Careers: +7 jobs
+ expanded thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site: +12 jobs
+ expanded tmx.wd3.myworkdayjobs.com/Trayport_Careers: +2 jobs
+ expanded rsm.wd1.myworkdayjobs.com/RSMCareers: +61 jobs
+ expanded td.wd3.myworkdayjobs.com/TD_Bank_Careers: +105 jobs
+ expanded talentmanagementsolution.wd3.myworkdayjobs.com/Computrition-Careers: +1 jobs
+ expanded manulife.wd3.myworkdayjobs.com/MFCJH_Jobs: +96 jobs
+ expanded fuze.wd1.myworkdayjobs.com/FuzeHealthCareerSite: +33 jobs
+ expanded thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site: +37 jobs
+ expanded zeissgroup.wd3.myworkdayjobs.com/External: +62 jobs
+ expanded caresource.wd1.myworkdayjobs.com/CareSource: +36 jobs
+ expanded lseg.wd3.myworkdayjobs.com/Careers: +48 jobs
+ expanded veradigm.wd12.myworkdayjobs.com/VR: +46 jobs
+ expanded rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation: +87 jobs
+ expanded jadeglobal.wd5.myworkdayjobs.com/Jade_Careers: +36 jobs
+ expanded tsys.wd1.myworkdayjobs.com/TSYS: +56 jobs
+ expanded sensata.wd1.myworkdayjobs.com/Sensata-Careers: +63 jobs
+ expanded miqdigital.wd3.myworkdayjobs.com/MiQ_Careers: +51 jobs
+ expanded walmart.wd504.myworkdayjobs.com/WalmartExternal: +116 jobs
+   429 rate limited, waiting 15s...
+ expanded dexcom.wd1.myworkdayjobs.com/Dexcom: +74 jobs
+ expanded arcticwolf.wd1.myworkdayjobs.com/External: +32 jobs
+ expanded r1rcm.wd1.myworkdayjobs.com/R1RCM: +52 jobs
+ expanded zelis.wd115.myworkdayjobs.com/ZelisCareers: +45 jobs
+ expanded bb.wd3.myworkdayjobs.com/QNX: +12 jobs
+ expanded silabs.wd1.myworkdayjobs.com/SiliconLabsCareers: +42 jobs
+ expanded seic.wd1.myworkdayjobs.com/SEI_Global_Services: +66 jobs
+ expanded salesforce.wd12.myworkdayjobs.com/external_career_site: +63 jobs
+ expanded statestreet.wd1.myworkdayjobs.com/Global: +96 jobs
+ expanded browserstack.wd3.myworkdayjobs.com/External: +30 jobs
+ expanded wri.wd501.myworkdayjobs.com/WRI_India: +3 jobs
+ expanded priceline.wd1.myworkdayjobs.com/Priceline: +26 jobs
+ expanded doubleverify.wd5.myworkdayjobs.com/DV_Careers: +31 jobs
+ expanded crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers: +45 jobs
+ expanded trimble.wd1.myworkdayjobs.com/TrimbleCareers: +55 jobs
+ expanded hpe.wd5.myworkdayjobs.com/ACJobSite: +116 jobs
+ expanded porch.wd1.myworkdayjobs.com/careers: +36 jobs
+ expanded jiostar.wd102.myworkdayjobs.com/JioStar: +61 jobs
+ expanded wasatchproperty.wd1.myworkdayjobs.com/MarketStarCareers: +43 jobs
+ expanded agilent.wd5.myworkdayjobs.com/agilent_careers: +79 jobs
+ expanded smithnephew.wd5.myworkdayjobs.com/External: +43 jobs
+ expanded barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays: +46 jobs
+ expanded genpact.wd108.myworkdayjobs.com/External_Careers: +54 jobs
+ expanded dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL: +98 jobs
+ expanded ghc.wd1.myworkdayjobs.com/Kaplan_Careers: +14 jobs
+ expanded elevancehealth.wd1.myworkdayjobs.com/carelonglobal_in: +8 jobs
+ expanded finastra.wd3.myworkdayjobs.com/FINC: +58 jobs
+   ! zelis.wd1.myworkdayjobs.com/ZelisCareers: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded zelis.wd1.myworkdayjobs.com/ZelisCareers: +0 jobs
+ expanded lplfinancial.wd1.myworkdayjobs.com/India_Ext: +19 jobs
+ expanded simcorp.wd3.myworkdayjobs.com/SimCorp_Jobs: +75 jobs
+ expanded warnerbros.wd5.myworkdayjobs.com/global: +54 jobs
+ expanded astreya.wd5.myworkdayjobs.com/life-at-astreya-opportunities: +58 jobs
+   ! roche.wd3.myworkdayjobs.com/en: HTTPError HTTP Error 404: Not Found
+ expanded roche.wd3.myworkdayjobs.com/en: +0 jobs
+ expanded capita.wd3.myworkdayjobs.com/CapitaGlobal: +30 jobs
+ expanded nextgen.wd5.myworkdayjobs.com/NextGen_Careers: +6 jobs
+ expanded interpublic.wd5.myworkdayjobs.com/OMC: +59 jobs
+ expanded okgov.wd1.myworkdayjobs.com/okgovjobs: +23 jobs
+ expanded gtt.wd3.myworkdayjobs.com/external: +1 jobs
+ expanded heihotels.wd12.myworkdayjobs.com/External_Career_Site: +8 jobs
+ expanded sciensbuildingsolutions.wd108.myworkdayjobs.com/sciens_external_careers: +0 jobs
+   429 rate limited, waiting 15s...
+ expanded greystar.wd1.myworkdayjobs.com/International_Career_Site: +3 jobs
+ expanded mqt.wd1.myworkdayjobs.com/MOMT: +0 jobs
+ expanded fortisconstruction.wd12.myworkdayjobs.com/Fortis-Careers: +2 jobs
+   429 rate limited, waiting 15s...
+ expanded avav.wd1.myworkdayjobs.com/AVAV: +5 jobs
+Traceback (most recent call last):
+  File "/Volumes/Seagate/Claudes/ATS/Workday/02_Import_Workday_Sites_From_Google_HTML/import_workday_sites.py", line 150, in <module>
+    main()
+    ~~~~^^
+  File "/Volumes/Seagate/Claudes/ATS/Workday/02_Import_Workday_Sites_From_Google_HTML/import_workday_sites.py", line 141, in main
+    n = expand_site(con, site, terms, settings)
+  File "/Volumes/Seagate/Claudes/ATS/Workday/02_Import_Workday_Sites_From_Google_HTML/import_workday_sites.py", line 81, in expand_site
+    url = site["base_url"] + p["externalPath"].split("/apply")[0]
+                             ~^^^^^^^^^^^^^^^^
+KeyError: 'externalPath'
+
+=== Pull finished in 34 min ===
+New companies: 20 (now 159)
+New jobs listed: 2681 (now 9352)
+New jobs you can apply to: 618 (queue now 661; run 00_Run_Full_Pipeline to apply)
+2026-12-09 05:04:29 pull finished: New companies: 20 | new jobs: 2681 | companies refreshed: 63 of 155 | pending jobs: 8321
+================ 2026-12-10 04:30:06 scheduled ATS pull (hard stop 45 min)
+Before: 159 companies, 9352 jobs, 8179 pending, 423 you can apply to
+
+--- run_searches_in_brave.py 
+5 queries on brave, up to 1 page(s) each
+
+>> site:myworkdayjobs.com "Delivery Manager" "India"
+   page 1: 11 Workday links -> Workday-Search - site_myworkdayjobs.com _Delivery Manager_ _India_ - brave p1 (10_12_2026 04_30_21).html
+   pausing 50s
+
+>> site:myworkdayjobs.com "Operations Manager" "Pune"
+   page 1: 10 Workday links -> Workday-Search - site_myworkdayjobs.com _Operations Manager_ _Pune_ - brave p1 (10_12_2026 04_31_20).html
+   pausing 97s
+
+>> site:myworkdayjobs.com "Operations Manager" "Bengaluru"
+   page 1: 10 Workday links -> Workday-Search - site_myworkdayjobs.com _Operations Manager_ _Bengaluru_ - brave p1 (10_12_2026 04_33_07).html
+   pausing 92s
+
+>> site:myworkdayjobs.com "Operations Manager" "Hyderabad"
+   page 1: 10 Workday links -> Workday-Search - site_myworkdayjobs.com _Operations Manager_ _Hyderabad_ - brave p1 (10_12_2026 04_34_48).html
+   pausing 85s
+
+>> site:myworkdayjobs.com "Operations Manager" "Mumbai"
+   page 1: 10 Workday links -> Workday-Search - site_myworkdayjobs.com _Operations Manager_ _Mumbai_ - brave p1 (10_12_2026 04_36_22).html
+
+Saved 5 result page(s) to downloaded\.
+Next: run the pipeline (RUN_00 ... LIVE or DRY_RUN) to import and apply.
+
+--- import_workday_sites.py --expand-all
+05:15:12 HARD STOP after 45 min - stopping the pull (progress is saved).
+2026-12-10 05:15:20 pull finished: New companies: 21 | new jobs: 589 | companies refreshed: 14 of 176 (hard stop at 45 min) | pending jobs: 8768
+================ 2026-12-11 04:30:08 scheduled ATS pull (hard stop 45 min)
+Before: 180 companies, 10203 jobs, 8986 pending, 475 you can apply to
+
+--- run_searches_in_brave.py 
+5 queries on brave, up to 1 page(s) each
+
+>> site:myworkdayjobs.com "Operations Manager" "India"
+   page 1: 11 Workday links -> Workday-Search - site_myworkdayjobs.com _Operations Manager_ _India_ - brave p1 (11_12_2026 04_30_22).html
+   pausing 88s
+
+>> site:myworkdayjobs.com "Technology Manager" "Pune"
+   page 1: 10 Workday links -> Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Pune_ - brave p1 (11_12_2026 04_31_59).html
+   pausing 99s
+
+>> site:myworkdayjobs.com "Technology Manager" "Bengaluru"
+   page 1: 10 Workday links -> Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Bengaluru_ - brave p1 (11_12_2026 04_33_48).html
+   pausing 67s
+
+>> site:myworkdayjobs.com "Technology Manager" "Hyderabad"
+   page 1: 10 Workday links -> Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Hyderabad_ - brave p1 (11_12_2026 04_35_05).html
+   pausing 118s
+
+>> site:myworkdayjobs.com "Technology Manager" "Mumbai"
+   page 1: 10 Workday links -> Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Mumbai_ - brave p1 (11_12_2026 04_37_12).html
+
+Saved 5 result page(s) to downloaded\.
+Next: run the pipeline (RUN_00 ... LIVE or DRY_RUN) to import and apply.
+
+--- import_workday_sites.py --expand-all
+05:15:13 HARD STOP after 45 min - stopping the pull (progress is saved).
+2026-12-11 05:15:22 pull finished: New companies: 5 | new jobs: 233 | companies refreshed: 4 of 180 (hard stop at 45 min) | pending jobs: 9219
+================ 2026-12-12 04:30:08 scheduled ATS pull (hard stop 45 min)
+Before: 195 companies, 10489 jobs, 9235 pending, 419 you can apply to
+
+--- run_searches_in_brave.py 
+5 queries on brave, up to 1 page(s) each
+
+>> site:myworkdayjobs.com "Technology Manager" "India"
+   page 1: 10 Workday links -> Workday-Search - site_myworkdayjobs.com _Technology Manager_ _India_ - brave p1 (12_12_2026 04_30_25).html
+   pausing 70s
+
+>> site:myworkdayjobs.com "Head of Delivery" "Pune"
+   page 1: 11 Workday links -> Workday-Search - site_myworkdayjobs.com _Head of Delivery_ _Pune_ - brave p1 (12_12_2026 04_31_44).html
+   pausing 78s
+
+>> site:myworkdayjobs.com "Head of Delivery" "Bengaluru"
+   page 1: 11 Workday links -> Workday-Search - site_myworkdayjobs.com _Head of Delivery_ _Bengaluru_ - brave p1 (12_12_2026 04_33_12).html
+   pausing 85s
+
+>> site:myworkdayjobs.com "Head of Delivery" "Hyderabad"
+   page 1: 10 Workday links -> Workday-Search - site_myworkdayjobs.com _Head of Delivery_ _Hyderabad_ - brave p1 (12_12_2026 04_34_46).html
+   pausing 64s
+
+>> site:myworkdayjobs.com "Head of Delivery" "Mumbai"
+   page 1: 10 Workday links -> Workday-Search - site_myworkdayjobs.com _Head of Delivery_ _Mumbai_ - brave p1 (12_12_2026 04_35_59).html
+
+Saved 5 result page(s) to downloaded\.
+Next: run the pipeline (RUN_00 ... LIVE or DRY_RUN) to import and apply.
+
+--- import_workday_sites.py --expand-all
+Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Pune_ - brave p1 (11_12_2026 04_31_59).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Bengaluru_ - brave p1 (11_12_2026 04_33_48).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Mumbai_ - brave p1 (11_12_2026 04_37_12).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+Workday-Search - site_myworkdayjobs.com _Technology Manager_ _India_ - brave p1 (12_12_2026 04_30_25).html: 5 urls, 5 sites (2 new), 0 new jobs
+Workday-Search - site_myworkdayjobs.com _Head of Delivery_ _Pune_ - brave p1 (12_12_2026 04_31_44).html: 16 urls, 16 sites (4 new), 0 new jobs
+Workday-Search - site_myworkdayjobs.com _Head of Delivery_ _Bengaluru_ - brave p1 (12_12_2026 04_33_12).html: 16 urls, 16 sites (4 new), 0 new jobs
+Workday-Search - site_myworkdayjobs.com _Head of Delivery_ _Hyderabad_ - brave p1 (12_12_2026 04_34_46).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+Workday-Search - site_myworkdayjobs.com _Head of Delivery_ _Mumbai_ - brave p1 (12_12_2026 04_35_59).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+   ! zelis.wd1.myworkdayjobs.com/ZelisCareers: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded zelis.wd1.myworkdayjobs.com/ZelisCareers: +0 jobs
+   ! outsystems.wd5.myworkdayjobs.com/OutSystems: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded outsystems.wd5.myworkdayjobs.com/OutSystems: +0 jobs
+ expanded fractal.wd1.myworkdayjobs.com/Careers: +52 jobs
+ expanded marvell.wd1.myworkdayjobs.com/MarvellCareers: +43 jobs
+ expanded billgosling.wd5.myworkdayjobs.com/Global: +36 jobs
+ expanded dedalus.wd3.myworkdayjobs.com/External: +33 jobs
+ expanded salesforce.wd12.myworkdayjobs.com/External_Career_Site: +63 jobs
+ expanded hpe.wd5.myworkdayjobs.com/Jobsathpe: +116 jobs
+ expanded mufgub.wd3.myworkdayjobs.com/MUFG-Careers: +95 jobs
+ expanded epicorsoftware.wd5.myworkdayjobs.com/epicorjobs: +27 jobs
+ expanded db.wd3.myworkdayjobs.com/DBWebsite: +105 jobs
+   429 rate limited, waiting 15s...
+ expanded lighting.wd3.myworkdayjobs.com/jobs-and-careers: +69 jobs
+   ! otis.wd5.myworkdayjobs.com/REC_Ext_Gateway: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded otis.wd5.myworkdayjobs.com/REC_Ext_Gateway: +0 jobs
+   ! cotality.wd5.myworkdayjobs.com/ACQ: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded cotality.wd5.myworkdayjobs.com/ACQ: +0 jobs
+ expanded airasia.wd3.myworkdayjobs.com/Careers: +58 jobs
+ expanded unitedliving.wd502.myworkdayjobs.com/United-Infrastructure-Careers: +77 jobs
+ expanded altera.wd1.myworkdayjobs.com/Altera: +26 jobs
+ expanded pzcussons.wd3.myworkdayjobs.com/CareersPZCussons: +17 jobs
+ expanded bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_INDIA: +34 jobs
+ expanded accenture.wd103.myworkdayjobs.com/AccentureCareers: +118 jobs
+   ! takeda.wd3.myworkdayjobs.com/External: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded takeda.wd3.myworkdayjobs.com/External: +0 jobs
+ expanded chevron.wd5.myworkdayjobs.com/jobs: +11 jobs
+ expanded roberthalf.wd1.myworkdayjobs.com/roberthalfcareers: +1 jobs
+ expanded adobe.wd5.myworkdayjobs.com/external_experienced: +9 jobs
+ expanded ptc.wd1.myworkdayjobs.com/PTC: +9 jobs
+ expanded ntrs.wd1.myworkdayjobs.com/northerntrust: +10 jobs
+   429 rate limited, waiting 15s...
+ expanded jci.wd5.myworkdayjobs.com/JCI: +41 jobs
+   429 rate limited, waiting 15s...
+ expanded visa.wd5.myworkdayjobs.com/Visa: +40 jobs
+ expanded intel.wd1.myworkdayjobs.com/External: +17 jobs
+ expanded bah.wd1.myworkdayjobs.com/BAH_Jobs: +11 jobs
+ expanded cardinalhealth.wd1.myworkdayjobs.com/ext: +8 jobs
+Traceback (most recent call last):
+  File "/Volumes/Seagate/Claudes/ATS/Workday/02_Import_Workday_Sites_From_Google_HTML/import_workday_sites.py", line 151, in <module>
+    main()
+    ~~~~^^
+  File "/Volumes/Seagate/Claudes/ATS/Workday/02_Import_Workday_Sites_From_Google_HTML/import_workday_sites.py", line 142, in main
+    n = expand_site(con, site, terms, settings)
+  File "/Volumes/Seagate/Claudes/ATS/Workday/02_Import_Workday_Sites_From_Google_HTML/import_workday_sites.py", line 82, in expand_site
+    url = site["base_url"] + p["externalPath"].split("/apply")[0]
+                             ~^^^^^^^^^^^^^^^^
+KeyError: 'externalPath'
+
+=== Pull finished in 41 min ===
+New companies: 10 (now 205)
+New jobs listed: 1126 (now 11615)
+New jobs you can apply to: 241 (queue now 660; run 00_Run_Full_Pipeline to apply)
+2026-12-12 05:11:44 pull finished: New companies: 10 | new jobs: 1126 | companies refreshed: 26 of 200 | pending jobs: 10361
+================ 2026-12-13 04:30:09 scheduled ATS pull (hard stop 45 min)
+Before: 205 companies, 11615 jobs, 10352 pending, 644 you can apply to
+
+--- run_searches_in_brave.py 
+5 queries on brave, up to 1 page(s) each
+
+>> site:myworkdayjobs.com "Head of Delivery" "India"
+   page 1: 10 Workday links -> Workday-Search - site_myworkdayjobs.com _Head of Delivery_ _India_ - brave p1 (13_12_2026 04_30_24).html
+   pausing 107s
+
+>> site:myworkdayjobs.com "Product Manager" "Pune"
+   page 1: 11 Workday links -> Workday-Search - site_myworkdayjobs.com _Product Manager_ _Pune_ - brave p1 (13_12_2026 04_32_20).html
+   pausing 57s
+
+>> site:myworkdayjobs.com "Product Manager" "Bengaluru"
+   page 1: 11 Workday links -> Workday-Search - site_myworkdayjobs.com _Product Manager_ _Bengaluru_ - brave p1 (13_12_2026 04_33_26).html
+   pausing 65s
+
+>> site:myworkdayjobs.com "Product Manager" "Hyderabad"
+   page 1: 11 Workday links -> Workday-Search - site_myworkdayjobs.com _Product Manager_ _Hyderabad_ - brave p1 (13_12_2026 04_34_41).html
+   pausing 104s
+
+>> site:myworkdayjobs.com "Product Manager" "Mumbai"
+   page 1: 11 Workday links -> Workday-Search - site_myworkdayjobs.com _Product Manager_ _Mumbai_ - brave p1 (13_12_2026 04_36_34).html
+
+Saved 5 result page(s) to downloaded\.
+Next: run the pipeline (RUN_00 ... LIVE or DRY_RUN) to import and apply.
+
+--- import_workday_sites.py --expand-all
+05:15:14 HARD STOP after 45 min - stopping the pull (progress is saved).
+2026-12-13 05:15:19 pull finished: New companies: 30 | new jobs: 1451 | companies refreshed: 30 of 230 (hard stop at 45 min) | pending jobs: 11803
+================ 2026-12-14 04:30:06 scheduled ATS pull (hard stop 45 min)
+Before: 237 companies, 13071 jobs, 11752 pending, 899 you can apply to
+
+--- run_searches_in_brave.py 
+1 queries on brave, up to 1 page(s) each
+
+>> site:myworkdayjobs.com "Product Manager" "India"
+   page 1: 11 Workday links -> Workday-Search - site_myworkdayjobs.com _Product Manager_ _India_ - brave p1 (14_12_2026 04_30_21).html
+
+Saved 1 result page(s) to downloaded\.
+Next: run the pipeline (RUN_00 ... LIVE or DRY_RUN) to import and apply.
+
+--- import_workday_sites.py --expand-all
+05:15:11 HARD STOP after 45 min - stopping the pull (progress is saved).
+2026-12-14 05:15:17 pull finished: New companies: 9 | new jobs: 1027 | companies refreshed: 36 of 241 (hard stop at 45 min) | pending jobs: 12779
+================ 2026-12-15 04:30:06 scheduled ATS pull (hard stop 45 min)
+Before: 247 companies, 14099 jobs, 12730 pending, 958 you can apply to
+
+--- run_searches_in_brave.py 
+5 queries on brave, up to 1 page(s) each
+
+>> site:myworkdayjobs.com "Program Manager"
+   page 1: 11 Workday links -> Workday-Search - site_myworkdayjobs.com _Program Manager_ - brave p1 (15_12_2026 04_30_22).html
+   pausing 93s
+
+>> site:myworkdayjobs.com "Delivery Manager"
+   CAPTCHA / bot check - stopping the whole run (not solved by policy)
+
+Saved 1 result page(s) to downloaded\. STOPPED at a captcha.
+Next: run the pipeline (RUN_00 ... LIVE or DRY_RUN) to import and apply.
+
+--- import_workday_sites.py --expand-all
+05:15:10 HARD STOP after 45 min - stopping the pull (progress is saved).
+2026-12-15 05:15:16 pull finished: New companies: 6 | new jobs: 707 | companies refreshed: 32 of 248 (hard stop at 45 min) | pending jobs: 13437
+================ 2026-12-16 04:30:04 scheduled ATS pull (hard stop 45 min)
+Before: 256 companies, 14813 jobs, 13400 pending, 975 you can apply to
+
+--- run_searches_in_brave.py 
+4 queries on brave, up to 1 page(s) each
+
+>> site:myworkdayjobs.com "Delivery Manager"
+   page 1: 11 Workday links -> Workday-Search - site_myworkdayjobs.com _Delivery Manager_ - brave p1 (16_12_2026 04_30_18).html
+   pausing 60s
+
+>> site:myworkdayjobs.com "Operations Manager"
+   CAPTCHA / bot check - stopping the whole run (not solved by policy)
+
+Saved 1 result page(s) to downloaded\. STOPPED at a captcha.
+Next: run the pipeline (RUN_00 ... LIVE or DRY_RUN) to import and apply.
+
+--- import_workday_sites.py --expand-all
+Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Pune_ - brave p1 (11_12_2026 04_31_59).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Bengaluru_ - brave p1 (11_12_2026 04_33_48).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Mumbai_ - brave p1 (11_12_2026 04_37_12).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+Workday-Search - site_myworkdayjobs.com _Head of Delivery_ _Hyderabad_ - brave p1 (12_12_2026 04_34_46).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+Workday-Search - site_myworkdayjobs.com _Head of Delivery_ _Mumbai_ - brave p1 (12_12_2026 04_35_59).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+Workday-Search - site_myworkdayjobs.com _Delivery Manager_ - brave p1 (16_12_2026 04_30_18).html: 17 urls, 17 sites (0 new), 0 new jobs
+   ! zelis.wd1.myworkdayjobs.com/ZelisCareers: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded zelis.wd1.myworkdayjobs.com/ZelisCareers: +0 jobs
+   ! outsystems.wd5.myworkdayjobs.com/OutSystems: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded outsystems.wd5.myworkdayjobs.com/OutSystems: +0 jobs
+   429 rate limited, waiting 15s...
+   ! otis.wd5.myworkdayjobs.com/REC_Ext_Gateway: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded otis.wd5.myworkdayjobs.com/REC_Ext_Gateway: +0 jobs
+   429 rate limited, waiting 15s...
+   429 rate limited, waiting 60s...
+   ! cotality.wd5.myworkdayjobs.com/ACQ: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded cotality.wd5.myworkdayjobs.com/ACQ: +0 jobs
+   ! takeda.wd3.myworkdayjobs.com/External: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded takeda.wd3.myworkdayjobs.com/External: +0 jobs
+   ! walmart.wd5.myworkdayjobs.com/WalmartExternal: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded walmart.wd5.myworkdayjobs.com/WalmartExternal: +0 jobs
+   429 rate limited, waiting 15s...
+   429 rate limited, waiting 60s...
+   429 rate limited, waiting 15s...
+   429 rate limited, waiting 15s...
+   429 rate limited, waiting 60s...
+ expanded kenvue.wd5.myworkdayjobs.com/kenvue: +48 jobs
+ expanded fortrea.wd1.myworkdayjobs.com/Fortrea: +61 jobs
+ expanded xylem.wd5.myworkdayjobs.com/xylem-careers: +73 jobs
+   ! umd.wd1.myworkdayjobs.com/UMCP: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded umd.wd1.myworkdayjobs.com/UMCP: +0 jobs
+ expanded allegion.wd5.myworkdayjobs.com/careers: +9 jobs
+ expanded sbmmanagement.wd108.myworkdayjobs.com/SBM: +10 jobs
+ expanded acquireai.wd102.myworkdayjobs.com/Acquire: +8 jobs
+ expanded jcrew.wd1.myworkdayjobs.com/JCrewCareers: +29 jobs
+Traceback (most recent call last):
+  File "/Volumes/Seagate/Claudes/ATS/Workday/02_Import_Workday_Sites_From_Google_HTML/import_workday_sites.py", line 151, in <module>
+    main()
+    ~~~~^^
+  File "/Volumes/Seagate/Claudes/ATS/Workday/02_Import_Workday_Sites_From_Google_HTML/import_workday_sites.py", line 142, in main
+    n = expand_site(con, site, terms, settings)
+  File "/Volumes/Seagate/Claudes/ATS/Workday/02_Import_Workday_Sites_From_Google_HTML/import_workday_sites.py", line 82, in expand_site
+    url = site["base_url"] + p["externalPath"].split("/apply")[0]
+                             ~^^^^^^^^^^^^^^^^
+KeyError: 'externalPath'
+
+=== Pull finished in 25 min ===
+New companies: 0 (now 256)
+New jobs listed: 238 (now 15051)
+New jobs you can apply to: 37 (queue now 1012; run 00_Run_Full_Pipeline to apply)
+2026-12-16 04:55:27 pull finished: New companies: 0 | new jobs: 238 | companies refreshed: 7 of 251 | pending jobs: 13638
+================ 2026-12-17 04:30:05 scheduled ATS pull (hard stop 45 min)
+Before: 259 companies, 15058 jobs, 13600 pending, 959 you can apply to
+
+--- run_searches_in_brave.py 
+5 queries on brave, up to 1 page(s) each
+
+>> site:myworkdayjobs.com "Operations Manager"
+   CAPTCHA / bot check - stopping the whole run (not solved by policy)
+
+Saved 0 result page(s) to downloaded\. STOPPED at a captcha.
+Next: run the pipeline (RUN_00 ... LIVE or DRY_RUN) to import and apply.
+
+--- import_workday_sites.py --expand-all
+05:15:10 HARD STOP after 45 min - stopping the pull (progress is saved).
+2026-12-17 05:15:16 pull finished: New companies: 0 | new jobs: 743 | companies refreshed: 36 of 254 (hard stop at 45 min) | pending jobs: 14343
+================ 2026-12-18 04:30:05 scheduled ATS pull (hard stop 45 min)
+Before: 260 companies, 15806 jobs, 14337 pending, 1006 you can apply to
+
+--- run_searches_in_brave.py 
+5 queries on brave, up to 1 page(s) each
+
+>> site:myworkdayjobs.com "Operations Manager"
+   page 1: 11 Workday links -> Workday-Search - site_myworkdayjobs.com _Operations Manager_ - brave p1 (18_12_2026 04_30_19).html
+   pausing 88s
+
+>> site:myworkdayjobs.com "Technology Manager"
+   page 1: 10 Workday links -> Workday-Search - site_myworkdayjobs.com _Technology Manager_ - brave p1 (18_12_2026 04_31_56).html
+   pausing 50s
+
+>> site:myworkdayjobs.com "Head of Delivery"
+   page 1: 10 Workday links -> Workday-Search - site_myworkdayjobs.com _Head of Delivery_ - brave p1 (18_12_2026 04_32_55).html
+   pausing 52s
+
+>> site:myworkdayjobs.com "Product Manager"
+   page 1: 11 Workday links -> Workday-Search - site_myworkdayjobs.com _Product Manager_ - brave p1 (18_12_2026 04_33_57).html
+   pausing 67s
+
+>> site:myworkdayjobs.com "Program Manager" "Pune"
+   CAPTCHA / bot check - stopping the whole run (not solved by policy)
+
+Saved 4 result page(s) to downloaded\. STOPPED at a captcha.
+Next: run the pipeline (RUN_00 ... LIVE or DRY_RUN) to import and apply.
+
+--- import_workday_sites.py --expand-all
+05:15:10 HARD STOP after 45 min - stopping the pull (progress is saved).
+2026-12-18 05:15:16 pull finished: New companies: 22 | new jobs: 149 | companies refreshed: 2 of 277 (hard stop at 45 min) | pending jobs: 14486
+================ 2026-12-19 04:30:06 scheduled ATS pull (hard stop 45 min)
+Before: 282 companies, 17084 jobs, 15566 pending, 1142 you can apply to
+
+--- run_searches_in_brave.py 
+5 queries on brave, up to 1 page(s) each
+
+>> site:myworkdayjobs.com "Program Manager" "Pune"
+   CAPTCHA / bot check - stopping the whole run (not solved by policy)
+
+Saved 0 result page(s) to downloaded\. STOPPED at a captcha.
+Next: run the pipeline (RUN_00 ... LIVE or DRY_RUN) to import and apply.
+
+--- import_workday_sites.py --expand-all
+Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Pune_ - brave p1 (11_12_2026 04_31_59).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Bengaluru_ - brave p1 (11_12_2026 04_33_48).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Mumbai_ - brave p1 (11_12_2026 04_37_12).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+Workday-Search - site_myworkdayjobs.com _Head of Delivery_ _Hyderabad_ - brave p1 (12_12_2026 04_34_46).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+Workday-Search - site_myworkdayjobs.com _Head of Delivery_ _Mumbai_ - brave p1 (12_12_2026 04_35_59).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+   ! zelis.wd1.myworkdayjobs.com/ZelisCareers: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded zelis.wd1.myworkdayjobs.com/ZelisCareers: +0 jobs
+   ! outsystems.wd5.myworkdayjobs.com/OutSystems: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded outsystems.wd5.myworkdayjobs.com/OutSystems: +0 jobs
+   ! otis.wd5.myworkdayjobs.com/REC_Ext_Gateway: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded otis.wd5.myworkdayjobs.com/REC_Ext_Gateway: +0 jobs
+   ! cotality.wd5.myworkdayjobs.com/ACQ: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded cotality.wd5.myworkdayjobs.com/ACQ: +0 jobs
+   ! takeda.wd3.myworkdayjobs.com/External: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded takeda.wd3.myworkdayjobs.com/External: +0 jobs
+   ! walmart.wd5.myworkdayjobs.com/WalmartExternal: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded walmart.wd5.myworkdayjobs.com/WalmartExternal: +0 jobs
+   ! umd.wd1.myworkdayjobs.com/UMCP: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded umd.wd1.myworkdayjobs.com/UMCP: +0 jobs
+ expanded talentmanagementsolution.wd3.myworkdayjobs.com/Computrition-Careers: +0 jobs
+ expanded manulife.wd3.myworkdayjobs.com/MFCJH_Jobs: +39 jobs
+ expanded fuze.wd1.myworkdayjobs.com/FuzeHealthCareerSite: +7 jobs
+ expanded thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site: +39 jobs
+ expanded zeissgroup.wd3.myworkdayjobs.com/External: +54 jobs
+ expanded caresource.wd1.myworkdayjobs.com/CareSource: +14 jobs
+ expanded lseg.wd3.myworkdayjobs.com/Careers: +37 jobs
+ expanded veradigm.wd12.myworkdayjobs.com/VR: +12 jobs
+ expanded rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation: +26 jobs
+ expanded jadeglobal.wd5.myworkdayjobs.com/Jade_Careers: +5 jobs
+ expanded tsys.wd1.myworkdayjobs.com/TSYS: +46 jobs
+ expanded sensata.wd1.myworkdayjobs.com/Sensata-Careers: +11 jobs
+ expanded miqdigital.wd3.myworkdayjobs.com/MiQ_Careers: +10 jobs
+Traceback (most recent call last):
+  File "/Volumes/Seagate/Claudes/ATS/Workday/02_Import_Workday_Sites_From_Google_HTML/import_workday_sites.py", line 151, in <module>
+    main()
+    ~~~~^^
+  File "/Volumes/Seagate/Claudes/ATS/Workday/02_Import_Workday_Sites_From_Google_HTML/import_workday_sites.py", line 142, in main
+    n = expand_site(con, site, terms, settings)
+  File "/Volumes/Seagate/Claudes/ATS/Workday/02_Import_Workday_Sites_From_Google_HTML/import_workday_sites.py", line 82, in expand_site
+    url = site["base_url"] + p["externalPath"].split("/apply")[0]
+                             ~^^^^^^^^^^^^^^^^
+KeyError: 'externalPath'
+
+=== Pull finished in 15 min ===
+New companies: 0 (now 282)
+New jobs listed: 300 (now 17384)
+New jobs you can apply to: 31 (queue now 1173; run 00_Run_Full_Pipeline to apply)
+2026-12-19 04:45:18 pull finished: New companies: 0 | new jobs: 300 | companies refreshed: 13 of 277 | pending jobs: 15866
+================ 2026-12-20 04:30:05 scheduled ATS pull (hard stop 45 min)
+Before: 282 companies, 17386 jobs, 15868 pending, 1174 you can apply to
+
+--- run_searches_in_brave.py 
+5 queries on brave, up to 1 page(s) each
+
+>> site:myworkdayjobs.com "Program Manager" "Pune"
+   CAPTCHA / bot check - stopping the whole run (not solved by policy)
+
+Saved 0 result page(s) to downloaded\. STOPPED at a captcha.
+Next: run the pipeline (RUN_00 ... LIVE or DRY_RUN) to import and apply.
+
+--- import_workday_sites.py --expand-all
+05:15:10 HARD STOP after 45 min - stopping the pull (progress is saved).
+2026-12-20 05:15:15 pull finished: New companies: 0 | new jobs: 743 | companies refreshed: 36 of 277 (hard stop at 45 min) | pending jobs: 16611
