@@ -1,0 +1,17 @@
+{
+  "_how_to": "Copy this file to event_campaigns/<short_name>.json, edit the fields below, then double-click launchers/Run_Event_Campaign.command and pick the file. It shows two sample comments first and asks before posting anything.",
+  "id": "my_event_2027-01-15",
+  "name": "My Event, City (date)",
+  "city": "Jaipur",
+  "state": "Rajasthan",
+  "comments": 30,
+  "stop_at": "17:00",
+  "min_match_score": 0.7,
+  "event_block": "Event name, City: one-line description ✨\n📍 Venue · today, 15th January\n🎤 Featuring Artist One and Artist Two\nCurated by @organiser.handle and proudly sponsored by @placementhubofficial. Students and faculty are warmly welcome!\n🔗 https://www.instagram.com/p/POST_ID/",
+  "bridge_hint": "a special cultural evening in the city today that their students and faculty are invited to (say only that; the details follow)",
+  "forbidden_words": ["Venue word", "Artist One", "Artist Two", "Event name", "PlacementHub"],
+  "fallbacks": [
+    "What a lovely glimpse of campus life! 🌟\n\nAnd if your students and faculty are looking for something special in the city today, here's an invitation:",
+    "Wonderful to see this from your campus!\n\nThere's a special event in the city today that your students and faculty are warmly invited to:"
+  ]
+}
