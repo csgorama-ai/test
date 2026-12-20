@@ -1,0 +1,53 @@
+{
+  "result": "applied",
+  "url": "https://wd3.myworkdaysite.com/en-US/recruiting/magna/Magna/jobTasks/completed/application",
+  "job_url": "https://wd3.myworkdaysite.com/en-US/recruiting/magna/Magna/job/Newaygo-Michigan-US/Program-Manager_R00231993",
+  "title": "Program Manager",
+  "live": true,
+  "at": "2026-12-20T14:57:40",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261220_145537_wd3",
+  "fallbacks": [],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you currently employed with Magna? (If you are a current Magna employee, please use the \"Jobs Hub\" in Workday to apply for this role. If you are a current contingent/supplemental/contract worker, please select \"No\".)**",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you authorized to work lawfully in the United States*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you over the age of 18?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "What is your gender?",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your race / ethnicity?",
+      "answer": "Asian (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your Veteran status?",
+      "answer": "I AM NOT A VETERAN",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

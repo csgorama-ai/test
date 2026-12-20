@@ -1,0 +1,89 @@
+{
+  "result": "applied",
+  "url": "https://finastra.wd3.myworkdayjobs.com/en-US/FINC/jobTasks/completed/application",
+  "job_url": "https://finastra.wd3.myworkdayjobs.com/en-US/FINC/job/Atlanta/Senior-Project-Manager_REQ0726_0037906",
+  "title": "Senior Project Manager",
+  "live": true,
+  "at": "2026-12-11T16:21:25",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261211_161917_finastra",
+  "fallbacks": [
+    "What is your current U.S. work authorization status?* -> U.S. Citizen",
+    "Do you have a relative or are in a relationship with someone already working at Finastra.*  -> No",
+    "By proceeding with this application, you confirm that the responses provided to the questions above are accurate and tru -> Yes, I affirm the above statement.",
+    "Do you request to\u00a0opt-out\u00a0of the use of artificial intelligence in the recruitment process?* -> I do not wish to opt out",
+    "Do you agree to be contacted in future if you are a good fit for another role?* -> Yes, I agree"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you currently a party to a non-compete or similar agreement that may prevent/limit your hiring by Finastra?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "What is your current U.S. work authorization status?*",
+      "answer": "U.S. Citizen",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you authorized to work in the country you are applying?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Will you now or in the future require sponsorship for employment in the country you are applying?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have a relative or are in a relationship with someone already working at Finastra.*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "If Hired, are you willing to relocate to Job location posted on your own expenses?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "By proceeding with this application, you confirm that the responses provided to the questions above are accurate and truthful. You acknowledge that you will be required to provide supporting documentation during the recruitment process to verify this information. By submitting your application, you",
+      "answer": "Yes, I affirm the above statement.",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you request to opt-out of the use of artificial intelligence in the recruitment process?*",
+      "answer": "I do not wish to opt out",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you agree to be contacted in future if you are a good fit for another role?*",
+      "answer": "Yes, I agree",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Gender",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Ethnicity",
+      "answer": "Asian (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

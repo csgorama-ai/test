@@ -1,0 +1,52 @@
+{
+  "result": "applied",
+  "url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/jobTasks/completed/application",
+  "job_url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Puteaux/Project-Manager---Technical_R-060142-1",
+  "title": "Project Manager - Technical",
+  "live": true,
+  "at": "2026-12-06T09:27:45",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_092618_redhat",
+  "fallbacks": [
+    "Have you ever worked for IBM or a subsidiary of IBM?* -> No prior IBM affiliation (rule had no matching option)",
+    "Do you require work authorization to work in the country of origin for this position?* -> No",
+    "By selecting \"yes\" I certify that all information I provide to Red Hat in connection with my potential employment and th -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Have you ever worked for IBM or a subsidiary of IBM?*",
+      "answer": "No prior IBM affiliation",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Do you hold any work authorization outside of your current location?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Do you require work authorization to work in the country of origin for this position?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you willing to relocate?",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "By selecting \"yes\" I certify that all information I provide to Red Hat in connection with my potential employment and thereafter is, and will be, true and accurate to the best of my knowledge.*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    }
+  ]
+}

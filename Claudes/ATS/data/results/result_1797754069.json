@@ -1,0 +1,55 @@
+{
+  "result": "applied",
+  "url": "https://web.wd1.myworkdayjobs.com/en-US/ExternalCareerSite/jobTasks/completed/application",
+  "job_url": "https://web.wd1.myworkdayjobs.com/en-US/ExternalCareerSite/job/United-States---Remote/Senior-Product-Manager_R15351",
+  "title": "Senior Product Manager",
+  "live": true,
+  "at": "2026-12-20T13:37:49",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261220_133511_web",
+  "fallbacks": [
+    "Do you foresee any change to your work authorization status?* -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Have you ever been employed by Newfold Digital (or any of its subsidararies) as an employee, temporary employee, contractor, or intern?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you subject to any restrictive covenants from prior employment, such as agreements to protect confidential or proprietary information or non competition/non-solicitation agreements?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "What are your salary expectations?",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Are you currently legally authorized to work in the location where you are applying to the job?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you foresee any change to your work authorization status?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

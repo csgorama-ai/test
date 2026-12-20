@@ -1,0 +1,61 @@
+{
+  "result": "needs_review",
+  "why": "unanswered required questions: If you have previously worked for, been on assignment with, or provided services to Manulife, John H (expected option 'I have not worked' not found)",
+  "job_url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Quezon-City/Business-Program-Manager_JR26120153",
+  "title": "Business Program Manager",
+  "live": true,
+  "at": "2026-12-09T14:29:24",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261209_142822_manulife",
+  "fallbacks": [
+    "Are you located or applying to a role in Canada or the UK?* -> Yes",
+    "Do you currently hold or have you ever held any licenses or registrations relevant to the financial services industry?* -> Yes"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Is there any provision of a contract (such as non-compete, non-solicit or conflict of interest provision) or other obligation that would interfere with your ability to accept or perform this role)*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you legally authorized to work in the country in which this position is located?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have any relatives currently employed by Manulife or John Hancock? (Candidates for employment in West Virginia should not respond to this inquiry)*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you located or applying to a role in Canada or the UK?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you currently hold or have you ever held any licenses or registrations relevant to the financial services industry?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "If you have previously worked for, been on assignment with, or provided services to Manulife, John Hancock and/or its subsidiaries or affiliates, please indicate in what capacity. (Note: if you have not previously worked for, been on assignment with, or provided services to Manulife, John Hancock an",
+      "answer": "",
+      "source": "UNANSWERED"
+    }
+  ]
+}

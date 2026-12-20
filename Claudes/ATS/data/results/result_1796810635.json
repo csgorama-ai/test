@@ -1,0 +1,89 @@
+{
+  "result": "applied",
+  "url": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/jobTasks/completed/application",
+  "job_url": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Milwaukee-Wisconsin-United-States/RDO-Governance---Value-Delivery-Manager_R26-8546",
+  "title": "RDO Governance & Value Delivery Manager",
+  "live": true,
+  "at": "2026-12-09T15:33:54",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261209_153226_rockwellautomation",
+  "fallbacks": [
+    "Are you authorized to work lawfully in the country to which you are applying?* -> Yes, I am authorized to work lawfully in the country to which I am applying. (rule had no matching option)",
+    "Will you now or in the future require sponsorship for an employment-based visa status?* -> No, I will not require sponsorship for an employment-based visa status. (rule had no matching option)",
+    "Are you at least 18 years of age?* -> Yes, I am at least 18 years of age. (rule had no matching option)",
+    "Do you meet the basic/essential qualifications required for this role?* -> Yes, I do meet the basic/essential qualifications",
+    "Select your preference to receive notification updates regarding the application journey for the position you are curren -> Email only"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you authorized to work lawfully in the country to which you are applying?*",
+      "answer": "Yes, I am authorized to work lawfully in the country to which I am applying.",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Will you now or in the future require sponsorship for an employment-based visa status?*",
+      "answer": "No, I will not require sponsorship for an employment-based visa status.",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Are you at least 18 years of age?*",
+      "answer": "Yes, I am at least 18 years of age.",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Are you willing to relocate?*",
+      "answer": "Yes, I am willing to relocate.",
+      "source": "rule"
+    },
+    {
+      "question": "Do you meet the basic/essential qualifications required for this role?*",
+      "answer": "Yes, I do meet the basic/essential qualifications",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you willing to travel? If so, how much?",
+      "answer": "Yes, I am willing to travel between 25% to 50%.",
+      "source": "rule"
+    },
+    {
+      "question": "Select your preference to receive notification updates regarding the application journey for the position you are currently applying for. Your consent is not a condition of your application or your employment. Message and data rates may apply.*",
+      "answer": "Email only",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please confirm your veteran status:*",
+      "answer": "I identify as a Veteran, just not a Protected Veteran.",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your gender:*",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your race:*",
+      "answer": "Asian (Not Hispanic or Latino) (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Are you Hispanic or Latino?",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

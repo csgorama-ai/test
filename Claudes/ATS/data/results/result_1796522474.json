@@ -1,0 +1,107 @@
+{
+  "result": "applied",
+  "url": "https://shi.wd12.myworkdayjobs.com/en-US/shicareers/jobTasks/completed/application",
+  "job_url": "https://shi.wd12.myworkdayjobs.com/en-US/shicareers/job/London-United-Kingdom/Director---Risk-Management_JR3577",
+  "title": "Director - Risk Management",
+  "live": true,
+  "at": "2026-12-06T07:31:14",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_072938_shi",
+  "fallbacks": [
+    "Have you been convicted of any criminal offence which is not a \u2018spent conviction\u2019 under the -> No",
+    "Are you eligible to work in the UK?* -> No",
+    "Are you currently employed?* -> No",
+    "Have you uploaded an up-to-date version of your CV to your candidate profile? (If no, please upload this into your candi -> No",
+    "Do you have any relatives employed by us?* -> No",
+    "In connection with my application for employment, I understand and agree that background\u00a0inquiries may be requested by y -> 25",
+    "Reference #2 -> 25",
+    "Reference #3 -> 25"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Have you been convicted of any criminal offence which is not a \u2018spent conviction\u2019 under the",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you eligible to work in the UK?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you currently employed?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you uploaded an up-to-date version of your CV to your candidate profile? (If no, please upload this into your candidate profile on the previous page)*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you ever been employed by SHI?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you eligible to travel internationally without the sponsorship/support of a company?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you eligible to travel to the US without the sponsorship/support of a company?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have any relatives employed by us?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have a signed agreement with your current or previous employer that you need to abide by? (I.E. non-compete, non-solicitation, non-disclosure etc.)*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "In connection with my application for employment, I understand and agree that background inquiries may be requested by you or on your behalf that will seek information as to my character, work habits, including oral assessments of my job performance, experiences and abilities, along with reasons for",
+      "answer": "25",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Reference #2",
+      "answer": "25",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Reference #3",
+      "answer": "25",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please provide your gender.",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Please provide your race/ethnicity.",
+      "answer": "Asian - Bangladeshi (United Kingdom)",
+      "source": "rule"
+    },
+    {
+      "question": "Please provide your gender identity.",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

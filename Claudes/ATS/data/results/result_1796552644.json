@@ -1,0 +1,136 @@
+{
+  "result": "applied",
+  "url": "https://3m.wd1.myworkdayjobs.com/en-US/Search/jobTasks/completed/application",
+  "job_url": "https://3m.wd1.myworkdayjobs.com/it-IT/Search/job/CH-Langenthal/EMEA-Import-Export-Trade-Operations-Manager--m-f---_R01171858-1",
+  "title": "EMEA Import/Export Trade Operations Manager (m/f/*)",
+  "live": true,
+  "at": "2026-12-06T15:54:04",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_155222_3m",
+  "fallbacks": [
+    "Liegt Ihnen eine g\u00fcltige Arbeits- und Aufenthaltserlaubnis vor? // Do you have the right to work in  -> Ja // Yes (rule had no matching option)",
+    "Bitte geben Sie den aktuellen Status Ihrer Arbeitserlaubnis an.\u00a0// Do you have the right to work in  -> Keine Angabe // I prefer not to answer (rule had no matching option)",
+    "Unterliegen Sie einer K\u00fcndigungsfrist bei Ihrem jetztigen Arbeitgeber? // Are you subject to a notic -> Ja // Yes (rule had no matching option)",
+    "Falls es die Stelle erfordert, sind Sie im Besitz einer g\u00fcltigen Fahrerlaubnis?\u00a0 // Where the vacanc -> Ja // Yes (rule had no matching option)",
+    "Sind Sie gegenw\u00e4rtig oder waren Sie in den letzten drei Jahren bei Pricewaterhouse Coopers (PwC) besch\u00e4ftigt und haben S -> Ja // Yes",
+    "Ich best\u00e4tige, dass ich keinen vertraglichen Verpflichtungen aus meinem derzeitigen oder einem fr\u00fche -> Ja, ich best\u00e4tige dies. //Yes, I confirm. (rule had no matching option)",
+    "Liegt Ihnen eine g\u00fcltige Arbeits- und Aufenthaltserlaubnis vor? // Do you have the right to work in  -> Ja // Yes (rule had no matching option)",
+    "Bitte geben Sie den aktuellen Status Ihrer Arbeitserlaubnis an.\u00a0// Do you have the right to work in  -> Keine Angabe // I prefer not to answer (rule had no matching option)",
+    "Unterliegen Sie einer K\u00fcndigungsfrist bei Ihrem jetztigen Arbeitgeber? // Are you subject to a notic -> Ja // Yes (rule had no matching option)",
+    "Falls es die Stelle erfordert, sind Sie im Besitz einer g\u00fcltigen Fahrerlaubnis?\u00a0 // Where the vacanc -> Ja // Yes (rule had no matching option)",
+    "Ich best\u00e4tige, dass ich keinen vertraglichen Verpflichtungen aus meinem derzeitigen oder einem fr\u00fche -> Ja, ich best\u00e4tige dies. //Yes, I confirm. (rule had no matching option)",
+    "Interessenkonflikte sind Situationen, die das Urteilsverm\u00f6gen, die Objektivit\u00e4t oder die Loyalit\u00e4t g -> Ich habe den 3M Grundsatz zu Interessenkonflikten gelesen und verstanden. Ich habe keinen Interessenkonflikt zu melden. // I certify that I have read and understood and have no conflict of interest to report (rule had no matching option)"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Liegt Ihnen eine g\u00fcltige Arbeits- und Aufenthaltserlaubnis vor? // Do you have the right to work in the country in which the role you are applying for is located?*",
+      "answer": "Ja // Yes",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Bitte geben Sie den aktuellen Status Ihrer Arbeitserlaubnis an. // Do you have the right to work in the country in which the role you are applying for is located?",
+      "answer": "Keine Angabe // I prefer not to answer",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Bitte teilen Sie uns Ihre Gehaltsvorstellung mit. (Bitte geben Sie Ihre Gehaltsvorstellung pro Jahr in Landesw\u00e4hrung an. Wenn Sie auf diese Frage nicht antworten m\u00f6chten, f\u00fcgen Sie bitte \"Ich m\u00f6chte keine genaueren Angaben zu diesem Zeitpunkt t\u00e4tigen.\" ein.) // What are your salary expectations? (Pl",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Unterliegen Sie einer K\u00fcndigungsfrist bei Ihrem jetztigen Arbeitgeber? // Are you subject to a notice period with your current employer?*",
+      "answer": "Ja // Yes",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Falls zutreffend, wie lang ist die K\u00fcndigungsfrist, die Sie Ihrem derzeitigen Arbeitgeber einr\u00e4umen m\u00fcssen? (Bitte geben Sie den Zeitraum in Tagen, Wochen oder Monate entsprechend ihre Arbeitsvertrages) // If applicable, what is the notice period, that you would have to give to your current employer",
+      "answer": "15",
+      "source": "rule"
+    },
+    {
+      "question": "Falls es die Stelle erfordert, sind Sie im Besitz einer g\u00fcltigen Fahrerlaubnis? // Where the vacancy relates to the need to drive, do you have a valid Driver License?*",
+      "answer": "Ja // Yes",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Sind Sie gegenw\u00e4rtig oder waren Sie in den letzten drei Jahren bei Pricewaterhouse Coopers (PwC) besch\u00e4ftigt und haben Sie in den letzten drei Jahren Dienstleistungen f\u00fcr 3M erbracht? //*",
+      "answer": "Ja // Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Ich best\u00e4tige, dass ich keinen vertraglichen Verpflichtungen aus meinem derzeitigen oder einem fr\u00fcheren Arbeitsverh\u00e4ltnis unterliege, die einer Arbeitsaufnahme bei einer Gesellschaft des 3M Konzerns entgegen stehen, z.B. einem Wettbewerbsverbot. // I confirm that I do not have any contractual restr",
+      "answer": "Ja, ich best\u00e4tige dies. //Yes, I confirm.",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Liegt Ihnen eine g\u00fcltige Arbeits- und Aufenthaltserlaubnis vor? // Do you have the right to work in the country in which the role you are applying for is located?*",
+      "answer": "Ja // Yes",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Bitte geben Sie den aktuellen Status Ihrer Arbeitserlaubnis an. // Do you have the right to work in the country in which the role you are applying for is located?",
+      "answer": "Keine Angabe // I prefer not to answer",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Bitte teilen Sie uns Ihre Gehaltsvorstellung mit. (Bitte geben Sie Ihre Gehaltsvorstellung pro Jahr in Landesw\u00e4hrung an. Wenn Sie auf diese Frage nicht antworten m\u00f6chten, f\u00fcgen Sie bitte \"Ich m\u00f6chte keine genaueren Angaben zu diesem Zeitpunkt t\u00e4tigen.\" ein.) // What are your salary expectations? (Pl",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Unterliegen Sie einer K\u00fcndigungsfrist bei Ihrem jetztigen Arbeitgeber? // Are you subject to a notice period with your current employer?*",
+      "answer": "Ja // Yes",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Falls zutreffend, wie lang ist die K\u00fcndigungsfrist, die Sie Ihrem derzeitigen Arbeitgeber einr\u00e4umen m\u00fcssen? (Bitte geben Sie den Zeitraum in Tagen, Wochen oder Monate entsprechend ihre Arbeitsvertrages) // If applicable, what is the notice period, that you would have to give to your current employer",
+      "answer": "15",
+      "source": "rule"
+    },
+    {
+      "question": "Falls es die Stelle erfordert, sind Sie im Besitz einer g\u00fcltigen Fahrerlaubnis? // Where the vacancy relates to the need to drive, do you have a valid Driver License?*",
+      "answer": "Ja // Yes",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Ich best\u00e4tige, dass ich keinen vertraglichen Verpflichtungen aus meinem derzeitigen oder einem fr\u00fcheren Arbeitsverh\u00e4ltnis unterliege, die einer Arbeitsaufnahme bei einer Gesellschaft des 3M Konzerns entgegen stehen, z.B. einem Wettbewerbsverbot. // I confirm that I do not have any contractual restr",
+      "answer": "Ja, ich best\u00e4tige dies. //Yes, I confirm.",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Interessenkonflikte sind Situationen, die das Urteilsverm\u00f6gen, die Objektivit\u00e4t oder die Loyalit\u00e4t gegen\u00fcber 3M bei der Durchf\u00fchrung der Gesch\u00e4ftsaktivit\u00e4ten von 3M beeintr\u00e4chtigen k\u00f6nnten. Beispiele hierf\u00fcr k\u00f6nnen sein:",
+      "answer": "Ich habe den 3M Grundsatz zu Interessenkonflikten gelesen und verstanden. Ich habe keinen Interessenkonflikt zu melden. // I certify that I have read and understood and have no conflict of interest to",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

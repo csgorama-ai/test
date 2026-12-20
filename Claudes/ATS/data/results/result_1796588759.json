@@ -1,0 +1,78 @@
+{
+  "result": "skipped",
+  "why": "employer requires an online assessment ('current step 6 of 7\ntake assessment') - complete it by hand",
+  "job_url": "https://heihotels.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Marriott-Virginia-Beach-Oceanfront-Resort---Virginia-Beach-VA/Parking-Operations-Manager---Cavalier-Resort_JR120589",
+  "title": "Parking Operations Manager - Cavalier Resort",
+  "live": true,
+  "at": "2026-12-07T01:55:59",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261207_015422_heihotels",
+  "fallbacks": [
+    "Are you 17 years of age or older?* -> No",
+    "Please list any relevant systems that you have worked with in your previous roles.* -> Not applicable",
+    "Are you willing to work flexible shifts, including weekends and holidays?* -> Yes",
+    "Veterans Status* -> I IDENTIFY AS A VETERAN, JUST NOT A PROTECTED VETERAN"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Have you ever been employed by HEI Hotels and Resorts or this hotel as a permanent employee, temporary employee, contractor, or intern?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you authorized to work in the United States?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you 17 years of age or older?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What is your desired hourly rate of pay or annual salary range?*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Please list any relevant systems that you have worked with in your previous roles.*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you willing to work flexible shifts, including weekends and holidays?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Veterans Status*",
+      "answer": "I IDENTIFY AS A VETERAN, JUST NOT A PROTECTED VETERAN",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    },
+    {
+      "question": "Name*",
+      "answer": "Sandeep Jain",
+      "source": "rule"
+    },
+    {
+      "question": "Date*",
+      "answer": "today",
+      "source": "rule"
+    },
+    {
+      "question": "Please check one of the boxes below:*",
+      "answer": "I do not want to answer",
+      "source": "rule (checkbox)"
+    }
+  ]
+}

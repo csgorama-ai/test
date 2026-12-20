@@ -1,0 +1,61 @@
+{
+  "result": "needs_review",
+  "why": "stuck on 'terms' page: Errors Found | Error-Date of Birth | Error: Enter another birth date because it can't be in the future.",
+  "job_url": "https://ayvens.wd3.myworkdayjobs.com/en-US/AyvensCareers/job/Bristol-CEC/PA-to-Managing-Director_JR_10041615-1",
+  "title": "PA to Managing Director",
+  "live": true,
+  "at": "2026-12-06T06:46:50",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_064521_ayvens",
+  "fallbacks": [
+    "What salary are you looking for?* -> 0",
+    "Date of Birth* -> +60 days"
+  ],
+  "step": "terms",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "What salary are you looking for?*",
+      "answer": "0",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have the right to work in the UK?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Date of Birth*",
+      "answer": "+60 days",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Race/Ethnicity*",
+      "answer": "Prefer Not to Say (United Kingdom)",
+      "source": "rule"
+    },
+    {
+      "question": "Sexual Orientation*",
+      "answer": "Prefer not to say",
+      "source": "rule"
+    },
+    {
+      "question": "Gender Identity*",
+      "answer": "I prefer not to say",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

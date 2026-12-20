@@ -1,0 +1,46 @@
+{
+  "result": "failed",
+  "why": "TimeoutError: Locator.get_attribute: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-automation-id^='formField-']\").nth(4).locator(\"button[aria-haspopup]\").first\n",
+  "job_url": "https://smithnephew.wd5.myworkdayjobs.com/en-US/External/job/KOR---Seoul/AWM-Medical-Education-Manager_R91538",
+  "title": "AWM Medical Education Program Manager",
+  "live": true,
+  "at": "2026-12-11T14:35:47",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261211_143306_smithnephew",
+  "fallbacks": [
+    "Have you previously been considered for a role with S&N (permanent, fixed-term, interim, contractor, internship)?* -> No",
+    "Do you know, or are you connected in any way, to a HealthCare Professional that uses S&N products or services?* -> Yes"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you legally eligible to work in the country to which you are applying, now or in the future?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Have you previously been considered for a role with S&N (permanent, fixed-term, interim, contractor, internship)?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have a family member who is a Health Care Professional or government official?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you know, or are you connected in any way, to a HealthCare Professional that uses S&N products or services?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    }
+  ]
+}

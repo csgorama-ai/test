@@ -1,0 +1,66 @@
+{
+  "result": "applied",
+  "url": "https://zeissgroup.wd3.myworkdayjobs.com/en-US/External/jobTasks/completed/application",
+  "job_url": "https://zeissgroup.wd3.myworkdayjobs.com/en-US/External/job/Jena/Customer-Project-Manager-Optical-Gratings--m-w-x-_JR_1054808",
+  "title": "Customer Project Manager Optical Gratings (m/w/x)",
+  "live": true,
+  "at": "2026-12-09T14:41:30",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261209_144019_zeissgroup",
+  "fallbacks": [
+    "Are you currently a ZEISS employee?* -> Yes, if you have a ZEISS Laptop with access to your Workday account, kindly discontinue your application here and apply via your personal Workday account. Please log in, type \"Find Jobs\" in the search bar and apply to the appropriate job.",
+    "I agree that my data may be placed into a candidate pool and forwarded to other companies within the ZEISS group for con -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you currently a ZEISS employee?*",
+      "answer": "Yes, if you have a ZEISS Laptop with access to your Workday account, kindly discontinue your application here and apply via your personal Workday account. Please log in, type \"Find Jobs\" in the search",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What is your notice period?*",
+      "answer": "15",
+      "source": "rule"
+    },
+    {
+      "question": "What are your salary expectations (gross annual salary)?*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have a severe disability or equal status? Answering this question is voluntary. It serves the purpose of fulfilling the obligations under \u00a7 164 SGB IX.*",
+      "answer": "No, I do not have a severe disability or equal status.",
+      "source": "rule"
+    },
+    {
+      "question": "I agree that my data may be placed into a candidate pool and forwarded to other companies within the ZEISS group for consideration of other potential job opportunities*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Date of Birth",
+      "answer": "1966-05-24",
+      "source": "rule"
+    },
+    {
+      "question": "Primary Nationality",
+      "answer": "British Indian Ocean Territory",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

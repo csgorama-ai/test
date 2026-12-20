@@ -1,0 +1,43 @@
+{
+  "result": "failed",
+  "why": "TimeoutError: Locator.click: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-automation-id^='formField-']\").nth(3).get_by_text(\"I have not worked\").first\n",
+  "job_url": "https://nidec.wd1.myworkdayjobs.com/en-US/Nidec/job/North-AmericaUSAMissouriSt-Louis---CCP-MO/Trade-Compliance-Program-Manager----BU--US---Canada_R0018507",
+  "title": "Trade Compliance Program Manager - [BU] US & Canada",
+  "live": false,
+  "at": "2026-12-06T02:34:51",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_023321_nidec",
+  "fallbacks": [],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "Linkedin",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you legally eligible to work in the country to which you are applying?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "What are your salary expectations on an annual basis? (Please include base salary only)*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Are you willing to relocate if required by the position?*",
+      "answer": "Yes",
+      "source": "rule"
+    }
+  ]
+}

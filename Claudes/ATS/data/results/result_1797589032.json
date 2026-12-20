@@ -1,0 +1,58 @@
+{
+  "result": "failed",
+  "why": "TimeoutError: Locator.get_attribute: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-automation-id^='formField-']\").nth(6).locator(\"button[aria-haspopup]\").first\n",
+  "job_url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/Senior-Technical-Program-Manager--Zero-Trust---Cryptographic-Resilience_183209-1",
+  "title": "Senior Technical Program Manager, Zero Trust & Cryptographic Resilience",
+  "live": true,
+  "at": "2026-12-18T15:47:12",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261218_154424_vanguard",
+  "fallbacks": [
+    "If no, please provide your immigration status in the U.S.* -> Not applicable",
+    "Have you, or do you currently work for, or with Vanguard?* -> Yes",
+    "Have you ever performed temporary work for Vanguard or any of its subsidiaries?* -> Not applicable",
+    "Have you ever performed temporary work for Vanguard or any of its subsidiaries?* -> Yes"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you a U.S. citizen, lawful permanent resident, refugee, or person granted asylum?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "If no, please provide your immigration status in the U.S.*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Will you now or in the future require sponsorship for employment visa status?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Have you, or do you currently work for, or with Vanguard?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you ever performed temporary work for Vanguard or any of its subsidiaries?*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you ever performed temporary work for Vanguard or any of its subsidiaries?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    }
+  ]
+}

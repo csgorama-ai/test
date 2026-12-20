@@ -1,0 +1,60 @@
+{
+  "result": "needs_review",
+  "why": "unanswered required questions: What is your notice period?* (rule is 'number' but no text box here)",
+  "job_url": "https://ironmountain.wd5.myworkdayjobs.com/en-US/iron-mountain-jobs/job/IND--Bangalore--123-Bommasandra/Transformation---Continuous-Improvement-Specialist_J0107449",
+  "title": "Transformation & Continuous Improvement Specialist",
+  "live": true,
+  "at": "2026-12-14T14:03:10",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261214_140121_ironmountain",
+  "fallbacks": [
+    "Are you a current Iron Mountain Employee?* -> Yes (I am currently an employee) (rule had no matching option)"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you 18 years of age or older?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you legally authorized to work in this country?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you a current Iron Mountain Employee?*",
+      "answer": "Yes (I am currently an employee)",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Do you have any relatives who are employed by Iron Mountain?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "What is your notice period?*",
+      "answer": "",
+      "source": "UNANSWERED (no text box)"
+    },
+    {
+      "question": "What are your salary expectations?",
+      "answer": "8000000",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have a current and valid driver's license?",
+      "answer": "Yes",
+      "source": "rule"
+    }
+  ]
+}

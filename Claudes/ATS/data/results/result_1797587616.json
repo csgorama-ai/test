@@ -1,0 +1,50 @@
+{
+  "result": "applied",
+  "url": "https://tjx.wd1.myworkdayjobs.com/en-US/tjx_external?Job_Application_ID=ebbb9de7b82e9001da8697bde63b0000",
+  "job_url": "https://tjx.wd1.myworkdayjobs.com/en-US/tjx_external/job/Wakefield-WTY-WF11-0BE/Automation-Engineering-Manager_REQ180641",
+  "title": "Automation Engineering Manager",
+  "live": true,
+  "at": "2026-12-18T15:23:36",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261218_152129_tjx",
+  "fallbacks": [
+    "Have you ever been employed by TJX Europe (TK Maxx or Homsense)? -> No, I am not employed by TJX / TK Maxx (rule had no matching option)"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "Social Media",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Have you ever been employed by TJX Europe (TK Maxx or Homsense)?",
+      "answer": "No, I am not employed by TJX / TK Maxx",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Do you have the right to work in the UK?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "By typing my name below, I declare that, to the best of my knowledge, the information provided in this application is correct. I understand that providing any false information, or suppressing any material fact, may result in disqualification from the selection process. Where an offer has already be",
+      "answer": "Sandeep Jain",
+      "source": "rule"
+    },
+    {
+      "question": "If you\u2019re applying to a role in Northern Ireland, it is a legal requirement to indicate the community to which you belong or are perceived as TJX UK are statutorily required to collate this information in line with the Fair Employment & Treatment (NI) Order 1998. If you are not applying to a role in",
+      "answer": "Decline to Answer",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

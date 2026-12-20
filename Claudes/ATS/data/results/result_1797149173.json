@@ -1,0 +1,40 @@
+{
+  "result": "applied",
+  "url": "https://circles.wd103.myworkdayjobs.com/en-US/Circles?Job_Application_ID=45d8e25bdb3690007841149025f40000",
+  "job_url": "https://circles.wd103.myworkdayjobs.com/en-US/Circles/job/Rabat-Morocco/Technical-Client-Delivery-Manager_R-100498",
+  "title": "Technical Client Delivery Manager",
+  "live": true,
+  "at": "2026-12-13T13:36:13",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261213_133426_circles",
+  "fallbacks": [
+    "Do you require a visa to work in the country where this role is based?* -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Do you require a visa to work in the country where this role is based?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "How many years of experience do you have in your field?*",
+      "answer": "25",
+      "source": "rule"
+    },
+    {
+      "question": "Expected Annual Salary (Local Currency)*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

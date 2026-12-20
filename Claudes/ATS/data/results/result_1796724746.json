@@ -1,0 +1,60 @@
+{
+  "result": "applied",
+  "url": "https://brenntag.wd3.myworkdayjobs.com/en-US/brenntag_jobs/jobTasks/completed/application",
+  "job_url": "https://brenntag.wd3.myworkdayjobs.com/de-DE/brenntag_jobs/job/New-TerritoriesHong-Kong/Manager--Supply-Chain-PMO---Executive-Support_JR112157",
+  "title": "Manager, Supply Chain PMO & Executive Support",
+  "live": true,
+  "at": "2026-12-08T15:42:26",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261208_154059_brenntag",
+  "fallbacks": [
+    "Do you have a valid work permit in the country you are applying to?* -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "To enhance your onboarding experience, please indicate if you have previously worked for a Brenntag company.*",
+      "answer": "No",
+      "source": "rule (as Yes/No)"
+    },
+    {
+      "question": "Do you have a valid work permit in the country you are applying to?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you presently have any non-competition or non-solicitation obligations to any current or former employer?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Expected Yearly Gross Compensation (Please include currency)",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "What is your current notice period in (days/ weeks/ months. Please input both Units & Value)?",
+      "answer": "15",
+      "source": "rule"
+    },
+    {
+      "question": "Primary Nationality",
+      "answer": "British Indian Ocean Territory",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

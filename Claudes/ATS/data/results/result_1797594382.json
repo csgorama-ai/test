@@ -1,0 +1,93 @@
+{
+  "result": "applied",
+  "url": "https://issgovernance.wd1.myworkdayjobs.com/en-US/ISScareers/jobTasks/completed/application",
+  "job_url": "https://issgovernance.wd1.myworkdayjobs.com/en-US/ISScareers/job/London-UK/Sustainability-Product-Manager_JR_9343",
+  "title": "Sustainability Product Manager",
+  "live": true,
+  "at": "2026-12-18T17:16:21",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261218_171414_issgovernance",
+  "fallbacks": [
+    "Are you eligible to work in the country for which you are applying?* -> Yes",
+    "Are you an American ExPat?* -> Yes",
+    "If applicable, please specify any additional pay component (example: sales incentive or other variable compensation) exp -> Not applicable",
+    "Please confirm that you can commit to the ISS STOXX hybrid schedule, which is 3 days a week in the office (unless stated -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Language English: Comprehension*",
+      "answer": "5 - Fluent",
+      "source": "rule"
+    },
+    {
+      "question": "Language English: Overall*",
+      "answer": "5 - Fluent",
+      "source": "rule"
+    },
+    {
+      "question": "Language English: Reading*",
+      "answer": "5 - Fluent",
+      "source": "rule"
+    },
+    {
+      "question": "Language English: Speaking*",
+      "answer": "5 - Fluent",
+      "source": "rule"
+    },
+    {
+      "question": "Language English: Writing*",
+      "answer": "5 - Fluent",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you eligible to work in the country for which you are applying?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Will you now or in the future require immigration sponsorship for work authorization in the country in which the position is located? (If hired, verification will be required consistent with federal law.)*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Have you previously worked for ISS STOXX or a related subsidiary/parent company?*",
+      "answer": "No",
+      "source": "rule (as Yes/No)"
+    },
+    {
+      "question": "Are you an American ExPat?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What is your annual gross base salary expectation?*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "If applicable, please specify any additional pay component (example: sales incentive or other variable compensation) expectation and frequency.*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What is your earliest available start date, considering any notice period and personal commitments?*",
+      "answer": "15",
+      "source": "rule"
+    },
+    {
+      "question": "Please confirm that you can commit to the ISS STOXX hybrid schedule, which is 3 days a week in the office (unless stated otherwise in the job description).",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "result": "needs_review",
+  "why": "stuck on 'terms' page: Errors Found | Error-Citizenship Status | Error: The field Citizenship Status is required and must have a value.",
+  "job_url": "https://taskus.wd1.myworkdayjobs.com/en-US/Careers/job/Indore-India/Operations-Manager_R_2206_8410",
+  "title": "Operations Manager",
+  "live": true,
+  "at": "2026-12-14T13:39:35",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261214_133725_taskus",
+  "fallbacks": [
+    "Are you related to anyone that works in the TaskUs organization?* -> No"
+  ],
+  "step": "terms",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you at least 18 years of age?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "What is the highest level of education you've completed?*",
+      "answer": "Postgraduate/ Masters",
+      "source": "rule"
+    },
+    {
+      "question": "Are you related to anyone that works in the TaskUs organization?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please select your gender:*",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Citizenship Status*",
+      "answer": "Indian",
+      "source": "rule"
+    },
+    {
+      "question": "Primary Nationality*",
+      "answer": "British Indian Ocean Territory",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

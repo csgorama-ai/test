@@ -1,0 +1,73 @@
+{
+  "result": "applied",
+  "url": "https://tsys.wd1.myworkdayjobs.com/en-US/TSYS/jobTasks/completed/application",
+  "job_url": "https://tsys.wd1.myworkdayjobs.com/en-US/TSYS/job/SAO-PAULO--BRAZIL/Lead-Sales-Operations-Manager---P5_R0078862",
+  "title": "Strategy & Transformation Manager",
+  "live": true,
+  "at": "2026-12-09T15:55:03",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261209_155355_tsys",
+  "fallbacks": [
+    "All offers of employment are subject to the satisfactory completion of our pre-employment checks which are undertaken by -> Yes",
+    "Are you applying for a role that is located in a different country than your current residence?* -> Yes",
+    "If required, are you willing to physically relocate if offered the position? -> Yes (rule had no matching option)",
+    "What is your current Job title?* -> Not applicable"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "All offers of employment are subject to the satisfactory completion of our pre-employment checks which are undertaken by a third party. Based on company/location requirements, this may include all or some of the following: criminal, credit, residential, education and employment record checks. Plea",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "As an equal opportunity employer, Global Payments is committed to ensuring that all eligible individuals have an opportunity to apply for open positions. If you have any physical or mental conditions for which you require an accommodation to complete the application and/or interview process, you are",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you applying for a role that is located in a different country than your current residence?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "If required, are you willing to physically relocate if offered the position?",
+      "answer": "Yes",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Are you currently authorized to work in the country in which the job is posted?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "What is your current notice period?*",
+      "answer": "15",
+      "source": "rule"
+    },
+    {
+      "question": "What is your current Job title?*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What is your salary expectation for the role you are applying for?*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "result": "applied",
+  "url": "https://circles.wd103.myworkdayjobs.com/en-US/Circles?Job_Application_ID=3b154116b6499000796ef62e450b0000",
+  "job_url": "https://circles.wd103.myworkdayjobs.com/en-US/Circles/job/United-Arab-Emirates/Head-of-Marketing_R-100407-1",
+  "title": "Head of Marketing",
+  "live": true,
+  "at": "2026-12-13T13:58:31",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261213_135641_circles",
+  "fallbacks": [
+    "Do you require a visa to work in the country where this role is based?* -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Do you require a visa to work in the country where this role is based?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "How many years of experience do you have in your field?*",
+      "answer": "25",
+      "source": "rule"
+    },
+    {
+      "question": "Expected Annual Salary (Local Currency)*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

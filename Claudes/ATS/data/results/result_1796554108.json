@@ -1,0 +1,40 @@
+{
+  "result": "applied",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/jobTasks/completed/application",
+  "job_url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Product-Program-Manager_JR2021547",
+  "title": "Product Program Manager",
+  "live": true,
+  "at": "2026-12-06T16:18:28",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_161543_nvidia",
+  "fallbacks": [
+    "Will you require employer support to obtain or maintain authorization to work in that country? e.g. (work permit)* -> No"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you legally authorized to work in the country where this position is located?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Will you require employer support to obtain or maintain authorization to work in that country? e.g. (work permit)*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

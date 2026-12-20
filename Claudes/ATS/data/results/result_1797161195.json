@@ -1,0 +1,73 @@
+{
+  "result": "applied",
+  "url": "https://crowe.wd12.myworkdayjobs.com/en-US/External_Careers/jobTasks/completed/application",
+  "job_url": "https://crowe.wd12.myworkdayjobs.com/en-US/External_Careers/job/Hyderabad-Telangana-India/Information-Technology-Manager_R-52470",
+  "title": "Information Technology Manager",
+  "live": true,
+  "at": "2026-12-13T16:56:35",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261213_165438_crowe",
+  "fallbacks": [
+    "Have you ever worked at Crowe before?* -> No",
+    "Do you currently work at Crowe client? If yes, provide the company name. If no, reply No.* -> Not applicable",
+    "Identify the individual(s), their role (if known) and describe the relationship (e.g., sibling, spouse, in-law, dating,  -> Not applicable",
+    "Are you authorized to lawfully work in India?* -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Have you ever worked at Crowe before?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you currently work at Crowe client? If yes, provide the company name. If no, reply No.*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have a familial (by blood or marriage), romantic, or close personal relationship with a Crowe employee or applicant?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Identify the individual(s), their role (if known) and describe the relationship (e.g., sibling, spouse, in-law, dating, roommate). If none, write N/A.*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you authorized to lawfully work in India?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Will you now or in the future require sponsorship to work? (i.e. Work Permit - Employment Visa (E Visa))*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "If sponsorship for employment may be required in the future, please detail your current status and specify the type of sponsorship needed.*",
+      "answer": "None",
+      "source": "rule"
+    },
+    {
+      "question": "Please provide your fixed salary expectations (without variable) for a new position in INR.*",
+      "answer": "8000000",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

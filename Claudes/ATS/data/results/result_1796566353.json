@@ -1,0 +1,66 @@
+{
+  "result": "applied",
+  "url": "https://sprinklr.wd1.myworkdayjobs.com/en-US/careers/jobTasks/completed/application",
+  "job_url": "https://sprinklr.wd1.myworkdayjobs.com/en-US/careers/job/United-States---New-Jersey---Remote/Director--Pricing---Monetization_113593-JOB",
+  "title": "Pricing & Monetization Director",
+  "live": true,
+  "at": "2026-12-06T19:42:33",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_194115_sprinklr",
+  "fallbacks": [
+    "Do you have the unrestricted right to work in the country to which you're applying? (You must answer -> No \u2013 I do not have the unrestricted right to work in the country I am applying to. (rule had no matching option)",
+    "Are you bound by any employment agreement or restrictive covenant (such as a non-compete obligation) -> No \u2013 I am not bound by any employment agreement or restrictive covenant that would prevent me from entering into employment with Sprinklr. (rule had no matching option)"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Do you have the unrestricted right to work in the country to which you're applying? (You must answer \u201cNo\u201d if you are on any visa or possess any government issued work authorization document that has an expiration date; you should answer \u201cYes\u201d if you have DACA or TPS authorisation in the US)*",
+      "answer": "No \u2013 I do not have the unrestricted right to work in the country I am applying to.",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Are you bound by any employment agreement or restrictive covenant (such as a non-compete obligation) that would prevent you from entering into employment with Sprinklr?*",
+      "answer": "No \u2013 I am not bound by any employment agreement or restrictive covenant that would prevent me from entering into employment with Sprinklr.",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "I identify my gender as:*",
+      "answer": "Prefer Not to Say",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Hispanic or Latino:",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Veteran Status:*",
+      "answer": "I DO NOT WISH TO SELF-IDENTIFY",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    },
+    {
+      "question": "Name*",
+      "answer": "Sandeep Jain",
+      "source": "rule"
+    },
+    {
+      "question": "Date*",
+      "answer": "today",
+      "source": "rule"
+    },
+    {
+      "question": "Please check one of the boxes below:*",
+      "answer": "I do not want to answer",
+      "source": "rule (checkbox)"
+    }
+  ]
+}

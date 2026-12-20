@@ -1,0 +1,87 @@
+{
+  "result": "applied",
+  "url": "https://wf.wd1.myworkdayjobs.com/en-US/wellsfargojobs/jobTasks/completed/application",
+  "job_url": "https://wf.wd1.myworkdayjobs.com/en-US/wellsfargojobs/job/CHARLOTTE-NC/Software-Engineering-Manager_R-580307",
+  "title": "Software Engineering Manager",
+  "live": true,
+  "at": "2026-12-13T15:45:17",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261213_154247_wf",
+  "fallbacks": [
+    "Are you 18 years of age or older?* -> Yes, I am 18 years of age or older (rule had no matching option)",
+    "Are you 18 years of age or older?* -> Yes, I am 18 years of age or older (rule had no matching option)",
+    "Are you a current or former military spouse or domestic partner? -> Yes (United States of America) (rule had no matching option)"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you 18 years of age or older?*",
+      "answer": "Yes, I am 18 years of age or older",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Are you a current or former Wells Fargo employee? (Contractors/Contingent Resources are not employees of Wells Fargo.)*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Will you now or in the future require sponsorship for employment visa to work in the country you are applying to work in?",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you 18 years of age or older?*",
+      "answer": "Yes, I am 18 years of age or older",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Are you a current or former Wells Fargo employee? (Contractors/Contingent Resources are not employees of Wells Fargo.)*",
+      "answer": "No",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Will you now or in the future require sponsorship for employment visa to work in the country you are applying to work in?",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Enter current or future visa requirements, which includes sponsorship of H-1B, TN, E-3 visas or F-1 visas completing curricular practical training (CPT) and optional practical training (OPT).*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you a current or former military spouse or domestic partner?",
+      "answer": "Yes (United States of America)",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Please select the Race/Ethnicity which most describes how you identify yourself.",
+      "answer": "Asian (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your gender.",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Please select the veteran status which most accurately describes your status.",
+      "answer": "Identify as a veteran, just not a protected veteran",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

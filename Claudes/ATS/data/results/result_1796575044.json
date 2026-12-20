@@ -1,0 +1,71 @@
+{
+  "result": "needs_review",
+  "why": "stuck on 'questions' page: Errors Found | Error-What is your Highest Degree? | Error: The field What is your Highest Degree? is required and must have a value.",
+  "job_url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/China---Zhejiang---Hangzhou/AI-Transformation-Strategy---Operation-Lead_4959846",
+  "title": "AI Transformation Strategy & Operation Lead",
+  "live": true,
+  "at": "2026-12-06T22:07:24",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_220607_pfizer",
+  "fallbacks": [
+    "University Name:* -> Not applicable",
+    "Major Name:* -> Not applicable"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "When is your earliest availability to start this new position?*",
+      "answer": "+60 days",
+      "source": "rule"
+    },
+    {
+      "question": "Will you require employer immigration sponsorship now or in the future in order to have continuous employment eligibility at Pfizer?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you legally authorized to work in the country where this job is located?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you willing to relocate, if needed?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "What are your salary expectations?",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Are you bound by a continuing confidentiality or patent agreement or any agreements that contain a restrictive covenant including a non-compete, non-solicitation or non-disclosure?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "What is your Highest Degree?*",
+      "answer": "",
+      "source": "rule"
+    },
+    {
+      "question": "University Name:*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Major Name:*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "result": "applied",
+  "url": "https://ayvens.wd3.myworkdayjobs.com/en-US/AyvensCareers/jobTasks/completed/application",
+  "job_url": "https://ayvens.wd3.myworkdayjobs.com/en-US/AyvensCareers/job/Bristol-CEC/Programme-Manager_JR_10040958",
+  "title": "Programme Manager",
+  "live": true,
+  "at": "2026-12-06T13:03:09",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_130158_ayvens",
+  "fallbacks": [
+    "What salary are you looking for?* -> 0"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Do you have the right to work in the UK?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "We are committed to providing an inclusive and accessible recruitment process. Are there any reasonable adjustments that you would like us to consider?*",
+      "answer": "No",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "What salary are you looking for?*",
+      "answer": "0",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Date of Birth*",
+      "answer": "1966-05-24",
+      "source": "rule"
+    },
+    {
+      "question": "Race/Ethnicity*",
+      "answer": "Prefer Not to Say (United Kingdom)",
+      "source": "rule"
+    },
+    {
+      "question": "Sexual Orientation*",
+      "answer": "Prefer not to say",
+      "source": "rule"
+    },
+    {
+      "question": "Gender Identity*",
+      "answer": "I prefer not to say",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

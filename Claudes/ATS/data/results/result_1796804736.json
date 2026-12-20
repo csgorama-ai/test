@@ -1,0 +1,45 @@
+{
+  "result": "applied",
+  "url": "https://thinkbrg.wd5.myworkdayjobs.com/en-US/BRG_External_Career_Site/jobTasks/completed/application",
+  "job_url": "https://thinkbrg.wd5.myworkdayjobs.com/en-US/BRG_External_Career_Site/job/Berlin-GER/Workplace-Services-Operations-Manager--m-f-d-_JR101284",
+  "title": "Workplace Services Operations Manager (m/f/d)",
+  "live": true,
+  "at": "2026-12-09T13:55:36",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261209_135412_thinkbrg",
+  "fallbacks": [
+    "When would you be available to start?* -> +60 days"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "What is your desired salary range?*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Have you previously worked at BRG?*",
+      "answer": "No",
+      "source": "rule (as Yes/No)"
+    },
+    {
+      "question": "To your knowledge, have you ever worked for or against an entity that you had reason to know was a client of BRG\u2019s?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "When would you be available to start?*",
+      "answer": "+60 days",
+      "source": "GUESS (no rule)"
+    }
+  ]
+}

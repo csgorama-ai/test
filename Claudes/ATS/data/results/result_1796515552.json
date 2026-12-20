@@ -1,0 +1,70 @@
+{
+  "result": "applied",
+  "url": "https://interpublic.wd5.myworkdayjobs.com/en-US/OMC/jobTasks/completed/application",
+  "job_url": "https://interpublic.wd5.myworkdayjobs.com/en-US/OMC/job/Los-Angeles-California-United-States-of-America/Temporary-Senior-Director--Business-Analytics_R17138",
+  "title": "Temporary Senior Director, Business Analytics",
+  "live": true,
+  "at": "2026-12-06T05:35:51",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_053416_interpublic",
+  "fallbacks": [
+    "Are you able to work on a hybrid schedule of a minimum of 3 days a week in the agency's home office?* -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you able to work on a hybrid schedule of a minimum of 3 days a week in the agency's home office?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you authorized to work in the country in which you are applying?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you now or in the future require sponsorship to work where this job is located (e.g. H-1B, etc.)?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Please select the ethnicity which most accurately describes how you identify yourself:",
+      "answer": "Asian (not including South Asian) (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Please select you gender:",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Are you Hispanic or Latino? (Optional)",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Please select the veteran status which most accurately describes how you identify yourself:",
+      "answer": "I DO NOT WISH TO SELF-IDENTIFY",
+      "source": "rule"
+    },
+    {
+      "question": "Name",
+      "answer": "Sandeep Jain",
+      "source": "rule"
+    },
+    {
+      "question": "Date*",
+      "answer": "today",
+      "source": "rule"
+    },
+    {
+      "question": "Please check one of the boxes below:*",
+      "answer": "I do not want to answer",
+      "source": "rule (checkbox)"
+    }
+  ]
+}

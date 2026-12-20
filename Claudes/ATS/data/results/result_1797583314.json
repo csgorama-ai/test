@@ -1,0 +1,80 @@
+{
+  "result": "applied",
+  "url": "https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers/jobTasks/completed/application",
+  "job_url": "https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers/job/San-Francisco-CA-USA/Regional-Director---Western-Analytics_R33837-1",
+  "title": "Regional Director - Western Analytics",
+  "live": true,
+  "at": "2026-12-18T14:11:53",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261218_140938_factset",
+  "fallbacks": [
+    "Are you currently a citizen of the European Union?* -> No, I am not an EU Citizen"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you legally authorized to work in the U.S.?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you currently need, or will you need in the future, any immigration related support or sponsorship from FactSet in order to being or continue employment with FactSet?",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you currently a citizen of the European Union?*",
+      "answer": "No, I am not an EU Citizen",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Veteran Status*",
+      "answer": "I am not a veteran",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    },
+    {
+      "question": "Name*",
+      "answer": "Sandeep Jain",
+      "source": "rule"
+    },
+    {
+      "question": "Date*",
+      "answer": "today",
+      "source": "rule"
+    },
+    {
+      "question": "Please check one of the boxes below:*",
+      "answer": "No, I do not have a disability and have not had one in the past",
+      "source": "rule (checkbox)"
+    },
+    {
+      "question": "Name*",
+      "answer": "Sandeep Jain",
+      "source": "rule"
+    },
+    {
+      "question": "Date*",
+      "answer": "today",
+      "source": "rule"
+    }
+  ]
+}

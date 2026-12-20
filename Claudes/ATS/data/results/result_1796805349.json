@@ -1,0 +1,105 @@
+{
+  "result": "applied",
+  "url": "https://rsm.wd1.myworkdayjobs.com/en-US/RSMCareers/jobTasks/completed/application",
+  "job_url": "https://rsm.wd1.myworkdayjobs.com/en-US/RSMCareers/job/Chicago/Data-and-Analytics-Technical-Manager_JR122349",
+  "title": "Data and Analytics Technical Manager",
+  "live": true,
+  "at": "2026-12-09T14:05:49",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261209_140407_rsm",
+  "fallbacks": [
+    "Do you possess 1-2 years of progressive and relevant work experience in a same or similar role to th -> Yes (rule had no matching option)",
+    "Within the last five years, did you serve as an elected or government appointed official at the federal, state or local  -> No",
+    "Do you hold an active CPA license in the state/province where you currently practice or plan to practice for the positio -> Yes",
+    "Do you have any other applicable license or certification?* -> Not applicable",
+    "RSM has over 90 office locations in North America offering plenty of opportunity! Check out all of our locations here. -> Pune",
+    "Please provide some context into why you are interested in the location you listed above* -> Pune"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you currently authorized to work in the US?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Will you now or in the future require immigration sponsorship by RSM to attain or maintain your employment eligibility (i.e. H-1B, E-3, TN, O-1, F-1 CPT/OPT, F-1 STEM OPT or any immigration work authorization requiring a written submission from RSM to a government agency or educational institution)?",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Do you possess 1-2 years of progressive and relevant work experience in a same or similar role to the one for which you are applying, excluding internships?*",
+      "answer": "Yes",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Are you currently bound by any agreements with a current or former employer that include non-competition or non-solicitation provisions? Agreements that might have these kinds of provisions include but are not limited to employment agreements, partnership agreements, retirement or pension plan docu",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have a relative who is employed by RSM or any of our affiliates?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Within the last five years, did you serve as an elected or government appointed official at the federal, state or local level?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you hold an active CPA license in the state/province where you currently practice or plan to practice for the position you are applying for?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have any other applicable license or certification?*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "RSM has over 90 office locations in North America offering plenty of opportunity! Check out all of our locations here.",
+      "answer": "Pune",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please provide some context into why you are interested in the location you listed above*",
+      "answer": "Pune",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please select your biological gender.*",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Please select the ethnicity which most accurately describes how you identify yourself.*",
+      "answer": "Asian (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Hispanic or Latino*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Please select the veteran status which most accurately describes how you identify yourself.*",
+      "answer": "I Identify As A Veteran, Just Not A Protected Veteran",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

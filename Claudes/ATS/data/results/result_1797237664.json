@@ -1,0 +1,75 @@
+{
+  "result": "applied",
+  "url": "https://ironmountain.wd5.myworkdayjobs.com/en-US/iron-mountain-jobs/jobTasks/completed/application",
+  "job_url": "https://ironmountain.wd5.myworkdayjobs.com/en-US/iron-mountain-jobs/job/US--TX--Remote/Manufacturing-Engineering-Director_J0105238",
+  "title": "Manufacturing Engineering Director",
+  "live": true,
+  "at": "2026-12-14T14:11:04",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261214_140844_ironmountain",
+  "fallbacks": [
+    "Are you a current Iron Mountain Employee?* -> Yes (I am currently an employee) (rule had no matching option)"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you 18 years of age or older?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you legally authorized to work in this country?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you a current Iron Mountain Employee?*",
+      "answer": "Yes (I am currently an employee)",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Do you have any relatives who are employed by Iron Mountain?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "If you are a veteran, please list special skills or duties performed in service that would assist you in the job for which you are applying:",
+      "answer": "",
+      "source": "rule"
+    },
+    {
+      "question": "If you are male and between the ages of 18 and 25, have you registered with the Selective Service? Note: Males who are required by law to register with the Selective Service and who have not done so may be ineligible to obtain government security clearance that may be required for certain positions",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your gender.*",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Please select the ethnicity which most accurately describes how you identify yourself.*",
+      "answer": "Asian (Not Hispanic or Latino) (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Please confirm your veteran status.*",
+      "answer": "I IDENTIFY AS A VETERAN, JUST NOT A PROTECTED VETERAN",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

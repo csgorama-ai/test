@@ -1,0 +1,77 @@
+{
+  "result": "applied",
+  "url": "https://qualys.wd5.myworkdayjobs.com/en-US/Careers/jobTasks/completed/application",
+  "job_url": "https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Principal-Product-Manager--Qualys-Platform_R0005266",
+  "title": "Principal Product Manager, Qualys Platform",
+  "live": true,
+  "at": "2026-12-15T17:05:21",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261215_170305_qualys",
+  "fallbacks": [
+    "Do you have relatives who work for our company?* -> No",
+    "What is your notice period?* -> Immediate (rule had no matching option)",
+    "Are you currently located in Pune?* -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn corporate page",
+      "source": "rule"
+    },
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you legally eligible to work in the country to which you are applying?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you at least 18 years of age? Or if under 18, can you provide work permits?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Do you require sponsorship?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have relatives who work for our company?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "What is your notice period?*",
+      "answer": "Immediate",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Are you currently located in Pune?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Upload a picture",
+      "answer": "DSC_0003.jpg",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

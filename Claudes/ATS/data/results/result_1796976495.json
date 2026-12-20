@@ -1,0 +1,96 @@
+{
+  "result": "failed",
+  "why": "TimeoutError: Locator.click: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-automation-id^='formField-']\").nth(4).locator(\"input:not([type=radio]):not([type=checkbox]):not([type=hidden]):not([type=file]):visible, textarea:visible\").first\n    - locator resolved to <input value=\"\" dir=\"ltr\" tabi",
+  "job_url": "https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Staff-Technical-Program-Manager_JR12015",
+  "title": "Senior Staff Technical Program Manager",
+  "live": true,
+  "at": "2026-12-11T13:38:15",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261211_133550_jiostar",
+  "fallbacks": [
+    "Please select your current professional category* -> Fresher",
+    "I undertake that the information provided by me is true and accurate. I agree that submission of any incorrect, misleadi -> Yes"
+  ],
+  "step": "terms",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Compensation Expectations*",
+      "answer": "8000000",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your current professional category*",
+      "answer": "Fresher",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Declaration",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Were you previously employed with Jiostar?*",
+      "answer": "No",
+      "source": "rule (as Yes/No)"
+    },
+    {
+      "question": "Are you a person suffering from any disability?",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "I undertake that the information provided by me is true and accurate. I agree that submission of any incorrect, misleading, or false information may result in rejection of my application, candidature or termination of employment with JioStar India Private Limited (formerly known as Star India Privat",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Gender*",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Date of Birth*",
+      "answer": "1966-05-24",
+      "source": "rule"
+    },
+    {
+      "question": "Citizenship Status*",
+      "answer": "Indian",
+      "source": "rule"
+    },
+    {
+      "question": "Disability (If you have chosen any of the disabilities listed, then you are expected to submit the Disability Certificate and UDID card copy if available and a copy of a government approved doctor\u2019s certificate supporting the claim for disability at a later stage of selection)",
+      "answer": "",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    },
+    {
+      "question": "Gender*",
+      "answer": "Male",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Date of Birth*",
+      "answer": "1966-05-24",
+      "source": "rule"
+    },
+    {
+      "question": "Citizenship Status*",
+      "answer": "Indian",
+      "source": "rule"
+    }
+  ]
+}

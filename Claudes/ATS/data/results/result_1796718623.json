@@ -1,0 +1,40 @@
+{
+  "result": "needs_review",
+  "why": "stuck on 'terms' page: Errors Found | Error-Citizenship Status | Error: The field Citizenship Status is required and must have a value.",
+  "job_url": "https://saabgroup.wd116.myworkdayjobs.com/en-US/broadbean_saab/job/Linkping---Brderna-Ugglas-Gata/Additive-Manufacturing-Project-Manager_REQ_46936-1",
+  "title": "Additive Manufacturing Project Manager",
+  "live": true,
+  "at": "2026-12-08T14:00:23",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261208_135926_saabgroup",
+  "fallbacks": [
+    "Would you like to stay in touch?* -> Yes, I\u2019d like to join the Talent Community"
+  ],
+  "step": "terms",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Would you like to stay in touch?*",
+      "answer": "Yes, I\u2019d like to join the Talent Community",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Citizenship Status*",
+      "answer": "Indian",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

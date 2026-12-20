@@ -1,0 +1,53 @@
+{
+  "result": "failed",
+  "why": "TimeoutError: Locator.get_attribute: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-automation-id^='formField-']\").nth(6).locator(\"button[aria-haspopup]\").first\n",
+  "job_url": "https://unitedliving.wd502.myworkdayjobs.com/en-US/United-Infrastructure-Careers/job/Power_TD_Alness_Asti_Project/Project-Manager---Overhead-Lines_JR101558",
+  "title": "Project Manager \u2013 Overhead Lines",
+  "live": true,
+  "at": "2026-12-15T15:34:13",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261215_153209_unitedliving",
+  "fallbacks": [
+    "Do you have the right to work in the UK?* -> Yes - I have permanent and unrestricted right to work in the UK (rule had no matching option)",
+    "Can you reliably commute to the location of this role (or be based there as required)?* -> Yes",
+    "What are your salary and package expectations?* -> 0",
+    "We are committed to making our recruitment process accessible to everyone. If you need adjustments at any stage, please  -> Yes - I require adjustments"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Do you have the right to work in the UK?*",
+      "answer": "Yes - I have permanent and unrestricted right to work in the UK",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Do you have any unspent criminal convictions? (We give all candidates the opportunity to declare. Transparency is important to us, and each case is reviewed fairly in relation to the role.)*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Can you reliably commute to the location of this role (or be based there as required)?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What are your salary and package expectations?*",
+      "answer": "0",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What is your notice period?*",
+      "answer": "I have 12 weeks notice",
+      "source": "rule"
+    },
+    {
+      "question": "We are committed to making our recruitment process accessible to everyone. If you need adjustments at any stage, please let us know.*",
+      "answer": "Yes - I require adjustments",
+      "source": "GUESS (no rule)"
+    }
+  ]
+}

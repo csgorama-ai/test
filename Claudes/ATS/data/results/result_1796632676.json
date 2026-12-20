@@ -1,0 +1,109 @@
+{
+  "result": "applied",
+  "url": "https://okgov.wd1.myworkdayjobs.com/en-US/okgovjobs/jobTasks/completed/application",
+  "job_url": "https://okgov.wd1.myworkdayjobs.com/en-US/okgovjobs/job/Oklahoma-County/State-Forester-Director-of-Forestry-Services_JR45148",
+  "title": "State Forester/Director of Forestry Services",
+  "live": true,
+  "at": "2026-12-07T14:07:56",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\Workday\\logs\\jobs\\20261207_140551_okgov",
+  "fallbacks": [
+    "Please upload your veteran eligibility letter.* -> Cover_Letter_Sandeep_Jain.pdf",
+    "Are you eligible to work in the United States?* -> No",
+    "Which Region are you willing to work in?* -> North West",
+    "Please upload your veteran eligibility letter.* -> Cover_Letter_Sandeep_Jain.pdf",
+    "What counties are you willing to work in?* -> first checkbox"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you a veteran with an eligibility form from the State of Oklahoma\u2019s Office of Veterans Placement?",
+      "answer": "Yes",
+      "source": "rule (choice)"
+    },
+    {
+      "question": "Please upload your veteran eligibility letter.*",
+      "answer": "Cover_Letter_Sandeep_Jain.pdf",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you eligible to work in the United States?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you a current employee at the State of Oklahoma?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you currently have relatives employed by the State of Oklahoma?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Which Region are you willing to work in?*",
+      "answer": "North West",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you a veteran with an eligibility form from the State of Oklahoma\u2019s Office of Veterans Placement?",
+      "answer": "Yes",
+      "source": "rule (choice)"
+    },
+    {
+      "question": "Please upload your veteran eligibility letter.*",
+      "answer": "Cover_Letter_Sandeep_Jain.pdf",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you a current employee at the State of Oklahoma?*",
+      "answer": "No",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Do you currently have relatives employed by the State of Oklahoma?*",
+      "answer": "No",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "What counties are you willing to work in?*",
+      "answer": "first checkbox",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Please select which best describes your race/ethnicity.",
+      "answer": "I do not wish to answer. (United States of America)",
+      "source": "rule (checkbox)"
+    },
+    {
+      "question": "Please select your gender.",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

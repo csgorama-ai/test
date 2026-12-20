@@ -1,0 +1,36 @@
+{
+  "result": "applied",
+  "url": "https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/jobTasks/completed/application",
+  "job_url": "https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Paris/Strategic-Account-Director_R120066-1",
+  "title": "Strategic Account Director",
+  "live": true,
+  "at": "2026-12-06T21:23:34",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_212222_relx",
+  "fallbacks": [
+    "Are you eligible to work in the country you are applying?* -> No",
+    "Do you have any commitments or agreements with other employers that might affect your employment with RELX, Inc. or any  -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you eligible to work in the country you are applying?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have any commitments or agreements with other employers that might affect your employment with RELX, Inc. or any of its subsidiaries (LexisNexis, Elsevier, Reed Exhibitions, Reed Business, Risk Solutions)?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "result": "needs_review",
+  "why": "stuck on 'terms' page: Errors Found | Error-Please select your citizenship status | Error: The field Please select your citizenship status is required and must have a value.",
+  "job_url": "https://rollsroyce.wd3.myworkdayjobs.com/en-US/Contingent/job/Bristol-Griffon-Hall/Data-Governance-Programme-Manager_JR6163443-1",
+  "title": "Data Governance Programme Manager",
+  "live": true,
+  "at": "2026-12-06T19:28:01",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_192618_rollsroyce",
+  "fallbacks": [
+    "Are you currently a contingent, temporary worker or providing a work package for Rolls-Royce?* -> No",
+    "Have you previously been employed by Rolls-Royce?* -> No",
+    "Do you have any family or friends working at Rolls-Royce, any personal or family interest in customers of or suppliers t -> No",
+    "Have you been employed as a Senior Civil Servant (SCS 1 or SCS 2 or equivalent), Special Adviser or Member of the Armed  -> No",
+    "Do you currently have the right to legally live and work in the UK?* -> No",
+    "Is your permission to live and work in the UK time limited?* -> Yes",
+    "Please provide full details.* -> Not applicable",
+    "Please provide full details.* -> Not applicable",
+    "Please select your Country of Birth* -> Afghanistan"
+  ],
+  "step": "terms",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you currently a contingent, temporary worker or providing a work package for Rolls-Royce?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you previously been employed by Rolls-Royce?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have any family or friends working at Rolls-Royce, any personal or family interest in customers of or suppliers to Rolls-Royce, any other employment, or investments or shareholdings which may be considered a conflict of interest? Please refer to the Rolls-Royce Our Code and Policy for further",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you been employed as a Senior Civil Servant (SCS 1 or SCS 2 or equivalent), Special Adviser or Member of the Armed Forces or Diplomat in the last two years and subject to the Government\u2019s business appointment rules when accepting new appointments after Crown service?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you currently have the right to legally live and work in the UK?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Is your permission to live and work in the UK time limited?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please provide full details.*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you willing to Relocate?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Rolls-Royce is an A rated sponsor under the UK's Points-Based immigration system. Will you require an employer-sponsored UK work visa to take up this job opportunity?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Please tell us your current salary and include details of any benefits.*",
+      "answer": "45000",
+      "source": "rule"
+    },
+    {
+      "question": "What are your minimum salary expectations (excluding benefits)?*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Please provide full details.*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you willing to Relocate?*",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Rolls-Royce is an A rated sponsor under the UK's Points-Based immigration system. Will you require an employer-sponsored UK work visa to take up this job opportunity?*",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Please tell us your current salary and include details of any benefits.*",
+      "answer": "45000",
+      "source": "rule"
+    },
+    {
+      "question": "What are your minimum salary expectations (excluding benefits)?*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Do we need to make any adjustments to our assessment process to help you perform at your best? Please consider anything that may impact your ability to be your best during the recruitment process. This may include medical needs, caring responsibilities, personal, financial, social, cultural or relig",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your gender*",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your date of birth",
+      "answer": "1966-05-24",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your Country of Birth*",
+      "answer": "Afghanistan",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please select your Race/Ethnicity*",
+      "answer": "Prefer not to say (United Kingdom)",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your citizenship status*",
+      "answer": "Indian",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your Nationality*",
+      "answer": "British Indian Ocean Territory",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your sexual orientation*",
+      "answer": "Prefer not to say",
+      "source": "rule"
+    },
+    {
+      "question": "Gender identity (legal rules apply to this question): This information will help us understand the gender identities of our colleagues. This will enable us to ensure our benefits, provisions and policies support the range of gender identities that our workforce have. What term best describes your ge",
+      "answer": "Prefer not to say",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

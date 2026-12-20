@@ -1,0 +1,46 @@
+{
+  "result": "applied",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/jobTasks/completed/application",
+  "job_url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shenzhen/Operation-Program-Manager_JR2022677-1",
+  "title": "Operation Program Manager",
+  "live": true,
+  "at": "2026-12-06T16:20:01",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_161830_nvidia",
+  "fallbacks": [
+    "Will you require employer support to obtain or maintain authorization to work in that country? e.g. (work permit)* -> No",
+    "Please Select One* -> Decline to State"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you legally authorized to work in the country where this position is located?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Will you require employer support to obtain or maintain authorization to work in that country? e.g. (work permit)*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please Select One*",
+      "answer": "Decline to State",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

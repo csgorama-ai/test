@@ -1,0 +1,68 @@
+{
+  "result": "applied",
+  "url": "https://rsm.wd1.myworkdayjobs.com/en-US/RSMCareers/jobTasks/completed/application",
+  "job_url": "https://rsm.wd1.myworkdayjobs.com/en-US/RSMCareers/job/Hyderabad/Supervisor---Healthcare-Technology---Business-Transformation_JR122520",
+  "title": "Supervisor \u2013 Healthcare Technology & Business Transformation",
+  "live": true,
+  "at": "2026-12-09T14:00:40",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261209_135903_rsm",
+  "fallbacks": [
+    "Do you hold an active CPA license in the state/province where you currently practice or plan to practice for the positio -> Yes",
+    "Do you have any other applicable license or certification?* -> Not applicable",
+    "Within the last five years, did you serve as an elected or government appointed official at the federal, state or local  -> No",
+    "If offered employment with the firm, please select the documents you intend to present at least 30 days prior to your da -> Aadhaar Card and Permanent Account Number (PAN) Card"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you legally authorized to work in the country in which this position is located?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you currently bound by any agreements with a current or former employer that include non-competition or non-solicitation provisions? Agreements that might have these kinds of provisions include but are not limited to employment agreements, partnership agreements, retirement or pension plan docu",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have a relative who is employed by RSM or any of our affiliates?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you hold an active CPA license in the state/province where you currently practice or plan to practice for the position you are applying for?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have any other applicable license or certification?*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Within the last five years, did you serve as an elected or government appointed official at the federal, state or local level?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "If offered employment with the firm, please select the documents you intend to present at least 30 days prior to your date of joining. (choose one option)",
+      "answer": "Aadhaar Card and Permanent Account Number (PAN) Card",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

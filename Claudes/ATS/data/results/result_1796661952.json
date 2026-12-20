@@ -1,0 +1,71 @@
+{
+  "result": "applied",
+  "url": "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/jobTasks/completed/application",
+  "job_url": "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/London-United-Kingdom/Clinical-Operations-Manager---UK_R1582603-1",
+  "title": "Clinical Operations Manager - UK",
+  "live": true,
+  "at": "2026-12-07T22:15:52",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261207_221435_iqvia",
+  "fallbacks": [
+    "Have you ever been a Regular Employee (on the IQVIA\u2122, Quintiles, IMS Health, Novella, Q2 Solutions, Encore Health Resour -> No",
+    "Have you ever been a Contingent Worker at IQVIA\u2122 or one of the Quintiles family of companies? This would be someone not  -> No",
+    "Are you now or have you ever been a UK licensed Medic, registered with the General Medical Council (GMC)? PLEASE NOTE: I -> YES \u2013 I am currently/have been a UK licensed Medic, registered with the General Medical Council (GMC) and I can provide my UK Medic License Number.",
+    "Which one of the following sentences best describes your level of English?* -> Ability to introduce myself, and to talk briefly using the present",
+    "Are you 16 years of age or above?* -> Yes",
+    "What is the primary reason you\u2019re interested in a role at IQVIA? (Please select the one option that best reflects your m -> 1. A culture of collaboration, inclusion, and purpose (I\u2019m drawn to IQVIA\u2019s values-driven, diverse, and supportive work environment).",
+    "Title* -> Dr"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Have you ever been a Regular Employee (on the IQVIA\u2122, Quintiles, IMS Health, Novella, Q2 Solutions, Encore Health Resources or Clintec payroll), either Full Time or Part Time, of IQVIA or one of the Quintiles family of companies? Please note that Agency temporaries/contractors should answer \"no\".*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you ever been a Contingent Worker at IQVIA\u2122 or one of the Quintiles family of companies? This would be someone not on the IQVIA, Quintiles, IMS Health, Novella, Q2 Solutions, Encore Health Resources or Clintec Payroll; for example an Agency Temporary/Contractor or an Independent Contractor.*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you now or have you ever been a UK licensed Medic, registered with the General Medical Council (GMC)? PLEASE NOTE: If you answer \u201cYes\u201d, you will be asked later to provide your UK Medic License Number.*",
+      "answer": "YES \u2013 I am currently/have been a UK licensed Medic, registered with the General Medical Council (GMC) and I can provide my UK Medic License Number.",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Which one of the following sentences best describes your level of English?*",
+      "answer": "Ability to introduce myself, and to talk briefly using the present",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you 16 years of age or above?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What is the primary reason you\u2019re interested in a role at IQVIA? (Please select the one option that best reflects your motivation.)*",
+      "answer": "1. A culture of collaboration, inclusion, and purpose (I\u2019m drawn to IQVIA\u2019s values-driven, diverse, and supportive work environment).",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Title*",
+      "answer": "Dr",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

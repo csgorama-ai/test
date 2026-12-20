@@ -1,0 +1,112 @@
+{
+  "result": "needs_review",
+  "why": "stuck on 'questions' page: Errors Found | Error-Please check one of the boxes below: | Error: The field Please check one of the boxes below: is required and must have a value.",
+  "job_url": "https://avnet.wd1.myworkdayjobs.com/en-US/External/job/Chandler-Arizona-United-States-Of-America/Program-Manager-II_JR-024352",
+  "title": "Program Manager II",
+  "live": true,
+  "at": "2026-12-06T06:04:25",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_060231_avnet",
+  "fallbacks": [
+    "Do you have relatives who currently work for our company?* -> No",
+    "Are you willing/able to relocate? (if applicable to this position)*  -> Yes",
+    "Would you like us to keep your profile for future job opportunities? -> No"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Do you have relatives who currently work for our company?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you legally authorized to work in the country to which you are applying?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Will you now or in the future require immigration sponsorship (e.g., H-1B visa status)?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Have you entered into an employment agreement, non-compete agreement, confidentiality/non-disclosure agreement, non solicitation agreement or assignment of intellectual property agreement with another person or entity?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "What is your desired salary/wage for the position you are applying to?*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "What is the notice period you need to give your current employer?*",
+      "answer": "1",
+      "source": "rule"
+    },
+    {
+      "question": "Are you 18 years old or older?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you willing/able to relocate? (if applicable to this position)*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Would you like us to keep your profile for future job opportunities?",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please select your gender.",
+      "answer": "Not declared",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your ethnicity/race.",
+      "answer": "Not Specified (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your veteran status.",
+      "answer": "I DO NOT WISH TO SELF-IDENTIFY",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    },
+    {
+      "question": "Name*",
+      "answer": "Sandeep Jain",
+      "source": "rule"
+    },
+    {
+      "question": "Date*",
+      "answer": "today",
+      "source": "rule"
+    },
+    {
+      "question": "Please check one of the boxes below:*",
+      "answer": "I do not want to answer",
+      "source": "rule (checkbox)"
+    }
+  ]
+}

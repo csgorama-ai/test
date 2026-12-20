@@ -1,0 +1,85 @@
+{
+  "result": "needs_review",
+  "why": "stuck on 'questions' page: Errors Found | Error-Please check one of the boxes below: | Error: The field Please check one of the boxes below: is required and must have a value.",
+  "job_url": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Huntsville-AL/Product-Line-Director---EW-Systems_9508",
+  "title": "Product Line Director - EW Systems",
+  "live": true,
+  "at": "2026-12-08T16:02:18",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261208_160044_avav",
+  "fallbacks": [
+    "Work Authorization:* -> I am authorized to work in this country for any employer"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Work Authorization:*",
+      "answer": "I am authorized to work in this country for any employer",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "This position requires access to information that is subject to compliance with the International Traffic Arms Regulations (\u201cITAR\u201d) and/or the Export Administration Regulations (\u201cEAR\u201d). In order to comply with the requirements of the ITAR and/or the EAR, applicants must qualify as a U.S. person unde",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Were you ever previously employed by, or are you currently employed by the U.S. Government? If you have had no employment with the U.S. Government, please select no.*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you currently hold a Security Clearance?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Gender*",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Ethnicity: Hispanic or Latino",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Race*",
+      "answer": "Asian (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Veteran Status*",
+      "answer": "I IDENTIFY AS A VETERAN, JUST NOT A PROTECTED VETERAN",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    },
+    {
+      "question": "Name*",
+      "answer": "Sandeep Jain",
+      "source": "rule"
+    },
+    {
+      "question": "Date*",
+      "answer": "today",
+      "source": "rule"
+    },
+    {
+      "question": "Please check one of the boxes below:*",
+      "answer": "No, I do not have a disability and have not had one in the past",
+      "source": "rule (checkbox)"
+    }
+  ]
+}

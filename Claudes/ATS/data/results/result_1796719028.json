@@ -1,0 +1,150 @@
+{
+  "result": "applied",
+  "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/cvs_health_careers/jobTasks/completed/application",
+  "job_url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/cvs_health_careers/job/NY---New-York/Marketing-Operations-Manager_R1110684",
+  "title": "Marketing Operations Manager",
+  "live": true,
+  "at": "2026-12-08T14:07:08",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261208_140507_cvshealth",
+  "fallbacks": [
+    "Do you currently work at CVS Health, CVS Pharmacy, Aetna, MinuteClinic, Oak Street Health, Signify Health, or any subsid -> Yes",
+    "Have you ever been employed by, worked as a contingent worker, contractor, intern, extern, or otherw -> Current Colleague: CVS Health, CVS Pharmacy, Aetna, Minute Clinic, Signify Health, Oak Street Health or all other subsidiaries (rule had no matching option)",
+    "I authorize CVS Health to communicate with me via text (standard message rates may apply)* -> Yes",
+    "If hired, can you provide proof that you are legally able to work in the United States? In compliance with federal law,  -> Yes",
+    "What is your base pay expectation for this position?* -> Decline to Answer",
+    "Are you currently, have you ever been, or has the government ever proposed that you be excluded, debarred, suspended or  -> No"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Do you currently work at CVS Health, CVS Pharmacy, Aetna, MinuteClinic, Oak Street Health, Signify Health, or any subsidiaries?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you ever been employed by, worked as a contingent worker, contractor, intern, extern, or otherwise provided services to CVS Health or any of its affiliates or subsidiaries, including CVS Caremark, CVS Pharmacy/Retail Stores, MinuteClinic, Coram, Omnicare, Aetna, Signify Health, Cordavis, Oak St",
+      "answer": "Current Colleague: CVS Health, CVS Pharmacy, Aetna, Minute Clinic, Signify Health, Oak Street Health or all other subsidiaries",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Have you ever been employed by, worked as a contingent worker, contractor, intern, extern, or otherwise provided services to CVS Health or any of its affiliates or subsidiaries, including CVS Caremark, CVS Pharmacy/Retail Stores, MinuteClinic, Coram, Omnicare, Aetna, Signify Health, Cordavis, Oak St",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "I authorize CVS Health to communicate with me via text (standard message rates may apply)*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you currently need employer-provided visa sponsorship or immigration support to work for this company?",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Will you need employer-provided visa sponsorship or immigration support in the future to continue working for this company?",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "If hired, can you provide proof that you are legally able to work in the United States? In compliance with federal law, all persons hired will be required to verify identity and eligibility to work in the United States and to complete the required employment eligibility document form upon hire.*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What is your base pay expectation for this position?*",
+      "answer": "Decline to Answer",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you currently, have you ever been, or has the government ever proposed that you be excluded, debarred, suspended or otherwise ineligible from participation in any federal or state health care program or other government procurement programs (e.g., Medicare, Medicaid)?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "I am a spouse or partner of someone who serves/served in the U.S. Military*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you at least 18 years old?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "As a government contractor, CVS Health must abide by all laws, rules and regulations relating to the employment of current and former government officials. Have you ever been employed by a federal, state or local government entity (e.g., Military, Civil Service, VA Hospital)?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Have you ever been employed by, worked as a contingent worker, contractor, intern, extern, or otherwise provided services to CVS Health or any of its affiliates or subsidiaries, including CVS Caremark, CVS Pharmacy/Retail Stores, MinuteClinic, Coram, Omnicare, Aetna, Signify Health, Cordavis, Oak St",
+      "answer": "No",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Do you currently need employer-provided visa sponsorship or immigration support to work for this company?",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Will you need employer-provided visa sponsorship or immigration support in the future to continue working for this company?",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "I am a spouse or partner of someone who serves/served in the U.S. Military*",
+      "answer": "No",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Are you at least 18 years old?*",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "As a government contractor, CVS Health must abide by all laws, rules and regulations relating to the employment of current and former government officials. Have you ever been employed by a federal, state or local government entity (e.g., Military, Civil Service, VA Hospital)?*",
+      "answer": "No",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Have you ever had, or do you anticipate receiving, any disciplinary action taken on your professional license, certification, or credentials? (Including, but not limited to fines, citations, penalties, reprimands, reprovals, probation, practice restrictions, revocation, surrender, and suspension).",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Please select the veteran status which most accurately describes how you identify yourself.*",
+      "answer": "I identify as a veteran, just not a protected veteran",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your gender*",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Please select the ethnicity which most accurately describes how you identify yourself.*",
+      "answer": "Asian (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Are you Hispanic or Latino? (Optional)",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

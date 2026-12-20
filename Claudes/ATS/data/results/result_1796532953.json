@@ -1,0 +1,45 @@
+{
+  "result": "applied",
+  "url": "https://acquireai.wd102.myworkdayjobs.com/en-US/Acquire/jobTasks/completed/application",
+  "job_url": "https://acquireai.wd102.myworkdayjobs.com/en-US/Acquire/job/Melbourne/Project-Manager---Client-Onboarding_R12136",
+  "title": "Project Manager - Client Onboarding",
+  "live": true,
+  "at": "2026-12-06T10:25:52",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_102435_acquireai",
+  "fallbacks": [
+    "Which of the following statements best describes your right to work in Australia?* -> I have permanent work rights with no restrictions. (rule had no matching option)"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Which of the following statements best describes your right to work in Australia?*",
+      "answer": "I have permanent work rights with no restrictions.",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "What are your salary expectations for this role?*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "What is your current notice period?*",
+      "answer": "1",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have any specific requirements or accommodation needed to perform this role?",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

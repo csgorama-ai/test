@@ -1,0 +1,30 @@
+{
+  "result": "applied",
+  "url": "https://wd3.myworkdaysite.com/en-US/recruiting/magna/Magna/jobTasks/completed/application",
+  "job_url": "https://wd3.myworkdaysite.com/en-US/recruiting/magna/Magna/job/Coah-MX/Program-Manager_R00232797",
+  "title": "Program Manager",
+  "live": true,
+  "at": "2026-12-20T15:00:53",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261220_145855_wd3",
+  "fallbacks": [
+    "Are you currently employed with Magna?\u00a0(If you are a current Magna employee, please use the \"Jobs Hu -> Yes, I'm currently employed with Magna (rule had no matching option)"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you currently employed with Magna? (If you are a current Magna employee, please use the \"Jobs Hub\" in Workday to apply for this role. If you are a current contingent/supplemental/contract worker, please select \"No\".)**",
+      "answer": "Yes, I'm currently employed with Magna",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "result": "applied",
+  "url": "https://airasia.wd3.myworkdayjobs.com/en-US/Careers/jobTasks/completed/application",
+  "job_url": "https://airasia.wd3.myworkdayjobs.com/en-US/Careers/job/Kuala-Lumpur---RedQ/Senior-Product-Manager_JR0035569",
+  "title": "Senior Product Manager",
+  "live": true,
+  "at": "2026-12-15T15:19:36",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261215_151747_airasia",
+  "fallbacks": [
+    "Were you employed with AirAsia before?* -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "Friend's LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Were you employed with AirAsia before?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have any friends or relatives working in AirAsia?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

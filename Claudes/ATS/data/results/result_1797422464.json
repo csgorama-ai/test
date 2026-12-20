@@ -1,0 +1,107 @@
+{
+  "result": "needs_review",
+  "why": "stuck on 'questions' page: Errors Found | Error-Please check one of the boxes below: | Error: The field Please check one of the boxes below: is required and must have a value.",
+  "job_url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/USA-Remote/Sr-Director-Director--Strategy---Delivery--Analgesia---Pain-focused-and-or-Stroke-experience-_25114444",
+  "title": "Sr Director/Director, Strategy & Delivery (Oncology)",
+  "live": true,
+  "at": "2026-12-16T17:31:04",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261216_172835_syneoshealth",
+  "fallbacks": [
+    "Are you the minimum age required to perform this job set by law?* -> Yes",
+    "For this position to which you are applying, are you aware of any potential conflict of interest regarding financial int -> No",
+    "Have you ever been listed by a federal agency as excluded, debarred, suspended, or otherwise ineligible to participate i -> Yes"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Have you ever been employed by Syneos Health or any affiliated company?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you bound by any non-competition agreement or any other restrictive covenants with your current or former employer that would prevent you from accepting employment with Syneos Health?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you legally authorized to work in the US? Once employed, can you supply documentation to that effect?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Will you now or in the future require sponsorship for employment visa status?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you the minimum age required to perform this job set by law?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you ever been employed by Syneos Health or any affiliated company?*",
+      "answer": "No",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Are you bound by any non-competition agreement or any other restrictive covenants with your current or former employer that would prevent you from accepting employment with Syneos Health?*",
+      "answer": "No",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Are you legally authorized to work in the US? Once employed, can you supply documentation to that effect?*",
+      "answer": "No",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Will you now or in the future require sponsorship for employment visa status?*",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "For this position to which you are applying, are you aware of any potential conflict of interest regarding financial interests, business, family members or relationships, or any other relevant consideration?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you ever been listed by a federal agency as excluded, debarred, suspended, or otherwise ineligible to participate in federal programs, including Medicaid, or have any current reason to believe that you will be so listed, on the Department of Health and Human Services Administration List of Part",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please select your gender.",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Are you Hispanic or Latino?",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your Race/Ethnicity",
+      "answer": "Asian (United States of America)",
+      "source": "rule (checkbox)"
+    },
+    {
+      "question": "Name",
+      "answer": "Sandeep Jain",
+      "source": "rule"
+    },
+    {
+      "question": "Date*",
+      "answer": "today",
+      "source": "rule"
+    },
+    {
+      "question": "Please check one of the boxes below:*",
+      "answer": "No, I do not have a disability and have not had one in the past",
+      "source": "rule (checkbox)"
+    }
+  ]
+}

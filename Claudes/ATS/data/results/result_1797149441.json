@@ -1,0 +1,60 @@
+{
+  "result": "applied",
+  "url": "https://circles.wd103.myworkdayjobs.com/en-US/Circles?Job_Application_ID=83a4647e4bb19000787bfa83c6a40000",
+  "job_url": "https://circles.wd103.myworkdayjobs.com/en-US/Circles/job/United-States-of-America/Service-Delivery-Manager--PMO---US_R-100370",
+  "title": "Service Delivery Manager (PMO), US",
+  "live": true,
+  "at": "2026-12-13T13:40:41",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261213_133839_circles",
+  "fallbacks": [
+    "Do you require a visa to work in the country where this role is based?* -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Do you require a visa to work in the country where this role is based?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "How many years of experience do you have in your field?*",
+      "answer": "25",
+      "source": "rule"
+    },
+    {
+      "question": "Expected Annual Salary (Local Currency)*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your gender",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    },
+    {
+      "question": "Name*",
+      "answer": "Sandeep Jain",
+      "source": "rule"
+    },
+    {
+      "question": "Date*",
+      "answer": "today",
+      "source": "rule"
+    },
+    {
+      "question": "Please check one of the boxes below:*",
+      "answer": "No, I do not have a disability and have not had one in the past",
+      "source": "rule (checkbox)"
+    }
+  ]
+}

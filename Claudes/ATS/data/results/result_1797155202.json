@@ -1,0 +1,93 @@
+{
+  "result": "applied",
+  "url": "https://eisneramper.wd1.myworkdayjobs.com/en-US/EisnerAmper_External/jobTasks/completed/application",
+  "job_url": "https://eisneramper.wd1.myworkdayjobs.com/en-US/EisnerAmper_External/job/Chicago/Sr-Manager---Strategic-CFO-Advisory-Service---Finance---Business-Transformation_Req-9019",
+  "title": "Sr. Manager - Strategic CFO Advisory Service - Finance & Business Transformation",
+  "live": true,
+  "at": "2026-12-13T15:16:42",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261213_151414_eisneramper",
+  "fallbacks": [
+    "Will you now or in the future require EisnerAmper to obtain, maintain, or extend employment authorization?* -> Yes",
+    "Were you involved in any procurement activities while employed at the federal agency?* -> Yes",
+    "Were you involved in any procurement process while employed at the federal agency which Eisner Advisory Group LLC or any -> Yes",
+    "1. During job search: Candidate must recuse themselves from participating personally and substantially in any matter tha -> Acknowledged"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you legally authorized to work in the United States?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Will you now or in the future require EisnerAmper to obtain, maintain, or extend employment authorization?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you ever been employed by a federal agency?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Were you involved in any procurement activities while employed at the federal agency?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you ever been employed by a federal agency?*",
+      "answer": "No",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Were you involved in any procurement process while employed at the federal agency which Eisner Advisory Group LLC or any of its subsidiary or parent entities was awarded a federal contract?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you ever been employed by a federal agency?*",
+      "answer": "No",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "1. During job search: Candidate must recuse themselves from participating personally and substantially in any matter that would affect the financial interests of Eisner Advisory Group LLC or any of its subsidiary or parent entities.",
+      "answer": "Acknowledged",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Gender?*",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Are you Hispanic or Latino?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Please indicate with which Race/Ethnicity you identify.*",
+      "answer": "Asian (Not Hispanic or Latino) (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Please identify your Veteran Status.*",
+      "answer": "I identify as a Veteran, just not a Protected Veteran",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

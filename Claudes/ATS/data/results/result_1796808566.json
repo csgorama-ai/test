@@ -1,0 +1,112 @@
+{
+  "result": "needs_review",
+  "why": "stuck on 'questions' page: Errors Found | Error-Please check one of the boxes below: | Error: The field Please check one of the boxes below: is required and must have a value.",
+  "job_url": "https://caresource.wd1.myworkdayjobs.com/en-US/CareSource/job/Remote/Project-Manager-III_R14112",
+  "title": "Project Manager III",
+  "live": true,
+  "at": "2026-12-09T14:59:26",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261209_145741_caresource",
+  "fallbacks": [
+    "Have you ever been terminated or resigned in lieu of termination?* -> No",
+    "Have you previously been employed in any capacity by CareSource Management Services LLC, CareSource Management Group or  -> No",
+    "Have you ever been employed, in any capacity, by any U.S. State or Federal Government Agency?* -> No"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you at least 18 years of age? (If not you may be required to furnish a work permit).*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you legally authorized to work in the United States?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Will you now or in the future require sponsorship for employment authorization in the United States? This includes, but is not limited to, H-1B visas/transfers, OPT/STEM OPT extensions, CPT, TN transfers, E-3 visas, or any other employment-based visa sponsorship.*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have any relatives currently working for CareSource?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Have you ever been terminated or resigned in lieu of termination?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you previously been employed in any capacity by CareSource Management Services LLC, CareSource Management Group or any of the CareSource family of companies (including assignments as a temp, contractor or consultant)?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you ever been employed, in any capacity, by any U.S. State or Federal Government Agency?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What is your minimum salary requirement?*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Please select the ethnicity which most accurately describes how you identify yourself.*",
+      "answer": "Asian (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Please indicate if you are Hispanic or Latino?",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your gender.",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Please select the veteran status which most accurately describes your status.*",
+      "answer": "I IDENTIFY AS A VETERAN, JUST NOT A PROTECTED VETERAN",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    },
+    {
+      "question": "Name*",
+      "answer": "Sandeep Jain",
+      "source": "rule"
+    },
+    {
+      "question": "Date*",
+      "answer": "today",
+      "source": "rule"
+    },
+    {
+      "question": "Please check one of the boxes below:*",
+      "answer": "No, I do not have a disability and have not had one in the past",
+      "source": "rule (checkbox)"
+    }
+  ]
+}

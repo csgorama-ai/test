@@ -1,0 +1,46 @@
+{
+  "result": "applied",
+  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/jobTasks/completed/application",
+  "job_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Penang-Malaysia/Program-Manager--Supply-Chain-NPI-_R70040",
+  "title": "Program Manager (Supply Chain NPI)",
+  "live": true,
+  "at": "2026-12-07T13:46:17",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\Workday\\logs\\jobs\\20261207_134457_motorolasolutions",
+  "fallbacks": [
+    "Would you like Motorola Solutions to retain your application to consider you for future job opportunities and contact yo -> Opt-In",
+    "Opt-In: To provide you with the most effective recruiting process, Motorola Solutions requests your consent to use artif -> Opt-In"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "What is your expected annual base salary range in your local currency?*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Would you like Motorola Solutions to retain your application to consider you for future job opportunities and contact you should a possible match arise? Motorola Solutions may use artificial intelligence (AI) to create insights on how your prior submitted candidate information compares to the requir",
+      "answer": "Opt-In",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Opt-In: To provide you with the most effective recruiting process, Motorola Solutions requests your consent to use artificial intelligence (AI) to create insights on how your candidate information compares to the requirements of the role you have applied to. You can choose to consent to these AI-pow",
+      "answer": "Opt-In",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "We are excited to provide updates to you on the status of your application throughout the recruitment process. Please indicate below your preferred communication channel. We will use this preferred method when possible.",
+      "answer": "Email",
+      "source": "rule"
+    },
+    {
+      "question": "What is your notice period?*",
+      "answer": "15",
+      "source": "rule"
+    }
+  ]
+}

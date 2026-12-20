@@ -1,0 +1,97 @@
+{
+  "result": "applied",
+  "url": "https://calistacorp.wd1.myworkdayjobs.com/en-US/Yulista/jobTasks/completed/application",
+  "job_url": "https://calistacorp.wd1.myworkdayjobs.com/en-US/Yulista/job/AFEC23---LA---Barksdale-AFB/PMEL-Operations-Manager_JR109940",
+  "title": "PMEL Operations Manager",
+  "live": true,
+  "at": "2026-12-06T04:57:21",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_045531_calistacorp",
+  "fallbacks": [
+    "Please select your Calista Shareholder status:* -> Calista Shareholder/Descendant",
+    "Preferred Start Date:* -> +60 days",
+    "I understand that any false statements in this application may be cause for rejection or termination of my employment wi -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you at least 18 years of age?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you currently authorized to work in the U.S?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you now or in the future require visa sponsorship to continue working in the U.S.?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your Calista Shareholder status:*",
+      "answer": "Calista Shareholder/Descendant",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have a U.S Government security clearance?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Preferred Start Date:*",
+      "answer": "+60 days",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please provide your desired salary range:*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "I understand that any false statements in this application may be cause for rejection or termination of my employment with Yulista Holding, LLC, Calista Corporation or their Subsidiaries. I also grant permission to Yulista Holding, LLC, Calista Corporation or its Subsidiaries to investigate my forme",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please select your sex.*",
+      "answer": "Not declared",
+      "source": "rule"
+    },
+    {
+      "question": "Please select the ethnicity which most accurately describes how you identify yourself.*",
+      "answer": "I do not wish to answer. (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Please select the veteran status which most accurately describes your status.*",
+      "answer": "I DO NOT WISH TO SELF-IDENTIFY",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    },
+    {
+      "question": "Name*",
+      "answer": "Sandeep Jain",
+      "source": "rule"
+    },
+    {
+      "question": "Date*",
+      "answer": "today",
+      "source": "rule"
+    },
+    {
+      "question": "Please check one of the boxes below:*",
+      "answer": "I do not want to answer",
+      "source": "rule (checkbox)"
+    }
+  ]
+}

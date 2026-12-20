@@ -1,0 +1,113 @@
+{
+  "result": "applied",
+  "url": "https://3m.wd1.myworkdayjobs.com/en-US/Search/jobTasks/completed/application",
+  "job_url": "https://3m.wd1.myworkdayjobs.com/it-IT/Search/job/CN-Xiamen-Remote/Operations-Program-Manager_R01170372",
+  "title": "Operations Program Manager",
+  "live": true,
+  "at": "2026-12-06T15:44:26",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_154302_3m",
+  "fallbacks": [
+    "I have an ownership interest, shares, stocks or other financial interest in an entity or third party that relates to 3M  -> No",
+    "My family member or relative \u2013 including but not limited to spouse, parents, siblings, children (or in-laws thereof), un -> No",
+    "I have other engagement (e.g. employment, consultancy, advisory, directorship, manager), or am providing services to or  -> No",
+    "My family member or relative is working for 3M as an employee or contract worker.* -> No",
+    "My spouse, child, parent, sibling (or in-laws thereof), aunt, uncle, niece or nephew is currently or within the last 3 y -> No",
+    "Do you have a relative presently employed at or retired from 3M?* -> No",
+    "Are you currently or have been employed by PricewaterhouseCoopers (PwC)?* -> No",
+    "Are you currently or have you in the past provided services to 3M as a contract worker or consultant? \u00a0 \u00a0* -> No",
+    "I confirm that my response above is true and accurate, and understand that 3M will rely on my response to assess whether -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "I have an ownership interest, shares, stocks or other financial interest in an entity or third party that relates to 3M business, for example, 3M\u2019s (existing or potential) competitor, consultant, supplier, vendor, distributor, dealer and customer*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "My family member or relative \u2013 including but not limited to spouse, parents, siblings, children (or in-laws thereof), uncle, aunt, niece and nephew \u2013 has an ownership interest, shares, stocks or other financial interest in an entity or third party that relates to 3M business, for example, 3M\u2019s (exis",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "I have other engagement (e.g. employment, consultancy, advisory, directorship, manager), or am providing services to or for a third party and the same is expected to continue after I become a 3M employee.*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "My family member or relative is working for 3M as an employee or contract worker.*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "My spouse, child, parent, sibling (or in-laws thereof), aunt, uncle, niece or nephew is currently or within the last 3 years employed by the government or by an enterprise or commercial organization that is owned or controlled by any government entity/ministry.*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have a relative presently employed at or retired from 3M?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you currently or have been employed by PricewaterhouseCoopers (PwC)?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you ever been employed by 3M or a subsidiary? (Current and/or former contract or contingent work at 3M does not apply)*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Have you signed an agreement with a current/previous employer containing a provision relating to assignment of rights to inventions, confidentiality of information, non-competition or non-solicitation?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you currently or have you in the past provided services to 3M as a contract worker or consultant? *",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you legally authorized to work in the country for which you are applying to?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "If applicable, what is the notice period, that you would have to give to your current employer.",
+      "answer": "15",
+      "source": "rule"
+    },
+    {
+      "question": "What are your salary expectations?",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "I confirm that my response above is true and accurate, and understand that 3M will rely on my response to assess whether I will be offered employment, and if so, determine my role and responsibilities. I agree and understand any misrepresentation on my part will give rise to serious consequences, i",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

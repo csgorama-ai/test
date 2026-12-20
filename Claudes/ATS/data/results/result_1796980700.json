@@ -1,0 +1,106 @@
+{
+  "result": "applied",
+  "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/jobTasks/completed/application",
+  "job_url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Engineering-Manager_JR-0000124732-3",
+  "title": "Engineering Manager",
+  "live": true,
+  "at": "2026-12-11T14:48:20",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261211_144626_barclays",
+  "fallbacks": [
+    "Have you been employed within the last 24 months by the Barclays Group Statutory Auditor, KPMG? (Please do not include i -> Yes",
+    "Are you aware of any reason that would prevent you taking up employment with Barclays [or any company in the Barclays gr -> No",
+    "Do you have the legal right to work in the country or jurisdiction where the position you are applyi -> Yes - I am a citizen (rule had no matching option)",
+    "Have you ever been subject to investigation by or disciplined/cautioned by a regulatory body?* -> Yes",
+    "As part of the application process, you must confirm that the personal details (e.g. name) entered in your application f -> Yes",
+    "If your application is successful Barclays undertakes people screening as part of its recruitment process, these include -> Yes",
+    "Connected Persons: -> No"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Have you been employed within the last 24 months by the Barclays Group Statutory Auditor, KPMG? (Please do not include insights programmes, or internships unless working specifically on the Barclays account)*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you aware of any reason that would prevent you taking up employment with Barclays [or any company in the Barclays group], including, but not limited to, for any of the following reasons:",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Barclays welcomes applications from all candidates and is committed to ensuring its recruitment processes are fair and inclusive.",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have the legal right to work in the country or jurisdiction where the position you are applying for is located?*",
+      "answer": "Yes - I am a citizen",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Do you have any criminal convictions, cautions, reprimands or final warnings (including traffic offences) in any country?",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Have you ever been subject to investigation by or disciplined/cautioned by a regulatory body?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you ever been dismissed by a previous employer(s) for gross misconduct or as part of disciplinary action?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "As part of the application process, you must confirm that the personal details (e.g. name) entered in your application form match those in your identification (ID) documents (e.g. passport). You may be required to show a copy of your ID documents at any stage of the hiring process, and if required,",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "If your application is successful Barclays undertakes people screening as part of its recruitment process, these include; criminal records, address verification, academic qualifications, employment dates and employer references \u2014 are you happy to continue with your application?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Connected Persons:",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Date of Birth",
+      "answer": "1966-05-24",
+      "source": "rule"
+    },
+    {
+      "question": "Race/Ethnicity",
+      "answer": "Asian (India)",
+      "source": "rule"
+    },
+    {
+      "question": "Sexual Orientation",
+      "answer": "Prefer not to say",
+      "source": "rule"
+    },
+    {
+      "question": "Gender Identity",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Disability",
+      "answer": "",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

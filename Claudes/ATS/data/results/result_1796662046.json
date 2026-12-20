@@ -1,0 +1,116 @@
+{
+  "result": "needs_review",
+  "why": "stuck on 'questions' page: Errors Found | Error-Please check one of the boxes below: | Error: The field Please check one of the boxes below: is required and must have a value.",
+  "job_url": "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Durham-North-Carolina-United-States-of-America/Local-Operations-Manager--Sponsor-Dedicated--Oncology-_R1564081",
+  "title": "Local Operations Manager (Sponsor Dedicated, Oncology)",
+  "live": true,
+  "at": "2026-12-07T22:17:26",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261207_221553_iqvia",
+  "fallbacks": [
+    "Have you ever been a Regular Employee (on the IQVIA\u2122, Quintiles, IMS Health, Novella, Q2 Solutions, Encore Health Resour -> No",
+    "Have you ever been a Contingent Worker at IQVIA\u2122 or one of the Quintiles family of companies? This would be someone not  -> No",
+    "Do you have any employment within the last 7 years that is not listed on your CV/resume or not disclosed in the Work Exp -> 25",
+    "To the best of your knowledge, do you have any family members working within IQVIA or any of its subsidiaries? If yes, p -> Not applicable",
+    "Are you now or have you ever been a UK licensed Medic, registered with the General Medical Council (GMC)? PLEASE NOTE: I -> YES \u2013 I am currently/have been a UK licensed Medic, registered with the General Medical Council (GMC) and I can provide my UK Medic License Number.",
+    "What is the primary reason you\u2019re interested in a role at IQVIA? (Please select the one option that best reflects your m -> 1. A culture of collaboration, inclusion, and purpose (I\u2019m drawn to IQVIA\u2019s values-driven, diverse, and supportive work environment).",
+    "Do you certify that all information submitted is true, complete, and accurate to the best of your knowledge, and underst -> Yes"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Have you ever been a Regular Employee (on the IQVIA\u2122, Quintiles, IMS Health, Novella, Q2 Solutions, Encore Health Resources or Clintec payroll), either Full Time or Part Time, of IQVIA or one of the Quintiles family of companies? Please note that Agency temporaries/contractors should answer \"no\".*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you ever been a Contingent Worker at IQVIA\u2122 or one of the Quintiles family of companies? This would be someone not on the IQVIA, Quintiles, IMS Health, Novella, Q2 Solutions, Encore Health Resources or Clintec Payroll; for example an Agency Temporary/Contractor or an Independent Contractor.*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Will you now or in the future require work sponsorship for an immigration related employment benefit to work in the united states? Sponsorship for an immigration-related employment benefit means an E-2, E-3, H-1B, L-1A, L-1B, O-1 or TN visa petition/application or job flexibility benefits (also know",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you aware of anything that may restrict your ability to work in the position for which you are applying? (e.g., Non-Compete, Non-Solicitation, Confidentiality Agreement or License Suspension)?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you legally authorized to work in the United States?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have any employment within the last 7 years that is not listed on your CV/resume or not disclosed in the Work Experience section of your application, including any current or active employment? If yes, please provide the company name, job title, and dates of employment.*",
+      "answer": "25",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What is the highest level of education you have completed (degree/diploma received) at the time of this application? Note: certifications and in progress degrees do not qualify.*",
+      "answer": "Master Degree or international equivalent",
+      "source": "rule"
+    },
+    {
+      "question": "To the best of your knowledge, do you have any family members working within IQVIA or any of its subsidiaries? If yes, please provide the employee name and position title.*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you now or have you ever been a UK licensed Medic, registered with the General Medical Council (GMC)? PLEASE NOTE: If you answer \u201cYes\u201d, you will be asked later to provide your UK Medic License Number.*",
+      "answer": "YES \u2013 I am currently/have been a UK licensed Medic, registered with the General Medical Council (GMC) and I can provide my UK Medic License Number.",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What is the primary reason you\u2019re interested in a role at IQVIA? (Please select the one option that best reflects your motivation.)*",
+      "answer": "1. A culture of collaboration, inclusion, and purpose (I\u2019m drawn to IQVIA\u2019s values-driven, diverse, and supportive work environment).",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you certify that all information submitted is true, complete, and accurate to the best of your knowledge, and understand that false or misleading information may affect your employment eligibility?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please select your gender.",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Please select the ethnicity which most accurately describes how you identify yourself.",
+      "answer": "Asian (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    },
+    {
+      "question": "Name*",
+      "answer": "Sandeep Jain",
+      "source": "rule"
+    },
+    {
+      "question": "Date*",
+      "answer": "today",
+      "source": "rule"
+    },
+    {
+      "question": "Please check one of the boxes below:*",
+      "answer": "No, I do not have a disability and have not had one in the past",
+      "source": "rule (checkbox)"
+    }
+  ]
+}

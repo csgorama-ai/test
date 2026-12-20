@@ -1,0 +1,35 @@
+{
+  "result": "failed",
+  "why": "TimeoutError: Locator.get_attribute: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-automation-id^='formField-']\").nth(1).locator(\"button[aria-haspopup]\").first\n",
+  "job_url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/CRM-Business-Operations-Manager_R-257630",
+  "title": "CRM Business Operations Manager",
+  "live": true,
+  "at": "2026-12-08T00:56:39",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261208_005453_amgen",
+  "fallbacks": [
+    "Have you been interviewed by Amgen in the past?* -> Yes"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Have you been interviewed by Amgen in the past?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    }
+  ]
+}

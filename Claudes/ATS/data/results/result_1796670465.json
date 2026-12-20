@@ -1,0 +1,81 @@
+{
+  "result": "applied",
+  "url": "https://carrier.wd5.myworkdayjobs.com/en-US/jobs/jobTasks/completed/application",
+  "job_url": "https://carrier.wd5.myworkdayjobs.com/en-US/jobs/job/CAM69-ALC---Mass-Canton-95-Shawmut-Road-Canton-MA-02021-USA/Senior-Operations-Manager--Building-Automation-and-Controls---Automated-Logic_30216264",
+  "title": "Senior Operations Manager, Building Automation and Controls - Automated Logic",
+  "live": true,
+  "at": "2026-12-08T00:37:45",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261208_003612_carrier",
+  "fallbacks": [
+    "Do you now work or have you ever worked at or for Carrier or any of its businesses in any capacity,\u00a0either as an employe -> No",
+    "Are you related (parent, child, spouse, partner, sibling, or in-law) to any CURRENT or FORMER U.S. federal or non-U.S. f -> No"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Do you now, or will you ever, require sponsorship to work in the Country where the job is located?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Do you now work or have you ever worked at or for Carrier or any of its businesses in any capacity, either as an employee or non-employee? (Non-employees include contractors, agency temporary workers, trainees, apprentices or managed services providers)*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you subject to any employment restrictions, such as a non-compete agreement, or otherwise have restrictions on your ability to solicit customers from your current or prior employers?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you a CURRENT or FORMER U.S. federal government employee? If so, are you either temporarily or permanently restricted or barred from working on any matter on behalf of Carrier with the U.S. federal government or with any foreign government?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you a CURRENT or FORMER non-U.S. federal government official or employee (i.e., state, local, municipal, or any non-U.S. government official or employee) that is or was: (1) An elected official; (2) A party official, politician, or political appointee; (3) A judicial or law enforcement officer,",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you related (parent, child, spouse, partner, sibling, or in-law) to any CURRENT or FORMER U.S. federal or non-U.S. federal official or employee covered in or referred to in Questions 4 or 5 above?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you related to any member of Carrier\u2019s Executive Leadership Team or Board of Directors?",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "What is your race / ethnicity?*",
+      "answer": "Asian (Not Hispanic or Latino) (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "What is your Gender?*",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Are you a protected veteran? (Veteran status definitions can be found in the instructions above)*",
+      "answer": "Not a Veteran",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

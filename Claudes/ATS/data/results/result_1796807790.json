@@ -1,0 +1,62 @@
+{
+  "result": "applied",
+  "url": "https://zeissgroup.wd3.myworkdayjobs.com/en-US/External/jobTasks/completed/application",
+  "job_url": "https://zeissgroup.wd3.myworkdayjobs.com/en-US/External/job/Toronto/Head-of-Finance_JR_1055464",
+  "title": "Head of Finance",
+  "live": true,
+  "at": "2026-12-09T14:46:30",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261209_144520_zeissgroup",
+  "fallbacks": [
+    "Do you have any obligations that would prevent you from working overtime?* -> Yes",
+    "Do you have any obligations that would prevent you from traveling?* -> Yes",
+    "I agree that my data may be placed into a candidate pool and forwarded to other companies within the ZEISS group for con -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Now or in the future, will you need visa sponsorship to work in the country you are applying to?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have any obligations that would prevent you from working overtime?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have any obligations that would prevent you from traveling?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you at least 18 years old?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have an agreement with your current or previous employer that limits or restricts your ability to work for ZEISS? (i.e. Non-compete clause?)*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "I agree that my data may be placed into a candidate pool and forwarded to other companies within the ZEISS group for consideration of other potential job opportunities*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

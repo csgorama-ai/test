@@ -1,0 +1,85 @@
+{
+  "result": "needs_review",
+  "why": "stuck on 'questions' page: Errors Found | Error-Please check one of the boxes below: | Error: The field Please check one of the boxes below: is required and must have a value.",
+  "job_url": "https://revantage.wd1.myworkdayjobs.com/en-US/Revantage/job/Dallas-TX/Director--Head-of-Third-Party-Claims_JR103519",
+  "title": "Director, Head of Third-Party Claims",
+  "live": true,
+  "at": "2026-12-08T13:32:01",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261208_133014_revantage",
+  "fallbacks": [
+    "Are you in a family or romantic relationship with anyone at the Company? ** -> No"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you legally eligible to work in the United States? **",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Will you now, or will you at any point in the future, require sponsorship to work in the United States? **",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you over the age of 18? **",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you in a family or romantic relationship with anyone at the Company? **",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please select the ethnicity which most accurately describes how you identify yourself.*",
+      "answer": "Asian (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Please indicate if you are Hispanic or Latino*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your gender.*",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Please select the veteran status which most accurately describes your status.*",
+      "answer": "I IDENTIFY AS A VETERAN, JUST NOT A PROTECTED VETERAN",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    },
+    {
+      "question": "Name*",
+      "answer": "Sandeep Jain",
+      "source": "rule"
+    },
+    {
+      "question": "Date*",
+      "answer": "today",
+      "source": "rule"
+    },
+    {
+      "question": "Please check one of the boxes below:*",
+      "answer": "No, I do not have a disability and have not had one in the past",
+      "source": "rule (checkbox)"
+    }
+  ]
+}

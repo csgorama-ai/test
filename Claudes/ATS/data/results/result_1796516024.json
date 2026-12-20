@@ -1,0 +1,47 @@
+{
+  "result": "applied",
+  "url": "https://interpublic.wd5.myworkdayjobs.com/en-US/OMC/jobTasks/completed/application",
+  "job_url": "https://interpublic.wd5.myworkdayjobs.com/en-US/OMC/job/Toronto-Ontario-Canada/Director--SEO---GEO_R19880",
+  "title": "Director, SEO & GEO",
+  "live": true,
+  "at": "2026-12-06T05:43:43",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_054226_interpublic",
+  "fallbacks": [
+    "What is your preferred work arrangement?* -> Hybrid",
+    "Have you previously interviewed with our organization?* -> No",
+    "Do you currently know anyone working at\u00a0Omnicom or Subsidiaries?* -> Not applicable"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you legally eligible to work in Canada?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "What is your preferred work arrangement?*",
+      "answer": "Hybrid",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you previously interviewed with our organization?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you currently know anyone working at Omnicom or Subsidiaries?*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What are your total compensation expectations for this role? (Please provide a range.)*",
+      "answer": "100000",
+      "source": "rule"
+    }
+  ]
+}

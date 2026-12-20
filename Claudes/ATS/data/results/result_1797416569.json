@@ -1,0 +1,96 @@
+{
+  "result": "applied",
+  "url": "https://duckcreek.wd1.myworkdayjobs.com/en-US/duckcreekcareers/jobTasks/completed/application",
+  "job_url": "https://duckcreek.wd1.myworkdayjobs.com/en-US/duckcreekcareers/job/London-UK/Delivery-Lead-Manager_REQID55272",
+  "title": "Delivery Lead Manager",
+  "live": true,
+  "at": "2026-12-16T15:52:49",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261216_154940_duckcreek",
+  "fallbacks": [
+    "Do you know anyone who works at Duck Creek?* -> Yes",
+    "What is your relationship with this employee?* -> Parent"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you 18 years of age or older?",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you willing to Relocate?",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Do you require sponsorship?",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Will you require sponsorship now or in the future?",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Please provide your desired salary.",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Do you know anyone who works at Duck Creek?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you 18 years of age or older?",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Are you willing to Relocate?",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Do you require sponsorship?",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Will you require sponsorship now or in the future?",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Please provide your desired salary.",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "What is your relationship with this employee?*",
+      "answer": "Parent",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

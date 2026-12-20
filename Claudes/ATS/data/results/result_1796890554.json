@@ -1,0 +1,160 @@
+{
+  "result": "needs_review",
+  "why": "stuck on 'questions' page: Errors Found | Error-What is your desired Annual bonus? | Error: The field What is your desired Annual bonus? is required and must have a value.",
+  "job_url": "https://seic.wd1.myworkdayjobs.com/en-US/SEI_Global_Services/job/USA---PA---Oaks/Director--Asset-Management-Attorney_R0038004",
+  "title": "Director, Asset Management Attorney",
+  "live": true,
+  "at": "2026-12-10T13:45:53",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261210_134317_seic",
+  "fallbacks": [
+    "Employment Type Desired* -> Full-time",
+    "Shift Preference* -> 1st",
+    "Do you wish to be considered for other opportunities?* -> Yes",
+    "What is your desired Annual bonus?* -> Not applicable",
+    "Are you willing to accept employment that requires you to travel?* -> Yes",
+    "Have you previously applied to or been employed by SEI?* -> No",
+    "Are you currently working for a client or vendor of SEI?* -> Yes",
+    "You answered \"Yes\" to the previous question. Please provide the name of the client/vendor.* -> Not applicable",
+    "What is your desired Annual bonus?* -> Not applicable",
+    "You answered \"Yes\" to the previous question. Please provide the name of the client/vendor.* -> Not applicable",
+    "Are you under obligation to a previous or current employer, or have you signed an Employment Agreement or contract with  -> No"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Employment Type Desired*",
+      "answer": "Full-time",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Shift Preference*",
+      "answer": "1st",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Available Start Date*",
+      "answer": "+60 days",
+      "source": "rule"
+    },
+    {
+      "question": "Do you wish to be considered for other opportunities?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What are your expectations with regards to base salary?*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "What is your desired Annual bonus?*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you 18 years or older*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you legally authorized to work in the United States?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "In order to obtain or maintain employment eligibility, will you now or in the future require sponsorship (examples: H-1B, TN-1, E-3) in order to work for SEI in the United States? Persons currently on F-1 visa status completing curricular or optional practical training should answer \u201cYes.\u201d*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you willing to relocate?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you willing to accept employment that requires you to travel?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you previously applied to or been employed by SEI?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have a relative employed by SEI?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you currently working for a client or vendor of SEI?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "You answered \"Yes\" to the previous question. Please provide the name of the client/vendor.*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Available Start Date*",
+      "answer": "+60 days",
+      "source": "rule"
+    },
+    {
+      "question": "What are your expectations with regards to base salary?*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "What is your desired Annual bonus?*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you 18 years or older*",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Are you legally authorized to work in the United States?*",
+      "answer": "No",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "In order to obtain or maintain employment eligibility, will you now or in the future require sponsorship (examples: H-1B, TN-1, E-3) in order to work for SEI in the United States? Persons currently on F-1 visa status completing curricular or optional practical training should answer \u201cYes.\u201d*",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Are you willing to relocate?*",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Do you have a relative employed by SEI?*",
+      "answer": "No",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "You answered \"Yes\" to the previous question. Please provide the name of the client/vendor.*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you under obligation to a previous or current employer, or have you signed an Employment Agreement or contract with a previous or current employer which restricts your acceptance of employment or performance of any job responsibilities with a competitive company?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    }
+  ]
+}

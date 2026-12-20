@@ -1,0 +1,56 @@
+{
+  "result": "applied",
+  "url": "https://fortisconstruction.wd12.myworkdayjobs.com/en-US/Fortis-Careers/jobTasks/completed/application",
+  "job_url": "https://fortisconstruction.wd12.myworkdayjobs.com/en-US/Fortis-Careers/job/Portland/Project-Manager_RQ-0730",
+  "title": "Project Manager",
+  "live": true,
+  "at": "2026-12-06T16:04:29",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_160304_fortisconstruction",
+  "fallbacks": [
+    "Do you have any relatives currently working at Fortis?* -> No",
+    "Have you worked for Fortis?* -> No"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Do you have any relatives currently working at Fortis?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you worked for Fortis?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you willing to submit to a drug and background check?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Do you currently have a valid driver\u2019s license?",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you legally permitted to work in the US?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you now or in the future require sponsorship to work in the US?*",
+      "answer": "Yes",
+      "source": "rule"
+    }
+  ]
+}

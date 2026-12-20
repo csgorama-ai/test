@@ -1,0 +1,78 @@
+{
+  "result": "applied",
+  "url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/jobTasks/completed/application",
+  "job_url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Remote-US-MD/Project-Manager--Technical--Active-Top-Secret-SCI-w--Full-Scope-Poly-Required_R-060650-1",
+  "title": "Project Manager- Technical, Active Top Secret SCI w/ Full Scope Poly Required",
+  "live": true,
+  "at": "2026-12-08T13:57:07",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261208_135530_redhat",
+  "fallbacks": [
+    "Have you ever worked for IBM or a subsidiary of IBM?* -> No prior IBM affiliation (rule had no matching option)",
+    "Do you require work authorization to work in the country of origin for this position?* -> Yes",
+    "Are you currently working for the Government, either as a civilian employee or member of the military?* -> No",
+    "By selecting \"yes\" I certify that all information I provide to Red Hat in connection with my potential employment and th -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Have you ever worked for IBM or a subsidiary of IBM?*",
+      "answer": "No prior IBM affiliation",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Do you hold any work authorization outside of your current location?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Do you require work authorization to work in the country of origin for this position?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you willing to relocate?",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Have you ever worked for the Government, either as a civilian employee or member of the military?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you currently working for the Government, either as a civilian employee or member of the military?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "By selecting \"yes\" I certify that all information I provide to Red Hat in connection with my potential employment and thereafter is, and will be, true and accurate to the best of my knowledge.*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please select your gender.",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your race/ethnicity.*",
+      "answer": "Asian (Not Hispanic or Latino) (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Please select the veteran status.*",
+      "answer": "I am not a Protected Veteran",
+      "source": "rule"
+    }
+  ]
+}

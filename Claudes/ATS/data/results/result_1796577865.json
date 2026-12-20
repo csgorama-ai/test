@@ -1,0 +1,63 @@
+{
+  "result": "applied",
+  "url": "https://strayer.wd1.myworkdayjobs.com/en-US/SEI/jobTasks/completed/application",
+  "job_url": "https://strayer.wd1.myworkdayjobs.com/en-US/SEI/job/Remote/Sr-Product-Manager--Workforce-Edge_R31656",
+  "title": "Sr. Product Manager, Workforce Edge",
+  "live": true,
+  "at": "2026-12-06T22:54:25",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_225247_strayer",
+  "fallbacks": [
+    "Confirm you understand and acknowledge the compensation information outlined at the bottom of the job description for th -> I understand and acknowledge the compensation",
+    "Select your highest level of conferred degree. If education is required or preferred in the job description, copies of u -> Associate\u2019s",
+    "Current and past performance within SEI may be assessed for readiness and role suitability. Performa -> No, I did not receive coaching and was not on disciplinary action (rule had no matching option)",
+    "Will you now or in the future require sponsorship for employment visa status (e.g., F1, H-1B visa st -> No, I will not require sponsorship for employment (rule had no matching option)"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Confirm you understand and acknowledge the compensation information outlined at the bottom of the job description for this position, including any ranges and budgetary guidelines.*",
+      "answer": "I understand and acknowledge the compensation",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Select your highest level of conferred degree. If education is required or preferred in the job description, copies of unofficial transcripts must be attached to the prior resume section.*",
+      "answer": "Associate\u2019s",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Current and past performance within SEI may be assessed for readiness and role suitability. Performance",
+      "answer": "No, I did not receive coaching and was not on disciplinary action",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Will you now or in the future require sponsorship for employment visa status (e.g., F1, H-1B visa status)? Please note that applicants must be legally authorized to work in the United States. SEI-owned subsidiaries do not sponsor individuals who are not authorized to work in the United States.*",
+      "answer": "No, I will not require sponsorship for employment",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "If your application location is not considered close to the location in the job posting, are you willing to relocate? SEI does not cover the cost to relocate.*",
+      "answer": "Yes, I am willing to relocate for this position",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

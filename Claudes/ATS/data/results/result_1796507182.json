@@ -1,0 +1,93 @@
+{
+  "result": "applied",
+  "url": "https://wk.wd3.myworkdayjobs.com/en-US/External/jobTasks/completed/application",
+  "job_url": "https://wk.wd3.myworkdayjobs.com/en-US/External/job/USA---New-York-City-NY/Lead-Project---Program-Manager--Hybrid-_R0061001",
+  "title": "Lead Project & Program Manager (Hybrid)",
+  "live": true,
+  "at": "2026-12-06T03:16:22",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_031459_wk",
+  "fallbacks": [
+    "Are you currently, or have you in the past year, performed services for Wolters Kluwer in the capacity of a contractor t -> No",
+    "Do you have an agreement or contract with any current or past employers that would prohibit you from accepting employmen -> Yes",
+    "Please indicate the employer and agreement prohibiting you from accepting employment.* -> Not applicable",
+    "Please select Hispanic or Latino.* -> No"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Do you now, or in the future, require sponsorship to work in the country where this position is located?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you legally authorized to work or have a valid work permit for the country where this position is located?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you currently, or have you in the past year, performed services for Wolters Kluwer in the capacity of a contractor through a staffing agency or managed service provider?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have an agreement or contract with any current or past employers that would prohibit you from accepting employment with Wolters Kluwer?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please indicate the employer and agreement prohibiting you from accepting employment.*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please select your gender.*",
+      "answer": "Not declared",
+      "source": "rule"
+    },
+    {
+      "question": "Please select the ethnicity which most accurately describes how you identify yourself.*",
+      "answer": "I do not wish to answer. (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your veteran status.*",
+      "answer": "I am not a Veteran",
+      "source": "rule"
+    },
+    {
+      "question": "Please select Hispanic or Latino.*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    },
+    {
+      "question": "Name*",
+      "answer": "Sandeep Jain",
+      "source": "rule"
+    },
+    {
+      "question": "Date*",
+      "answer": "today",
+      "source": "rule"
+    },
+    {
+      "question": "Please check one of the boxes below:*",
+      "answer": "I do not want to answer",
+      "source": "rule (checkbox)"
+    }
+  ]
+}

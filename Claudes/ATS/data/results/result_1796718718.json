@@ -1,0 +1,105 @@
+{
+  "result": "applied",
+  "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/jobTasks/completed/application",
+  "job_url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Charlotte/Senior-Project-Manager_26044126",
+  "title": "Senior Project Manager",
+  "live": true,
+  "at": "2026-12-08T14:01:58",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261208_140026_ghr",
+  "fallbacks": [
+    "Do you currently or have you worked at PricewaterhouseCoopers LLP (PwC), the bank\u2019s independent auditor, since July 2002 -> No",
+    "Are you currently an active contractor working at Bank of America?* -> No",
+    "Were you referred to Bank of America for employment opportunities?* -> Yes, by a Bank of America employee",
+    "Would you consider relocating, either now or in the future?* -> first checkbox",
+    "Do you reside in one of the five boroughs of New York City (including the Bronx, Brooklyn, Manhattan, Queens, or Staten  -> Yes",
+    "Have you ever attended a community college or taken classes/certifications at a community college?* -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you legally authorized to work in the United States and are you able to present the proper documentation of employment eligibility upon your date of hire?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have any relatives or others with close personal relationships employed by Bank of America or any of its subsidiaries or affiliates?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you currently or have you worked at PricewaterhouseCoopers LLP (PwC), the bank\u2019s independent auditor, since July 2002?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you currently an active contractor working at Bank of America?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Were you referred to Bank of America for employment opportunities?*",
+      "answer": "Yes, by a Bank of America employee",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Will you now or in the future require sponsorship for employment visa status with Bank of America as your employer (example: the application or transfer of F-1 STEM OPT extension, H-1B visa status, and TN visa status)?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Would you consider relocating, either now or in the future?*",
+      "answer": "first checkbox",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you reside in one of the five boroughs of New York City (including the Bronx, Brooklyn, Manhattan, Queens, or Staten Island)?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you ever attended a community college or taken classes/certifications at a community college?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Bank of America has a longstanding commitment to hiring and supporting veterans and military spouses/domestic partners. If you would like to voluntarily disclose your status, you may do so below. Your responses are confidential and will not be considered in hiring decisions.",
+      "answer": "I do not wish to disclose",
+      "source": "rule"
+    },
+    {
+      "question": "Are you a current or former military spouse or domestic partner?*",
+      "answer": "I do not wish to provide",
+      "source": "rule"
+    },
+    {
+      "question": "Gender",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "What is your race/ethnicity?",
+      "answer": "Asian (Not Hispanic or Latino) (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Veteran*",
+      "answer": "Not A Veteran",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

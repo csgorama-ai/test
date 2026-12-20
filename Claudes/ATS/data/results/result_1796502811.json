@@ -1,0 +1,40 @@
+{
+  "result": "applied",
+  "url": "https://fhi.wd1.myworkdayjobs.com/en-US/FHI_360_External_Career_Portal/jobTasks/completed/application",
+  "job_url": "https://fhi.wd1.myworkdayjobs.com/en-US/FHI_360_External_Career_Portal/job/Abuja-Nigeria/Nigeria-Project-Director--AFGHS-FHI-360_Requisition-2026201735",
+  "title": "Nigeria Project Director, AFGHS-FHI 360",
+  "live": true,
+  "at": "2026-12-06T02:03:30",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_020220_fhi",
+  "fallbacks": [
+    "Do you have any relatives employed by FHI 360?* -> No"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Please list your salary expectation in annual gross amount (before tax) and specify the currency.*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Are you legally authorized to work in the country for which you are applying?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have any relatives employed by FHI 360?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

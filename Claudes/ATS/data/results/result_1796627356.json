@@ -1,0 +1,90 @@
+{
+  "result": "applied",
+  "url": "https://healthcare.wd1.myworkdayjobs.com/en-US/Search/jobTasks/completed/application",
+  "job_url": "https://healthcare.wd1.myworkdayjobs.com/en-US/Search/job/GB-Loughborough-Leics/Global-Downstream-Product-Manager---Advanced-Wound-Dressings--AWD---m-f-x--_R01130155",
+  "title": "Global Downstream Product Manager \u2013 Advanced Wound Dressings (AWD) (m/f/x)*",
+  "live": true,
+  "at": "2026-12-07T12:39:16",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\Workday\\logs\\jobs\\20261207_123737_healthcare",
+  "fallbacks": [
+    "Are you subject to a notice period with your current employer?* -> No (rule had no matching option)",
+    "If yes, please specify the time period.* -> Not applicable",
+    "Are you currently, or in the last three (3) years, have you been employed by Pricewater Coopers (PwC)?* -> No",
+    "In your current or previous role with PwC, have you provided services to 3M or Solventum in the last three (3) years?* -> No",
+    "I confirm that I do not have any contractual restrictions in my existing working arrangements (for e -> Yes, I confirm. (rule had no matching option)",
+    "Conflict of interest situations are those that could adversely influence judgment, objectivity, or l -> I certify that I have read and understood and have no conflict of interest to report. (rule had no matching option)"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Do you have the permanent right to work in the country in which the role you are applying for is located?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "If not, please give details of your current right to work status (e. g. limited, student visa).*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "What are your salary expectations? (Please share full amount per year)*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Are you subject to a notice period with your current employer?*",
+      "answer": "No",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "If yes, please specify the time period.*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you ever been employed by Solventum or any Solventum subsidiary or provided any services to Solventum as a contractor or external consultant?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you currently, or in the last three (3) years, have you been employed by Pricewater Coopers (PwC)?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "In your current or previous role with PwC, have you provided services to 3M or Solventum in the last three (3) years?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "I confirm that I do not have any contractual restrictions in my existing working arrangements (for example, including but not limited to my existing employment contract with my current employer) which would adversely impact my ability to join Solventum and/or perform the role at Solventum that I hav",
+      "answer": "Yes, I confirm.",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Conflict of interest situations are those that could adversely influence judgment, objectivity, or loyalty to Solventum in conducting Solventum business activities. The examples can include:- outside employment that is inconsistent with Solventum's interests, such as working for a competitor or star",
+      "answer": "I certify that I have read and understood and have no conflict of interest to report.",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

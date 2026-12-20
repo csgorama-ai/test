@@ -1,0 +1,40 @@
+{
+  "result": "applied",
+  "url": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/jobTasks/completed/application",
+  "job_url": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Hyderabad/Project-Manager--PPM_R2878728-1",
+  "title": "Project Manager, PPM",
+  "live": true,
+  "at": "2026-12-06T19:22:48",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_192127_sanofi",
+  "fallbacks": [
+    "Have you been prosecuted in a criminal court?* -> No"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you at least 18 years of age?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Have you been prosecuted in a criminal court?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

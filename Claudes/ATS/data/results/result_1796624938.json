@@ -1,0 +1,40 @@
+{
+  "result": "applied",
+  "url": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/jobTasks/completed/application",
+  "job_url": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/City-of-Singapore/Head-of-Warehouse---Logistics_R2876246",
+  "title": "Head of Warehouse & Logistics",
+  "live": true,
+  "at": "2026-12-07T11:58:58",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\Workday\\logs\\jobs\\20261207_115731_sanofi",
+  "fallbacks": [
+    "Are you related to anyone already employed by Group Sanofi or any Director of the company (the term \u2018related\u2019 includes p -> No"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Do you now, or will you in the future, require sponsorship for a work visa, including the transfer of an existing work authorization to Sanofi or its affiliates?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you related to anyone already employed by Group Sanofi or any Director of the company (the term \u2018related\u2019 includes parents, spouse, siblings, children)?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

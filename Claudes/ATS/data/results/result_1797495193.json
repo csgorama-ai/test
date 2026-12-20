@@ -1,0 +1,119 @@
+{
+  "result": "applied",
+  "url": "https://ensemblehp.wd5.myworkdayjobs.com/en-US/EnsembleIndia/jobTasks/completed/application",
+  "job_url": "https://ensemblehp.wd5.myworkdayjobs.com/en-US/EnsembleIndia/job/Hyderabad---Hybrid/Lead-Product-Manager_R046657",
+  "title": "Lead Product Manager",
+  "live": true,
+  "at": "2026-12-17T13:43:13",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261217_134057_ensemblehp",
+  "fallbacks": [
+    "Do you have relatives who work for our company, or any of Ensemble's clients?* -> No",
+    "Are you a former employee of Ensemble or any of Ensemble's clients?* -> No",
+    "Are you an employee of any of Ensemble's clients?* -> No",
+    "Your position with Ensemble might require you to work remotely. Do you have a designated workstation at your residence t -> Yes",
+    "Do you have an internet speed of at least 50 Mbps? Again, you will be asked to provide evidence as needed based on the j -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you legally eligible to work in the country in which this position is located?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Do you now or will you in the future require sponsorship for employment authorization in the United States with Ensemble? For example, are you currently working in the US pursuant to H-1B, L-1, TN, O-1, E-3, F-1 OPT/CPT work authorization, or do you have an EAD work authorization that is tied to a n",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you at least 18 years of age?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have relatives who work for our company, or any of Ensemble's clients?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you able to perform the essential, job-related functions of the position for which you are applying with or without reasonable accommodation?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you a former employee of Ensemble or any of Ensemble's clients?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you a current employee of Ensemble?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you an employee of any of Ensemble's clients?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you bound by any non-compete agreements or any non-solicitation agreement/order?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Your position with Ensemble might require you to work remotely. Do you have a designated workstation at your residence that is HIPAA compliant and secure? You will be asked to provide evidence as needed based on the job location.*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you legally eligible to work in the country in which this position is located?*",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Do you now or will you in the future require sponsorship for employment authorization in the United States with Ensemble? For example, are you currently working in the US pursuant to H-1B, L-1, TN, O-1, E-3, F-1 OPT/CPT work authorization, or do you have an EAD work authorization that is tied to a n",
+      "answer": "No",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Are you at least 18 years of age?*",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Are you able to perform the essential, job-related functions of the position for which you are applying with or without reasonable accommodation?*",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Are you a current employee of Ensemble?*",
+      "answer": "No",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Are you bound by any non-compete agreements or any non-solicitation agreement/order?*",
+      "answer": "No",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Do you have an internet speed of at least 50 Mbps? Again, you will be asked to provide evidence as needed based on the job location.*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

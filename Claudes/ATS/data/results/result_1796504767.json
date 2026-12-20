@@ -1,0 +1,60 @@
+{
+  "result": "needs_review",
+  "why": "unanswered required questions: Please select the ethnicity with which you most closely identify. (no option matched; offered: Select One, American Indian or Alaska Native (Not Hispanic or Latino) (United States of America), Asian (Not Hispanic or Latino) (United States of America), Black or African American (Not Hispanic or )",
+  "job_url": "https://nidec.wd1.myworkdayjobs.com/en-US/Nidec/job/North-AmericaUSAMissouriSt-Louis---CCP-MO/Trade-Compliance-Program-Manager----BU--US---Canada_R0018507",
+  "title": "Trade Compliance Program Manager - [BU] US & Canada",
+  "live": false,
+  "at": "2026-12-06T02:36:07",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_023509_nidec",
+  "fallbacks": [
+    "Do you meet all the minimum education and experience for the position you are applying to?* -> first checkbox"
+  ],
+  "step": "terms",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you legally eligible to work in the country to which you are applying?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "What are your salary expectations on an annual basis? (Please include base salary only)*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Are you willing to relocate if required by the position?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Have you ever been previously employed by our company?*",
+      "answer": "No",
+      "source": "rule (as Yes/No)"
+    },
+    {
+      "question": "Do you meet all the minimum education and experience for the position you are applying to?*",
+      "answer": "first checkbox",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please select your gender.",
+      "answer": "Not declared",
+      "source": "rule"
+    },
+    {
+      "question": "Please select the ethnicity with which you most closely identify.",
+      "answer": "",
+      "source": "UNANSWERED (offered: Select One, American Indian or Alaska Native (Not Hispanic or Latino) (United States of America), Asian (Not Hispanic or Latino) (United States of Ame)"
+    },
+    {
+      "question": "Please select the veteran status with which you most closely identify.",
+      "answer": "I do not wish to self-identify",
+      "source": "rule"
+    }
+  ]
+}

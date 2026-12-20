@@ -1,0 +1,83 @@
+{
+  "result": "applied",
+  "url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/jobTasks/completed/application",
+  "job_url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/3501-S-Pulaski-Rd-ChicagoIL-60623-4926/Training-Operations-Manager_R0000483497",
+  "title": "Training Operations Manager",
+  "live": true,
+  "at": "2026-12-20T15:19:50",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261220_151746_target",
+  "fallbacks": [
+    "Are you legally authorized for employment in the United States?* -> Yes, I am legally authorized for employment in the United States.",
+    "Currently, or in the future, does your authorization to work in the United States involve Curricular Practical Training  -> Yes",
+    "Are you currently, or have you been a contractor with Target in the past 12 months?* -> No",
+    "By selecting YES you are granting Target permission to contact you via text message on the mobile phone number provided  -> YES, I consent to receive text messages"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you legally authorized for employment in the United States?*",
+      "answer": "Yes, I am legally authorized for employment in the United States.",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Will you now or in the future require sponsorship for employment work authorization to work in the United States, such as sponsorship for an H-1B, TN, O, L, STEM OPT, or other employment-based work authorization?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Currently, or in the future, does your authorization to work in the United States involve Curricular Practical Training (CPT) or Optional Practical Training (OPT)?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you at least 18 years old?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have an employment agreement or any restrictions with your current or past employer, such as a non-compete, non-solicitation, or confidentiality agreement?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you currently, or have you been a contractor with Target in the past 12 months?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "By selecting YES you are granting Target permission to contact you via text message on the mobile phone number provided on your application with the information about your job application and future employment opportunities. Message & data rates may apply. Message frequency varies. Reply STOP to opt",
+      "answer": "YES, I consent to receive text messages",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please select your gender*",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Race: Select the option that applies*",
+      "answer": "Asian (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Hispanic or Latino?",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

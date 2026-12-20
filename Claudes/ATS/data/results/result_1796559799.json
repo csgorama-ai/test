@@ -1,0 +1,41 @@
+{
+  "result": "applied",
+  "url": "https://fnz.wd3.myworkdayjobs.com/en-US/fnz_careers/jobTasks/completed/application",
+  "job_url": "https://fnz.wd3.myworkdayjobs.com/en-US/fnz_careers/job/Boston---United-States/Program-Director_REQ-17695",
+  "title": "Program Director",
+  "live": true,
+  "at": "2026-12-06T17:53:19",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_175151_fnz",
+  "fallbacks": [
+    "Are you eligible to work in the country in which this position is located?* -> No",
+    "If successful in your application you will be subject to comprehensive criminal and credit checks.  Are you currently aw -> No"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you eligible to work in the country in which this position is located?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "If successful in your application you will be subject to comprehensive criminal and credit checks. Are you currently aware of any issues which may be identified in that process?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

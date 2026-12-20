@@ -1,0 +1,75 @@
+{
+  "result": "applied",
+  "url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs?Job_Application_ID=11f55e4c7f31901020d807270c190000",
+  "job_url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/USA---Boulder---Integrated-DNA-Technologies-Inc/Senior-Engineering-Manager_R1322807-1",
+  "title": "Senior Engineering Manager",
+  "live": true,
+  "at": "2026-12-14T15:18:32",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261214_151634_danaher",
+  "fallbacks": [
+    "Have you previously been employed by Danaher or one of its affiliate companies?* -> No. I have never worked for Danaher or an affiliate company"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "Job Board",
+      "source": "rule"
+    },
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you 18 years of age or older?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you legally authorized to work in the United States?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you now, or will you in the future, require sponsorship for an employment visa?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Have you previously been employed by Danaher or one of its affiliate companies?*",
+      "answer": "No. I have never worked for Danaher or an affiliate company",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please indicate if you are Hispanic or Latino.",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Please select the race/ethnicity which most accurately describes how you identify yourself.*",
+      "answer": "Asian (United States of America)",
+      "source": "rule (checkbox)"
+    },
+    {
+      "question": "Please select your gender.*",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Please select the veteran status which most accurately describes your status.*",
+      "answer": "Veteran but Not a Protected Veteran",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

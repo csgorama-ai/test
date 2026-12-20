@@ -1,0 +1,76 @@
+{
+  "result": "applied",
+  "url": "https://formulaone.wd3.myworkdayjobs.com/en-US/F1/jobTasks/completed/application",
+  "job_url": "https://formulaone.wd3.myworkdayjobs.com/en-US/F1/job/London/Senior-Paddock-Operations-Manager_JR101225",
+  "title": "Senior Paddock Operations Manager",
+  "live": true,
+  "at": "2026-12-06T08:28:39",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_082729_formulaone",
+  "fallbacks": [
+    "Do you have any unspent criminal convictions?* -> Yes",
+    "Please provide us with your gender identity. -> Prefer not to say (rule had no matching option)"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Do you currently have the right to work in the UK?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you require visa sponsorship to work in the UK?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have any unspent criminal convictions?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you hold a full current UK driving licence?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "What is your desired Annual Salary?*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "What is your current notice period?*",
+      "answer": "1",
+      "source": "rule"
+    },
+    {
+      "question": "Have you been previously employed / engaged by Formula 1?*",
+      "answer": "No",
+      "source": "rule (as Yes/No)"
+    },
+    {
+      "question": "Please provide us with your race/ethnicity.",
+      "answer": "Prefer not to say (United Kingdom)",
+      "source": "rule"
+    },
+    {
+      "question": "Please provide us with your gender identity.",
+      "answer": "Prefer not to say",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Please let us know whether you have a disability.",
+      "answer": "",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

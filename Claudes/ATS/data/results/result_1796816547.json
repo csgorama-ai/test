@@ -1,0 +1,72 @@
+{
+  "result": "applied",
+  "url": "https://bb.wd3.myworkdayjobs.com/en-US/QNX/jobTasks/completed/application",
+  "job_url": "https://bb.wd3.myworkdayjobs.com/en-US/QNX/job/Ottawa-Ontario/QNX--Senior-Technical-Project-Manager_20260353-1",
+  "title": "QNX- Senior Technical Project Manager",
+  "live": true,
+  "at": "2026-12-09T17:12:27",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261209_171031_bb",
+  "fallbacks": [
+    "Are you involved in any outside activities or relationships which may conflict with BlackBerry's (and/or its subsidiarie -> No",
+    "Are you involved in development or open source activities in your personal capacity?* -> Yes",
+    "Have you been employed by any government in the last 5 years?* -> No"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn Feed / Contact",
+      "source": "rule"
+    },
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you involved in any outside activities or relationships which may conflict with BlackBerry's (and/or its subsidiaries) business or the role you are applying for?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you involved in development or open source activities in your personal capacity?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Did you sign a non-compete or non-solicitation agreement that could affect your ability to perform this role at BlackBerry (and/or its subsidiaries)?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Did you sign an agreement in your current and/or previous employer(s) which relates to the assignment of intellectual property rights after termination of employment?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you legally authorized to work in the country in which this position is based?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "If this position is based in the United States, will you now or in the future require sponsorship for an employment visa status (e.g., H-1B visa status)?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Have you been employed by any government in the last 5 years?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

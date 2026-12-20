@@ -1,0 +1,52 @@
+{
+  "result": "needs_review",
+  "why": "stuck on 'questions' page: Errors Found | Error-What is your expected annual base salary range in your local currency? | Error: The field What is your expected annual base salary range in your local currency? is required and must have a value.",
+  "job_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Penang-Malaysia/Program-Manager_R67931",
+  "title": "Program Manager",
+  "live": true,
+  "at": "2026-12-06T01:58:18",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_015633_motorolasolutions",
+  "fallbacks": [
+    "What is your expected annual base salary range in your local currency?* -> 0",
+    "Would you like Motorola Solutions to retain your application to consider you for future job opportunities and contact yo -> Opt-In",
+    "Opt-In: To provide you with the most effective recruiting process, Motorola Solutions requests your consent to use artif -> Opt-In"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "What is your expected annual base salary range in your local currency?*",
+      "answer": "0",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Would you like Motorola Solutions to retain your application to consider you for future job opportunities and contact you should a possible match arise? Motorola Solutions may use artificial intelligence (AI) to create insights on how your prior submitted candidate information compares to the requir",
+      "answer": "Opt-In",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Opt-In: To provide you with the most effective recruiting process, Motorola Solutions requests your consent to use artificial intelligence (AI) to create insights on how your candidate information compares to the requirements of the role you have applied to. You can choose to consent to these AI-pow",
+      "answer": "Opt-In",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "We are excited to provide updates to you on the status of your application throughout the recruitment process. Please indicate below your preferred communication channel. We will use this preferred method when possible.",
+      "answer": "Email",
+      "source": "rule"
+    },
+    {
+      "question": "What is your notice period?*",
+      "answer": "1",
+      "source": "rule"
+    }
+  ]
+}

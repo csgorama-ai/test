@@ -1,0 +1,40 @@
+{
+  "result": "applied",
+  "url": "https://fhi.wd1.myworkdayjobs.com/en-US/FHI_360_External_Career_Portal/jobTasks/completed/application",
+  "job_url": "https://fhi.wd1.myworkdayjobs.com/en-US/FHI_360_External_Career_Portal/job/Dhaka-Bangladesh/STRIDES-Technical-Director_Requisition-2026200000",
+  "title": "STRIDES Technical Director",
+  "live": true,
+  "at": "2026-12-06T02:04:41",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_020332_fhi",
+  "fallbacks": [
+    "Do you have any relatives employed by FHI 360?* -> No"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "What are your salary expectations?*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Are you legally authorized to work in the country for which you are applying?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have any relatives employed by FHI 360?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

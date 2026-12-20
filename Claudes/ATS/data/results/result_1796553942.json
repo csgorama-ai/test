@@ -1,0 +1,51 @@
+{
+  "result": "applied",
+  "url": "https://autodesk.wd1.myworkdayjobs.com/en-US/ext/jobTasks/completed/application",
+  "job_url": "https://autodesk.wd1.myworkdayjobs.com/en-US/ext/job/Tel-Aviv-ISR/Product-Manager--Contractor-for-6-months-_26WD101390-1",
+  "title": "Product Manager (Contractor for 6 months)",
+  "live": true,
+  "at": "2026-12-06T16:15:42",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_161415_autodesk",
+  "fallbacks": [
+    "Are you eligible to work in the country in which this position is located?* -> No",
+    "I would like to be part of the Autodesk, Inc. Talent Community, and receive information about opportunities with Autodes -> No"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you eligible to work in the country in which this position is located?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Will you now or in the future require sponsorship for employment visa status?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "I would like to be part of the Autodesk, Inc. Talent Community, and receive information about opportunities with Autodesk.*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Legal Gender",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

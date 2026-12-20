@@ -1,0 +1,36 @@
+{
+  "result": "applied",
+  "url": "https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/jobTasks/completed/application",
+  "job_url": "https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Beijing/Director-Product-Management_R106191",
+  "title": "Director Product Management",
+  "live": true,
+  "at": "2026-12-08T01:36:07",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261208_013449_relx",
+  "fallbacks": [
+    "Are you eligible to work in the country you are applying?* -> Yes",
+    "Do you have any commitments or agreements with other employers that might affect your employment with RELX, Inc. or any  -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you eligible to work in the country you are applying?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have any commitments or agreements with other employers that might affect your employment with RELX, Inc. or any of its subsidiaries (LexisNexis, Elsevier, Reed Exhibitions, Reed Business, Risk Solutions)?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    }
+  ]
+}

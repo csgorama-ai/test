@@ -1,0 +1,71 @@
+{
+  "result": "needs_review",
+  "why": "unanswered required questions: What is your disability?* (rule is 'select' but no usable control here)",
+  "job_url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/BR---So-Paulo-Brazil/Risk-Strategy-Director--Brazil_REF091228W",
+  "title": "Risk Strategy Director, Brazil",
+  "live": true,
+  "at": "2026-12-06T20:17:44",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_201625_visa",
+  "fallbacks": [
+    "I agree that Visa may reach out to me via SMS regarding my application and candidate experience. Message and data rates  -> Opt-In",
+    "Visa may use automated tools such as AI to support review of your application for this role, and if applicable, match yo -> Opt-In"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Can you provide verification of your identity upon hire?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you legally eligible to work in the job\u2019s location?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "In order to begin or continue employment in the job's location, will you now or in the future require sponsorship or assistance?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "I agree that Visa may reach out to me via SMS regarding my application and candidate experience. Message and data rates may apply. I can opt-out at any time.*",
+      "answer": "Opt-In",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Visa may use automated tools such as AI to support review of your application for this role, and if applicable, match you with relevant existing and future open roles. If you prefer not to have your application processed by these tools, you can opt-out. Opting out will not impact your eligibility fo",
+      "answer": "Opt-In",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What is your disability?*",
+      "answer": "",
+      "source": "UNANSWERED (checkboxes offered: Physical, Visual, Psychosocial, I am not a PCD)"
+    },
+    {
+      "question": "What is your disability?*",
+      "answer": "",
+      "source": "UNANSWERED (no usable control)"
+    },
+    {
+      "question": "Enter your CID and details about your disability.*",
+      "answer": "",
+      "source": "rule"
+    },
+    {
+      "question": "If you are a person with a disability, will you need any accessibility resources during the process? If so, please indicate in the table below. Example: Sign Language Interpreter.*",
+      "answer": "",
+      "source": "rule"
+    }
+  ]
+}

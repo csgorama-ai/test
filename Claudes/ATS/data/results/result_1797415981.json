@@ -1,0 +1,107 @@
+{
+  "result": "applied",
+  "url": "https://duckcreek.wd1.myworkdayjobs.com/en-US/duckcreekcareers/jobTasks/completed/application",
+  "job_url": "https://duckcreek.wd1.myworkdayjobs.com/en-US/duckcreekcareers/job/Bay-Area-CA/Sr-Director--Engineering_REQID55294",
+  "title": "Sr. Director, Engineering",
+  "live": true,
+  "at": "2026-12-16T15:43:01",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261216_154040_duckcreek",
+  "fallbacks": [
+    "Do you know anyone who works at Duck Creek?* -> Yes",
+    "What is your relationship with this employee?* -> Parent",
+    "Please provide your veterans status.* -> I do not wish to self-identify"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you 18 years of age or older?",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you willing to Relocate?",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Will you now or in the future require sponsorship for employment visa status (e.g., H-1B visa status)?",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Please provide your desired salary.",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Do you know anyone who works at Duck Creek?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you 18 years of age or older?",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Are you willing to Relocate?",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Will you now or in the future require sponsorship for employment visa status (e.g., H-1B visa status)?",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Please provide your desired salary.",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "What is your relationship with this employee?*",
+      "answer": "Parent",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please provide your veterans status.*",
+      "answer": "I do not wish to self-identify",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please provide your gender.*",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Please provide your ethnicity.*",
+      "answer": "Asian (Not Hispanic or Latino) (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Are you Hispanic or Latino?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

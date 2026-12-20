@@ -1,0 +1,53 @@
+{
+  "result": "needs_review",
+  "why": "stuck on 'questions' page: Errors Found | Error-How many projects have you had oversight on at one time? | Error-What total portfolio value have you had responsibility for? | Error: The field How many projects have you had oversight on at one time? is required and must have a value. | Error: The field What total portfolio val",
+  "job_url": "https://kone.wd3.myworkdayjobs.com/it-IT/Careers/job/Saint-Laurent/Charg-e--de-projet-construction--Hybride----Construction-Project-Manager--Hybrid-_R0665165",
+  "title": "Charg\u00e9(e) de projet construction (Hybride) / Construction Project Manager (Hybrid)",
+  "live": true,
+  "at": "2026-12-06T18:09:49",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_180847_kone",
+  "fallbacks": [
+    "How many projects have you had oversight on at one time?* -> 0",
+    "What total portfolio value have you had responsibility for?* -> Not applicable",
+    "Do you have experience leading budget and forecast efforts?* -> Yes",
+    "Do you have commercial construction experience?* -> Yes"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "How many projects have you had oversight on at one time?*",
+      "answer": "0",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What total portfolio value have you had responsibility for?*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have experience leading budget and forecast efforts?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have commercial construction experience?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    }
+  ]
+}

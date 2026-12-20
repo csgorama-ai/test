@@ -1,0 +1,90 @@
+{
+  "result": "needs_review",
+  "why": "stuck on 'questions' page: Errors Found | Error-What total portfolio value have you had responsibility for? | Error: The field What total portfolio value have you had responsibility for? is required and must have a value.",
+  "job_url": "https://kone.wd3.myworkdayjobs.com/it-IT/Careers/job/Orlando-FL/Construction-Project-Manager_R0666613",
+  "title": "Construction Project Manager",
+  "live": true,
+  "at": "2026-12-07T12:09:39",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\Workday\\logs\\jobs\\20261207_120812_kone",
+  "fallbacks": [
+    "Do you speak the required language(s) at the level described in the job requirements?* -> No",
+    "Have you worked with us before?* -> No",
+    "Please choose the industry where your current or last employer is active in.  Note that we are not after the category of -> No previous industry / work experience",
+    "What total portfolio value have you had responsibility for?* -> Not applicable",
+    "Do you have experience leading budget and forecast efforts?* -> Yes",
+    "Do you have commercial construction experience?* -> Yes"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you currently subject to any non-compete, non-solicitation, confidentiality, or other employment-related agreement that could restrict or impact your ability to perform the duties of the position for which you are applying?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you currently have any relatives, close personal relationships, or friends employed by, or with a significant business relationship to, any of our competitors, suppliers, customers, or business partners?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you legally authorized to work in the hiring county?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Will you now or in the future require Visa sponsorship to work in this country/maintain your work authorization?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Do you speak the required language(s) at the level described in the job requirements?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you worked with us before?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please choose the industry where your current or last employer is active in. Note that we are not after the category of your current/last position, but really the category that describes best what your current employer is doing as a company.*",
+      "answer": "No previous industry / work experience",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "How many projects have you had oversight on at one time?*",
+      "answer": "8",
+      "source": "rule"
+    },
+    {
+      "question": "What total portfolio value have you had responsibility for?*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have experience leading budget and forecast efforts?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have commercial construction experience?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    }
+  ]
+}

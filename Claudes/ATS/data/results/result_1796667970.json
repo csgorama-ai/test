@@ -1,0 +1,55 @@
+{
+  "result": "failed",
+  "why": "TimeoutError: Locator.get_attribute: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-automation-id^='formField-']\").nth(5).locator(\"button[aria-haspopup]\").first\n",
+  "job_url": "https://3m.wd1.myworkdayjobs.com/it-IT/Search/job/US-Indiana-Indianapolis/Plant-Engineering-Manager-_R01174127",
+  "title": "Plant Engineering Manager*",
+  "live": true,
+  "at": "2026-12-07T23:56:10",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261207_235410_3m",
+  "fallbacks": [
+    "Are you currently or have you in the past provided services to 3M as a contract worker or consultant? \u00a0 \u00a0* -> Yes"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you 18 years of age or older?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you legally authorized to work in the United States?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "For the following question, sponsorship refers to an employer sponsored immigration benefit [e.g. H-1B] or an exchange organization or school sponsored immigration benefit [e.g. J-1, F-1 CPT or OPT] .",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Have you ever been employed by 3M or a subsidiary? (Current and/or former contract or contingent work at 3M does not apply)*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you currently or have you in the past provided services to 3M as a contract worker or consultant? *",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "result": "needs_review",
+  "why": "stuck on 'questions' page: Errors Found | Error-What is your Current Total CTC in INR? | Error: The field What is your Current Total CTC in INR? is required and must have a value.",
+  "job_url": "https://athenahealth.wd1.myworkdayjobs.com/en-US/External/job/Bangalore---Whitefield-India/Senior-Product-Manager---Value-Based-Care-Analytics_R15742",
+  "title": "Senior Product Manager - Value Based Care Analytics",
+  "live": true,
+  "at": "2026-12-16T14:43:05",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261216_144045_athenahealth",
+  "fallbacks": [
+    "What is your Current Total CTC in INR?* -> 0"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you a current employee of athenahealth?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Would you be willing to relocate to another location if the opportunity arose? *Not all roles are eligible for relocation support.*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Notice Period (Days required to Join)*",
+      "answer": "15",
+      "source": "rule"
+    },
+    {
+      "question": "What is your Current Total CTC in INR?*",
+      "answer": "0",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you a current employee of athenahealth?*",
+      "answer": "No",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Would you be willing to relocate to another location if the opportunity arose? *Not all roles are eligible for relocation support.*",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Notice Period (Days required to Join)*",
+      "answer": "15",
+      "source": "rule"
+    },
+    {
+      "question": "What is your expected Total CTC in INR?*",
+      "answer": "8000000",
+      "source": "rule"
+    }
+  ]
+}

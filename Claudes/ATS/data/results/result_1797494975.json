@@ -1,0 +1,52 @@
+{
+  "result": "failed",
+  "why": "TimeoutError: Locator.click: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-automation-id^='formField-']\").nth(5).locator(\"input:not([type=radio]):not([type=checkbox]):not([type=hidden]):not([type=file]):visible, textarea:visible\").first\n    - locator resolved to <input value=\"\" tabindex=\"0\" r",
+  "job_url": "https://ensemblehp.wd5.myworkdayjobs.com/en-US/EnsembleIndia/job/Hyderabad---Hybrid/Senior-Product-Manager--Product-Management_R049470",
+  "title": "Senior Product Manager, Product Management",
+  "live": true,
+  "at": "2026-12-17T13:39:35",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261217_133731_ensemblehp",
+  "fallbacks": [
+    "You answered 'Yes' to the previous question. Please choose the answer below which most accurately fits your situation.* -> I am authorized to work permanently in the country",
+    "Notice Period (Days)* -> 30 days (rule had no matching option)",
+    "Are you currently serving a notice period?* -> Yes (rule had no matching option)"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you legally authorized to work in India?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "You answered 'Yes' to the previous question. Please choose the answer below which most accurately fits your situation.*",
+      "answer": "I am authorized to work permanently in the country",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Notice Period (Days)*",
+      "answer": "30 days",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "What is your desired start date?*",
+      "answer": "+14 days",
+      "source": "rule"
+    },
+    {
+      "question": "Are you currently serving a notice period?*",
+      "answer": "Yes",
+      "source": "GUESS (rule had no match)"
+    }
+  ]
+}

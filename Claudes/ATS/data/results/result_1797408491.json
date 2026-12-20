@@ -1,0 +1,94 @@
+{
+  "result": "applied",
+  "url": "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers?Job_Application_ID=f889bfe68fcf900d03a47e4b29fe0000",
+  "job_url": "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Alajuela/Sr-Program-Manager_585375",
+  "title": "Sr Program Manager - Quality Transformation",
+  "live": true,
+  "at": "2026-12-16T13:38:11",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261216_133509_philips",
+  "fallbacks": [
+    "i. Un miembro de mi familia trabaja actualmente en Philips.* -> COI: S\u00ed, tengo familiares que trabajan en Philips.",
+    "ii. \u00bfTiene usted o alg\u00fan miembro de su familia (hasta el cuarto grado de consanguinidad, segundo de afinidad, por matrim -> COI: S\u00ed",
+    "Marque el tipo de COI (todas las opciones posible):* -> first checkbox",
+    "Usted es un empleado de Philips actualmente?* -> No, no laboro con Philips",
+    "Cu\u00e1l es su nivel de ingl\u00e9s (escrito y conversacional)?* -> Ingl\u00e9s Nativo",
+    "Cu\u00e1l es su disponibilidad para empezar en la posici\u00f3n?* -> Disponibilidad: Inmediata",
+    "Especifique: nombre del miembro de la familia, el grado de parentesco, departamento y cargo* -> Not applicable",
+    "Cu\u00e1l es su expectativa salarial? (en colones)* -> Not applicable",
+    "Cu\u00e1l es su \u00faltimo grado acad\u00e9mico obtenido?* -> Primaria completa",
+    "Do you agree with Philips contacting you for future job positions? -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "i. Un miembro de mi familia trabaja actualmente en Philips.*",
+      "answer": "COI: S\u00ed, tengo familiares que trabajan en Philips.",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "ii. \u00bfTiene usted o alg\u00fan miembro de su familia (hasta el cuarto grado de consanguinidad, segundo de afinidad, por matrimonio o uni\u00f3n civil) o alg\u00fan amigo alg\u00fan conflicto de intereses dentro de Philips basado en las siguientes alternativas?*",
+      "answer": "COI: S\u00ed",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Marque el tipo de COI (todas las opciones posible):*",
+      "answer": "first checkbox",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Usted es un empleado de Philips actualmente?*",
+      "answer": "No, no laboro con Philips",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Cu\u00e1l es su nivel de ingl\u00e9s (escrito y conversacional)?*",
+      "answer": "Ingl\u00e9s Nativo",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Cu\u00e1l es su disponibilidad para empezar en la posici\u00f3n?*",
+      "answer": "Disponibilidad: Inmediata",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Especifique: nombre del miembro de la familia, el grado de parentesco, departamento y cargo*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Cu\u00e1l es su expectativa salarial? (en colones)*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Cu\u00e1l es su \u00faltimo grado acad\u00e9mico obtenido?*",
+      "answer": "Primaria completa",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you agree with Philips contacting you for future job positions?",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please select your Gender*",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

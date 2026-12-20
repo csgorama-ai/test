@@ -1,0 +1,84 @@
+{
+  "result": "applied",
+  "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/jobTasks/completed/application",
+  "job_url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Technology-Delivery-Lead_R_1526539",
+  "title": "Technology Delivery Lead",
+  "live": true,
+  "at": "2026-12-09T14:16:15",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261209_141452_td",
+  "fallbacks": [
+    "A requirement of this position is to have reached the federal age of majority, which is 18 years old. Do you meet this r -> Yes, I am 18 years or older",
+    "A requirement of this position is to have a Secondary School/High School diploma or equivalent (DES  -> Yes, I meet this requirement (rule had no matching option)",
+    "Are you legally entitled to work in Canada?* -> Yes, I am (rule had no matching option)",
+    "Regardless of your remote working arrangements, TD requires that you continue to reside in Canada for the duration of th -> Yes, I understand this requirement",
+    "Do you currently or have you previously held an insurance license?* -> Yes, I currently hold or have previously held an insurance license",
+    "At any time has your insurance license been refused, revoked or suspended?* -> Yes, my insurance license is or has previously been refused, revoked or suspended",
+    "Accounting/Regulator/Government Employment History -> No, I do not (rule had no matching option)",
+    "Have you been employed by Ernst & Young on a full-time or part-time basis as a partner, principal, shareholder or profes -> No, I have not",
+    "Do you, or anyone you have a close personal or financial relationship with, meet this definition? -> No, I am not nor are any family members/close associates a Politically Exposed Person",
+    "Employment Preferences -> first checkbox"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "A requirement of this position is to have reached the federal age of majority, which is 18 years old. Do you meet this requirement?*",
+      "answer": "Yes, I am 18 years or older",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "A requirement of this position is to have a Secondary School/High School diploma or equivalent (DES in Quebec). Do you meet this educational requirement?*",
+      "answer": "Yes, I meet this requirement",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Are you legally entitled to work in Canada?*",
+      "answer": "Yes, I am",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Regardless of your remote working arrangements, TD requires that you continue to reside in Canada for the duration of the time you are in this role. Please confirm that you understand this requirement?*",
+      "answer": "Yes, I understand this requirement",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you currently or have you previously held an insurance license?*",
+      "answer": "Yes, I currently hold or have previously held an insurance license",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "At any time has your insurance license been refused, revoked or suspended?*",
+      "answer": "Yes, my insurance license is or has previously been refused, revoked or suspended",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Accounting/Regulator/Government Employment History",
+      "answer": "No, I do not",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Have you been employed by Ernst & Young on a full-time or part-time basis as a partner, principal, shareholder or professional employee within the past two (2) years?*",
+      "answer": "No, I have not",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you, or anyone you have a close personal or financial relationship with, meet this definition?",
+      "answer": "No, I am not nor are any family members/close associates a Politically Exposed Person",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Employment Preferences",
+      "answer": "first checkbox",
+      "source": "GUESS (no rule)"
+    }
+  ]
+}

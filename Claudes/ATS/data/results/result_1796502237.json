@@ -1,0 +1,71 @@
+{
+  "result": "needs_review",
+  "why": "unanswered required questions: Please select your gender. (no option matched; offered: Select One, F - Woman/Female, M - Man/Male, X - Nonbinary)",
+  "job_url": "https://umd.wd1.myworkdayjobs.com/en-US/UMCP/job/University-of-Maryland-College-Park/Research-Program-Manager_JR105437",
+  "title": "Research Program Manager",
+  "live": true,
+  "at": "2026-12-06T01:53:56",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_015238_umd",
+  "fallbacks": [
+    "Are you currently in the United States on an F-1 student visa?* \u00a0 \u00a0 -> No",
+    "Do you currently reside or have you ever resided within the United States or a United States' territory?* -> No"
+  ],
+  "step": "terms",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you a current employee at the University of Maryland College Park (UMCP), University of Maryland Eastern Shore (UMES), University of Maryland Center for Environmental Science (UMCES), or the University System of Maryland Office (USMO)?",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you legally authorized to work in the United States?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Will you need UMD to sponsor you for a visa to work legally in the United States now or in the future (meaning you do not have or will lose the right to work in the United States legally unless an employer sponsors you to work in the United States)?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you currently in the United States on an F-1 student visa?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you ever worked for the State of Maryland?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Have you ever worked for the University of Maryland College Park (UMCP)?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you at least 18 years of age?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Do you currently reside or have you ever resided within the United States or a United States' territory?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please select your gender.",
+      "answer": "",
+      "source": "UNANSWERED (offered: Select One, F - Woman/Female, M - Man/Male, X - Nonbinary)"
+    },
+    {
+      "question": "Please select your Veteran status (hold control or command key to select or deselected one or many). List of Protected Veterans: 0-Active 0-Inactive 1 - Special Disabled Veterans 2 - Vietnam Era Veterans 3 - Newly Separated Veterans 4 - Other Protected Veterans 5 - Reserve",
+      "answer": "I DO NOT WISH TO SELF-IDENTIFY",
+      "source": "rule"
+    }
+  ]
+}

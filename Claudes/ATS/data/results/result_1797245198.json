@@ -1,0 +1,107 @@
+{
+  "result": "needs_review",
+  "why": "stuck on 'questions' page: Errors Found | Error-Please check one of the boxes below: | Error: The field Please check one of the boxes below: is required and must have a value.",
+  "job_url": "https://fractal.wd1.myworkdayjobs.com/en-US/Careers/job/New-Jersey/Technical-Program-Manager_SR-47387",
+  "title": "Technical Program Manager",
+  "live": true,
+  "at": "2026-12-14T16:16:38",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261214_161410_fractal",
+  "fallbacks": [
+    "Have you undergone any prior evaluation at Fractal or any of its entities  in the form of test / interview (online or of -> Yes",
+    "Do you know anyone at Fractal* -> Yes - Ex colleague",
+    "Name of the employee you know at Fractal -> Not applicable"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you at least 18 years of age?",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Have you undergone any prior evaluation at Fractal or any of its entities in the form of test / interview (online or offline) in the last 6 months ?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please mention your total years of experience.",
+      "answer": "25",
+      "source": "rule"
+    },
+    {
+      "question": "What is your notice period? (in days)",
+      "answer": "15",
+      "source": "rule"
+    },
+    {
+      "question": "What is your desired salary?",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Do you now, or will you in the future, require sponsorship for employment visa status? ( e.g., H-1B visa status, UK Skilled Worker, ICT, etc.)",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you willing to relocate?",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Do you know anyone at Fractal*",
+      "answer": "Yes - Ex colleague",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Name of the employee you know at Fractal",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please confirm your veteran status:",
+      "answer": "I identify as a veteran, just not a protected veteran",
+      "source": "rule"
+    },
+    {
+      "question": "Are you Hispanic or Latino?",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your race:",
+      "answer": "Asian (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    },
+    {
+      "question": "Name",
+      "answer": "Sandeep Jain",
+      "source": "rule"
+    },
+    {
+      "question": "Date*",
+      "answer": "today",
+      "source": "rule"
+    },
+    {
+      "question": "Please check one of the boxes below:*",
+      "answer": "No, I do not have a disability and have not had one in the past",
+      "source": "rule (checkbox)"
+    }
+  ]
+}

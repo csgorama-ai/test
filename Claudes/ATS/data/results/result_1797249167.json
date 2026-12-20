@@ -1,0 +1,72 @@
+{
+  "result": "needs_review",
+  "why": "unanswered required questions: For any of the countries listed below:  (no option matched; offered: Select One, YES, NO)",
+  "job_url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Spring-Texas-United-States-of-America/CSP-Program-Manager_1217425-2",
+  "title": "CSP Program Manager",
+  "live": true,
+  "at": "2026-12-14T17:22:47",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261214_172053_hpe",
+  "fallbacks": [
+    "I have United States government or public institution employment experience (federal, state, or local) either as an empl -> No",
+    "Do you possess a valid work permit in the country for which the position resides?* -> Yes",
+    "Do you possess a valid residency permit in the country for which the position resides?* -> Yes"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "I have United States government or public institution employment experience (federal, state, or local) either as an employee or contractor/consultant.*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "For any of the countries listed below:",
+      "answer": "",
+      "source": "UNANSWERED (offered: Select One, YES, NO)"
+    },
+    {
+      "question": "HPE Policy prohibits employees from engaging in activities that pose a conflict(s) of interest for HPE such as:",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Have you signed or accepted any agreement with a current or prior employer that includes restrictions on competition or solicitation, including, but not limited to, non-competition agreement, non-disclosure agreement, non-solicitation agreement, or are you otherwise subject to restrictions that may",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Certain Legal and ethical restrictions may apply with respect to relationships with government officials.",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Certain Legal and ethical restrictions may apply with respect to relationships with government officials.",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "For those locations or countries in which you are seeking employment, indicate all locations or countries for which you now, or in the future, require sponsorship for employment with HPE. Separate each response with a comma. For example, France, India, Mexico. If this does not apply, indicate not",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Do you possess a valid work permit in the country for which the position resides?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you possess a valid residency permit in the country for which the position resides?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    }
+  ]
+}

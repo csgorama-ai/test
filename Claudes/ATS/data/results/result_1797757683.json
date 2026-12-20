@@ -1,0 +1,76 @@
+{
+  "result": "applied",
+  "url": "https://heinz.wd1.myworkdayjobs.com/en-US/KraftHeinz_Careers/jobTasks/completed/application",
+  "job_url": "https://heinz.wd1.myworkdayjobs.com/en-US/KraftHeinz_Careers/job/So-Paulo---Eldorado/Senior-Manager---HR-Operations--Payroll---Transformation_R-109345",
+  "title": "Senior Manager \u2013 HR Operations, Payroll & Transformation",
+  "live": true,
+  "at": "2026-12-20T14:38:03",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261220_143549_heinz",
+  "fallbacks": [
+    "Are any of your direct family members (spouse, mother, father, brother, sister, son or daughter) current Kraft Heinz emp -> No",
+    "Are you currently under an agreement with a prior employer covering patents or confidential/proprietary information that -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Will you now, or in the future, require sponsorship for employment visa status?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you 18 years of age or older?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you a current Kraft Heinz employee?",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are any of your direct family members (spouse, mother, father, brother, sister, son or daughter) current Kraft Heinz employees?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Annual Base Salary Expectations (local currency)*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Are you currently under a non-compete agreement with a prior employer that would effect your ability to work at Kraft Heinz?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you currently under an agreement with a prior employer covering patents or confidential/proprietary information that would effect your ability to work at Kraft Heinz?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please indicate which of the following gender identity options you best identify with:*",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Please indicate which of the following race/ethnicity identity options you best identify with:*",
+      "answer": "Asian (Amarelo) (Brazil)",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

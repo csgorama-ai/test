@@ -1,0 +1,76 @@
+{
+  "result": "applied",
+  "url": "https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/jobTasks/completed/application",
+  "job_url": "https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Cardiff/Senior-Product-Manager_R119084",
+  "title": "Senior Product Manager",
+  "live": true,
+  "at": "2026-12-08T01:37:37",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261208_013608_relx",
+  "fallbacks": [
+    "Are you eligible to work in the country you are applying?* -> Yes",
+    "Do you have any commitments or agreements with other employers that might affect your employment with RELX, Inc. or any  -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you eligible to work in the country you are applying?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you now, or will you in the future, require sponsorship for employment visa status to work legally for our Company in the United Kingdom?",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have any restrictions on your legal right to work in the United Kingdom?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you now, or will you in the future, require sponsorship for employment visa status to work legally for our Company in the United Kingdom?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Do you now, or will you in the future, require sponsorship for employment visa status to work legally for our Company in the United Kingdom?",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Do you have any restrictions on your legal right to work in the United Kingdom?*",
+      "answer": "No",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Do you now, or will you in the future, require sponsorship for employment visa status to work legally for our Company in the United Kingdom?*",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Do you have any commitments or agreements with other employers that might affect your employment with RELX, Inc. or any of its subsidiaries (LexisNexis, Elsevier, Reed Exhibitions, Reed Business, Risk Solutions)?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Gender*",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Which of the following best describes your ethnic origin?",
+      "answer": "Asian - Bangladeshi (United Kingdom)",
+      "source": "rule"
+    }
+  ]
+}

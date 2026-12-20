@@ -1,0 +1,51 @@
+{
+  "result": "applied",
+  "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/jobTasks/completed/application",
+  "job_url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Medical-Operations-Manager_R-243153",
+  "title": "Medical Operations Manager",
+  "live": true,
+  "at": "2026-12-06T21:44:22",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_214300_amgen",
+  "fallbacks": [
+    "Have you been interviewed by Amgen in the past?* -> No",
+    "Have you been employed with Amgen previously as a full-time employee, contractor, or intern/co-op/postdoc fellow?* -> No"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Have you been interviewed by Amgen in the past?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you been employed with Amgen previously as a full-time employee, contractor, or intern/co-op/postdoc fellow?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What is your notice period (in number of days)?*",
+      "answer": "15",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

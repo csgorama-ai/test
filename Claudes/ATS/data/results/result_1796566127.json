@@ -1,0 +1,74 @@
+{
+  "result": "applied",
+  "url": "https://healthcare.wd1.myworkdayjobs.com/en-US/Search/jobTasks/completed/application",
+  "job_url": "https://healthcare.wd1.myworkdayjobs.com/en-US/Search/job/Program-Manager_R01134785",
+  "title": "Program Manager",
+  "live": true,
+  "at": "2026-12-06T19:38:47",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_193736_healthcare",
+  "fallbacks": [
+    "What is your notice period? (How early are you able to start work with Solventum) -> Immediately Available (rule had no matching option)",
+    "Do you have minimum 7 years of experience in Program Management?* -> Yes (rule had no matching option)",
+    "Do you have hands-on experience working in smartsheet?* -> Yes",
+    "Do you have experience in Stakeholder Management and Global Project Management?* -> Yes",
+    "Do you have experience\u00a0leading complex IT projects or programs across multiple workstreams, functions, locations, vendor -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Are you legally authorized to work in the location without the need of company sponsorship now, or in the future?",
+      "answer": "No",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Have you ever been employed by Solventum or a subsidiary in the past, as a permanent or contract worker?",
+      "answer": "No",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Are you currently employed or have you been employed by PricewaterhouseCoopers (PwC) in the past?",
+      "answer": "No",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "What is your notice period? (How early are you able to start work with Solventum)",
+      "answer": "Immediately Available",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "What is your highest education qualifications",
+      "answer": "Master's Degree",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Do you have minimum 7 years of experience in Program Management?*",
+      "answer": "Yes",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Do you have hands-on experience working in smartsheet?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have experience in Stakeholder Management and Global Project Management?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have experience leading complex IT projects or programs across multiple workstreams, functions, locations, vendors, or stakeholder groups?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Gender",
+      "answer": "Not declared",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "result": "applied",
+  "url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs?Job_Application_ID=11f55e4c7f31901021dd646250160000",
+  "job_url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Burnaby-British-Columbia-Canada/Consumables-Product-Manager_R1321917",
+  "title": "Consumables Product Manager",
+  "live": true,
+  "at": "2026-12-14T15:37:04",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261214_153517_danaher",
+  "fallbacks": [
+    "Have you previously been employed by Danaher or one of its affiliate companies?* -> No. I have never worked for Danaher or an affiliate company"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "Job Board",
+      "source": "rule"
+    },
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you legally authorized to work in the country/countries to which you are applying?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Have you previously been employed by Danaher or one of its affiliate companies?*",
+      "answer": "No. I have never worked for Danaher or an affiliate company",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please select your gender.",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "result": "applied",
+  "url": "https://acquireai.wd102.myworkdayjobs.com/en-US/Acquire/jobTasks/completed/application",
+  "job_url": "https://acquireai.wd102.myworkdayjobs.com/en-US/Acquire/job/Pasig-City/Operations-Director_R12795",
+  "title": "Operations Director",
+  "live": true,
+  "at": "2026-12-06T10:23:16",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_102136_acquireai",
+  "fallbacks": [
+    "Are you currently engaged in a business, freelance, or part time work?* -> No"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you legally authorized to work in the Philippines?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you currently engaged in a business, freelance, or part time work?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

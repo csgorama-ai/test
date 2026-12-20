@@ -1,0 +1,60 @@
+{
+  "result": "applied",
+  "url": "https://corpay.wd103.myworkdayjobs.com/en-US/Ext_001/jobTasks/completed/application",
+  "job_url": "https://corpay.wd103.myworkdayjobs.com/en-US/Ext_001/job/Toronto---Cross-Border/Product-Manager_R10239",
+  "title": "Product Manager",
+  "live": true,
+  "at": "2026-12-14T15:44:26",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261214_154207_corpay",
+  "fallbacks": [
+    "Do you have any planned vacation/leave or appointments in the first 90 days of the proposed employment* -> 0"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "Job Board \u2013 LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you currently legally authorized to work in Canada for any employer?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Will you now or in the future require employer sponsorship to obtain or maintain work authorization?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "If selected for hire, will you be able to provide evidence of your right to work in Canada by your start date?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Preferred work location (city/region) within the country",
+      "answer": "Toronto - Cross Border",
+      "source": "rule"
+    },
+    {
+      "question": "Have you been previously employed by Corpay or any of it's entities?*",
+      "answer": "No",
+      "source": "rule (as Yes/No)"
+    },
+    {
+      "question": "Do you have any planned vacation/leave or appointments in the first 90 days of the proposed employment*",
+      "answer": "0",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

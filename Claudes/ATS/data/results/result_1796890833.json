@@ -1,0 +1,120 @@
+{
+  "result": "needs_review",
+  "why": "unanswered required questions: Are you willing to relocate if required (Select all that apply)?* (rule is 'select' but no usable control here)",
+  "job_url": "https://seic.wd1.myworkdayjobs.com/en-US/SEI_Global_Services/job/IND-Hyderabad-GCC/Global-Technical-Operations-Manager_R0034653",
+  "title": "Global Technical Operations Manager",
+  "live": true,
+  "at": "2026-12-10T13:50:33",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261210_134818_seic",
+  "fallbacks": [
+    "Employment Type Desired* -> Full-time",
+    "Shift Preference* -> 1st",
+    "Do you wish to be considered for other opportunities?* -> Yes",
+    "What is your current Cost to Company?* -> Not applicable",
+    "What is your expected Cost to Company?* -> Not applicable",
+    "Are you eligible to work in the country or countries in which this position is located?* -> Yes",
+    "Will you require support from SEI to obtain a work permit, visa status or work authorization in order to begin or contin -> Yes",
+    "Are you willing to accept employment that requires you to travel?* -> Yes",
+    "Have you previously applied to or been employed by SEI?* -> No",
+    "Are you currently working for a client or vendor of SEI?* -> Yes",
+    "You answered \"Yes\" to the previous question. Please provide the name of the client/vendor.* -> Not applicable"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Employment Type Desired*",
+      "answer": "Full-time",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Shift Preference*",
+      "answer": "1st",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Available Start Date*",
+      "answer": "+14 days",
+      "source": "rule"
+    },
+    {
+      "question": "Do you wish to be considered for other opportunities?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What is your current Cost to Company?*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What is your expected Cost to Company?*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What is your current Notice Period in Days?*",
+      "answer": "15",
+      "source": "rule"
+    },
+    {
+      "question": "Are you 18 years or older*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you eligible to work in the country or countries in which this position is located?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Will you require support from SEI to obtain a work permit, visa status or work authorization in order to begin or continue employment with SEI?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you willing to relocate if required (Select all that apply)?*",
+      "answer": "",
+      "source": "UNANSWERED (checkboxes offered: Delhi, Bangalore, Chennai, Kolkata, Others, No, I am not willing to relocate)"
+    },
+    {
+      "question": "Are you willing to relocate if required (Select all that apply)?*",
+      "answer": "",
+      "source": "UNANSWERED (no usable control)"
+    },
+    {
+      "question": "Are you willing to accept employment that requires you to travel?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you previously applied to or been employed by SEI?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have a relative employed by SEI?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you currently working for a client or vendor of SEI?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "You answered \"Yes\" to the previous question. Please provide the name of the client/vendor.*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    }
+  ]
+}

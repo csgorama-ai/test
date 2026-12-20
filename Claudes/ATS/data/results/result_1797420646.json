@@ -1,0 +1,84 @@
+{
+  "result": "applied",
+  "url": "https://relx.wd3.myworkdayjobs.com/en-US/ElsevierJobs/jobTasks/completed/application",
+  "job_url": "https://relx.wd3.myworkdayjobs.com/en-US/ElsevierJobs/job/London-Wall/Product-Manager-II---EPH_R121047-2",
+  "title": "Product Manager II - EPH",
+  "live": true,
+  "at": "2026-12-16T17:00:46",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261216_165822_relx",
+  "fallbacks": [
+    "Will you be able to provide documentation demonstrating your authorization to work in the country or location where the  -> Yes",
+    "Which of the following best describes the immigration or work authorization support you may require? -> New work authorization sponsorship (rule had no matching option)",
+    "Which of the following best describes the immigration or work authorization support you may require? -> New work authorization sponsorship (rule had no matching option)",
+    "Please provide any additional details regarding your current immigration status or work authorization needs (200 charact -> Not applicable",
+    "Do you have any commitments or agreements with other employers that might affect your employment with RELX, Inc. or any  -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Do you have the legal right to work in the country or location where the position for which you are applying is based?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Will you be able to provide documentation demonstrating your authorization to work in the country or location where the position is based, as required by applicable law?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you currently require, or will you in the future require, employment sponsorship for a visa, work permit, employment pass, or other work authorization to work in the country or location where the position is based?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Which of the following best describes the immigration or work authorization support you may require?*",
+      "answer": "New work authorization sponsorship",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Do you have the legal right to work in the country or location where the position for which you are applying is based?*",
+      "answer": "No",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Do you currently require, or will you in the future require, employment sponsorship for a visa, work permit, employment pass, or other work authorization to work in the country or location where the position is based?*",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Which of the following best describes the immigration or work authorization support you may require?*",
+      "answer": "New work authorization sponsorship",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Please provide any additional details regarding your current immigration status or work authorization needs (200 characters max)*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have any commitments or agreements with other employers that might affect your employment with RELX, Inc. or any of its subsidiaries (LexisNexis, Elsevier, Reed Exhibitions, Reed Business, Risk Solutions)?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Gender*",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Which of the following best describes your ethnic origin?",
+      "answer": "Asian - Bangladeshi (United Kingdom)",
+      "source": "rule"
+    }
+  ]
+}

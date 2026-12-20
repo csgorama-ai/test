@@ -1,0 +1,40 @@
+{
+  "result": "applied",
+  "url": "https://archgroup.wd1.myworkdayjobs.com/en-US/Careers/jobTasks/completed/application",
+  "job_url": "https://archgroup.wd1.myworkdayjobs.com/en-US/Careers/job/London-United-Kingdom/Senior-Project-Manager_R26_951",
+  "title": "Senior Project Manager",
+  "live": true,
+  "at": "2026-12-06T04:26:25",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_042453_archgroup",
+  "fallbacks": [
+    "Do you have any family members who currently work at Arch?* -> No"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Do you have the right to work in the country you are applying for?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "What is your notice period?*",
+      "answer": "1",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have any family members who currently work at Arch?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

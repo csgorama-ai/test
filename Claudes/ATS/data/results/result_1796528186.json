@@ -1,0 +1,72 @@
+{
+  "result": "needs_review",
+  "why": "stuck on 'terms' page: Errors Found | Error-Date of Birth | Error: The field Date of Birth is required and must have a value.",
+  "job_url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Zrich/Director-Customer-Technology-Consulting_775991WD",
+  "title": "Director Customer Technology Consulting",
+  "live": true,
+  "at": "2026-12-06T09:06:25",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_090448_pwc",
+  "fallbacks": [
+    "I agree to have my personal data processed by PwC for the purpose of recruitment for other positions than the one I have -> Yes",
+    "I consent to receive communication, including electronic communication, from entities within the PwC network about job r -> No",
+    "What type of work permit do you hold for Switzerland?* -> Swiss Nationality"
+  ],
+  "step": "terms",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "I agree to have my personal data processed by PwC for the purpose of recruitment for other positions than the one I have initially applied for.",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "I consent to receive communication, including electronic communication, from entities within the PwC network about job related events organized by or in participation of PwC, which are beyond the scope of this job application.*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What is your earliest available start date?*",
+      "answer": "+60 days",
+      "source": "rule"
+    },
+    {
+      "question": "Have you uploaded all relevant documents (diplomas, work certificates, a short letter of motivation) to give us a comprehensive impression of your application? We kindly ask you to upload these documents on the previous page \"My Experience\" under \"Resume/CV\". Thank you. Please note that including a",
+      "answer": "Yes",
+      "source": "rule (choice)"
+    },
+    {
+      "question": "What type of work permit do you hold for Switzerland?*",
+      "answer": "Swiss Nationality",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What are your annual salary expectations (total compensation, including possible bonuses and extra benefits)?*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Gender*",
+      "answer": "Not declared",
+      "source": "rule"
+    },
+    {
+      "question": "Primary Nationality*",
+      "answer": "British Indian Ocean Territory",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

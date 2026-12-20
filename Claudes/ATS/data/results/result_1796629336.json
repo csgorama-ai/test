@@ -1,0 +1,96 @@
+{
+  "result": "needs_review",
+  "why": "stuck on 'questions' page: Errors Found | Error-Please check one of the boxes below: | Error: The field Please check one of the boxes below: is required and must have a value.",
+  "job_url": "https://jabil.wd5.myworkdayjobs.com/en-US/Jabil_Careers/job/Florence-KY/Manufacturing--Operations-Manager_J2467493",
+  "title": "Manufacturing, Operations Manager",
+  "live": true,
+  "at": "2026-12-07T13:12:16",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\Workday\\logs\\jobs\\20261207_130958_jabil",
+  "fallbacks": [
+    "What is your experience working at Jabil?* -> No Experience at Jabil",
+    "Will you need relocation assistance?* -> No"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Jabil requires you to be at least 18 years of age to be eligible for employment. Please indicate if you are 18 years of age or older.*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you currently authorized to work for Jabil in the United States?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "What is your experience working at Jabil?*",
+      "answer": "No Experience at Jabil",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you now, or will you in the future, require visa sponsorship to work for Jabil in the United States (for example H-1B, TN, L-1, F-1, etc.)?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you interested in relocating for this opportunity?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Will you need relocation assistance?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Gross salary expectations?",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Do you identify as Hispanic or Latino?",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Please select the ethnicity which most accurately describes how you identify yourself.",
+      "answer": "Asian (United States of America)",
+      "source": "rule (checkbox)"
+    },
+    {
+      "question": "Please select your gender.",
+      "answer": "I Choose Not to Identify",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    },
+    {
+      "question": "Name",
+      "answer": "Sandeep Jain",
+      "source": "rule"
+    },
+    {
+      "question": "Date*",
+      "answer": "today",
+      "source": "rule"
+    },
+    {
+      "question": "Please check one of the boxes below:*",
+      "answer": "I do not want to answer",
+      "source": "rule (checkbox)"
+    }
+  ]
+}

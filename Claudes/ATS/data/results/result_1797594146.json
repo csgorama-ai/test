@@ -1,0 +1,82 @@
+{
+  "result": "applied",
+  "url": "https://issgovernance.wd1.myworkdayjobs.com/en-US/ISScareers/jobTasks/completed/application",
+  "job_url": "https://issgovernance.wd1.myworkdayjobs.com/en-US/ISScareers/job/Rockville-MD-US/AI-Initiatives-Product-Manager_JR_10087",
+  "title": "AI Initiatives Product Manager",
+  "live": true,
+  "at": "2026-12-18T17:12:26",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261218_171019_issgovernance",
+  "fallbacks": [
+    "Will you now or in the future require ISS STOXX to file a petition or application for employment - based status on your  -> Yes",
+    "Do you have any relatives who work for our company?* -> No",
+    "Please confirm that you can commit to the ISS STOXX hybrid schedule, which is 3 days a week in the office (unless stated -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you legally authorized to work for any employer in the United States?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Will you now or in the future require ISS STOXX to file a petition or application for employment - based status on your behalf to begin or continue employment with ISS STOXX? If you have nonimmigration status, for example F-1 or H-1, your answer to this question should be yes. (If hired, verificatio",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you at least 18 years old? (If no, you may be requested to provide authorization to work.)*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have any relatives who work for our company?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you previously worked for ISS STOXX or a related subsidiary/parent company?*",
+      "answer": "No",
+      "source": "rule (as Yes/No)"
+    },
+    {
+      "question": "What are your compensation expectations for this role? (Please provide a specific amount or range.)*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "What is your earliest available start date, considering any notice period and personal commitments?*",
+      "answer": "15",
+      "source": "rule"
+    },
+    {
+      "question": "Please confirm that you can commit to the ISS STOXX hybrid schedule, which is 3 days a week in the office (unless stated otherwise in the job description).",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please select your Veteran Status*",
+      "answer": "I IDENTIFY AS A VETERAN, JUST NOT A PROTECTED VETERAN",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your Gender*",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Please select the ethnicity which most accurately describes how your identify yourself.*",
+      "answer": "Asian (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

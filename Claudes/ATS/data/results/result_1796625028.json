@@ -1,0 +1,50 @@
+{
+  "result": "needs_review",
+  "why": "stuck on 'terms' page: Errors Found | Error-Citizenship Status | Error: The field Citizenship Status is required and must have a value.",
+  "job_url": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Hangzhou/M-S-Head-of-Project-Portfolio-Management-Hangzhou_R2880937",
+  "title": "M&S-Head of Project Portfolio Management-Hangzhou",
+  "live": true,
+  "at": "2026-12-07T12:00:28",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\Workday\\logs\\jobs\\20261207_115859_sanofi",
+  "fallbacks": [
+    "What is your latest company nature?* -> MNC"
+  ],
+  "step": "terms",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "What is your latest company nature?*",
+      "answer": "MNC",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Gender*",
+      "answer": "Not declared",
+      "source": "rule"
+    },
+    {
+      "question": "Citizenship Status*",
+      "answer": "Indian",
+      "source": "rule"
+    },
+    {
+      "question": "Primary Nationality*",
+      "answer": "British Indian Ocean Territory",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

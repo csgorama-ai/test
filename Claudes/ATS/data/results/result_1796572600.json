@@ -1,0 +1,80 @@
+{
+  "result": "applied",
+  "url": "https://unisys.wd5.myworkdayjobs.com/en-US/External/jobTasks/completed/application",
+  "job_url": "https://unisys.wd5.myworkdayjobs.com/en-US/External/job/Blue-Bell-PA-United-States-of-America/Senior-Delivery-Manager_REQ577047",
+  "title": "Senior Delivery Manager",
+  "live": true,
+  "at": "2026-12-06T21:26:40",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_212501_unisys",
+  "fallbacks": [
+    "Please review the definition of a conflict of interest above and indicate whether any of these apply to you* -> No"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Please review the definition of a conflict of interest above and indicate whether any of these apply to you*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you legally eligible to work in the country to which you are applying?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you a current contractor for our company?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Have you previously worked for our company?*",
+      "answer": "No",
+      "source": "rule (as Yes/No)"
+    },
+    {
+      "question": "Please select your gender.*",
+      "answer": "I donot wish to answer",
+      "source": "rule"
+    },
+    {
+      "question": "Please select the ethnicity which most accurately describes how you identify yourself.",
+      "answer": "I Do Not Wish to Answer (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your veteran status.",
+      "answer": "I DO NOT WISH TO SELF-IDENTIFY",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    },
+    {
+      "question": "Name",
+      "answer": "Sandeep Jain",
+      "source": "rule"
+    },
+    {
+      "question": "Date*",
+      "answer": "today",
+      "source": "rule"
+    },
+    {
+      "question": "Please check one of the boxes below:*",
+      "answer": "I do not want to answer",
+      "source": "rule (checkbox)"
+    }
+  ]
+}

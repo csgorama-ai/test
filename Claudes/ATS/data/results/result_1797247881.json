@@ -1,0 +1,102 @@
+{
+  "result": "applied",
+  "url": "https://billgosling.wd5.myworkdayjobs.com/en-US/Global?Job_Application_ID=fc318dbb9d9c9000a5008bf341d80000",
+  "job_url": "https://billgosling.wd5.myworkdayjobs.com/en-US/Global/job/US---Remote/Director--AI-Data-Operations_REQ-00030959",
+  "title": "Director, AI Data Operations",
+  "live": true,
+  "at": "2026-12-14T17:01:21",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261214_165924_billgosling",
+  "fallbacks": [
+    "Do you have any legal restrictions on the number of hours you may work and/or for type of role/employer you may work for -> No",
+    "Do you have a conviction for a criminal offence for which a pardon has not been granted? \u00a0If yes, please specify* -> Yes",
+    "If yes, please specify* -> Not applicable",
+    "What type of work arrangement are you seeking?* -> Fully Remote",
+    "What type of work schedule are you seeking?* -> Full-time",
+    "What is your education status?* -> In Progress",
+    "Please select the option that best describes your scheduling availability:* -> I have open and flexible availability to work any shifts, including days, evenings, weekends, and holidays",
+    "If you have specific availability restrictions, please specify.* -> Not applicable"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you legally entitled to work in country of application?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have any legal restrictions on the number of hours you may work and/or for type of role/employer you may work for?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have a conviction for a criminal offence for which a pardon has not been granted? If yes, please specify*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "If yes, please specify*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you at least 18 years old?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Have you previously worked for Bill Gosling Outsourcing?*",
+      "answer": "No",
+      "source": "rule (as Yes/No)"
+    },
+    {
+      "question": "What type of work arrangement are you seeking?*",
+      "answer": "Fully Remote",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What type of work schedule are you seeking?*",
+      "answer": "Full-time",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What is the highest level of education you have completed?*",
+      "answer": "Bachelor\u2019s or Undergraduate Degree",
+      "source": "rule"
+    },
+    {
+      "question": "What is your education status?*",
+      "answer": "In Progress",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please select the option that best describes your scheduling availability:*",
+      "answer": "I have open and flexible availability to work any shifts, including days, evenings, weekends, and holidays",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "If you have specific availability restrictions, please specify.*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What is your salary expectations?*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "RECRUITMENT DATA PRIVACY NOTICE - PHILIPPINES",
+      "answer": "I agree",
+      "source": "rule"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "result": "applied",
+  "url": "https://porch.wd1.myworkdayjobs.com/en-US/careers?Job_Application_ID=27dacb849bfe9001956ddf1baa140000",
+  "job_url": "https://porch.wd1.myworkdayjobs.com/en-US/careers/job/US-WA-Remote---Non-Seattle/Insurance-Product-Manager_JR101629",
+  "title": "Insurance Product Manager",
+  "live": true,
+  "at": "2026-12-10T17:28:53",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261210_172600_porch",
+  "fallbacks": [
+    "Are you currently an employee of Porch or any of its subsidiaries?*\u00a0 -> No - I am not a Current Employee",
+    "Do you currently reside in any of the following U.S. states or jurisdictions: Alaska, Delaware, Hawaii, Mississippi, Neb -> Yes",
+    "Have you previously been an employee of Porch or any of its subsidiaries?*\u00a0 -> No",
+    "We may send you text messages related to your job application, interview scheduling, and hiring process updates. Standar -> No - I do not consent to receive SMS/text messages.",
+    "Our hiring processes may utilities AI tools to assist in candidate screening and assessment. Our AI tools are designed t -> Yes - I consent",
+    "I do hereby attest that this information is true, accurate and complete to the best of my knowledge. I also understand t -> Yes",
+    "Do you have professional working experience in the insurance industry?* -> Yes",
+    "Do you have professional working experience Property & Casualty Insurance?* -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you currently an employee of Porch or any of its subsidiaries?*",
+      "answer": "No - I am not a Current Employee",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you authorized to work in the United States?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you currently reside in any of the following U.S. states or jurisdictions: Alaska, Delaware, Hawaii, Mississippi, Nebraska, Montana, New Hampshire, West Virginia, or the District of Columbia?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you now or in the future require visa sponsorship to work in the United States?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "I understand that my job offer, if any, will be conditional upon my successful completion of a background check.*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Have you previously been an employee of Porch or any of its subsidiaries?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "We may send you text messages related to your job application, interview scheduling, and hiring process updates. Standard messaging rates may apply. Reply STOP to opt out at any time.*",
+      "answer": "No - I do not consent to receive SMS/text messages.",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Our hiring processes may utilities AI tools to assist in candidate screening and assessment. Our AI tools are designed to complement, not replace, human decision-making. Do you acknowledge and agree to the use of AI-assisted tools as part of Porch\u2019s recruitment process? (Your choice will not affect",
+      "answer": "Yes - I consent",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "I do hereby attest that this information is true, accurate and complete to the best of my knowledge. I also understand that any falsification, omission, or concealment of material fact may disqualify me and/or subject me to administrative, civil, or criminal liability.*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have professional working experience in the insurance industry?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have professional working experience Property & Casualty Insurance?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "A person of Cuban, Mexican, Puerto Rican, South or Central American, or other Spanish culture or origin regardless of race. White (Not Hispanic or Latino) - A person having origins in any of the original peoples of Europe, the Middle East, or North Africa. Black or African American (Not Hispanic or",
+      "answer": "Asian (United States of America)",
+      "source": "rule (checkbox)"
+    },
+    {
+      "question": "If you believe you belong to any of the categories of protected veterans listed below, please indicate by making the appropriate selection. As a government contractor subject to the Vietnam Era Veterans Readjustment Assistance Act (VEVRAA), we request this information in order to measure the effecti",
+      "answer": "I am not a Veteran",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    },
+    {
+      "question": "Name*",
+      "answer": "Sandeep Jain",
+      "source": "rule"
+    },
+    {
+      "question": "Date*",
+      "answer": "today",
+      "source": "rule"
+    },
+    {
+      "question": "Please check one of the boxes below:*",
+      "answer": "No, I do not have a disability and have not had one in the past",
+      "source": "rule (checkbox)"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "result": "needs_review",
+  "why": "stuck on 'questions' page: Errors Found | Error-Please check one of the boxes below: | Error: The field Please check one of the boxes below: is required and must have a value.",
+  "job_url": "https://sprinklr.wd1.myworkdayjobs.com/en-US/careers/job/United-States---New-Jersey---Remote/Director--Pricing---Monetization_113593-JOB",
+  "title": "Pricing & Monetization Director",
+  "live": true,
+  "at": "2026-12-06T04:42:10",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_044053_sprinklr",
+  "fallbacks": [
+    "Do you have the unrestricted right to work in the country to which you're applying? (You must answer -> No \u2013 I do not have the unrestricted right to work in the country I am applying to. (rule had no matching option)",
+    "Are you bound by any employment agreement or restrictive covenant (such as a non-compete obligation) -> No \u2013 I am not bound by any employment agreement or restrictive covenant that would prevent me from entering into employment with Sprinklr. (rule had no matching option)",
+    "Do you have a family relationship with, or are you a close personal contact (a regular and ongoing close connection that -> No \u2013 I do not have a family relationship or a close personal connection with anyone currently employed at Sprinklr."
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Do you have the unrestricted right to work in the country to which you're applying? (You must answer \u201cNo\u201d if you are on any visa or possess any government issued work authorization document that has an expiration date; you should answer \u201cYes\u201d if you have DACA or TPS authorisation in the US)*",
+      "answer": "No \u2013 I do not have the unrestricted right to work in the country I am applying to.",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Are you bound by any employment agreement or restrictive covenant (such as a non-compete obligation) that would prevent you from entering into employment with Sprinklr?*",
+      "answer": "No \u2013 I am not bound by any employment agreement or restrictive covenant that would prevent me from entering into employment with Sprinklr.",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Do you have a family relationship with, or are you a close personal contact (a regular and ongoing close connection that may be personal, romantic, financial, or any other type of relationship that could be perceived as more than a general acquaintance) with anyone currently employed at Sprinklr?*",
+      "answer": "No \u2013 I do not have a family relationship or a close personal connection with anyone currently employed at Sprinklr.",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "I identify my gender as:*",
+      "answer": "Prefer Not to Say",
+      "source": "rule"
+    },
+    {
+      "question": "I identify my ethnicity as (mark all that apply):*",
+      "answer": "I do not wish to answer. (United States of America)",
+      "source": "rule (checkbox)"
+    },
+    {
+      "question": "Hispanic or Latino:",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Veteran Status:*",
+      "answer": "I DO NOT WISH TO SELF-IDENTIFY",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    },
+    {
+      "question": "Name*",
+      "answer": "Sandeep Jain",
+      "source": "rule"
+    },
+    {
+      "question": "Date*",
+      "answer": "today",
+      "source": "rule"
+    },
+    {
+      "question": "Please check one of the boxes below:*",
+      "answer": "I do not want to answer",
+      "source": "rule (checkbox)"
+    }
+  ]
+}

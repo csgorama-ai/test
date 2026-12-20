@@ -1,0 +1,91 @@
+{
+  "result": "dry_run_reached_review",
+  "job_url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/SG-01-SINGAPORE-083--83-Clemenceau-Ave--UE-SQAURE/Program-Manager_01885242",
+  "title": "Program Manager",
+  "live": false,
+  "at": "2026-12-07T21:30:29",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261207_212903_globalhr",
+  "fallbacks": [
+    "Are you currently an employee of Raytheon  Missiles & Defense, Raytheon Intelligence & Space, or Raytheon Technologies C -> No",
+    "Did you previously work for Raytheon Technologies (including its predecessors or any of its businesses) in any capacity? -> No",
+    "Are you a FORMER U.S. federal government employee, or a CURRENT government official of any governmen -> NO, I am not a FORMER U.S federal government employee nor am I a current official of any Government (rule had no matching option)"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "Job Board - LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you currently an employee of Raytheon Missiles & Defense, Raytheon Intelligence & Space, or Raytheon Technologies Corporate Offices?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Did you previously work for Raytheon Technologies (including its predecessors or any of its businesses) in any capacity?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you presently authorized to work in the country where the job is located?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you subject to any legal or regulatory employment restrictions, such as a non-compete agreement?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you a CURRENT U.S. federal government employee?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you a FORMER U.S. federal government employee, or a CURRENT government official of any government and serving as:",
+      "answer": "NO, I am not a FORMER U.S federal government employee nor am I a current official of any Government",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Are you related (parent, child, spouse, sibling, or in-law) to a Government Official who is:",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you related to any of the following:",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Sex",
+      "answer": "I do not wish to share",
+      "source": "rule"
+    },
+    {
+      "question": "Citizenship Status",
+      "answer": "Indian",
+      "source": "rule"
+    },
+    {
+      "question": "Primary Nationality",
+      "answer": "British Indian Ocean Territory",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

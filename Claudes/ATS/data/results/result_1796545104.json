@@ -1,0 +1,80 @@
+{
+  "result": "applied",
+  "url": "https://pacificlife.wd1.myworkdayjobs.com/en-US/PacificLifeReCareers/jobTasks/completed/application",
+  "job_url": "https://pacificlife.wd1.myworkdayjobs.com/en-US/PacificLifeReCareers/job/London-UK/Security-Engineering-Manager_R17946",
+  "title": "Security Engineering Manager",
+  "live": true,
+  "at": "2026-12-06T13:48:24",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_134707_pacificlife",
+  "fallbacks": [
+    "Are you currently, or have you previously been employed by Deloitte? -> No"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Do you currently hold a visa or require a visa sponsorship for employment if you are successful in this application? If yes to either question, please give details of your current visa and/or status.*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Please give details of your current visa if you hold one, or your current status if you require sponsorship (i.e. French National, require sponsorship, or currently hold a Skilled Worker Visa that will need transferring).*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Please share your salary expectations.*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "What is your notice period?*",
+      "answer": "15",
+      "source": "rule"
+    },
+    {
+      "question": "Do you currently hold a visa or require a visa sponsorship for employment if you are successful in this application? If yes to either question, please give details of your current visa and/or status.*",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Please give details of your current visa if you hold one, or your current status if you require sponsorship (i.e. French National, require sponsorship, or currently hold a Skilled Worker Visa that will need transferring).*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Please share your salary expectations.*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "What is your notice period?*",
+      "answer": "15",
+      "source": "rule"
+    },
+    {
+      "question": "Are you currently, or have you previously been employed by Deloitte?",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Gender",
+      "answer": "Choose Not to Disclose",
+      "source": "rule"
+    },
+    {
+      "question": "Race/Ethnicity",
+      "answer": "Asian - Bangladeshi (United Kingdom)",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

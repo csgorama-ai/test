@@ -1,0 +1,72 @@
+{
+  "result": "applied",
+  "url": "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers?Job_Application_ID=31e7aba44552900d045b4b45c3bd0000",
+  "job_url": "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Nashville-Tennessee-United-States/PMO-Business-Project-Manager--Office--Nashville--TN-or-Cambridge--MA-_595247",
+  "title": "PMO Business Project Manager (Office: Nashville, TN or Cambridge, MA)",
+  "live": true,
+  "at": "2026-12-16T13:50:37",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261216_134824_philips",
+  "fallbacks": [
+    "Do you have temporary authorization (e.g., OPT, CPT, or similar temporary work authorization) to currently work in the U -> Yes",
+    "If you are currently in a period of Optional Practical Training (OPT), are you eligible for a 24-month OPT extension bas -> Yes",
+    "Please select your Veteran status. -> I do not wish to disclose my status (rule had no matching option)"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you currently legally authorized to work in the United States?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Will you now, or in the future, require sponsorship from Philips for an employment-authorized visa status (i.e., H-1B, L-1, TN, etc.) to work in the United States?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have temporary authorization (e.g., OPT, CPT, or similar temporary work authorization) to currently work in the United States?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "If you are currently in a period of Optional Practical Training (OPT), are you eligible for a 24-month OPT extension based upon a degree from a qualifying United States institution in Science, Technology, Engineering or Mathematics (STEM)?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "A conflict of interest exists when personal interests or activities are not in line with Philips\u2019 interests and influence, or appear to influence, our ability to perform our work objectively and in the best interests of the company. Examples of possible Conflicts of Interest:",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your sex.",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Please select the ethnicity or race which most accurately describes how you identify yourself.",
+      "answer": "Asian (Not Hispanic or Latino) (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your Veteran status.",
+      "answer": "I do not wish to disclose my status",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

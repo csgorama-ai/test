@@ -1,0 +1,84 @@
+{
+  "result": "applied",
+  "url": "https://smithnephew.wd5.myworkdayjobs.com/en-US/External/jobTasks/completed/application",
+  "job_url": "https://smithnephew.wd5.myworkdayjobs.com/en-US/External/job/IND---NonGBS-Pune-Kharadi/Sr-Project-Manager_R90685",
+  "title": "Sr. Project Manager",
+  "live": true,
+  "at": "2026-12-11T14:31:12",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261211_142811_smithnephew",
+  "fallbacks": [
+    "Have you previously been considered for a role with S&N (permanent, fixed-term, interim, contractor, internship)?* -> No",
+    "Do you know, or are you connected in any way, to a HealthCare Professional that uses S&N products or services?* -> Yes",
+    "If you answered yes to the question above, please provide further detail and / or discuss with\u00a0your recruiter.* -> Not applicable",
+    "Are you related by blood, adoption, or marriage to a current employee?* -> No",
+    "If you answered yes to the question above, please provide further detail and / or discuss with\u00a0your recruiter.* -> Not applicable"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you legally eligible to work in the country to which you are applying, now or in the future?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Have you previously been considered for a role with S&N (permanent, fixed-term, interim, contractor, internship)?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have a family member who is a Health Care Professional or government official?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you know, or are you connected in any way, to a HealthCare Professional that uses S&N products or services?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "If you answered yes to the question above, please provide further detail and / or discuss with your recruiter.*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you related by blood, adoption, or marriage to a current employee?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you legally eligible to work in the country to which you are applying, now or in the future?*",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Do you have a family member who is a Health Care Professional or government official?*",
+      "answer": "No",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "If you answered yes to the question above, please provide further detail and / or discuss with your recruiter.*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have a non-compete agreement with your current company?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

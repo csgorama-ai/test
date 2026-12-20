@@ -1,0 +1,89 @@
+{
+  "result": "applied",
+  "url": "https://qualys.wd5.myworkdayjobs.com/en-US/Careers/jobTasks/completed/application",
+  "job_url": "https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Director--DevOps_R0005409",
+  "title": "Director, DevOps",
+  "live": true,
+  "at": "2026-12-15T16:57:41",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261215_165408_qualys",
+  "fallbacks": [
+    "Do you have relatives who work for our company?* -> No",
+    "Are you comfortable with Qualys using Artificial Intelligence to evaluate your profile for future job opportunities that -> Yes",
+    "Do you consent to the use of automated tools to analyze and rank your application against the specific requirements of t -> Yes",
+    "What is your notice period?* -> Immediate (rule had no matching option)",
+    "Are you currently located in Pune?* -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn corporate page",
+      "source": "rule"
+    },
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you legally eligible to work in the country to which you are applying?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you at least 18 years of age? Or if under 18, can you provide work permits?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Do you require sponsorship?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have relatives who work for our company?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you comfortable with Qualys using Artificial Intelligence to evaluate your profile for future job opportunities that may match your skillset? This allows us to automatically '\"rediscover\" your application for new roles even if you are not selected for this specific position.*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you consent to the use of automated tools to analyze and rank your application against the specific requirements of this role? This process helps our recruiting team prioritize the review of candidates whose qualifications most closely align with the job description.*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "What is your notice period?*",
+      "answer": "Immediate",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Are you currently located in Pune?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Upload a picture",
+      "answer": "DSC_0003.jpg",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "result": "applied",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/jobTasks/completed/application",
+  "job_url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/India---Gurgaon/Director--Solutions-Builder--Builder-Portfolio-Leader-_JR366109",
+  "title": "Director, Solutions Builder (Builder Portfolio Leader)",
+  "live": true,
+  "at": "2026-12-10T14:13:20",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261210_141131_salesforce",
+  "fallbacks": [
+    "As a U.S. company that exports software and technology internationally, we must comply with U.S. export control laws in  -> No",
+    "Regarding future positions at Salesforce, please select one of the following options* -> Yes, I would like to receive communications about Salesforce and future openings",
+    "I acknowledge that I have read, reviewed and answered the above questions truthfully and accurately. I further understan -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Do you have the permanent/indefinite unrestricted right to work in the country to which you're applying?\" You must answer \u201cNo\u201d if:",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Will you now or could you in the future require sponsorship to obtain work authorization or to transfer or extend your current visa? (You must answer \u201cYes\u201d if your current visa is tied to your spouse or partner\u2019s visa or if you are on a bridging visa or working holiday visa)*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "As a U.S. company that exports software and technology internationally, we must comply with U.S. export control laws in every country where we operate. The information provided will be used to determine whether we need to obtain an Export Control License for your employment if you are hired.",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Regarding future positions at Salesforce, please select one of the following options*",
+      "answer": "Yes, I would like to receive communications about Salesforce and future openings",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "I acknowledge that I have read, reviewed and answered the above questions truthfully and accurately. I further understand, and agree, that any offer of employment I may receive from Salesforce is conditional on the truth of the above statements and that, in the event it is subsequently determined th",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Salesforce.com is proud to be an inclusive employer and welcomes applications from a diverse range of backgrounds. Please indicate your gender below.*",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "result": "applied",
+  "url": "https://slihrms.wd3.myworkdayjobs.com/en-US/Careers/jobTasks/completed/application",
+  "job_url": "https://slihrms.wd3.myworkdayjobs.com/en-US/Careers/job/GBBristolThe-Hub/Engineering-Delivery-Manager_R-170606-1",
+  "title": "Engineering Delivery Manager",
+  "live": true,
+  "at": "2026-12-07T23:02:58",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261207_230141_slihrms",
+  "fallbacks": [
+    "Do you require a visa to work in the UK?* -> Yes",
+    "Are you a member of the Armed Forces community?* -> Yes",
+    "If yes, select one of the following*  -> Veteran",
+    "If yes, select one of the following*  -> Veteran (rule had no matching option)"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Do you require a visa to work in the UK?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "For us to be able to progress your application it is important for us to know your salary expectations. Please detail you basic salary expectation only (Not the overall package)*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Are you a member of the Armed Forces community?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "If yes, select one of the following*",
+      "answer": "Veteran",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "For us to be able to progress your application it is important for us to know your salary expectations. Please detail you basic salary expectation only (Not the overall package)*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "If yes, select one of the following*",
+      "answer": "Veteran",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "We are a Disability Confident Leader.",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Please confirm your gender",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Please enter the ethnicity which most accurately describes yourself",
+      "answer": "",
+      "source": "rule"
+    },
+    {
+      "question": "Please enter the nationality which most accurately describes yourself",
+      "answer": "British Indian Ocean Territory",
+      "source": "rule"
+    },
+    {
+      "question": "Please enter your sexual orientation",
+      "answer": "Prefer not to say",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

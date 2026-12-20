@@ -1,0 +1,50 @@
+{
+  "result": "needs_review",
+  "why": "unanswered required questions: Do you have 7+ years of experience in project leadership*  (rule is 'text' but no text box here)",
+  "job_url": "https://healthcare.wd1.myworkdayjobs.com/en-US/Search/job/IN-Bangalore-Kar/Sr-Project-Manager_R01128681",
+  "title": "Sr. Project Manager",
+  "live": true,
+  "at": "2026-12-06T05:09:27",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_050818_healthcare",
+  "fallbacks": [
+    "Do you hold PMP certification?* -> Yes"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you legally authorized to work in the location without the need of company sponsorship now, or in the future?",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Have you ever been employed by Solventum or a subsidiary in the past, as a permanent or contract worker?",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "What is your highest education qualifications",
+      "answer": "Master's Degree",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have 7+ years of experience in project leadership*",
+      "answer": "",
+      "source": "UNANSWERED (no text box)"
+    },
+    {
+      "question": "Do you hold PMP certification?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    }
+  ]
+}

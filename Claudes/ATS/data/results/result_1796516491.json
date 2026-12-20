@@ -1,0 +1,80 @@
+{
+  "result": "applied",
+  "url": "https://okgov.wd1.myworkdayjobs.com/en-US/okgovjobs/jobTasks/completed/application",
+  "job_url": "https://okgov.wd1.myworkdayjobs.com/en-US/okgovjobs/job/Oklahoma-County/Project-Manager--Cyclical-Monitoring_JR68587",
+  "title": "Project Manager, Cyclical Monitoring",
+  "live": true,
+  "at": "2026-12-06T05:51:31",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_054952_okgov",
+  "fallbacks": [
+    "Attention: It is unlawful for any person applying for employment with the State of Oklahoma to knowingly make materially -> I confirm that I have read the above statement, and that all information provided is correct to the best of my knowledge.",
+    "Are you a veteran of the United States Armed Forces?* -> No",
+    "Are you eligible to work in the United States?* -> No",
+    "Do you currently have relatives employed by the State of Oklahoma?* -> No",
+    "Which region are you willing to work in?* -> North West",
+    "What counties are you willing to work in?* -> first checkbox"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Attention: It is unlawful for any person applying for employment with the State of Oklahoma to knowingly make materially false, fictious or fraudulent representations on an employment application. Such false claims could lead to conviction of a misdemeanor punishable by up to $1,000 fine and/or impr",
+      "answer": "I confirm that I have read the above statement, and that all information provided is correct to the best of my knowledge.",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you a veteran of the United States Armed Forces?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you eligible to work in the United States?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you a current employee of a State of Oklahoma agency, board, or commission?",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you currently have relatives employed by the State of Oklahoma?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Which region are you willing to work in?*",
+      "answer": "North West",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What counties are you willing to work in?*",
+      "answer": "first checkbox",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please select which best describes your race/ethnicity.",
+      "answer": "I do not wish to answer. (United States of America)",
+      "source": "rule (checkbox)"
+    },
+    {
+      "question": "Please select your gender.",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

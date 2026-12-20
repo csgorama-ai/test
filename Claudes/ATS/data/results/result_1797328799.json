@@ -1,0 +1,69 @@
+{
+  "result": "needs_review",
+  "why": "stuck on 'terms' page: Errors Found | Error-Pronoun | Error: The field Pronoun is required and must have a value.",
+  "job_url": "https://unitedliving.wd502.myworkdayjobs.com/en-US/United-Infrastructure-Careers/job/Water--Energy_Warrington/Project-Manager_JR100955",
+  "title": "Project Manager",
+  "live": true,
+  "at": "2026-12-15T15:29:59",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261215_152830_unitedliving",
+  "fallbacks": [
+    "Do you have the right to work in the UK?* -> Yes - I have permanent and unrestricted right to work in the UK (rule had no matching option)",
+    "Can you reliably commute to the location of this role (or be based there as required)?* -> Yes",
+    "What are your salary and package expectations?* -> 0",
+    "We are committed to making our recruitment process accessible to everyone. If you need adjustments at any stage, please  -> Yes - I require adjustments",
+    "Please provide detail* -> Not applicable"
+  ],
+  "step": "terms",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Do you have the right to work in the UK?*",
+      "answer": "Yes - I have permanent and unrestricted right to work in the UK",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Do you have any unspent criminal convictions? (We give all candidates the opportunity to declare. Transparency is important to us, and each case is reviewed fairly in relation to the role.)*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Can you reliably commute to the location of this role (or be based there as required)?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What are your salary and package expectations?*",
+      "answer": "0",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What is your notice period?*",
+      "answer": "I have 12 weeks notice",
+      "source": "rule"
+    },
+    {
+      "question": "We are committed to making our recruitment process accessible to everyone. If you need adjustments at any stage, please let us know.*",
+      "answer": "Yes - I require adjustments",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please provide detail*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Date of Birth*",
+      "answer": "1966-05-24",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "result": "applied",
+  "url": "https://gtt.wd3.myworkdayjobs.com/en-US/external/jobTasks/completed/application",
+  "job_url": "https://gtt.wd3.myworkdayjobs.com/en-US/external/job/Sofia/Delivery-Manager_R0014586-1",
+  "title": "Delivery Manager",
+  "live": true,
+  "at": "2026-12-06T07:49:52",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_074751_gtt",
+  "fallbacks": [
+    "I confirm that I have read and understood the above and consent to the processing of my personal data, including the use -> I consent",
+    "Do you speak fluent English?* -> No"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "I confirm that I have read and understood the above and consent to the processing of my personal data, including the use of AI tools, for recruitment purposes.*",
+      "answer": "I consent",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you require or will you require in the future visa sponsorship to work in Bulgaria?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "What is your notice period with your current employer?*",
+      "answer": "1",
+      "source": "rule"
+    },
+    {
+      "question": "Do you speak fluent English?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

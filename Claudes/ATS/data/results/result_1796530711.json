@@ -1,0 +1,66 @@
+{
+  "result": "applied",
+  "url": "https://greystar.wd1.myworkdayjobs.com/en-US/International_Career_Site/jobTasks/completed/application",
+  "job_url": "https://greystar.wd1.myworkdayjobs.com/en-US/International_Career_Site/job/London-Corporate-Office-London-UK/Senior-Project-Manager---Capital-Projects_R1226_0207738",
+  "title": "Senior Project Manager - Capital Projects",
+  "live": true,
+  "at": "2026-12-06T09:48:30",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_094537_greystar",
+  "fallbacks": [
+    "Are you a Former Greystar Team Member?* -> No",
+    "What is your primary spoken language?* -> Not applicable"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you currently employed by Greystar?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you a Former Greystar Team Member?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you legally eligible to work in the country to which you are applying?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Will you now or in the future require sponsorship by Greystar in order for us to employ (or continue to employ) you?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "What type of sponsorship or visa do you currently have or will you need in the future?*",
+      "answer": "Employment visa / work permit sponsorship",
+      "source": "rule"
+    },
+    {
+      "question": "Salary Expectations:*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "What is your primary spoken language?*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

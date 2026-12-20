@@ -1,0 +1,61 @@
+{
+  "result": "applied",
+  "url": "https://tjx.wd1.myworkdayjobs.com/en-US/tjx_external?Job_Application_ID=16108b70051c9001d8d7018b46140000",
+  "job_url": "https://tjx.wd1.myworkdayjobs.com/en-US/tjx_external/job/Framingham-MA-01701/Payments-Project-Manager_REQ172609-1",
+  "title": "Payments Project Manager",
+  "live": true,
+  "at": "2026-12-18T14:53:07",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261218_145057_tjx",
+  "fallbacks": [
+    "READ CAREFULLY BEFORE SIGNING AS THESE ITEMS REPRESENT SIGNIFICANT MATTERS IN CONNECTION WITH YOUR APPLICATION -> 0",
+    "Please indicate if you currently or have ever served in the United States Armed Services:* -> Prefer Not To Disclose"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "Social Media",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "If hired, can you provide proof of identity and authorization to work in the country in which this position is located?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Will you, now or in the future, require sponsorship for your employment status? *Please note that if you have, or will have, an F-1 (CPT, OPT, or STEM OPT), H1-B, TN, J1 or E-3 Visa, then the answer to this question will be \"Yes*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "What is your desired salary/hourly rate?*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "READ CAREFULLY BEFORE SIGNING AS THESE ITEMS REPRESENT SIGNIFICANT MATTERS IN CONNECTION WITH YOUR APPLICATION",
+      "answer": "0",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please indicate your Race, Origin and/or Ethnicity:",
+      "answer": "Asian (United States of America)",
+      "source": "rule (checkbox)"
+    },
+    {
+      "question": "Please indicate if you currently or have ever served in the United States Armed Services:*",
+      "answer": "Prefer Not To Disclose",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

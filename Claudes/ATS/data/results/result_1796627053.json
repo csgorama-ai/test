@@ -1,0 +1,109 @@
+{
+  "result": "applied",
+  "url": "https://healthcare.wd1.myworkdayjobs.com/en-US/Search/jobTasks/completed/application",
+  "job_url": "https://healthcare.wd1.myworkdayjobs.com/en-US/Search/job/Remote-United-States/Manager--Portfolio-Execution_R01132643",
+  "title": "Manager, Portfolio Execution",
+  "live": true,
+  "at": "2026-12-07T12:34:13",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\Workday\\logs\\jobs\\20261207_123235_healthcare",
+  "fallbacks": [
+    "Have you previously provided, or are you currently providing services to Solventum as a contract or a contingent worker? -> No",
+    "Do you have a relative(s) presently employed at Solventum?* -> No",
+    "Have you or a household member* at any time been employed by a state government or the United States government (includi -> No",
+    "Do you have a proven track record supporting complex, cross-functional projects in a global environment?* -> Yes",
+    "Do you have outstanding project / program management, communication and stakeholder management skills?* -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you 18 years of age or older?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you legally authorized to work in the United States of America?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Visa sponsorship refers to the employer applying for your visa to legally work in the country.",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Have you ever been employed by Solventum or a subsidiary? (Current and/or former contract or contingent work at Solventum does not apply)*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Have you previously provided, or are you currently providing services to Solventum as a contract or a contingent worker?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "In the last three (3) years, have you been, or are you currently employed by PricewaterhouseCoopers (PwC)?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have a relative(s) presently employed at Solventum?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you or a household member* at any time been employed by a state government or the United States government (including presidential appointments), either as an active duty military member or civilian employee, or as a member of the legislative branch? *A household member is defined as a person l",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "In the last three (3) years, have you been, or are you currently employed by Epic Systems Corporation?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have a Bachelors degree and 5+ years of overall professional experience in the Health Care industry or adjacent industries, in roles in Commercial Strategy, Corporate Development, or Transformation?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have a proven track record supporting complex, cross-functional projects in a global environment?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have outstanding project / program management, communication and stakeholder management skills?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please select your gender.*",
+      "answer": "Not declared",
+      "source": "rule"
+    },
+    {
+      "question": "Please select the race/ethnicity which most accurately describes how you identify yourself.*",
+      "answer": "Preferred not to Answer (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Please indicate whether you identify as one or more of the protected veteran categories:*",
+      "answer": "I prefer not to answer.",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

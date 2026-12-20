@@ -1,0 +1,131 @@
+{
+  "result": "needs_review",
+  "why": "stuck on 'questions' page: Errors Found | Error-Indique o seu sal\u00e1rio atual mensal bruto: | Error-Indique sua expectativa salarial mensal bruta: | Error: The field Indique o seu sal\u00e1rio atual mensal bruto: is required and must have a value. | Error: The field Indique sua expectativa salarial mensal bruta: is required and must",
+  "job_url": "https://3m.wd1.myworkdayjobs.com/it-IT/Search/job/BR-So-Paulo-Sumare/Project-Manager---Sumare--Brasil_R01170719",
+  "title": "Project Manager \u2013 Sumare, Brasil",
+  "live": true,
+  "at": "2026-12-07T23:59:23",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261207_235759_3m",
+  "fallbacks": [
+    "Voc\u00ea \u00e9 ou j\u00e1 foi empregado pela PricewaterhouseCoopers (PwC)?* -> Sim",
+    "Voc\u00ea \u00e9 membro ou diretor de um Conselho de Administra\u00e7\u00e3o ou faz parte do Conselho Executivo de uma organiza\u00e7\u00e3o com ou se -> Sim",
+    "Voc\u00ea tem um familiar ou amigo pr\u00f3ximo que \u00e9 empregado por um parceiro de neg\u00f3cios 3M (clientes, distribuidores, forneced -> Sim",
+    "Voc\u00ea ou algum familiar \u00e9, atualmente, ou foi empregado do governo, empresa governamental ou organiza\u00e7\u00e3o comercial de pro -> Sim",
+    "Voc\u00ea ou algum familiar \u00e9, atualmente, ou foi empregado do governo, empresa governamental ou organiza\u00e7\u00e3o comercial de pro -> Sim",
+    "Voc\u00ea \u00e9 ou j\u00e1 foi empregado por algum dos Parceiros Comerciais da 3M (clientes, distribuidores, fornecedores ou outros),  -> Sim",
+    "Atualmente, ou no passado, voc\u00ea prestou alguma consultoria ou recebeu alguma remunera\u00e7\u00e3o de algum dos Parceiros Comercia -> Sim",
+    "Voc\u00ea tem alguma outra atividade profissional ou comercial que exer\u00e7a, simultaneamente, com o cargo para o qual voc\u00ea est\u00e1 -> Sim",
+    "Voc\u00ea ou qualquer de seus familiares tem algum interesse financeiro (a\u00e7\u00f5es, empr\u00e9stimos, investimentos) em qualquer parce -> Sim",
+    "Voc\u00ea tem um familiar trabalhando na 3M?* -> Sim",
+    "Voc\u00ea est\u00e1 em um relacionamento amoroso com um funcion\u00e1rio da 3M?* -> Sim",
+    "Voc\u00ea j\u00e1 trabalhou para a 3M como funcion\u00e1rio, como prestador de servi\u00e7o, estagi\u00e1rios ou aprendiz?* -> Sim",
+    "Voc\u00ea tem algum outro Conflito de Interesse potencial ou real a declarar?* -> Sim",
+    "Indique o seu sal\u00e1rio atual mensal bruto:* -> Not applicable",
+    "Indique sua expectativa salarial mensal bruta:* -> Not applicable",
+    "Comente outros incentivos complementares a sua remunera\u00e7\u00e3o atual (por exemplo, bonus):* -> Not applicable",
+    "Indique seu n\u00edvel de ingl\u00eas:* -> B\u00e1sico: capaz de entender e utilizar express\u00f5es simples, elaborar perguntas curtas e respostas pouco complexas como informa\u00e7\u00f5es pessoais."
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Voc\u00ea \u00e9 ou j\u00e1 foi empregado pela PricewaterhouseCoopers (PwC)?*",
+      "answer": "Sim",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Voc\u00ea \u00e9 membro ou diretor de um Conselho de Administra\u00e7\u00e3o ou faz parte do Conselho Executivo de uma organiza\u00e7\u00e3o com ou sem fins lucrativos da qual voc\u00ea recebe ou n\u00e3o remunera\u00e7\u00e3o? (Exemplos, ONGs e Associa\u00e7\u00f5es Empresariais)*",
+      "answer": "Sim",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Voc\u00ea tem um familiar ou amigo pr\u00f3ximo que \u00e9 empregado por um parceiro de neg\u00f3cios 3M (clientes, distribuidores, fornecedores ou outros), ou por um concorrente?*",
+      "answer": "Sim",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Voc\u00ea ou algum familiar \u00e9, atualmente, ou foi empregado do governo, empresa governamental ou organiza\u00e7\u00e3o comercial de propriedade ou controlada por qualquer entidade governamental onde a vaga para a qual voc\u00ea se candidata ter\u00e1 alguma intera\u00e7\u00e3o com essa entidade governamental?*",
+      "answer": "Sim",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Voc\u00ea ou algum familiar \u00e9, atualmente, ou foi empregado do governo, empresa governamental ou organiza\u00e7\u00e3o comercial de propriedade ou controlada por qualquer entidade governamental onde a vaga para a qual voc\u00ea se candidata N\u00c3O ter\u00e1 alguma intera\u00e7\u00e3o com essa entidade governamental?*",
+      "answer": "Sim",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Voc\u00ea \u00e9 ou j\u00e1 foi empregado por algum dos Parceiros Comerciais da 3M (clientes, distribuidores, fornecedores ou outros), ou por concorrentes?*",
+      "answer": "Sim",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Atualmente, ou no passado, voc\u00ea prestou alguma consultoria ou recebeu alguma remunera\u00e7\u00e3o de algum dos Parceiros Comerciais da 3M (clientes, distribuidores, fornecedores ou outros), ou da concorr\u00eancia?*",
+      "answer": "Sim",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Voc\u00ea tem alguma outra atividade profissional ou comercial que exer\u00e7a, simultaneamente, com o cargo para o qual voc\u00ea est\u00e1 se candidatando na 3M?*",
+      "answer": "Sim",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Voc\u00ea ou qualquer de seus familiares tem algum interesse financeiro (a\u00e7\u00f5es, empr\u00e9stimos, investimentos) em qualquer parceiro de neg\u00f3cios ou concorrente da 3M?*",
+      "answer": "Sim",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Voc\u00ea tem um familiar trabalhando na 3M?*",
+      "answer": "Sim",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Voc\u00ea est\u00e1 em um relacionamento amoroso com um funcion\u00e1rio da 3M?*",
+      "answer": "Sim",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Voc\u00ea j\u00e1 trabalhou para a 3M como funcion\u00e1rio, como prestador de servi\u00e7o, estagi\u00e1rios ou aprendiz?*",
+      "answer": "Sim",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Voc\u00ea tem algum outro Conflito de Interesse potencial ou real a declarar?*",
+      "answer": "Sim",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Indique o seu sal\u00e1rio atual mensal bruto:*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Indique sua expectativa salarial mensal bruta:*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Comente outros incentivos complementares a sua remunera\u00e7\u00e3o atual (por exemplo, bonus):*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Indique seu n\u00edvel de ingl\u00eas:*",
+      "answer": "B\u00e1sico: capaz de entender e utilizar express\u00f5es simples, elaborar perguntas curtas e respostas pouco complexas como informa\u00e7\u00f5es pessoais.",
+      "source": "GUESS (no rule)"
+    }
+  ]
+}

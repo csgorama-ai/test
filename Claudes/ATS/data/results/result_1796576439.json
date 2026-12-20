@@ -1,0 +1,106 @@
+{
+  "result": "applied",
+  "url": "https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/jobTasks/completed/application",
+  "job_url": "https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Director--Fraud-Strategy---Alloy-Authentication_R0121965",
+  "title": "Director, Fraud Strategy - Alloy Authentication Product Management",
+  "live": true,
+  "at": "2026-12-06T22:30:39",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_222905_usaa",
+  "fallbacks": [
+    "USAA maintains a Dispute Resolution Program as set forth in the Arbitration and Mediation Agreement (the \u201cAgreement\u201d) li -> I acknowledge that I have read the Agreement and AGREE to be bound by its terms and provisions as set forth in full at the link above.",
+    "Have you served, or are you currently serving in any Active, Guard, or Reserve component of the military?* -> I prefer not to answer"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "USAA maintains a Dispute Resolution Program as set forth in the Arbitration and Mediation Agreement (the \u201cAgreement\u201d) linked below. The Agreement provides for mandatory arbitration as the exclusive means of resolving employment-related disputes (including, for example, claims of discrimination under",
+      "answer": "I acknowledge that I have read the Agreement and AGREE to be bound by its terms and provisions as set forth in full at the link above.",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "USAA Talent Acquisition uses an interview scheduling tool to coordinate conversations between recruiters and hiring teams. If you are selected for an interview, USAA Talent Acquisition will send you a communication by text and email to quickly schedule an interview.",
+      "answer": "Yes, please send me both a text and email message when scheduling an interview.",
+      "source": "rule"
+    },
+    {
+      "question": "Are you at least 18 years of age or older?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have a high school diploma, GED or equivalent?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you legally authorized to work in the United States?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you now or in the future require any immigration-related support or sponsorship from USAA to begin or continue employment in the United States? This includes F-1 letters/training plans, visa sponsorship, and any EAD holders that will need longer term employment authorization such as a temporary w",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Have you served, or are you currently serving in any Active, Guard, or Reserve component of the military?*",
+      "answer": "I prefer not to answer",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "USAA Talent Acquisition uses an interview scheduling tool to coordinate conversations between recruiters and hiring teams. If you are selected for an interview, USAA Talent Acquisition will send you a communication by text and email to quickly schedule an interview.",
+      "answer": "Yes, please send me both a text and email message when scheduling an interview.",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Are you at least 18 years of age or older?*",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Do you have a high school diploma, GED or equivalent?*",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Are you legally authorized to work in the United States?*",
+      "answer": "No",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Do you now or in the future require any immigration-related support or sponsorship from USAA to begin or continue employment in the United States? This includes F-1 letters/training plans, visa sponsorship, and any EAD holders that will need longer term employment authorization such as a temporary w",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Are you a current or former military spouse or domestic partner?*",
+      "answer": "I prefer not to answer",
+      "source": "rule"
+    },
+    {
+      "question": "Protected Veteran Self-Identification: Please indicate by checking the appropriate box below.*",
+      "answer": "I prefer not to answer",
+      "source": "rule"
+    },
+    {
+      "question": "EEO Voluntary Self-Disclosure: You may only select one ethnicity category. Please select the ethnicity you identify with, however, if you identify with multiple (not Hispanic or Latino), you may select \"Two or More Races (Not Hispanic or Latino).*",
+      "answer": "American Indian or Alaska Native (Not Hispanic or Latino) (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Gender Self-Identification: Please indicate by checking the appropriate box below.*",
+      "answer": "I prefer not to answer",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

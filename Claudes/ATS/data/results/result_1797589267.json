@@ -1,0 +1,46 @@
+{
+  "result": "failed",
+  "why": "TimeoutError: Locator.get_attribute: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-automation-id^='formField-']\").nth(4).locator(\"button[aria-haspopup]\").first\n",
+  "job_url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/Marketing-Project-Manager_183910-1",
+  "title": "Marketing Project Manager",
+  "live": true,
+  "at": "2026-12-18T15:51:07",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261218_154821_vanguard",
+  "fallbacks": [
+    "If no, please provide your immigration status in the U.S.* -> Not applicable",
+    "Have you, or do you currently work for, or with Vanguard?* -> Yes"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you a U.S. citizen, lawful permanent resident, refugee, or person granted asylum?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "If no, please provide your immigration status in the U.S.*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Will you now or in the future require sponsorship for employment visa status?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Have you, or do you currently work for, or with Vanguard?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    }
+  ]
+}

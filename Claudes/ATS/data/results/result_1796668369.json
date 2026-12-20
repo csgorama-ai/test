@@ -1,0 +1,46 @@
+{
+  "result": "applied",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/jobTasks/completed/application",
+  "job_url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shenzhen/Supplier-Operations-Program-Manager_JR2027188",
+  "title": "Supplier Operations Program Manager",
+  "live": true,
+  "at": "2026-12-08T00:02:49",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261208_000124_nvidia",
+  "fallbacks": [
+    "Will you require employer support to obtain or maintain authorization to work in that country? e.g. (work permit)* -> Yes",
+    "Please Select One* -> Decline to State"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you legally authorized to work in the country where this position is located?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Will you require employer support to obtain or maintain authorization to work in that country? e.g. (work permit)*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please Select One*",
+      "answer": "Decline to State",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

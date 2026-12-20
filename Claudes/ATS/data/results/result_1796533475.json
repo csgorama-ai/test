@@ -1,0 +1,81 @@
+{
+  "result": "needs_review",
+  "why": "unanswered required questions: The information requested below is used by Brenntag only to maintain records required of employers d (rule is 'select' but no usable control here)",
+  "job_url": "https://brenntag.wd3.myworkdayjobs.com/de-DE/brenntag_jobs/job/Henderson-Kentucky-USA/Operations-Manager_JR113573",
+  "title": "Operations Manager",
+  "live": true,
+  "at": "2026-12-06T10:34:35",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_103309_brenntag",
+  "fallbacks": [
+    "Do you have a valid work permit in the country you are applying to?* -> Yes",
+    "Have you previously applied for employment with or worked for Brenntag or any Brenntag subsidiary or predecessor?* -> No"
+  ],
+  "step": "terms",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "To enhance your onboarding experience, please indicate if you have previously worked for a Brenntag company.*",
+      "answer": "No",
+      "source": "rule (as Yes/No)"
+    },
+    {
+      "question": "Do you have a valid work permit in the country you are applying to?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you presently have any non-competition or non-solicitation obligations to any current or former employer?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Expected Yearly Gross Compensation (Please include currency)",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "What is your current notice period in (days/ weeks/ months. Please input both Units & Value)?",
+      "answer": "1",
+      "source": "rule"
+    },
+    {
+      "question": "Will you now or in the future require sponsorship by this Company to attain or maintain your employment eligibility?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Have you previously applied for employment with or worked for Brenntag or any Brenntag subsidiary or predecessor?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please select your Veteran Status (VETS-4212)*",
+      "answer": "I DO NOT WISH TO DISCLOSE THIS INFORMATION",
+      "source": "rule"
+    },
+    {
+      "question": "The information requested below is used by Brenntag only to maintain records required of employers doing business with the federal government. If you choose to answer these questions, any information supplied by you on this voluntary self-identification form will not affect your employment opportuni",
+      "answer": "",
+      "source": "UNANSWERED (checkboxes offered: American Indian or Alaska Native (United States of America), Asian (United States of America), Black or African American (United States of America), H)"
+    },
+    {
+      "question": "The information requested below is used by Brenntag only to maintain records required of employers doing business with the federal government. If you choose to answer these questions, any information supplied by you on this voluntary self-identification form will not affect your employment opportuni",
+      "answer": "",
+      "source": "UNANSWERED (no usable control)"
+    },
+    {
+      "question": "Please state your gender.*",
+      "answer": "Male",
+      "source": "rule"
+    }
+  ]
+}

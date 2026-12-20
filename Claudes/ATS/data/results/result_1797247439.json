@@ -1,0 +1,72 @@
+{
+  "result": "applied",
+  "url": "https://billgosling.wd5.myworkdayjobs.com/en-US/Global?Job_Application_ID=fc318dbb9d9c9000a498766da7880000",
+  "job_url": "https://billgosling.wd5.myworkdayjobs.com/en-US/Global/job/Port-of-Spain-Trinidad/Operations-Manager_REQ-00031000",
+  "title": "Operations Manager",
+  "live": true,
+  "at": "2026-12-14T16:53:59",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261214_165157_billgosling",
+  "fallbacks": [
+    "Are you looking for a full time or part time job?* -> Full Time",
+    "This is not a hybrid or work from home role are you interested in work in office?* -> Yes",
+    "We are located at HB Legacy Center Zone, 23 Trincity Central Rd, Trincity, Trinidad and Tobago. Are you amenable to dail -> Pune"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you legally entitled to work in Trinidad?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you at least 18 years old?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you looking for a full time or part time job?*",
+      "answer": "Full Time",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you previously worked in Bill Gosling Outsourcing?*",
+      "answer": "No",
+      "source": "rule (as Yes/No)"
+    },
+    {
+      "question": "This is not a hybrid or work from home role are you interested in work in office?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "We are located at HB Legacy Center Zone, 23 Trincity Central Rd, Trincity, Trinidad and Tobago. Are you amenable to daily commute to this location?*",
+      "answer": "Pune",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What is your salary expectations in TT dollars?",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "RECRUITMENT DATA PRIVACY NOTICE - PHILIPPINES",
+      "answer": "I agree",
+      "source": "rule"
+    }
+  ]
+}

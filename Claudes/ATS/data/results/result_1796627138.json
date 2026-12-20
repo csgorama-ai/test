@@ -1,0 +1,120 @@
+{
+  "result": "needs_review",
+  "why": "stuck on 'questions' page: Errors Found | Error-Por favor mencione su salario mensual bruto actual o del \u00faltimo empleo (incluyendo Comisiones): | Error-Por favor indique su expectativa salarial mensual en bruto (Incluyendo Comisiones): | Error: The field Por favor mencione su salario mensual bruto actual o del \u00faltimo empleo (",
+  "job_url": "https://healthcare.wd1.myworkdayjobs.com/en-US/Search/job/MX-Mexico-City-Virtual/AI-ML-Technical-Manager_R01134098",
+  "title": "AI/ML Technical Manager",
+  "live": true,
+  "at": "2026-12-07T12:35:38",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\Workday\\logs\\jobs\\20261207_123414_healthcare",
+  "fallbacks": [
+    "\u00bfEst\u00e1 actualmente o ha sido empleado por PricewaterhouseCoopers (PwC)?* -> No",
+    "\u00bfEs usted miembro o Director de alguna Junta Directiva, o parte de su Consejo Administrativo de una Organizaci\u00f3n con o s -> No",
+    "\u00bfTiene alg\u00fan familiar o amigo cercano que est\u00e9 empleado por alg\u00fan Socio Comercial de Solventum (clientes, distribuidores -> No",
+    "\u00bfEs usted o alg\u00fan miembro de su familia* empleado actual o anterior del gobierno, empresa gubernamental u organizaci\u00f3n c -> No",
+    "\u00bfEs usted o un miembro de su familia un funcionario gubernamental actual o anterior de una entidad gubernamental con la  -> No",
+    "\u00bfEst\u00e1 actualmente o ha sido empleado por alguno de los Socios Comerciales de Solventum (clientes, distribuidores, provee -> No",
+    "\u00bfActualmente o en el pasado proporcion\u00f3 alg\u00fan tipo de consultor\u00eda o recibi\u00f3 alguna remuneraci\u00f3n de alguno de los Socios  -> No",
+    "\u00bfTiene alguna otra actividad profesional o comercial que desempe\u00f1e de forma simult\u00e1nea con la posici\u00f3n para la que est\u00e1  -> No",
+    "\u00bfTiene usted o alg\u00fan familiar suyo alg\u00fan inter\u00e9s financiero (acciones, pr\u00e9stamos, inversiones) en alg\u00fan Socio Comercial  -> No",
+    "\u00bfTiene alg\u00fan familiar, amigo cercano o relaci\u00f3n sentimental con alguien que trabaja en Solventum?* -> No",
+    "\u00bfHas trabajado en Solventum como empleado directo o como subcontratado por alguna agencia y/o proveedor que presta servi -> No",
+    "\u00bfTiene usted alg\u00fan otro Conflicto de Inter\u00e9s potencial o real que revelar?* -> No",
+    "Por favor mencione su salario mensual bruto actual o del \u00faltimo empleo (incluyendo Comisiones):* -> Not applicable",
+    "Por favor indique su expectativa salarial mensual en bruto (Incluyendo Comisiones):* -> Not applicable",
+    "Por favor indique el porcentaje de salario variable y otros tipos de bonificaciones o pagos de beneficios recibidos en s -> Not applicable",
+    "Por favor indique su nivel de ingl\u00e9s:* -> B\u00e1sico (A1, A2): capaz de comprender y utilizar expresiones sencillas, elaborar preguntas cortas y dar respuestas sencillas."
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "\u00bfEst\u00e1 actualmente o ha sido empleado por PricewaterhouseCoopers (PwC)?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "\u00bfEs usted miembro o Director de alguna Junta Directiva, o parte de su Consejo Administrativo de una Organizaci\u00f3n con o sin fines de lucro para la que reciba o no una remuneraci\u00f3n? (Ejemplos ONG y Asociaciones de Comercio)*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "\u00bfTiene alg\u00fan familiar o amigo cercano que est\u00e9 empleado por alg\u00fan Socio Comercial de Solventum (clientes, distribuidores, proveedores u otros), o por la competencia?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "\u00bfEs usted o alg\u00fan miembro de su familia* empleado actual o anterior del gobierno, empresa gubernamental u organizaci\u00f3n comercial de propiedad o controlada por alguna entidad gubernamental que tenga o pueda tener una relaci\u00f3n comercial o interacci\u00f3n con Solventum?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "\u00bfEs usted o un miembro de su familia un funcionario gubernamental actual o anterior de una entidad gubernamental con la que usted o Solventum NO tendr\u00e1n interacci\u00f3n ni ning\u00fan tipo de relaci\u00f3n comercial?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "\u00bfEst\u00e1 actualmente o ha sido empleado por alguno de los Socios Comerciales de Solventum (clientes, distribuidores, proveedores u otros), o por la competencia?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "\u00bfActualmente o en el pasado proporcion\u00f3 alg\u00fan tipo de consultor\u00eda o recibi\u00f3 alguna remuneraci\u00f3n de alguno de los Socios Comerciales de Solventum (clientes, distribuidores, proveedores u otros), o de la competencia?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "\u00bfTiene alguna otra actividad profesional o comercial que desempe\u00f1e de forma simult\u00e1nea con la posici\u00f3n para la que est\u00e1 aplicando en Solventum?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "\u00bfTiene usted o alg\u00fan familiar suyo alg\u00fan inter\u00e9s financiero (acciones, pr\u00e9stamos, inversiones) en alg\u00fan Socio Comercial de Solventum o competidor?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "\u00bfTiene alg\u00fan familiar, amigo cercano o relaci\u00f3n sentimental con alguien que trabaja en Solventum?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "\u00bfHas trabajado en Solventum como empleado directo o como subcontratado por alguna agencia y/o proveedor que presta servicio a Solventum?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "\u00bfTiene usted alg\u00fan otro Conflicto de Inter\u00e9s potencial o real que revelar?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Por favor mencione su salario mensual bruto actual o del \u00faltimo empleo (incluyendo Comisiones):*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Por favor indique su expectativa salarial mensual en bruto (Incluyendo Comisiones):*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Por favor indique el porcentaje de salario variable y otros tipos de bonificaciones o pagos de beneficios recibidos en su empleo actual o el \u00faltimo.*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Por favor indique su nivel de ingl\u00e9s:*",
+      "answer": "B\u00e1sico (A1, A2): capaz de comprender y utilizar expresiones sencillas, elaborar preguntas cortas y dar respuestas sencillas.",
+      "source": "GUESS (no rule)"
+    }
+  ]
+}

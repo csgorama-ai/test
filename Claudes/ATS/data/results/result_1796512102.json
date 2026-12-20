@@ -1,0 +1,76 @@
+{
+  "result": "applied",
+  "url": "https://sprinklr.wd1.myworkdayjobs.com/en-US/careers/jobTasks/completed/application",
+  "job_url": "https://sprinklr.wd1.myworkdayjobs.com/en-US/careers/job/South-Korea---Seoul/Program-Manager---Lead_113424-JOB-1",
+  "title": "Program Manager Lead - Community",
+  "live": true,
+  "at": "2026-12-06T04:38:21",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_043646_sprinklr",
+  "fallbacks": [
+    "Do you have the unrestricted right to work in the country to which you're applying? (You must answer -> No \u2013 I do not have the unrestricted right to work in the country I am applying to. (rule had no matching option)",
+    "Are you bound by any employment agreement or restrictive covenant (such as a non-compete obligation) -> No \u2013 I am not bound by any employment agreement or restrictive covenant that would prevent me from entering into employment with Sprinklr. (rule had no matching option)",
+    "Do you have a family relationship with, or are you a close personal contact (a regular and ongoing close connection that -> No \u2013 I do not have a family relationship or a close personal connection with anyone currently employed at Sprinklr.",
+    "Why are you looking to make a career move?* -> 25+ years in technology delivery, programme and portfolio management: established and scaled an India GCC (5 to 50 people), led ISO 27001 readiness, 11 years as Global Delivery Manager at IBM for telecom clients. PGDM IIM Lucknow, B.Tech IIT Kanpur, PMP. Details in the attached CV.",
+    "What does joining Sprinklr interest you?* -> Not applicable",
+    "What is it about this opportunity that interests you?* -> Not applicable",
+    "If successful, how soon would you be able to join?* -> Not applicable"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Do you have the unrestricted right to work in the country to which you're applying? (You must answer \u201cNo\u201d if you are on any visa or possess any government issued work authorization document that has an expiration date; you should answer \u201cYes\u201d if you have DACA or TPS authorisation in the US)*",
+      "answer": "No \u2013 I do not have the unrestricted right to work in the country I am applying to.",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Are you bound by any employment agreement or restrictive covenant (such as a non-compete obligation) that would prevent you from entering into employment with Sprinklr?*",
+      "answer": "No \u2013 I am not bound by any employment agreement or restrictive covenant that would prevent me from entering into employment with Sprinklr.",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Do you have a family relationship with, or are you a close personal contact (a regular and ongoing close connection that may be personal, romantic, financial, or any other type of relationship that could be perceived as more than a general acquaintance) with anyone currently employed at Sprinklr?*",
+      "answer": "No \u2013 I do not have a family relationship or a close personal connection with anyone currently employed at Sprinklr.",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Why are you looking to make a career move?*",
+      "answer": "25+ years in technology delivery, programme and portfolio management: established and scaled an India GCC (5 to 50 people), led ISO 27001 readiness, 11 years as Global Delivery Manager at IBM for tele",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What does joining Sprinklr interest you?*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What is it about this opportunity that interests you?*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What base salary would you expect an opportunity like this to pay?*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "If successful, how soon would you be able to join?*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Gender",
+      "answer": "Prefer Not to Say",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "result": "applied",
+  "url": "https://sciensbuildingsolutions.wd108.myworkdayjobs.com/en-US/sciens_external_careers/jobTasks/completed/application",
+  "job_url": "https://sciensbuildingsolutions.wd108.myworkdayjobs.com/en-US/sciens_external_careers/job/Salisbury-MD/Project-Manager_R-101320",
+  "title": "Project Manager",
+  "live": true,
+  "at": "2026-12-06T09:45:34",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_094417_sciensbuildingsolutions",
+  "fallbacks": [
+    "Are you above the age of 18?* -> No"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Legal Status: Are you legally permitted to work in the country where this job is located?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you above the age of 18?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

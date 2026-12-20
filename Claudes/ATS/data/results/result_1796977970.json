@@ -1,0 +1,40 @@
+{
+  "result": "applied",
+  "url": "https://agilent.wd5.myworkdayjobs.com/en-US/agilent_careers/jobTasks/completed/application",
+  "job_url": "https://agilent.wd5.myworkdayjobs.com/en-US/agilent_careers/job/China-Remote-Location-Nanjing/Enterprise-Program-Manager_4039404-1",
+  "title": "Enterprise Program Manager",
+  "live": true,
+  "at": "2026-12-11T14:02:50",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261211_140113_agilent",
+  "fallbacks": [
+    "By selecting \u2018yes\u2019 I consent to my personal data being retained for one year for the purposes of being contacted about a -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you legally authorized to work in the country this job is located?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "By selecting \u2018yes\u2019 I consent to my personal data being retained for one year for the purposes of being contacted about additional relevant roles in Agilent.*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Gender*",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

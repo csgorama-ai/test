@@ -1,0 +1,123 @@
+{
+  "result": "applied",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/jobTasks/completed/application",
+  "job_url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/Indiana---Indianapolis/Lead-Program-Manager--Research---Insights_JR369214",
+  "title": "Portfolio Lead, Strategic Programs & Business Operations",
+  "live": true,
+  "at": "2026-12-10T14:05:37",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261210_140238_salesforce",
+  "fallbacks": [
+    "Government Employment: In the last 5 years, have you been an employee of a U.S. federal, state, or local government, inc -> No",
+    "I attest/confirm that I have no post-government employment restrictions currently applicable to me that have not already -> Yes",
+    "Are you currently or have you in the past been debarred, suspended, proposed for debarment or declared ineligible for aw -> Yes",
+    "Please provide details* -> 25+ years in technology delivery, programme and portfolio management: established and scaled an India GCC (5 to 50 people), led ISO 27001 readiness, 11 years as Global Delivery Manager at IBM for telecom clients. PGDM IIM Lucknow, B.Tech IIT Kanpur, PMP. Details in the attached CV.",
+    "As a U.S. company that exports software and technology internationally, we must comply with U.S. export control laws in  -> No",
+    "Regarding future positions at Salesforce, please select one of the following options* -> Yes, I would like to receive communications about Salesforce and future openings",
+    "Please provide details* -> 25+ years in technology delivery, programme and portfolio management: established and scaled an India GCC (5 to 50 people), led ISO 27001 readiness, 11 years as Global Delivery Manager at IBM for telecom clients. PGDM IIM Lucknow, B.Tech IIT Kanpur, PMP. Details in the attached CV.",
+    "I acknowledge that I have read, reviewed and answered the above questions truthfully and accurately. I further understan -> Yes",
+    "Veterans* -> I do not wish to self-identify."
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "I understand that upon employment, proof of legal right to work in the US and completion of an I-9 form will be required.*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have the unrestricted right to work in the country to which you're applying? (You must answer \u201cNo\u201d if you are on any visa or possess any government issued work authorization document that has an expiration date; you should answer \u201cYes\u201d if you have DACA or TPS authorization in the US)*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Will you now or could you in the future require sponsorship to obtain work authorization or to transfer or extend your current visa? (You must answer \u201cYes\u201d if your current visa is tied to your spouse or partner\u2019s visa.)*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Government Employment: In the last 5 years, have you been an employee of a U.S. federal, state, or local government, including a \"special Government employee\" (defined under 18 U.S.C. \u00a7202), or a member of the U.S. Armed Services (including Reserve and Guard components)?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "I attest/confirm that I have no post-government employment restrictions currently applicable to me that have not already been addressed or disclosed in the previous questions, OR that if I am aware of any applicable restrictions, I will disclose them to the recruiter if contacted for further process",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you currently or have you in the past been debarred, suspended, proposed for debarment or declared ineligible for award of a contract by any federal agency?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please provide details*",
+      "answer": "25+ years in technology delivery, programme and portfolio management: established and scaled an India GCC (5 to 50 people), led ISO 27001 readiness, 11 years as Global Delivery Manager at IBM for tele",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "As a U.S. company that exports software and technology internationally, we must comply with U.S. export control laws in every country where we operate. The information provided will be used to determine whether we need to obtain an Export Control License for your employment if you are hired.",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Regarding future positions at Salesforce, please select one of the following options*",
+      "answer": "Yes, I would like to receive communications about Salesforce and future openings",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "I understand that upon employment, proof of legal right to work in the US and completion of an I-9 form will be required.*",
+      "answer": "No",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Do you have the unrestricted right to work in the country to which you're applying? (You must answer \u201cNo\u201d if you are on any visa or possess any government issued work authorization document that has an expiration date; you should answer \u201cYes\u201d if you have DACA or TPS authorization in the US)*",
+      "answer": "No",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Will you now or could you in the future require sponsorship to obtain work authorization or to transfer or extend your current visa? (You must answer \u201cYes\u201d if your current visa is tied to your spouse or partner\u2019s visa.)*",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Please provide details*",
+      "answer": "25+ years in technology delivery, programme and portfolio management: established and scaled an India GCC (5 to 50 people), led ISO 27001 readiness, 11 years as Global Delivery Manager at IBM for tele",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "I acknowledge that I have read, reviewed and answered the above questions truthfully and accurately. I further understand, and agree, that any offer of employment I may receive from Salesforce is conditional on the truth of the above statements and that, in the event it is subsequently determined th",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Gender*",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Veterans*",
+      "answer": "I do not wish to self-identify.",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Ethnicity*",
+      "answer": "Asian or Indian Subcontinent (Not Hispanic or Latinx) (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

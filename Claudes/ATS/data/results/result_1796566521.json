@@ -1,0 +1,58 @@
+{
+  "result": "failed",
+  "why": "TimeoutError: Locator.click: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-automation-id^='formField-']\").nth(3).locator(\"input:not([type=radio]):not([type=checkbox]):not([type=hidden]):not([type=file]):visible, textarea:visible\").first\n    - locator resolved to <input value=\"\" dir=\"ltr\" tabi",
+  "job_url": "https://o9solutions.wd5.myworkdayjobs.com/en-US/o9SolutionsExternal/job/Taiwan/Delivery-Manager_JR102382",
+  "title": "Delivery Manager",
+  "live": true,
+  "at": "2026-12-06T19:45:21",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_194405_o9solutions",
+  "fallbacks": [],
+  "step": "terms",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Will you now or in the future Require Sponsorship?*",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "What is your desired start date?",
+      "answer": "+60 days",
+      "source": "rule"
+    },
+    {
+      "question": "Are you legally permitted to work in the country where this job is located?*",
+      "answer": "No",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Would you be willing to relocate for this position?*",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "What is your desired Annual Salary (in local currency)?*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Gender",
+      "answer": "Not declared",
+      "source": "rule"
+    },
+    {
+      "question": "Citizenship Status*",
+      "answer": "Indian",
+      "source": "rule"
+    },
+    {
+      "question": "Gender Identity",
+      "answer": "Prefer not to say",
+      "source": "rule"
+    }
+  ]
+}

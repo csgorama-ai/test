@@ -1,0 +1,58 @@
+{
+  "result": "failed",
+  "why": "TimeoutError: Locator.click: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-automation-id='pageFooterNextButton']\")\n",
+  "job_url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Principal-Product-Manager--Workflow-Automation_P751821",
+  "title": "Principal Product Manager, Workflow Automation",
+  "live": true,
+  "at": "2026-12-08T16:05:48",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261208_160400_zillow",
+  "fallbacks": [],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you legally authorized to work in the United States?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Will you now or in the future require sponsorship? For purposes of the question, \u201csponsorship for an immigration-related employment benefit\u201d means things such as \u201can H-1B visa petition, TN status, Adjustment of Status portability etc.*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Self-Identification of Ethnicity:",
+      "answer": "Asian (United States of America)",
+      "source": "rule (checkbox)"
+    },
+    {
+      "question": "Self-Identification of Gender:",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Self-Identification of Veteran and Military Spouse Status:",
+      "answer": "I IDENTIFY AS A VETERAN, JUST NOT A PROTECTED VETERAN",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

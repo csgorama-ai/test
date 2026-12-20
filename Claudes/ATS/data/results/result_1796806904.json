@@ -1,0 +1,88 @@
+{
+  "result": "applied",
+  "url": "https://fuze.wd1.myworkdayjobs.com/en-US/FuzeHealthCareerSite/jobTasks/completed/application",
+  "job_url": "https://fuze.wd1.myworkdayjobs.com/en-US/FuzeHealthCareerSite/job/Remote---Texas/Product-Manager---FuzeRx_R201148",
+  "title": "Product Manager",
+  "live": true,
+  "at": "2026-12-09T14:31:44",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261209_142926_fuze",
+  "fallbacks": [
+    "Do you meet the minimum requirements for this job?* -> Yes, I have reviewed the requirements and confirm that I meet them.",
+    "Please indicate your current location of residency.* -> California, Colorado, Nevada, New York, Texas, or Washington State (rule had no matching option)",
+    "Do your salary requirements fit the posted range for this job?* -> Yes, I reviewed the salary requirements and confirm they meet my needs. (rule had no matching option)",
+    "What is your highest achieved level of education?* -> HS Diploma or GED"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you currently authorized to work in the United States for any employer without visa sponsorship?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Will you now or in the future require Alto Pharmacy to file a petition or application for employment-based visa status on your behalf (e.g. post-F-1/OPT sponsorship) to begin or continue employment with our company?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Do you meet the minimum requirements for this job?*",
+      "answer": "Yes, I have reviewed the requirements and confirm that I meet them.",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please indicate your current location of residency.*",
+      "answer": "California, Colorado, Nevada, New York, Texas, or Washington State",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Do your salary requirements fit the posted range for this job?*",
+      "answer": "Yes, I reviewed the salary requirements and confirm they meet my needs.",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Have you ever worked for Alto Pharmacy?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "What is your highest achieved level of education?*",
+      "answer": "HS Diploma or GED",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "How many years of experience, relevant to this position, do you have?*",
+      "answer": "12+",
+      "source": "rule"
+    },
+    {
+      "question": "Hispanic or Latino",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "You may choose an Ethnicity",
+      "answer": "American Indian or Alaska Native (Not Hispanic or Latino) (United States of America)",
+      "source": "rule (checkbox)"
+    },
+    {
+      "question": "Veteran Status",
+      "answer": "I IDENTIFY AS A VETERAN, JUST NOT A PROTECTED VETERAN",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

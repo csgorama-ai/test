@@ -1,0 +1,81 @@
+{
+  "result": "applied",
+  "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/jobTasks/completed/application",
+  "job_url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/Detroit/Portfolio-Lead--Messaging_R1133819",
+  "title": "Portfolio Lead, Messaging",
+  "live": true,
+  "at": "2026-12-11T16:03:26",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261211_160133_dentsuaegis",
+  "fallbacks": [
+    "If selected, what is your timing to start a new position?*  -> Less than 1 week",
+    "Please select your veterans status below* -> I do not wish to self-identify"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you authorized to work for our company in the United States without sponsorship NOW?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you authorized to work for our company in the United States without sponsorship in the FUTURE?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "What is your minimum desired salary (USD)?*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "If selected, what is your timing to start a new position?*",
+      "answer": "Less than 1 week",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please select your gender*",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Please select the ethnicity which most accurately describes how you identify yourself*",
+      "answer": "Asian (Not Hispanic or Latino) (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your veterans status below*",
+      "answer": "I do not wish to self-identify",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    },
+    {
+      "question": "Name*",
+      "answer": "Sandeep Jain",
+      "source": "rule"
+    },
+    {
+      "question": "Date*",
+      "answer": "today",
+      "source": "rule"
+    },
+    {
+      "question": "Please check one of the boxes below:*",
+      "answer": "No, I do not have a disability and have not had one in the past",
+      "source": "rule (checkbox)"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "result": "needs_review",
+  "why": "stuck on 'questions' page: Errors Found | Error-Please check one of the boxes below: | Error: The field Please check one of the boxes below: is required and must have a value.",
+  "job_url": "https://sbmmanagement.wd108.myworkdayjobs.com/en-US/SBM/job/Indianapolis-IN/Operations-Manager_JR109604",
+  "title": "Operations Manager",
+  "live": true,
+  "at": "2026-12-08T14:05:05",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261208_140327_sbmmanagement",
+  "fallbacks": [
+    "Are you legally eligible for employment in the U.S.? (All new hires will be required to provide proof of eligibility to  -> Yes",
+    "Agreements -> Not applicable",
+    "Arbitration -> Not applicable",
+    "My signature below certifies that I have read and understand this application, and to the best of my knowledge, the info -> Not applicable"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "IMPORTANT: The first three questions are MANDATORY and must be completed before you can submit your responses.",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you legally eligible for employment in the U.S.? (All new hires will be required to provide proof of eligibility to work in the U.S.)*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you currently able to perform the essential functions, with or without a reasonable accommodation, of the job for which you are applying?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you willing to relocate?",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Where are you willing to relocate?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Agreements",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Arbitration",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "My signature below certifies that I have read and understand this application, and to the best of my knowledge, the information I provided is true and correct. My signature below also certifies that I agree to be bound by the terms and conditions of employment stated in this application. This applic",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please select the ethnicity which most accurately describes how you identify yourself.",
+      "answer": "Asian (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your gender.",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Please indicate if you are Hispanic or Latino?",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Please select the veteran status which most accurately describes your status.",
+      "answer": "I IDENTIFY AS A VETERAN, JUST NOT A PROTECTED VETERAN",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    },
+    {
+      "question": "Name",
+      "answer": "Sandeep Jain",
+      "source": "rule"
+    },
+    {
+      "question": "Date*",
+      "answer": "today",
+      "source": "rule"
+    },
+    {
+      "question": "Please check one of the boxes below:*",
+      "answer": "No, I do not have a disability and have not had one in the past",
+      "source": "rule (checkbox)"
+    }
+  ]
+}

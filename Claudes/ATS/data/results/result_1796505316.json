@@ -1,0 +1,78 @@
+{
+  "result": "needs_review",
+  "why": "stuck on 'questions' page: Errors Found | Error-What is your desired Annual Salary? | Error: The field What is your desired Annual Salary? is required and must have a value.",
+  "job_url": "https://cambiumlearning.wd1.myworkdayjobs.com/en-US/camb/job/Program-Manager_REQ-4689",
+  "title": "Program Manager",
+  "live": true,
+  "at": "2026-12-06T02:45:16",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_024403_cambiumlearning",
+  "fallbacks": [
+    "This position is located full-time in the United States. Are you legally permitted to reside and work in the United Stat -> No",
+    "Are you currently in a period of Optional Practical Training (OPT)?* -> No",
+    "Are you currently engaged as a temp or contractor in any capacity at Cambium Learning Group, Inc.?* -> No",
+    "What is your desired Annual Salary?* -> 0"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "This position is located full-time in the United States. Are you legally permitted to reside and work in the United States where this job is located?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Will you require Cambium Learning Group, Inc. sponsorship to be authorized under U.S. immigration law to be employed by Cambium Learning Group, Inc. now or in the future? (e.g. H1B Visa status, check yes if you are in a student OPT program)*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you currently in a period of Optional Practical Training (OPT)?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you currently engaged as a temp or contractor in any capacity at Cambium Learning Group, Inc.?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have any obligations as a public official or with a current or former employer that would restrict your employment with Cambium Learning Group due to a conflict of interest, non-disclosure, or non-compete agreement?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "What is your desired start date?*",
+      "answer": "+60 days",
+      "source": "rule"
+    },
+    {
+      "question": "Will you require Cambium Learning Group, Inc. sponsorship to be authorized under U.S. immigration law to be employed by Cambium Learning Group, Inc. now or in the future? (e.g. H1B Visa status, check yes if you are in a student OPT program)*",
+      "answer": "Yes",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Do you have any obligations as a public official or with a current or former employer that would restrict your employment with Cambium Learning Group due to a conflict of interest, non-disclosure, or non-compete agreement?*",
+      "answer": "No",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "What is your desired start date?*",
+      "answer": "+60 days",
+      "source": "rule"
+    },
+    {
+      "question": "What is your desired Annual Salary?*",
+      "answer": "0",
+      "source": "GUESS (no rule)"
+    }
+  ]
+}

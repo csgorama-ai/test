@@ -1,0 +1,66 @@
+{
+  "result": "applied",
+  "url": "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/jobTasks/completed/application",
+  "job_url": "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/Singapore---Technology-Centre/Head-of-Solution-Architecture_JR39173-1",
+  "title": "Head of Solution Architecture",
+  "live": true,
+  "at": "2026-12-07T23:32:31",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261207_233115_dyson",
+  "fallbacks": [
+    "Are you eligible to work in the country in which this position is located?* -> Yes",
+    "Indicate your current right to work status for jobs based in Singapore.* -> Singapore Citizen (rule had no matching option)"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you eligible to work in the country in which this position is located?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you 18 years or older?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Indicate your current right to work status for jobs based in Singapore.*",
+      "answer": "Singapore Citizen",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Gender*",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Date of Birth",
+      "answer": "1966-05-24",
+      "source": "rule"
+    },
+    {
+      "question": "Ethnicity*",
+      "answer": "Indian (Only applicable to SG Citizens and PRs, for SHG purposes) (Singapore)",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

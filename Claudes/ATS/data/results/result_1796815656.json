@@ -1,0 +1,111 @@
+{
+  "result": "applied",
+  "url": "https://r1rcm.wd1.myworkdayjobs.com/en-US/R1RCM/jobTasks/completed/application",
+  "job_url": "https://r1rcm.wd1.myworkdayjobs.com/en-US/R1RCM/job/Remote-USA/Software-Engineering-Manager--R37-_R260000007539",
+  "title": "Software Engineering Manager (R37)",
+  "live": true,
+  "at": "2026-12-09T16:57:36",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261209_165420_r1rcm",
+  "fallbacks": [
+    "Do you have any relatives who are current employees of R1 RCM?*  -> No",
+    "Do you currently or have you ever worked as an employee or contractor for any of the following companies? -> No"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "How did you hear / search list",
+      "answer": "Facebook",
+      "source": "GUESS (closest option)"
+    },
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you currently 18 years of age or older?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have any relatives who are current employees of R1 RCM?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you legally authorized to work in the United States?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you now, or will you in the future, require any form of visa sponsorship or transfer (e.g., H-1B visa, H-4 EAD, etc.) to work legally for our Company in the United States?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Have you ever been excluded, suspended, debarred, sanctioned, or otherwise restricted from participation in any federal or state healthcare program, or been subject to disciplinary action by a healthcare licensing, regulatory, or governmental agency?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you currently or have you ever worked as an employee or contractor for any of the following companies?",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you signed any agreement with a current or previous employer that may limit the kind of work you can do for another company? This could include something like a non-compete or similar agreement.",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "What is your highest level of education completed?*",
+      "answer": "Masters Degree",
+      "source": "rule"
+    },
+    {
+      "question": "Please confirm your veteran status:*",
+      "answer": "I identify as a Veteran, just not a Protected Veteran.",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your gender:*",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Are you Hispanic or Latino?",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your race:*",
+      "answer": "Asian (Not Hispanic or Latino) (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    },
+    {
+      "question": "Name*",
+      "answer": "Sandeep Jain",
+      "source": "rule"
+    },
+    {
+      "question": "Date*",
+      "answer": "today",
+      "source": "rule"
+    },
+    {
+      "question": "Please check one of the boxes below:*",
+      "answer": "No, I do not have a disability and have not had one in the past",
+      "source": "rule (checkbox)"
+    }
+  ]
+}

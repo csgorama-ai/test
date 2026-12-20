@@ -1,0 +1,68 @@
+{
+  "result": "applied",
+  "url": "https://wiley.wd1.myworkdayjobs.com/en-US/wiley_careers/jobTasks/completed/application",
+  "job_url": "https://wiley.wd1.myworkdayjobs.com/en-US/wiley_careers/job/Iasi-ROU/Tech-Delivery-Manager_R2601436",
+  "title": "Tech Delivery Manager",
+  "live": true,
+  "at": "2026-12-06T18:43:27",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_184158_wiley",
+  "fallbacks": [
+    "Are you currently a Wiley contractor working via a third party recruitment agency?*  -> No",
+    "Have you ever provided services to Wiley while working at Pwc?* -> No",
+    "To provide you with the most effective recruiting process, Wiley may use artificial intelligence to develop insights on  -> Opt-In",
+    "I understand and attest to meeting all of the Job requirements listed in the job posting.* -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you currently authorized to work in the country for which this job is posted in?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you now, or have you ever previously been employed by Wiley?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you currently a Wiley contractor working via a third party recruitment agency?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you ever provided services to Wiley while working at Pwc?*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please confirm your salary expectations.*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "To provide you with the most effective recruiting process, Wiley may use artificial intelligence to develop insights on how your candidate information matches the requirements of the role you have applied to and other potential open roles at Wiley. The final decision will always be taken by the hiri",
+      "answer": "Opt-In",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "I understand and attest to meeting all of the Job requirements listed in the job posting.*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    }
+  ]
+}

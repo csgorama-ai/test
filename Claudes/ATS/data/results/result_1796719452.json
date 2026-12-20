@@ -1,0 +1,65 @@
+{
+  "result": "applied",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/jobTasks/completed/application",
+  "job_url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Beijing-China/APAC-Director-Strategic-Market-Access-Oncology_R-115167-1",
+  "title": "APAC Director Strategic Market Access Oncology",
+  "live": true,
+  "at": "2026-12-08T14:14:12",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261208_141245_jj",
+  "fallbacks": [
+    "Indicate your proficiency of the English language:* -> Non-Speaker"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "What is your base salary expectation (annual or monthly)?*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Will you now or in the future require sponsorship for employment Visa status for the country / one of the countries where this position is located?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have any agreement that would restrict your ability to perform the duties of the position for which you are applying, including but not limited to a non-compete or non-solicitation agreement?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Indicate your proficiency of the English language:*",
+      "answer": "Non-Speaker",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "If applicable, are you willing to relocate to the area where this position is located?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Are you legally authorized to work in the country / one of the countries where this position is located?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "How many years of experience do you have in roles or projects that closely align with the responsibilities outlined in the job description?*",
+      "answer": "10 or more years",
+      "source": "rule"
+    },
+    {
+      "question": "What is your Gender?",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

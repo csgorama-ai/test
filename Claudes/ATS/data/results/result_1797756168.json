@@ -1,0 +1,45 @@
+{
+  "result": "applied",
+  "url": "https://valmet.wd103.myworkdayjobs.com/en-US/External/jobTasks/completed/application",
+  "job_url": "https://valmet.wd103.myworkdayjobs.com/en-US/External/job/Laem-Chabang/Project-Manager--LAE-Workshop-Operation_R60459",
+  "title": "Project Manager, LAE Workshop Operation",
+  "live": true,
+  "at": "2026-12-20T14:12:48",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261220_141125_valmet",
+  "fallbacks": [
+    "Are you eligible to work in the country where this position is located?* -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you eligible to work in the country where this position is located?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you willing to relocate?",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

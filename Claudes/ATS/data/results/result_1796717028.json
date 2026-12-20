@@ -1,0 +1,104 @@
+{
+  "result": "applied",
+  "url": "https://revantage.wd1.myworkdayjobs.com/en-US/Revantage/jobTasks/completed/application",
+  "job_url": "https://revantage.wd1.myworkdayjobs.com/en-US/Revantage/job/Bengaluru/Product-Manager_JR103613",
+  "title": "Product Manager",
+  "live": true,
+  "at": "2026-12-08T13:33:47",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261208_133204_revantage",
+  "fallbacks": [
+    "Do you have any fiduciary appointments (such as an executor, personal representative, administrator, guardian, trustee,  -> Yes",
+    "Do you currently have, or plan to have, any employment or other work that you intend to continue if you accept a job at  -> No",
+    "Do you currently have 25% or more(10% or more if seeking Revantage Executive officer role) ownership interest in, or pla -> No",
+    "Do you currently serve, service, or plan to serve in any position of control with a for-profit business entity or activi -> Yes",
+    "Are you currently serving as, or planning to serve as, an elected or appointed official or as a member, director, office -> No"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you a current or former employee of Revantage?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "What is your desired annual compensation?*",
+      "answer": "8000000",
+      "source": "rule"
+    },
+    {
+      "question": "Will you now or in the future require sponsorship for employment visa to work in the country you are applying to work in? For the US, this includes sponsorship of H-1B, TN or E-3 Visas. Persons currently on F-1 visas completing curricular or optional practical training should also answer yes.*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have any non-Compete/non-solicitation or other agreements that prevents or restricts you from performing the for which you are applying for?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have any fiduciary appointments (such as an executor, personal representative, administrator, guardian, trustee, or any similar fiduciary designation) that involve a current Revantage customer, or someone you know that intends to become Revantage customer (for example, a current client)*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you currently have, or plan to have, any employment or other work that you intend to continue if you accept a job at Revantage including but not limited to, an independent contractor consultant, real estate, home inspector, appraiser, tax preparer, seasonal or part-time employee.*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you currently have 25% or more(10% or more if seeking Revantage Executive officer role) ownership interest in, or plan to have such ownership interest in any for-profit business entity or activity? including an inactive business, business entities formed for the purpose of business holdings, inve",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you currently serve, service, or plan to serve in any position of control with a for-profit business entity or activity?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you currently serving as, or planning to serve as, an elected or appointed official or as a member, director, officer, or employee of a government entity or governmental or public agency, authority, advisory board, city council, school board, political party committee, or other similar board or",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you have a family relationship (biological, adopted, marriage, domestic partnership, civil union, or some other arrangement), or are you a close contact (a regular and ongoing close connection that may be personal, romantic, or financial) of any employees, contingent resources, or board members o",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Enter relationship details of any relatives and/or close personal relationship to employees, temporary or contingent resources or board members of Revantage or its subsidiaries. Include Name, relationship and location.",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Gender*",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Date of Birth*",
+      "answer": "1966-05-24",
+      "source": "rule"
+    },
+    {
+      "question": "Primary Nationality*",
+      "answer": "British Indian Ocean Territory",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "result": "applied",
+  "url": "https://equiniti.wd3.myworkdayjobs.com/en-US/Opportunities/jobTasks/completed/application",
+  "job_url": "https://equiniti.wd3.myworkdayjobs.com/en-US/Opportunities/job/Toronto-ON/Marketing-Engineer---Director-of-AEO_R17951",
+  "title": "Marketing Engineer & Director of AEO",
+  "live": true,
+  "at": "2026-12-14T14:31:53",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261214_143025_equiniti",
+  "fallbacks": [
+    "What days and times are you available to work during the week?* -> 0",
+    "When\u2019s the earliest you can start working with us?* -> +60 days"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "What days and times are you available to work during the week?*",
+      "answer": "0",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "When\u2019s the earliest you can start working with us?*",
+      "answer": "+60 days",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What are your Salary Expectations",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Are you authorized to work lawfully in the country for the position you are applying for?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

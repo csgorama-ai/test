@@ -1,0 +1,48 @@
+{
+  "result": "applied",
+  "url": "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/jobTasks/completed/application",
+  "job_url": "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Beijing-China/Senior-Director--BioAnalytical_R1283089",
+  "title": "Senior Director, BioAnalytical",
+  "live": true,
+  "at": "2026-12-06T05:21:40",
+  "screenshots": "C:\\Users\\sandeep\\Downloads\\Claudes\\ATS\\logs\\jobs\\20261206_052033_iqvia",
+  "fallbacks": [
+    "Have you ever been a Regular Employee (on the IQVIA\u2122, Quintiles, IMS Health, Novella, Q2 Solutions, Encore Health Resour -> No",
+    "Have you ever been a Contingent Worker at IQVIA\u2122 or one of the Quintiles family of companies? This would be someone not  -> No",
+    "Please select the option that best describes your current work eligibility for employment in China.* -> I currently require a permit/visa/sponsorship to work in China",
+    "Are you now or have you ever been a UK licensed Medic, registered with the General Medical Council (GMC)? PLEASE NOTE: I -> NO \u2013 I am NOT a UK licensed Medic with the General Medical Council (GMC)."
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Have you ever been a Regular Employee (on the IQVIA\u2122, Quintiles, IMS Health, Novella, Q2 Solutions, Encore Health Resources or Clintec payroll), either Full Time or Part Time, of IQVIA or one of the Quintiles family of companies? Please note that Agency temporaries/contractors should answer \"no\".*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Have you ever been a Contingent Worker at IQVIA\u2122 or one of the Quintiles family of companies? This would be someone not on the IQVIA, Quintiles, IMS Health, Novella, Q2 Solutions, Encore Health Resources or Clintec Payroll; for example an Agency Temporary/Contractor or an Independent Contractor.*",
+      "answer": "No",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please select the option that best describes your current work eligibility for employment in China.*",
+      "answer": "I currently require a permit/visa/sponsorship to work in China",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you now or have you ever been a UK licensed Medic, registered with the General Medical Council (GMC)? PLEASE NOTE: If you answer \u201cYes\u201d, you will be asked later to provide your UK Medic License Number.*",
+      "answer": "NO \u2013 I am NOT a UK licensed Medic with the General Medical Council (GMC).",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

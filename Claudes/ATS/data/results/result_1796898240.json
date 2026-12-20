@@ -1,0 +1,71 @@
+{
+  "result": "applied",
+  "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/jobTasks/completed/application",
+  "job_url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---New-York-NY/Director--Engineering---Data-Infrastructure---Reliability_R30161",
+  "title": "Director, Engineering - Data Infrastructure & Reliability",
+  "live": true,
+  "at": "2026-12-10T15:54:00",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261210_155117_crowdstrike",
+  "fallbacks": [
+    "Are you eligible to work in the country in which this position is located?* -> Yes",
+    "Acknowledgment -> Yes, I acknowledge and agree to comply with these terms"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Why are you interested in working for CrowdStrike?",
+      "answer": "1) The role matches my 25 years of delivery, programme and GCC operations leadership. 2) The chance to build and scale teams and operations. 3) The company's growth and reputation for technology and p",
+      "source": "rule"
+    },
+    {
+      "question": "Are you eligible to work in the country in which this position is located?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Will you now or in the future require work authorization sponsorship?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Conflict of Interest",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Acknowledgment",
+      "answer": "Yes, I acknowledge and agree to comply with these terms",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you need a reasonable accommodation due to a disability or medical need for applying, interviewing, or otherwise participating in the application process for this role?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Please select the corresponding race/ethnicity with which you identify (Select one):*",
+      "answer": "Asian (Not Hispanic) Region specific: (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Please select the corresponding sex with which you identify: (Government reporting uses terminology that references sex, however what we're capturing relates to gender):*",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Please select corresponding veteran status with which you identify:*",
+      "answer": "I IDENTIFY AS A VETERAN, JUST NOT A PROTECTED VETERAN",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

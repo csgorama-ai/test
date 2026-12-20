@@ -1,0 +1,58 @@
+{
+  "result": "needs_review",
+  "why": "stuck on 'questions' page: Errors Found | Error-Current or Last Salary | Error: The field Current or Last Salary is required and must have a value.",
+  "job_url": "https://equiniti.wd3.myworkdayjobs.com/en-US/Opportunities/job/Hybrid---Crawley/Project-Manager_R18140-1",
+  "title": "Project Manager",
+  "live": true,
+  "at": "2026-12-14T14:26:21",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261214_142500_equiniti",
+  "fallbacks": [
+    "What is your right to work in the UK?* -> Post-Study Work (rule had no matching option)",
+    "Current Employer* -> Not applicable",
+    "Current or Last Salary* -> 0",
+    "If you are unsuccessful in your application we would like to keep your information for 6 (six) months, to start after th -> I agree"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "What is your right to work in the UK?*",
+      "answer": "Post-Study Work",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Current Employer*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "How Long is your notice period*",
+      "answer": "6 months",
+      "source": "rule"
+    },
+    {
+      "question": "Current or Last Salary*",
+      "answer": "0",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What are your Salary Expectations*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "If you are unsuccessful in your application we would like to keep your information for 6 (six) months, to start after the vacancy has been filled. This will enable us to contact you about future opportunities. If you are agreeable to this please tick the box below.*",
+      "answer": "I agree",
+      "source": "GUESS (no rule)"
+    }
+  ]
+}
