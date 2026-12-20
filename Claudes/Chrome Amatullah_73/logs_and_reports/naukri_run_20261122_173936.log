@@ -1,0 +1,117 @@
+2026-11-22 17:39:36,085 - INFO - Run log file: E:\Claudes\Amatullah Chrome\logs_and_reports\naukri_run_20261122_173936.log
+
+2026-11-22 17:39:36,098 - INFO - Starting Naukri Jobs Automation (Amatullah / Chrome)...
+
+2026-11-22 17:39:36,098 - INFO - 🔊 VERBAL AUDIO ALERT: Starting Automation Run
+
+2026-11-22 17:39:37,402 - INFO - Loaded Amatullah Naukri config from E:\Claudes\Amatullah Chrome\config\naukri_config.json
+
+2026-11-22 17:40:08,198 - INFO - Successfully loaded CV text for AI form filling.
+
+2026-11-22 17:40:08,199 - INFO - Chrome already listening on port 9255; attaching.
+
+2026-11-22 17:40:09,539 - INFO - Attached Selenium to Chrome (debug port 9255).
+
+2026-11-22 17:40:09,539 - INFO - Opening fresh tab for Naukri: https://www.naukri.com/mnjuser/homepage
+
+2026-11-22 17:40:18,300 - INFO - Waiting for page to load...
+
+2026-11-22 17:40:23,773 - INFO - Not logged in! Navigating to direct login page...
+
+2026-11-22 17:43:38,333 - ERROR - Failed during auto-login: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=157.0.8103.80); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff799abd655]
+	(No symbol) [0x7ff7999b4790]
+	(No symbol) [0x7ff799822fb3]
+	(No symbol) [0x7ff799817f0f]
+	(No symbol) [0x7ff799828b25]
+	(No symbol) [0x7ff799856d97]
+	(No symbol) [0x7ff79983c109]
+	(No symbol) [0x7ff79983d433]
+	(No symbol) [0x7ff799f57041]
+	(No symbol) [0x7ff799f75c76]
+	(No symbol) [0x7ff799f6c340]
+	(No symbol) [0x7ff799bec9be]
+	(No symbol) [0x7ff7999c2fa5]
+	(No symbol) [0x7ff7999be2d4]
+	(No symbol) [0x7ff7999be464]
+	(No symbol) [0x7ff7999a731c]
+	(No symbol) [0x7ffdf18e7374]
+	(No symbol) [0x7ffdf38fcc91]
+
+
+2026-11-22 17:43:38,432 - INFO - Setting: Applying up to 30 jobs per cycle.
+
+2026-11-22 17:43:38,433 - INFO - Setting: First 30 technically applicable in-portal (Naukri Apply) jobs will be applied irrespective of suitability/match percentage.
+
+2026-11-22 17:43:38,433 - INFO - Using 5/29 random Amatullah Search Keywords this cycle: ['UX Designer AI', 'UI Designer', 'UX Researcher', 'Digital Product Designer', 'Conversational UX Designer']
+
+2026-11-22 17:43:38,466 - ERROR - Failed during execution: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff799abd655]
+	(No symbol) [0x7ff7999b4790]
+	(No symbol) [0x7ff799dba76d]
+	(No symbol) [0x7ff79983bef3]
+	(No symbol) [0x7ff79984df92]
+	(No symbol) [0x7ff79984bfa3]
+	(No symbol) [0x7ff79984bb0c]
+	(No symbol) [0x7ff79980d97b]
+	(No symbol) [0x7ff79980db52]
+	(No symbol) [0x7ff79980dd65]
+	(No symbol) [0x7ff799f57041]
+	(No symbol) [0x7ff799f75c76]
+	(No symbol) [0x7ff799f6c340]
+	(No symbol) [0x7ff799bec9be]
+	(No symbol) [0x7ff7999c2fa5]
+	(No symbol) [0x7ff79a015463]
+	(No symbol) [0x7ff79980c9e4]
+	(No symbol) [0x7ff799fc24ff]
+	(No symbol) [0x7ffdf18e7374]
+	(No symbol) [0x7ffdf38fcc91]
+
+Traceback (most recent call last):
+  File "E:\Claudes\Amatullah Chrome\src\naukri_apply_jobs.py", line 467, in main
+    else:
+    
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 630, in current_window_handle
+    return self.execute(Command.W3C_GET_CURRENT_WINDOW_HANDLE)["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 233, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff799abd655]
+	(No symbol) [0x7ff7999b4790]
+	(No symbol) [0x7ff799dba76d]
+	(No symbol) [0x7ff79983bef3]
+	(No symbol) [0x7ff79984df92]
+	(No symbol) [0x7ff79984bfa3]
+	(No symbol) [0x7ff79984bb0c]
+	(No symbol) [0x7ff79980d97b]
+	(No symbol) [0x7ff79980db52]
+	(No symbol) [0x7ff79980dd65]
+	(No symbol) [0x7ff799f57041]
+	(No symbol) [0x7ff799f75c76]
+	(No symbol) [0x7ff799f6c340]
+	(No symbol) [0x7ff799bec9be]
+	(No symbol) [0x7ff7999c2fa5]
+	(No symbol) [0x7ff79a015463]
+	(No symbol) [0x7ff79980c9e4]
+	(No symbol) [0x7ff799fc24ff]
+	(No symbol) [0x7ffdf18e7374]
+	(No symbol) [0x7ffdf38fcc91]
+
+2026-11-22 17:43:38,536 - INFO - Automation finished. Leaving browser open for launcher cleanup.
+
+2026-11-22 17:43:38,656 - INFO - Sending report email via Gmail SMTP to Amatullah <amatullahwork03@gmail.com>...
+
+2026-11-22 17:43:42,316 - INFO - Report email sent: 'Naukri Amatullah Chrome Automation Cycle Completed - Applied to 0 - 2026-11-22 17:43'
+
