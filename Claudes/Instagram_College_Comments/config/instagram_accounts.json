@@ -1,0 +1,55 @@
+{
+  "_readme": "Instagram accounts for the comment campaigns (user 2026-12-14). SECRETS: passwords are in this file - never share or upload it. All accounts run in ONE Firefox (profile below), one after another, switched with Instagram's own 'Switch accounts'; each account is logged in once and the login is saved in Firefox too. Max 30 comments per account per run. Fill in the two new accounts and set enabled = true. Accounts that run the same campaign share it (3 accounts x 30 = 90 comments).",
+  "browser": {
+    "type": "firefox",
+    "profile_dir": "/Volumes/Seagate/Claudes/shared/firefox_profile_jain35",
+    "marionette_port": 2831
+  },
+  "max_comments_per_account_hard_cap": 30,
+  "accounts": [
+    {
+      "handle": "jain35",
+      "password": "",
+      "login_email_or_phone": "",
+      "entity": "PlacementHub",
+      "campaigns": ["placementhub_bcc_2026"],
+      "max_comments_per_run": 30,
+      "enabled": true,
+      "saved_in_firefox": true,
+      "notes": "current account, already on Firefox"
+    },
+    {
+      "handle": "internsafar2026",
+      "password": "",
+      "login_email_or_phone": "",
+      "entity": "PlacementHub",
+      "campaigns": ["placementhub_bcc_2026"],
+      "max_comments_per_run": 30,
+      "enabled": true,
+      "saved_in_firefox": false,
+      "notes": "current account, runs on Brave today - to be moved to the shared Firefox (log in once there)"
+    },
+    {
+      "handle": "NEW_ACCOUNT_3",
+      "password": "",
+      "login_email_or_phone": "",
+      "entity": "PlacementHub",
+      "campaigns": ["placementhub_bcc_2026"],
+      "max_comments_per_run": 30,
+      "enabled": false,
+      "saved_in_firefox": false,
+      "notes": "new account - fill in handle and password, then set enabled = true"
+    },
+    {
+      "handle": "NEW_ACCOUNT_4",
+      "password": "",
+      "login_email_or_phone": "",
+      "entity": "PlacementHub",
+      "campaigns": ["placementhub_bcc_2026"],
+      "max_comments_per_run": 30,
+      "enabled": false,
+      "saved_in_firefox": false,
+      "notes": "new account - fill in handle and password, then set enabled = true (or another entity / campaign, e.g. corporate gifts)"
+    }
+  ]
+}
