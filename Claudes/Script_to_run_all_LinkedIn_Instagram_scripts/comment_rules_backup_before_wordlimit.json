@@ -1,0 +1,46 @@
+{
+  "active_rule_set": "v2_enhanced",
+  "rule_sets": {
+    "v1_original": {
+      "description": "Original rules with standard constraints",
+      "global_constraints": [
+        "Do NOT use generic praise or lazy phrasing. Be specific to the post content.",
+        "Do NOT include any self-promotion, advertisements, links, or referrals unless explicitly permitted.",
+        "Output ONLY the comment text. No preamble, no quotes, no explanation.",
+        "Keep it to 1-2 sentences, professional and highly relevant to the post topic.",
+        "Vary wording each time."
+      ],
+      "tone": "professional, peer-like, engaging",
+      "cliche_avoidance": [],
+      "ask_question": false,
+      "use_author_name": false
+    },
+    "v2_enhanced": {
+      "description": "Enhanced rules implementing the 5 improvements: clich\u00e9 filters, author metadata, tone alignment, question ending, and iterative refinement constraints",
+      "global_constraints": [
+        "Do NOT use generic praise or lazy phrasing. Be specific to the post content.",
+        "Do NOT include any self-promotion, advertisements, links, or referrals unless explicitly permitted.",
+        "Output ONLY the comment text. No preamble, no quotes, no explanation.",
+        "Keep it concise (1-2 sentences, max 3 if adding value), professional, and highly relevant to the post topic.",
+        "Vary wording each time."
+      ],
+      "tone": "thoughtful, experienced, professional peer, conversation-starting",
+      "cliche_avoidance": [
+        "kudos",
+        "delve",
+        "game-changer",
+        "testament",
+        "beacon",
+        "excited to see",
+        "great insights",
+        "thanks for sharing",
+        "excellent points",
+        "couldn't agree more"
+      ],
+      "ask_question": true,
+      "use_author_name": true,
+      "question_instruction": "Where natural and relevant, conclude the comment with a low-pressure, engaging question that invites the author to reply and start a discussion.",
+      "cliche_instruction": "Strictly avoid generic AI praise and corporate buzzwords. Write like a real human professional on LinkedIn."
+    }
+  }
+}
