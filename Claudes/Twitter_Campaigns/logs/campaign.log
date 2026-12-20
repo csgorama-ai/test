@@ -1,0 +1,1206 @@
+2026-12-07 18:33:23 |   Port 2830 is closed. Skipping geckodriver hang.
+2026-12-07 18:33:23 | Firefox not responding on Marionette port. Cleaning up and launching via shortcut...
+2026-12-07 18:33:25 | Launching Firefox profile /Volumes/Seagate/Claudes/Twitter_Campaigns/firefox_profile (Marionette 2830)
+2026-12-07 18:33:30 |   Attached to existing Firefox (port 2830)
+2026-12-07 18:38:30 | START campaign='internsafar_cascade_to_colleges' handles=['MinOfCultureGoI', 'barandbench'] cms=['vdsatheesan'] source='prepared #623 (key18.json)' chars=749
+2026-12-07 18:38:30 |   Attached to existing Firefox (port 2830)
+2026-12-07 18:38:32 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_MinOfCultureGoI_barandbench_20261207_183832_722914_01_compose_loaded.png
+2026-12-07 18:39:18 | SELENIUM ERROR slug='internsafar_cascade_to_colleges_MinOfCultureGoI_barandbench': Message: No compose textbox found: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5
+findElement@chrome://remote/content/marionette/driver.sys.mjs:1109:13
+
+
+Traceback (most recent call last):
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 592, in post_tweet
+    fill_compose(driver, short_wait, body_text, tail_text)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 207, in fill_compose
+    _paste_text(driver, short_wait, full_tweet_text(body_text, tail_text))
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 157, in _paste_text
+    box = find_compose_box(driver, short_wait)
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 118, in find_compose_box
+    raise TimeoutException(f"No compose textbox found: {last_err}")
+selenium.common.exceptions.TimeoutException: Message: No compose textbox found: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5
+findElement@chrome://remote/content/marionette/driver.sys.mjs:1109:13
+
+
+
+2026-12-07 18:39:18 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_MinOfCultureGoI_barandbench_20261207_183918_907823_ERROR.png
+2026-12-07 18:39:19 | Compose tab closed; Firefox remains open.
+2026-12-07 18:39:19 | FAILED campaign='internsafar_cascade_to_colleges' handles=['MinOfCultureGoI', 'barandbench']: Selenium error: Message: No compose textbox found: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5
+findElement@chrom
+2026-12-07 18:39:19 | OTHER STATES BATCH DONE campaign='internsafar_cascade_to_colleges' posted=0 failed=1
+2026-12-07 18:44:34 |   Port 2830 is closed. Skipping geckodriver hang.
+2026-12-07 18:44:34 | Firefox not responding on Marionette port. Cleaning up and launching via shortcut...
+2026-12-07 18:44:36 | Launching Firefox profile /Volumes/Seagate/Claudes/Twitter_Campaigns/firefox_profile (Marionette 2830)
+2026-12-07 18:44:55 |   Attached to existing Firefox (port 2830)
+2026-12-07 18:44:57 |   Port 2830 is closed. Skipping geckodriver hang.
+2026-12-07 18:44:57 | Firefox not responding on Marionette port. Cleaning up and launching via shortcut...
+2026-12-07 18:44:59 | Launching Firefox profile /Volumes/Seagate/Claudes/Twitter_Campaigns/firefox_profile (Marionette 2830)
+2026-12-07 18:45:04 |   Attached to existing Firefox (port 2830)
+2026-12-07 18:45:31 |   Attached to existing Firefox (port 2830)
+2026-12-07 18:47:51 | START campaign='internsafar_cascade_to_colleges' handles=['MinOfCultureGoI', 'barandbench'] cms=['vdsatheesan'] source='prepared #623 (key18.json)' chars=749
+2026-12-07 18:47:51 |   Attached to existing Firefox (port 2830)
+2026-12-07 18:47:54 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_MinOfCultureGoI_barandbench_20261207_184754_415895_01_compose_loaded.png
+2026-12-07 18:47:59 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_MinOfCultureGoI_barandbench_20261207_184759_045817_02_after_insert.png
+2026-12-07 18:47:59 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_MinOfCultureGoI_barandbench_20261207_184759_184487_04_before_post_click.png
+2026-12-07 18:48:01 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_MinOfCultureGoI_barandbench_20261207_184801_306058_05_after_post_click.png
+2026-12-07 18:48:06 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_MinOfCultureGoI_barandbench_20261207_184806_439447_06_after_wait.png
+2026-12-07 18:48:06 | Compose tab closed; Firefox remains open.
+2026-12-07 18:48:06 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['MinOfCultureGoI', 'barandbench'] cms=['vdsatheesan']
+2026-12-07 18:48:08 | OTHER STATES BATCH DONE campaign='internsafar_cascade_to_colleges' posted=1 failed=0
+2026-12-07 18:50:26 | START campaign='internsafar_cascade_to_colleges' handles=['minmsme', 'newslaundry'] cms=['vdsatheesan'] source='prepared #624 (key21.json)' chars=604
+2026-12-07 18:50:27 |   Attached to existing Firefox (port 2830)
+2026-12-07 18:50:29 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_minmsme_newslaundry_20261207_185029_935853_01_compose_loaded.png
+2026-12-07 18:50:34 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_minmsme_newslaundry_20261207_185034_556360_02_after_insert.png
+2026-12-07 18:50:34 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_minmsme_newslaundry_20261207_185034_722086_04_before_post_click.png
+2026-12-07 18:50:36 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_minmsme_newslaundry_20261207_185036_858250_05_after_post_click.png
+2026-12-07 18:50:42 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_minmsme_newslaundry_20261207_185041_976582_06_after_wait.png
+2026-12-07 18:50:42 | Compose tab closed; Firefox remains open.
+2026-12-07 18:50:42 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['minmsme', 'newslaundry'] cms=['vdsatheesan']
+2026-12-07 18:51:29 | START campaign='internsafar_cascade_to_colleges' handles=['MikeGarafolo', 'MeghUpdates'] cms=['SangmaConrad', 'MohanMOdisha'] source='prepared #625 (key23.json)' chars=660
+2026-12-07 18:51:33 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_MikeGarafolo_MeghUpdates_20261207_185132_413091_01_compose_loaded.png
+2026-12-07 18:51:37 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_MikeGarafolo_MeghUpdates_20261207_185137_403309_02_after_insert.png
+2026-12-07 18:51:37 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_MikeGarafolo_MeghUpdates_20261207_185137_587820_04_before_post_click.png
+2026-12-07 18:51:39 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_MikeGarafolo_MeghUpdates_20261207_185139_732891_05_after_post_click.png
+2026-12-07 18:51:45 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_MikeGarafolo_MeghUpdates_20261207_185144_909770_06_after_wait.png
+2026-12-07 18:51:45 | Compose tab closed; Firefox remains open.
+2026-12-07 18:51:45 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['MikeGarafolo', 'MeghUpdates'] cms=['SangmaConrad', 'MohanMOdisha']
+2026-12-07 18:52:20 | START campaign='internsafar_cascade_to_colleges' handles=['mid_day', 'manojsinha_'] cms=['Dev_Fadnavis'] source='prepared #626 (key24.json)' chars=734
+2026-12-07 18:52:23 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_mid_day_manojsinha__20261207_185223_548622_01_compose_loaded.png
+2026-12-07 18:52:28 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_mid_day_manojsinha__20261207_185228_602020_02_after_insert.png
+2026-12-07 18:52:28 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_mid_day_manojsinha__20261207_185228_764102_04_before_post_click.png
+2026-12-07 18:52:31 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_mid_day_manojsinha__20261207_185230_888465_05_after_post_click.png
+2026-12-07 18:52:36 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_mid_day_manojsinha__20261207_185236_047682_06_after_wait.png
+2026-12-07 18:52:36 | Compose tab closed; Firefox remains open.
+2026-12-07 18:52:36 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['mid_day', 'manojsinha_'] cms=['Dev_Fadnavis']
+2026-12-07 18:53:17 | START campaign='internsafar_cascade_to_colleges' handles=['seanmdav', 'CFBONFOX'] cms=['SukhuSukhvinder'] source='prepared #627 (key26.json)' chars=740
+2026-12-07 18:53:20 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_seanmdav_CFBONFOX_20261207_185320_760701_01_compose_loaded.png
+2026-12-07 18:53:25 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_seanmdav_CFBONFOX_20261207_185325_032008_02_after_insert.png
+2026-12-07 18:53:25 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_seanmdav_CFBONFOX_20261207_185325_200312_04_before_post_click.png
+2026-12-07 18:53:27 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_seanmdav_CFBONFOX_20261207_185327_348672_05_after_post_click.png
+2026-12-07 18:53:32 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_seanmdav_CFBONFOX_20261207_185332_483902_06_after_wait.png
+2026-12-07 18:53:32 | Compose tab closed; Firefox remains open.
+2026-12-07 18:53:33 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['seanmdav', 'CFBONFOX'] cms=['SukhuSukhvinder']
+2026-12-07 18:54:09 | START campaign='internsafar_cascade_to_colleges' handles=['TelanganaDGP', 'Central_Railway'] cms=['himantabiswa'] source='prepared #628 (key10.json)' chars=638
+2026-12-07 18:54:12 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_TelanganaDGP_Central_Railway_20261207_185412_102386_01_compose_loaded.png
+2026-12-07 18:54:16 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_TelanganaDGP_Central_Railway_20261207_185416_506794_02_after_insert.png
+2026-12-07 18:54:16 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_TelanganaDGP_Central_Railway_20261207_185416_677888_04_before_post_click.png
+2026-12-07 18:54:18 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_TelanganaDGP_Central_Railway_20261207_185418_825056_05_after_post_click.png
+2026-12-07 18:54:24 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_TelanganaDGP_Central_Railway_20261207_185423_983369_06_after_wait.png
+2026-12-07 18:54:24 | Compose tab closed; Firefox remains open.
+2026-12-07 18:54:24 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['TelanganaDGP', 'Central_Railway'] cms=['himantabiswa']
+2026-12-07 18:54:57 | START campaign='internsafar_cascade_to_colleges' handles=['TourismGoa', 'hd_kumaraswamy'] cms=['DrPramodPSawant'] source='prepared #629 (key17.json)' chars=711
+2026-12-07 18:55:00 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_TourismGoa_hd_kumaraswamy_20261207_185500_486929_01_compose_loaded.png
+2026-12-07 18:55:05 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_TourismGoa_hd_kumaraswamy_20261207_185505_633213_02_after_insert.png
+2026-12-07 18:55:05 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_TourismGoa_hd_kumaraswamy_20261207_185505_788258_04_before_post_click.png
+2026-12-07 18:55:08 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_TourismGoa_hd_kumaraswamy_20261207_185507_958517_05_after_post_click.png
+2026-12-07 18:55:13 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_TourismGoa_hd_kumaraswamy_20261207_185513_099702_06_after_wait.png
+2026-12-07 18:55:13 | Compose tab closed; Firefox remains open.
+2026-12-07 18:55:13 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['TourismGoa', 'hd_kumaraswamy'] cms=['DrPramodPSawant']
+2026-12-07 18:55:52 | START campaign='internsafar_cascade_to_colleges' handles=['ptrmadurai', 'byadavbjp'] cms=['TVKVijayHQ', 'PSTamangGolay'] source='prepared #630 (key24.json)' chars=641
+2026-12-07 18:55:54 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_ptrmadurai_byadavbjp_20261207_185554_768854_01_compose_loaded.png
+2026-12-07 18:55:59 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_ptrmadurai_byadavbjp_20261207_185559_834232_02_after_insert.png
+2026-12-07 18:56:00 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_ptrmadurai_byadavbjp_20261207_185559_994471_04_before_post_click.png
+2026-12-07 18:56:02 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_ptrmadurai_byadavbjp_20261207_185602_134995_05_after_post_click.png
+2026-12-07 18:56:07 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_ptrmadurai_byadavbjp_20261207_185607_244802_06_after_wait.png
+2026-12-07 18:56:07 | Compose tab closed; Firefox remains open.
+2026-12-07 18:56:07 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['ptrmadurai', 'byadavbjp'] cms=['TVKVijayHQ', 'PSTamangGolay']
+2026-12-07 18:56:52 | START campaign='internsafar_cascade_to_colleges' handles=['dmuthuk', 'pushkardhami'] cms=['TVKVijayHQ'] source='prepared #631 (key34.json)' chars=644
+2026-12-07 18:56:54 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_dmuthuk_pushkardhami_20261207_185654_763700_01_compose_loaded.png
+2026-12-07 18:56:59 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_dmuthuk_pushkardhami_20261207_185659_190525_02_after_insert.png
+2026-12-07 18:56:59 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_dmuthuk_pushkardhami_20261207_185659_349446_04_before_post_click.png
+2026-12-07 18:57:01 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_dmuthuk_pushkardhami_20261207_185701_488309_05_after_post_click.png
+2026-12-07 18:57:06 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_dmuthuk_pushkardhami_20261207_185706_635549_06_after_wait.png
+2026-12-07 18:57:06 | Compose tab closed; Firefox remains open.
+2026-12-07 18:57:07 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['dmuthuk', 'pushkardhami'] cms=['TVKVijayHQ']
+2026-12-07 18:57:49 | START campaign='internsafar_cascade_to_colleges' handles=['abhijitmajumder', 'Krekkov'] cms=['SuvenduWB'] source='prepared #632 (key12.json)' chars=767
+2026-12-07 18:57:51 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_abhijitmajumder_Krekkov_20261207_185751_654341_01_compose_loaded.png
+2026-12-07 18:57:56 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_abhijitmajumder_Krekkov_20261207_185756_090871_02_after_insert.png
+2026-12-07 18:57:56 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_abhijitmajumder_Krekkov_20261207_185756_266660_04_before_post_click.png
+2026-12-07 18:57:58 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_abhijitmajumder_Krekkov_20261207_185758_417337_05_after_post_click.png
+2026-12-07 18:58:03 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_abhijitmajumder_Krekkov_20261207_185803_583904_06_after_wait.png
+2026-12-07 18:58:03 | Compose tab closed; Firefox remains open.
+2026-12-07 18:58:04 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['abhijitmajumder', 'Krekkov'] cms=['SuvenduWB']
+2026-12-07 18:58:46 | START campaign='internsafar_cascade_to_colleges' handles=['KumariDiya', 'GreaterKashmir'] cms=['BhajanLalBjp'] source='prepared #633 (key19.json)' chars=746
+2026-12-07 18:58:49 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_KumariDiya_GreaterKashmir_20261207_185849_322589_01_compose_loaded.png
+2026-12-07 18:58:53 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_KumariDiya_GreaterKashmir_20261207_185853_606091_02_after_insert.png
+2026-12-07 18:58:53 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_KumariDiya_GreaterKashmir_20261207_185853_747544_04_before_post_click.png
+2026-12-07 18:58:56 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_KumariDiya_GreaterKashmir_20261207_185855_889164_05_after_post_click.png
+2026-12-07 18:59:01 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_KumariDiya_GreaterKashmir_20261207_185901_037553_06_after_wait.png
+2026-12-07 18:59:01 | Compose tab closed; Firefox remains open.
+2026-12-07 18:59:01 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['KumariDiya', 'GreaterKashmir'] cms=['BhajanLalBjp']
+2026-12-07 18:59:02 | OTHER STATES BATCH DONE campaign='internsafar_cascade_to_colleges' posted=10 failed=0
+2026-12-07 19:05:36 | ROTATE campaign='internsafar_cascade_to_colleges' rotated=3646
+2026-12-08 12:30:08 | START campaign='internsafar_cascade_to_colleges' handles=['JansamparkMP', 'CRPaatil'] cms=['DrMohanYadav51', 'YKhemchandSingh'] source='prepared #634 (key31.json)' chars=832
+2026-12-08 12:30:08 |   Port 2830 is closed. Skipping geckodriver hang.
+2026-12-08 12:30:08 | Firefox not responding on Marionette port. Cleaning up and launching via shortcut...
+2026-12-08 12:30:10 | Launching Firefox profile /Volumes/Seagate/Claudes/Twitter_Campaigns/firefox_profile (Marionette 2830)
+2026-12-08 12:30:16 |   Attached to existing Firefox (port 2830)
+2026-12-08 12:30:18 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_JansamparkMP_CRPaatil_20261208_123018_655403_01_compose_loaded.png
+2026-12-08 12:30:26 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_JansamparkMP_CRPaatil_20261208_123025_938053_02_after_insert.png
+2026-12-08 12:30:26 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_JansamparkMP_CRPaatil_20261208_123026_156198_04_before_post_click.png
+2026-12-08 12:30:28 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_JansamparkMP_CRPaatil_20261208_123028_406953_05_after_post_click.png
+2026-12-08 12:30:33 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_JansamparkMP_CRPaatil_20261208_123033_576951_06_after_wait.png
+2026-12-08 12:30:34 | Compose tab closed; Firefox remains open.
+2026-12-08 12:30:35 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['JansamparkMP', 'CRPaatil'] cms=['DrMohanYadav51', 'YKhemchandSingh']
+2026-12-08 12:31:22 | START campaign='internsafar_cascade_to_colleges' handles=['pibhindi', 'PIBFactCheck'] cms=[] source='prepared #635 (key32.json)' chars=657
+2026-12-08 12:31:25 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_pibhindi_PIBFactCheck_20261208_123125_168754_01_compose_loaded.png
+2026-12-08 12:31:30 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_pibhindi_PIBFactCheck_20261208_123130_037696_02_after_insert.png
+2026-12-08 12:31:30 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_pibhindi_PIBFactCheck_20261208_123130_226721_04_before_post_click.png
+2026-12-08 12:31:32 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_pibhindi_PIBFactCheck_20261208_123132_376205_05_after_post_click.png
+2026-12-08 12:31:37 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_pibhindi_PIBFactCheck_20261208_123137_515042_06_after_wait.png
+2026-12-08 12:31:37 | Compose tab closed; Firefox remains open.
+2026-12-08 12:31:37 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['pibhindi', 'PIBFactCheck'] cms=[]
+2026-12-08 12:32:26 | START campaign='internsafar_cascade_to_colleges' handles=['GamecockFB', 'MrsGandhi'] cms=[] source='prepared #636 (key18.json)' chars=584
+2026-12-08 12:32:29 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_GamecockFB_MrsGandhi_20261208_123229_061055_01_compose_loaded.png
+2026-12-08 12:32:33 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_GamecockFB_MrsGandhi_20261208_123233_709924_02_after_insert.png
+2026-12-08 12:32:33 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_GamecockFB_MrsGandhi_20261208_123233_872915_04_before_post_click.png
+2026-12-08 12:32:36 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_GamecockFB_MrsGandhi_20261208_123235_988085_05_after_post_click.png
+2026-12-08 12:32:41 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_GamecockFB_MrsGandhi_20261208_123241_129524_06_after_wait.png
+2026-12-08 12:32:41 | Compose tab closed; Firefox remains open.
+2026-12-08 12:32:41 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['GamecockFB', 'MrsGandhi'] cms=[]
+2026-12-08 12:33:22 | START campaign='internsafar_cascade_to_colleges' handles=['officecmbihar', 'IPRDBihar'] cms=['samrat4bjp'] source='prepared #637 (key28.json)' chars=624
+2026-12-08 12:33:25 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_officecmbihar_IPRDBihar_20261208_123325_399503_01_compose_loaded.png
+2026-12-08 12:33:29 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_officecmbihar_IPRDBihar_20261208_123329_432473_02_after_insert.png
+2026-12-08 12:33:29 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_officecmbihar_IPRDBihar_20261208_123329_719063_04_before_post_click.png
+2026-12-08 12:33:31 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_officecmbihar_IPRDBihar_20261208_123331_842195_05_after_post_click.png
+2026-12-08 12:33:37 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_officecmbihar_IPRDBihar_20261208_123336_942489_06_after_wait.png
+2026-12-08 12:33:37 | Compose tab closed; Firefox remains open.
+2026-12-08 12:33:37 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['officecmbihar', 'IPRDBihar'] cms=['samrat4bjp']
+2026-12-08 12:34:15 | START campaign='internsafar_cascade_to_colleges' handles=['ParveenKaswan', 'TheKeralaPolice'] cms=['PSTamangGolay', 'vdsatheesan'] source='prepared #638 (key37.json)' chars=657
+2026-12-08 12:34:18 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_ParveenKaswan_TheKeralaPolice_20261208_123418_579154_01_compose_loaded.png
+2026-12-08 12:34:23 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_ParveenKaswan_TheKeralaPolice_20261208_123423_132174_02_after_insert.png
+2026-12-08 12:34:23 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_ParveenKaswan_TheKeralaPolice_20261208_123423_287573_04_before_post_click.png
+2026-12-08 12:34:25 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_ParveenKaswan_TheKeralaPolice_20261208_123425_399692_05_after_post_click.png
+2026-12-08 12:34:30 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_ParveenKaswan_TheKeralaPolice_20261208_123430_531385_06_after_wait.png
+2026-12-08 12:34:30 | Compose tab closed; Firefox remains open.
+2026-12-08 12:34:31 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['ParveenKaswan', 'TheKeralaPolice'] cms=['PSTamangGolay', 'vdsatheesan']
+2026-12-08 12:35:04 | START campaign='internsafar_cascade_to_colleges' handles=['NFLPlus', 'CPDelhi'] cms=[] source='prepared #639 (key1.json)' chars=651
+2026-12-08 12:35:06 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_NFLPlus_CPDelhi_20261208_123506_915241_01_compose_loaded.png
+2026-12-08 12:35:10 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_NFLPlus_CPDelhi_20261208_123510_893422_02_after_insert.png
+2026-12-08 12:35:11 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_NFLPlus_CPDelhi_20261208_123511_014651_04_before_post_click.png
+2026-12-08 12:35:13 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_NFLPlus_CPDelhi_20261208_123513_128581_05_after_post_click.png
+2026-12-08 12:35:18 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_NFLPlus_CPDelhi_20261208_123518_269800_06_after_wait.png
+2026-12-08 12:35:18 | Compose tab closed; Firefox remains open.
+2026-12-08 12:35:18 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['NFLPlus', 'CPDelhi'] cms=[]
+2026-12-08 12:36:02 | START campaign='internsafar_cascade_to_colleges' handles=['scroll_in', 'DrMohanYadav51'] cms=['pushkardhami'] source='prepared #640 (key19.json)' chars=701
+2026-12-08 12:36:04 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_scroll_in_DrMohanYadav51_20261208_123604_817872_01_compose_loaded.png
+2026-12-08 12:36:08 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_scroll_in_DrMohanYadav51_20261208_123608_760251_02_after_insert.png
+2026-12-08 12:36:08 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_scroll_in_DrMohanYadav51_20261208_123608_912072_04_before_post_click.png
+2026-12-08 12:36:11 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_scroll_in_DrMohanYadav51_20261208_123611_046285_05_after_post_click.png
+2026-12-08 12:36:16 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_scroll_in_DrMohanYadav51_20261208_123616_155979_06_after_wait.png
+2026-12-08 12:36:16 | Compose tab closed; Firefox remains open.
+2026-12-08 12:36:16 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['scroll_in', 'DrMohanYadav51'] cms=['pushkardhami']
+2026-12-08 12:36:51 | START campaign='internsafar_cascade_to_colleges' handles=['OmMathur_Raj', 'DeshGujarat'] cms=['PSTamangGolay', 'Bhupendrapbjp'] source='prepared #641 (key21.json)' chars=699
+2026-12-08 12:36:53 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_OmMathur_Raj_DeshGujarat_20261208_123653_742694_01_compose_loaded.png
+2026-12-08 12:36:57 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_OmMathur_Raj_DeshGujarat_20261208_123657_690121_02_after_insert.png
+2026-12-08 12:36:57 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_OmMathur_Raj_DeshGujarat_20261208_123657_839340_04_before_post_click.png
+2026-12-08 12:37:00 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_OmMathur_Raj_DeshGujarat_20261208_123659_999675_05_after_post_click.png
+2026-12-08 12:37:05 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_OmMathur_Raj_DeshGujarat_20261208_123705_190884_06_after_wait.png
+2026-12-08 12:37:05 | Compose tab closed; Firefox remains open.
+2026-12-08 12:37:05 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['OmMathur_Raj', 'DeshGujarat'] cms=['PSTamangGolay', 'Bhupendrapbjp']
+2026-12-08 12:37:39 | START campaign='internsafar_cascade_to_colleges' handles=['UPPCLLKO', 'AdaLluch'] cms=['myogiadityanath', 'Dev_Fadnavis'] source='prepared #642 (key32.json)' chars=658
+2026-12-08 12:37:41 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_UPPCLLKO_AdaLluch_20261208_123741_889206_01_compose_loaded.png
+2026-12-08 12:37:46 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_UPPCLLKO_AdaLluch_20261208_123745_919771_02_after_insert.png
+2026-12-08 12:37:46 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_UPPCLLKO_AdaLluch_20261208_123746_060733_04_before_post_click.png
+2026-12-08 12:37:48 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_UPPCLLKO_AdaLluch_20261208_123748_183642_05_after_post_click.png
+2026-12-08 12:37:53 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_UPPCLLKO_AdaLluch_20261208_123753_330549_06_after_wait.png
+2026-12-08 12:37:53 | Compose tab closed; Firefox remains open.
+2026-12-08 12:37:53 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['UPPCLLKO', 'AdaLluch'] cms=['myogiadityanath', 'Dev_Fadnavis']
+2026-12-08 12:38:26 | START campaign='internsafar_cascade_to_colleges' handles=['Indiametdept', 'bandisanjay_bjp'] cms=['revanth_anumula'] source='prepared #643 (key19.json)' chars=712
+2026-12-08 12:38:28 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_Indiametdept_bandisanjay_bjp_20261208_123828_826084_01_compose_loaded.png
+2026-12-08 12:38:33 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_Indiametdept_bandisanjay_bjp_20261208_123833_059393_02_after_insert.png
+2026-12-08 12:38:33 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_Indiametdept_bandisanjay_bjp_20261208_123833_202479_04_before_post_click.png
+2026-12-08 12:38:35 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_Indiametdept_bandisanjay_bjp_20261208_123835_416553_05_after_post_click.png
+2026-12-08 12:38:40 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_Indiametdept_bandisanjay_bjp_20261208_123840_547237_06_after_wait.png
+2026-12-08 12:38:40 | Compose tab closed; Firefox remains open.
+2026-12-08 12:38:40 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['Indiametdept', 'bandisanjay_bjp'] cms=['revanth_anumula']
+2026-12-08 12:38:41 | OTHER STATES BATCH DONE campaign='internsafar_cascade_to_colleges' posted=10 failed=0
+2026-12-09 06:00:12 | START campaign='internsafar_cascade_to_colleges' handles=['NEUtdFC', 'TexMinIndia'] cms=['SangmaConrad', 'Bhupendrapbjp'] source='prepared #644 (key22.json)' chars=668
+2026-12-09 06:00:12 |   connect on port 2830 failed: Message: TypeError: can't access property "document", window is null; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+waitForChromeWindowLoaded@chrome://remote/content/shared/WindowManager.sys.mjs:586:7
+newSession@chrome://remote/content/marionette/driver.sys.mjs:2698:34
+
+2026-12-09 06:00:12 | Firefox not responding on Marionette port. Cleaning up and launching via shortcut...
+2026-12-09 06:00:14 | Launching Firefox profile /Volumes/Seagate/Claudes/Twitter_Campaigns/firefox_profile (Marionette 2830)
+2026-12-09 06:00:21 |   Attached to existing Firefox (port 2830)
+2026-12-09 06:00:24 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_NEUtdFC_TexMinIndia_20261209_060024_204270_01_compose_loaded.png
+2026-12-09 06:00:28 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_NEUtdFC_TexMinIndia_20261209_060028_189053_02_after_insert.png
+2026-12-09 06:00:28 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_NEUtdFC_TexMinIndia_20261209_060028_351558_04_before_post_click.png
+2026-12-09 06:00:30 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_NEUtdFC_TexMinIndia_20261209_060030_518532_05_after_post_click.png
+2026-12-09 06:00:35 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_NEUtdFC_TexMinIndia_20261209_060035_667259_06_after_wait.png
+2026-12-09 06:00:35 | Compose tab closed; Firefox remains open.
+2026-12-09 06:00:36 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['NEUtdFC', 'TexMinIndia'] cms=['SangmaConrad', 'Bhupendrapbjp']
+2026-12-09 06:01:13 | START campaign='internsafar_cascade_to_colleges' handles=['thecaravanindia', 'OIC_OCI'] cms=['Neiphiu_Rio'] source='prepared #645 (key23.json)' chars=676
+2026-12-09 06:01:16 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_thecaravanindia_OIC_OCI_20261209_060116_684432_01_compose_loaded.png
+2026-12-09 06:01:21 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_thecaravanindia_OIC_OCI_20261209_060121_395622_02_after_insert.png
+2026-12-09 06:01:21 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_thecaravanindia_OIC_OCI_20261209_060121_737780_04_before_post_click.png
+2026-12-09 06:01:23 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_thecaravanindia_OIC_OCI_20261209_060123_860653_05_after_post_click.png
+2026-12-09 06:01:29 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_thecaravanindia_OIC_OCI_20261209_060128_998099_06_after_wait.png
+2026-12-09 06:01:29 | Compose tab closed; Firefox remains open.
+2026-12-09 06:01:29 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['thecaravanindia', 'OIC_OCI'] cms=['Neiphiu_Rio']
+2026-12-09 06:02:09 | START campaign='internsafar_cascade_to_colleges' handles=['TheHockeyIndia', 'MikeReiss'] cms=['DrMohanYadav51'] source='prepared #646 (key28.json)' chars=681
+2026-12-09 06:02:11 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_TheHockeyIndia_MikeReiss_20261209_060211_783228_01_compose_loaded.png
+2026-12-09 06:02:16 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_TheHockeyIndia_MikeReiss_20261209_060215_948542_02_after_insert.png
+2026-12-09 06:02:16 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_TheHockeyIndia_MikeReiss_20261209_060216_068338_04_before_post_click.png
+2026-12-09 06:02:18 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_TheHockeyIndia_MikeReiss_20261209_060218_226350_05_after_post_click.png
+2026-12-09 06:02:23 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_TheHockeyIndia_MikeReiss_20261209_060223_372180_06_after_wait.png
+2026-12-09 06:02:23 | Compose tab closed; Firefox remains open.
+2026-12-09 06:02:23 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['TheHockeyIndia', 'MikeReiss'] cms=['DrMohanYadav51']
+2026-12-09 06:02:59 | START campaign='internsafar_cascade_to_colleges' handles=['LBSNAA_Official', 'GHMCOnline'] cms=['Neiphiu_Rio', 'revanth_anumula'] source='prepared #647 (key34.json)' chars=684
+2026-12-09 06:03:02 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_LBSNAA_Official_GHMCOnline_20261209_060302_291749_01_compose_loaded.png
+2026-12-09 06:03:06 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_LBSNAA_Official_GHMCOnline_20261209_060306_874047_02_after_insert.png
+2026-12-09 06:03:07 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_LBSNAA_Official_GHMCOnline_20261209_060307_042055_04_before_post_click.png
+2026-12-09 06:03:09 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_LBSNAA_Official_GHMCOnline_20261209_060309_167711_05_after_post_click.png
+2026-12-09 06:03:14 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_LBSNAA_Official_GHMCOnline_20261209_060314_326133_06_after_wait.png
+2026-12-09 06:03:14 | Compose tab closed; Firefox remains open.
+2026-12-09 06:03:15 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['LBSNAA_Official', 'GHMCOnline'] cms=['Neiphiu_Rio', 'revanth_anumula']
+2026-12-09 06:04:01 | START campaign='internsafar_cascade_to_colleges' handles=['tourismgoi', 'NagaBabuOffl'] cms=['DrPramodPSawant', 'ncbn'] source='prepared #648 (key1.json)' chars=670
+2026-12-09 06:04:03 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_tourismgoi_NagaBabuOffl_20261209_060403_724889_01_compose_loaded.png
+2026-12-09 06:04:08 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_tourismgoi_NagaBabuOffl_20261209_060408_281400_02_after_insert.png
+2026-12-09 06:04:08 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_tourismgoi_NagaBabuOffl_20261209_060408_422553_04_before_post_click.png
+2026-12-09 06:04:10 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_tourismgoi_NagaBabuOffl_20261209_060410_535453_05_after_post_click.png
+2026-12-09 06:04:16 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_tourismgoi_NagaBabuOffl_20261209_060415_971716_06_after_wait.png
+2026-12-09 06:04:16 | Compose tab closed; Firefox remains open.
+2026-12-09 06:04:16 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['tourismgoi', 'NagaBabuOffl'] cms=['DrPramodPSawant', 'ncbn']
+2026-12-09 06:04:58 | START campaign='internsafar_cascade_to_colleges' handles=['INCKarnataka', 'AshokKhemka_IAS'] cms=['DKShivakumar'] source='prepared #649 (key22.json)' chars=751
+2026-12-09 06:05:01 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_INCKarnataka_AshokKhemka_IAS_20261209_060501_321540_01_compose_loaded.png
+2026-12-09 06:05:05 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_INCKarnataka_AshokKhemka_IAS_20261209_060505_864831_02_after_insert.png
+2026-12-09 06:05:06 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_INCKarnataka_AshokKhemka_IAS_20261209_060506_063095_04_before_post_click.png
+2026-12-09 06:05:08 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_INCKarnataka_AshokKhemka_IAS_20261209_060508_187230_05_after_post_click.png
+2026-12-09 06:05:13 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_INCKarnataka_AshokKhemka_IAS_20261209_060513_319377_06_after_wait.png
+2026-12-09 06:05:13 | Compose tab closed; Firefox remains open.
+2026-12-09 06:05:13 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['INCKarnataka', 'AshokKhemka_IAS'] cms=['DKShivakumar']
+2026-12-09 06:05:55 | START campaign='internsafar_cascade_to_colleges' handles=['AshokChandnaINC', 'sumanthraman'] cms=['BhajanLalBjp', 'vishnudsai'] source='prepared #650 (key3.json)' chars=829
+2026-12-09 06:05:57 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_AshokChandnaINC_sumanthraman_20261209_060557_783193_01_compose_loaded.png
+2026-12-09 06:06:01 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_AshokChandnaINC_sumanthraman_20261209_060601_847823_02_after_insert.png
+2026-12-09 06:06:02 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_AshokChandnaINC_sumanthraman_20261209_060602_044577_04_before_post_click.png
+2026-12-09 06:06:04 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_AshokChandnaINC_sumanthraman_20261209_060604_172367_05_after_post_click.png
+2026-12-09 06:06:09 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_AshokChandnaINC_sumanthraman_20261209_060609_311785_06_after_wait.png
+2026-12-09 06:06:09 | Compose tab closed; Firefox remains open.
+2026-12-09 06:06:09 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['AshokChandnaINC', 'sumanthraman'] cms=['BhajanLalBjp', 'vishnudsai']
+2026-12-09 06:06:55 | START campaign='internsafar_cascade_to_colleges' handles=['SurajKrBauddh', 'DPIITGoI'] cms=['myogiadityanath', 'pushkardhami'] source='prepared #651 (key12.json)' chars=766
+2026-12-09 06:06:58 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_SurajKrBauddh_DPIITGoI_20261209_060658_475596_01_compose_loaded.png
+2026-12-09 06:07:10 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_SurajKrBauddh_DPIITGoI_20261209_060710_641352_02_after_insert.png
+2026-12-09 06:07:10 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_SurajKrBauddh_DPIITGoI_20261209_060710_804982_04_before_post_click.png
+2026-12-09 06:07:13 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_SurajKrBauddh_DPIITGoI_20261209_060712_971874_05_after_post_click.png
+2026-12-09 06:07:18 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_SurajKrBauddh_DPIITGoI_20261209_060718_100880_06_after_wait.png
+2026-12-09 06:07:18 | Compose tab closed; Firefox remains open.
+2026-12-09 06:07:18 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['SurajKrBauddh', 'DPIITGoI'] cms=['myogiadityanath', 'pushkardhami']
+2026-12-09 06:07:57 | START campaign='internsafar_cascade_to_colleges' handles=['bihareducation_', 'SwarajyaMag'] cms=['samrat4bjp', 'SukhuSukhvinder'] source='prepared #652 (key15.json)' chars=695
+2026-12-09 06:08:00 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_bihareducation__SwarajyaMag_20261209_060800_197456_01_compose_loaded.png
+2026-12-09 06:08:04 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_bihareducation__SwarajyaMag_20261209_060804_732034_02_after_insert.png
+2026-12-09 06:08:04 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_bihareducation__SwarajyaMag_20261209_060804_841677_04_before_post_click.png
+2026-12-09 06:08:07 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_bihareducation__SwarajyaMag_20261209_060806_966217_05_after_post_click.png
+2026-12-09 06:08:12 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_bihareducation__SwarajyaMag_20261209_060812_095152_06_after_wait.png
+2026-12-09 06:08:12 | Compose tab closed; Firefox remains open.
+2026-12-09 06:08:12 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['bihareducation_', 'SwarajyaMag'] cms=['samrat4bjp', 'SukhuSukhvinder']
+2026-12-09 06:08:58 | START campaign='internsafar_cascade_to_colleges' handles=['MORTHIndia', 'p_sahibsingh'] cms=[] source='prepared #653 (key2.json)' chars=771
+2026-12-09 06:09:01 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_MORTHIndia_p_sahibsingh_20261209_060901_532890_01_compose_loaded.png
+2026-12-09 06:09:05 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_MORTHIndia_p_sahibsingh_20261209_060905_515292_02_after_insert.png
+2026-12-09 06:09:05 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_MORTHIndia_p_sahibsingh_20261209_060905_655881_04_before_post_click.png
+2026-12-09 06:09:07 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_MORTHIndia_p_sahibsingh_20261209_060907_780525_05_after_post_click.png
+2026-12-09 06:09:13 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_MORTHIndia_p_sahibsingh_20261209_060912_912111_06_after_wait.png
+2026-12-09 06:09:13 | Compose tab closed; Firefox remains open.
+2026-12-09 06:09:13 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['MORTHIndia', 'p_sahibsingh'] cms=[]
+2026-12-09 06:09:14 | OTHER STATES BATCH DONE campaign='internsafar_cascade_to_colleges' posted=10 failed=0
+2026-12-09 12:30:10 | START campaign='internsafar_cascade_to_colleges' handles=['RamMNK', 'MahaDGIPR'] cms=['vishnudsai', 'DrPramodPSawant'] source='prepared #654 (key33.json)' chars=685
+2026-12-09 12:30:10 |   Port 2830 is closed. Skipping geckodriver hang.
+2026-12-09 12:30:10 | Firefox not responding on Marionette port. Cleaning up and launching via shortcut...
+2026-12-09 12:30:12 | Launching Firefox profile /Volumes/Seagate/Claudes/Twitter_Campaigns/firefox_profile (Marionette 2830)
+2026-12-09 12:30:18 |   Attached to existing Firefox (port 2830)
+2026-12-09 12:30:21 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_RamMNK_MahaDGIPR_20261209_123021_763648_01_compose_loaded.png
+2026-12-09 12:30:30 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_RamMNK_MahaDGIPR_20261209_123030_791466_02_after_insert.png
+2026-12-09 12:30:31 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_RamMNK_MahaDGIPR_20261209_123031_122311_04_before_post_click.png
+2026-12-09 12:30:33 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_RamMNK_MahaDGIPR_20261209_123033_258137_05_after_post_click.png
+2026-12-09 12:30:38 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_RamMNK_MahaDGIPR_20261209_123038_358254_06_after_wait.png
+2026-12-09 12:30:38 | Compose tab closed; Firefox remains open.
+2026-12-09 12:30:38 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['RamMNK', 'MahaDGIPR'] cms=['vishnudsai', 'DrPramodPSawant']
+2026-12-15 06:00:08 | START campaign='internsafar_cascade_to_colleges' handles=['tourismbengal', 'UPSCPCS360'] cms=['SuvenduWB', 'DrMohanYadav51'] source='prepared #655 (key29.json)' chars=773
+2026-12-15 06:00:08 |   Port 2830 is closed. Skipping geckodriver hang.
+2026-12-15 06:00:08 | Firefox not responding on Marionette port. Cleaning up and launching via shortcut...
+2026-12-15 06:00:10 | Launching Firefox profile /Volumes/Seagate/Claudes/Twitter_Campaigns/firefox_profile (Marionette 2830)
+2026-12-15 06:00:45 |   Attached to existing Firefox (port 2830)
+2026-12-15 06:00:50 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_tourismbengal_UPSCPCS360_20261215_060048_328075_01_compose_loaded.png
+2026-12-15 06:01:36 | SELENIUM ERROR slug='internsafar_cascade_to_colleges_tourismbengal_UPSCPCS360': Message: No compose textbox found: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5
+findElement@chrome://remote/content/marionette/driver.sys.mjs:1122:13
+
+
+Traceback (most recent call last):
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 592, in post_tweet
+    fill_compose(driver, short_wait, body_text, tail_text)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 207, in fill_compose
+    _paste_text(driver, short_wait, full_tweet_text(body_text, tail_text))
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 157, in _paste_text
+    box = find_compose_box(driver, short_wait)
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 118, in find_compose_box
+    raise TimeoutException(f"No compose textbox found: {last_err}")
+selenium.common.exceptions.TimeoutException: Message: No compose textbox found: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5
+findElement@chrome://remote/content/marionette/driver.sys.mjs:1122:13
+
+
+
+2026-12-15 06:01:36 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_tourismbengal_UPSCPCS360_20261215_060136_771655_ERROR.png
+2026-12-15 06:01:37 | Compose tab closed; Firefox remains open.
+2026-12-15 06:01:37 | FAILED campaign='internsafar_cascade_to_colleges' handles=['tourismbengal', 'UPSCPCS360']: Selenium error: Message: No compose textbox found: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5
+findElement@chrom
+2026-12-15 06:03:00 | START campaign='internsafar_cascade_to_colleges' handles=['tourismbengal', 'UPSCPCS360'] cms=['SuvenduWB', 'DrMohanYadav51'] source='prepared #655 (key29.json)' chars=773
+2026-12-15 06:03:03 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_tourismbengal_UPSCPCS360_20261215_060303_092127_01_compose_loaded.png
+2026-12-15 06:03:49 | SELENIUM ERROR slug='internsafar_cascade_to_colleges_tourismbengal_UPSCPCS360': Message: No compose textbox found: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5
+findElement@chrome://remote/content/marionette/driver.sys.mjs:1122:13
+
+
+Traceback (most recent call last):
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 592, in post_tweet
+    fill_compose(driver, short_wait, body_text, tail_text)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 207, in fill_compose
+    _paste_text(driver, short_wait, full_tweet_text(body_text, tail_text))
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 157, in _paste_text
+    box = find_compose_box(driver, short_wait)
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 118, in find_compose_box
+    raise TimeoutException(f"No compose textbox found: {last_err}")
+selenium.common.exceptions.TimeoutException: Message: No compose textbox found: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5
+findElement@chrome://remote/content/marionette/driver.sys.mjs:1122:13
+
+
+
+2026-12-15 06:03:49 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_tourismbengal_UPSCPCS360_20261215_060349_575125_ERROR.png
+2026-12-15 06:03:49 | Compose tab closed; Firefox remains open.
+2026-12-15 06:03:50 | FAILED campaign='internsafar_cascade_to_colleges' handles=['tourismbengal', 'UPSCPCS360']: Selenium error: Message: No compose textbox found: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5
+findElement@chrom
+2026-12-15 06:05:28 | START campaign='internsafar_cascade_to_colleges' handles=['tourismbengal', 'UPSCPCS360'] cms=['SuvenduWB', 'DrMohanYadav51'] source='prepared #655 (key29.json)' chars=773
+2026-12-15 06:05:31 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_tourismbengal_UPSCPCS360_20261215_060531_447547_01_compose_loaded.png
+2026-12-15 06:06:17 | SELENIUM ERROR slug='internsafar_cascade_to_colleges_tourismbengal_UPSCPCS360': Message: No compose textbox found: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5
+findElement@chrome://remote/content/marionette/driver.sys.mjs:1122:13
+
+
+Traceback (most recent call last):
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 592, in post_tweet
+    fill_compose(driver, short_wait, body_text, tail_text)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 207, in fill_compose
+    _paste_text(driver, short_wait, full_tweet_text(body_text, tail_text))
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 157, in _paste_text
+    box = find_compose_box(driver, short_wait)
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 118, in find_compose_box
+    raise TimeoutException(f"No compose textbox found: {last_err}")
+selenium.common.exceptions.TimeoutException: Message: No compose textbox found: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5
+findElement@chrome://remote/content/marionette/driver.sys.mjs:1122:13
+
+
+
+2026-12-15 06:06:17 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_tourismbengal_UPSCPCS360_20261215_060617_835064_ERROR.png
+2026-12-15 06:06:18 | Compose tab closed; Firefox remains open.
+2026-12-15 06:06:18 | FAILED campaign='internsafar_cascade_to_colleges' handles=['tourismbengal', 'UPSCPCS360']: Selenium error: Message: No compose textbox found: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5
+findElement@chrom
+2026-12-15 06:06:19 | OTHER STATES BATCH DONE campaign='internsafar_cascade_to_colleges' posted=0 failed=3
+2026-12-15 12:30:12 | START campaign='internsafar_cascade_to_colleges' handles=['TRBRajaa', 'mnreindia'] cms=['TVKVijayHQ', 'YKhemchandSingh'] source='prepared #655 (key29.json)' chars=769
+2026-12-15 12:30:12 |   Port 2830 is closed. Skipping geckodriver hang.
+2026-12-15 12:30:12 | Firefox not responding on Marionette port. Cleaning up and launching via shortcut...
+2026-12-15 12:30:14 | Launching Firefox profile /Volumes/Seagate/Claudes/Twitter_Campaigns/firefox_profile (Marionette 2830)
+2026-12-15 12:30:23 |   Attached to existing Firefox (port 2830)
+2026-12-15 12:30:26 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_TRBRajaa_mnreindia_20261215_123026_673137_01_compose_loaded.png
+2026-12-15 12:31:12 | SELENIUM ERROR slug='internsafar_cascade_to_colleges_TRBRajaa_mnreindia': Message: No compose textbox found: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5
+findElement@chrome://remote/content/marionette/driver.sys.mjs:1122:13
+
+
+Traceback (most recent call last):
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 592, in post_tweet
+    fill_compose(driver, short_wait, body_text, tail_text)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 207, in fill_compose
+    _paste_text(driver, short_wait, full_tweet_text(body_text, tail_text))
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 157, in _paste_text
+    box = find_compose_box(driver, short_wait)
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 118, in find_compose_box
+    raise TimeoutException(f"No compose textbox found: {last_err}")
+selenium.common.exceptions.TimeoutException: Message: No compose textbox found: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5
+findElement@chrome://remote/content/marionette/driver.sys.mjs:1122:13
+
+
+
+2026-12-15 12:31:12 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_TRBRajaa_mnreindia_20261215_123112_820765_ERROR.png
+2026-12-15 12:31:13 | Compose tab closed; Firefox remains open.
+2026-12-15 12:31:13 | FAILED campaign='internsafar_cascade_to_colleges' handles=['TRBRajaa', 'mnreindia']: Selenium error: Message: No compose textbox found: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5
+findElement@chrom
+2026-12-15 12:33:44 | START campaign='internsafar_cascade_to_colleges' handles=['TRBRajaa', 'mnreindia'] cms=['TVKVijayHQ', 'YKhemchandSingh'] source='prepared #655 (key29.json)' chars=769
+2026-12-15 12:33:46 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_TRBRajaa_mnreindia_20261215_123346_602572_01_compose_loaded.png
+2026-12-15 12:34:32 | SELENIUM ERROR slug='internsafar_cascade_to_colleges_TRBRajaa_mnreindia': Message: No compose textbox found: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5
+findElement@chrome://remote/content/marionette/driver.sys.mjs:1122:13
+
+
+Traceback (most recent call last):
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 592, in post_tweet
+    fill_compose(driver, short_wait, body_text, tail_text)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 207, in fill_compose
+    _paste_text(driver, short_wait, full_tweet_text(body_text, tail_text))
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 157, in _paste_text
+    box = find_compose_box(driver, short_wait)
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 118, in find_compose_box
+    raise TimeoutException(f"No compose textbox found: {last_err}")
+selenium.common.exceptions.TimeoutException: Message: No compose textbox found: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5
+findElement@chrome://remote/content/marionette/driver.sys.mjs:1122:13
+
+
+
+2026-12-15 12:34:33 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_TRBRajaa_mnreindia_20261215_123432_947829_ERROR.png
+2026-12-15 12:34:33 | Compose tab closed; Firefox remains open.
+2026-12-15 12:34:33 | FAILED campaign='internsafar_cascade_to_colleges' handles=['TRBRajaa', 'mnreindia']: Selenium error: Message: No compose textbox found: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5
+findElement@chrom
+2026-12-15 12:37:04 | START campaign='internsafar_cascade_to_colleges' handles=['TRBRajaa', 'mnreindia'] cms=['TVKVijayHQ', 'YKhemchandSingh'] source='prepared #655 (key29.json)' chars=769
+2026-12-15 12:37:07 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_TRBRajaa_mnreindia_20261215_123707_541193_01_compose_loaded.png
+2026-12-15 12:37:53 | SELENIUM ERROR slug='internsafar_cascade_to_colleges_TRBRajaa_mnreindia': Message: No compose textbox found: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5
+findElement@chrome://remote/content/marionette/driver.sys.mjs:1122:13
+
+
+Traceback (most recent call last):
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 592, in post_tweet
+    fill_compose(driver, short_wait, body_text, tail_text)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 207, in fill_compose
+    _paste_text(driver, short_wait, full_tweet_text(body_text, tail_text))
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 157, in _paste_text
+    box = find_compose_box(driver, short_wait)
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 118, in find_compose_box
+    raise TimeoutException(f"No compose textbox found: {last_err}")
+selenium.common.exceptions.TimeoutException: Message: No compose textbox found: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5
+findElement@chrome://remote/content/marionette/driver.sys.mjs:1122:13
+
+
+
+2026-12-15 12:37:54 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_TRBRajaa_mnreindia_20261215_123753_953881_ERROR.png
+2026-12-15 12:37:54 | Compose tab closed; Firefox remains open.
+2026-12-15 12:37:54 | FAILED campaign='internsafar_cascade_to_colleges' handles=['TRBRajaa', 'mnreindia']: Selenium error: Message: No compose textbox found: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5
+findElement@chrom
+2026-12-15 12:37:55 | OTHER STATES BATCH DONE campaign='internsafar_cascade_to_colleges' posted=0 failed=3
+2026-12-15 17:10:10 | [msedcl] angle: senior citizens on fixed pensions; NVIDIA keys available 41, trying 5 at random
+2026-12-15 17:10:10 | [msedcl]   NVIDIA key 1/5 (key9.json) failed: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': "The model 'meta/llama-3.2-11b-vision-instruct' has reached its end of life 
+2026-12-15 17:10:10 | [msedcl]   waiting 33 s before the next key
+2026-12-15 17:10:43 | [msedcl]   NVIDIA key 2/5 (key8.json) failed: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': "The model 'meta/llama-3.2-11b-vision-instruct' has reached its end of life 
+2026-12-15 17:10:43 | [msedcl]   waiting 30 s before the next key
+2026-12-15 17:11:14 | [msedcl]   NVIDIA key 3/5 (key39.json) failed: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': "The model 'meta/llama-3.2-11b-vision-instruct' has reached its end of life 
+2026-12-15 17:11:14 | [msedcl]   waiting 26 s before the next key
+2026-12-15 17:11:39 | [msedcl]   NVIDIA key 4/5 (key37.json) failed: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': "The model 'meta/llama-3.2-11b-vision-instruct' has reached its end of life 
+2026-12-15 17:11:39 | [msedcl]   waiting 26 s before the next key
+2026-12-15 17:12:05 | [msedcl]   NVIDIA key 5/5 (key23.json) failed: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': "The model 'meta/llama-3.2-11b-vision-instruct' has reached its end of life 
+2026-12-15 17:12:05 | [msedcl] all NVIDIA keys tried failed - DeepSeek, date added
+2026-12-15 17:12:08 | [msedcl] draft (deepseek, 236 chars): @MSEDCL Senior citizens on fixed pensions in Maharashtra are struggling with power rates that are the highest in India compared with any other state. Please review tariffs with pensioners in mind. #Maharashtra #PowerTariff (15 Dec 2026)
+2026-12-15 17:12:41 | [msedcl] angle: small factories and MSMEs losing out to other states; NVIDIA keys available 41, trying 5 at random
+2026-12-15 17:12:42 | [msedcl]   NVIDIA key 1/5 (key39.json) failed: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authorization failed'}
+2026-12-15 17:12:42 | [msedcl]   waiting 38 s before the next key
+2026-12-15 17:13:20 | [msedcl]   NVIDIA key 2/5 (key34.json) failed: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authorization failed'}
+2026-12-15 17:13:20 | [msedcl]   waiting 42 s before the next key
+2026-12-15 17:14:02 | [msedcl]   NVIDIA key 3/5 (key36.json) failed: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authorization failed'}
+2026-12-15 17:14:02 | [msedcl]   waiting 40 s before the next key
+2026-12-15 17:14:42 | [msedcl]   NVIDIA key 4/5 (key33.json) failed: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authorization failed'}
+2026-12-15 17:14:42 | [msedcl]   waiting 27 s before the next key
+2026-12-15 17:15:09 | [msedcl]   NVIDIA key 5/5 (key7.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'wCq7IjTQJbZa7pG7MYNWq
+2026-12-15 17:15:10 | [msedcl] all NVIDIA keys tried failed - DeepSeek, date added
+2026-12-15 17:15:11 | [msedcl] draft (deepseek, 257 chars): @MSEDCL Maharashtra's power rates are the highest in India compared with any other state. Our small factories and MSMEs are losing out to other states on this cost. Please review the tariff and support local industry. #Maharashtra #PowerTariff (15 Dec 2026)
+2026-12-15 17:15:22 | [msedcl] angle: a request for a tariff review and relief for consumers; NVIDIA keys available 41, trying 5 at random
+2026-12-15 17:15:22 | [msedcl]   NVIDIA key 1/5 (key20.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'cGrl2K0hlvdLxYZNR3AEn
+2026-12-15 17:15:22 | [msedcl]   waiting 29 s before the next key
+2026-12-15 17:15:51 | [msedcl]   NVIDIA key 2/5 (key26.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'cGrl2K0hlvdLxYZNR3AEn
+2026-12-15 17:15:51 | [msedcl]   waiting 42 s before the next key
+2026-12-15 17:16:33 | [msedcl]   NVIDIA key 3/5 (key11.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'cGrl2K0hlvdLxYZNR3AEn
+2026-12-15 17:16:33 | [msedcl]   waiting 45 s before the next key
+2026-12-15 17:17:18 | [msedcl]   NVIDIA key 4/5 (key23.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'cGrl2K0hlvdLxYZNR3AEn
+2026-12-15 17:17:18 | [msedcl]   waiting 28 s before the next key
+2026-12-15 17:17:47 | [msedcl]   NVIDIA key 5/5 (key10.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'wCq7IjTQJbZa7pG7MYNWq
+2026-12-15 17:17:47 | [msedcl] all NVIDIA keys tried failed - DeepSeek, date added
+2026-12-15 17:17:48 | [msedcl] draft (deepseek, 196 chars): @MSEDCL Maharashtra's power rates are the highest in India compared with any other state. We request a fair tariff review and relief for ordinary consumers. #PowerTariff #Maharashtra (15 Dec 2026)
+2026-12-15 17:17:48 | [msedcl] launching Brave (profile brave_profile_appkiaawaz, port 9230)
+2026-12-15 17:18:15 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/msedcl_20261215_171814_870221_ERROR_account.png
+2026-12-15 17:18:15 | [msedcl] logged-in account is none (not logged in?), expected AppKiAawaz - not posting
+2026-12-15 17:18:24 | [msedcl] ERROR: tweet not posted: Could not attach Selenium to the existing Firefox.
+2026-12-15 17:30:25 | [msedcl] angle: fuel adjustment charges added on top of the tariff; NVIDIA keys available 41, trying 5 at random
+2026-12-15 17:30:25 | [msedcl]   NVIDIA key 1/5 (key23.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'cGrl2K0hlvdLxYZNR3AEn
+2026-12-15 17:30:25 | [msedcl]   waiting 27 s before the next key
+2026-12-15 17:30:54 | [msedcl]   NVIDIA key 2/5 (key14.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'cGrl2K0hlvdLxYZNR3AEn
+2026-12-15 17:30:54 | [msedcl]   waiting 38 s before the next key
+2026-12-15 17:31:33 | [msedcl]   NVIDIA key 3/5 (key9.json) failed: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authorization failed'}
+2026-12-15 17:31:33 | [msedcl]   waiting 43 s before the next key
+2026-12-15 17:32:16 | [msedcl]   NVIDIA key 4/5 (key22.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'cGrl2K0hlvdLxYZNR3AEn
+2026-12-15 17:32:16 | [msedcl]   waiting 34 s before the next key
+2026-12-15 17:32:50 | [msedcl]   NVIDIA key 5/5 (key37.json) failed: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authorization failed'}
+2026-12-15 17:32:50 | [msedcl] all NVIDIA keys tried failed - DeepSeek, date added
+2026-12-15 17:32:51 | [msedcl] draft (deepseek, 267 chars): @MSEDCL Power rates in Maharashtra are already the highest in India compared with other states. On top of that, fuel adjustment charges are added to our bills. Please review these charges and bring relief to ordinary consumers. #PowerTariff #Maharashtra (15 Dec 2026)
+2026-12-15 17:32:51 | [msedcl] launching Brave (profile brave_profile_appkiaawaz, port 9230)
+2026-12-15 17:32:59 | [msedcl] angle: comparison with neighbouring states such as Gujarat, Karnataka, Madhya Pradesh and Goa; NVIDIA keys available 41, trying 5 at random
+2026-12-15 17:33:00 | [msedcl]   NVIDIA key 1/5 (key28.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'cGrl2K0hlvdLxYZNR3AEn
+2026-12-15 17:33:00 | [msedcl]   waiting 39 s before the next key
+2026-12-15 17:33:40 | [msedcl]   NVIDIA key 2/5 (key17.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'cGrl2K0hlvdLxYZNR3AEn
+2026-12-15 17:33:40 | [msedcl]   waiting 23 s before the next key
+2026-12-15 17:34:03 | [msedcl]   NVIDIA key 3/5 (key15.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'cGrl2K0hlvdLxYZNR3AEn
+2026-12-15 17:34:03 | [msedcl]   waiting 33 s before the next key
+2026-12-15 17:34:37 | [msedcl]   NVIDIA key 4/5 (key21.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'cGrl2K0hlvdLxYZNR3AEn
+2026-12-15 17:34:37 | [msedcl]   waiting 41 s before the next key
+2026-12-15 17:35:18 | [msedcl]   NVIDIA key 5/5 (key14.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'cGrl2K0hlvdLxYZNR3AEn
+2026-12-15 17:35:18 | [msedcl] all NVIDIA keys tried failed - DeepSeek, date added
+2026-12-15 17:35:19 | [msedcl] draft (deepseek, 233 chars): @MSEDCL Maharashtra's power rates are the highest in India, well above neighbouring Gujarat, Karnataka, Madhya Pradesh and Goa. Consumers deserve a clear justification and a fair tariff review. #PowerTariff #Maharashtra (15 Dec 2026)
+2026-12-15 17:35:19 | [msedcl] launching Brave (profile brave_profile_appkiaawaz, port 9230)
+2026-12-15 17:35:46 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/msedcl_20261215_173546_642236_ERROR_account.png
+2026-12-15 17:35:46 | [msedcl] logged-in account is none (not logged in?), expected AppKiAawaz - not posting
+2026-12-15 17:35:55 | [msedcl] ERROR: tweet not posted: Could not attach Selenium to the existing Firefox.
+2026-12-15 17:37:05 | [msedcl] launching Brave (profile brave_profile_appkiaawaz, port 9230)
+2026-12-15 17:37:35 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/msedcl_20261215_173734_853407_ERROR_account.png
+2026-12-15 17:37:35 | [msedcl] logged-in account is none (not logged in?), expected AppKiAawaz - not posting
+2026-12-15 17:40:22 | [msedcl] launching Brave (profile brave_profile_appkiaawaz, port 9230)
+2026-12-15 17:40:35 | [msedcl] logged in as @AppkiAawaz
+2026-12-15 17:42:49 | [msedcl] angle: summer bills when fans and coolers run all day; NVIDIA keys available 41, trying 5 at random
+2026-12-15 17:42:49 | [msedcl]   NVIDIA key 1/5 (key17.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'cGrl2K0hlvdLxYZNR3AEn
+2026-12-15 17:42:49 | [msedcl]   waiting 34 s before the next key
+2026-12-15 17:43:23 | [msedcl]   NVIDIA key 2/5 (key21.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'cGrl2K0hlvdLxYZNR3AEn
+2026-12-15 17:43:23 | [msedcl]   waiting 21 s before the next key
+2026-12-15 17:43:44 | [msedcl]   NVIDIA key 3/5 (key36.json) failed: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authorization failed'}
+2026-12-15 17:43:44 | [msedcl]   waiting 24 s before the next key
+2026-12-15 17:44:09 | [msedcl]   NVIDIA key 4/5 (key32.json) failed: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authorization failed'}
+2026-12-15 17:44:09 | [msedcl]   waiting 28 s before the next key
+2026-12-15 17:44:37 | [msedcl]   NVIDIA key 5/5 (key20.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'cGrl2K0hlvdLxYZNR3AEn
+2026-12-15 17:44:37 | [msedcl] all NVIDIA keys tried failed - DeepSeek, date added
+2026-12-15 17:44:38 | [msedcl] draft (deepseek, 269 chars): @MSEDCL Summer has arrived and fans and coolers are running all day, so our bills are climbing fast. Maharashtra's power rates are already the highest in India compared with any other state. Please review the tariff and offer relief to ordinary consumers. (15 Dec 2026)
+2026-12-15 17:44:38 | [msedcl] logged in as @AppkiAawaz
+2026-12-15 17:45:15 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/msedcl_20261215_20261215_174514_907852_01_typed.png
+2026-12-15 17:45:17 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/msedcl_20261215_20261215_174517_577800_02_posted.png
+2026-12-15 17:45:25 | [msedcl] posted
+2026-12-15 17:46:19 | [msedcl] angle: students and people working from home; NVIDIA keys available 41, trying 5 at random
+2026-12-15 17:46:19 | [msedcl]   NVIDIA key 1/5 (key33.json) failed: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authorization failed'}
+2026-12-15 17:46:19 | [msedcl]   waiting 39 s before the next key
+2026-12-15 17:46:58 | [msedcl]   NVIDIA key 2/5 (key24.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'cGrl2K0hlvdLxYZNR3AEn
+2026-12-15 17:46:58 | [msedcl]   waiting 42 s before the next key
+2026-12-15 17:47:40 | [msedcl]   NVIDIA key 3/5 (key4.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'wCq7IjTQJbZa7pG7MYNWq
+2026-12-15 17:47:40 | [msedcl]   waiting 22 s before the next key
+2026-12-15 17:48:03 | [msedcl]   NVIDIA key 4/5 (key34.json) failed: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authorization failed'}
+2026-12-15 17:48:03 | [msedcl]   waiting 33 s before the next key
+2026-12-15 17:48:36 | [msedcl]   NVIDIA key 5/5 (key12.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'cGrl2K0hlvdLxYZNR3AEn
+2026-12-15 17:48:37 | [msedcl] all NVIDIA keys tried failed - DeepSeek, date added
+2026-12-15 17:48:38 | [msedcl] draft (deepseek, 270 chars): @MSEDCL Students studying and people working from home depend on reliable power all day, yet Maharashtra's rates are the highest in India compared with any other state. Please review the tariff and offer relief to these ordinary consumers. #Maharashtra #Po (15 Dec 2026)
+2026-12-15 17:48:38 | [msedcl] launching Brave (profile brave_profile_appkiaawaz, port 9230)
+2026-12-15 17:48:50 | [msedcl] logged in as @AppkiAawaz
+2026-12-15 17:49:30 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/msedcl_20261215_20261215_174929_479903_01_typed.png
+2026-12-15 17:49:38 | [msedcl] ERROR: tweet not posted: box holds 121/270 chars, not the exact tweet - not posted
+2026-12-16 06:00:09 | START campaign='internsafar_cascade_to_colleges' handles=['Tukaram_IndIAS', 'DGPOdisha'] cms=['Dev_Fadnavis', 'MohanMOdisha'] source='prepared #655 (key29.json)' chars=774
+2026-12-16 06:00:09 |   Attached to existing Firefox (port 2830)
+2026-12-16 06:00:12 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_Tukaram_IndIAS_DGPOdisha_20261216_060012_710726_01_compose_loaded.png
+2026-12-16 06:00:58 | SELENIUM ERROR slug='internsafar_cascade_to_colleges_Tukaram_IndIAS_DGPOdisha': Message: No compose textbox found: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5
+findElement@chrome://remote/content/marionette/driver.sys.mjs:1122:13
+
+
+Traceback (most recent call last):
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 592, in post_tweet
+    fill_compose(driver, short_wait, body_text, tail_text)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 207, in fill_compose
+    _paste_text(driver, short_wait, full_tweet_text(body_text, tail_text))
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 157, in _paste_text
+    box = find_compose_box(driver, short_wait)
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 118, in find_compose_box
+    raise TimeoutException(f"No compose textbox found: {last_err}")
+selenium.common.exceptions.TimeoutException: Message: No compose textbox found: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5
+findElement@chrome://remote/content/marionette/driver.sys.mjs:1122:13
+
+
+
+2026-12-16 06:00:59 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_Tukaram_IndIAS_DGPOdisha_20261216_060059_123593_ERROR.png
+2026-12-16 06:00:59 | Compose tab closed; Firefox remains open.
+2026-12-16 06:01:00 | FAILED campaign='internsafar_cascade_to_colleges' handles=['Tukaram_IndIAS', 'DGPOdisha']: Selenium error: Message: No compose textbox found: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5
+findElement@chrom
+2026-12-16 06:02:04 | START campaign='internsafar_cascade_to_colleges' handles=['Tukaram_IndIAS', 'DGPOdisha'] cms=['Dev_Fadnavis', 'MohanMOdisha'] source='prepared #655 (key29.json)' chars=774
+2026-12-16 06:02:07 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_Tukaram_IndIAS_DGPOdisha_20261216_060207_424266_01_compose_loaded.png
+2026-12-16 06:02:53 | SELENIUM ERROR slug='internsafar_cascade_to_colleges_Tukaram_IndIAS_DGPOdisha': Message: No compose textbox found: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5
+findElement@chrome://remote/content/marionette/driver.sys.mjs:1122:13
+
+
+Traceback (most recent call last):
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 592, in post_tweet
+    fill_compose(driver, short_wait, body_text, tail_text)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 207, in fill_compose
+    _paste_text(driver, short_wait, full_tweet_text(body_text, tail_text))
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 157, in _paste_text
+    box = find_compose_box(driver, short_wait)
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 118, in find_compose_box
+    raise TimeoutException(f"No compose textbox found: {last_err}")
+selenium.common.exceptions.TimeoutException: Message: No compose textbox found: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5
+findElement@chrome://remote/content/marionette/driver.sys.mjs:1122:13
+
+
+
+2026-12-16 06:02:54 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_Tukaram_IndIAS_DGPOdisha_20261216_060253_917527_ERROR.png
+2026-12-16 06:02:54 | Compose tab closed; Firefox remains open.
+2026-12-16 06:02:54 | FAILED campaign='internsafar_cascade_to_colleges' handles=['Tukaram_IndIAS', 'DGPOdisha']: Selenium error: Message: No compose textbox found: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5
+findElement@chrom
+2026-12-16 06:05:11 | START campaign='internsafar_cascade_to_colleges' handles=['Tukaram_IndIAS', 'DGPOdisha'] cms=['Dev_Fadnavis', 'MohanMOdisha'] source='prepared #655 (key29.json)' chars=774
+2026-12-16 06:05:14 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_Tukaram_IndIAS_DGPOdisha_20261216_060514_205135_01_compose_loaded.png
+2026-12-16 06:06:00 | SELENIUM ERROR slug='internsafar_cascade_to_colleges_Tukaram_IndIAS_DGPOdisha': Message: No compose textbox found: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5
+findElement@chrome://remote/content/marionette/driver.sys.mjs:1122:13
+
+
+Traceback (most recent call last):
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 592, in post_tweet
+    fill_compose(driver, short_wait, body_text, tail_text)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 207, in fill_compose
+    _paste_text(driver, short_wait, full_tweet_text(body_text, tail_text))
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 157, in _paste_text
+    box = find_compose_box(driver, short_wait)
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 118, in find_compose_box
+    raise TimeoutException(f"No compose textbox found: {last_err}")
+selenium.common.exceptions.TimeoutException: Message: No compose textbox found: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5
+findElement@chrome://remote/content/marionette/driver.sys.mjs:1122:13
+
+
+
+2026-12-16 06:06:00 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_Tukaram_IndIAS_DGPOdisha_20261216_060600_640835_ERROR.png
+2026-12-16 06:06:01 | Compose tab closed; Firefox remains open.
+2026-12-16 06:06:01 | FAILED campaign='internsafar_cascade_to_colleges' handles=['Tukaram_IndIAS', 'DGPOdisha']: Selenium error: Message: No compose textbox found: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5
+findElement@chrom
+2026-12-16 06:06:01 | OTHER STATES BATCH DONE campaign='internsafar_cascade_to_colleges' posted=0 failed=3
+2026-12-16 18:02:36 | [pmc] angle: the road is choked every time a train arrives and passengers spill onto the road; NVIDIA keys available 0, trying 0 at random
+2026-12-16 18:02:36 | [pmc] DeepSeek (wording rotates daily), date added
+2026-12-16 18:02:37 | [pmc] draft (deepseek, 266 chars): @PMCPune @CPPuneCity The road outside Hadapsar railway station is in very bad shape and gets choked every time a train arrives, with passengers spilling onto the road. Heavy trucks worsen it. Repeated complaints have brought no action. Please fix this. (16 Dec 2026)
+2026-12-16 18:02:58 | [pmc] angle: a request to restrict heavy trucks during peak hours; wording: DeepSeek
+2026-12-16 18:02:58 | [pmc] DeepSeek (wording rotates daily), date added
+2026-12-16 18:02:59 | [pmc] draft (deepseek, 270 chars): @PMCPune @CPPuneCity Road and traffic outside Hadapsar railway station remain very bad, choking whenever a train arrives or a heavy truck passes. Many complaints, no action. Please restrict heavy trucks during peak hours. #Hadapsar #PuneTraffic #RoadSafety (16 Dec 2026)
+2026-12-16 21:13:59 | START campaign='internsafar_cascade_to_colleges' handles=['KASengottaiyan', 'SaketGokhale'] cms=['TVKVijayHQ'] source='prepared #655 (key29.json)' chars=760
+2026-12-16 21:13:59 |   Port 2830 is closed. Skipping geckodriver hang.
+2026-12-16 21:13:59 | Firefox not responding on Marionette port. Cleaning up and launching via shortcut...
+2026-12-16 21:14:01 | Launching Firefox profile /Volumes/Seagate/Claudes/Twitter_Campaigns/firefox_profile (Marionette 2830)
+2026-12-16 21:14:06 |   Port 2830 is closed. Skipping geckodriver hang.
+2026-12-16 21:14:13 |   Attached to existing Firefox (port 2830)
+2026-12-16 21:14:22 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_KASengottaiyan_SaketGokhale_20261216_211422_766303_01_home_loaded.png
+2026-12-16 21:16:00 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_KASengottaiyan_SaketGokhale_20261216_211600_049869_02_typed.png
+2026-12-16 21:16:04 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_KASengottaiyan_SaketGokhale_20261216_211604_151283_03_posted.png
+2026-12-16 21:16:04 | Compose tab closed; Firefox remains open.
+2026-12-16 21:16:04 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['KASengottaiyan', 'SaketGokhale'] cms=['TVKVijayHQ']
+2026-12-16 21:18:28 | START campaign='internsafar_cascade_to_colleges' handles=['IndiaCoastGuard', 'SwachhBharatGov'] cms=['PSTamangGolay'] source='prepared #656 (key33.json)' chars=708
+2026-12-16 21:18:40 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_IndiaCoastGuard_SwachhBharatGov_20261216_211839_616205_01_home_loaded.png
+2026-12-16 21:20:12 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_IndiaCoastGuard_SwachhBharatGov_20261216_212012_238329_02_typed.png
+2026-12-16 21:20:14 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_IndiaCoastGuard_SwachhBharatGov_20261216_212014_588316_03_posted.png
+2026-12-16 21:20:14 | Compose tab closed; Firefox remains open.
+2026-12-16 21:20:14 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['IndiaCoastGuard', 'SwachhBharatGov'] cms=['PSTamangGolay']
+2026-12-16 21:22:03 | START campaign='internsafar_cascade_to_colleges' handles=['bhimarmy_BEM', 'AmdavadAMC'] cms=['myogiadityanath', 'PemaKhanduBJP'] source='prepared #657 (key5.json)' chars=745
+2026-12-16 21:22:15 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_bhimarmy_BEM_AmdavadAMC_20261216_212214_939463_01_home_loaded.png
+2026-12-16 21:23:53 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_bhimarmy_BEM_AmdavadAMC_20261216_212351_820249_02_typed.png
+2026-12-16 21:23:54 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_bhimarmy_BEM_AmdavadAMC_20261216_212354_876775_03_posted.png
+2026-12-16 21:23:55 | Compose tab closed; Firefox remains open.
+2026-12-16 21:23:55 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['bhimarmy_BEM', 'AmdavadAMC'] cms=['myogiadityanath', 'PemaKhanduBJP']
+2026-12-16 21:23:56 | OTHER STATES BATCH DONE campaign='internsafar_cascade_to_colleges' posted=3 failed=0
+2026-12-16 21:41:34 | [pmc] angle: many complaints have been made but nothing has been done; wording: DeepSeek
+2026-12-16 21:41:34 | [pmc] DeepSeek (wording rotates daily), date added
+2026-12-16 21:41:35 | [pmc] draft (deepseek, 265 chars): @PMCPune @CPPuneCity Road and traffic outside Hadapsar railway station remain very bad. The road chokes whenever a train arrives or a heavy truck passes. Many complaints have been made, but nothing has been done. Please act now. #Hadapsar #PuneTraffic (16 Dec 2026)
+2026-12-16 21:41:35 | [pmc] launching Brave (profile brave_profile_appkiaawaz, port 9230)
+2026-12-16 21:41:54 | [pmc] logged in as @AppkiAawaz
+2026-12-16 21:42:11 | [pmc] ERROR: pmc tweet not posted: browser error: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=159.0.8154.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidses
+2026-12-16 22:15:07 | [msedcl] angle: comparison with neighbouring states such as Gujarat, Karnataka, Madhya Pradesh and Goa; NVIDIA keys available 41, trying 5 at random
+2026-12-16 22:15:08 | [msedcl]   NVIDIA key 1/5 (key14.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'cGrl2K0hlvdLxYZNR3AEn
+2026-12-16 22:15:08 | [msedcl]   waiting 42 s before the next key
+2026-12-16 22:15:50 | [msedcl]   NVIDIA key 2/5 (key1.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'xQq2AcnLOnf3SR7LTP7PI
+2026-12-16 22:15:50 | [msedcl]   waiting 39 s before the next key
+2026-12-16 22:16:30 | [msedcl]   NVIDIA key 3/5 (key7.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'wCq7IjTQJbZa7pG7MYNWq
+2026-12-16 22:16:30 | [msedcl]   waiting 26 s before the next key
+2026-12-16 22:16:57 | [msedcl]   NVIDIA key 4/5 (key18.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'cGrl2K0hlvdLxYZNR3AEn
+2026-12-16 22:16:57 | [msedcl]   waiting 30 s before the next key
+2026-12-16 22:17:27 | [msedcl]   NVIDIA key 5/5 (key11.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'cGrl2K0hlvdLxYZNR3AEn
+2026-12-16 22:17:27 | [msedcl] all NVIDIA keys tried failed - DeepSeek, date added
+2026-12-16 22:17:29 | [msedcl] draft (deepseek, 266 chars): @MSEDCL Maharashtra's power rates remain the highest in India compared with any other state, including neighbouring Gujarat, Karnataka, Madhya Pradesh and Goa. Ordinary consumers deserve a clear explanation and a fair review of the tariff. #PowerTariff (16 Dec 2026)
+2026-12-16 22:17:29 | [msedcl] launching Brave (profile brave_profile_appkiaawaz, port 9230)
+2026-12-16 22:17:43 | [msedcl] logged in as @AppkiAawaz
+2026-12-16 22:17:45 | [msedcl] composer already holds text - clearing it
+2026-12-16 22:18:22 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/msedcl_20261216_20261216_221821_698617_01_typed.png
+2026-12-16 22:18:24 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/msedcl_20261216_20261216_221824_057534_02_posted.png
+2026-12-16 22:18:30 | [msedcl] msedcl tweet posted
+2026-12-16 22:19:38 | [pmc] angle: a request to restrict heavy trucks during peak hours; wording: DeepSeek
+2026-12-16 22:19:38 | [pmc] DeepSeek (wording rotates daily), date added
+2026-12-16 22:19:39 | [pmc] draft (deepseek, 259 chars): @PMCPune @CPPuneCity Road and traffic outside Hadapsar railway station remain very bad; it chokes when a train arrives and when heavy trucks pass. Many complaints, no action. Please restrict heavy trucks during peak hours. #Hadapsar #PuneTraffic (16 Dec 2026)
+2026-12-16 22:19:39 | [pmc] launching Brave (profile brave_profile_appkiaawaz, port 9230)
+2026-12-16 22:19:53 | [pmc] logged in as @AppkiAawaz
+2026-12-16 22:20:31 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/pmc_20261216_20261216_222030_890299_01_typed.png
+2026-12-16 22:20:33 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/pmc_20261216_20261216_222033_521442_02_posted.png
+2026-12-16 22:20:40 | [pmc] pmc tweet posted
+2026-12-17 02:29:11 | [mygate] angle: families with children and senior citizens at home; wording: DeepSeek
+2026-12-17 02:29:11 | [mygate] DeepSeek (wording rotates daily), date added
+2026-12-17 02:29:12 | [mygate] draft (deepseek, 261 chars): @MyGate_com Feature request from Venkatesh Flora, Pune 411036: please add a resident setting so security cannot approve entry on our behalf, only the resident can. With children and seniors at home, this control would help. #MyGate #FeatureRequest (17 Dec 2026)
+2026-12-17 06:00:08 | START campaign='internsafar_cascade_to_colleges' handles=['NewsArenaIndia', 'MoHUA_India'] cms=['MohanMOdisha'] source='rotation 1 (prepared #265, key11.json)' chars=676
+2026-12-17 06:00:08 |   Port 2830 is closed. Skipping geckodriver hang.
+2026-12-17 06:00:08 | Firefox not responding on Marionette port. Cleaning up and launching via shortcut...
+2026-12-17 06:00:10 | Launching Firefox profile /Volumes/Seagate/Claudes/Twitter_Campaigns/firefox_profile (Marionette 2830)
+2026-12-17 06:00:15 |   Attached to existing Firefox (port 2830)
+2026-12-17 06:00:25 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_NewsArenaIndia_MoHUA_India_20261217_060025_493847_01_home_loaded.png
+2026-12-17 06:01:51 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_NewsArenaIndia_MoHUA_India_20261217_060151_383756_02_typed.png
+2026-12-17 06:01:54 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_NewsArenaIndia_MoHUA_India_20261217_060154_082485_03_posted.png
+2026-12-17 06:01:54 | Compose tab closed; Firefox remains open.
+2026-12-17 06:01:54 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['NewsArenaIndia', 'MoHUA_India'] cms=['MohanMOdisha']
+2026-12-17 06:03:36 | START campaign='internsafar_cascade_to_colleges' handles=['icarindia', 'nkishoreyadav'] cms=['ncbn', 'Neiphiu_Rio'] source='rotation 2 (prepared #297, key16.json)' chars=781
+2026-12-17 06:03:47 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_icarindia_nkishoreyadav_20261217_060346_994754_01_home_loaded.png
+2026-12-17 06:05:28 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_icarindia_nkishoreyadav_20261217_060528_279264_02_typed.png
+2026-12-17 06:05:30 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_icarindia_nkishoreyadav_20261217_060530_455748_03_posted.png
+2026-12-17 06:05:30 | Compose tab closed; Firefox remains open.
+2026-12-17 06:05:30 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['icarindia', 'nkishoreyadav'] cms=['ncbn', 'Neiphiu_Rio']
+2026-12-17 06:07:07 | START campaign='internsafar_cascade_to_colleges' handles=['MP_MyGov', 'INCChhattisgarh'] cms=['DrMohanYadav51', 'vishnudsai'] source='rotation 3 (prepared #285, key18.json)' chars=894
+2026-12-17 06:07:15 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_MP_MyGov_INCChhattisgarh_20261217_060715_800340_01_home_loaded.png
+2026-12-17 06:09:15 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_MP_MyGov_INCChhattisgarh_20261217_060914_923670_02_typed.png
+2026-12-17 06:09:18 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_MP_MyGov_INCChhattisgarh_20261217_060917_997110_03_posted.png
+2026-12-17 06:09:18 | Compose tab closed; Firefox remains open.
+2026-12-17 06:09:18 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['MP_MyGov', 'INCChhattisgarh'] cms=['DrMohanYadav51', 'vishnudsai']
+2026-12-17 06:10:43 | START campaign='internsafar_cascade_to_colleges' handles=['IndianIndex', 'jairamthakurbjp'] cms=['SukhuSukhvinder'] source='rotation 4 (prepared #316, key2.json)' chars=727
+2026-12-17 06:10:52 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_IndianIndex_jairamthakurbjp_20261217_061052_231198_01_home_loaded.png
+2026-12-17 06:12:30 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_IndianIndex_jairamthakurbjp_20261217_061229_970994_02_typed.png
+2026-12-17 06:12:33 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_IndianIndex_jairamthakurbjp_20261217_061232_891938_03_posted.png
+2026-12-17 06:12:33 | Compose tab closed; Firefox remains open.
+2026-12-17 06:12:33 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['IndianIndex', 'jairamthakurbjp'] cms=['SukhuSukhvinder']
+2026-12-17 06:14:21 | START campaign='internsafar_cascade_to_colleges' handles=['Min_FX', 'SCJudgments'] cms=['NayabSainiBJP', 'SukhuSukhvinder'] source='rotation 5 (prepared #277, key12.json)' chars=758
+2026-12-17 06:14:32 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_Min_FX_SCJudgments_20261217_061432_639997_01_home_loaded.png
+2026-12-17 06:16:10 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_Min_FX_SCJudgments_20261217_061609_885067_02_typed.png
+2026-12-17 06:16:13 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_Min_FX_SCJudgments_20261217_061613_721612_03_posted.png
+2026-12-17 06:16:13 | Compose tab closed; Firefox remains open.
+2026-12-17 06:16:14 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['Min_FX', 'SCJudgments'] cms=['NayabSainiBJP', 'SukhuSukhvinder']
+2026-12-17 06:17:49 | START campaign='internsafar_cascade_to_colleges' handles=['Bihar_se_hai', 'GPSC_OFFICIAL'] cms=['samrat4bjp', 'Bhupendrapbjp'] source='rotation 6 (prepared #275, key36.json)' chars=803
+2026-12-17 06:18:00 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_Bihar_se_hai_GPSC_OFFICIAL_20261217_061800_729099_01_home_loaded.png
+2026-12-17 06:19:44 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_Bihar_se_hai_GPSC_OFFICIAL_20261217_061943_644973_02_typed.png
+2026-12-17 06:19:46 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_Bihar_se_hai_GPSC_OFFICIAL_20261217_061946_732205_03_posted.png
+2026-12-17 06:19:46 | Compose tab closed; Firefox remains open.
+2026-12-17 06:19:47 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['Bihar_se_hai', 'GPSC_OFFICIAL'] cms=['samrat4bjp', 'Bhupendrapbjp']
+2026-12-17 06:22:17 | START campaign='internsafar_cascade_to_colleges' handles=['ipspankajnain', 'gupta_rekha'] cms=['NayabSainiBJP'] source='rotation 7 (prepared #290, key11.json)' chars=600
+2026-12-17 06:22:27 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_ipspankajnain_gupta_rekha_20261217_062226_942635_01_home_loaded.png
+2026-12-17 06:23:44 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_ipspankajnain_gupta_rekha_20261217_062343_946402_02_typed.png
+2026-12-17 06:23:46 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_ipspankajnain_gupta_rekha_20261217_062346_497616_03_posted.png
+2026-12-17 06:23:46 | Compose tab closed; Firefox remains open.
+2026-12-17 06:23:46 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['ipspankajnain', 'gupta_rekha'] cms=['NayabSainiBJP']
+2026-12-17 06:25:52 | START campaign='internsafar_cascade_to_colleges' handles=['AAI_Official', 'gpsinghips'] cms=['SangmaConrad'] source='rotation 8 (prepared #305, key16.json)' chars=798
+2026-12-17 06:26:00 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_AAI_Official_gpsinghips_20261217_062600_697824_01_home_loaded.png
+2026-12-17 06:27:42 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_AAI_Official_gpsinghips_20261217_062741_829300_02_typed.png
+2026-12-17 06:27:44 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_AAI_Official_gpsinghips_20261217_062744_133438_03_posted.png
+2026-12-17 06:27:44 | Compose tab closed; Firefox remains open.
+2026-12-17 06:27:44 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['AAI_Official', 'gpsinghips'] cms=['SangmaConrad']
+2026-12-17 06:29:12 | START campaign='internsafar_cascade_to_colleges' handles=['SportArtsCultur', 'shaneyyricch'] cms=['SukhuSukhvinder'] source='rotation 9 (prepared #302, key27.json)' chars=789
+2026-12-17 06:29:20 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_SportArtsCultur_shaneyyricch_20261217_062920_589568_01_home_loaded.png
+2026-12-17 06:30:56 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_SportArtsCultur_shaneyyricch_20261217_063055_958199_02_typed.png
+2026-12-17 06:30:59 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_SportArtsCultur_shaneyyricch_20261217_063059_112675_03_posted.png
+2026-12-17 06:30:59 | Compose tab closed; Firefox remains open.
+2026-12-17 06:30:59 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['SportArtsCultur', 'shaneyyricch'] cms=['SukhuSukhvinder']
+2026-12-17 06:32:39 | START campaign='internsafar_cascade_to_colleges' handles=['mygovassam', 'nsgblackcats'] cms=['himantabiswa', 'pushkardhami'] source='rotation 10 (prepared #272, key35.json)' chars=908
+2026-12-17 06:32:48 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_mygovassam_nsgblackcats_20261217_063248_132275_01_home_loaded.png
+2026-12-17 06:34:35 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_mygovassam_nsgblackcats_20261217_063435_576310_02_typed.png
+2026-12-17 06:34:39 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_mygovassam_nsgblackcats_20261217_063439_570269_03_posted.png
+2026-12-17 06:34:39 | Compose tab closed; Firefox remains open.
+2026-12-17 06:34:40 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['mygovassam', 'nsgblackcats'] cms=['himantabiswa', 'pushkardhami']
+2026-12-17 06:34:40 | OTHER STATES BATCH DONE campaign='internsafar_cascade_to_colleges' posted=10 failed=0
+2026-12-17 12:31:08 | START campaign='internsafar_cascade_to_colleges' handles=['punjabkesari', 'venkateshprasad'] cms=['SangmaConrad', 'DKShivakumar'] source='rotation 11 (prepared #306, key34.json)' chars=705
+2026-12-17 12:31:08 |   Port 2830 is closed. Skipping geckodriver hang.
+2026-12-17 12:31:08 | Firefox not responding on Marionette port. Cleaning up and launching via shortcut...
+2026-12-17 12:31:10 | Launching Firefox profile /Volumes/Seagate/Claudes/Twitter_Campaigns/firefox_profile (Marionette 2830)
+2026-12-17 12:31:23 |   Attached to existing Firefox (port 2830)
+2026-12-17 12:31:35 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_punjabkesari_venkateshprasad_20261217_123135_519575_01_home_loaded.png
+2026-12-17 12:33:05 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_punjabkesari_venkateshprasad_20261217_123304_462733_02_typed.png
+2026-12-17 12:33:08 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_punjabkesari_venkateshprasad_20261217_123308_604652_03_posted.png
+2026-12-17 12:33:09 | Compose tab closed; Firefox remains open.
+2026-12-17 12:33:10 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['punjabkesari', 'venkateshprasad'] cms=['SangmaConrad', 'DKShivakumar']
+2026-12-17 12:35:29 | START campaign='internsafar_cascade_to_colleges' handles=['PuneCityTraffic', 'diprharyana'] cms=['Dev_Fadnavis', 'NayabSainiBJP'] source='rotation 12 (prepared #312, key6.json)' chars=765
+2026-12-17 12:35:42 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_PuneCityTraffic_diprharyana_20261217_123541_855041_01_home_loaded.png
+2026-12-17 12:37:17 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_PuneCityTraffic_diprharyana_20261217_123715_971205_02_typed.png
+2026-12-17 12:37:20 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_PuneCityTraffic_diprharyana_20261217_123720_162230_03_posted.png
+2026-12-17 12:37:20 | Compose tab closed; Firefox remains open.
+2026-12-17 12:37:21 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['PuneCityTraffic', 'diprharyana'] cms=['Dev_Fadnavis', 'NayabSainiBJP']
+2026-12-17 12:39:09 | START campaign='internsafar_cascade_to_colleges' handles=['samrat4bjp', 'mssirsa'] cms=['SangmaConrad'] source='rotation 13 (prepared #321, key40.json)' chars=710
+2026-12-17 12:39:21 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_samrat4bjp_mssirsa_20261217_123921_108447_01_home_loaded.png
+2026-12-17 12:40:50 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_samrat4bjp_mssirsa_20261217_124050_331823_02_typed.png
+2026-12-17 12:40:52 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_samrat4bjp_mssirsa_20261217_124052_878228_03_posted.png
+2026-12-17 12:40:53 | Compose tab closed; Firefox remains open.
+2026-12-17 12:40:53 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['samrat4bjp', 'mssirsa'] cms=['SangmaConrad']
+2026-12-17 12:42:13 | START campaign='internsafar_cascade_to_colleges' handles=['vikasvaibhavips', 'my_rajasthan'] cms=['DrPramodPSawant', 'BhajanLalBjp'] source='rotation 14 (prepared #268, key18.json)' chars=732
+2026-12-17 12:42:22 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_vikasvaibhavips_my_rajasthan_20261217_124222_116761_01_home_loaded.png
+2026-12-17 12:43:55 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_vikasvaibhavips_my_rajasthan_20261217_124354_982099_02_typed.png
+2026-12-17 12:43:58 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_vikasvaibhavips_my_rajasthan_20261217_124358_347302_03_posted.png
+2026-12-17 12:43:58 | Compose tab closed; Firefox remains open.
+2026-12-17 12:43:58 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['vikasvaibhavips', 'my_rajasthan'] cms=['DrPramodPSawant', 'BhajanLalBjp']
+2026-12-17 12:45:47 | START campaign='internsafar_cascade_to_colleges' handles=['PMCPune', 'mofpedU'] cms=['SangmaConrad'] source='rotation 15 (prepared #315, key13.json)' chars=655
+2026-12-17 12:46:01 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_PMCPune_mofpedU_20261217_124600_233564_01_home_loaded.png
+2026-12-17 12:47:21 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_PMCPune_mofpedU_20261217_124721_231333_02_typed.png
+2026-12-17 12:47:25 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_PMCPune_mofpedU_20261217_124725_401072_03_posted.png
+2026-12-17 12:47:26 | Compose tab closed; Firefox remains open.
+2026-12-17 12:47:26 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['PMCPune', 'mofpedU'] cms=['SangmaConrad']
+2026-12-17 12:49:22 | START campaign='internsafar_cascade_to_colleges' handles=['CPIMKerala', 'DCPTrEastBCP'] cms=['vdsatheesan', 'DKShivakumar'] source='rotation 16 (prepared #322, key12.json)' chars=668
+2026-12-17 12:49:35 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_CPIMKerala_DCPTrEastBCP_20261217_124935_024524_01_home_loaded.png
+2026-12-17 12:50:58 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_CPIMKerala_DCPTrEastBCP_20261217_125058_096529_02_typed.png
+2026-12-17 12:51:01 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_CPIMKerala_DCPTrEastBCP_20261217_125101_195198_03_posted.png
+2026-12-17 12:51:01 | Compose tab closed; Firefox remains open.
+2026-12-17 12:51:01 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['CPIMKerala', 'DCPTrEastBCP'] cms=['vdsatheesan', 'DKShivakumar']
+2026-12-17 12:52:31 | START campaign='internsafar_cascade_to_colleges' handles=['DHFWKA', 'mohdept'] cms=['DKShivakumar', 'DrMohanYadav51'] source='rotation 17 (prepared #281, key21.json)' chars=576
+2026-12-17 12:52:44 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_DHFWKA_mohdept_20261217_125243_575584_01_home_loaded.png
+2026-12-17 12:53:57 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_DHFWKA_mohdept_20261217_125356_970073_02_typed.png
+2026-12-17 12:53:59 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_DHFWKA_mohdept_20261217_125359_441678_03_posted.png
+2026-12-17 12:53:59 | Compose tab closed; Firefox remains open.
+2026-12-17 12:53:59 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['DHFWKA', 'mohdept'] cms=['DKShivakumar', 'DrMohanYadav51']
+2026-12-17 12:55:12 | START campaign='internsafar_cascade_to_colleges' handles=['sumitamisra', 'Dayanidhi_Maran'] cms=['NayabSainiBJP'] source='rotation 18 (prepared #309, key2.json)' chars=827
+2026-12-17 12:55:22 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_sumitamisra_Dayanidhi_Maran_20261217_125522_395895_01_home_loaded.png
+2026-12-17 12:57:11 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_sumitamisra_Dayanidhi_Maran_20261217_125710_831491_02_typed.png
+2026-12-17 12:57:13 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_sumitamisra_Dayanidhi_Maran_20261217_125713_394367_03_posted.png
+2026-12-17 12:57:13 | Compose tab closed; Firefox remains open.
+2026-12-17 12:57:13 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['sumitamisra', 'Dayanidhi_Maran'] cms=['NayabSainiBJP']
+2026-12-17 12:58:26 | START campaign='internsafar_cascade_to_colleges' handles=['SwatiLakra_IPS', 'CommissionrGHMC'] cms=['revanth_anumula', 'SangmaConrad'] source='rotation 19 (prepared #287, key28.json)' chars=827
+2026-12-17 12:58:36 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_SwatiLakra_IPS_CommissionrGHMC_20261217_125836_241389_01_home_loaded.png
+2026-12-17 13:00:25 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_SwatiLakra_IPS_CommissionrGHMC_20261217_130024_637754_02_typed.png
+2026-12-17 13:00:28 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_SwatiLakra_IPS_CommissionrGHMC_20261217_130028_076754_03_posted.png
+2026-12-17 13:00:28 | Compose tab closed; Firefox remains open.
+2026-12-17 13:00:28 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['SwatiLakra_IPS', 'CommissionrGHMC'] cms=['revanth_anumula', 'SangmaConrad']
+2026-12-17 13:01:52 | START campaign='internsafar_cascade_to_colleges' handles=['mohol_murlidhar', 'TelanganaHealth'] cms=['revanth_anumula'] source='rotation 20 (prepared #298, key19.json)' chars=619
+2026-12-17 13:02:05 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_mohol_murlidhar_TelanganaHealth_20261217_130204_629888_01_home_loaded.png
+2026-12-17 13:03:27 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_mohol_murlidhar_TelanganaHealth_20261217_130326_985518_02_typed.png
+2026-12-17 13:03:30 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_mohol_murlidhar_TelanganaHealth_20261217_130330_515497_03_posted.png
+2026-12-17 13:03:30 | Compose tab closed; Firefox remains open.
+2026-12-17 13:03:30 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['mohol_murlidhar', 'TelanganaHealth'] cms=['revanth_anumula']
+2026-12-17 13:03:31 | OTHER STATES BATCH DONE campaign='internsafar_cascade_to_colleges' posted=10 failed=0
+2026-12-17 21:33:44 |   Port 2830 is closed. Skipping geckodriver hang.
+2026-12-17 21:33:44 | Firefox not responding on Marionette port. Cleaning up and launching via shortcut...
+2026-12-17 21:33:46 | Launching Firefox profile /Volumes/Seagate/Claudes/Twitter_Campaigns/firefox_profile (Marionette 2830)
+2026-12-17 21:33:54 |   Attached to existing Firefox (port 2830)
+2026-12-17 21:34:56 |   Attached to existing Firefox (port 2830)
+2026-12-17 21:36:39 |   Attached to existing Firefox (port 2830)
+2026-12-17 21:42:23 |   Attached to existing Firefox (port 2830)
+2026-12-17 21:44:08 |   Attached to existing Firefox (port 2830)
+2026-12-17 21:45:21 |   Attached to existing Firefox (port 2830)
+2026-12-17 21:46:02 |   Attached to existing Firefox (port 2830)
+2026-12-17 22:11:15 |   Attached to existing Firefox (port 2830)
+2026-12-17 22:13:21 |   Attached to existing Firefox (port 2830)
+2026-12-17 22:15:41 |   Attached to existing Firefox (port 2830)
+2026-12-17 22:15:57 |   Attached to existing Firefox (port 2830)
+2026-12-17 22:16:11 |   Attached to existing Firefox (port 2830)
+2026-12-17 22:16:32 |   Attached to existing Firefox (port 2830)
+2026-12-17 22:32:49 |   Attached to existing Firefox (port 2830)
+2026-12-17 22:42:13 |   Attached to existing Firefox (port 2830)
+2026-12-17 22:51:21 |   Attached to existing Firefox (port 2830)
+2026-12-17 22:51:24 |   Port 2830 is closed. Skipping geckodriver hang.
+2026-12-17 22:51:24 | Firefox not responding on Marionette port. Cleaning up and launching via shortcut...
+2026-12-17 22:51:26 | Launching Firefox profile /Volumes/Seagate/Claudes/Twitter_Campaigns/firefox_profile (Marionette 2830)
+2026-12-17 22:51:32 |   Attached to existing Firefox (port 2830)
+2026-12-17 22:59:23 |   Attached to existing Firefox (port 2830)
+2026-12-17 23:08:20 |   Attached to existing Firefox (port 2830)
+2026-12-17 23:15:56 |   Attached to existing Firefox (port 2830)
+2026-12-17 23:30:14 |   Attached to existing Firefox (port 2830)
+2026-12-17 23:38:07 |   Attached to existing Firefox (port 2830)
+2026-12-17 23:53:15 |   Attached to existing Firefox (port 2830)
+2026-12-18 00:03:04 |   Attached to existing Firefox (port 2830)
+2026-12-18 06:00:06 | START campaign='internsafar_cascade_to_colleges' handles=['IndiannavyMedia', 'MoF_Ethiopia'] cms=[] source='rotation 21 (prepared #270, key24.json)' chars=617
+2026-12-18 06:00:06 |   Port 2830 is closed. Skipping geckodriver hang.
+2026-12-18 06:00:06 | Firefox not responding on Marionette port. Cleaning up and launching via shortcut...
+2026-12-18 06:00:08 | Launching Firefox profile /Volumes/Seagate/Claudes/Twitter_Campaigns/firefox_profile (Marionette 2830)
+2026-12-18 06:00:16 |   Attached to existing Firefox (port 2830)
+2026-12-18 06:00:26 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_IndiannavyMedia_MoF_Ethiopia_20261218_060026_824276_01_home_loaded.png
+2026-12-18 06:01:49 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_IndiannavyMedia_MoF_Ethiopia_20261218_060148_926738_02_typed.png
+2026-12-18 06:01:52 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_IndiannavyMedia_MoF_Ethiopia_20261218_060152_408987_03_posted.png
+2026-12-18 06:01:52 | Compose tab closed; Firefox remains open.
+2026-12-18 06:01:53 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['IndiannavyMedia', 'MoF_Ethiopia'] cms=[]
+2026-12-18 06:04:22 | START campaign='internsafar_cascade_to_colleges' handles=['DrSandeepJSP', 'dgftindia'] cms=['ncbn'] source='rotation 22 (prepared #295, key28.json)' chars=654
+2026-12-18 06:04:32 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_DrSandeepJSP_dgftindia_20261218_060432_744666_01_home_loaded.png
+2026-12-18 06:05:59 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_DrSandeepJSP_dgftindia_20261218_060558_915362_02_typed.png
+2026-12-18 06:06:02 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_DrSandeepJSP_dgftindia_20261218_060602_394409_03_posted.png
+2026-12-18 06:06:02 | Compose tab closed; Firefox remains open.
+2026-12-18 06:06:03 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['DrSandeepJSP', 'dgftindia'] cms=['ncbn']
+2026-12-18 06:08:14 | START campaign='internsafar_cascade_to_colleges' handles=['BussyAnand', 'arvindgunasekar'] cms=['TVKVijayHQ'] source='rotation 23 (prepared #286, key25.json)' chars=643
+2026-12-18 06:08:24 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_BussyAnand_arvindgunasekar_20261218_060823_881833_01_home_loaded.png
+2026-12-18 06:09:46 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_BussyAnand_arvindgunasekar_20261218_060946_767741_02_typed.png
+2026-12-18 06:09:49 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_BussyAnand_arvindgunasekar_20261218_060949_321421_03_posted.png
+2026-12-18 06:09:49 | Compose tab closed; Firefox remains open.
+2026-12-18 06:09:50 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['BussyAnand', 'arvindgunasekar'] cms=['TVKVijayHQ']
+2026-12-18 06:11:48 | START campaign='internsafar_cascade_to_colleges' handles=['DC_Ranchi', 'CseWhy'] cms=['HemantSorenJMM', 'vishnudsai'] source='rotation 24 (prepared #283, key4.json)' chars=711
+2026-12-18 06:11:59 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_DC_Ranchi_CseWhy_20261218_061159_513080_01_home_loaded.png
+2026-12-18 06:13:28 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_DC_Ranchi_CseWhy_20261218_061328_050136_02_typed.png
+2026-12-18 06:13:31 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_DC_Ranchi_CseWhy_20261218_061331_067938_03_posted.png
+2026-12-18 06:13:31 | Compose tab closed; Firefox remains open.
+2026-12-18 06:13:31 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['DC_Ranchi', 'CseWhy'] cms=['HemantSorenJMM', 'vishnudsai']
+2026-12-18 06:16:01 | START campaign='internsafar_cascade_to_colleges' handles=['SCRailwayIndia', 'vijaita'] cms=['revanth_anumula', 'Neiphiu_Rio'] source='rotation 25 (prepared #301, key28.json)' chars=691
+2026-12-18 06:16:10 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_SCRailwayIndia_vijaita_20261218_061609_643787_01_home_loaded.png
+2026-12-18 06:17:37 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_SCRailwayIndia_vijaita_20261218_061736_944721_02_typed.png
+2026-12-18 06:17:39 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_SCRailwayIndia_vijaita_20261218_061739_634557_03_posted.png
+2026-12-18 06:17:39 | Compose tab closed; Firefox remains open.
+2026-12-18 06:17:40 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['SCRailwayIndia', 'vijaita'] cms=['revanth_anumula', 'Neiphiu_Rio']
+2026-12-18 06:19:52 | START campaign='internsafar_cascade_to_colleges' handles=['IndianaFootball', 'VijayKrSinhaBih'] cms=['samrat4bjp'] source='rotation 26 (prepared #299, key1.json)' chars=682
+2026-12-18 06:20:02 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_IndianaFootball_VijayKrSinhaBih_20261218_062002_419052_01_home_loaded.png
+2026-12-18 06:21:25 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_IndianaFootball_VijayKrSinhaBih_20261218_062125_712937_02_typed.png
+2026-12-18 06:21:28 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_IndianaFootball_VijayKrSinhaBih_20261218_062128_647699_03_posted.png
+2026-12-18 06:21:28 | Compose tab closed; Firefox remains open.
+2026-12-18 06:21:29 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['IndianaFootball', 'VijayKrSinhaBih'] cms=['samrat4bjp']
+2026-12-18 06:22:47 | START campaign='internsafar_cascade_to_colleges' handles=['PTUshaOfficial', 'aviralbhat'] cms=['SangmaConrad', 'TVKVijayHQ'] source='rotation 27 (prepared #280, key13.json)' chars=717
+2026-12-18 06:22:59 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_PTUshaOfficial_aviralbhat_20261218_062259_005295_01_home_loaded.png
+2026-12-18 06:24:28 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_PTUshaOfficial_aviralbhat_20261218_062428_088364_02_typed.png
+2026-12-18 06:24:31 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_PTUshaOfficial_aviralbhat_20261218_062430_968890_03_posted.png
+2026-12-18 06:24:31 | Compose tab closed; Firefox remains open.
+2026-12-18 06:24:31 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['PTUshaOfficial', 'aviralbhat'] cms=['SangmaConrad', 'TVKVijayHQ']
+2026-12-18 06:26:25 | START campaign='internsafar_cascade_to_colleges' handles=['basicshiksha_up', 'DrParameshwara'] cms=['myogiadityanath', 'DKShivakumar'] source='rotation 28 (prepared #300, key21.json)' chars=676
+2026-12-18 06:26:37 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_basicshiksha_up_DrParameshwara_20261218_062637_290985_01_home_loaded.png
+2026-12-18 06:28:00 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_basicshiksha_up_DrParameshwara_20261218_062800_434443_02_typed.png
+2026-12-18 06:28:03 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_basicshiksha_up_DrParameshwara_20261218_062803_727742_03_posted.png
+2026-12-18 06:28:03 | Compose tab closed; Firefox remains open.
+2026-12-18 06:28:04 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['basicshiksha_up', 'DrParameshwara'] cms=['myogiadityanath', 'DKShivakumar']
+2026-12-18 06:30:20 | START campaign='internsafar_cascade_to_colleges' handles=['emofficeup', 'sports_odisha'] cms=['myogiadityanath', 'MohanMOdisha'] source='rotation 29 (prepared #314, key31.json)' chars=693
+2026-12-18 06:30:29 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_emofficeup_sports_odisha_20261218_063029_510509_01_home_loaded.png
+2026-12-18 06:31:56 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_emofficeup_sports_odisha_20261218_063156_043512_02_typed.png
+2026-12-18 06:31:58 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_emofficeup_sports_odisha_20261218_063158_179481_03_posted.png
+2026-12-18 06:31:58 | Compose tab closed; Firefox remains open.
+2026-12-18 06:31:58 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['emofficeup', 'sports_odisha'] cms=['myogiadityanath', 'MohanMOdisha']
+2026-12-18 06:33:32 | START campaign='internsafar_cascade_to_colleges' handles=['JamaicaConstab', 'TOIBengaluru'] cms=['ncbn'] source='rotation 30 (prepared #289, key4.json)' chars=624
+2026-12-18 06:33:43 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_JamaicaConstab_TOIBengaluru_20261218_063342_908547_01_home_loaded.png
+2026-12-18 06:34:59 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_JamaicaConstab_TOIBengaluru_20261218_063459_709603_02_typed.png
+2026-12-18 06:35:01 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_JamaicaConstab_TOIBengaluru_20261218_063501_757531_03_posted.png
+2026-12-18 06:35:01 | Compose tab closed; Firefox remains open.
+2026-12-18 06:35:02 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['JamaicaConstab', 'TOIBengaluru'] cms=['ncbn']
+2026-12-18 06:35:02 | OTHER STATES BATCH DONE campaign='internsafar_cascade_to_colleges' posted=10 failed=0
+2026-12-18 18:28:43 | [pmc_parking] angle: a request to mark a no-parking zone and keep the crossroad clear; wording: DeepSeek
+2026-12-18 18:28:43 | [pmc_parking] DeepSeek (wording rotates daily), date added
+2026-12-18 18:28:45 | [pmc_parking] draft (deepseek, 261 chars): @PMCPune @CPPuneCity Vehicles parked at the crossroad near Hadapsar railway station encroach on the road, leaving it too narrow; two cars cannot cross and deadlock. Please mark a no-parking zone and keep the crossroad clear. #Hadapsar #PuneTraffic (18 Dec 2026)
+2026-12-18 18:34:58 |   Port 2830 is closed. Skipping geckodriver hang.
+2026-12-18 18:34:59 | Firefox not responding on Marionette port. Cleaning up and launching via shortcut...
+2026-12-18 18:35:01 | Launching Firefox profile /Volumes/Seagate/Claudes/Twitter_Campaigns/firefox_profile (Marionette 2830)
+2026-12-18 18:35:08 |   Attached to existing Firefox (port 2830)
+2026-12-18 18:45:35 |   Port 2830 is closed. Skipping geckodriver hang.
+2026-12-18 18:45:35 | Firefox not responding on Marionette port. Cleaning up and launching via shortcut...
+2026-12-18 18:45:37 | Launching Firefox profile /Volumes/Seagate/Claudes/Twitter_Campaigns/firefox_profile (Marionette 2830)
+2026-12-18 18:45:45 |   Attached to existing Firefox (port 2830)
+2026-12-18 18:49:48 |   Attached to existing Firefox (port 2830)
+2026-12-18 22:15:07 | [msedcl] angle: a request for a tariff review and relief for consumers; NVIDIA keys available 41, trying 5 at random
+2026-12-18 22:15:07 | [msedcl]   NVIDIA key 1/5 (key31.json) failed: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authorization failed'}
+2026-12-18 22:15:07 | [msedcl]   waiting 28 s before the next key
+2026-12-18 22:15:35 | [msedcl]   NVIDIA key 2/5 (key19.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'cGrl2K0hlvdLxYZNR3AEn
+2026-12-18 22:15:35 | [msedcl]   waiting 25 s before the next key
+2026-12-18 22:16:01 | [msedcl]   NVIDIA key 3/5 (key30.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'cGrl2K0hlvdLxYZNR3AEn
+2026-12-18 22:16:01 | [msedcl]   waiting 24 s before the next key
+2026-12-18 22:16:25 | [msedcl]   NVIDIA key 4/5 (key16.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'cGrl2K0hlvdLxYZNR3AEn
+2026-12-18 22:16:25 | [msedcl]   waiting 35 s before the next key
+2026-12-18 22:17:01 | [msedcl]   NVIDIA key 5/5 (key25.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'cGrl2K0hlvdLxYZNR3AEn
+2026-12-18 22:17:01 | [msedcl] all NVIDIA keys tried failed - DeepSeek, date added
+2026-12-18 22:17:02 | [msedcl] draft (deepseek, 240 chars): @MSEDCL Maharashtra's power rates are the highest in India compared with any other state. As an ordinary consumer, I request a transparent tariff review and meaningful relief in the upcoming revision. #PowerTariff #Mahavitaran (18 Dec 2026)
+2026-12-18 22:17:02 | [msedcl] launching Brave (profile brave_profile_appkiaawaz, port 9230)
+2026-12-18 22:17:18 | [msedcl] logged in as @AppkiAawaz
+2026-12-18 22:17:57 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/msedcl_20261218_20261218_221756_622633_01_typed.png
+2026-12-18 22:17:59 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/msedcl_20261218_20261218_221758_898004_02_posted.png
+2026-12-18 22:18:06 | [msedcl] msedcl tweet posted
+2026-12-18 22:20:17 | [pmc] angle: the road is choked every time a train arrives and passengers spill onto the road; wording: DeepSeek
+2026-12-18 22:20:18 | [pmc] DeepSeek (wording rotates daily), date added
+2026-12-18 22:20:19 | [pmc] draft (deepseek, 224 chars): @PMCPune @CPPuneCity Outside Hadapsar railway station, every train arrival sends passengers onto the road, choking traffic completely. Repeated complaints have brought no fix. Please act. #Hadapsar #PuneTraffic (18 Dec 2026)
+2026-12-18 22:20:19 | [pmc] launching Brave (profile brave_profile_appkiaawaz, port 9230)
+2026-12-18 22:20:32 | [pmc] logged in as @AppkiAawaz
+2026-12-18 22:21:05 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/pmc_20261218_20261218_222104_291990_01_typed.png
+2026-12-18 22:21:14 | [pmc] ERROR: pmc tweet not posted: box holds 0/224 chars, not the exact tweet - not posted
+2026-12-18 22:23:31 | [pmc_parking] angle: pedestrians and station passengers squeezed between parked vehicles and moving traffic; wording: DeepSeek
+2026-12-18 22:23:32 | [pmc_parking] DeepSeek (wording rotates daily), date added
+2026-12-18 22:23:33 | [pmc_parking] draft (deepseek, 263 chars): @PMCPune @CPPuneCity At the crossroad near Hadapsar railway station, parked vehicles encroach on the road, squeezing pedestrians and passengers between them and moving traffic. Please act against this parking and encroachment. #Hadapsar #PuneTraffic (18 Dec 2026)
+2026-12-18 22:23:33 | [pmc_parking] launching Brave (profile brave_profile_appkiaawaz, port 9230)
+2026-12-18 22:23:47 | [pmc_parking] logged in as @AppkiAawaz
+2026-12-18 22:24:01 | [pmc_parking] composer already holds text - clearing it
+2026-12-18 22:24:39 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/pmc_parking_20261218_20261218_222438_543075_01_typed.png
+2026-12-18 22:24:49 | [pmc_parking] ERROR: pmc_parking tweet not posted: box holds 0/263 chars, not the exact tweet - not posted
+2026-12-18 22:25:57 | [mygate] angle: a simple setting: approvals only by the resident, never by the guard; wording: DeepSeek
+2026-12-18 22:25:57 | [mygate] DeepSeek (wording rotates daily), date added
+2026-12-18 22:26:00 | [mygate] draft (deepseek, 251 chars): @MyGate_com Feature request from Venkatesh Flora, Mundhwa, Pune 411036: please add a setting so only the resident can approve entry, never the guard. Some approvals have happened without the resident wanting them. #MyGate #FeatureRequest (18 Dec 2026)
+2026-12-18 22:26:00 | [mygate] launching Brave (profile brave_profile_appkiaawaz, port 9230)
+2026-12-18 22:26:11 | [mygate] logged in as @AppkiAawaz
+2026-12-18 22:26:50 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/mygate_20261218_20261218_222649_486341_01_typed.png
+2026-12-18 22:26:57 | [mygate] ERROR: mygate tweet not posted: box holds 0/251 chars, not the exact tweet - not posted
+2026-12-18 22:36:27 | [pmc] angle: the road is choked every time a train arrives and passengers spill onto the road; wording: DeepSeek
+2026-12-18 22:36:27 | [pmc] DeepSeek (wording rotates daily), date added
+2026-12-18 22:36:28 | [pmc] draft (deepseek, 234 chars): @PMCPune @CPPuneCity Outside Hadapsar station, passengers spilling onto the road as each train arrives chokes traffic completely. Repeated complaints, no action. Please fix this. #HadapsarStation #PuneTraffic #RoadSafety (18 Dec 2026)
+2026-12-18 22:36:28 | [pmc] launching Brave (profile brave_profile_appkiaawaz, port 9230)
+2026-12-18 22:36:44 | [pmc] logged in as @AppkiAawaz
+2026-12-18 22:37:29 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/pmc_20261218_20261218_223729_611496_01_typed.png
+2026-12-18 22:37:32 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/pmc_20261218_20261218_223732_637724_02_posted.png
+2026-12-18 22:37:39 | [pmc] pmc tweet posted
+2026-12-18 22:39:51 | [pmc_parking] angle: cars and two-wheelers parked on both sides of the crossroad leave only a single narrow lane; wording: DeepSeek
+2026-12-18 22:39:51 | [pmc_parking] DeepSeek (wording rotates daily), date added
+2026-12-18 22:39:52 | [pmc_parking] draft (deepseek, 263 chars): @PMCPune @CPPuneCity Cars and two-wheelers parked on both sides of the crossroad near Hadapsar railway station leave only a single narrow lane; two cars meeting there deadlock. Please act against this parking and encroachment. #Hadapsar #PuneTraffic (18 Dec 2026)
+2026-12-18 22:39:52 | [pmc_parking] launching Brave (profile brave_profile_appkiaawaz, port 9230)
+2026-12-18 22:40:07 | [pmc_parking] logged in as @AppkiAawaz
+2026-12-18 22:40:21 | [pmc_parking] composer already holds text - clearing it
+2026-12-18 22:40:57 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/pmc_parking_20261218_20261218_224057_366464_01_typed.png
+2026-12-18 22:41:01 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/pmc_parking_20261218_20261218_224101_633144_02_posted.png
+2026-12-18 22:41:12 | [pmc_parking] pmc_parking tweet posted
+2026-12-18 22:43:00 | [mygate] angle: the safety risk when security approves a visitor the resident did not expect; wording: DeepSeek
+2026-12-18 22:43:00 | [mygate] DeepSeek (wording rotates daily), date added
+2026-12-18 22:43:04 | [mygate] draft (deepseek, 258 chars): @MyGate_com Feature request from Venkatesh Flora, Pune 411036: please add a setting so guards cannot approve entry on a resident's behalf, only the resident can. Unapproved entries are a safety risk when a visitor is unexpected. #FeatureRequest (18 Dec 2026)
+2026-12-18 22:43:04 | [mygate] launching Brave (profile brave_profile_appkiaawaz, port 9230)
+2026-12-18 22:43:19 | [mygate] logged in as @AppkiAawaz
+2026-12-18 22:44:07 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/mygate_20261218_20261218_224407_683339_01_typed.png
+2026-12-18 22:44:10 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/mygate_20261218_20261218_224410_541726_02_posted.png
+2026-12-18 22:44:17 | [mygate] mygate tweet posted
+2026-12-19 22:15:06 | [msedcl] angle: small shops and small businesses struggling with power costs; NVIDIA keys available 41, trying 5 at random
+2026-12-19 22:15:07 | [msedcl]   NVIDIA key 1/5 (key34.json) failed: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authorization failed'}
+2026-12-19 22:15:07 | [msedcl]   waiting 21 s before the next key
+2026-12-19 22:15:28 | [msedcl]   NVIDIA key 2/5 (key1.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'xQq2AcnLOnf3SR7LTP7PI
+2026-12-19 22:15:28 | [msedcl]   waiting 42 s before the next key
+2026-12-19 22:16:10 | [msedcl]   NVIDIA key 3/5 (key13.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'cGrl2K0hlvdLxYZNR3AEn
+2026-12-19 22:16:10 | [msedcl]   waiting 23 s before the next key
+2026-12-19 22:16:33 | [msedcl]   NVIDIA key 4/5 (key40.json) failed: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authorization failed'}
+2026-12-19 22:16:33 | [msedcl]   waiting 22 s before the next key
+2026-12-19 22:16:56 | [msedcl]   NVIDIA key 5/5 (key38.json) failed: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authorization failed'}
+2026-12-19 22:16:56 | [msedcl] all NVIDIA keys tried failed - DeepSeek, date added
+2026-12-19 22:16:57 | [msedcl] draft (deepseek, 261 chars): @MSEDCL Small shops and small businesses in Maharashtra are struggling with power costs, as our rates remain the highest in India compared with any other state. Please review the tariff and provide relief to small enterprises. #PowerTariff #MSEDCL (19 Dec 2026)
+2026-12-19 22:16:57 | [msedcl] launching Brave (profile brave_profile_appkiaawaz, port 9230)
+2026-12-19 22:17:16 | [msedcl] logged in as @AppkiAawaz
+2026-12-19 22:18:07 | [msedcl] typing did not reach the box (attempt 1) - trying once more
+2026-12-19 22:18:50 | [msedcl] typing did not reach the box (attempt 2) - trying once more
+2026-12-19 22:18:57 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/msedcl_20261219_20261219_221857_407543_01_typed.png
+2026-12-19 22:19:06 | [msedcl] ERROR: msedcl tweet not posted: box holds 0/261 chars, not the exact tweet - not posted
+2026-12-19 22:21:39 | [pmc] angle: autos, cabs and private cars parked on the road outside the station; wording: DeepSeek
+2026-12-19 22:21:39 | [pmc] DeepSeek (wording rotates daily), date added
+2026-12-19 22:21:39 | [pmc] draft (deepseek, 221 chars): @PMCPune @CPPuneCity Outside Hadapsar station, autos, cabs and private cars parked on the road choke traffic when trains arrive. Repeated complaints, no action. Please act. #Hadapsar #PuneTraffic #RoadSafety (19 Dec 2026)
+2026-12-19 22:21:39 | [pmc] launching Brave (profile brave_profile_appkiaawaz, port 9230)
+2026-12-19 22:21:55 | [pmc] logged in as @AppkiAawaz
+2026-12-19 22:22:39 | [pmc] typing did not reach the box (attempt 1) - trying once more
+2026-12-19 22:23:15 | [pmc] typing did not reach the box (attempt 2) - trying once more
+2026-12-19 22:23:21 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/pmc_20261219_20261219_222320_772880_01_typed.png
+2026-12-19 22:23:30 | [pmc] ERROR: pmc tweet not posted: box holds 0/221 chars, not the exact tweet - not posted
+2026-12-19 22:25:26 | [pmc_parking] angle: two cars coming from opposite sides get stuck face to face and neither can move; wording: DeepSeek
+2026-12-19 22:25:26 | [pmc_parking] DeepSeek (wording rotates daily), date added
+2026-12-19 22:25:27 | [pmc_parking] draft (deepseek, 267 chars): @PMCPune @CPPuneCity Near Hadapsar railway station crossroad, cars parked on the road narrow it so much that two cars approaching from opposite sides get stuck face to face and neither can move. Please act against the parking and encroachment. #Hadapsar (19 Dec 2026)
+2026-12-19 22:25:27 | [pmc_parking] launching Brave (profile brave_profile_appkiaawaz, port 9230)
+2026-12-19 22:25:43 | [pmc_parking] logged in as @AppkiAawaz
+2026-12-19 22:26:33 | [pmc_parking] typing did not reach the box (attempt 1) - trying once more
+2026-12-19 22:27:15 | [pmc_parking] typing did not reach the box (attempt 2) - trying once more
+2026-12-19 22:27:22 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/pmc_parking_20261219_20261219_222721_406896_01_typed.png
+2026-12-19 22:27:32 | [pmc_parking] ERROR: pmc_parking tweet not posted: box holds 0/267 chars, not the exact tweet - not posted
+2026-12-19 22:30:01 | [mygate] angle: families with children and senior citizens at home; wording: DeepSeek
+2026-12-19 22:30:01 | [mygate] DeepSeek (wording rotates daily), date added
+2026-12-19 22:30:03 | [mygate] draft (deepseek, 245 chars): @MyGate_com Feature request for Venkatesh Flora, Pune 411036: add a setting where only the resident can approve entry, not the guard. With children and senior citizens at home, this control matters. #FeatureRequest #SocietySecurity (19 Dec 2026)
+2026-12-19 22:30:03 | [mygate] launching Brave (profile brave_profile_appkiaawaz, port 9230)
+2026-12-19 22:30:21 | [mygate] logged in as @AppkiAawaz
+2026-12-19 22:30:34 | [mygate] composer already holds text - clearing it
+2026-12-19 22:31:10 | [mygate] typing did not reach the box (attempt 1) - trying once more
+2026-12-19 22:31:52 | [mygate] typing did not reach the box (attempt 2) - trying once more
+2026-12-19 22:31:58 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/mygate_20261219_20261219_223157_827643_01_typed.png
+2026-12-19 22:32:08 | [mygate] ERROR: mygate tweet not posted: box holds 0/245 chars, not the exact tweet - not posted
