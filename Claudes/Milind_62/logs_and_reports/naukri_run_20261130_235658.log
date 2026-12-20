@@ -1,0 +1,28 @@
+2026-11-30 23:56:58,874 - INFO - Run log file: E:\Claudes\Milind_62\logs_and_reports\naukri_run_20261130_235658.log
+
+2026-11-30 23:56:58,874 - INFO - Starting Naukri Jobs Automation (Milind / Firefox)...
+
+2026-11-30 23:56:58,875 - INFO - 🔊 VERBAL AUDIO ALERT: Starting Automation Run
+
+2026-11-30 23:57:00,196 - INFO - Loaded Milind Naukri config from E:\Claudes\Milind_62\config\naukri_config.json
+
+2026-11-30 23:57:05,111 - INFO - Successfully loaded CV text for AI form filling.
+
+2026-11-30 23:57:05,113 - INFO - Firefox Marionette already listening on port 2828; attaching.
+
+2026-11-30 23:57:11,879 - INFO - Attached Selenium to Firefox (Marionette 2828).
+
+2026-11-30 23:57:11,879 - INFO - Opening fresh tab for Naukri: https://www.naukri.com/mnjuser/homepage
+
+2026-11-30 23:57:11,899 - ERROR - Failed during execution: list index out of range
+Traceback (most recent call last):
+  File "E:\Claudes\Milind_62\src\naukri_apply_jobs.py", line 387, in main
+    driver.switch_to.window(driver.window_handles[-1])
+                            ~~~~~~~~~~~~~~~~~~~~~^^^^
+IndexError: list index out of range
+2026-11-30 23:57:11,902 - INFO - Automation finished. Leaving browser open for launcher cleanup.
+
+2026-11-30 23:57:11,911 - INFO - Sending report email via Gmail SMTP to Milind <milindprofession@gmail.com>...
+
+2026-11-30 23:57:17,222 - INFO - Report email sent: 'Naukri Milind Automation Cycle Completed - Applied to 0 - 2026-11-30 23:57'
+

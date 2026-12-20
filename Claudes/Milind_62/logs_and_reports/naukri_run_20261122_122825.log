@@ -1,0 +1,150 @@
+2026-11-22 12:28:25,966 - INFO - Run log file: E:\Claudes\Milind\logs_and_reports\naukri_run_20261122_122825.log
+
+2026-11-22 12:28:25,967 - INFO - Starting Naukri Jobs Automation (Milind / Firefox)...
+
+2026-11-22 12:28:25,967 - INFO - 🔊 VERBAL AUDIO ALERT: Starting Automation Run
+
+2026-11-22 12:28:27,184 - INFO - Loaded Milind Naukri config from E:\Claudes\Milind\config\naukri_config.json
+
+2026-11-22 12:28:30,481 - INFO - Successfully loaded CV text for AI form filling.
+
+2026-11-22 12:28:30,484 - INFO - Firefox Marionette already listening on port 2828; attaching.
+
+2026-11-22 12:28:36,482 - INFO - Attached Selenium to Firefox (Marionette 2828).
+
+2026-11-22 12:28:36,482 - INFO - Opening fresh tab for Naukri: https://www.naukri.com/mnjuser/homepage
+
+2026-11-22 12:28:43,595 - INFO - Waiting for page to load...
+
+2026-11-22 12:28:48,611 - INFO - Already logged in. Proceeding...
+
+2026-11-22 12:28:48,629 - INFO - Setting: Applying up to 30 jobs per cycle.
+
+2026-11-22 12:28:48,629 - INFO - Setting: First 10 technically applicable in-portal (Naukri Apply) jobs will be applied irrespective of suitability/match percentage.
+
+2026-11-22 12:28:48,630 - INFO - Using 5/20 random Milind Search Keywords this cycle: ['HR Director', 'General Manager HR', 'Country Manager HR', 'AVP HR', 'VP Human Resources']
+
+2026-11-22 12:28:48,636 - INFO - 
+    ============================================================
+
+2026-11-22 12:28:48,636 - INFO - 🔍 SEARCH COMBINATION [2/5]: 'General Manager HR'
+
+2026-11-22 12:28:48,637 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 1
+
+2026-11-22 12:28:48,637 - INFO - ============================================================
+
+2026-11-22 12:28:48,637 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 1 for General Manager HR
+
+2026-11-22 12:28:49,069 - INFO - 🌐 Navigating to Target Page 1: https://www.naukri.com/general-manager-hr-jobs?k=%22General%20Manager%20HR%22&experience=10&sort=date
+
+2026-11-22 12:29:19,686 - WARNING - Genuine end-of-results on Page 1 for 'General Manager HR'. Resetting to Page 1.
+
+2026-11-22 12:29:19,686 - INFO - 🔊 VERBAL AUDIO ALERT: End of results for General Manager HR. Resetting to Page 1.
+
+2026-11-22 12:29:20,205 - INFO - Loaded Page 1 (no pagination widget)
+
+2026-11-22 12:29:20,211 - INFO - Combination 'General Manager HR' - Page 1: Found 0 total job cards.
+
+2026-11-22 12:29:20,211 - INFO - Combination 'General Manager HR' - Page 1: Extracted 0 suitable job URLs to process.
+
+2026-11-22 12:29:20,324 - INFO - 📄 PAGE ADVANCED EARLY: 'General Manager HR' Page 1 -> next cycle Page 2
+
+2026-11-22 12:29:20,324 - INFO - PAGE COMPLETED: 'General Manager HR' Page 1 (Page 1 of 10) done -> next cycle starts Page 2
+
+2026-11-22 12:29:20,324 - INFO - 
+    ============================================================
+
+2026-11-22 12:29:20,324 - INFO - 🔍 SEARCH COMBINATION [2/5]: 'General Manager HR'
+
+2026-11-22 12:29:20,325 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 2
+
+2026-11-22 12:29:20,325 - INFO - ============================================================
+
+2026-11-22 12:29:20,325 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 2 for General Manager HR
+
+2026-11-22 12:29:20,785 - INFO - 🌐 Navigating to Target Page 2: https://www.naukri.com/general-manager-hr-jobs-2?k=%22General%20Manager%20HR%22&experience=10&sort=date
+
+2026-11-22 12:29:37,025 - ERROR - Failed during execution: Message: Browsing context has been discarded
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchWindowError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:781:5
+assert.that/<@chrome://remote/content/shared/webdriver/Assert.sys.mjs:581:13
+assert.open@chrome://remote/content/shared/webdriver/Assert.sys.mjs:169:4
+getPageSource@chrome://remote/content/marionette/driver.sys.mjs:1894:17
+dispatch@chrome://remote/content/marionette/server.sys.mjs:317:49
+execute@chrome://remote/content/marionette/server.sys.mjs:289:16
+onPacket/<@chrome://remote/content/marionette/server.sys.mjs:262:20
+onPacket@chrome://remote/content/marionette/server.sys.mjs:263:9
+_onJSONObjectReady/<@chrome://remote/content/marionette/transport.sys.mjs:493:20
+
+Traceback (most recent call last):
+  File "E:\Claudes\Milind\src\naukri_apply_jobs.py", line 567, in main
+    WebDriverWait(driver, 25).until(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        EC.presence_of_element_located((By.XPATH, "//div[contains(@class, 'srp-jobtuple-wrapper') or contains(@class, 'jobTuple')] | //a[contains(@class, 'title') or contains(@href, 'job-listings')]"))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\support\wait.py", line 129, in until
+    value = method(self._driver)
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 104, in _predicate
+    return driver.find_element(*locator)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 233, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchWindowException: Message: Browsing context has been discarded
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchWindowError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:781:5
+assert.that/<@chrome://remote/content/shared/webdriver/Assert.sys.mjs:581:13
+assert.open@chrome://remote/content/shared/webdriver/Assert.sys.mjs:169:4
+findElement@chrome://remote/content/marionette/driver.sys.mjs:1091:17
+dispatch@chrome://remote/content/marionette/server.sys.mjs:317:49
+execute@chrome://remote/content/marionette/server.sys.mjs:289:16
+onPacket/<@chrome://remote/content/marionette/server.sys.mjs:262:20
+onPacket@chrome://remote/content/marionette/server.sys.mjs:263:9
+_onJSONObjectReady/<@chrome://remote/content/marionette/transport.sys.mjs:493:20
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\Claudes\Milind\src\naukri_apply_jobs.py", line 572, in main
+    page_src = driver.page_source or ''
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 597, in page_source
+    return self.execute(Command.GET_PAGE_SOURCE)["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 233, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchWindowException: Message: Browsing context has been discarded
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+NoSuchWindowError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:781:5
+assert.that/<@chrome://remote/content/shared/webdriver/Assert.sys.mjs:581:13
+assert.open@chrome://remote/content/shared/webdriver/Assert.sys.mjs:169:4
+getPageSource@chrome://remote/content/marionette/driver.sys.mjs:1894:17
+dispatch@chrome://remote/content/marionette/server.sys.mjs:317:49
+execute@chrome://remote/content/marionette/server.sys.mjs:289:16
+onPacket/<@chrome://remote/content/marionette/server.sys.mjs:262:20
+onPacket@chrome://remote/content/marionette/server.sys.mjs:263:9
+_onJSONObjectReady/<@chrome://remote/content/marionette/transport.sys.mjs:493:20
+
+2026-11-22 12:29:37,157 - INFO - Automation finished. Leaving browser open for launcher cleanup.
+
+2026-11-22 12:29:37,553 - INFO - Sending report email via Gmail SMTP to Milind <milindprofession@gmail.com>...
+
+2026-11-22 12:29:40,768 - INFO - Report email sent: 'Naukri Milind Automation Cycle Completed - Applied to 0 - 2026-11-22 12:29'
+

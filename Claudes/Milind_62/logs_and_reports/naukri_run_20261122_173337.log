@@ -1,0 +1,1538 @@
+2026-11-22 17:33:37,423 - INFO - Run log file: E:\Claudes\Milind\logs_and_reports\naukri_run_20261122_173337.log
+
+2026-11-22 17:33:37,430 - INFO - Starting Naukri Jobs Automation (Milind / Firefox)...
+
+2026-11-22 17:33:37,430 - INFO - 🔊 VERBAL AUDIO ALERT: Starting Automation Run
+
+2026-11-22 17:33:39,074 - INFO - Loaded Milind Naukri config from E:\Claudes\Milind\config\naukri_config.json
+
+2026-11-22 17:33:51,670 - INFO - Successfully loaded CV text for AI form filling.
+
+2026-11-22 17:33:51,672 - INFO - Firefox Marionette already listening on port 2828; attaching.
+
+2026-11-22 17:34:03,150 - INFO - Attached Selenium to Firefox (Marionette 2828).
+
+2026-11-22 17:34:03,150 - INFO - Opening fresh tab for Naukri: https://www.naukri.com/mnjuser/homepage
+
+2026-11-22 17:34:10,616 - INFO - Waiting for page to load...
+
+2026-11-22 17:34:16,033 - INFO - Already logged in. Proceeding...
+
+2026-11-22 17:34:16,788 - INFO - Setting: Applying up to 30 jobs per cycle.
+
+2026-11-22 17:34:16,789 - INFO - Setting: First 10 technically applicable in-portal (Naukri Apply) jobs will be applied irrespective of suitability/match percentage.
+
+2026-11-22 17:34:16,789 - INFO - Using 5/20 random Milind Search Keywords this cycle: ['HR Head', 'Workforce Planning Head', 'CHRO', 'VP HR', 'Head HR']
+
+2026-11-22 17:34:16,793 - INFO - 
+    ============================================================
+
+2026-11-22 17:34:16,793 - INFO - 🔍 SEARCH COMBINATION [3/5]: 'CHRO'
+
+2026-11-22 17:34:16,793 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 1
+
+2026-11-22 17:34:16,794 - INFO - ============================================================
+
+2026-11-22 17:34:16,794 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 1 for CHRO
+
+2026-11-22 17:34:17,679 - INFO - 🌐 Navigating to Target Page 1: https://www.naukri.com/chro-jobs?k=CHRO&experience=10
+
+2026-11-22 17:34:28,547 - INFO - Confirmed UI Page: Page 1
+
+2026-11-22 17:34:28,893 - INFO - Combination 'CHRO' - Page 1: Found 20 total job cards.
+
+2026-11-22 17:34:35,086 - INFO - ❌ SKIPPED [Page 1/15 - 6.7%]: Definite Exclusion: 'Area Sales Manager' ('Area Sales Manager -GT')
+
+2026-11-22 17:34:48,930 - INFO - ❌ SKIPPED [Page 1/15 - 6.7%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a client-facing sales/relationship management role, not a senior HR l... ('Sr. Relationship Manager')
+
+2026-11-22 17:34:50,323 - INFO - ❌ SKIPPED [Page 1/15 - 6.7%]: AI Decision (UNSUITABLE): The Sr. Brand Executive role is a brand/marketing execution position, which is clearly outside Milin... ('Sr. Brand Executive')
+
+2026-11-22 17:34:51,569 - INFO - ❌ SKIPPED [Page 1/15 - 6.7%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — "Relationship Manager" is typically a sales/client-facing, quota-carrying rol... ('Relationship Manager')
+
+2026-11-22 17:34:54,409 - INFO - ❌ SKIPPED [Page 1/15 - 6.7%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a retail beauty sales/customer-facing advisor role, which is a clear ... ('Beauty Advisor')
+
+2026-11-22 17:34:54,519 - INFO - ❌ SKIPPED [Page 1/15 - 6.7%]: Definite Exclusion: 'Area Sales Manager' ('Area Sales Manager -GT')
+
+2026-11-22 17:34:54,644 - INFO - ❌ SKIPPED [Page 1/15 - 6.7%]: Definite Exclusion: 'Sales Manager' ('Enterprise Sales Manager')
+
+2026-11-22 17:34:56,827 - INFO - ❌ SKIPPED [Page 1/15 - 6.7%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a business development and strategic accounts sales role, which is a ... ('Manager or Senior Manager Business Development & Strategic Accounts')
+
+2026-11-22 17:34:59,649 - INFO - ❌ SKIPPED [Page 1/15 - 6.7%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — "Entrepreneur" is not an HR leadership role but a self-employment/venture-cre... ('Entrepreneur')
+
+2026-11-22 17:34:59,781 - INFO - ❌ SKIPPED [Page 1/15 - 6.7%]: Definite Exclusion: 'Business Development Manager' ('Business Development Manager')
+
+2026-11-22 17:34:59,947 - INFO - ❌ SKIPPED [Page 1/15 - 6.7%]: Definite Exclusion: 'Business Development Manager' ('Business Development Manager')
+
+2026-11-22 17:35:00,178 - INFO - ❌ SKIPPED [Page 1/15 - 6.7%]: Company Apply Limit Reached (4 times) ('Enterprise Sales Key Account Manager')
+
+2026-11-22 17:35:00,450 - INFO - ❌ SKIPPED [Page 1/15 - 6.7%]: Definite Exclusion: 'Sales Manager' ('Sales Manager Product & Channel Growth Manager')
+
+2026-11-22 17:35:00,556 - INFO - ❌ SKIPPED [Page 1/15 - 6.7%]: Definite Exclusion: 'Business Development Manager' ('Business Development Manager - IT Staffing')
+
+2026-11-22 17:35:02,408 - INFO - ⚡ FORCE-APPLY QUEUE [0/10 in-portal done]: keeping suitable 'Sr. Manager/AGM - HR Transformation & Analytics' (gatekeeper passed).
+
+2026-11-22 17:35:04,180 - INFO - ❌ SKIPPED [Page 1/15 - 6.7%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — Mutual Funds Dealer is a capital-markets/trading role requiring financial sec... ('Mutual Funds Dealer')
+
+2026-11-22 17:35:04,377 - INFO - ❌ SKIPPED [Page 1/15 - 6.7%]: Definite Exclusion: 'Business Development Manager' ('Business Development Manager | Female | Remote')
+
+2026-11-22 17:35:04,774 - INFO - ❌ SKIPPED [Page 1/15 - 6.7%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — "Entrepreneur" is not an HR leadership role but a self-employment/venture-cre... ('Entrepreneur')
+
+2026-11-22 17:35:07,768 - INFO - ❌ SKIPPED [Page 1/15 - 6.7%]: AI Decision (UNSUITABLE): Reason: This is a sales/business development role focused on revenue generation, which is clearly ou... ('Sr Manager/ Manager Business Development')
+
+2026-11-22 17:35:07,858 - INFO - ❌ SKIPPED [Page 1/15 - 6.7%]: Company Apply Limit Reached (7 times) ('People Consulting - OWT - Manager')
+
+2026-11-22 17:35:07,859 - INFO - Combination 'CHRO' - Page 1: Extracted 1 suitable job URLs to process.
+
+2026-11-22 17:35:08,147 - INFO - 📄 PAGE ADVANCED EARLY: 'CHRO' Page 1 -> next cycle Page 2
+
+2026-11-22 17:35:08,149 - INFO - [Page 1/15 - 6.7%] Navigating to job: https://www.naukri.com/job-listings-sr-manager-agm-hr-transformation-analytics-usv-mumbai-6-to-11-years-211126015365
+
+2026-11-22 17:35:08,150 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-sr-manager-agm-hr-transformation-analytics-usv-mumbai-6-to-11-years-211126015365
+
+2026-11-22 17:35:13,300 - INFO - ⚡ FORCE-APPLY [1/10]: suitable 'Sr. Manager/AGM - HR Transformation & Analytics' at 'USV' (gatekeeper passed).
+
+2026-11-22 17:35:13,345 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:35:13,346 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Sr. Manager/AGM - HR Transformation & Analytics
+
+2026-11-22 17:35:17,014 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:35:20,454 - INFO - New tab detected. Switching to it...
+
+2026-11-22 17:35:24,474 - INFO - External/Confirmation URL: https://www.naukri.com/mnjuser/homepage
+
+2026-11-22 17:35:24,477 - INFO - 🔗 EXTERNAL [Page 1/15 - 6.7%]: 3rd-party portal detected. Skipping.
+
+2026-11-22 17:35:27,580 - INFO - PAGE COMPLETED: 'CHRO' Page 1 (Page 1 of 3) done -> next cycle starts Page 2
+
+2026-11-22 17:35:27,581 - INFO - 
+    ============================================================
+
+2026-11-22 17:35:27,581 - INFO - 🔍 SEARCH COMBINATION [3/5]: 'CHRO'
+
+2026-11-22 17:35:27,581 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 2
+
+2026-11-22 17:35:27,582 - INFO - ============================================================
+
+2026-11-22 17:35:27,582 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 2 for CHRO
+
+2026-11-22 17:35:28,440 - INFO - 🌐 Navigating to Target Page 2: https://www.naukri.com/chro-jobs-2?k=CHRO&experience=10
+
+2026-11-22 17:35:35,615 - INFO - Confirmed UI Page: Page 2
+
+2026-11-22 17:35:35,626 - INFO - Combination 'CHRO' - Page 2: Found 20 total job cards.
+
+2026-11-22 17:35:35,832 - INFO - ❌ SKIPPED [Page 2/15 - 13.3%]: Definite Exclusion: 'Business Development Manager' ('Openings For Business Development Manager/Remote(Females only)')
+
+2026-11-22 17:35:38,567 - INFO - ⚡ FORCE-APPLY QUEUE [0/10 in-portal done]: keeping suitable 'Senior Manager - Compensation & Benefits' (gatekeeper passed).
+
+2026-11-22 17:35:40,560 - INFO - ❌ SKIPPED [Page 2/15 - 13.3%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a key accounts/client-facing sales role, which is a quota-carrying co... ('Sr Principal, Key Accounts')
+
+2026-11-22 17:35:40,637 - INFO - ❌ SKIPPED [Page 2/15 - 13.3%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a key accounts/client-facing sales role, which is a quota-carrying co... ('Sr Principal, Key Accounts')
+
+2026-11-22 17:35:40,714 - INFO - ❌ SKIPPED [Page 2/15 - 13.3%]: Company Excluded: 'Accenture' ('I&P- GN- Talent- Enterprise Operating Model - Consultant')
+
+2026-11-22 17:35:42,181 - INFO - ⚡ FORCE-APPLY QUEUE [0/10 in-portal done]: keeping suitable 'Chief Human Resource Officer' (gatekeeper passed).
+
+2026-11-22 17:35:45,479 - INFO - ⚡ FORCE-APPLY QUEUE [0/10 in-portal done]: keeping suitable 'Senior Manager - HR & Admin' (gatekeeper passed).
+
+2026-11-22 17:35:45,624 - INFO - ⚡ FORCE-APPLY QUEUE [0/10 in-portal done]: keeping suitable 'Manager-Talent Management' (gatekeeper passed).
+
+2026-11-22 17:35:46,098 - INFO - ❌ SKIPPED [Page 2/15 - 13.3%]: Definite Exclusion: 'Business Development Manager' ('Business Development Manager IT Staffing (New Client Acquisition)')
+
+2026-11-22 17:35:46,380 - INFO - ⚡ FORCE-APPLY QUEUE [0/10 in-portal done]: keeping suitable 'Assistant General Manager Talent Management' (gatekeeper passed).
+
+2026-11-22 17:35:48,237 - INFO - ❌ SKIPPED [Page 2/15 - 13.3%]: AI Decision (UNSUITABLE): Reason: This is a quota-carrying business development/sales role focused on winning HR clients, whic... ('SR Business Development Expert - HR')
+
+2026-11-22 17:35:48,415 - INFO - ❌ SKIPPED [Page 2/15 - 13.3%]: Company Apply Limit Reached (3 times) ('Enterprise Operating Model Manager')
+
+2026-11-22 17:35:50,004 - INFO - ❌ SKIPPED [Page 2/15 - 13.3%]: AI Decision (UNSUITABLE): This is a Customer Success role focused on FP&A/Supply Chain Planning, a functional domain role rath... ('Customer Success Business Partner (FP&A / Supply Chain Planning)')
+
+2026-11-22 17:35:51,599 - INFO - ⚡ FORCE-APPLY QUEUE [0/10 in-portal done]: keeping suitable 'Talent Acquisition Head / Recruitment Head - Vendor Empanelment' (gatekeeper passed).
+
+2026-11-22 17:35:51,703 - INFO - ⚡ FORCE-APPLY QUEUE [0/10 in-portal done]: keeping suitable 'Talent Management Manager' (gatekeeper passed).
+
+2026-11-22 17:35:53,397 - INFO - ❌ SKIPPED [Page 2/15 - 13.3%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a quota-carrying business development/sales hunting role, which is cl... ('BDM-Enterprise/SMB(Hunting role)-Female candidate')
+
+2026-11-22 17:35:56,827 - INFO - ❌ SKIPPED [Page 2/15 - 13.3%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — Customer Success Executive is an individual-contributor client-facing role, n... ('Customer Success Executive')
+
+2026-11-22 17:35:57,074 - INFO - ❌ SKIPPED [Page 2/15 - 13.3%]: Company Apply Limit Reached (4 times) ('Sales Manager')
+
+2026-11-22 17:35:57,455 - INFO - ❌ SKIPPED [Page 2/15 - 13.3%]: Definite Exclusion: 'Sales Manager' ('Sr. Sales Manager Enterprise - B2B SaaS - USA and India Markets')
+
+2026-11-22 17:36:00,529 - INFO - ❌ SKIPPED [Page 2/15 - 13.3%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — Consultant Sales is a quota-carrying sales role, which is clearly outside Mil... ('Consultant Sales')
+
+2026-11-22 17:36:00,529 - INFO - Combination 'CHRO' - Page 2: Extracted 7 suitable job URLs to process.
+
+2026-11-22 17:36:00,989 - INFO - 📄 PAGE ADVANCED EARLY: 'CHRO' Page 2 -> next cycle Page 3
+
+2026-11-22 17:36:00,990 - INFO - [Page 2/15 - 13.3%] Navigating to job: https://www.naukri.com/job-listings-senior-manager-compensation-benefits-ncdex-ltd-formerly-known-as-national-commodity-derivatives-exchange-mumbai-8-to-12-years-181126033988
+
+2026-11-22 17:36:00,991 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-senior-manager-compensation-benefits-ncdex-ltd-formerly-known-as-national-commodity-derivatives-exchange-mumbai-8-to-12-years-181126033988
+
+2026-11-22 17:36:06,865 - INFO - ⚡ FORCE-APPLY [1/10]: suitable 'Senior Manager - Compensation & Benefits' at 'NCDEX Ltd. (Formerly known as National Commodity & Derivatives Exchange)' (gatekeeper passed).
+
+2026-11-22 17:36:06,933 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:36:06,933 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Senior Manager - Compensation & Benefits
+
+2026-11-22 17:36:10,649 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:36:14,184 - INFO - ⚡ FORCE-APPLY progress: 1/10 in-portal applications completed.
+
+2026-11-22 17:36:14,184 - INFO - ✅ Submission successful (applied-internal). [Page 2/15 - 13.3%]
+
+2026-11-22 17:36:14,185 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 2/15 - 13.3%]: Senior Manager - Compensation & Benefits
+
+2026-11-22 17:36:14,678 - INFO - [Page 2/15 - 13.3%] Navigating to job: https://www.naukri.com/job-listings-chief-human-resource-officer-anna-group-of-companies-ernakulam-4-to-10-years-301224501790
+
+2026-11-22 17:36:14,679 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-chief-human-resource-officer-anna-group-of-companies-ernakulam-4-to-10-years-301224501790
+
+2026-11-22 17:36:19,755 - INFO - ⚡ FORCE-APPLY [2/10]: suitable 'Chief Human Resource Officer' at 'Anna Group' (gatekeeper passed).
+
+2026-11-22 17:36:19,778 - INFO - ❓ NO BUTTON [Page 2/15 - 13.3%]: No Apply button found. Skipping.
+
+2026-11-22 17:36:19,778 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Chief Human Resource Officer
+
+2026-11-22 17:36:20,615 - INFO - [Page 2/15 - 13.3%] Navigating to job: https://www.naukri.com/job-listings-senior-manager-hr-admin-anand-group-india-sanand-8-to-12-years-171126026251
+
+2026-11-22 17:36:20,616 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-senior-manager-hr-admin-anand-group-india-sanand-8-to-12-years-171126026251
+
+2026-11-22 17:36:25,861 - INFO - ⚡ FORCE-APPLY [2/10]: suitable 'Senior Manager - HR & Admin' at 'Anand Group India' (gatekeeper passed).
+
+2026-11-22 17:36:25,898 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:36:25,898 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Senior Manager - HR & Admin
+
+2026-11-22 17:36:29,580 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:36:33,119 - INFO - ⚡ FORCE-APPLY progress: 2/10 in-portal applications completed.
+
+2026-11-22 17:36:33,120 - INFO - ✅ Submission successful (applied-internal). [Page 2/15 - 13.3%]
+
+2026-11-22 17:36:33,120 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 2/15 - 13.3%]: Senior Manager - HR & Admin
+
+2026-11-22 17:36:33,637 - INFO - 
+
+2026-11-22 17:36:33,638 - INFO - [Page 2/15 - 13.3%] Navigating to job: https://www.naukri.com/job-listings-manager-talent-management-micro-plastics-bangalore-rural-bengaluru-10-to-15-years-111126033540
+
+2026-11-22 17:36:33,638 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-manager-talent-management-micro-plastics-bangalore-rural-bengaluru-10-to-15-years-111126033540
+
+2026-11-22 17:36:38,913 - INFO - ⚡ FORCE-APPLY [3/10]: suitable 'Manager-Talent Management' at 'Micro Plastics' (gatekeeper passed).
+
+2026-11-22 17:36:38,951 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:36:38,952 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Manager-Talent Management
+
+2026-11-22 17:36:42,747 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:36:46,108 - INFO - ⚡ FORCE-APPLY progress: 3/10 in-portal applications completed.
+
+2026-11-22 17:36:46,108 - INFO - ✅ Submission successful (applied-internal). [Page 2/15 - 13.3%]
+
+2026-11-22 17:36:46,108 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 2/15 - 13.3%]: Manager-Talent Management
+
+2026-11-22 17:36:46,659 - INFO - [Page 2/15 - 13.3%] Navigating to job: https://www.naukri.com/job-listings-assistant-general-manager-talent-management-placement-partners-bengaluru-10-to-13-years-251026004468
+
+2026-11-22 17:36:46,659 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-assistant-general-manager-talent-management-placement-partners-bengaluru-10-to-13-years-251026004468
+
+2026-11-22 17:36:51,746 - INFO - ⚡ FORCE-APPLY [4/10]: suitable 'Assistant General Manager Talent Management' at 'Placement Partners' (gatekeeper passed).
+
+2026-11-22 17:36:51,821 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:36:51,822 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Assistant General Manager Talent Management
+
+2026-11-22 17:36:55,409 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:36:58,803 - INFO - ⚡ FORCE-APPLY progress: 4/10 in-portal applications completed.
+
+2026-11-22 17:36:58,803 - INFO - ✅ Submission successful (applied-internal). [Page 2/15 - 13.3%]
+
+2026-11-22 17:36:58,803 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 2/15 - 13.3%]: Assistant General Manager Talent Management
+
+2026-11-22 17:36:59,268 - INFO - 
+
+2026-11-22 17:36:59,268 - INFO - [Page 2/15 - 13.3%] Navigating to job: https://www.naukri.com/job-listings-talent-acquisition-head-recruitment-head-vendor-empanelment-excelvana-delhi-ncr-8-to-13-years-161126009140
+
+2026-11-22 17:36:59,269 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-talent-acquisition-head-recruitment-head-vendor-empanelment-excelvana-delhi-ncr-8-to-13-years-161126009140
+
+2026-11-22 17:37:04,395 - INFO - ⚡ FORCE-APPLY [5/10]: suitable 'Talent Acquisition Head / Recruitment Head - Vendor Empanelment' at 'Excelvana Pvt. Ltd.' (gatekeeper passed).
+
+2026-11-22 17:37:04,430 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:37:04,430 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Talent Acquisition Head / Recruitment Head - Vendor Empanelment
+
+2026-11-22 17:37:08,176 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:37:11,695 - INFO - ⚡ FORCE-APPLY progress: 5/10 in-portal applications completed.
+
+2026-11-22 17:37:11,695 - INFO - ✅ Submission successful (applied-internal). [Page 2/15 - 13.3%]
+
+2026-11-22 17:37:11,695 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 2/15 - 13.3%]: Talent Acquisition Head / Recruitment Head - Vendor Empanelment
+
+2026-11-22 17:37:12,140 - INFO - [Page 2/15 - 13.3%] Navigating to job: https://www.naukri.com/job-listings-talent-management-manager-micro-plastics-bangalore-rural-bengaluru-8-to-12-years-311026011397
+
+2026-11-22 17:37:12,141 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-talent-management-manager-micro-plastics-bangalore-rural-bengaluru-8-to-12-years-311026011397
+
+2026-11-22 17:37:17,105 - INFO - ⚡ FORCE-APPLY [6/10]: suitable 'Talent Management Manager' at 'Micro Plastics' (gatekeeper passed).
+
+2026-11-22 17:37:17,156 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:37:17,156 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Talent Management Manager
+
+2026-11-22 17:37:20,631 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:37:24,240 - INFO - ⚡ FORCE-APPLY progress: 6/10 in-portal applications completed.
+
+2026-11-22 17:37:24,240 - INFO - ✅ Submission successful (applied-internal). [Page 2/15 - 13.3%]
+
+2026-11-22 17:37:24,240 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 2/15 - 13.3%]: Talent Management Manager
+
+2026-11-22 17:37:24,685 - INFO - 
+
+2026-11-22 17:37:24,686 - INFO - PAGE COMPLETED: 'CHRO' Page 2 (Page 2 of 3) done -> next cycle starts Page 3
+
+2026-11-22 17:37:24,687 - INFO - [94mProgress Update: Automation is 10% complete.[0m
+
+2026-11-22 17:37:24,687 - INFO - 🔊 VERBAL AUDIO ALERT: Automation is 10 percent complete
+
+2026-11-22 17:37:25,177 - INFO - 
+    ============================================================
+
+2026-11-22 17:37:25,177 - INFO - 🔍 SEARCH COMBINATION [3/5]: 'CHRO'
+
+2026-11-22 17:37:25,177 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 3
+
+2026-11-22 17:37:25,177 - INFO - ============================================================
+
+2026-11-22 17:37:25,178 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 3 for CHRO
+
+2026-11-22 17:37:25,671 - INFO - 🌐 Navigating to Target Page 3: https://www.naukri.com/chro-jobs-3?k=CHRO&experience=10
+
+2026-11-22 17:37:31,147 - INFO - Confirmed UI Page: Page 3
+
+2026-11-22 17:37:31,151 - INFO - Combination 'CHRO' - Page 3: Found 20 total job cards.
+
+2026-11-22 17:37:33,139 - INFO - ❌ SKIPPED [Page 3/15 - 20.0%]: AI Decision (UNSUITABLE): This is a sales quota-carrying business head role in employee benefits, not an HR leadership positio... ('Business Head (Sales) - Employee Benefits')
+
+2026-11-22 17:37:34,979 - INFO - ⚡ FORCE-APPLY QUEUE [6/10 in-portal done]: keeping suitable 'Employee Benefits Consulting Professional' (gatekeeper passed).
+
+2026-11-22 17:37:36,538 - INFO - ❌ SKIPPED [Page 3/15 - 20.0%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a customer success/account management role, not an HR leadership posi... ('Customer Success Executive, Strategic Accounts')
+
+2026-11-22 17:37:37,158 - INFO - ❌ SKIPPED [Page 3/15 - 20.0%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — Customer Success Executive is an individual-contributor client-facing role, n... ('Customer Success Executive')
+
+2026-11-22 17:37:39,553 - INFO - ⚡ FORCE-APPLY QUEUE [6/10 in-portal done]: keeping suitable 'Customer Success Leader (Global) - AI & Agentic HRMS' (gatekeeper passed).
+
+2026-11-22 17:37:41,193 - INFO - ❌ SKIPPED [Page 3/15 - 20.0%]: AI Decision (UNSUITABLE): This is a quota-carrying sales/business development role, which is clearly outside Milind's 20+ year... ('Business Development Representative - Strategic Accounts')
+
+2026-11-22 17:37:41,328 - INFO - ❌ SKIPPED [Page 3/15 - 20.0%]: AI Decision (UNSUITABLE): This is a quota-carrying sales/business development role, which is clearly outside Milind's 20+ year... ('Business Development Representative - Strategic Accounts')
+
+2026-11-22 17:37:43,162 - INFO - ⚡ FORCE-APPLY QUEUE [6/10 in-portal done]: keeping suitable 'Manager, IT BRM (HR)' (gatekeeper passed).
+
+2026-11-22 17:37:43,283 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Manager, IT BRM (HR)' @ 'Visteon' (same title+company already queued/handled this run).
+
+2026-11-22 17:37:44,993 - INFO - ⚡ FORCE-APPLY QUEUE [6/10 in-portal done]: keeping suitable 'Associate Lead Consultant' (gatekeeper passed).
+
+2026-11-22 17:37:46,596 - INFO - ⚡ FORCE-APPLY QUEUE [6/10 in-portal done]: keeping suitable 'B2B Manager Corporate Training' (gatekeeper passed).
+
+2026-11-22 17:37:47,987 - INFO - ❌ SKIPPED [Page 3/15 - 20.0%]: AI Decision (UNSUITABLE): Reason: An Executive Assistant role is an administrative support position, which is clearly junior a... ('Executive Assistant')
+
+2026-11-22 17:37:49,782 - INFO - ⚡ FORCE-APPLY QUEUE [6/10 in-portal done]: keeping suitable 'Client Engagement Manager' (gatekeeper passed).
+
+2026-11-22 17:37:49,884 - INFO - ❌ SKIPPED [Page 3/15 - 20.0%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — "Entrepreneur" is not an HR leadership role but a self-employment/venture-cre... ('Entrepreneur')
+
+2026-11-22 17:37:49,993 - INFO - ❌ SKIPPED [Page 3/15 - 20.0%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — "Entrepreneur" is not an HR leadership role but a self-employment/venture-cre... ('Entrepreneur')
+
+2026-11-22 17:37:51,435 - INFO - ❌ SKIPPED [Page 3/15 - 20.0%]: AI Decision (UNSUITABLE): This is a medical/clinical role requiring an MBBS degree and clinical practice, which is clearly out... ('MBBS Doctor')
+
+2026-11-22 17:37:53,316 - INFO - ❌ SKIPPED [Page 3/15 - 20.0%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a sales/branding business development role, which does not align with... ('Business Development and Branding Lead')
+
+2026-11-22 17:37:54,862 - INFO - ⚡ FORCE-APPLY QUEUE [6/10 in-portal done]: keeping suitable 'Lead Corporate Transformation' (gatekeeper passed).
+
+2026-11-22 17:37:54,985 - INFO - ❌ SKIPPED [Page 3/15 - 20.0%]: Definite Exclusion: 'Sales Executive' ('Senior Sales Executive - HRMS Solutions')
+
+2026-11-22 17:37:56,629 - INFO - ❌ SKIPPED [Page 3/15 - 20.0%]: AI Decision (UNSUITABLE): Reason: This is a sales/account management role in insurance broking, which is clearly a quota-carry... ('Senior AVP- Key Account Manager (Insurance Broking)')
+
+2026-11-22 17:37:56,629 - INFO - Combination 'CHRO' - Page 3: Extracted 7 suitable job URLs to process.
+
+2026-11-22 17:37:56,779 - INFO - 📄 PAGE ADVANCED EARLY: 'CHRO' Page 3 -> next cycle Page 4
+
+2026-11-22 17:37:56,781 - INFO - [Page 3/15 - 20.0%] Navigating to job: https://www.naukri.com/job-listings-employee-benefits-consulting-professional-loop-health-bengaluru-10-to-15-years-071026503574
+
+2026-11-22 17:37:56,781 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-employee-benefits-consulting-professional-loop-health-bengaluru-10-to-15-years-071026503574
+
+2026-11-22 17:38:01,726 - INFO - ⚡ FORCE-APPLY [7/10]: suitable 'Employee Benefits Consulting Professional' at 'Loop Health' (gatekeeper passed).
+
+2026-11-22 17:38:01,780 - INFO - ❓ NO BUTTON [Page 3/15 - 20.0%]: No Apply button found. Skipping.
+
+2026-11-22 17:38:01,780 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Employee Benefits Consulting Professional
+
+2026-11-22 17:38:02,780 - INFO - [Page 3/15 - 20.0%] Navigating to job: https://www.naukri.com/job-listings-customer-success-leader-global-ai-agentic-hrms-engati-mumbai-5-to-10-years-030726500422
+
+2026-11-22 17:38:02,781 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-customer-success-leader-global-ai-agentic-hrms-engati-mumbai-5-to-10-years-030726500422
+
+2026-11-22 17:38:08,053 - INFO - ⚡ FORCE-APPLY [7/10]: suitable 'Customer Success Leader (Global) - AI & Agentic HRMS' at 'Engati' (gatekeeper passed).
+
+2026-11-22 17:38:08,076 - INFO - ❓ NO BUTTON [Page 3/15 - 20.0%]: No Apply button found. Skipping.
+
+2026-11-22 17:38:08,077 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Customer Success Leader (Global) - AI & Agentic HRMS
+
+2026-11-22 17:38:08,862 - INFO - [Page 3/15 - 20.0%] Navigating to job: https://www.naukri.com/job-listings-manager-it-brm-hr-visteon-automotive-india-private-limited-bengaluru-7-to-11-years-270726504861
+
+2026-11-22 17:38:08,862 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-manager-it-brm-hr-visteon-automotive-india-private-limited-bengaluru-7-to-11-years-270726504861
+
+2026-11-22 17:38:13,933 - INFO - ⚡ FORCE-APPLY [7/10]: suitable 'Manager, IT BRM (HR)' at 'Visteon' (gatekeeper passed).
+
+2026-11-22 17:38:13,964 - INFO - ❓ NO BUTTON [Page 3/15 - 20.0%]: No Apply button found. Skipping.
+
+2026-11-22 17:38:13,965 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Manager, IT BRM (HR)
+
+2026-11-22 17:38:15,035 - INFO - [Page 3/15 - 20.0%] Navigating to job: https://www.naukri.com/job-listings-associate-lead-consultant-yash-technologies-hyderabad-5-to-12-years-270726501165
+
+2026-11-22 17:38:15,035 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-associate-lead-consultant-yash-technologies-hyderabad-5-to-12-years-270726501165
+
+2026-11-22 17:38:20,171 - INFO - ⚡ FORCE-APPLY [7/10]: suitable 'Associate Lead Consultant' at 'Yash Technologies' (gatekeeper passed).
+
+2026-11-22 17:38:20,193 - INFO - ❓ NO BUTTON [Page 3/15 - 20.0%]: No Apply button found. Skipping.
+
+2026-11-22 17:38:20,194 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Associate Lead Consultant
+
+2026-11-22 17:38:21,205 - INFO - [Page 3/15 - 20.0%] Navigating to job: https://www.naukri.com/job-listings-b2b-manager-corporate-training-skillzrevo-solutions-pvt-ltd-bengaluru-10-to-14-years-220626500344
+
+2026-11-22 17:38:21,206 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-b2b-manager-corporate-training-skillzrevo-solutions-pvt-ltd-bengaluru-10-to-14-years-220626500344
+
+2026-11-22 17:38:26,321 - INFO - ⚡ FORCE-APPLY [7/10]: suitable 'B2B Manager Corporate Training' at 'Skillzrevo Solutions' (gatekeeper passed).
+
+2026-11-22 17:38:26,403 - INFO - ❓ NO BUTTON [Page 3/15 - 20.0%]: No Apply button found. Skipping.
+
+2026-11-22 17:38:26,403 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: B2B Manager Corporate Training
+
+2026-11-22 17:38:27,342 - INFO - [Page 3/15 - 20.0%] Navigating to job: https://www.naukri.com/job-listings-client-engagement-manager-flipcarbon-integrated-solutions-private-limited-ahmedabad-7-to-12-years-180526503611
+
+2026-11-22 17:38:27,343 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-client-engagement-manager-flipcarbon-integrated-solutions-private-limited-ahmedabad-7-to-12-years-180526503611
+
+2026-11-22 17:38:32,483 - INFO - ⚡ FORCE-APPLY [7/10]: suitable 'Client Engagement Manager' at 'Flipcarbon Integrated Solutions' (gatekeeper passed).
+
+2026-11-22 17:38:32,504 - INFO - ❓ NO BUTTON [Page 3/15 - 20.0%]: No Apply button found. Skipping.
+
+2026-11-22 17:38:32,504 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Client Engagement Manager
+
+2026-11-22 17:38:33,288 - INFO - [Page 3/15 - 20.0%] Navigating to job: https://www.naukri.com/job-listings-lead-corporate-transformation-stl-digital-mumbai-8-to-12-years-090726505078
+
+2026-11-22 17:38:33,289 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-lead-corporate-transformation-stl-digital-mumbai-8-to-12-years-090726505078
+
+2026-11-22 17:38:38,051 - INFO - ⚡ FORCE-APPLY [7/10]: suitable 'Lead Corporate Transformation' at 'STL Digital' (gatekeeper passed).
+
+2026-11-22 17:38:38,091 - INFO - ❓ NO BUTTON [Page 3/15 - 20.0%]: No Apply button found. Skipping.
+
+2026-11-22 17:38:38,091 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Lead Corporate Transformation
+
+2026-11-22 17:38:38,982 - INFO - PAGE COMPLETED: 'CHRO' Page 3 (Page 3 of 3) done -> next cycle starts Page 4
+
+2026-11-22 17:38:38,982 - INFO - [94mProgress Update: Automation is 20% complete.[0m
+
+2026-11-22 17:38:38,983 - INFO - 🔊 VERBAL AUDIO ALERT: Automation is 20 percent complete
+
+2026-11-22 17:38:39,473 - INFO - 🔊 VERBAL AUDIO ALERT: Page 3 completed. Next cycle will use Page 4.
+
+2026-11-22 17:38:39,948 - INFO - 
+    ============================================================
+
+2026-11-22 17:38:39,948 - INFO - 🔍 SEARCH COMBINATION [4/5]: 'VP HR'
+
+2026-11-22 17:38:39,949 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 1
+
+2026-11-22 17:38:39,949 - INFO - ============================================================
+
+2026-11-22 17:38:39,949 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 1 for VP HR
+
+2026-11-22 17:38:40,455 - INFO - 🌐 Navigating to Target Page 1: https://www.naukri.com/vp-hr-jobs?k=VP%20HR&experience=10
+
+2026-11-22 17:38:45,790 - INFO - Confirmed UI Page: Page 1
+
+2026-11-22 17:38:45,794 - INFO - Combination 'VP HR' - Page 1: Found 19 total job cards.
+
+2026-11-22 17:38:47,213 - INFO - ⚡ FORCE-APPLY QUEUE [6/10 in-portal done]: keeping suitable 'Talent Acquisition Manager' (gatekeeper passed).
+
+2026-11-22 17:38:50,172 - INFO - ❌ SKIPPED [Page 4/15 - 26.7%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — "Consultant (CSM)" indicates a Customer Success Manager role, which is a clie... ('Consultant (CSM)')
+
+2026-11-22 17:38:51,473 - INFO - ❌ SKIPPED [Page 4/15 - 26.7%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a technical Python/ELK/SQLite engineering role, which is clearly outs... ('Pyhton ELK SQL LITE 1 YEAR C2H 26 NOV')
+
+2026-11-22 17:38:52,879 - INFO - ⚡ FORCE-APPLY QUEUE [6/10 in-portal done]: keeping suitable 'Head Human Resource' (gatekeeper passed).
+
+2026-11-22 17:38:54,341 - INFO - ❌ SKIPPED [Page 4/15 - 26.7%]: AI Decision (UNSUITABLE): Reason: "Accounts Head" is a finance/accounting leadership role, which is a clear mismatch with Mili... ('Accounts Head')
+
+2026-11-22 17:38:56,602 - INFO - ⚡ FORCE-APPLY QUEUE [6/10 in-portal done]: keeping suitable 'Vice President – Human Resource' (gatekeeper passed).
+
+2026-11-22 17:38:58,055 - INFO - ⚡ FORCE-APPLY QUEUE [6/10 in-portal done]: keeping suitable 'Human Resource Business Partner' (gatekeeper passed).
+
+2026-11-22 17:38:59,395 - INFO - ❌ SKIPPED [Page 4/15 - 26.7%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a technical SAP EWM/LES consulting role, which is a pure software/fun... ('SAP EWM LES 1 YEAR C2H 3 NOV')
+
+2026-11-22 17:39:00,887 - INFO - ❌ SKIPPED [Page 4/15 - 26.7%]: AI Decision (UNSUITABLE): This is a sales/account management role in IT staffing (client acquisition, business development), n... ('IT Staffing SR Manager / VP/ SR Account Manager')
+
+2026-11-22 17:39:02,415 - INFO - ⚡ FORCE-APPLY QUEUE [6/10 in-portal done]: keeping suitable 'HRBP (Corporate OR Sales)' (gatekeeper passed).
+
+2026-11-22 17:39:02,519 - INFO - ⚡ FORCE-APPLY QUEUE [6/10 in-portal done]: keeping suitable 'Talent Management Partner' (gatekeeper passed).
+
+2026-11-22 17:39:07,660 - INFO - ❌ SKIPPED [Page 4/15 - 26.7%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — Quality Manager is a quality-assurance/operations role, not a senior HR leade... ('Quality Manager')
+
+2026-11-22 17:39:10,113 - INFO - ⚡ FORCE-APPLY QUEUE [6/10 in-portal done]: keeping suitable 'Senior Manager- Talent Acquisition- HRBP' (gatekeeper passed).
+
+2026-11-22 17:39:10,304 - INFO - ⚡ FORCE-APPLY QUEUE [6/10 in-portal done]: keeping suitable 'Senior Manager - Human Resources' (gatekeeper passed).
+
+2026-11-22 17:39:11,910 - INFO - ⚡ FORCE-APPLY QUEUE [6/10 in-portal done]: keeping suitable 'Lead HRIS Analyst' (gatekeeper passed).
+
+2026-11-22 17:39:11,994 - INFO - ❌ SKIPPED [Page 4/15 - 26.7%]: Company Apply Limit Reached (26 times) ('Sr Manager- Talent Acquisition')
+
+2026-11-22 17:39:13,595 - INFO - ⚡ FORCE-APPLY QUEUE [6/10 in-portal done]: keeping suitable 'Consultant' (gatekeeper passed).
+
+2026-11-22 17:39:13,676 - INFO - ⚡ FORCE-APPLY QUEUE [6/10 in-portal done]: keeping suitable 'Head HR' (gatekeeper passed).
+
+2026-11-22 17:39:16,027 - INFO - ⚡ FORCE-APPLY QUEUE [6/10 in-portal done]: keeping suitable 'Sr. HR Manager' (gatekeeper passed).
+
+2026-11-22 17:39:16,038 - INFO - Combination 'VP HR' - Page 1: Extracted 12 suitable job URLs to process.
+
+2026-11-22 17:39:16,238 - INFO - 📄 PAGE ADVANCED EARLY: 'VP HR' Page 1 -> next cycle Page 2
+
+2026-11-22 17:39:16,238 - INFO - Already decided/applied job ID 070325500312. Skipping without reopening.
+
+2026-11-22 17:39:16,239 - INFO - Already decided/applied job ID 151026031949. Skipping without reopening.
+
+2026-11-22 17:39:16,240 - INFO - [Page 4/15 - 26.7%] Navigating to job: https://www.naukri.com/job-listings-vice-president-human-resource-baysteeds-kolkata-7-to-12-years-121126912147
+
+2026-11-22 17:39:16,240 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-vice-president-human-resource-baysteeds-kolkata-7-to-12-years-121126912147
+
+2026-11-22 17:39:20,956 - INFO - ⚡ FORCE-APPLY [7/10]: suitable 'Vice President – Human Resource' at 'Leading Client' (gatekeeper passed).
+
+2026-11-22 17:39:21,002 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:39:21,002 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Vice President – Human Resource
+
+2026-11-22 17:39:24,519 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:39:28,506 - INFO - ⚡ FORCE-APPLY progress: 7/10 in-portal applications completed.
+
+2026-11-22 17:39:28,507 - INFO - ✅ Submission successful (applied-internal). [Page 4/15 - 26.7%]
+
+2026-11-22 17:39:28,508 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 4/15 - 26.7%]: Vice President – Human Resource
+
+2026-11-22 17:39:28,981 - INFO - [Page 4/15 - 26.7%] Navigating to job: https://www.naukri.com/job-listings-human-resource-business-partner-grt-jewellers-bengaluru-8-to-13-years-191126028243
+
+2026-11-22 17:39:28,982 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-human-resource-business-partner-grt-jewellers-bengaluru-8-to-13-years-191126028243
+
+2026-11-22 17:39:33,732 - INFO - ⚡ FORCE-APPLY [8/10]: suitable 'Human Resource Business Partner' at 'GRT Jewellers' (gatekeeper passed).
+
+2026-11-22 17:39:33,773 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:39:33,773 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Human Resource Business Partner
+
+2026-11-22 17:39:37,463 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:39:41,976 - INFO - ⚡ FORCE-APPLY progress: 8/10 in-portal applications completed.
+
+2026-11-22 17:39:41,988 - INFO - ✅ Submission successful (applied-internal). [Page 4/15 - 26.7%]
+
+2026-11-22 17:39:41,988 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 4/15 - 26.7%]: Human Resource Business Partner
+
+2026-11-22 17:39:43,036 - INFO - 
+
+2026-11-22 17:39:43,037 - INFO - [Page 4/15 - 26.7%] Navigating to job: https://www.naukri.com/job-listings-hrbp-corporate-or-sales-katyayani-organics-bhopal-7-to-12-years-201126029327
+
+2026-11-22 17:39:43,037 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-hrbp-corporate-or-sales-katyayani-organics-bhopal-7-to-12-years-201126029327
+
+2026-11-22 17:39:48,506 - INFO - ⚡ FORCE-APPLY [9/10]: suitable 'HRBP (Corporate OR Sales)' at 'Katyayani Organics' (gatekeeper passed).
+
+2026-11-22 17:39:48,681 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:39:48,681 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for HRBP (Corporate OR Sales)
+
+2026-11-22 17:39:52,318 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:39:55,844 - INFO - ⚡ FORCE-APPLY progress: 9/10 in-portal applications completed.
+
+2026-11-22 17:39:55,845 - INFO - ✅ Submission successful (applied-internal). [Page 4/15 - 26.7%]
+
+2026-11-22 17:39:55,845 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 4/15 - 26.7%]: HRBP (Corporate OR Sales)
+
+2026-11-22 17:39:56,449 - INFO - [Page 4/15 - 26.7%] Navigating to job: https://www.naukri.com/job-listings-talent-management-partner-orcapod-consulting-services-chennai-8-to-12-years-201126019116
+
+2026-11-22 17:39:56,449 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-talent-management-partner-orcapod-consulting-services-chennai-8-to-12-years-201126019116
+
+2026-11-22 17:40:01,566 - INFO - ⚡ FORCE-APPLY [10/10]: suitable 'Talent Management Partner' at 'Client - confidential' (gatekeeper passed).
+
+2026-11-22 17:40:01,651 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:40:01,652 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Talent Management Partner
+
+2026-11-22 17:40:05,328 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:40:08,656 - INFO - ⚡ FORCE-APPLY progress: 10/10 in-portal applications completed.
+
+2026-11-22 17:40:08,656 - INFO - ✅ Submission successful (applied-internal). [Page 4/15 - 26.7%]
+
+2026-11-22 17:40:08,656 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 4/15 - 26.7%]: Talent Management Partner
+
+2026-11-22 17:40:09,153 - INFO - 
+
+2026-11-22 17:40:09,154 - INFO - [Page 4/15 - 26.7%] Navigating to job: https://www.naukri.com/job-listings-senior-manager-talent-acquisition-hrbp-spandana-sphoorty-financial-limited-hyderabad-10-to-12-years-100226503735
+
+2026-11-22 17:40:09,155 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-senior-manager-talent-acquisition-hrbp-spandana-sphoorty-financial-limited-hyderabad-10-to-12-years-100226503735
+
+2026-11-22 17:40:13,935 - INFO - ❓ NO BUTTON [Page 4/15 - 26.7%]: No Apply button found. Skipping.
+
+2026-11-22 17:40:13,935 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Senior Manager- Talent Acquisition- HRBP
+
+2026-11-22 17:40:14,689 - INFO - [Page 4/15 - 26.7%] Navigating to job: https://www.naukri.com/job-listings-senior-manager-human-resources-ummeed-child-development-center-mumbai-10-to-12-years-130325501323
+
+2026-11-22 17:40:14,691 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-senior-manager-human-resources-ummeed-child-development-center-mumbai-10-to-12-years-130325501323
+
+2026-11-22 17:40:19,685 - INFO - ❓ NO BUTTON [Page 4/15 - 26.7%]: No Apply button found. Skipping.
+
+2026-11-22 17:40:19,686 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Senior Manager - Human Resources
+
+2026-11-22 17:40:20,981 - INFO - [Page 4/15 - 26.7%] Navigating to job: https://www.naukri.com/job-listings-lead-hris-analyst-quickbase-bengaluru-8-to-12-years-231026912973
+
+2026-11-22 17:40:20,981 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-lead-hris-analyst-quickbase-bengaluru-8-to-12-years-231026912973
+
+2026-11-22 17:40:28,246 - INFO - ❓ NO BUTTON [Page 4/15 - 26.7%]: No Apply button found. Skipping.
+
+2026-11-22 17:40:28,246 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Lead HRIS Analyst
+
+2026-11-22 17:40:30,212 - INFO - [Page 4/15 - 26.7%] Navigating to job: https://www.naukri.com/job-listings-consultant-datamatics-pune-5-to-10-years-121126035175
+
+2026-11-22 17:40:30,213 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-consultant-datamatics-pune-5-to-10-years-121126035175
+
+2026-11-22 17:40:36,117 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:40:36,118 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Consultant
+
+2026-11-22 17:40:39,728 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:40:44,323 - INFO - ✅ Submission successful (applied-internal). [Page 4/15 - 26.7%]
+
+2026-11-22 17:40:44,324 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 4/15 - 26.7%]: Consultant
+
+2026-11-22 17:40:46,252 - INFO - Already decided/applied job ID 311225501597. Skipping without reopening.
+
+2026-11-22 17:40:46,252 - INFO - [Page 4/15 - 26.7%] Navigating to job: https://www.naukri.com/job-listings-sr-hr-manager-xpay-life-bengaluru-8-to-11-years-050624501297
+
+2026-11-22 17:40:46,253 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-sr-hr-manager-xpay-life-bengaluru-8-to-11-years-050624501297
+
+2026-11-22 17:40:51,443 - INFO - ❓ NO BUTTON [Page 4/15 - 26.7%]: No Apply button found. Skipping.
+
+2026-11-22 17:40:51,443 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Sr. HR Manager
+
+2026-11-22 17:40:52,551 - INFO - PAGE COMPLETED: 'VP HR' Page 1 (Page 1 of 3) done -> next cycle starts Page 2
+
+2026-11-22 17:40:52,551 - INFO - 
+    ============================================================
+
+2026-11-22 17:40:52,552 - INFO - 🔍 SEARCH COMBINATION [4/5]: 'VP HR'
+
+2026-11-22 17:40:52,552 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 2
+
+2026-11-22 17:40:52,552 - INFO - ============================================================
+
+2026-11-22 17:40:52,552 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 2 for VP HR
+
+2026-11-22 17:40:53,325 - INFO - 🌐 Navigating to Target Page 2: https://www.naukri.com/vp-hr-jobs-2?k=VP%20HR&experience=10
+
+2026-11-22 17:40:58,659 - INFO - Confirmed UI Page: Page 2
+
+2026-11-22 17:40:58,664 - INFO - Combination 'VP HR' - Page 2: Found 20 total job cards.
+
+2026-11-22 17:41:00,713 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a sales/business development role focused on revenue generation, not ... ('Vice President – Business Development')
+
+2026-11-22 17:41:05,120 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: AI Decision (UNSUITABLE): This is a procurement role focused on supply chain purchasing, which is clearly outside Milind's 20+... ('Senior Manager - Procurement - IPC')
+
+2026-11-22 17:41:13,211 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — Principal Agilist is a hands-on Agile coaching/scrum delivery role, not a sen... ('Principal Agilist')
+
+2026-11-22 17:41:13,549 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — Principal Agilist is a hands-on Agile coaching/scrum delivery role, not a sen... ('Principal Agilist')
+
+2026-11-22 17:41:20,678 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: AI Decision (UNSUITABLE): Reason: This is an individual-contributor recruiter role focused on non-IT hiring, which is a narrow... ('Senior HR Recruiter - NON IT')
+
+2026-11-22 17:41:24,329 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: AI Decision (UNSUITABLE): This is a medical/clinical specialist role (ophthalmic surgery), which is clearly outside Milind Bho... ('Oculoplasty consultant')
+
+2026-11-22 17:41:33,178 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — "DI Consultant" is a technical/software consulting role, which is a clear mis... ('DI Consultant')
+
+2026-11-22 17:41:36,090 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Consultant' @ 'Sir Hn Reliance Foundation Hospital' (same title+company already queued/handled this run).
+
+2026-11-22 17:41:38,989 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a technical SAP DRC HANA SD consultant role, which is a pure software... ('SAP DRC HANA SD 1 YEAR C2H 10 NOV')
+
+2026-11-22 17:41:43,467 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: AI Decision (UNSUITABLE): This is a junior, execution-focused recruitment role, which is a clear step-down from Milind's 20+ y... ('HR- Recruitment Executive')
+
+2026-11-22 17:41:52,349 - INFO - Combination 'VP HR' - Page 2: Extracted 10 suitable job URLs to process.
+
+2026-11-22 17:41:52,599 - INFO - 📄 PAGE ADVANCED EARLY: 'VP HR' Page 2 -> next cycle Page 3
+
+2026-11-22 17:41:52,601 - INFO - [Page 5/15 - 33.3%] Navigating to job: https://www.naukri.com/job-listings-hr-head-doshaheen-solutions-pvt-ltd-pune-8-to-13-years-211125502918
+
+2026-11-22 17:41:52,601 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-hr-head-doshaheen-solutions-pvt-ltd-pune-8-to-13-years-211125502918
+
+2026-11-22 17:41:58,156 - INFO - ❓ NO BUTTON [Page 5/15 - 33.3%]: No Apply button found. Skipping.
+
+2026-11-22 17:41:58,156 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: HR Head
+
+2026-11-22 17:41:59,610 - INFO - [Page 5/15 - 33.3%] Navigating to job: https://www.naukri.com/job-listings-dgm-gm-head-talent-acquisition-centre-of-excellence-stalwart-themius-mumbai-10-to-15-years-190226502006
+
+2026-11-22 17:41:59,610 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-dgm-gm-head-talent-acquisition-centre-of-excellence-stalwart-themius-mumbai-10-to-15-years-190226502006
+
+2026-11-22 17:42:05,312 - INFO - ❓ NO BUTTON [Page 5/15 - 33.3%]: No Apply button found. Skipping.
+
+2026-11-22 17:42:05,312 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: DGM/GM Head - Talent Acquisition - Centre Of Excellence
+
+2026-11-22 17:42:07,067 - INFO - [Page 5/15 - 33.3%] Navigating to job: https://www.naukri.com/job-listings-director-human-resource-rana-cooking-school-jalandhar-ludhiana-hoshiarpur-shahid-bhagat-singh-nagar-amritsar-moga-7-to-12-years-250325504409
+
+2026-11-22 17:42:07,083 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-director-human-resource-rana-cooking-school-jalandhar-ludhiana-hoshiarpur-shahid-bhagat-singh-nagar-amritsar-moga-7-to-12-years-250325504409
+
+2026-11-22 17:42:13,061 - INFO - ❓ NO BUTTON [Page 5/15 - 33.3%]: No Apply button found. Skipping.
+
+2026-11-22 17:42:13,061 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Director Human Resource
+
+2026-11-22 17:42:14,191 - INFO - [Page 5/15 - 33.3%] Navigating to job: https://www.naukri.com/job-listings-trainers-or-part-time-consultants-encarta-labs-pvt-ltd-bengaluru-8-to-14-years-090426502764
+
+2026-11-22 17:42:14,191 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-trainers-or-part-time-consultants-encarta-labs-pvt-ltd-bengaluru-8-to-14-years-090426502764
+
+2026-11-22 17:42:20,454 - INFO - ❓ NO BUTTON [Page 5/15 - 33.3%]: No Apply button found. Skipping.
+
+2026-11-22 17:42:20,454 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Trainers or Part-Time Consultants
+
+2026-11-22 17:42:21,683 - INFO - [Page 5/15 - 33.3%] Navigating to job: https://www.naukri.com/job-listings-consultant-sir-hn-reliance-foundation-hospital-mumbai-7-to-12-years-061125504321
+
+2026-11-22 17:42:21,683 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-consultant-sir-hn-reliance-foundation-hospital-mumbai-7-to-12-years-061125504321
+
+2026-11-22 17:42:27,252 - INFO - ❓ NO BUTTON [Page 5/15 - 33.3%]: No Apply button found. Skipping.
+
+2026-11-22 17:42:27,252 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Consultant
+
+2026-11-22 17:42:28,558 - INFO - [Page 5/15 - 33.3%] Navigating to job: https://www.naukri.com/job-listings-senior-manager-human-resources-corporate-and-plant-perfect-placers-delhi-ncr-10-to-18-years-291026034823
+
+2026-11-22 17:42:28,559 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-senior-manager-human-resources-corporate-and-plant-perfect-placers-delhi-ncr-10-to-18-years-291026034823
+
+2026-11-22 17:42:33,924 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:42:33,924 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Senior Manager Human Resources (Corporate and Plant)
+
+2026-11-22 17:42:37,793 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:42:41,904 - INFO - ✅ Submission successful (applied-internal). [Page 5/15 - 33.3%]
+
+2026-11-22 17:42:41,963 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 5/15 - 33.3%]: Senior Manager Human Resources (Corporate and Plant)
+
+2026-11-22 17:42:42,824 - INFO - 
+
+2026-11-22 17:42:42,824 - INFO - [Page 5/15 - 33.3%] Navigating to job: https://www.naukri.com/job-listings-hr-head-sci-securities-services-private-limited-sciss-vadodara-5-to-10-years-301224501442
+
+2026-11-22 17:42:42,825 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-hr-head-sci-securities-services-private-limited-sciss-vadodara-5-to-10-years-301224501442
+
+2026-11-22 17:42:48,316 - INFO - ❓ NO BUTTON [Page 5/15 - 33.3%]: No Apply button found. Skipping.
+
+2026-11-22 17:42:48,316 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: HR Head
+
+2026-11-22 17:42:51,162 - INFO - [Page 5/15 - 33.3%] Navigating to job: https://www.naukri.com/job-listings-head-hr-admin-lead-asi-apex-sourcing-new-delhi-8-to-13-years-301224505448
+
+2026-11-22 17:42:51,163 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-head-hr-admin-lead-asi-apex-sourcing-new-delhi-8-to-13-years-301224505448
+
+2026-11-22 17:42:57,550 - INFO - ❓ NO BUTTON [Page 5/15 - 33.3%]: No Apply button found. Skipping.
+
+2026-11-22 17:42:57,551 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Head - HR Admin Lead
+
+2026-11-22 17:42:58,537 - INFO - [Page 5/15 - 33.3%] Navigating to job: https://www.naukri.com/job-listings-director-of-talent-acquisition-instead-bengaluru-8-to-13-years-091025504104
+
+2026-11-22 17:43:03,937 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-director-of-talent-acquisition-instead-bengaluru-8-to-13-years-091025504104
+
+2026-11-22 17:43:09,206 - INFO - ❓ NO BUTTON [Page 5/15 - 33.3%]: No Apply button found. Skipping.
+
+2026-11-22 17:43:09,207 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Director of Talent Acquisition
+
+2026-11-22 17:43:10,178 - INFO - [Page 5/15 - 33.3%] Navigating to job: https://www.naukri.com/job-listings-manager-human-resource-everise-india-bpo-services-mohali-5-to-10-years-251026004795
+
+2026-11-22 17:43:10,179 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-manager-human-resource-everise-india-bpo-services-mohali-5-to-10-years-251026004795
+
+2026-11-22 17:43:15,263 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:43:15,263 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Manager - Human Resource
+
+2026-11-22 17:43:19,101 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:43:22,552 - INFO - ✅ Submission successful (applied-internal). [Page 5/15 - 33.3%]
+
+2026-11-22 17:43:22,552 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 5/15 - 33.3%]: Manager - Human Resource
+
+2026-11-22 17:43:23,084 - INFO - PAGE COMPLETED: 'VP HR' Page 2 (Page 2 of 3) done -> next cycle starts Page 3
+
+2026-11-22 17:43:23,085 - INFO - [94mProgress Update: Automation is 30% complete.[0m
+
+2026-11-22 17:43:23,085 - INFO - 🔊 VERBAL AUDIO ALERT: Automation is 30 percent complete
+
+2026-11-22 17:43:23,588 - INFO - 
+    ============================================================
+
+2026-11-22 17:43:23,588 - INFO - 🔍 SEARCH COMBINATION [4/5]: 'VP HR'
+
+2026-11-22 17:43:23,588 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 3
+
+2026-11-22 17:43:23,588 - INFO - ============================================================
+
+2026-11-22 17:43:23,588 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 3 for VP HR
+
+2026-11-22 17:43:24,124 - INFO - 🌐 Navigating to Target Page 3: https://www.naukri.com/vp-hr-jobs-3?k=VP%20HR&experience=10
+
+2026-11-22 17:43:29,451 - INFO - Confirmed UI Page: Page 3
+
+2026-11-22 17:43:29,457 - INFO - Combination 'VP HR' - Page 3: Found 20 total job cards.
+
+2026-11-22 17:43:36,857 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Chief Human Resource Officer' @ 'Anna Group' (same title+company already queued/handled this run).
+
+2026-11-22 17:43:36,956 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a sales/business development role focused on revenue generation, not ... ('Vice President – Business Development')
+
+2026-11-22 17:43:41,572 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: AI Decision (UNSUITABLE): Reason: "HR Executive" is a junior/executive-level role, clearly below Milind's 20+ years of senior ... ('HR Executive')
+
+2026-11-22 17:43:41,642 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: Company Apply Limit Reached (7 times) ('Team Manager - Capacitors & Filters / Grid Components')
+
+2026-11-22 17:43:41,714 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: Company Apply Limit Reached (7 times) ('Team Manager - Cooling System')
+
+2026-11-22 17:43:41,783 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: Company Apply Limit Reached (7 times) ('Senior Project Consultant - Business Consulting PI - TMT - CNS - BC')
+
+2026-11-22 17:43:41,853 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: Company Apply Limit Reached (7 times) ('Senior Project Consultant - Business Consulting PI - FINANCE')
+
+2026-11-22 17:43:41,931 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: Company Apply Limit Reached (7 times) ('Manager')
+
+2026-11-22 17:43:41,932 - INFO - Combination 'VP HR' - Page 3: Extracted 12 suitable job URLs to process.
+
+2026-11-22 17:43:42,058 - INFO - 📄 PAGE ADVANCED EARLY: 'VP HR' Page 3 -> next cycle Page 4
+
+2026-11-22 17:43:42,059 - INFO - [Page 6/15 - 40.0%] Navigating to job: https://www.naukri.com/job-listings-manager-sr-manager-people-strategy-organisation-transformation-medhavi-skills-university-sikkim-kolkata-6-to-10-years-041126502381
+
+2026-11-22 17:43:42,060 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-manager-sr-manager-people-strategy-organisation-transformation-medhavi-skills-university-sikkim-kolkata-6-to-10-years-041126502381
+
+2026-11-22 17:43:46,816 - INFO - ❓ NO BUTTON [Page 6/15 - 40.0%]: No Apply button found. Skipping.
+
+2026-11-22 17:43:46,816 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Manager/Sr. Manager - People Strategy & Organisation Transformation
+
+2026-11-22 17:43:47,691 - INFO - [Page 6/15 - 40.0%] Navigating to job: https://www.naukri.com/job-listings-change-management-specialist-vml-enterprise-solutions-noida-7-to-10-years-210826501116
+
+2026-11-22 17:43:47,692 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-change-management-specialist-vml-enterprise-solutions-noida-7-to-10-years-210826501116
+
+2026-11-22 17:43:52,527 - INFO - ❓ NO BUTTON [Page 6/15 - 40.0%]: No Apply button found. Skipping.
+
+2026-11-22 17:43:52,527 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Change Management Specialist
+
+2026-11-22 17:43:53,256 - INFO - [Page 6/15 - 40.0%] Navigating to job: https://www.naukri.com/job-listings-manager-hr-austin-alloy-cast-rajkot-2-to-10-years-141125503306
+
+2026-11-22 17:43:53,257 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-manager-hr-austin-alloy-cast-rajkot-2-to-10-years-141125503306
+
+2026-11-22 17:43:58,250 - INFO - ❓ NO BUTTON [Page 6/15 - 40.0%]: No Apply button found. Skipping.
+
+2026-11-22 17:43:58,250 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Manager HR
+
+2026-11-22 17:43:58,946 - INFO - [Page 6/15 - 40.0%] Navigating to job: https://www.naukri.com/job-listings-corporate-hr-professional-right-step-consulting-private-limited-noida-8-to-12-years-110417500990
+
+2026-11-22 17:43:58,947 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-corporate-hr-professional-right-step-consulting-private-limited-noida-8-to-12-years-110417500990
+
+2026-11-22 17:44:03,870 - INFO - ❓ NO BUTTON [Page 6/15 - 40.0%]: No Apply button found. Skipping.
+
+2026-11-22 17:44:03,870 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Corporate HR Professional
+
+2026-11-22 17:44:05,194 - INFO - [Page 6/15 - 40.0%] Navigating to job: https://www.naukri.com/job-listings-sme-finance-performance-management-vision-waves-indore-10-to-15-years-160926502367
+
+2026-11-22 17:44:05,194 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-sme-finance-performance-management-vision-waves-indore-10-to-15-years-160926502367
+
+2026-11-22 17:44:12,289 - INFO - ❓ NO BUTTON [Page 6/15 - 40.0%]: No Apply button found. Skipping.
+
+2026-11-22 17:44:12,289 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: SME (Finance & Performance Management)
+
+2026-11-22 17:44:13,144 - INFO - [Page 6/15 - 40.0%] Navigating to job: https://www.naukri.com/job-listings-hr-and-administration-lead-aarons-visions-bengaluru-delhi-ncr-mumbai-all-areas-10-to-15-years-160625001115
+
+2026-11-22 17:44:13,144 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-hr-and-administration-lead-aarons-visions-bengaluru-delhi-ncr-mumbai-all-areas-10-to-15-years-160625001115
+
+2026-11-22 17:44:18,128 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:44:18,129 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for HR and Administration Lead
+
+2026-11-22 17:44:21,746 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:44:25,064 - INFO - ✅ Submission successful (applied-internal). [Page 6/15 - 40.0%]
+
+2026-11-22 17:44:25,065 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 6/15 - 40.0%]: HR and Administration Lead
+
+2026-11-22 17:44:25,558 - INFO - 
+
+2026-11-22 17:44:25,559 - INFO - [Page 6/15 - 40.0%] Navigating to job: https://www.naukri.com/job-listings-lead-talent-management-clix-capital-gurugram-10-to-15-years-211126504809
+
+2026-11-22 17:44:25,559 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-lead-talent-management-clix-capital-gurugram-10-to-15-years-211126504809
+
+2026-11-22 17:44:30,470 - INFO - ❓ NO BUTTON [Page 6/15 - 40.0%]: No Apply button found. Skipping.
+
+2026-11-22 17:44:30,470 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Lead - Talent Management
+
+2026-11-22 17:44:31,251 - INFO - [Page 6/15 - 40.0%] Navigating to job: https://www.naukri.com/job-listings-talent-management-specialist-kirloskar-oil-engines-koel-pune-10-to-14-years-221126000021
+
+2026-11-22 17:44:31,251 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-talent-management-specialist-kirloskar-oil-engines-koel-pune-10-to-14-years-221126000021
+
+2026-11-22 17:44:36,103 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:44:36,104 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Talent Management Specialist
+
+2026-11-22 17:44:40,373 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:44:44,150 - INFO - ✅ Submission successful (applied-internal). [Page 6/15 - 40.0%]
+
+2026-11-22 17:44:44,151 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 6/15 - 40.0%]: Talent Management Specialist
+
+2026-11-22 17:44:45,218 - INFO - [Page 6/15 - 40.0%] Navigating to job: https://www.naukri.com/job-listings-sr-human-resources-business-partner-emerson-innovation-center-nashik-10-to-15-years-211126503848
+
+2026-11-22 17:44:45,219 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-sr-human-resources-business-partner-emerson-innovation-center-nashik-10-to-15-years-211126503848
+
+2026-11-22 17:44:50,576 - INFO - ❓ NO BUTTON [Page 6/15 - 40.0%]: No Apply button found. Skipping.
+
+2026-11-22 17:44:50,576 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Sr. Human Resources Business Partner
+
+2026-11-22 17:44:51,357 - INFO - [Page 6/15 - 40.0%] Navigating to job: https://www.naukri.com/job-listings-people-and-culture-business-partner-macquarie-global-services-pvt-ltd-gurugram-9-to-14-years-201126503823
+
+2026-11-22 17:44:51,357 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-people-and-culture-business-partner-macquarie-global-services-pvt-ltd-gurugram-9-to-14-years-201126503823
+
+2026-11-22 17:44:57,891 - INFO - ❓ NO BUTTON [Page 6/15 - 40.0%]: No Apply button found. Skipping.
+
+2026-11-22 17:44:57,891 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: People and Culture Business Partner
+
+2026-11-22 17:44:58,519 - INFO - [Page 6/15 - 40.0%] Navigating to job: https://www.naukri.com/job-listings-urgent-hiring-for-hrbp-agm-dgm-for-leading-edtech-company-sj-lens-noida-gurugram-10-to-18-years-201126024367
+
+2026-11-22 17:44:58,520 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-urgent-hiring-for-hrbp-agm-dgm-for-leading-edtech-company-sj-lens-noida-gurugram-10-to-18-years-201126024367
+
+2026-11-22 17:45:03,577 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:45:03,577 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Urgent Hiring For HRBP-AGM / DGM _ For Leading EdTech Company
+
+2026-11-22 17:45:07,084 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:45:10,453 - INFO - ✅ Submission successful (applied-internal). [Page 6/15 - 40.0%]
+
+2026-11-22 17:45:10,454 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 6/15 - 40.0%]: Urgent Hiring For HRBP-AGM / DGM _ For Leading EdTech Company
+
+2026-11-22 17:45:10,982 - INFO - 
+
+2026-11-22 17:45:10,983 - INFO - [Page 6/15 - 40.0%] Navigating to job: https://www.naukri.com/job-listings-sr-manager-human-resources-baxter-india-pvt-ltd-bengaluru-7-to-10-years-211126500795
+
+2026-11-22 17:45:10,984 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-sr-manager-human-resources-baxter-india-pvt-ltd-bengaluru-7-to-10-years-211126500795
+
+2026-11-22 17:45:15,776 - INFO - ❓ NO BUTTON [Page 6/15 - 40.0%]: No Apply button found. Skipping.
+
+2026-11-22 17:45:15,777 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Sr Manager, Human Resources
+
+2026-11-22 17:45:16,554 - INFO - PAGE COMPLETED: 'VP HR' Page 3 (Page 3 of 3) done -> next cycle starts Page 4
+
+2026-11-22 17:45:16,555 - INFO - [94mProgress Update: Automation is 40% complete.[0m
+
+2026-11-22 17:45:16,556 - INFO - 🔊 VERBAL AUDIO ALERT: Automation is 40 percent complete
+
+2026-11-22 17:45:17,235 - INFO - 🔊 VERBAL AUDIO ALERT: Page 3 completed. Next cycle will use Page 4.
+
+2026-11-22 17:45:17,961 - INFO - 
+    ============================================================
+
+2026-11-22 17:45:17,962 - INFO - 🔍 SEARCH COMBINATION [5/5]: 'Head HR'
+
+2026-11-22 17:45:17,962 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 1
+
+2026-11-22 17:45:17,997 - INFO - ============================================================
+
+2026-11-22 17:45:17,998 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 1 for Head HR
+
+2026-11-22 17:45:18,702 - INFO - 🌐 Navigating to Target Page 1: https://www.naukri.com/head-hr-jobs?k=Head%20HR&experience=10
+
+2026-11-22 17:45:26,239 - INFO - Confirmed UI Page: Page 1
+
+2026-11-22 17:45:26,254 - INFO - Combination 'Head HR' - Page 1: Found 20 total job cards.
+
+2026-11-22 17:45:26,513 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head Human Resource' @ 'Wishup Technology Pvt Ltd' (same title+company already queued/handled this run).
+
+2026-11-22 17:45:27,435 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head HR' @ 'Cloud Counselage' (same title+company already queued/handled this run).
+
+2026-11-22 17:45:49,120 - INFO - Combination 'Head HR' - Page 1: Extracted 18 suitable job URLs to process.
+
+2026-11-22 17:45:49,301 - INFO - 📄 PAGE ADVANCED EARLY: 'Head HR' Page 1 -> next cycle Page 5
+
+2026-11-22 17:45:49,302 - INFO - Already decided/applied job ID 131126029584. Skipping without reopening.
+
+2026-11-22 17:45:49,302 - INFO - Already decided/applied job ID 171126017311. Skipping without reopening.
+
+2026-11-22 17:45:49,303 - INFO - Already decided/applied job ID 280926031028. Skipping without reopening.
+
+2026-11-22 17:45:49,304 - INFO - Already decided/applied job ID 271224501574. Skipping without reopening.
+
+2026-11-22 17:45:49,305 - INFO - Already decided/applied job ID 021126025404. Skipping without reopening.
+
+2026-11-22 17:45:49,306 - INFO - Already decided/applied job ID 061126020482. Skipping without reopening.
+
+2026-11-22 17:45:49,307 - INFO - Already decided/applied job ID 041126015695. Skipping without reopening.
+
+2026-11-22 17:45:49,308 - INFO - Already decided/applied job ID 301026036345. Skipping without reopening.
+
+2026-11-22 17:45:49,308 - INFO - Already decided/applied job ID 271026029829. Skipping without reopening.
+
+2026-11-22 17:45:49,309 - INFO - Already decided/applied job ID 121126031394. Skipping without reopening.
+
+2026-11-22 17:45:49,310 - INFO - [Page 7/15 - 46.7%] Navigating to job: https://www.naukri.com/job-listings-state-head-human-resource-firon-consulting-bangalore-hyderabad-chennai-bengaluru-10-to-18-years-171126030769
+
+2026-11-22 17:45:49,310 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-state-head-human-resource-firon-consulting-bangalore-hyderabad-chennai-bengaluru-10-to-18-years-171126030769
+
+2026-11-22 17:45:54,363 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:45:54,363 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for State Head Human Resource
+
+2026-11-22 17:45:58,051 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:46:02,189 - INFO - ✅ Submission successful (applied-internal). [Page 7/15 - 46.7%]
+
+2026-11-22 17:46:02,189 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 7/15 - 46.7%]: State Head Human Resource
+
+2026-11-22 17:46:03,350 - INFO - Already decided/applied job ID 041126023614. Skipping without reopening.
+
+2026-11-22 17:46:03,350 - INFO - [Page 7/15 - 46.7%] Navigating to job: https://www.naukri.com/job-listings-circle-head-human-resource-ruchita-hiraji-thakur-mumbai-bhopal-indore-pune-ahmedabad-raipur-mumbai-all-areas-5-to-10-years-031126016653
+
+2026-11-22 17:46:03,351 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-circle-head-human-resource-ruchita-hiraji-thakur-mumbai-bhopal-indore-pune-ahmedabad-raipur-mumbai-all-areas-5-to-10-years-031126016653
+
+2026-11-22 17:46:10,124 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:46:10,124 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Circle Head Human Resource
+
+2026-11-22 17:46:14,380 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:46:18,336 - INFO - ✅ Submission successful (applied-internal). [Page 7/15 - 46.7%]
+
+2026-11-22 17:46:18,336 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 7/15 - 46.7%]: Circle Head Human Resource
+
+2026-11-22 17:46:19,061 - INFO - 
+
+2026-11-22 17:46:19,062 - INFO - Already decided/applied job ID 191126016484. Skipping without reopening.
+
+2026-11-22 17:46:19,062 - INFO - [Page 7/15 - 46.7%] Navigating to job: https://www.naukri.com/job-listings-corporate-head-human-resource-hrconnect-pune-10-to-18-years-281026021771
+
+2026-11-22 17:46:19,063 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-corporate-head-human-resource-hrconnect-pune-10-to-18-years-281026021771
+
+2026-11-22 17:46:24,908 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:46:24,908 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Corporate Head Human Resource
+
+2026-11-22 17:46:29,098 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:46:33,566 - INFO - ✅ Submission successful (applied-internal). [Page 7/15 - 46.7%]
+
+2026-11-22 17:46:33,566 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 7/15 - 46.7%]: Corporate Head Human Resource
+
+2026-11-22 17:46:35,240 - INFO - Already decided/applied job ID 171126033552. Skipping without reopening.
+
+2026-11-22 17:46:35,240 - INFO - Already decided/applied job ID 211026013252. Skipping without reopening.
+
+2026-11-22 17:46:35,241 - INFO - Already decided/applied job ID 051126012130. Skipping without reopening.
+
+2026-11-22 17:46:35,241 - INFO - PAGE COMPLETED: 'Head HR' Page 1 (Page 1 of 3) done -> next cycle starts Page 5
+
+2026-11-22 17:46:35,241 - INFO - 
+    ============================================================
+
+2026-11-22 17:46:35,241 - INFO - 🔍 SEARCH COMBINATION [5/5]: 'Head HR'
+
+2026-11-22 17:46:35,242 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 2
+
+2026-11-22 17:46:35,242 - INFO - ============================================================
+
+2026-11-22 17:46:35,242 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 2 for Head HR
+
+2026-11-22 17:46:36,990 - INFO - 🌐 Navigating to Target Page 2: https://www.naukri.com/head-hr-jobs-2?k=Head%20HR&experience=10
+
+2026-11-22 17:46:42,994 - INFO - Confirmed UI Page: Page 2
+
+2026-11-22 17:46:42,999 - INFO - Combination 'Head HR' - Page 2: Found 20 total job cards.
+
+2026-11-22 17:46:43,421 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head of HR' @ 'Leading Client' (same title+company already queued/handled this run).
+
+2026-11-22 17:46:43,639 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head of HR' @ 'Leading Client' (same title+company already queued/handled this run).
+
+2026-11-22 17:46:44,010 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head of HR' @ 'Leading Client' (same title+company already queued/handled this run).
+
+2026-11-22 17:46:44,218 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head of HR' @ 'Leading Client' (same title+company already queued/handled this run).
+
+2026-11-22 17:46:44,409 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head of HR' @ 'Leading Client' (same title+company already queued/handled this run).
+
+2026-11-22 17:46:44,588 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head of HR' @ 'Leading Client' (same title+company already queued/handled this run).
+
+2026-11-22 17:46:45,031 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head of HR' @ 'Leading Client' (same title+company already queued/handled this run).
+
+2026-11-22 17:46:46,033 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head of HR' @ 'Leading Client' (same title+company already queued/handled this run).
+
+2026-11-22 17:46:46,490 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head of HR' @ 'Leading Client' (same title+company already queued/handled this run).
+
+2026-11-22 17:46:46,746 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head of HR' @ 'Leading Client' (same title+company already queued/handled this run).
+
+2026-11-22 17:46:46,919 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head of HR' @ 'Leading Client' (same title+company already queued/handled this run).
+
+2026-11-22 17:46:47,030 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head of HR' @ 'Leading Client' (same title+company already queued/handled this run).
+
+2026-11-22 17:46:47,191 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head of HR' @ 'Leading Client' (same title+company already queued/handled this run).
+
+2026-11-22 17:46:47,376 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head of HR' @ 'Leading Client' (same title+company already queued/handled this run).
+
+2026-11-22 17:46:47,719 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'HR Head' @ 'Sci Securities' (same title+company already queued/handled this run).
+
+2026-11-22 17:46:54,819 - INFO - Combination 'Head HR' - Page 2: Extracted 5 suitable job URLs to process.
+
+2026-11-22 17:46:55,484 - INFO - 📄 PAGE ADVANCED EARLY: 'Head HR' Page 2 -> next cycle Page 1
+
+2026-11-22 17:46:55,632 - INFO - [Page 8/15 - 53.3%] Navigating to job: https://www.naukri.com/job-listings-head-of-hr-ideal-talent-connect-private-limited-umbergaon-10-to-18-years-291026928888
+
+2026-11-22 17:46:55,633 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-head-of-hr-ideal-talent-connect-private-limited-umbergaon-10-to-18-years-291026928888
+
+2026-11-22 17:47:27,085 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:47:27,085 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Head of HR
+
+2026-11-22 17:47:30,851 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:47:34,283 - INFO - ✅ Submission successful (applied-internal). [Page 8/15 - 53.3%]
+
+2026-11-22 17:47:34,284 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 8/15 - 53.3%]: Head of HR
+
+2026-11-22 17:47:35,085 - INFO - 
+
+2026-11-22 17:47:35,086 - INFO - [Page 8/15 - 53.3%] Navigating to job: https://www.naukri.com/job-listings-head-human-resource-nimar-motors-khargone-5-to-10-years-091126006389
+
+2026-11-22 17:47:35,086 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-head-human-resource-nimar-motors-khargone-5-to-10-years-091126006389
+
+2026-11-22 17:47:40,344 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:47:40,344 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Head Human Resource
+
+2026-11-22 17:47:44,443 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:47:48,237 - INFO - ✅ Submission successful (applied-internal). [Page 8/15 - 53.3%]
+
+2026-11-22 17:47:48,238 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 8/15 - 53.3%]: Head Human Resource
+
+2026-11-22 17:47:48,948 - INFO - Already decided/applied job ID 291026034167. Skipping without reopening.
+
+2026-11-22 17:47:48,949 - INFO - [Page 8/15 - 53.3%] Navigating to job: https://www.naukri.com/job-listings-head-hr-ir-admin-for-aerospace-company-delight-hr-services-pvt-ltd-bengaluru-8-to-12-years-061126921450
+
+2026-11-22 17:47:48,949 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-head-hr-ir-admin-for-aerospace-company-delight-hr-services-pvt-ltd-bengaluru-8-to-12-years-061126921450
+
+2026-11-22 17:47:54,085 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:47:54,085 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Head- HR ,IR & ADMIN For Aerospace Company
+
+2026-11-22 17:47:57,707 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:48:12,418 - INFO - ✅ Submission successful (applied-internal). [Page 8/15 - 53.3%]
+
+2026-11-22 17:48:12,418 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 8/15 - 53.3%]: Head- HR ,IR & ADMIN For Aerospace Company
+
+2026-11-22 17:48:13,118 - INFO - 
+
+2026-11-22 17:48:13,119 - INFO - Already decided/applied job ID 280825504388. Skipping without reopening.
+
+2026-11-22 17:48:13,119 - INFO - PAGE COMPLETED: 'Head HR' Page 2 (Page 2 of 3) done -> next cycle starts Page 1
+
+2026-11-22 17:48:13,119 - INFO - [94mProgress Update: Automation is 50% complete.[0m
+
+2026-11-22 17:48:13,120 - INFO - 🔊 VERBAL AUDIO ALERT: Automation is 50 percent complete
+
+2026-11-22 17:48:14,820 - INFO - 
+    ============================================================
+
+2026-11-22 17:48:14,820 - INFO - 🔍 SEARCH COMBINATION [5/5]: 'Head HR'
+
+2026-11-22 17:48:14,820 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 3
+
+2026-11-22 17:48:14,820 - INFO - ============================================================
+
+2026-11-22 17:48:14,821 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 3 for Head HR
+
+2026-11-22 17:48:15,473 - INFO - 🌐 Navigating to Target Page 3: https://www.naukri.com/head-hr-jobs-3?k=Head%20HR&experience=10
+
+2026-11-22 17:48:22,932 - INFO - Confirmed UI Page: Page 3
+
+2026-11-22 17:48:22,947 - INFO - Combination 'Head HR' - Page 3: Found 20 total job cards.
+
+2026-11-22 17:48:30,931 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Talent Acquisition Manager' @ 'East West Pharma' (same title+company already queued/handled this run).
+
+2026-11-22 17:48:33,996 - INFO - ❌ SKIPPED [Page 9/15 - 60.0%]: AI Decision (UNSUITABLE): This is a wealth-management/sales role targeting high-net-worth clients, which is a clear mismatch w... ('HNI Desk Head')
+
+2026-11-22 17:48:37,366 - INFO - ❌ SKIPPED [Page 9/15 - 60.0%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — "Head Psychology" is a psychology/clinical domain leadership role, not an HR ... ('Head Psychology')
+
+2026-11-22 17:48:37,772 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Circle Head Human Resource' @ 'Ruchita Hiraji Thakur Mumbai' (same title+company already queued/handled this run).
+
+2026-11-22 17:48:50,643 - INFO - ❌ SKIPPED [Page 9/15 - 60.0%]: Company Apply Limit Reached (4 times) ('Regional Human Resources Shared Services Center Head')
+
+2026-11-22 17:48:54,202 - INFO - ❌ SKIPPED [Page 9/15 - 60.0%]: AI Decision (UNSUITABLE): This is a production/operations role in OSD pharma manufacturing, not an HR leadership position, and... ('Hiring Production AM For OSD Pharma Company at Pune Location')
+
+2026-11-22 17:48:54,203 - INFO - Combination 'Head HR' - Page 3: Extracted 14 suitable job URLs to process.
+
+2026-11-22 17:48:54,552 - INFO - 📄 PAGE ADVANCED EARLY: 'Head HR' Page 3 -> next cycle Page 2
+
+2026-11-22 17:48:54,554 - INFO - Already decided/applied job ID 230725500773. Skipping without reopening.
+
+2026-11-22 17:48:54,554 - INFO - Already decided/applied job ID 271224503863. Skipping without reopening.
+
+2026-11-22 17:48:54,555 - INFO - Already decided/applied job ID 170326503687. Skipping without reopening.
+
+2026-11-22 17:48:54,555 - INFO - Already decided/applied job ID 150926011940. Skipping without reopening.
+
+2026-11-22 17:48:54,556 - INFO - Already decided/applied job ID 190526026715. Skipping without reopening.
+
+2026-11-22 17:48:54,557 - INFO - Already decided/applied job ID 301224501747. Skipping without reopening.
+
+2026-11-22 17:48:54,558 - INFO - [Page 9/15 - 60.0%] Navigating to job: https://www.naukri.com/job-listings-opening-for-group-human-resources-head-dealmoney-mumbai-all-areas-10-to-20-years-211126016491
+
+2026-11-22 17:48:54,558 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-opening-for-group-human-resources-head-dealmoney-mumbai-all-areas-10-to-20-years-211126016491
+
+2026-11-22 17:49:01,331 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:49:01,331 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Opening For Group Human Resources -Head
+
+2026-11-22 17:49:06,078 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:49:09,965 - INFO - ✅ Submission successful (applied-internal). [Page 9/15 - 60.0%]
+
+2026-11-22 17:49:09,967 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 9/15 - 60.0%]: Opening For Group Human Resources -Head
+
+2026-11-22 17:49:11,642 - INFO - [Page 9/15 - 60.0%] Navigating to job: https://www.naukri.com/job-listings-hospital-hr-administration-head-skymark-services-pune-pune-10-to-15-years-201126028159
+
+2026-11-22 17:49:11,643 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-hospital-hr-administration-head-skymark-services-pune-pune-10-to-15-years-201126028159
+
+2026-11-22 17:49:17,750 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:49:17,751 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Hospital HR & Administration Head
+
+2026-11-22 17:49:21,537 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:49:25,971 - INFO - ✅ Submission successful (applied-internal). [Page 9/15 - 60.0%]
+
+2026-11-22 17:49:25,973 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 9/15 - 60.0%]: Hospital HR & Administration Head
+
+2026-11-22 17:49:27,108 - INFO - 
+
+2026-11-22 17:49:27,108 - INFO - Already decided/applied job ID 170926023288. Skipping without reopening.
+
+2026-11-22 17:49:27,109 - INFO - [Page 9/15 - 60.0%] Navigating to job: https://www.naukri.com/job-listings-head-hr-onroll-spectrum-talent-management-greater-noida-7-to-12-years-201126015363
+
+2026-11-22 17:49:27,109 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-head-hr-onroll-spectrum-talent-management-greater-noida-7-to-12-years-201126015363
+
+2026-11-22 17:49:35,525 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:49:35,525 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Head HR- Onroll
+
+2026-11-22 17:49:40,270 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:49:44,759 - INFO - ✅ Submission successful (applied-internal). [Page 9/15 - 60.0%]
+
+2026-11-22 17:49:44,759 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 9/15 - 60.0%]: Head HR- Onroll
+
+2026-11-22 17:49:47,377 - INFO - [Page 9/15 - 60.0%] Navigating to job: https://www.naukri.com/job-listings-hub-hr-head-g4s-kolkata-bengaluru-10-to-17-years-171126013097
+
+2026-11-22 17:49:47,378 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-hub-hr-head-g4s-kolkata-bengaluru-10-to-17-years-171126013097
+
+2026-11-22 17:49:54,971 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:50:26,099 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Hub HR Head
+
+2026-11-22 17:50:30,160 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:50:34,456 - INFO - ✅ Submission successful (applied-internal). [Page 9/15 - 60.0%]
+
+2026-11-22 17:50:34,456 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 9/15 - 60.0%]: Hub HR Head
+
+2026-11-22 17:50:35,796 - INFO - 
+
+2026-11-22 17:50:35,796 - INFO - [Page 9/15 - 60.0%] Navigating to job: https://www.naukri.com/job-listings-director-future-gate-hr-solutions-mumbai-ahmedabad-vadodara-10-to-20-years-201126022995
+
+2026-11-22 17:50:35,797 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-director-future-gate-hr-solutions-mumbai-ahmedabad-vadodara-10-to-20-years-201126022995
+
+2026-11-22 17:50:41,732 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:50:41,733 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Director
+
+2026-11-22 17:50:45,816 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:50:50,003 - INFO - ✅ Submission successful (applied-internal). [Page 9/15 - 60.0%]
+
+2026-11-22 17:50:50,003 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 9/15 - 60.0%]: Director
+
+2026-11-22 17:50:51,166 - INFO - [Page 9/15 - 60.0%] Navigating to job: https://www.naukri.com/job-listings-head-hr-administration-rusoma-laboratories-indore-madhya-pradesh-10-to-20-years-161126917791
+
+2026-11-22 17:50:51,166 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-head-hr-administration-rusoma-laboratories-indore-madhya-pradesh-10-to-20-years-161126917791
+
+2026-11-22 17:50:58,861 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:50:58,862 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Head - HR & Administration
+
+2026-11-22 17:54:27,396 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:54:31,841 - INFO - ✅ Submission successful (applied-internal). [Page 9/15 - 60.0%]
+
+2026-11-22 17:54:31,842 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 9/15 - 60.0%]: Head - HR & Administration
+
+2026-11-22 17:54:33,500 - INFO - 
+
+2026-11-22 17:54:33,501 - INFO - [Page 9/15 - 60.0%] Navigating to job: https://www.naukri.com/job-listings-hr-head-andheri-tulip-consulting-services-mumbai-10-to-15-years-231026029460
+
+2026-11-22 17:54:33,501 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-hr-head-andheri-tulip-consulting-services-mumbai-10-to-15-years-231026029460
+
+2026-11-22 17:54:41,131 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:54:41,132 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for HR Head - Andheri
+
+2026-11-22 17:54:46,908 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:54:51,541 - INFO - ✅ Submission successful (applied-internal). [Page 9/15 - 60.0%]
+
+2026-11-22 17:54:51,542 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 9/15 - 60.0%]: HR Head - Andheri
+
+2026-11-22 17:54:53,070 - INFO - PAGE COMPLETED: 'Head HR' Page 3 (Page 3 of 3) done -> next cycle starts Page 2
+
+2026-11-22 17:54:53,070 - INFO - [94mProgress Update: Automation is 60% complete.[0m
+
+2026-11-22 17:54:53,070 - INFO - 🔊 VERBAL AUDIO ALERT: Automation is 60 percent complete
+
+2026-11-22 17:54:55,207 - INFO - 🔊 VERBAL AUDIO ALERT: Page 3 completed. Next cycle will use Page 2.
+
+2026-11-22 17:54:56,616 - INFO - 
+    ============================================================
+
+2026-11-22 17:54:56,616 - INFO - 🔍 SEARCH COMBINATION [1/5]: 'HR Head'
+
+2026-11-22 17:54:56,616 - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 1
+
+2026-11-22 17:56:58,909 - INFO - ============================================================
+
+2026-11-22 17:56:58,909 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 1 for HR Head
+
+2026-11-22 17:56:59,421 - INFO - 🌐 Navigating to Target Page 1: https://www.naukri.com/hr-head-jobs?k=HR%20Head&experience=10
+
+2026-11-22 17:57:04,907 - INFO - Confirmed UI Page: Page 1
+
+2026-11-22 17:57:04,911 - INFO - Combination 'HR Head' - Page 1: Found 20 total job cards.
+
+2026-11-22 17:57:05,366 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'HR - Head' @ 'Resonacle' (same title+company already queued/handled this run).
+
+2026-11-22 17:57:05,697 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'HR Head' @ 'Sci Securities' (same title+company already queued/handled this run).
+
+2026-11-22 17:57:06,062 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'HR Head' @ 'Relinns' (same title+company already queued/handled this run).
+
+2026-11-22 17:57:06,342 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'HR Head' @ 'SG Royal Capital' (same title+company already queued/handled this run).
+
+2026-11-22 17:57:06,558 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'HR - HEAD' @ 'Jaypee Hospital' (same title+company already queued/handled this run).
+
+2026-11-22 17:57:06,757 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head Human Resource' @ 'Wishup Technology Pvt Ltd' (same title+company already queued/handled this run).
+
+2026-11-22 17:57:06,923 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head Human Resource' @ '1&dwitiya Technologies' (same title+company already queued/handled this run).
+
+2026-11-22 17:57:07,031 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head Human Resource' @ 'White Gold' (same title+company already queued/handled this run).
+
+2026-11-22 17:57:07,283 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head HR' @ 'Cloud Counselage' (same title+company already queued/handled this run).
+
+2026-11-22 17:57:07,412 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head Human Resource' @ 'Adosx Tech' (same title+company already queued/handled this run).
+
+2026-11-22 17:57:07,962 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Hub HR Head' @ 'G4S' (same title+company already queued/handled this run).
+
+2026-11-22 17:57:08,228 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head - HR' @ 'Jindal Cotex' (same title+company already queued/handled this run).
+
+2026-11-22 17:57:08,542 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head Human Resource' @ 'RMX Industries' (same title+company already queued/handled this run).
+
+2026-11-22 17:57:09,034 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'HR Head - Andheri' @ 'Tulip Consulting Services' (same title+company already queued/handled this run).
+
+2026-11-22 17:57:09,460 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head Human Resource' @ 'Manufacturing Company' (same title+company already queued/handled this run).
+
+2026-11-22 17:57:09,866 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head Human Resource' @ 'EDMO' (same title+company already queued/handled this run).
+
+2026-11-22 17:57:10,736 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head Human Resource' @ 'Aura Placement Consultants' (same title+company already queued/handled this run).
+
+2026-11-22 17:57:11,247 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Unit Head HR - Hospital Industry' @ 'A client of H&S' (same title+company already queued/handled this run).
+
+2026-11-22 17:57:11,506 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'HR Head' @ 'Doshaheen Solution' (same title+company already queued/handled this run).
+
+2026-11-22 17:57:11,506 - INFO - Combination 'HR Head' - Page 1: Extracted 1 suitable job URLs to process.
+
+2026-11-22 17:57:11,926 - INFO - 📄 PAGE ADVANCED EARLY: 'HR Head' Page 1 -> next cycle Page 2
+
+2026-11-22 17:57:11,935 - INFO - [Page 10/15 - 66.7%] Navigating to job: https://www.naukri.com/job-listings-hr-head-logistic-domain-mandatory-freelance-mumbai-5-to-10-years-231026032817
+
+2026-11-22 17:57:11,936 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-hr-head-logistic-domain-mandatory-freelance-mumbai-5-to-10-years-231026032817
+
+2026-11-22 17:57:19,527 - INFO - Found Apply Button: 'Apply'
+
+2026-11-22 17:57:19,527 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for HR Head (Logistic Domain Mandatory )
+
+2026-11-22 17:57:23,255 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-11-22 17:57:26,920 - INFO - ✅ Submission successful (applied-internal). [Page 10/15 - 66.7%]
+
+2026-11-22 17:57:26,921 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 10/15 - 66.7%]: HR Head (Logistic Domain Mandatory )
+
+2026-11-22 17:57:27,864 - INFO - 
+
+2026-11-22 17:57:27,864 - INFO - PAGE COMPLETED: 'HR Head' Page 1 (Page 1 of 3) done -> next cycle starts Page 2
+
+2026-11-22 17:57:27,864 - INFO - 🔊 VERBAL AUDIO ALERT: Page 1 completed. Next cycle will use Page 2.
+
+2026-11-22 17:57:28,579 - INFO - Task completed.
+
+2026-11-22 17:57:28,580 - INFO - 🔊 VERBAL AUDIO ALERT: Execution cycle completed. Applied to 30 jobs.
+
+2026-11-22 17:57:29,705 - INFO - 
+============================================================
+           NAUKRI AUTOMATION EXECUTION SUMMARY           
+============================================================
+ Login Status            : Reused Active Session
+ NVIDIA AI Usage         : Not Invoked (No Chatbots Encountered)
+ Target Max Jobs / Cycle : 30
+ Pages Processed         : 1, 2, 3, 1, 2, 3, 1, 2, 3, 1
+ Keywords Searched       : CHRO (Page 1), CHRO (Page 2), CHRO (Page 3), VP HR (Page 1), VP HR (Page 2), VP HR (Page 3), Head HR (Page 1), Head HR (Page 2), Head HR (Page 3), HR Head (Page 1)
+ Total Job Cards Found   : 199
+ Valid Search URLs       : 87
+ Successfully Applied    : 30 (Internal: 30, External: 0)
+ Already Applied         : 27
+ Skipped / Filtered      : 101
+ Duplicates Blocked      : 41
+============================================================
+ APPLIED JOBS DETAILS:
+   1. Area Sales Manager -GT @ Chro Consulting [skipped-unsuitable]
+   2. Sr. Relationship Manager @ Chro Consulting [skipped-unsuitable]
+   3. Sr. Brand Executive @ Chro Consulting [skipped-unsuitable]
+   4. Relationship Manager @ Chro Consulting [skipped-unsuitable]
+   5. Beauty Advisor @ Chro Consulting [skipped-unsuitable]
+   6. Area Sales Manager -GT @ Chro Consulting [skipped-unsuitable]
+   7. Enterprise Sales Manager @ Lee Hecht Harrison [skipped-unsuitable]
+   8. Manager or Senior Manager Business Development & Strategic Accounts @ GyroHR Consulting [skipped-unsuitable]
+   9. Entrepreneur @ Client of Searchends [skipped-unsuitable]
+   10. Business Development Manager @ Rapid Global Business Solution India Pvt Ltd [skipped-unsuitable]
+   11. Business Development Manager @ Morepen Laboratories [skipped-unsuitable]
+   12. Enterprise Sales Key Account Manager @ Info Edge [skipped-unsuitable]
+   13. Sales Manager Product & Channel Growth Manager @ Techextensor [skipped-unsuitable]
+   14. Business Development Manager - IT Staffing @ Habilelabs [skipped-unsuitable]
+   15. Mutual Funds Dealer @ Choice International [skipped-unsuitable]
+   16. Business Development Manager | Female | Remote @ Uberlife Consulting [skipped-unsuitable]
+   17. Entrepreneur @ Client of Searchends [skipped-unsuitable]
+   18. Sr Manager/ Manager Business Development @ Rian Placements [skipped-unsuitable]
+   19. People Consulting - OWT - Manager @ EY [skipped-unsuitable]
+   20. Openings For Business Development Manager/Remote(Females only) @ Uberlife Consulting [skipped-unsuitable]
+   21. Sr Principal, Key Accounts @ Myhq [skipped-unsuitable]
+   22. Sr Principal, Key Accounts @ Myhq [skipped-unsuitable]
+   23. I&P- GN- Talent- Enterprise Operating Model - Consultant @ Accenture [skipped-unsuitable]
+   24. Business Development Manager IT Staffing (New Client Acquisition) @ Sahasya Global Solutions [skipped-unsuitable]
+   25. SR Business Development Expert - HR @ Dishha Staffing Services [skipped-unsuitable]
+   26. Enterprise Operating Model Manager @ Sigma Allied Services [skipped-unsuitable]
+   27. Customer Success Business Partner (FP&A / Supply Chain Planning) @ Anaplan [skipped-unsuitable]
+   28. BDM-Enterprise/SMB(Hunting role)-Female candidate @ HirePro [skipped-unsuitable]
+   29. Customer Success Executive @ Armis [skipped-unsuitable]
+   30. Sales Manager @ Honeybee Tech Solutions [skipped-unsuitable]
+   31. Sr. Sales Manager Enterprise - B2B SaaS - USA and India Markets @ Cubic Logics [skipped-unsuitable]
+   32. Consultant Sales @ Great Place to Work [skipped-unsuitable]
+   33. Senior Manager - Compensation & Benefits @ NCDEX Ltd. (Formerly known as National Commodity & Derivatives Exchange) [applied-internal]
+   34. Chief Human Resource Officer @ Anna Group [skipped-no-button]
+   35. Senior Manager - HR & Admin @ Anand Group India [applied-internal]
+   36. Manager-Talent Management @ Micro Plastics [applied-internal]
+   37. Assistant General Manager Talent Management @ Placement Partners [applied-internal]
+   38. Talent Acquisition Head / Recruitment Head - Vendor Empanelment @ Excelvana Pvt. Ltd. [applied-internal]
+   39. Talent Management Manager @ Micro Plastics [applied-internal]
+   40. Business Head (Sales) - Employee Benefits @ Nova Benefits [skipped-unsuitable]
+   41. Customer Success Executive, Strategic Accounts @ Armis [skipped-unsuitable]
+   42. Customer Success Executive @ Armis [skipped-unsuitable]
+   43. Business Development Representative - Strategic Accounts @ Darwinbox [skipped-unsuitable]
+   44. Business Development Representative - Strategic Accounts @ Darwinbox [skipped-unsuitable]
+   45. Executive Assistant @ THERMAX [skipped-unsuitable]
+   46. Entrepreneur @ Client of Searchends [skipped-unsuitable]
+   47. Entrepreneur @ Client of Searchends [skipped-unsuitable]
+   48. MBBS Doctor @ Second Medic [skipped-unsuitable]
+   49. Business Development and Branding Lead @ Payreview [skipped-unsuitable]
+   50. Senior Sales Executive - HRMS Solutions @ Transline Technologies [skipped-unsuitable]
+   51. Senior AVP- Key Account Manager (Insurance Broking) @ Nova Benefits [skipped-unsuitable]
+   52. Employee Benefits Consulting Professional @ Loop Health [skipped-no-button]
+   53. Customer Success Leader (Global) - AI & Agentic HRMS @ Engati [skipped-no-button]
+   54. Manager, IT BRM (HR) @ Visteon [skipped-no-button]
+   55. Associate Lead Consultant @ Yash Technologies [skipped-no-button]
+   56. B2B Manager Corporate Training @ Skillzrevo Solutions [skipped-no-button]
+   57. Client Engagement Manager @ Flipcarbon Integrated Solutions [skipped-no-button]
+   58. Lead Corporate Transformation @ STL Digital [skipped-no-button]
+   59. Consultant (CSM) @ Cyfirma India [skipped-unsuitable]
+   60. Pyhton ELK SQL LITE 1 YEAR C2H 26 NOV @ US MNC [skipped-unsuitable]
+   61. Accounts Head @ VP HR CONSULTANTS [skipped-unsuitable]
+   62. SAP EWM LES 1 YEAR C2H 3 NOV @ US MNC [skipped-unsuitable]
+   63. IT Staffing SR Manager / VP/ SR Account Manager @ US MNC [skipped-unsuitable]
+   64. Quality Manager @ VpHR Consultants [skipped-unsuitable]
+   65. Sr Manager- Talent Acquisition @ Pepsico [skipped-unsuitable]
+   66. Vice President – Human Resource @ Leading Client [applied-internal]
+   67. Human Resource Business Partner @ GRT Jewellers [applied-internal]
+   68. HRBP (Corporate OR Sales) @ Katyayani Organics [applied-internal]
+   69. Talent Management Partner @ Client - confidential [applied-internal]
+   70. Senior Manager- Talent Acquisition- HRBP @ Spandana Sphoorty Financial [skipped-no-button]
+   71. Senior Manager - Human Resources @ Ummeed Child Development Center [skipped-no-button]
+   72. Lead HRIS Analyst @ Quickbase [skipped-no-button]
+   73. Consultant @ Datamatics [applied-internal]
+   74. Sr. HR Manager @ Xpay Life [skipped-no-button]
+   75. Vice President – Business Development @ Strengths Masters [skipped-unsuitable]
+   76. Senior Manager - Procurement - IPC @ Akmv [skipped-unsuitable]
+   77. Principal Agilist @ Candescent [skipped-unsuitable]
+   78. Principal Agilist @ Candescent [skipped-unsuitable]
+   79. Senior HR Recruiter - NON IT @ Aegis Automation [skipped-unsuitable]
+   80. Oculoplasty consultant @ Gomabai Netralaya [skipped-unsuitable]
+   81. DI Consultant @ Child Rights and You (CRY) [skipped-unsuitable]
+   82. SAP DRC HANA SD 1 YEAR C2H 10 NOV @ US MNC [skipped-unsuitable]
+   83. HR- Recruitment Executive @ RIGHT STEP CONSULTING PRIVATE LIMITED [skipped-unsuitable]
+   84. HR Head @ Doshaheen Solution [skipped-no-button]
+   85. DGM/GM Head - Talent Acquisition - Centre Of Excellence @ Stalwart Themius [skipped-no-button]
+   86. Director Human Resource @ Rana Cooking School [skipped-no-button]
+   87. Trainers or Part-Time Consultants @ Encarta Labs [skipped-no-button]
+   88. Consultant @ Sir Hn Reliance Foundation Hospital [skipped-no-button]
+   89. Senior Manager Human Resources (Corporate and Plant) @ Client of Perfect Placer [applied-internal]
+   90. HR Head @ Sci Securities [skipped-no-button]
+   91. Head - HR Admin Lead @ ASI Apex Sourcing [skipped-no-button]
+   92. Director of Talent Acquisition @ Instead [skipped-no-button]
+   93. Manager - Human Resource @ Everise India BPO Services [applied-internal]
+   94. Vice President – Business Development @ Strengths Masters [skipped-unsuitable]
+   95. HR Executive @ Manufacturing Company [skipped-unsuitable]
+   96. Team Manager - Capacitors & Filters / Grid Components @ Hitachi Energy [skipped-unsuitable]
+   97. Team Manager - Cooling System @ Hitachi Energy [skipped-unsuitable]
+   98. Senior Project Consultant - Business Consulting PI - TMT - CNS - BC @ EY [skipped-unsuitable]
+   99. Senior Project Consultant - Business Consulting PI - FINANCE @ EY [skipped-unsuitable]
+   100. Manager @ EY [skipped-unsuitable]
+   101. Manager/Sr. Manager - People Strategy & Organisation Transformation @ Medhavi Skills University [skipped-no-button]
+   102. Change Management Specialist @ Salmon Commerce [skipped-no-button]
+   103. Manager HR @ Austin Alloy Cast [skipped-no-button]
+   104. Corporate HR Professional @ RIGHT STEP CONSULTING PRIVATE LIMITED [skipped-no-button]
+   105. SME (Finance & Performance Management) @ Vision Waves [skipped-no-button]
+   106. HR and Administration Lead @ Confidential [applied-internal]
+   107. Lead - Talent Management @ Clix Capital Services [skipped-no-button]
+   108. Talent Management Specialist @ Kirloskar Oil Engines (KOEL) [applied-internal]
+   109. Sr. Human Resources Business Partner @ Emerson [skipped-no-button]
+   110. People and Culture Business Partner @ Macquarie [skipped-no-button]
+   111. Urgent Hiring For HRBP-AGM / DGM _ For Leading EdTech Company @ Sj Recruiters Lens [applied-internal]
+   112. Sr Manager, Human Resources @ Baxter [skipped-no-button]
+   113. State Head Human Resource @ Leading Financial Services Company [applied-internal]
+   114. Circle Head Human Resource @ Ruchita Hiraji Thakur Mumbai [applied-internal]
+   115. Corporate Head Human Resource @ Master Handler Pvt Limited [applied-internal]
+   116. Head of HR @ Leading Client [applied-internal]
+   117. Head Human Resource @ Nimar Motors [applied-internal]
+   118. Head- HR ,IR & ADMIN For Aerospace Company @ Leading Client [applied-internal]
+   119. HNI Desk Head @ AnandRathi [skipped-unsuitable]
+   120. Head Psychology @ A reputed University [skipped-unsuitable]
+   121. Regional Human Resources Shared Services Center Head @ MNC Group [skipped-unsuitable]
+   122. Hiring Production AM For OSD Pharma Company at Pune Location @ CLIENT COMPANY OF SDP HR SOLUTION [skipped-unsuitable]
+   123. Opening For Group Human Resources -Head @ Dealmoney [applied-internal]
+   124. Hospital HR & Administration Head @ Hospital Healthcare [applied-internal]
+   125. Head HR- Onroll @ Spectrum Talent Management [applied-internal]
+   126. Hub HR Head @ G4S [applied-internal]
+   127. Director @ Top Most MNCs [applied-internal]
+   128. Head - HR & Administration @ Rusoma Laboratories [applied-internal]
+   129. HR Head - Andheri @ Tulip Consulting Services [applied-internal]
+   130. HR Head (Logistic Domain Mandatory ) @ Freelance [applied-internal]
+============================================================
+
+
+2026-11-22 17:57:31,825 - INFO - Navigating to application history page...
+
+2026-11-22 17:57:33,685 - INFO - Automation finished. Leaving browser open for launcher cleanup.
+
+2026-11-22 17:57:33,819 - INFO - Sending report email via Gmail SMTP to Milind <milindprofession@gmail.com>...
+
+2026-11-22 17:57:36,811 - INFO - Report email sent: 'Naukri Milind Automation Cycle Completed - Applied to 30 - 2026-11-22 17:57'
+
