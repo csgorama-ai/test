@@ -1,0 +1,48 @@
+{
+  "delay": {
+    "min_seconds": 60,
+    "max_seconds": 90,
+    "comment": "Gap between messages (s), random 60-90 s (user 2026-12-17 19:16: shorter for the phone 3 test; 60 s = floor of the human-speed rule)"
+  },
+  "batch": {
+    "size": 50,
+    "long_break_min_seconds": 300,
+    "long_break_max_seconds": 600,
+    "comment": "Send this many SMS, then take a long break"
+  },
+  "senders": [
+    {
+      "number": "7249072620",
+      "daily_limit": 300,
+      "profile_folder": "/Volumes/Seagate/Claudes/Mumbai_Colleges_RCS/user_data_sms",
+      "label": "7249072620",
+      "_daily_limit_note": "2026-12-14 user: 300 a day, as 3 scheduled runs of 100 (08:00, 13:00, 18:00; --limit 100)"
+    },
+    {
+      "number": "8275472153",
+      "daily_limit": 300,
+      "channel": "msedge",
+      "profile_folder": "/Users/sandeepjain/Downloads/Claudes/RCS_8275472153/edge_profile",
+      "label": "8275472153 (Edge, jain1001sandeep@gmail.com)",
+      "_note": "2026-12-16 user: second phone (slow), GPT GURU image campaign; TRIAL: runs together with phone 1, 15 min later (08:15 / 13:15 / 18:15), 100 per run, 300 a day",
+      "rcs_label_wait": 30,
+      "poster_confirm_wait": 120
+    },
+    {
+      "number": "9860090620",
+      "daily_limit": 300,
+      "channel": "chrome",
+      "profile_folder": "/Volumes/Seagate/Claudes/Mumbai_Colleges_RCS/user_data_phone3_oneplus13",
+      "label": "9860090620 (OnePlus 13, Chrome, own profile)",
+      "_note": "2026-12-17 user: third phone (Sandeep's OnePlus 13) to test whether phone performance causes the chats that do not open. Prepared only.",
+      "rcs_label_wait": 30,
+      "poster_confirm_wait": 120
+    }
+  ],
+  "test_numbers": [
+    {
+      "number": "9860090620",
+      "name": "TEST - Sandeep (9860090620)"
+    }
+  ]
+}

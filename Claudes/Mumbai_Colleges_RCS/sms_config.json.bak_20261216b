@@ -1,0 +1,40 @@
+{
+  "delay": {
+    "min_seconds": 45,
+    "max_seconds": 90,
+    "comment": "Random delay between messages (s). 2026-12-14 user: 45-90 s (same as on Windows) so a run of 100 fits in its slot"
+  },
+  "batch": {
+    "size": 50,
+    "long_break_min_seconds": 300,
+    "long_break_max_seconds": 600,
+    "comment": "Send this many SMS, then take a long break"
+  },
+  "senders": [
+    {
+      "number": "7249072620",
+      "daily_limit": 300,
+      "profile_folder": "/Volumes/Seagate/Claudes/Mumbai_Colleges_RCS/user_data_sms",
+      "label": "7249072620",
+      "_daily_limit_note": "2026-12-14 user: 300 a day, as 3 scheduled runs of 100 (08:00, 13:00, 18:00; --limit 100)"
+    },
+    {
+      "number": "8275472153",
+      "daily_limit": 100,
+      "channel": "msedge",
+      "profile_folder": "/Users/sandeepjain/Downloads/Claudes/RCS_8275472153/edge_profile",
+      "label": "8275472153 (Edge, jain1001sandeep@gmail.com)",
+      "_note": "2026-12-16 user: second phone (slow), GPT GURU image campaign, 3 runs a day at 11:35 / 16:35 / 21:35 (between phone 1's runs, never at the same time), up to 100 a day",
+      "delay": {
+        "min_seconds": 60,
+        "max_seconds": 120
+      }
+    }
+  ],
+  "test_numbers": [
+    {
+      "number": "9860090620",
+      "name": "TEST - Sandeep (9860090620)"
+    }
+  ]
+}

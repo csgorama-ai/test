@@ -1,0 +1,27 @@
+{
+    "delay": {
+        "min_seconds": 45,
+        "max_seconds": 90,
+        "comment": "Random delay between individual SMS messages (seconds)"
+    },
+    "batch": {
+        "size": 50,
+        "long_break_min_seconds": 300,
+        "long_break_max_seconds": 600,
+        "comment": "Send this many SMS, then take a long break"
+    },
+    "senders": [
+        {
+            "number": "7249072620",
+            "daily_limit": 300,
+            "profile_folder": "E:\\Claudes\\Whatsapp\\RCS\\user_data_sms",
+            "label": "7249072620"
+        }
+    ],
+    "test_numbers": [
+        {
+            "number": "9860090620",
+            "name": "TEST - Sandeep (9860090620)"
+        }
+    ]
+}

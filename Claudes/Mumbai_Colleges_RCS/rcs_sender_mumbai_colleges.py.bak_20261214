@@ -1,0 +1,1501 @@
+import os
+import re
+import sys
+import time
+import json
+import sqlite3
+import subprocess
+from playwright.sync_api import sync_playwright
+
+def speak(text):
+    """Uses Windows PowerShell Text-to-Speech to make voice announcements."""
+    print(f"[Voice] Announcement: {text}")
+    escaped_text = text.replace("'", "''")
+    ps_command = f"Add-Type -AssemblyName System.Speech; (New-Object System.Speech.Synthesis.SpeechSynthesizer).Speak('{escaped_text}')"
+    try:
+        # Run PowerShell asynchronously in the background so it doesn't freeze the script
+        subprocess.Popen(["powershell", "-Command", ps_command], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    except Exception as e:
+        print(f"[Voice Error] Could not announce: {e}")
+
+# Configuration
+
+DB_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "mumbai_colleges_tracker.db")
+CAMPAIGN_NAME = None   # Set at startup to MESSAGE_CAMPAIGN_NAME
+TEST_MODE = True       # Set dynamically at startup via mode selection
+PERSONALIZE = True  # Replace "[Name]" in the message with the college name
+
+SMS_CONFIG_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sms_config.json")
+LOG_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "logs_and_reports")
+
+# End-of-run summary email via Gmail SMTP and the app password in email1001.json
+GMAIL_APP_CONFIG = r"E:\Claudes\json\email1001.json"
+REPORT_RECIPIENT = {"email": "jainsandeep729@gmail.com", "name": "Sandeep Jain"}
+RUN_RESULTS = []   # One entry per contact attempted in this run, used for the report email
+RUN_LOG_PATH = None  # Per-run record-level log (sent/failed), set in init_run_log()
+
+def load_config():
+    """Loads timing and sender settings from sms_config.json."""
+    if not os.path.exists(SMS_CONFIG_FILE):
+        print(f"[Warning] Config file not found: {SMS_CONFIG_FILE}. Using defaults.")
+        return {
+            "delay": {"min_seconds": 20, "max_seconds": 40},
+            "batch": {"size": 15, "long_break_min_seconds": 180, "long_break_max_seconds": 300},
+            "senders": [
+                {"number": "7249072620", "daily_limit": 250, "profile_folder": "E:\\Claudes\\Whatsapp\\RCS\\user_data_sms", "label": "7249072620"}
+            ],
+            "test_numbers": [
+                {"number": "9860090620", "name": "TEST - Sandeep (9860090620)"}
+            ]
+        }
+    with open(SMS_CONFIG_FILE, "r", encoding="utf-8") as f:
+        cfg = json.load(f)
+    print(f"[Config] Loaded settings from {SMS_CONFIG_FILE}")
+    return cfg
+
+CONFIG = load_config()
+
+# Timing constants — loaded from sms_config.json
+RANDOM_DELAY_MIN = CONFIG["delay"]["min_seconds"]
+RANDOM_DELAY_MAX = CONFIG["delay"]["max_seconds"]
+BATCH_SIZE       = CONFIG["batch"]["size"]
+LONG_BREAK_MIN   = CONFIG["batch"]["long_break_min_seconds"]
+LONG_BREAK_MAX   = CONFIG["batch"]["long_break_max_seconds"]
+
+# Global variables set at startup via sender selection
+SENDER_NUMBER = CONFIG["senders"][0]["number"]
+USER_DATA_DIR = os.path.join(os.getcwd(), CONFIG["senders"][0]["profile_folder"])
+TOTAL_LIMIT   = CONFIG["senders"][0]["daily_limit"]
+
+# Campaign message is still to be provided — sending is blocked while this placeholder is present
+MESSAGE_PLACEHOLDER = "[CAMPAIGN MESSAGE TO BE PROVIDED]"
+MESSAGE_TEMPLATE = """🏆 PlacementHub BIZATHON – Business Plan Competition
+
+Free | Online | UG/PG | Teams of 3 | Cash prizes
+Next round: Jan 2027
+
+Register: https://placementhub.online/competition/
+Call: +91 724 907 2620
+Team PlacementHub"""
+# File attachment to send along with the message (None = no attachment; PDF/JPG/PNG supported)
+MESSAGE_ATTACHMENT_PDF = os.path.join(
+    os.path.dirname(os.path.abspath(__file__)),
+    "shared", "assets", "Bizathon_Poster.jpg",
+)
+# Campaign tied to MESSAGE_TEMPLATE — change both together when the message changes
+MESSAGE_CAMPAIGN_NAME = "bizathon_jan27"
+MESSAGE_CAMPAIGN_DESCRIPTION = "PlacementHub BIZATHON Inter-College Business Plan Competition Jan 2027 invite to TPOs"
+# Live mode only targets candidates imported with this source tag (None = all candidates)
+MESSAGE_CAMPAIGN_SOURCE = "india_college_phones_all_2026-10-15"
+
+def init_db():
+    """Initializes the database and creates all required tables if they don't exist."""
+    conn = sqlite3.connect(DB_FILE, timeout=30.0)
+    cursor = conn.cursor()
+    
+    cursor.execute("""
+        CREATE TABLE IF NOT EXISTS candidates (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            timestamp TEXT,
+            username TEXT,
+            name TEXT,
+            mobile_raw TEXT,
+            mobile_formatted TEXT UNIQUE,
+            status TEXT DEFAULT 'pending',
+            sent_time TEXT,
+            error_message TEXT,
+            sr_no TEXT,
+            college_name TEXT,
+            remarks TEXT,
+            is_landline INTEGER DEFAULT 0,
+            is_test INTEGER DEFAULT 0
+        )
+    """)
+    
+    # Campaigns table — each campaign is a named outreach run
+    cursor.execute("""
+        CREATE TABLE IF NOT EXISTS campaigns (
+            id          INTEGER PRIMARY KEY AUTOINCREMENT,
+            name        TEXT UNIQUE NOT NULL,
+            description TEXT,
+            created_at  TEXT,
+            status      TEXT DEFAULT 'active'
+        )
+    """)
+    
+    # campaign_deliveries — one row per candidate × campaign × channel
+    cursor.execute("""
+        CREATE TABLE IF NOT EXISTS campaign_deliveries (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            candidate_id INTEGER,
+            campaign_name TEXT,
+            channel TEXT DEFAULT 'sms',
+            sender_number TEXT,
+            status TEXT,
+            sent_time TEXT,
+            error_message TEXT,
+            FOREIGN KEY(candidate_id) REFERENCES candidates(id)
+        )
+    """)
+    
+    # Ignore list table
+    cursor.execute("""
+        CREATE TABLE IF NOT EXISTS ignore_list (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            name TEXT,
+            email TEXT,
+            phone TEXT,
+            added_at TEXT DEFAULT CURRENT_TIMESTAMP
+        )
+    """)
+
+    # Replies already emailed (dedupe across India Colleges / Business Case runs same day)
+    cursor.execute("""
+        CREATE TABLE IF NOT EXISTS emailed_replies (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            reply_date TEXT NOT NULL,
+            contact_name TEXT,
+            contact_key TEXT,
+            message_text TEXT,
+            fingerprint TEXT UNIQUE NOT NULL,
+            emailed_at TEXT
+        )
+    """)
+    
+    # Migrations: add college/landline/test columns to older DBs
+    for column_def in ["sr_no TEXT", "college_name TEXT", "remarks TEXT",
+                       "is_landline INTEGER DEFAULT 0", "is_test INTEGER DEFAULT 0", "source TEXT"]:
+        try:
+            cursor.execute(f"ALTER TABLE candidates ADD COLUMN {column_def}")
+        except Exception:
+            pass
+    
+    conn.commit()
+    conn.close()
+
+def list_campaigns_with_stats():
+    """Returns all campaigns with per-channel delivery counts and remaining targets (excludes landlines and test numbers)."""
+    conn = sqlite3.connect(DB_FILE, timeout=30.0)
+    conn.row_factory = sqlite3.Row
+    cursor = conn.cursor()
+    
+    cursor.execute("SELECT * FROM campaigns ORDER BY created_at DESC")
+    campaigns = cursor.fetchall()
+    
+    total_candidates = cursor.execute("""
+        SELECT COUNT(*) FROM candidates
+        WHERE status NOT IN ('invalid_number', 'failed_sms') AND is_landline = 0 AND is_test = 0
+          AND (? IS NULL OR source = ?)
+    """, (MESSAGE_CAMPAIGN_SOURCE, MESSAGE_CAMPAIGN_SOURCE)).fetchone()[0]
+    landline_count = cursor.execute("SELECT COUNT(*) FROM candidates WHERE is_landline = 1").fetchone()[0]
+    
+    result = []
+    for c in campaigns:
+        name = c['name']
+        sms_sent = cursor.execute("""
+            SELECT COUNT(*) FROM campaign_deliveries
+            WHERE campaign_name = ? AND channel = 'sms' AND status IN ('sent_sms', 'sent')
+              AND candidate_id IN (SELECT id FROM candidates WHERE is_test = 0)
+        """, (name,)).fetchone()[0]
+        sms_failed = cursor.execute("""
+            SELECT COUNT(*) FROM campaign_deliveries
+            WHERE campaign_name = ? AND channel = 'sms' AND status = 'failed_sms'
+              AND candidate_id IN (SELECT id FROM candidates WHERE is_test = 0)
+        """, (name,)).fetchone()[0]
+        email_sent = cursor.execute("""
+            SELECT COUNT(*) FROM campaign_deliveries
+            WHERE campaign_name = ? AND channel = 'email' AND status = 'sent_email'
+        """, (name,)).fetchone()[0]
+        remaining = total_candidates - sms_sent
+        result.append({
+            'id': c['id'], 'name': name, 'description': c['description'],
+            'status': c['status'], 'created_at': c['created_at'],
+            'sms_sent': sms_sent, 'sms_failed': sms_failed, 'email_sent': email_sent,
+            'total': total_candidates, 'remaining_sms': remaining,
+            'landlines': landline_count
+        })
+    conn.close()
+    return result
+
+def select_or_create_campaign():
+    """Interactive campaign selector. Returns the chosen campaign name."""
+    campaigns = list_campaigns_with_stats()
+    
+    print("\n" + "=" * 65)
+    print(" CAMPAIGN SELECTION")
+    print("=" * 65)
+    
+    if campaigns:
+        for i, c in enumerate(campaigns, 1):
+            status_tag = f"[{c['status'].upper()}]"
+            print(f"  {i}. {c['name']} {status_tag}")
+            print(f"       {c['description'] or ''}")
+            print(f"       SMS: {c['sms_sent']} sent | {c['sms_failed']} failed | Email: {c['email_sent']} sent | Remaining SMS: {c['remaining_sms']} | Landlines skipped: {c['landlines']}")
+    else:
+        print("  (No campaigns found)")
+    
+    new_opt = len(campaigns) + 1
+    print(f"  {new_opt}. [Create new campaign]")
+    print("=" * 65)
+    
+    try:
+        choice = input(f"Select campaign (1-{new_opt}): ").strip()
+    except KeyboardInterrupt:
+        print("\nExiting.")
+        sys.exit(0)
+    
+    try:
+        idx = int(choice)
+    except ValueError:
+        idx = 1  # default to first
+    
+    if 1 <= idx <= len(campaigns):
+        selected = campaigns[idx - 1]
+        print(f"\n[✓] Selected campaign: {selected['name']}")
+        print(f"    Remaining to SMS: {selected['remaining_sms']}")
+        return selected['name']
+    else:
+        # Create new campaign
+        try:
+            name = input("Enter new campaign name (e.g. mumbai_colleges_outreach): ").strip()
+            if not name:
+                print("[Error] Name cannot be empty. Exiting.")
+                sys.exit(1)
+            desc = input("Enter description (optional): ").strip()
+        except KeyboardInterrupt:
+            print("\nExiting.")
+            sys.exit(0)
+        
+        conn = sqlite3.connect(DB_FILE, timeout=30.0)
+        cursor = conn.cursor()
+        cursor.execute("""
+            INSERT OR IGNORE INTO campaigns (name, description, created_at, status)
+            VALUES (?, ?, ?, 'active')
+        """, (name, desc, time.strftime("%Y-%m-%d")))
+        conn.commit()
+        conn.close()
+        print(f"\n[✓] Created new campaign: {name}")
+        return name
+
+def ensure_message_campaign():
+    """Creates the campaign tied to MESSAGE_TEMPLATE if missing and returns its name."""
+    conn = sqlite3.connect(DB_FILE, timeout=30.0)
+    cursor = conn.cursor()
+    cursor.execute("""
+        INSERT OR IGNORE INTO campaigns (name, description, created_at, status)
+        VALUES (?, ?, ?, 'active')
+    """, (MESSAGE_CAMPAIGN_NAME, MESSAGE_CAMPAIGN_DESCRIPTION, time.strftime("%Y-%m-%d")))
+    conn.commit()
+    conn.close()
+    
+    for c in list_campaigns_with_stats():
+        if c['name'] == MESSAGE_CAMPAIGN_NAME:
+            print(f"\n[✓] Campaign: {c['name']}")
+            print(f"    {c['description'] or ''}")
+            print(f"    SMS: {c['sms_sent']} sent | Remaining SMS: {c['remaining_sms']} | Landlines skipped: {c['landlines']}")
+            break
+    return MESSAGE_CAMPAIGN_NAME
+
+def launcher_chose_mode():
+    """True when a .bat already chose test or live, so later prompts use defaults."""
+    return "--test" in sys.argv or "--live" in sys.argv
+
+
+def select_run_mode():
+    """Interactive mode selector. Returns True for Test mode, False for Live campaign.
+    --test and --live skip the menu and do not ask for YES."""
+    test_list = ", ".join(t["number"] for t in CONFIG.get("test_numbers", []))
+    
+    if "--test" in sys.argv:
+        print("\n[✓] TEST mode selected (--test).")
+        return True
+    if "--live" in sys.argv:
+        print("\n[✓] LIVE mode selected (--live).")
+        return False
+    else:
+        print("\n" + "=" * 65)
+        print(" RUN MODE")
+        print("=" * 65)
+        print(f"  1. TEST  - send only to test number(s): {test_list} [Default]")
+        print(f"  2. LIVE  - send to college contacts (landlines are skipped)")
+        print("=" * 65)
+        
+        try:
+            choice = input("Select mode (1-2, default 1): ").strip()
+        except KeyboardInterrupt:
+            print("\nExiting.")
+            sys.exit(0)
+    
+    if choice != "2":
+        print("\n[✓] TEST mode selected.")
+        return True
+    
+    try:
+        confirm = input("LIVE mode will message real college contacts. Have you tested on your number? Type YES to continue: ").strip()
+    except KeyboardInterrupt:
+        print("\nExiting.")
+        sys.exit(0)
+    
+    if confirm != "YES":
+        print("[Exit] Live run not confirmed. Exiting.")
+        sys.exit(0)
+    
+    print("\n[✓] LIVE mode selected.")
+    return False
+
+def get_sent_today_count(sender_number):
+    """Counts how many SMS messages have been successfully sent by this sender today (local time)."""
+    conn = sqlite3.connect(DB_FILE, timeout=30.0)
+    cursor = conn.cursor()
+    cursor.execute("""
+        SELECT COUNT(*) FROM campaign_deliveries 
+        WHERE sender_number = ?
+          AND channel = 'sms'
+          AND status IN ('sent_sms', 'sent')
+          AND date(sent_time) = date('now', 'localtime')
+    """, (sender_number,))
+    count = cursor.fetchone()[0]
+    conn.close()
+    return count
+
+def get_target_candidates(campaign_name, test_mode):
+    """Test mode: all test numbers (re-sendable). Live mode: mobile college contacts not yet SMS'd for this campaign."""
+    conn = sqlite3.connect(DB_FILE, timeout=30.0)
+    conn.row_factory = sqlite3.Row
+    cursor = conn.cursor()
+    if test_mode:
+        cursor.execute("SELECT * FROM candidates WHERE is_test = 1 ORDER BY id ASC")
+    else:
+        cursor.execute("""
+            SELECT * FROM candidates 
+            WHERE status NOT IN ('invalid_number', 'failed_sms')
+              AND is_landline = 0
+              AND is_test = 0
+              AND (? IS NULL OR source = ?)
+              AND TRIM(mobile_formatted) NOT IN (SELECT TRIM(phone) FROM ignore_list WHERE phone IS NOT NULL)
+              AND id NOT IN (
+                  SELECT candidate_id FROM campaign_deliveries 
+                  WHERE campaign_name = ?
+                    AND channel = 'sms'
+                    AND status IN ('sent_sms', 'sent', 'failed_sms')
+              )
+            ORDER BY id ASC
+        """, (MESSAGE_CAMPAIGN_SOURCE, MESSAGE_CAMPAIGN_SOURCE, campaign_name))
+    rows = cursor.fetchall()
+    conn.close()
+    return rows
+
+def update_campaign_delivery(candidate_id, campaign_name, sender_number, status, error_msg=None):
+    """Logs/updates SMS delivery for this campaign+channel='sms'. Never touches email rows."""
+    conn = sqlite3.connect(DB_FILE, timeout=30.0)
+    try:
+        cursor = conn.cursor()
+        sent_time = time.strftime("%Y-%m-%d %H:%M:%S") if status == 'sent_sms' else None
+        
+        # Look for an existing SMS delivery row for this candidate+campaign
+        cursor.execute("""
+            SELECT id FROM campaign_deliveries 
+            WHERE candidate_id = ? AND campaign_name = ? AND channel = 'sms'
+        """, (candidate_id, campaign_name))
+        row = cursor.fetchone()
+        
+        if row:
+            cursor.execute("""
+                UPDATE campaign_deliveries 
+                SET sender_number = ?, status = ?, sent_time = ?, error_message = ? 
+                WHERE id = ?
+            """, (sender_number, status, sent_time, error_msg, row[0]))
+        else:
+            cursor.execute("""
+                INSERT INTO campaign_deliveries (candidate_id, campaign_name, channel, sender_number, status, sent_time, error_message)
+                VALUES (?, ?, 'sms', ?, ?, ?, ?)
+            """, (candidate_id, campaign_name, sender_number, status, sent_time, error_msg))
+        
+        # Update candidates table status — never downgrade from sent_sms
+        if status == 'sent_sms':
+            cursor.execute("""
+                UPDATE candidates 
+                SET status = 'sent_sms', sent_time = ?, error_message = NULL 
+                WHERE id = ?
+            """, (sent_time, candidate_id))
+        elif status == 'failed_sms':
+            cursor.execute("""
+                UPDATE candidates 
+                SET status = 'failed_sms', error_message = ? 
+                WHERE id = ? AND status NOT IN ('sent', 'sent_sms')
+            """, (error_msg, candidate_id))
+            
+        conn.commit()
+    finally:
+        # A failed commit leaves a pending write lock — close so the next write isn't blocked
+        conn.close()
+
+def ensure_log_dir():
+    os.makedirs(LOG_DIR, exist_ok=True)
+
+def init_run_log(run_started):
+    """Create a new record-level run log under logs_and_reports/."""
+    global RUN_LOG_PATH
+    ensure_log_dir()
+    stamp = time.strftime("%Y%m%d_%H%M%S")
+    mode = "TEST" if TEST_MODE else "LIVE"
+    safe_campaign = re.sub(r"[^\w\-]+", "_", CAMPAIGN_NAME or "campaign")
+    RUN_LOG_PATH = os.path.join(LOG_DIR, f"{safe_campaign}_{mode}_{stamp}.log")
+    with open(RUN_LOG_PATH, "a", encoding="utf-8") as f:
+        f.write("=== Colleges RCS run log ===\n")
+        f.write(f"Started   : {run_started}\n")
+        f.write(f"Mode      : {mode}\n")
+        f.write(f"Campaign  : {CAMPAIGN_NAME}\n")
+        f.write(f"Sender    : {SENDER_NUMBER}\n")
+        f.write("Columns   : TIME  STATUS  NAME (PHONE) [- ERROR]\n")
+        f.write("-" * 60 + "\n")
+    print(f"[Log] Record-level log: {RUN_LOG_PATH}")
+    return RUN_LOG_PATH
+
+def append_run_log(line):
+    if not RUN_LOG_PATH:
+        return
+    try:
+        with open(RUN_LOG_PATH, "a", encoding="utf-8") as f:
+            f.write(line.rstrip() + "\n")
+    except Exception as e:
+        print(f"[Log] Could not write log: {e}")
+
+def record_result(name, phone, status, error=""):
+    """Append to RUN_RESULTS and the on-disk run log (same detail the email uses)."""
+    row = {
+        "name": name,
+        "phone": phone,
+        "status": status,
+        "time": time.strftime("%H:%M:%S"),
+        "error": error or "",
+    }
+    RUN_RESULTS.append(row)
+    err_bit = f" - {row['error']}" if row["error"] else ""
+    append_run_log(f"{row['time']}  {status.upper():7}  {name} ({phone}){err_bit}")
+    return row
+
+def save_report_copy(text_content, batch_no=None):
+    """Write the email body to logs_and_reports so fail lists survive beyond Gmail."""
+    try:
+        ensure_log_dir()
+        stamp = time.strftime("%Y%m%d_%H%M%S")
+        mode = "TEST" if TEST_MODE else "LIVE"
+        safe_campaign = re.sub(r"[^\w\-]+", "_", CAMPAIGN_NAME or "campaign")
+        if batch_no:
+            name = f"report_{safe_campaign}_{mode}_batch{batch_no}_{stamp}.txt"
+        else:
+            name = f"report_{safe_campaign}_{mode}_{stamp}.txt"
+        path = os.path.join(LOG_DIR, name)
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(text_content)
+        print(f"[Report] Saved copy: {path}")
+        append_run_log(f"[Report] Saved copy: {path}")
+        return path
+    except Exception as e:
+        print(f"[Report] Could not save report copy: {e}")
+        return None
+
+def detect_send_failure(page, expected_msg=None, settle_sec=4):
+    """After Send is clicked, look for Google Messages failure cues.
+
+    Returns a short reason string when a failure is visible, else None.
+    Checks several signals because the UI wording and placement vary:
+      - 'Not sent, click to try again' (and close variants)
+      - aria-label / status on the latest message bubble
+      - compose box still holding the message (send never left the box)
+    """
+    time.sleep(settle_sec)
+
+    fail_text_patterns = [
+        "Not sent, click to try again",
+        "Not sent. Click to try again",
+        "Not sent. Check options",
+        "Couldn't send",
+        "Could not send",
+        "Can't send",
+        "Cannot send",
+        "Message not sent",
+        "Failed to send",
+        "Unable to send",
+    ]
+
+    # 1) Visible failure copy in the conversation (prefer the last match)
+    for phrase in fail_text_patterns:
+        try:
+            loc = page.get_by_text(phrase, exact=False)
+            if loc.count() > 0 and loc.last.is_visible():
+                return phrase
+        except Exception:
+            continue
+
+    # 2) aria-label / status on recent message parts (outgoing bubble status)
+    try:
+        parts = page.locator(
+            "mws-text-message-part, mws-message-status, [aria-label*='Not sent' i], [aria-label*='not sent' i]"
+        )
+        n = parts.count()
+        start = max(0, n - 6)
+        for i in range(n - 1, start - 1, -1):
+            el = parts.nth(i)
+            label = ""
+            text = ""
+            try:
+                label = el.get_attribute("aria-label") or ""
+            except Exception:
+                pass
+            try:
+                text = el.inner_text(timeout=500) or ""
+            except Exception:
+                pass
+            combined = f"{label} {text}".lower()
+            if "not sent" in combined or "try again" in combined:
+                return "Not sent, click to try again"
+            if "couldn't send" in combined or "could not send" in combined:
+                return "Couldn't send"
+            if "failed to send" in combined or "unable to send" in combined:
+                return "Failed to send"
+    except Exception:
+        pass
+
+    # 3) Compose box still holds the message → click likely did not send
+    if expected_msg:
+        try:
+            text_box = page.locator("mws-message-compose div[contenteditable='true']")
+            if not text_box.is_visible():
+                text_box = page.locator("mws-message-compose textarea")
+            if text_box.is_visible():
+                leftover = text_box.evaluate(
+                    "el => el.value !== undefined ? el.value : el.innerText"
+                ) or ""
+                left_norm = " ".join(leftover.split())
+                expect_norm = " ".join(expected_msg.split())
+                if left_norm and expect_norm and left_norm == expect_norm:
+                    return "Message still in compose box after send"
+        except Exception:
+            pass
+
+    return None
+
+def build_message(name):
+    """Builds the message, optionally personalizing with the college name."""
+    if PERSONALIZE and name:
+        return MESSAGE_TEMPLATE.replace("[Name]", f"{name}")
+    return MESSAGE_TEMPLATE
+
+def send_report_email(run_started, interrupted=False, batch_no=None, batch_results=None):
+    """Emails a summary of this run via Gmail SMTP. With batch_no, reports just that batch."""
+    import smtplib
+    from email.mime.text import MIMEText
+
+    try:
+        with open(GMAIL_APP_CONFIG, "r", encoding="utf-8-sig") as f:
+            profiles = json.load(f).get("profiles") or {}
+        if not profiles:
+            print("[Report] Gmail app password file has no profiles — summary email not sent")
+            return
+        sender_email, app_password = next(iter(profiles.items()))
+        app_password = app_password.replace(" ", "")
+
+        results = batch_results if batch_no else RUN_RESULTS
+        sent = [r for r in results if r["status"] == "sent"]
+        failed = [r for r in results if r["status"] == "failed"]
+        run_sent = sum(1 for r in RUN_RESULTS if r["status"] == "sent")
+        run_failed = sum(1 for r in RUN_RESULTS if r["status"] == "failed")
+        remaining = next((c['remaining_sms'] for c in list_campaigns_with_stats() if c['name'] == CAMPAIGN_NAME), "?")
+        mode = "TEST" if TEST_MODE else "LIVE"
+
+        if batch_no:
+            subject = f"[{mode}] Colleges RCS Campaign '{CAMPAIGN_NAME}' - Batch {batch_no}: {len(sent)} sent, {len(failed)} failed"
+            status_line = f"Batch {batch_no} of your Colleges RCS campaign is complete (long break started)."
+        else:
+            subject = f"[{mode}] Colleges RCS Campaign '{CAMPAIGN_NAME}' - {len(sent)} sent, {len(failed)} failed"
+            status_line = f"Your Colleges RCS campaign run has {'been interrupted' if interrupted else 'finished'}."
+        text_content = (
+            f"Hello,\n\n{status_line}\n\n"
+            f"Mode: {mode}\n"
+            f"Campaign: {CAMPAIGN_NAME}\n"
+            f"Sender: {SENDER_NUMBER}\n"
+            f"Started: {run_started}\n"
+            f"{'Batch finished' if batch_no else 'Finished'}: {time.strftime('%Y-%m-%d %H:%M:%S')}\n\n"
+            f"Sent: {len(sent)}\n"
+            f"Failed: {len(failed)}\n"
+        )
+        if batch_no:
+            text_content += f"Run total so far: {run_sent} sent, {run_failed} failed\n"
+        text_content += f"Remaining in campaign (live contacts): {remaining}\n"
+        if sent:
+            text_content += "\nSent:\n" + "\n".join(f"  {r['time']}  {r['name']} ({r['phone']})" for r in sent) + "\n"
+        if failed:
+            text_content += "\nFailed:\n" + "\n".join(f"  {r['time']}  {r['name']} ({r['phone']}) - {r['error']}" for r in failed) + "\n"
+        text_content += f"\nMessage sent:\n--------------------------------------------------\n{MESSAGE_TEMPLATE.strip()}\n--------------------------------------------------\n"
+        if MESSAGE_ATTACHMENT_PDF:
+            text_content += f"PDF attached: {os.path.basename(MESSAGE_ATTACHMENT_PDF)}\n"
+        if RUN_LOG_PATH:
+            text_content += f"\nRun log: {RUN_LOG_PATH}\n"
+        text_content += "\nRegards,\nYour Automation Bot"
+
+        # Keep the same record-level fail/sent lists on disk (email alone is not enough).
+        save_report_copy(text_content, batch_no=batch_no)
+
+        recipient = REPORT_RECIPIENT["email"]
+        msg = MIMEText(text_content, "plain", "utf-8")
+        msg["From"] = sender_email
+        msg["To"] = recipient
+        msg["Subject"] = subject
+        server = smtplib.SMTP("smtp.gmail.com", 587, timeout=60)
+        server.starttls()
+        server.login(sender_email, app_password)
+        server.sendmail(sender_email, [recipient], msg.as_string())
+        server.quit()
+        print(f"[Report] Summary email sent to {recipient}")
+    except Exception as e:
+        print(f"[Report] Failed to send Gmail report email: {e}")
+
+def _timestamp_looks_like_today(ts):
+    """True when a Google Messages list/bubble timestamp is for the run date (today only)."""
+    t = (ts or "").strip().lower()
+    if not t:
+        return True
+    if t in ("today", "just now") or "just now" in t:
+        return True
+    if re.search(r"\b\d+\s*(min|mins|minute|minutes|hr|hrs|hour|hours)\b", t):
+        return True
+    if re.match(r"^\d{1,2}:\d{2}(\s*[ap]m)?$", t):
+        return True
+    older = (
+        "yesterday", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday",
+        "jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec",
+    )
+    if any(m in t for m in older):
+        return False
+    if re.search(r"\d{1,2}/\d{1,2}", t) or re.search(r"\b20\d{2}\b", t):
+        return False
+    return True
+
+def _reply_fingerprint(reply_date, contact_key, message_text):
+    import hashlib
+    raw = f"{reply_date}|{(contact_key or '').strip().lower()}|{(message_text or '').strip()}"
+    return hashlib.sha1(raw.encode("utf-8")).hexdigest()
+
+def _reply_already_emailed(fingerprint):
+    conn = sqlite3.connect(DB_FILE, timeout=30.0)
+    try:
+        row = conn.execute(
+            "SELECT 1 FROM emailed_replies WHERE fingerprint = ? LIMIT 1", (fingerprint,)
+        ).fetchone()
+        return row is not None
+    finally:
+        conn.close()
+
+def _mark_reply_emailed(reply_date, contact_name, contact_key, message_text, fingerprint):
+    conn = sqlite3.connect(DB_FILE, timeout=30.0)
+    try:
+        conn.execute(
+            """
+            INSERT OR IGNORE INTO emailed_replies
+            (reply_date, contact_name, contact_key, message_text, fingerprint, emailed_at)
+            VALUES (?, ?, ?, ?, ?, ?)
+            """,
+            (
+                reply_date,
+                contact_name or "",
+                contact_key or "",
+                message_text or "",
+                fingerprint,
+                time.strftime("%Y-%m-%d %H:%M:%S"),
+            ),
+        )
+        conn.commit()
+    finally:
+        conn.close()
+
+def _send_replies_email(replies, reply_date):
+    """Email today's RCS replies to REPORT_RECIPIENT. Returns True on success."""
+    import smtplib
+    from email.mime.text import MIMEText
+
+    if not replies:
+        return False
+    try:
+        with open(GMAIL_APP_CONFIG, "r", encoding="utf-8-sig") as f:
+            profiles = json.load(f).get("profiles") or {}
+        if not profiles:
+            print("[Replies] Gmail app password file has no profiles — reply email not sent")
+            return False
+        sender_email, app_password = next(iter(profiles.items()))
+        app_password = app_password.replace(" ", "")
+
+        lines = []
+        for r in replies:
+            lines.append(
+                f"From: {r.get('name') or '(unknown)'}\n"
+                f"Key/id: {r.get('contact_key') or ''}\n"
+                f"List time: {r.get('list_time') or ''}\n"
+                f"Message time: {r.get('msg_time') or ''}\n"
+                f"Text:\n{(r.get('text') or '').strip()}\n"
+                f"{'-' * 40}"
+            )
+        body = (
+            f"Hello,\n\n"
+            f"{len(replies)} RCS reply(ies) found for {reply_date} on sender {SENDER_NUMBER}.\n"
+            f"Only replies from today's date were included.\n\n"
+            + "\n\n".join(lines)
+            + "\n\nRegards,\nYour Automation Bot"
+        )
+        subject = f"[RCS] {len(replies)} reply(ies) today ({reply_date}) — {SENDER_NUMBER}"
+        recipient = REPORT_RECIPIENT["email"]
+        msg = MIMEText(body, "plain", "utf-8")
+        msg["From"] = sender_email
+        msg["To"] = recipient
+        msg["Subject"] = subject
+        server = smtplib.SMTP("smtp.gmail.com", 587, timeout=60)
+        server.starttls()
+        server.login(sender_email, app_password)
+        server.sendmail(sender_email, [recipient], msg.as_string())
+        server.quit()
+        print(f"[Replies] Email sent to {recipient} ({len(replies)} reply(ies))")
+        try:
+            ensure_log_dir()
+            path = os.path.join(
+                LOG_DIR, f"replies_{reply_date.replace('-', '')}_{time.strftime('%H%M%S')}.txt"
+            )
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(body)
+            print(f"[Replies] Saved copy: {path}")
+        except Exception as e:
+            print(f"[Replies] Could not save reply copy: {e}")
+        return True
+    except Exception as e:
+        print(f"[Replies] Failed to email replies: {e}")
+        return False
+
+def check_and_email_todays_replies(page, max_conversations=40):
+    """Scan Google Messages for today's replies only; email new ones to REPORT_RECIPIENT.
+
+    Looks at unread conversation rows whose list timestamp looks like today, opens each,
+    and collects incoming (non-outgoing) bubbles that also look like today.
+    """
+    reply_date = time.strftime("%Y-%m-%d")
+    print(f"\n[Replies] Checking Google Messages for replies on {reply_date} only...")
+    try:
+        page.goto("https://messages.google.com/web/conversations")
+        time.sleep(3)
+        try:
+            page.locator("mws-conversation-list-item").first.wait_for(timeout=15000)
+        except Exception:
+            print("[Replies] No conversation list visible — skipping reply check.")
+            return []
+
+        # Collect unread today-candidates from the list (JS for stable data-e2e attrs)
+        candidates = page.evaluate(
+            """(limit) => {
+                const out = [];
+                const links = Array.from(document.querySelectorAll('a[data-e2e-conversation]'));
+                for (const a of links) {
+                    if (out.length >= limit) break;
+                    if (a.getAttribute('data-e2e-is-unread') !== 'true') continue;
+                    const href = a.getAttribute('href') || '';
+                    const m = /\\/web\\/conversations\\/([A-Za-z0-9_-]+)/.exec(href);
+                    if (!m) continue;
+                    const t = (sel) => {
+                        const el = a.querySelector(sel);
+                        return el ? (el.textContent || '').replace(/\\s+/g, ' ').trim() : '';
+                    };
+                    out.push({
+                        id: m[1],
+                        name: t('[data-e2e-conversation-name]'),
+                        snippet: t('mws-conversation-snippet'),
+                        time: t('mws-relative-timestamp'),
+                    });
+                }
+                return out;
+            }""",
+            max_conversations,
+        ) or []
+
+        today_unread = [c for c in candidates if _timestamp_looks_like_today(c.get("time"))]
+        skipped_old = len(candidates) - len(today_unread)
+        print(
+            f"[Replies] Unread threads: {len(candidates)} | today's date: {len(today_unread)}"
+            + (f" | skipped older: {skipped_old}" if skipped_old else "")
+        )
+        if not today_unread:
+            print("[Replies] No replies for today.")
+            return []
+
+        new_replies = []
+        for conv in today_unread:
+            conv_id = conv.get("id") or ""
+            conv_name = conv.get("name") or "(unknown)"
+            try:
+                link = page.locator(f'a[data-e2e-conversation][href="/web/conversations/{conv_id}"]').first
+                if not link.count():
+                    link = page.locator(f'a[href="/web/conversations/{conv_id}"]').first
+                link.click(timeout=8000)
+                time.sleep(2.5)
+
+                thread = page.evaluate(
+                    """() => {
+                        const header = (document.querySelector('mw-conversation-header') || {}).innerText || '';
+                        const name = (header.split('\\n')[0] || '').trim();
+                        const messages = [];
+                        for (const w of Array.from(document.querySelectorAll('mws-message-wrapper'))) {
+                            const textEl = w.querySelector('[data-e2e-text-message-content]');
+                            const timeEl = w.querySelector('mws-absolute-timestamp, [data-e2e-message-status], mws-relative-timestamp');
+                            const text = textEl
+                                ? (textEl.innerText || textEl.textContent || '').trim()
+                                : '';
+                            messages.push({
+                                outgoing: w.getAttribute('is-outgoing') === 'true',
+                                text: text,
+                                time: timeEl
+                                    ? (timeEl.textContent || '').replace(/\\s+/g, ' ').trim()
+                                    : '',
+                            });
+                        }
+                        return { name, messages };
+                    }"""
+                ) or {"name": conv_name, "messages": []}
+
+                display_name = (thread.get("name") or conv_name or "").strip() or conv_name
+                incoming = [
+                    m for m in (thread.get("messages") or [])
+                    if not m.get("outgoing")
+                    and (m.get("text") or "").strip()
+                    and _timestamp_looks_like_today(m.get("time"))
+                ]
+                # Unread today thread with no per-bubble time: fall back to last incoming text
+                if not incoming:
+                    last_in = [
+                        m for m in (thread.get("messages") or [])
+                        if not m.get("outgoing") and (m.get("text") or "").strip()
+                    ]
+                    if last_in and _timestamp_looks_like_today(conv.get("time")):
+                        incoming = [last_in[-1]]
+
+                for m in incoming:
+                    text = (m.get("text") or "").strip()
+                    fp = _reply_fingerprint(reply_date, conv_id or display_name, text)
+                    if _reply_already_emailed(fp):
+                        continue
+                    new_replies.append({
+                        "name": display_name,
+                        "contact_key": conv_id,
+                        "list_time": conv.get("time") or "",
+                        "msg_time": m.get("time") or "",
+                        "text": text,
+                        "fingerprint": fp,
+                    })
+                print(f"  [Replies] {display_name}: {len(incoming)} today incoming message(s)")
+            except Exception as e:
+                print(f"  [Replies] Could not open '{conv_name}': {e}")
+            finally:
+                try:
+                    page.goto("https://messages.google.com/web/conversations")
+                    time.sleep(1.5)
+                except Exception:
+                    pass
+
+        if not new_replies:
+            print("[Replies] No new today-replies to email (none, or already emailed).")
+            return []
+
+        if _send_replies_email(new_replies, reply_date):
+            for r in new_replies:
+                _mark_reply_emailed(
+                    reply_date, r["name"], r["contact_key"], r["text"], r["fingerprint"]
+                )
+        return new_replies
+    except Exception as e:
+        print(f"[Replies] Reply check failed: {e}")
+        return []
+
+def send_sms():
+    """Main execution loop for sending SMS via Google Messages for Web."""
+    targets = get_target_candidates(CAMPAIGN_NAME, TEST_MODE)
+    total_targets = len(targets)
+    
+    if total_targets == 0:
+        print("[Status] No pending candidates left to message for this campaign!")
+        speak("No pending candidates left to message.")
+        print("[Status] Will still open Google Messages to check today's replies.")
+
+    # Fetch counts for real-time progress logging
+    total_db_records = 0
+    already_sent_sms = 0
+    if total_targets > 0:
+        conn = sqlite3.connect(DB_FILE, timeout=30.0)
+        cursor = conn.cursor()
+        cursor.execute("""
+            SELECT COUNT(*) FROM candidates
+            WHERE status NOT IN ('invalid_number', 'failed_sms') AND is_landline = 0 AND is_test = ?
+              AND (is_test = 1 OR ? IS NULL OR source = ?)
+        """, (1 if TEST_MODE else 0, MESSAGE_CAMPAIGN_SOURCE, MESSAGE_CAMPAIGN_SOURCE))
+        total_db_records = cursor.fetchone()[0]
+        cursor.execute("""
+            SELECT COUNT(*) FROM campaign_deliveries 
+            WHERE campaign_name = ? AND channel = 'sms' AND status IN ('sent_sms', 'sent')
+              AND candidate_id IN (SELECT id FROM candidates WHERE is_test = ?)
+        """, (CAMPAIGN_NAME, 1 if TEST_MODE else 0))
+        # Always fetch — an unread result keeps the DB read-locked for the whole run
+        sent_sms_count = cursor.fetchone()[0]
+        already_sent_sms = 0 if TEST_MODE else sent_sms_count
+        conn.close()
+        
+    print(f"[Status] Found {total_targets} candidates to send SMS to.")
+    speak(f"Starting SMS automation. Found {total_targets} candidates to send messages to.")
+    
+    with sync_playwright() as p:
+        # Profile is shared with Chrome (open_messages_ui.py) — launching the older bundled
+        # Chromium on it triggers Chrome's downgrade cleanup and wipes the paired session.
+        print(f"[Browser] Launching Chrome with persistent session in {USER_DATA_DIR}...")
+        try:
+            context = p.chromium.launch_persistent_context(
+                user_data_dir=USER_DATA_DIR,
+                channel="chrome",
+                headless=False,
+                args=[
+                    "--start-maximized",
+                    "--disable-blink-features=AutomationControlled"
+                ],
+                no_viewport=True
+            )
+        except Exception:
+            print("[Browser] Chrome not found, falling back to Chromium...")
+            context = p.chromium.launch_persistent_context(
+                user_data_dir=USER_DATA_DIR,
+                headless=False,
+                args=[
+                    "--start-maximized",
+                    "--disable-blink-features=AutomationControlled"
+                ],
+                no_viewport=True
+            )
+        
+        page = context.pages[0] if context.pages else context.new_page()
+        
+        # 1. Login/Initialization check
+        print("[Google Messages] Opening Messages for Web...")
+        page.goto("https://messages.google.com/web")
+        
+        # Check login automatically
+        print("[Google Messages] Checking login/pairing status...")
+        logged_in = False
+        try:
+            # Check if conversation list item is visible
+            page.locator("mws-conversation-list-item").first.wait_for(timeout=10000)
+            logged_in = True
+            print("[✓] Login/pairing detected automatically.")
+        except Exception:
+            print("[!] Conversation list not detected automatically yet.")
+
+        if logged_in:
+            if launcher_chose_mode():
+                print("[✓] Login detected. Pausing 8 seconds, then continuing.")
+                time.sleep(8)
+            else:
+                confirm = input("Login detected! Press Enter to proceed, or type 'c' to close script: ").strip().lower()
+                if confirm == 'c':
+                    print("[Exit] Closing script.")
+                    context.close()
+                    sys.exit(0)
+        elif launcher_chose_mode():
+            speak("Google Messages opened. Please scan the QR code to pair your device.")
+            print("[Wait] Conversation list is not visible yet. Checking for up to 3 minutes. No keypress is required.")
+            paired = False
+            for attempt in range(1, 37):
+                print(f"[Wait] Looking for the conversation list ({attempt}/36)...")
+                try:
+                    page.locator("mws-conversation-list-item").first.wait_for(timeout=5000)
+                    paired = True
+                    break
+                except Exception:
+                    pass
+            if not paired:
+                print("[Exit] Conversation list did not appear. Closing.")
+                context.close()
+                sys.exit(1)
+            print("[✓] Conversation list is visible. Pausing 8 seconds, then continuing.")
+            time.sleep(8)
+        else:
+            speak("Google Messages opened. Please scan the QR code to pair your device.")
+            while True:
+                print("\n=========================================================================")
+                print(" ACTION REQUIRED: Please scan the QR code in the browser window with your phone.")
+                print(" Once you are paired and see your conversation list on screen, ")
+                print("=========================================================================")
+                ans = input("Is the login successful? (y / n - retry detection / c - close script): ").strip().lower()
+                if ans == 'y':
+                    try:
+                        page.locator("mws-conversation-list-item").first.wait_for(timeout=5000)
+                        print("[✓] Confirmed conversation list is visible.")
+                        break
+                    except Exception:
+                        print("[Warning] Conversation list still not visible on screen. Are you sure?")
+                        confirm_anyway = input("Proceed anyway? (y/n): ").strip().lower()
+                        if confirm_anyway == 'y':
+                            break
+                elif ans == 'c':
+                    print("[Exit] Closing script.")
+                    context.close()
+                    sys.exit(0)
+                else:
+                    print("[Retry] Checking login status again...")
+        
+        print("[Google Messages] Resuming...")
+        speak("Device paired successfully. Beginning message delivery.")
+        time.sleep(3)  # Let it stabilize
+
+        # Check today's replies (this calendar date only) before sending; email if any.
+        check_and_email_todays_replies(page)
+
+        if total_targets == 0:
+            print("[Status] Reply check finished. No messages to send — closing.")
+            if not TEST_MODE:
+                context.close()
+            return
+        
+        # 2. Main processing loop
+        sent_count = 0
+        failed_count = 0
+        
+        for idx, candidate in enumerate(targets, 1):
+            if idx > TOTAL_LIMIT:
+                print(f"\n[Limit Reached] Reached daily limit constraint ({TOTAL_LIMIT} messages left for today). Exiting.")
+                speak(f"Reached daily limit constraint. Exiting script.")
+                break
+                
+            # Check for long break
+            if idx > 1 and (idx - 1) % BATCH_SIZE == 0:
+                batch_no = (idx - 1) // BATCH_SIZE
+                send_report_email(run_started, batch_no=batch_no, batch_results=RUN_RESULTS[-BATCH_SIZE:])
+                break_duration = int(time.time() % (LONG_BREAK_MAX - LONG_BREAK_MIN + 1)) + LONG_BREAK_MIN
+                print(f"\n[Long Break] Sent {idx - 1} messages in this session. Keeping browser open...")
+                print(f"[Long Break] Pausing for {break_duration // 60} minutes and {break_duration % 60} seconds before starting the next batch...")
+                speak(f"Batch complete. Sent {idx - 1} messages in total. Taking a {break_duration // 60} minute break.")
+                for remaining in range(break_duration, 0, -10):
+                    if remaining % 60 == 0 or remaining <= 30:
+                        print(f"  [Break Timer] {remaining} seconds remaining...")
+                    time.sleep(min(10, remaining))
+                print("[Long Break] Break complete. Resuming next batch...\n")
+                speak("Break complete. Resuming next batch.")
+            
+            candidate_id = candidate['id']
+            name = candidate['name']
+            phone = candidate['mobile_formatted']
+            college = candidate['college_name'] or name
+            
+            # Format phone number for typing
+            local_phone = phone
+            if phone.startswith('91') and len(phone) == 12:
+                local_phone = phone[2:]
+                
+            msg = build_message(college)
+            
+            current_sent = already_sent_sms + sent_count
+            total_pending = total_targets - (idx - 1)
+            cycle_pending = min(total_targets, TOTAL_LIMIT) - (idx - 1)
+            cycle_sent = idx - 1
+            
+            print(f"\n[{time.strftime('%H:%M:%S')}] [DB Total: {total_db_records} | Sent: {current_sent} | Pending: {total_pending} | Cycle Limit: {TOTAL_LIMIT} | Cycle Sent: {cycle_sent} | Cycle Pending: {cycle_pending}] Sending SMS to {name} ({local_phone})...")
+            
+            try:
+                # 1. Click "Start chat"
+                start_chat_btn = page.get_by_role("button", name="Start chat")
+                if not start_chat_btn.is_visible():
+                    start_chat_btn = page.locator("text=Start chat")
+                if not start_chat_btn.is_visible():
+                    start_chat_btn = page.locator("a[href*='conversations/new']")
+                    
+                start_chat_btn.click()
+                time.sleep(2)
+                
+                # 2. Wait for contact input field
+                input_box = page.locator("input[placeholder*='Type a name']")
+                if not input_box.is_visible():
+                    input_box = page.locator("input[placeholder*='phone number']")
+                if not input_box.is_visible():
+                    input_box = page.locator("input[aria-label*='Contact search']")
+                if not input_box.is_visible():
+                    input_box = page.locator("input[type='text']")
+                    
+                # Type phone number
+                input_box.fill(local_phone)
+                time.sleep(2) # Wait for suggestion list to populate
+                
+                # In Google Messages Web, typing a new number shows a dropdown list item "Send to [number]"
+                send_to_option = page.locator(f"text='Send to {local_phone}'")
+                send_to_option_alt = page.locator("text='Send to'")
+                
+                if send_to_option.is_visible():
+                    send_to_option.click()
+                    print("  [✓] Selected 'Send to' suggestion option.")
+                elif send_to_option_alt.is_visible():
+                    send_to_option_alt.first.click()
+                    print("  [✓] Selected generic 'Send to' suggestion option.")
+                else:
+                    # Fallback to pressing Enter key
+                    page.keyboard.press("Enter")
+                    print("  [✓] Pressed Enter as fallback.")
+                    
+                time.sleep(3) # Wait for conversation thread to load
+                
+                # 3. Locate text composition box
+                text_box = page.locator("mws-message-compose div[contenteditable='true']")
+                if not text_box.is_visible():
+                    text_box = page.locator("mws-message-compose textarea")
+                if not text_box.is_visible():
+                    text_box = page.locator("[placeholder*='message' i]")
+                if not text_box.is_visible():
+                    text_box = page.locator("[aria-label*='message' i]")
+                    
+                if not text_box.is_visible():
+                    raise Exception("Could not find message input text box")
+                    
+                # Type the message
+                text_box.fill(msg)
+                time.sleep(1.5)
+                
+                # Confirm the full message is in the compose box before sending
+                typed_text = text_box.evaluate("el => el.value !== undefined ? el.value : el.innerText") or ""
+                if " ".join(typed_text.split()) == " ".join(msg.split()):
+                    print(f"  [✓] Full message typed in compose box ({len(msg)} chars).")
+                else:
+                    typed_lines = typed_text.strip().splitlines()
+                    print(f"  [Warning] Compose box has {len(typed_text)} chars, expected {len(msg)}. Last line typed: {typed_lines[-1] if typed_lines else ''}")
+                
+                # Google Messages labels the compose box/send button with the channel (RCS or SMS)
+                compose_label = text_box.get_attribute("placeholder") or text_box.get_attribute("aria-label") or ""
+                print(f"  [Info] Compose box label: '{compose_label}'")
+                
+                # 3b. Attach file (poster/PDF/image) if configured
+                if MESSAGE_ATTACHMENT_PDF and os.path.exists(MESSAGE_ATTACHMENT_PDF):
+                    try:
+                        attached = False
+                        attach_name = os.path.basename(MESSAGE_ATTACHMENT_PDF)
+
+                        def _try_set_file_inputs(scope_label="page"):
+                            inputs = page.locator("input[type='file']")
+                            try:
+                                count = inputs.count()
+                            except Exception:
+                                count = 0
+                            for i in range(count):
+                                try:
+                                    inputs.nth(i).set_input_files(MESSAGE_ATTACHMENT_PDF)
+                                    time.sleep(3)
+                                    print(f"  [✓] Attached via {scope_label} file input {i}: {attach_name}")
+                                    return True
+                                except Exception as e:
+                                    print(f"  [Info] file input {i} ({scope_label}) rejected: {e}")
+                            return False
+
+                        def _dismiss_attach_overlay():
+                            # "Select attachments" opens a menu/backdrop that blocks Send
+                            try:
+                                page.keyboard.press("Escape")
+                                time.sleep(0.3)
+                                page.keyboard.press("Escape")
+                            except Exception:
+                                pass
+                            try:
+                                page.locator(".cdk-overlay-backdrop").first.click(timeout=500, force=True)
+                            except Exception:
+                                pass
+
+                        # 1) Hidden file input already in DOM
+                        attached = _try_set_file_inputs("pre-click")
+
+                        # 2) Open "Select attachments" menu, then upload
+                        if not attached:
+                            attach_btn = page.locator(
+                                "mws-message-compose button[aria-label='Select attachments'], "
+                                "mws-message-compose button[aria-label*='Select attachments' i], "
+                                "button[aria-label='Select attachments']"
+                            ).first
+                            try:
+                                if attach_btn.count() == 0 or not attach_btn.is_visible():
+                                    raise Exception("Select attachments button not visible")
+
+                                # Click may open a menu OR a native file chooser
+                                try:
+                                    with page.expect_file_chooser(timeout=2500) as fc_info:
+                                        attach_btn.click(timeout=5000)
+                                    fc_info.value.set_files(MESSAGE_ATTACHMENT_PDF)
+                                    time.sleep(3)
+                                    print(f"  [✓] Attached via Select attachments file chooser: {attach_name}")
+                                    attached = True
+                                except Exception:
+                                    # Menu path: click opened overlay, look for upload item / new file input
+                                    time.sleep(0.8)
+                                    if _try_set_file_inputs("after-attach-click"):
+                                        attached = True
+                                    else:
+                                        menu_item_selectors = [
+                                            "[role='menuitem']:has-text('file')",
+                                            "[role='menuitem']:has-text('File')",
+                                            "[role='menuitem']:has-text('Upload')",
+                                            "[role='menuitem']:has-text('Computer')",
+                                            "[role='menuitem']:has-text('Device')",
+                                            "[role='menuitem']:has-text('Photo')",
+                                            "[role='menuitem']:has-text('Image')",
+                                            "[role='menuitem']:has-text('Gallery')",
+                                            "[role='menuitem']:has-text('Attach')",
+                                            ".cdk-overlay-container button:has-text('file')",
+                                            ".cdk-overlay-container button:has-text('Upload')",
+                                            ".cdk-overlay-container [role='option']",
+                                            ".cdk-overlay-container button",
+                                            ".cdk-overlay-pane button",
+                                            ".cdk-overlay-pane [role='menuitem']",
+                                        ]
+                                        # Log menu contents for debugging
+                                        try:
+                                            overlay_text = page.locator(".cdk-overlay-container").inner_text(timeout=1000)
+                                            print(f"  [Info] Attach menu text: {overlay_text[:300]!r}")
+                                        except Exception:
+                                            print("  [Info] No attach menu text readable.")
+
+                                        for sel in menu_item_selectors:
+                                            if attached:
+                                                break
+                                            items = page.locator(sel)
+                                            try:
+                                                n = items.count()
+                                            except Exception:
+                                                n = 0
+                                            for i in range(n):
+                                                item = items.nth(i)
+                                                try:
+                                                    label = (item.inner_text(timeout=500) or "").strip()
+                                                except Exception:
+                                                    label = ""
+                                                try:
+                                                    with page.expect_file_chooser(timeout=2500) as fc_info:
+                                                        item.click(timeout=3000)
+                                                    fc_info.value.set_files(MESSAGE_ATTACHMENT_PDF)
+                                                    time.sleep(3)
+                                                    print(f"  [✓] Attached via menu '{label or sel}': {attach_name}")
+                                                    attached = True
+                                                    break
+                                                except Exception:
+                                                    if _try_set_file_inputs(f"menu-{label or i}"):
+                                                        attached = True
+                                                        break
+                                                    continue
+                            except Exception as e:
+                                print(f"  [Info] Select attachments flow error: {e}")
+
+                        if not attached:
+                            _dismiss_attach_overlay()
+                            try:
+                                compose_area = page.locator("mws-message-compose")
+                                labels = []
+                                for btn_i in range(compose_area.locator("button").count()):
+                                    b = compose_area.locator("button").nth(btn_i)
+                                    labels.append((b.get_attribute("aria-label") or f"btn{btn_i}").strip())
+                                print(f"  [Warning] Could not attach poster. Compose buttons: {labels}")
+                            except Exception:
+                                print("  [Warning] Could not attach poster.")
+                        else:
+                            # Give Messages a moment to show the staged image preview
+                            time.sleep(2)
+                            _dismiss_attach_overlay()
+                    except Exception as attach_err:
+                        print(f"  [Warning] Attachment failed: {attach_err}. Sending without attachment.")
+                        try:
+                            page.keyboard.press("Escape")
+                        except Exception:
+                            pass
+                elif MESSAGE_ATTACHMENT_PDF and not os.path.exists(MESSAGE_ATTACHMENT_PDF):
+                    print(f"  [Warning] Attachment file not found at: {MESSAGE_ATTACHMENT_PDF}")
+
+                # 4. Click Send Button
+                # Clear any leftover attach/emoji overlay that blocks the send button
+                try:
+                    page.keyboard.press("Escape")
+                    time.sleep(0.2)
+                except Exception:
+                    pass
+                send_clicked = False
+                send_selectors = [
+                    "button[data-e2e-send-text-button]",
+                    "button[aria-label*='Send end-to-end encrypted RCS' i]",
+                    "button[aria-label*='send' i]",
+                    "button[aria-label*='sms' i]",
+                    "button[aria-label*='mms' i]",
+                    "button[aria-label*='rcs' i]",
+                    "button[data-e2e*='send' i]",
+                    "mws-message-compose button:has(mat-icon:has-text('send'))",
+                    "mws-message-compose button:has(mat-icon:has-text('Send'))",
+                    "mws-message-compose button.send-button",
+                ]
+                
+                for selector in send_selectors:
+                    try:
+                        btn = page.locator(selector).first
+                        if btn.is_visible():
+                            btn_label = btn.get_attribute("aria-label") or ""
+                            btn.click(timeout=5000)
+                            print(f"  [✓] SMS sent successfully via button click! (button: '{btn_label}')")
+                            send_clicked = True
+                            break
+                    except Exception:
+                        continue
+                        
+                if not send_clicked:
+                    try:
+                        compose_area = page.locator("mws-message-compose")
+                        if compose_area.is_visible():
+                            buttons = compose_area.locator("button")
+                            btn_count = buttons.count()
+                            if btn_count > 0:
+                                last_btn = buttons.nth(btn_count - 1)
+                                btn_label = last_btn.get_attribute("aria-label") or ""
+                                last_btn.click()
+                                print(f"  [✓] SMS sent via last button (5th icon) in compose area! (button: '{btn_label}')")
+                                send_clicked = True
+                    except Exception as e:
+                        print(f"  [Info] Failed relative button fallback: {e}")
+                        
+                if not send_clicked:
+                    # Fallback to pressing Enter key
+                    text_box.focus()
+                    page.keyboard.press("Enter")
+                    print("  [✓] SMS sent via Enter key fallback!")
+
+                # Click alone is not delivery proof — check the UI for failure states.
+                fail_reason = detect_send_failure(page, expected_msg=msg, settle_sec=4)
+                if fail_reason:
+                    raise Exception(fail_reason)
+
+                update_campaign_delivery(candidate_id, CAMPAIGN_NAME, SENDER_NUMBER, 'sent_sms')
+                sent_count += 1
+                record_result(college, local_phone, "sent")
+
+            except Exception as e:
+                err_msg = str(e)
+                print(f"  [{time.strftime('%H:%M:%S')}] [Error] Failed to send to {name}: {err_msg}")
+                record_result(college, local_phone, "failed", err_msg.splitlines()[0] if err_msg else "")
+                update_campaign_delivery(candidate_id, CAMPAIGN_NAME, SENDER_NUMBER, 'failed_sms', err_msg)
+                failed_count += 1
+                
+            # Inter-message delay
+            if idx < total_targets:
+                sleep_time = int(time.time() % (RANDOM_DELAY_MAX - RANDOM_DELAY_MIN + 1)) + RANDOM_DELAY_MIN
+                print(f"  [{time.strftime('%H:%M:%S')}] [Sleep] Waiting {sleep_time} seconds before next contact...")
+                time.sleep(sleep_time)
+                
+        print(f"\n[Run Complete] SMS Sent: {sent_count} | Failed: {failed_count}")
+        append_run_log("-" * 60)
+        append_run_log(f"Run complete. Sent: {sent_count} | Failed: {failed_count}")
+        if RUN_LOG_PATH:
+            print(f"[Log] Full run log: {RUN_LOG_PATH}")
+        speak(f"Run complete. Sent a total of {sent_count} messages successfully.")
+
+        # Re-check today's replies after the send cycle (new replies during the run).
+        check_and_email_todays_replies(page)
+
+        if TEST_MODE:
+            # Keep Chrome / Google Messages open so the test thread can be inspected.
+            # Exiting the Playwright block would tear the browser down, so wait here.
+            print("[Test] Leaving Google Messages browser open.")
+            print("[Test] Close the browser window or press Ctrl+C in this terminal when finished.")
+            try:
+                page.wait_for_timeout(43200000)  # 12 hours, same as open_messages_ui.py
+            except (KeyboardInterrupt, Exception):
+                pass
+        else:
+            context.close()
+
+if __name__ == "__main__":
+    print("=== PlacementHub Mumbai Colleges Google Messages RCS Automation ===")
+    init_db()
+    
+    if MESSAGE_PLACEHOLDER in MESSAGE_TEMPLATE:
+        print("\n[Blocked] MESSAGE_TEMPLATE still contains the placeholder text.")
+        print("          Update MESSAGE_TEMPLATE in rcs_sender_mumbai_colleges.py with the campaign message first.")
+        sys.exit(1)
+    
+    # Mode selection — Test (own number) or Live (college contacts)
+    TEST_MODE = select_run_mode()
+    
+    # Campaign — fixed to the one tied to MESSAGE_TEMPLATE
+    CAMPAIGN_NAME = ensure_message_campaign()
+    
+    # Message preview
+    print(f"\n[Message Preview]")
+    print("--------------------------------------------------")
+    for line in MESSAGE_TEMPLATE.split("\n"):
+        print(f"  {line}")
+    print("--------------------------------------------------")
+    if MESSAGE_ATTACHMENT_PDF:
+        pdf_exists = os.path.exists(MESSAGE_ATTACHMENT_PDF)
+        pdf_status = "FOUND" if pdf_exists else "NOT FOUND - will be skipped"
+        print(f"[Attachment] PDF: {os.path.basename(MESSAGE_ATTACHMENT_PDF)} [{pdf_status}]")
+    else:
+        print("[Attachment] None")
+    
+    # Sender selection — options loaded from sms_config.json
+    senders = CONFIG["senders"]
+    print("\nSelect the mobile number to use for sending RCS messages:")
+    for i, s in enumerate(senders, 1):
+        default_tag = " [Default]" if i == 1 else ""
+        print(f"  {i}. {s['label']}{default_tag}  (Daily Limit: {s['daily_limit']}, Profile: {s['profile_folder']})")
+    
+    if launcher_chose_mode():
+        choice = "1"
+        print("[✓] Using default sender 1.")
+    else:
+        try:
+            choice = input(f"Enter choice (1-{len(senders)}, default 1): ").strip()
+        except KeyboardInterrupt:
+            print("\nExiting.")
+            sys.exit(0)
+    
+    try:
+        sender_idx = int(choice) - 1
+        if sender_idx < 0 or sender_idx >= len(senders):
+            sender_idx = 0
+    except ValueError:
+        sender_idx = 0
+    
+    selected_sender = senders[sender_idx]
+    SENDER_NUMBER = selected_sender["number"]
+    daily_limit   = selected_sender["daily_limit"]
+    profile_folder = selected_sender["profile_folder"]
+        
+    USER_DATA_DIR = os.path.join(os.getcwd(), profile_folder)
+    
+    sent_today = get_sent_today_count(SENDER_NUMBER)
+    print(f"\n[Status] Mode             : {'TEST' if TEST_MODE else 'LIVE'}")
+    print(f"[Status] Selected sender  : {SENDER_NUMBER}")
+    print(f"[Status] Campaign         : {CAMPAIGN_NAME}")
+    print(f"[Status] Daily limit      : {daily_limit} messages")
+    print(f"[Status] Already sent today: {sent_today} messages")
+    
+    remaining_limit = daily_limit - sent_today
+    if remaining_limit <= 0:
+        print(f"\n[Limit Reached] Daily limit of {daily_limit} messages for {SENDER_NUMBER} has already been reached today.")
+        speak(f"Daily limit for {SENDER_NUMBER} reached. Exiting.")
+        sys.exit(0)
+        
+    TOTAL_LIMIT = remaining_limit
+    print(f"[Status] Can send up to {TOTAL_LIMIT} messages in this run.")
+    
+    print("\nStarting SMS delivery...")
+    run_started = time.strftime("%Y-%m-%d %H:%M:%S")
+    init_run_log(run_started)
+    interrupted = False
+    try:
+        send_sms()
+    except KeyboardInterrupt:
+        interrupted = True
+        append_run_log("[Terminated] Script interrupted by user.")
+        print("\n[Terminated] Script interrupted by user. Progress saved in SQLite.")
+    finally:
+        if RUN_RESULTS:
+            send_report_email(run_started, interrupted)
+        if RUN_LOG_PATH:
+            print(f"[Log] Record-level log kept at: {RUN_LOG_PATH}")
+    print("==================================================")

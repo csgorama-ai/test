@@ -1,0 +1,28 @@
+{
+  "delay": {
+    "min_seconds": 60,
+    "max_seconds": 150,
+    "comment": "Random delay between messages (s). 2026-12-14 Mac: 60-150 s (AGENTS.md human-speed rule; was 45-90)"
+  },
+  "batch": {
+    "size": 50,
+    "long_break_min_seconds": 300,
+    "long_break_max_seconds": 600,
+    "comment": "Send this many SMS, then take a long break"
+  },
+  "senders": [
+    {
+      "number": "7249072620",
+      "daily_limit": 400,
+      "profile_folder": "/Volumes/Seagate/Claudes/Mumbai_Colleges_RCS/user_data_sms",
+      "label": "7249072620",
+      "_daily_limit_note": "2026-12-14 user: 400 a day, as 4 scheduled runs of 100 (--limit 100)"
+    }
+  ],
+  "test_numbers": [
+    {
+      "number": "9860090620",
+      "name": "TEST - Sandeep (9860090620)"
+    }
+  ]
+}
