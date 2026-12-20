@@ -1,0 +1,50 @@
+#!/bin/zsh
+# Daily cleanup of cache and temporary files in the bot browser profiles on the Mac's internal disk (user 2026-12-16:
+# "there should not be any cache or temporary files stored on the internal disk ... a daily cleanup").
+# launchd daily 04:00 (no bot browser runs then). Usage: cleanup_bot_browser_cache.sh [--dry-run]
+#
+# Deletes ONLY cache / temporary items. NEVER touches the login and settings: Cookies, Login Data, Local Storage,
+# IndexedDB, Session Storage, Preferences, Local State, Web Data, History, Bookmarks.
+# A profile whose browser is open is skipped (cleaned the next day), so a running job is never disturbed.
+export PATH="/usr/bin:/bin:/usr/sbin:/sbin"
+LOG_DIR="/Volumes/Seagate/Launchers/logs"
+mkdir -p "$LOG_DIR"
+[ -t 1 ] || exec >> "$LOG_DIR/cleanup_bot_browser_cache.log" 2>&1
+DRY=0; [ "$1" = "--dry-run" ] && DRY=1
+echo "================ $(date '+%Y-%m-%d %H:%M:%S') bot browser cache cleanup$( [ $DRY -eq 1 ] && echo ' (dry run)')"
+
+# Bot browser profiles on the internal disk (add new ones here)
+PROFILES=(
+  "$HOME/Downloads/Claudes/Instagram_Internsafar/brave_profile"   # Instagram @internsafar2026 (Brave)
+  "$HOME/Downloads/Claudes/Twitter_AppKiAawaz/brave_profile"      # X @AppKiAawaz (Brave)
+)
+# Cache / temporary items inside a Chromium profile (relative paths; "*" = every profile folder like Default, Profile 1)
+ITEMS=(
+  "*/Cache" "*/Code Cache" "*/GPUCache" "*/DawnGraphiteCache" "*/DawnWebGPUCache" "*/blob_storage"
+  "*/Service Worker/CacheStorage" "*/Service Worker/ScriptCache" "*/optimization_guide_hint_cache_store"
+  "GrShaderCache" "ShaderCache" "GraphiteDawnCache" "component_crx_cache" "extensions_crx_cache"
+  "Crashpad/completed" "Crashpad/pending" "BrowserMetrics" "BrowserMetrics-spare.pma" "Singleton*-old"
+)
+total_before=0; total_after=0
+for P in "${PROFILES[@]}"; do
+  [ -d "$P" ] || { echo "  (not found) $P"; continue; }
+  if pgrep -f -- "--user-data-dir=$P" >/dev/null; then
+    echo "  SKIPPED (browser open): $P"; continue
+  fi
+  before=$(du -sk "$P" | cut -f1)
+  for pat in "${ITEMS[@]}"; do
+    for target in "$P"/${~pat}(N); do
+      case "$target" in *Cookies*|*"Login Data"*|*"Local Storage"*|*IndexedDB*|*"Session Storage"*|*Preferences*|*"Local State"*) continue;; esac
+      size=$(du -sk "$target" 2>/dev/null | cut -f1)
+      [ "${size:-0}" -gt 0 ] || continue
+      if [ $DRY -eq 1 ]; then echo "    would delete ${size} KB  ${target#$P/}"; else rm -rf -- "$target"; fi
+    done
+  done
+  after=$(du -sk "$P" | cut -f1)
+  total_before=$((total_before + before)); total_after=$((total_after + after))
+  echo "  $P: $((before / 1024)) MB -> $((after / 1024)) MB"
+done
+echo "freed $(( (total_before - total_after) / 1024 )) MB"
+# temporary logs left in /tmp by manual test runs of these scripts (older than 1 day)
+[ $DRY -eq 1 ] || find /tmp -maxdepth 1 -type f \( -name 'msedcl_test*.log' -o -name 'xprobe.txt' -o -name 'ig_msg_test*' \) -mtime +1 -delete 2>/dev/null
+exit 0

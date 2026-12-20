@@ -1,0 +1,59 @@
+#!/bin/zsh
+# Scheduled Naukri run (called by launchd). Usage: scheduled_naukri.sh sandeep|gomathy
+# Waits for any other automation (LinkedIn daily job or the other Naukri run) to finish first,
+# so only one project runs at a time. Then runs the project launcher.
+WHO="$1"
+case "$WHO" in
+  sandeep) LAUNCHER="/Volumes/Seagate/Claudes/Naukri_Automation_37/launchers/Naukri_AutoApplyJobs_Firefox_Sandeep_37.command" ;;
+  gomathy) LAUNCHER="/Volumes/Seagate/Claudes/Chrome Gomathy_72/launchers/Naukri_AutoApplyJobs_Firefox_Gomathy_72.command" ;;
+  milind) LAUNCHER="/Volumes/Seagate/Claudes/Milind_62/launchers/Naukri_AutoApplyJobs_Firefox_Milind_62.command" ;;
+  *) echo "Usage: $0 sandeep|gomathy|milind"; exit 2 ;;
+esac
+
+LOG_DIR="/Volumes/Seagate/Launchers/logs"
+mkdir -p "$LOG_DIR"
+exec >> "$LOG_DIR/scheduled_${WHO}.log" 2>&1
+echo "================ $(date '+%Y-%m-%d %H:%M:%S') scheduled $WHO run"
+
+MAX_WAIT_MIN=180   # give up for the day after 3 hours of waiting
+busy() {
+  pgrep -f 'run_easy_apply_firefox.py' >/dev/null && { echo "LinkedIn daily job"; return 0; }
+  pgrep -f 'run_double_prove_cycles.sh' >/dev/null && { echo "LinkedIn daily job"; return 0; }
+  pgrep -f 'src/naukri_apply_jobs.py' >/dev/null && { echo "another Naukri run"; return 0; }
+  # One automation at a time (same list as the job-portal run).
+  pgrep -f 'scheduled_instagram.sh|college_suite' >/dev/null && { echo "the Instagram run"; return 0; }
+  pgrep -f 'run_full_pipeline.py|apply_workday_jobs.py|pull_new_jobs.py' >/dev/null && { echo "the Workday run"; return 0; }
+  pgrep -f 'apply_adp_job.py|followup_incomplete.py|pull_adp_jobs.py' >/dev/null && { echo "an ADP run"; return 0; }
+  pgrep -f 'apply_breezy_job.py|pull_breezy_jobs.py|verify_breezy_applications.py' >/dev/null && { echo "a Breezy run"; return 0; }
+  pgrep -f 'apply_teamtailor_job.py|apply_manatal_job.py|apply_zoho_job.py' >/dev/null && { echo "a guest ATS run"; return 0; }
+  pgrep -f 'apply_portal.py' >/dev/null && { echo "a job-portal run"; return 0; }
+  pgrep -f 'Zinbox_hiring_suite.py' >/dev/null && { echo "the Inbox Hiring Emailer"; return 0; }
+  return 1
+}
+waited=0
+while what="$(busy)"; do
+  if [ "$waited" -ge "$MAX_WAIT_MIN" ]; then
+    echo "SKIPPED: $what still running after ${MAX_WAIT_MIN} min."
+    exit 1
+  fi
+  [ $((waited % 15)) -eq 0 ] && echo "$(date '+%H:%M') waiting: $what is running..."
+  sleep 60
+  waited=$((waited + 1))
+done
+[ "$waited" -gt 0 ] && echo "$(date '+%H:%M') other job finished after ${waited} min; starting."
+
+"$LAUNCHER" < /dev/null
+rc=$?
+echo "$(date '+%Y-%m-%d %H:%M:%S') $WHO run finished, exit code $rc"
+
+# Email the run summary (applications, stop reason, chatbot jobs) to Sandeep.
+PROJECT_DIR="$(cd "$(dirname "$LAUNCHER")/.." && pwd)"
+RUN_LOG="$(ls -t "$PROJECT_DIR"/logs_and_reports/naukri_run_*.log 2>/dev/null | head -1)"
+LAUNCH_LOG="$(ls -t "$PROJECT_DIR"/logs_and_reports/launcher_*.log 2>/dev/null | head -1)"
+case "$WHO" in sandeep) LABEL="Naukri Sandeep (jain35)" ;; gomathy) LABEL="Naukri Gomathy" ;; milind) LABEL="Naukri Milind" ;; esac
+if [ -n "$RUN_LOG" ]; then
+  python3 /Users/sandeepjain/Downloads/Claudes/helper_scripts/email_when_run_finishes.py \
+    --pid 0 --log "$RUN_LOG" --launcher-log "$LAUNCH_LOG" --label "$LABEL" --to sandeepjain200019@gmail.com \
+    || echo "WARNING: summary email failed"
+fi
+exit "$rc"

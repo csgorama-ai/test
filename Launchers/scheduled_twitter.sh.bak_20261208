@@ -1,0 +1,63 @@
+#!/bin/zsh
+# Scheduled Twitter campaign run (called by launchd via Terminal, daily 12:30).
+# Posts one cycle of 10 InternSafar cascade-to-colleges tweets through the project's own Firefox (port 2830).
+# Waits for any LinkedIn / Naukri run to finish first so only one automation runs at a time.
+PROJECT="/Volumes/Seagate/Claudes/Twitter_Campaigns"
+CAMPAIGN="internsafar_cascade_to_colleges"
+MAX_TWEETS=10
+export PATH="/Library/Frameworks/Python.framework/Versions/3.13/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin${PATH:+:$PATH}"
+
+LOG_DIR="/Volumes/Seagate/Launchers/logs"
+mkdir -p "$LOG_DIR"
+exec >> "$LOG_DIR/scheduled_twitter.log" 2>&1
+echo "================ $(date '+%Y-%m-%d %H:%M:%S') scheduled Twitter run ($MAX_TWEETS tweets, $CAMPAIGN)"
+
+MAX_WAIT_MIN=120   # give up for the day after 2 hours of waiting
+busy() {
+  pgrep -f 'run_easy_apply_firefox.py' >/dev/null && { echo "LinkedIn daily job"; return 0; }
+  pgrep -f 'run_double_prove_cycles.sh' >/dev/null && { echo "LinkedIn daily job"; return 0; }
+  pgrep -f 'src/naukri_apply_jobs.py' >/dev/null && { echo "a Naukri run"; return 0; }
+  pgrep -f 'run_other_states_campaign.py' >/dev/null && { echo "another Twitter run"; return 0; }
+  return 1
+}
+waited=0
+while what="$(busy)"; do
+  if [ "$waited" -ge "$MAX_WAIT_MIN" ]; then
+    echo "SKIPPED: $what still running after ${MAX_WAIT_MIN} min."
+    python3 -c "import sys; sys.path.insert(0, '/Volumes/Seagate/Claudes/Twitter_Campaigns/shared'); from ntfy_notifier import notify_error; notify_error('Twitter Campaign (scheduled 12:30)', 'SKIPPED today: $what still running after ${MAX_WAIT_MIN} min')"
+    exit 1
+  fi
+  [ $((waited % 15)) -eq 0 ] && echo "$(date '+%H:%M') waiting: $what is running..."
+  sleep 60
+  waited=$((waited + 1))
+done
+[ "$waited" -gt 0 ] && echo "$(date '+%H:%M') other job finished after ${waited} min; starting."
+
+ntfy_send() {  # $1 = done|error, $2 = message  (topic Internsafar_Progress, shared/ntfy_notifier.py)
+  python3 - "$1" "$2" <<'PY'
+import sys
+sys.path.insert(0, "/Volumes/Seagate/Claudes/Twitter_Campaigns/shared")
+from ntfy_notifier import notify_done, notify_error
+kind, msg = sys.argv[1], sys.argv[2]
+(notify_done if kind == "done" else notify_error)("Twitter Campaign (scheduled 12:30)", msg)
+PY
+}
+
+cd "$PROJECT/Python_Scripts" || { echo "ERROR: $PROJECT not found (Seagate connected?)"; exit 1; }
+DB="$PROJECT/Database/campaigns.db"
+posted_before="$(sqlite3 "$DB" "select count(*) from post_history where success=1" 2>/dev/null || echo 0)"
+caffeinate -dims python3 -u run_other_states_campaign.py --campaign "$CAMPAIGN" --max "$MAX_TWEETS"
+rc=$?
+posted_after="$(sqlite3 "$DB" "select count(*) from post_history where success=1" 2>/dev/null || echo 0)"
+posted=$((posted_after - posted_before))
+failed="$(sqlite3 "$DB" "select count(*) from post_history where success=0 and attempted_at >= datetime('now','localtime','-3 hours')" 2>/dev/null || echo '?')"
+pending="$(sqlite3 "$DB" "select count(*) from campaign_targets where campaign_id='$CAMPAIGN' and status='pending'" 2>/dev/null || echo '?')"
+echo "$(date '+%Y-%m-%d %H:%M:%S') Twitter run finished, exit code $rc | posted $posted/$MAX_TWEETS | failed attempts $failed | pending handles $pending"
+
+# Final confirmation on the phone (ntfy). Success only if exit code 0 AND every planned tweet posted.
+if [ "$rc" -eq 0 ] && [ "$posted" -ge "$MAX_TWEETS" ]; then
+  ntfy_send done "COMPLETED OK: $posted/$MAX_TWEETS tweets posted. Pending handles: $pending."
+else
+  ntfy_send error "NOT completed: $posted/$MAX_TWEETS tweets posted, exit code $rc, failed attempts $failed. Check /Volumes/Seagate/Launchers/logs/scheduled_twitter.log"
+fi
+exit "$rc"
