@@ -1,0 +1,33 @@
+{
+    "delay": {
+        "min_seconds": 20,
+        "max_seconds": 40,
+        "comment": "Random delay between individual SMS messages (seconds)"
+    },
+    "batch": {
+        "size": 15,
+        "long_break_min_seconds": 180,
+        "long_break_max_seconds": 300,
+        "comment": "Send this many SMS, then take a long break"
+    },
+    "senders": [
+        {
+            "number": "8275472153",
+            "daily_limit": 250,
+            "profile_folder": "user_data_sms_8275472153",
+            "label": "8275472153 [Default]"
+        },
+        {
+            "number": "7249072620",
+            "daily_limit": 250,
+            "profile_folder": "user_data_sms",
+            "label": "7249072620"
+        },
+        {
+            "number": "9860090620",
+            "daily_limit": 250,
+            "profile_folder": "user_data_sms_9860090620",
+            "label": "9860090620"
+        }
+    ]
+}

@@ -1,0 +1,288 @@
+import os
+import re
+import sys
+import time
+import sqlite3
+import subprocess
+from playwright.sync_api import sync_playwright
+
+def speak(text):
+    """Uses Windows PowerShell Text-to-Speech to make voice announcements."""
+    print(f"[Voice] Announcement: {text}")
+    escaped_text = text.replace("'", "''")
+    ps_command = f"Add-Type -AssemblyName System.Speech; (New-Object System.Speech.Synthesis.SpeechSynthesizer).Speak('{escaped_text}')"
+    try:
+        # Run PowerShell asynchronously in the background so it doesn't freeze the script
+        subprocess.Popen(["powershell", "-Command", ps_command], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    except Exception as e:
+        print(f"[Voice Error] Could not announce: {e}")
+
+# Configuration
+DB_FILE = "whatsapp_tracker.db"
+USER_DATA_DIR = os.path.join(os.getcwd(), "user_data_sms")  # Separate folder for Google Messages profile
+PERSONALIZE = True  # Add "Hi [Name]," at the beginning of the message
+RANDOM_DELAY_MIN = 15   # Delay between messages in seconds
+RANDOM_DELAY_MAX = 35   # Delay between messages in seconds
+BATCH_SIZE = 15         # Number of SMS to send before taking a break
+LONG_BREAK_MIN = 180    # Min break duration in seconds (3 minutes)
+LONG_BREAK_MAX = 300    # Max break duration in seconds (5 minutes)
+TOTAL_LIMIT = 190       # Max SMS per run (respects TRAI 200 SMS daily limit, leaving a margin of 10)
+
+# Message Template (No WhatsApp-specific references)
+MESSAGE_TEMPLATE = """We have received your application via Google Forms which was shared on LinkedIn 
+We will get back to you soon
+Team PlacementHub"""
+
+def get_target_candidates():
+    """Retrieves all candidates that have not been successfully messaged yet."""
+    conn = sqlite3.connect(DB_FILE)
+    conn.row_factory = sqlite3.Row
+    cursor = conn.cursor()
+    # Target anything that is NOT 'sent' or 'sent_sms'
+    cursor.execute("""
+        SELECT * FROM candidates 
+        WHERE status NOT IN ('sent', 'sent_sms') 
+        ORDER BY id ASC
+    """)
+    rows = cursor.fetchall()
+    conn.close()
+    return rows
+
+def update_candidate_status(candidate_id, status, error_msg=None):
+    """Updates candidate status and sent timestamp in the database."""
+    conn = sqlite3.connect(DB_FILE)
+    cursor = conn.cursor()
+    sent_time = time.strftime("%Y-%m-%d %H:%M:%S") if status == 'sent_sms' else None
+    cursor.execute("""
+        UPDATE candidates 
+        SET status = ?, sent_time = ?, error_message = ? 
+        WHERE id = ?
+    """, (status, sent_time, error_msg, candidate_id))
+    conn.commit()
+    conn.close()
+
+def build_message(name):
+    """Builds the message, optionally personalizing with the candidate's first name."""
+    if PERSONALIZE and name:
+        first_name = name.split()[0].title()
+        return f"Hi {first_name},\n\n{MESSAGE_TEMPLATE}"
+    return MESSAGE_TEMPLATE
+
+def send_sms():
+    """Main execution loop for sending SMS via Google Messages for Web."""
+    targets = get_target_candidates()
+    total_targets = len(targets)
+    
+    if total_targets == 0:
+        print("[Status] No pending candidates left to message!")
+        speak("No pending candidates left to message.")
+        return
+        
+    print(f"[Status] Found {total_targets} candidates to send SMS to.")
+    speak(f"Starting SMS automation. Found {total_targets} candidates to send messages to.")
+    
+    with sync_playwright() as p:
+        print(f"[Browser] Launching Chromium with persistent session in {USER_DATA_DIR}...")
+        context = p.chromium.launch_persistent_context(
+            user_data_dir=USER_DATA_DIR,
+            headless=False,
+            args=[
+                "--start-maximized",
+                "--disable-blink-features=AutomationControlled"
+            ],
+            no_viewport=True
+        )
+        
+        page = context.pages[0] if context.pages else context.new_page()
+        
+        # 1. Login/Initialization check
+        print("[Google Messages] Opening Messages for Web...")
+        page.goto("https://messages.google.com/web")
+        
+        print("[Google Messages] Checking login/pairing status. Please scan the QR code if not paired.")
+        print("=================================================================================")
+        print(" ACTION REQUIRED: Please scan the QR code in the browser window with your phone.")
+        print(" Once you are paired and see your conversation list on screen, ")
+        print(" press ENTER in this terminal to start sending...")
+        print("=================================================================================")
+        speak("Google Messages opened. Please scan the QR code in the browser window with your phone, and press Enter in the terminal.")
+        input("Press Enter to continue...")
+        print("[Google Messages] Resuming...")
+        speak("Device paired successfully. Beginning message delivery.")
+        time.sleep(3)  # Let it stabilize
+        
+        # 2. Main processing loop
+        sent_count = 0
+        failed_count = 0
+        
+        for idx, candidate in enumerate(targets, 1):
+            if idx > TOTAL_LIMIT:
+                print(f"\n[Limit Reached] Reached total limit of {TOTAL_LIMIT} messages for this run. Exiting.")
+                speak(f"Reached total limit of {TOTAL_LIMIT} messages for this run. Exiting script.")
+                break
+                
+            # Check for long break
+            if idx > 1 and (idx - 1) % BATCH_SIZE == 0:
+                break_duration = int(time.time() % (LONG_BREAK_MAX - LONG_BREAK_MIN + 1)) + LONG_BREAK_MIN
+                print(f"\n[Long Break] Sent {idx - 1} messages in this session. Keeping browser open...")
+                print(f"[Long Break] Pausing for {break_duration // 60} minutes and {break_duration % 60} seconds before starting the next batch...")
+                speak(f"Batch complete. Sent {idx - 1} messages in total. Taking a {break_duration // 60} minute break.")
+                for remaining in range(break_duration, 0, -10):
+                    if remaining % 60 == 0 or remaining <= 30:
+                        print(f"  [Break Timer] {remaining} seconds remaining...")
+                    time.sleep(min(10, remaining))
+                print("[Long Break] Break complete. Resuming next batch...\n")
+                speak("Break complete. Resuming next batch.")
+            
+            candidate_id = candidate['id']
+            name = candidate['name']
+            phone = candidate['mobile_formatted']
+            
+            # Format phone number for typing (strip country code prefix if you just want to dial local,
+            # but usually for SMS, typing the full 10-digit number or with country code is fine.
+            # In India, 10-digit numbers work perfectly. Let's strip the '91' prefix if it was added, 
+            # or keep it. Let's use the local 10-digit number which is safer for carrier SMS routing).
+            local_phone = phone
+            if phone.startswith('91') and len(phone) == 12:
+                local_phone = phone[2:]
+                
+            msg = build_message(name)
+            
+            print(f"\n[{idx}/{total_targets}] Sending SMS to {name} ({local_phone})...")
+            
+            try:
+                # 1. Click "Start chat"
+                start_chat_btn = page.get_by_role("button", name="Start chat")
+                if not start_chat_btn.is_visible():
+                    start_chat_btn = page.locator("text=Start chat")
+                if not start_chat_btn.is_visible():
+                    start_chat_btn = page.locator("a[href*='conversations/new']")
+                    
+                start_chat_btn.click()
+                time.sleep(2)
+                
+                # 2. Wait for contact input field
+                input_box = page.locator("input[placeholder*='Type a name']")
+                if not input_box.is_visible():
+                    input_box = page.locator("input[placeholder*='phone number']")
+                if not input_box.is_visible():
+                    input_box = page.locator("input[aria-label*='Contact search']")
+                if not input_box.is_visible():
+                    input_box = page.locator("input[type='text']")
+                    
+                # Type phone number
+                input_box.fill(local_phone)
+                time.sleep(2) # Wait for suggestion list to populate
+                
+                # In Google Messages Web, typing a new number shows a dropdown list item "Send to [number]"
+                send_to_option = page.locator(f"text='Send to {local_phone}'")
+                send_to_option_alt = page.locator("text='Send to'")
+                
+                if send_to_option.is_visible():
+                    send_to_option.click()
+                    print("  [✓] Selected 'Send to' suggestion option.")
+                elif send_to_option_alt.is_visible():
+                    send_to_option_alt.first.click()
+                    print("  [✓] Selected generic 'Send to' suggestion option.")
+                else:
+                    # Fallback to pressing Enter key
+                    page.keyboard.press("Enter")
+                    print("  [✓] Pressed Enter as fallback.")
+                    
+                time.sleep(3) # Wait for conversation thread to load
+                
+                # 3. Locate text composition box
+                text_box = page.locator("mws-message-compose div[contenteditable='true']")
+                if not text_box.is_visible():
+                    text_box = page.locator("mws-message-compose textarea")
+                if not text_box.is_visible():
+                    text_box = page.locator("[placeholder*='message' i]")
+                if not text_box.is_visible():
+                    text_box = page.locator("[aria-label*='message' i]")
+                    
+                if not text_box.is_visible():
+                    raise Exception("Could not find message input text box")
+                    
+                # Type the message
+                text_box.fill(msg)
+                time.sleep(1.5)
+                
+                # 4. Click Send Button
+                send_clicked = False
+                send_selectors = [
+                    "button[aria-label*='send' i]",
+                    "button[aria-label*='sms' i]",
+                    "button[aria-label*='mms' i]",
+                    "button[aria-label*='rcs' i]",
+                    "button[data-e2e*='send' i]",
+                    "mws-message-compose button:has(mat-icon:has-text('send'))",
+                    "mws-message-compose button:has(mat-icon:has-text('Send'))",
+                    "mws-message-compose button"
+                ]
+                
+                for selector in send_selectors:
+                    try:
+                        btn = page.locator(selector)
+                        if btn.is_visible():
+                            btn.click()
+                            print("  [✓] SMS sent successfully via button click!")
+                            send_clicked = True
+                            break
+                    except Exception:
+                        continue
+                        
+                if not send_clicked:
+                    try:
+                        # Google Messages custom compose container tag is 'mws-message-compose'
+                        compose_area = page.locator("mws-message-compose")
+                        if compose_area.is_visible():
+                            # The send button is the 5th icon (usually the last button in the input area)
+                            buttons = compose_area.locator("button")
+                            btn_count = buttons.count()
+                            if btn_count > 0:
+                                last_btn = buttons.nth(btn_count - 1)
+                                last_btn.click()
+                                print("  [✓] SMS sent via last button (5th icon) in compose area!")
+                                send_clicked = True
+                    except Exception as e:
+                        print(f"  [Info] Failed relative button fallback: {e}")
+                        
+                if not send_clicked:
+                    # Fallback to pressing Enter key
+                    text_box.focus()
+                    page.keyboard.press("Enter")
+                    print("  [✓] SMS sent via Enter key fallback!")
+                    
+                update_candidate_status(candidate_id, 'sent_sms')
+                sent_count += 1
+                    
+                time.sleep(2) # Stabilize after send
+                
+            except Exception as e:
+                err_msg = str(e)
+                print(f"  [Error] Failed to send to {name}: {err_msg}")
+                update_candidate_status(candidate_id, 'failed_sms', err_msg)
+                failed_count += 1
+                
+            # Inter-message delay
+            if idx < total_targets:
+                sleep_time = int(time.time() % (RANDOM_DELAY_MAX - RANDOM_DELAY_MIN + 1)) + RANDOM_DELAY_MIN
+                print(f"  [Sleep] Waiting {sleep_time} seconds before next contact...")
+                time.sleep(sleep_time)
+                
+        print(f"\n[Run Complete] SMS Sent: {sent_count} | Failed: {failed_count}")
+        speak(f"Run complete. Sent a total of {sent_count} messages successfully.")
+        context.close()
+
+if __name__ == "__main__":
+    print("=== PlacementHub Google Messages SMS Automation ===")
+    if not os.path.exists(DB_FILE):
+        print(f"[Error] Database file {DB_FILE} not found. Please run whatsapp_sender.py once first to import data.")
+        sys.exit(1)
+        
+    print("\nStarting SMS delivery...")
+    try:
+        send_sms()
+    except KeyboardInterrupt:
+        print("\n[Terminated] Script interrupted by user. Progress saved in SQLite.")
+    print("==================================================")
