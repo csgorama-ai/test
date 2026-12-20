@@ -1,0 +1,76 @@
+Scheduled-job failures, last 24 h (18 Dec 09:00 - 19 Dec 09:00)
+
+## MAJOR failures (whole run failed)
+
+### Job portals: NaukriGulf, Bayt, Hiredly (12:30)
+18 Dec 12:30 run - job portals (30 min hard stop): naukrigulf:10 bayt:8 hiredly:8:
+- 12:49:39 [bayt] SUMMARY: Bayt (Middle East): 0 applied in 8 min. external 9, failed 4
+- 12:58:26 [hiredly] SUMMARY: Hiredly (Malaysia): 0 applied in 8 min. failed 15
+Last line: 2026-12-18 12:58:57 job portals finished: 3 applied this run (total 20)
+
+### Naukri jobs on company sites (00:15)
+19 Dec 00:15 run - Naukri external links (max 40):
+- 00:21:35 [jobindex_dk] STOP: page error: Page.goto: Target page, context or browser has been closed
+Last line: Exiting due to channel error.
+
+### Twitter/X MSEDCL complaint, @AppKiAawaz (22:15)
+18 Dec 22:15 run - MSEDCL + PMC complaint tweets (@AppKiAawaz):
+- 2026-12-18 22:27:00 MSEDCL complaint tweet finished, exit 1
+
+## Minor failures (single items)
+
+### ADP follow-up + applications (17:35)
+18 Dec 17:35 run - ADP apply (max 15):
+- unclear The job page text failed to load, so no location, work mode, or sponsorship conditions are visible beyond the US record.
+
+### Workday job pull (04:30)
+19 Dec 04:30 run - scheduled ATS pull (hard stop 45 min):
+- Traceback (most recent call last):
+
+### Workday job applications (13:30)
+18 Dec 13:30 run - scheduled ATS run (max 200, 10 per company):
+- [failed] Business Program Manager, Senior Specialist | https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/Business-Program-Manager--Senior-Specialist_184090-1
+- [failed] Senior Technical Program Manager, Zero Trust & Cryptographic Resilience | https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/Senior-Technical-Program-Manager--Zero-Trust---Cryptographic-Resilience_183209-1
+- [failed] Marketing Project Manager | https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/Marketing-Project-Manager_183910-1
+- [failed] Process Transformation Engineer (Data & Automation) | https://pg.wd5.myworkdayjobs.com/en-US/1000/job/HO-CHI-MINH-CITY-OFFICE/Process-Transformation-Leader--Data---Automation-_R000159291
+
+### gmail.archive.daily2130
+18 Dec 21:30 run - Gmail: archive job-application mails:
+- 2026-12-18 21:30:18 [archive] NVIDIA key41.json failed: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authorization failed'}  (x2)
+- 2026-12-18 21:30:27 [archive] NVIDIA key1.json failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b  (x7)
+
+### LinkedIn Inbox Hiring Emailer (21:15)
+18 Dec 21:15 run - inbox hiring emailer:
+- 2026-12-18 22:13:59 - INFO - skipped no_email
+
+### Instagram college comments, evening, @jain35 + @internsafar2026 (22:30)
+18 Dec 22:30 run - Instagram campaign: 6 comments per account, 0 DMs:
+- 2026-12-18 22:42:16 - INFO - 📰 Caption: Week 2 done ✅❌💯
+- 2026-12-19 00:01:28 - ERROR - ❌ College comments task error: Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+- (telegram send failed: URLError)  (x3)
+- (ntfy digest email failed: gaierror: [Errno 8] nodename nor servname provided, or not known)  (x2)
+
+### Job portals: NaukriGulf, Bayt, Hiredly (12:30)
+18 Dec 12:30 run - job portals (30 min hard stop): naukrigulf:10 bayt:8 hiredly:8:
+- 12:40:39 [naukrigulf] SUMMARY: NaukriGulf (Gulf): 3 applied in 11 min. failed 3, external 1, applied 3
+
+### LinkedIn Easy Apply, Sandeep (07:00)
+19 Dec 07:00 run (started 08:23):
+- 2026-12-19 08:26:35 [ERROR]: DeepSeek fallback also failed for a job: cannot access local variable 'os' where it is not associated with a value
+- 2026-12-19 08:26:35 [+00:03:22] - ERROR - DeepSeek fallback also failed for a job: cannot access local variable 'os' where it is not associated with a value
+- 2026-12-19 08:35:29 [INFO] Zlinkedin_config: Easy Apply native click did not open modal; trying next method.  (x2)
+- 2026-12-19 08:35:35 [INFO] Zlinkedin_config: Easy Apply js click did not open modal; trying next method.  (x2)
+
+### Naukri jobs on company sites (00:15)
+19 Dec 00:15 run - Naukri external links (max 40):
+- raise WebDriverException(f"Service {self._path} unexpectedly exited. Status code was: {return_code}")
+- selenium.common.exceptions.WebDriverException: Message: Service /Users/sandeepjain/.wdm/drivers/geckodriver/mac-arm64/v0.37.1/geckodriver unexpectedly exited. Status code was: -9
+
+### Twitter/X MSEDCL complaint, @AppKiAawaz (22:15)
+18 Dec 22:15 run - MSEDCL + PMC complaint tweets (@AppKiAawaz):
+- 22:15:07 NVIDIA key 1/5 (key31.json) failed: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authorization failed'}
+- 22:15:35 NVIDIA key 2/5 (key19.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'cGrl2K0hlvdLxYZNR3AEn  (x4)
+- 22:17:01 all NVIDIA keys tried failed - DeepSeek, date added
+- 22:21:14 ERROR: pmc tweet not posted: box holds 0/224 chars, not the exact tweet - not posted
+- 22:24:49 ERROR: pmc_parking tweet not posted: box holds 0/263 chars, not the exact tweet - not posted
+- 22:26:57 ERROR: mygate tweet not posted: box holds 0/251 chars, not the exact tweet - not posted

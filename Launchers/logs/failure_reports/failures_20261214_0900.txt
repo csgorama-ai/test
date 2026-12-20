@@ -1,0 +1,49 @@
+Scheduled-job failures, last 24 h (13 Dec 09:00 - 14 Dec 09:00)
+
+### ats.breezy.apply.daily1800
+13 Dec 18:00 run - Breezy HR apply (max 60):
+- 19:06:18   ERROR: Locator.all_inner_texts: Execution context was destroyed, most likely because of a navigation  (x3)
+Last line: 2026-12-13 22:00:24 Breezy run finished, exit 0, applied this run: 38 (total 188)
+
+### ats.workday.daily1330
+13 Dec 13:30 run - scheduled ATS run (max 200, 10 per company):
+- [failed] Head of Commercial, Morocco | https://circles.wd103.myworkdayjobs.com/en-US/Circles/job/Rabat-Morocco/Head-of-Commercial--Morocco_R-100461
+- [failed] Director of Partnership, Pakistan | https://circles.wd103.myworkdayjobs.com/en-US/Circles/job/Pakistan/Director--Customer-Success---Pakistan_R-100425
+Last line: 2026-12-13 17:36:28 ATS run finished, exit code 0, applied this run: 34 (total 938)
+
+### inbox.hiring.daily1630
+13 Dec 21:15 scheduled run did not start (nothing in scheduled_inbox_hiring.log - Mac asleep, Seagate not connected, or schedule off).
+
+### jobportals.daily1230
+13 Dec 12:30 run - job portals (20 min hard stop): naukrigulf:9 hiredly:6 bayt:5:
+- 12:39:29 [naukrigulf] SUMMARY: NaukriGulf (Gulf): 2 applied in 9 min. external 1, skipped 2, failed 3, applied 2
+- 12:47:11 [hiredly] SUMMARY: Hiredly (Malaysia): 0 applied in 7 min. failed 2
+Last line: 2026-12-13 12:47:54 job portals finished: 2 applied this run (total 12)
+
+### linkedin.easyapply.daily0700
+14 Dec 07:00 run (started 07:46):
+- 2026-12-14 07:49:20 [ERROR] Zlinkedin_config: DeepSeek fallback also failed for 'Head of Lean Six Sigma Head of Lean Six Sigma PeopleCert India (Remote) Actively reviewing applicants Applied · Easy App': cannot access local variable 'os' where it is not associated with a value  (x2)
+
+### naukri.external.daily0015
+14 Dec 00:15 run - Naukri external links (max 40):
+- 00:15:05 [naukri_ext] 40 skipped Naukri job(s) from the last 30 days to check
+- 00:27:01 [naukri_ext]   darwinbox      Senior Project Manager | https://myunobank.darwinbox.com/ms/candidatev2/main/error-page/not-allowed
+- Exiting due to channel error.  (x5)
+
+### responses.every2h
+13 Dec 10:10 scheduled run did not start (nothing in scheduled_responses.log - Mac asleep, Seagate not connected, or schedule off).
+
+### responses.every2h
+13 Dec 12:10 scheduled run did not start (nothing in scheduled_responses.log - Mac asleep, Seagate not connected, or schedule off).
+
+### responses.every2h
+13 Dec 14:10 scheduled run did not start (nothing in scheduled_responses.log - Mac asleep, Seagate not connected, or schedule off).
+
+### responses.every2h
+13 Dec 16:10 scheduled run did not start (nothing in scheduled_responses.log - Mac asleep, Seagate not connected, or schedule off).
+
+### responses.every2h
+13 Dec 18:10 scheduled run did not start (nothing in scheduled_responses.log - Mac asleep, Seagate not connected, or schedule off).
+
+### responses.every2h
+13 Dec 20:10 scheduled run did not start (nothing in scheduled_responses.log - Mac asleep, Seagate not connected, or schedule off).

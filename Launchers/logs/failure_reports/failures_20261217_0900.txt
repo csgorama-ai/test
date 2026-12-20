@@ -1,0 +1,128 @@
+Scheduled-job failures, last 24 h (16 Dec 09:00 - 17 Dec 09:00)
+
+## MAJOR failures (whole run failed)
+
+### gmail.archive.daily2130
+16 Dec 21:30 scheduled run did not start (nothing in scheduled_archive_job_mails.log - Mac asleep, Seagate not connected, or schedule off).
+
+### Naukri apply, Gomathy (15:30, alternate days)
+16 Dec 15:30 scheduled run did not start (nothing in scheduled_gomathy.log - Mac asleep, Seagate not connected, or schedule off).
+
+### RCS text messages to colleges, Bizathon, phone 7249072620 (08:00 / 13:00 / 18:00)
+16 Dec 18:00 run - RCS campaign run (100):
+- 2026-12-16 19:57:43 RCS run finished, exit 143: sent this run 0, today 70, colleges left 1464
+Last line: 2026-12-16 19:57:50 stopped by the agent: run stuck since 18:00:57 (0 sent, 0% CPU) - user 2026-12-16 setting up phone 2
+
+## Minor failures (single items)
+
+### Instagram college comments, @jain35 + @internsafar2026 (05:20)
+17 Dec 05:20 run - Instagram campaign: 10 comments per account, 0 DMs:
+- Faculty taking time out for a five-day national FDP on NLP and large language models says a lot about how seriously the department treats staying current. The students in those classrooms benefit most from that kind of effort.  (x2)
+- 2026-12-17 05:44:18 - INFO - 💬 Posting comment 'Faculty taking time out for a five-day national FDP on NLP and large language mo...' on post #3
+
+### LinkedIn Easy Apply, Sandeep (07:00)
+17 Dec 07:00 run (started 08:16):
+- 2026-12-17 08:35:51 [INFO] Zlinkedin_config: Easy Apply native click did not open modal; trying next method.  (x2)
+- 2026-12-17 08:35:51 [INFO] Zlinkedin_config: Easy Apply js click did not open modal; trying next method.  (x2)
+
+### Naukri apply, Milind (15:30, alternate days)
+16 Dec 15:30 run - scheduled milind run:
+- console.error: RSLoader:  (x4)
+- Failed to retrieve recipes from Remote Settings  (x4)
+- Message: Error: Could not sync nimbus-desktop-experiments: backwards-sync  (x4)
+- 2026-12-16 17:32:04 [+00:00:33] - ERROR - Gatekeeper AI evaluation error for a job: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': "The model 'meta/llama-3.3-70b-instruct' has reached its end of life on 2026-08-26T09:00:00Z and is no longer available."}
+- 2026-12-16 17:32:04,951 - INFO - ❌ SKIPPED [Page 1/15 - 6.7%]: Company Apply Limit Reached (3 times) ('Talent Acquisition Manager')  (x8)
+- 2026-12-16 17:32:13,490 - INFO - ❌ SKIPPED [Page 1/15 - 6.7%]: Company Apply Limit Reached (4 times) ('HR Head / HR Lead (D2C)')  (x8)
+- 2026-12-16 17:32:13,610 - INFO - ❌ SKIPPED [Page 1/15 - 6.7%]: Company Apply Limit Reached (17 times) ('Lead - IA HR/Senior Lead - IA HR')  (x2)
+- 2026-12-16 17:32:16,339 - INFO - ❌ SKIPPED [Page 1/15 - 6.7%]: AI Decision (UNSUITABLE): Reason: This is a partner/channel business development role focused on sales and alliance management... ('Partner Development Manager')  (x2)
+- 2026-12-16 17:32:16,389 - INFO - ❌ SKIPPED [Page 1/15 - 6.7%]: Company Apply Limit Reached (10 times) ('Fulfillment Specialist')  (x4)
+- 2026-12-16 17:45:13,945 - INFO - ❌ SKIPPED [Page 2/15 - 13.3%]: AI Decision (UNSUITABLE): This is a quota-carrying sales leadership role in real estate, which is a clear mismatch with Milind... ('Chief Sales Officer (Real Estate)')  (x2)
+- 2026-12-16 17:45:15,736 - INFO - ❌ SKIPPED [Page 2/15 - 13.3%]: Company Apply Limit Reached (3 times) ('HR Manager(Strategic TA & TM)(Work from Ofc - Mahadevpura, Blore)')  (x2)
+- 2026-12-16 17:45:15,761 - INFO - ❌ SKIPPED [Page 2/15 - 13.3%]: Company Apply Limit Reached (3 times) ('Human Resources professional')  (x2)
+- 2026-12-16 17:45:20,550 - INFO - ❌ SKIPPED [Page 2/15 - 13.3%]: Company Apply Limit Reached (4 times) ('HRBP Manager')  (x2)
+- 2026-12-16 17:45:21,806 - INFO - ❌ SKIPPED [Page 2/15 - 13.3%]: Company Apply Limit Reached (3 times) ('AVP- L&D')  (x4)
+- 2026-12-16 17:45:38,157 - INFO - ❌ SKIPPED [Page 3/15 - 20.0%]: Company Apply Limit Reached (8 times) ('Manager - Talent Acquisition')  (x2)
+- 2026-12-16 17:45:38,197 - INFO - ❌ SKIPPED [Page 3/15 - 20.0%]: Company Excluded: 'Accenture' ('HR Service Delivery Associate Manager')  (x4)
+- 2026-12-16 17:45:38,218 - INFO - ❌ SKIPPED [Page 3/15 - 20.0%]: Company Excluded: 'Construction' ('Sr. Manager - Human Resources')  (x2)
+- 2026-12-16 17:45:38,275 - INFO - ❌ SKIPPED [Page 3/15 - 20.0%]: Company Apply Limit Reached (3 times) ('Talent Acquisition Manager - Kandivali')  (x2)
+- 2026-12-16 17:45:39,148 - INFO - ❌ SKIPPED [Page 3/15 - 20.0%]: Company Excluded: 'Hexaware' ('Deputy Manager / Manager_ Talent Acquisition Lateral_ Mumbai')  (x2)
+- 2026-12-16 17:45:39,194 - INFO - ❌ SKIPPED [Page 3/15 - 20.0%]: Company Apply Limit Reached (25 times) ('Project Manager-Business Consulting PI-Transformation Delivery')  (x2)
+- 2026-12-16 17:45:40,514 - INFO - ❌ SKIPPED [Page 3/15 - 20.0%]: Company Apply Limit Reached (3 times) ('Head Human Resource')  (x6)
+- 2026-12-16 17:45:41,283 - INFO - ❌ SKIPPED [Page 3/15 - 20.0%]: Company Apply Limit Reached (3 times) ('HRBP - Sales - FMCG/FMCD/FMEG - Mumbai')  (x2)
+- 2026-12-16 17:45:57,781 - INFO - ❌ SKIPPED [Page 4/15 - 26.7%]: Company Apply Limit Reached (4 times) ('SM/AVP - Business HR Partner - Analytics & AI Business')  (x2)
+- 2026-12-16 17:45:57,821 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head Human Resource' @ 'Wishup Technology Pvt Ltd' (same title+company already queued/handled this run).  (x6)
+- 2026-12-16 17:46:00,621 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Senior Human Resource Manager' @ 'Aarya Trans Solutions' (same title+company already queued/handled this run).  (x4)
+- 2026-12-16 17:46:00,641 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Assistant General Manager Human Resource' @ 'WOW Softech' (same title+company already queued/handled this run).  (x2)
+- 2026-12-16 17:46:00,662 - INFO - ❌ SKIPPED [Page 4/15 - 26.7%]: Company Excluded: 'IBM' ('Package Consultant-SuccessFactors Talent Mgmt')  (x2)
+- 2026-12-16 18:02:06,435 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: Company Excluded: 'Accenture' ('Enterprise Platform Advisor')  (x2)
+- 2026-12-16 18:02:06,456 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: Company Excluded: 'Accenture' ('I&P GN - Talent -HR Reinvention - Manager - Process Excellence-PE')  (x2)
+- 2026-12-16 18:02:06,475 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: Company Excluded: 'Accenture' ('Delivery Operations Team Lead')  (x2)
+- 2026-12-16 18:02:06,501 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: Company Apply Limit Reached (25 times) ('Project Consultant')  (x4)
+- 2026-12-16 18:02:06,522 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: Company Apply Limit Reached (25 times) ('Senior Project Consultant')  (x6)
+- 2026-12-16 18:02:08,557 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: AI Decision (UNSUITABLE): Reason: This is a quota-carrying inside sales role, which is a functional mismatch with Milind's 20+... ('Manager - Inside Sales')  (x4)
+- 2026-12-16 18:02:09,752 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: Company Excluded: 'Wipro' ('Business Transformation Consultant')  (x2)
+- 2026-12-16 18:02:09,771 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: Company Apply Limit Reached (17 times) ('HR Professional with Inclusion Experience - Inclusion at Work Expert')  (x2)
+- 2026-12-16 18:02:10,559 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'HR Business Partner' @ 'Innefu Labs' (same title+company already queued/handled this run).  (x2)
+- 2026-12-16 18:02:11,428 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: AI Decision (UNSUITABLE): Reason: A Product Lead role is a product management/technical leadership position, which does not al... ('Product Lead')  (x2)
+- 2026-12-16 18:11:32,334 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: Company Apply Limit Reached (30 times) ('Executive Manager- Payroll')  (x2)
+- 2026-12-16 18:11:33,170 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: AI Decision (UNSUITABLE): Reason: This is an interior/fit-out project management role, not an HR leadership position, and does... ('Assistant Project Manager - Interior')  (x2)
+- 2026-12-16 18:11:35,607 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: AI Decision (UNSUITABLE): Reason: This is an operations/production management role, not an HR leadership position, and does no... ('Production manager')  (x2)
+- 2026-12-16 18:11:35,648 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: Company Apply Limit Reached (4 times) ('Subscription Management Functional Consultant')  (x6)
+- 2026-12-16 18:11:36,798 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a subscription management functional consulting role, a technical/fun... ('Subscription Management Functional Consultant')  (x2)
+- 2026-12-16 18:11:37,907 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: AI Decision (UNSUITABLE): This is a hands-on SAP Analytics Cloud (SAC) planning consultant contract role requiring technical S... ('SAP SAC Planning Consultant - Contract Role')  (x2)
+- 2026-12-16 18:11:38,825 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: Company Apply Limit Reached (3 times) ('Chief of Staff')  (x4)
+- 2026-12-16 18:11:39,467 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: AI Decision (UNSUITABLE): The role is a junior/fresher-level HR Executive position, clearly below Milind's 20+ years of senior... ('Junior HR Executive')  (x2)
+- 2026-12-16 18:11:39,513 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: Company Excluded: 'IBM' ('3DX Widget Developer')  (x2)
+- 2026-12-16 18:11:39,538 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: Company Excluded: 'IBM' ('Package Consultant-SAP BTM')  (x2)
+- 2026-12-16 18:11:39,558 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: Company Excluded: 'IBM' ('Business Transformation Consultant-Change Management')  (x2)
+- 2026-12-16 18:11:41,086 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: AI Decision (UNSUITABLE): This is a junior shop-floor service/operations manager role, a clear mismatch with Milind's 20+ year... ('Jr. Shop Manager - 1, Service')  (x2)
+- 2026-12-16 18:25:16,437 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head of HR' @ 'Leading Client' (same title+company already queued/handled this run).  (x14)
+- 2026-12-16 18:25:16,817 - INFO - ❌ SKIPPED [Page 8/15 - 53.3%]: Company Excluded: 'Infosys' ('Head Human Resource')  (x2)
+- 2026-12-16 18:25:21,742 - INFO - ❌ SKIPPED [Page 8/15 - 53.3%]: AI Decision (UNSUITABLE): Reason: This is a growth/marketing leadership role for video and voice products, focused on user acq... ('Head of Growth VideoClub & VoiceClub | Capslock, Bengaluru')  (x2)
+- 2026-12-16 18:25:35,872 - INFO - ❌ SKIPPED [Page 9/15 - 60.0%]: Company Apply Limit Reached (3 times) ('Head')  (x6)
+- 2026-12-16 18:25:35,913 - INFO - ❌ SKIPPED [Page 9/15 - 60.0%]: Company Apply Limit Reached (4 times) ('Hub HR Head')  (x2)
+- 2026-12-16 18:25:38,566 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Senior HRBP' @ 'A global technology company' (same title+company already queued/handled this run).  (x4)
+- 2026-12-16 18:25:38,626 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'HR Head' @ 'Doshaheen Solution' (same title+company already queued/handled this run).  (x2)
+- 2026-12-16 18:25:38,669 - INFO - ❌ SKIPPED [Page 9/15 - 60.0%]: Company Apply Limit Reached (3 times) ('Head- ECM Syndication')  (x2)
+- 2026-12-16 18:25:38,687 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Zonal Training Manager' @ 'Aavas Financiers' (same title+company already queued/handled this run).  (x2)
+- 2026-12-16 18:25:38,723 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head Human Resource' @ 'WSD Consultant' (same title+company already queued/handled this run).  (x8)
+- 2026-12-16 18:34:51,951 - INFO - ❌ SKIPPED [Page 10/15 - 66.7%]: AI Decision (UNSUITABLE): This is a pure technical leadership role in machine learning/AI engineering, which is clearly a mism... ('Head of Machine Learning')  (x4)
+- 2026-12-16 18:34:54,288 - INFO - ❌ SKIPPED [Page 10/15 - 66.7%]: AI Decision (UNSUITABLE): ESIA (Environmental and Social Impact Assessment) Professional is a specialized environmental/social... ('ESIA Professional')  (x2)
+- 2026-12-16 18:34:54,978 - INFO - ❌ SKIPPED [Page 10/15 - 66.7%]: AI Decision (UNSUITABLE): This is a procurement role in oil & gas, which is a functional mismatch with Milind's 20+ year caree... ('Procurement - Oil & Gas Professional')  (x2)
+- 2026-12-16 18:34:55,670 - INFO - ❌ SKIPPED [Page 10/15 - 66.7%]: AI Decision (UNSUITABLE): This is a commercial underwriting COE leadership role requiring insurance/underwriting domain expert... ('Head COE-Commercial Underwriting')  (x2)
+- 2026-12-16 18:34:55,764 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Sr People & Culture Partner' @ 'Volvo Group' (same title+company already queued/handled this run).  (x2)
+- 2026-12-16 18:39:36,802 - INFO - ❌ SKIPPED [Page 11/15 - 73.3%]: AI Decision (UNSUITABLE): Reason: This is an individual-contributor customer-facing account/relationship role, not a senior HR... ('Senior Customer Success Manager')  (x2)
+- 2026-12-16 18:39:36,850 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Beco is hiring For Learning & Development Lead' @ 'Alka Lifestyles' (same title+company already queued/handled this run).  (x2)
+- 2026-12-16 18:39:37,930 - INFO - ❌ SKIPPED [Page 11/15 - 73.3%]: AI Decision (UNSUITABLE): Reason: This is a manufacturing quality assurance leadership role, not an HR role, and Milind's 20+ ... ('Plant Quality Head')  (x2)
+- 2026-12-16 18:39:38,051 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Assistant Manager - Talent Acquisition & Business Partner' @ 'Aspire Lifestyles' (same title+company already queued/handled this run).  (x2)
+- 2026-12-16 18:39:38,071 - INFO - ❌ SKIPPED [Page 11/15 - 73.3%]: Company Apply Limit Reached (25 times) ('CEF-Strategy And Initiatives-STRATEGY-Manager')  (x2)
+- 2026-12-16 18:39:38,743 - INFO - ❌ SKIPPED [Page 11/15 - 73.3%]: AI Decision (UNSUITABLE): This is a Legal leadership role requiring law practice expertise, whereas Milind's career is in HR l... ('Vice President Legal')  (x2)
+- 2026-12-16 18:39:38,790 - INFO - ❌ SKIPPED [Page 11/15 - 73.3%]: Company Apply Limit Reached (25 times) ('Consultant - Business Consulting PI-GOV-CNS -BC - Transform Delivery')  (x2)
+- 2026-12-16 18:39:38,819 - INFO - ❌ SKIPPED [Page 11/15 - 73.3%]: Company Apply Limit Reached (25 times) ('Project Manager - Business Consulting PI - GOV - CNS - BC')  (x4)
+- 2026-12-16 18:39:38,861 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head Operations Excellence & Training' @ 'Ferns N Petals' (same title+company already queued/handled this run).  (x2)
+- 2026-12-16 18:39:38,886 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Assistant Manager- Talent Acquisition & Business Partner' @ 'International Sos' (same title+company already queued/handled this run).  (x2)
+- 2026-12-16 18:39:38,906 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'PMS and OD Specialist' @ 'General Energy Management Systems' (same title+company already queued/handled this run).  (x2)
+- 2026-12-16 18:39:39,796 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Associate Director - Talent Acquisition' @ 'Professional Services Organisation' (same title+company already queued/handled this run).  (x2)
+- 2026-12-16 18:39:40,947 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Human Resource Business Partner' @ 'Technomech Placements' (same title+company already queued/handled this run).  (x2)
+- 2026-12-16 18:39:40,975 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Manager / Senior Manager Talent Acquisition' @ 'Mondee' (same title+company already queued/handled this run).  (x2)
+
+### RCS text messages to colleges, Bizathon, phone 7249072620 (08:00 / 13:00 / 18:00)
+16 Dec 13:00 run - RCS campaign run (100):
+- [13:17:31] [Error]: Could not find message input text box  (x85)
+
+### RCS text messages to colleges, Bizathon, phone 7249072620 (08:00 / 13:00 / 18:00)
+17 Dec 08:00 run - RCS campaign run (100):
+- [08:50:29] [Error]: Message not sent
+
+### Job-application responses (every 2 hours)
+16 Dec 10:10 run - job responses:
+- 2026-12-16 10:11:53 could not save draft: Header values may not contain linefeed or carriage return characters
+
+### Twitter/X InternSafar campaign (06:00)
+17 Dec 06:00 run - scheduled Twitter run 06:00 (10 tweets, internsafar_cascade_to_colleges):
+- 2026-12-17 06:34:42 Twitter run finished, exit code 0 | posted 20/10 | failed attempts 0 | pending handles 2629
+
+### Twitter/X MSEDCL complaint, @AppKiAawaz (22:15)
+16 Dec 22:15 run - MSEDCL + PMC complaint tweets (@AppKiAawaz):
+- 22:15:08 NVIDIA key 1/5 (key14.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'cGrl2K0hlvdLxYZNR3AEn  (x5)
+- 22:17:27 all NVIDIA keys tried failed - DeepSeek, date added

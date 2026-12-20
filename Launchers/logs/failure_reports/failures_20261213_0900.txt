@@ -1,0 +1,45 @@
+Scheduled-job failures, last 24 h (12 Dec 09:00 - 13 Dec 09:00)
+
+### ats.guest.apply.daily1945
+12 Dec 19:45 run - guest ATS apply (75 min): phenom teamtailor manatal zoho:
+- 20:36:02 SUMMARY: [('', '', 'failed'), ('', '', 'failed'), ('clearroute', 'Technical Delivery Manager', 'applied'), ('novenco', 'Head of Operational Finance', 'applied'), ('novenco', 'Director, Project Execution', 'unconfirmed'), ('tlcworldwide', 'Head of Partnerships', 'skipped'), ('tlcworldwide', 
+Last line: /Volumes/Seagate/Launchers/scheduled_guest_ats.sh:93: bad math expression: operator expected at `0'
+
+### ats.workday.daily1330
+12 Dec 13:30 run - scheduled ATS run (max 200, 10 per company):
+- 2026-12-12 14:01:52 ATS run finished, exit code 143, applied this run: 0 (total 904)
+Last line: 2026-12-12 14:02:00 STOPPED by user request (Workday maintenance page; Karwaan Instagram campaign running)
+
+### instagram.college.daily0520
+13 Dec 05:20 run - Instagram campaign: 10 comments per account, 0 DMs:
+- 2026-12-13 05:20:20 - ERROR - ❌ Fatal: Could not launch or connect Firefox (PlacementHub / jain35) for Instagram.
+- Python exit code: 1  (0 ok, 1 error, 2 stopped by an Instagram block, 3 block cool-down still active)
+- 05:20:30 END comments jain35 exit 1
+- Exit codes: jain35 1, internsafar 0, DMs skipped (0 ok, 1 error, 2 Instagram block, 8 hard stop).
+Last line: Log: Launchers/logs/scheduled_instagram.log
+
+### jobportals.daily1230
+12 Dec 12:30 run - job portals (20 min hard stop): naukrigulf:9 hiredly:6 bayt:5:
+- 12:44:18 [naukrigulf] SUMMARY: NaukriGulf (Gulf): 1 applied in 9 min. failed 3, external 3, applied 1, skipped 2
+- 12:51:50 [hiredly] SUMMARY: Hiredly (Malaysia): 0 applied in 7 min. failed 2
+Last line: 2026-12-12 12:52:23 job portals finished: 1 applied this run (total 10)
+
+### linkedin.easyapply.daily0700
+13 Dec 07:00 run (started 07:00):
+- 2026-12-13 07:03:39 [ERROR] Zlinkedin_config: DeepSeek fallback also failed for 'Business Head - Systems & Logistics Automation l With a global leader in intelligent automation solutions (Verified job)': cannot access local variable 'os' where it is not associated with a value  (x2)
+- 2026-12-13 07:04:04 [INFO] Zlinkedin_config: Easy Apply native click did not open modal; trying next method.  (x18)
+- 2026-12-13 07:04:10 [INFO] Zlinkedin_config: Easy Apply js click did not open modal; trying next method.  (x14)
+- 2026-12-13 07:09:35 [INFO] Zlinkedin_config: DeepSeek key deepseek_key.json failed (Request timed out....) — switching key  (x16)
+- [+01:17:20] Traceback (most recent call last):  (x3)
+- [+01:17:20] selenium.common.exceptions.TimeoutException: Message: Navigation timed out after 60000 ms  (x3)
+- 2026-12-13 08:17:32 [ERROR] easy_apply_sandeep_firefox: Easy Apply stopped with exception on attempt 2  (x2)
+- [+01:17:21] Wave 3/5 failed (code=1) — aborting schedule. Fix bugs, wait 15-15 min, then restart a full prove cycle.
+- 2026-12-13 08:17:32 [ERROR] easy_apply_sandeep_firefox: Wave schedule aborted after failed wave 3/5 (code=1) — no further waves  (x2)
+
+### naukri.external.daily0015
+13 Dec 00:15 run - Naukri external links (max 40):
+- 00:15:09 [naukri_ext] 40 skipped Naukri job(s) from the last 30 days to check
+- Traceback (most recent call last):
+- raise WebDriverException(f"Service {self._path} unexpectedly exited. Status code was: {return_code}")
+- selenium.common.exceptions.WebDriverException: Message: Service /Users/sandeepjain/.wdm/drivers/geckodriver/mac-arm64/v0.37.1/geckodriver unexpectedly exited. Status code was: -9
+- Exiting due to channel error.  (x6)

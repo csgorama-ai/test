@@ -1,0 +1,40 @@
+Scheduled-job failures, last 24 h (11 Dec 09:00 - 12 Dec 09:00)
+
+### ats.pull.daily0430
+12 Dec 04:30 run - scheduled ATS pull (hard stop 45 min):
+- Traceback (most recent call last):
+Last line: 2026-12-12 05:11:44 pull finished: New companies: 10 | new jobs: 1126 | companies refreshed: 26 of 200 | pending jobs: 10361
+
+### ats.workday.daily1330
+11 Dec 13:30 run - scheduled ATS run (max 200, 10 per company):
+- [failed] Staff Technical Program Manager | https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Staff-Technical-Program-Manager_JR12013
+- [failed] Senior Staff Technical Program Manager | https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Staff-Technical-Program-Manager_JR12015
+- [failed] Director - Technical Program Management | https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Director---Technical-Program-Management_JR11960-1
+- [failed] AWM Medical Education Program Manager | https://smithnephew.wd5.myworkdayjobs.com/en-US/External/job/KOR---Seoul/AWM-Medical-Education-Manager_R91538
+Last line: 2026-12-11 17:34:39 ATS run finished, exit code 0, applied this run: 19 (total 904)
+
+### inbox.hiring.daily1630
+11 Dec 16:30 scheduled run did not start (nothing in scheduled_inbox_hiring.log - Mac asleep, Seagate not connected, or schedule off).
+
+### instagram.dm.daily2100
+11 Dec 21:00 run - Instagram campaign: 0 comments per account, 20 DMs:
+- 2026-12-11 21:35:13 - INFO -   💬 'Message' did not open the chat - opening it by its direct link
+Last line: Log: Launchers/logs/scheduled_instagram.log
+
+### jobportals.daily1230
+11 Dec 12:30 run - job portals (20 min hard stop): naukrigulf:12 bayt:8:
+- 12:42:24 [naukrigulf] SUMMARY: NaukriGulf (Gulf): 4 applied in 12 min. external 1, skipped 2, applied 4, failed 2
+- 12:49:12 [bayt] SUMMARY: Bayt (Middle East): 0 applied in 6 min. failed 6
+Last line: 2026-12-11 12:49:53 job portals finished: 4 applied this run (total 9)
+
+### naukri.external.daily0015
+12 Dec 00:15 run - Naukri external links (max 40):
+- 01:02:11 [naukri_ext] 40 skipped Naukri job(s) from the last 30 days to check
+- 01:08:25 [naukri_ext]   error: Message: The element with the reference 2bc8523f-f979-4517-8a05-f3670c5d5700 is  Drone Solutions Manager |
+- 01:13:03 [naukri_ext]   error: Message: The element with the reference 366aee17-d4c3-46b4-bc92-72e8f98b5347 is  Technical Account Manager |
+- 01:20:44 [naukri_ext]   error: Message: The element with the reference 51dba23b-6d71-4848-9cfa-d9b41c4d2daf is  Process Transformation_Automotive Professiona |
+- 01:21:11 [naukri_ext] SUMMARY: {'other': 20, 'workday': 11, 'lever': 2, 'keka': 1, 'error: Message: The element with the reference 2bc8523f-f979-4517-8a05-f3670c5d5700 is ': 1, 'workable': 1, 'greenhouse': 1, 'error: Message: The element with the reference 366aee17-d4c3-46b4-bc92-72e8f98b5347 is ': 
+Last line: routed: {'other': 30, 'workday': 11, 'lever': 2, 'greenhouse': 1}
+
+### naukri.milind.daily1530
+11 Dec 15:30 scheduled run did not start (nothing in scheduled_milind.log - Mac asleep, Seagate not connected, or schedule off).

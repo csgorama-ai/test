@@ -1,0 +1,50 @@
+Scheduled-job failures, last 24 h (19 Dec 09:00 - 20 Dec 09:00)
+
+## MAJOR failures (whole run failed)
+
+### ADP follow-up + applications (17:35)
+19 Dec 17:35 scheduled run did not start (nothing in scheduled_adp.log - Mac asleep, Seagate not connected, or schedule off).
+
+### Breezy job applications (18:00)
+19 Dec 18:00 scheduled run did not start (nothing in scheduled_breezy.log - Mac asleep, Seagate not connected, or schedule off).
+
+### Company career sites applications: Phenom, Teamtailor, Manatal, Zoho (19:45)
+19 Dec 19:45 scheduled run did not start (nothing in scheduled_guest_ats.log - Mac asleep, Seagate not connected, or schedule off).
+
+### Workday job applications (13:30)
+19 Dec 13:30 scheduled run did not start (nothing in scheduled_ats.log - Mac asleep, Seagate not connected, or schedule off).
+
+### Job portals: NaukriGulf, Bayt, Hiredly (12:30)
+19 Dec 12:30 scheduled run did not start (nothing in scheduled_portals.log - Mac asleep, Seagate not connected, or schedule off).
+
+### Naukri apply, Gomathy (15:30, alternate days)
+19 Dec 15:30 scheduled run did not start (nothing in scheduled_gomathy.log - Mac asleep, Seagate not connected, or schedule off).
+
+### Naukri apply, Milind (15:30, alternate days)
+19 Dec 15:30 scheduled run did not start (nothing in scheduled_milind.log - Mac asleep, Seagate not connected, or schedule off).
+
+### Twitter/X MSEDCL complaint, @AppKiAawaz (22:15)
+19 Dec 22:15 run - MSEDCL + PMC complaint tweets (@AppKiAawaz):
+- 2026-12-19 22:32:09 MSEDCL complaint tweet finished, exit 1
+
+## Minor failures (single items)
+
+### gmail.archive.daily2130
+19 Dec 21:30 run - Gmail: archive job-application mails:
+- 2026-12-19 21:30:17 [archive] NVIDIA key16.json failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b  (x6)
+- 2026-12-19 21:30:26 [archive] NVIDIA key34.json failed: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authorization failed'}  (x3)
+
+### LinkedIn Easy Apply, Sandeep (07:00)
+20 Dec 07:00 run (started 08:12):
+- 2026-12-20 08:16:04 [ERROR]: DeepSeek fallback also failed for a job: cannot access local variable 'os' where it is not associated with a value
+- 2026-12-20 08:16:04 [+00:03:56] - ERROR - DeepSeek fallback also failed for a job: cannot access local variable 'os' where it is not associated with a value
+
+### Twitter/X MSEDCL complaint, @AppKiAawaz (22:15)
+19 Dec 22:15 run - MSEDCL + PMC complaint tweets (@AppKiAawaz):
+- 22:15:07 NVIDIA key 1/5 (key34.json) failed: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authorization failed'}  (x3)
+- 22:15:28 NVIDIA key 2/5 (key1.json) failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'xQq2AcnLOnf3SR7LTP7PI  (x2)
+- 22:16:56 all NVIDIA keys tried failed - DeepSeek, date added
+- 22:19:06 ERROR: msedcl tweet not posted: box holds 0/261 chars, not the exact tweet - not posted
+- 22:23:30 ERROR: pmc tweet not posted: box holds 0/221 chars, not the exact tweet - not posted
+- 22:27:32 ERROR: pmc_parking tweet not posted: box holds 0/267 chars, not the exact tweet - not posted
+- 22:32:08 ERROR: mygate tweet not posted: box holds 0/245 chars, not the exact tweet - not posted

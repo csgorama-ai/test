@@ -1,0 +1,66 @@
+Scheduled-job failures, last 24 h (15 Dec 09:00 - 16 Dec 09:00)
+
+## MAJOR failures (whole run failed)
+
+### Job portals: NaukriGulf, Bayt, Hiredly (12:30)
+15 Dec 12:30 run - job portals (30 min hard stop): naukrigulf:10 bayt:8 hiredly:8:
+- 12:49:41 [bayt] SUMMARY: Bayt (Middle East): 0 applied in 9 min. failed 6, external 1
+- 12:58:44 [hiredly] SUMMARY: Hiredly (Malaysia): 0 applied in 8 min. failed 16
+Last line: 2026-12-15 12:59:27 job portals finished: 2 applied this run (total 15)
+
+### RCS text messages to colleges, Bizathon (08:00 / 13:00 / 18:00)
+15 Dec 18:00 run - RCS campaign run (100):
+- [Replies] Reply check failed: Page.goto: Target page, context or browser has been closed
+Last line: 2026-12-15 20:04:19 RCS run finished, exit 0: sent this run 13, today 110, colleges left 1683
+
+### Twitter/X InternSafar campaign (06:00)
+16 Dec 06:00 run - scheduled Twitter run 06:00 (10 tweets, internsafar_cascade_to_colleges):
+- 2026-12-16 06:06:02 Twitter run finished, exit code 1 | posted 0/10 | failed attempts 6 | pending handles 2655
+Last line: Exiting due to channel error.
+
+### Twitter/X InternSafar campaign (12:30)
+15 Dec 12:30 run - scheduled Twitter run 12:30 (10 tweets, internsafar_cascade_to_colleges):
+- 2026-12-15 12:37:57 Twitter run finished, exit code 1 | posted 0/10 | failed attempts 6 | pending handles 2657
+
+## Minor failures (single items)
+
+### Company career sites applications: Phenom, Teamtailor, Manatal, Zoho (19:45)
+15 Dec 19:45 run - guest ATS apply (75 min): phenom teamtailor manatal zoho:
+- 19:46:39   could not select 'No' for 'Have you ever worked for Mastercard as an employee'  (x7)
+
+### Workday job pull (04:30)
+16 Dec 04:30 run - scheduled ATS pull (hard stop 45 min):
+- Traceback (most recent call last):
+
+### Workday job applications (13:30)
+15 Dec 13:30 run - scheduled ATS run (max 200, 10 per company):
+- -> skipped posting requirement (not applied): ..., and industry events Citizenship: U.S. citizenship required; an active security clearance (Secret o...
+- [failed] Project Manager – Overhead Lines | https://unitedliving.wd502.myworkdayjobs.com/en-US/United-Infrastructure-Careers/job/Power_TD_Alness_Asti_Project/Project-Manager---Overhead-Lines_JR101558
+
+### Job portals: NaukriGulf, Bayt, Hiredly (12:30)
+15 Dec 12:30 run - job portals (30 min hard stop): naukrigulf:10 bayt:8 hiredly:8:
+- 12:40:23 [naukrigulf] SUMMARY: NaukriGulf (Gulf): 2 applied in 10 min. failed 2, applied 2, external 4, skipped 1
+
+### LinkedIn Easy Apply, Sandeep (07:00)
+16 Dec 07:00 run (started 07:00):
+- 2026-12-16 07:03:25 [ERROR] Zlinkedin_config: DeepSeek fallback also failed for 'Director Managed Services (Verified job) Director Managed Services Randstad Enterprise Mumbai (Hybrid) Viewed · Easy App': cannot access local variable 'os' where it is not associated with a value  (x2)
+
+### RCS text messages to colleges, Bizathon (08:00 / 13:00 / 18:00)
+15 Dec 13:00 run - RCS campaign run (100):
+- [13:16:04] [Error] Failed to send to CAPITAL NURSING COLLEGE: Could not find message input text box  (x83)
+
+### RCS text messages to colleges, Bizathon (08:00 / 13:00 / 18:00)
+15 Dec 18:00 run - RCS campaign run (100):
+- [18:15:46] [Error] Failed to send to BOSCO TECHNICAL TRAINING SOCIETY DON BOSCO TECHNICAL SCHOOL OKHLA ROAD NEW DELHI: Could not find message input text box  (x72)
+
+### Twitter/X InternSafar campaign (06:00)
+16 Dec 06:00 run - scheduled Twitter run 06:00 (10 tweets, internsafar_cascade_to_colleges):
+- [06:01:00] FAILED @Tukaram_IndIAS + @DGPOdisha + CM @Dev_Fadnavis + @MohanMOdisha: Selenium error: Message: No compose textbox found: Message:  (x3)
+- [06:06:01] Cycle finished | campaign: internsafar_cascade_to_colleges | posted: 0 | failed: 3
+- [06:06:01]     failed: @@Tukaram_IndIAS + @DGPOdisha + CM @Dev_Fadnavis + @MohanMOdisha, @@Tukaram_IndIAS + @DGPOdisha + CM @Dev_Fadnavis + @MohanMOdisha, @@Tukaram_IndIAS + @DGPOdisha + CM @Dev_Fadnavis + @MohanMOdisha
+
+### Twitter/X InternSafar campaign (12:30)
+15 Dec 12:30 run - scheduled Twitter run 12:30 (10 tweets, internsafar_cascade_to_colleges):
+- [12:31:13] FAILED @TRBRajaa + @mnreindia + CM @TVKVijayHQ + @YKhemchandSingh: Selenium error: Message: No compose textbox found: Message:  (x3)
+- [12:37:55] Cycle finished | campaign: internsafar_cascade_to_colleges | posted: 0 | failed: 3
+- [12:37:55]     failed: @@TRBRajaa + @mnreindia + CM @TVKVijayHQ + @YKhemchandSingh, @@TRBRajaa + @mnreindia + CM @TVKVijayHQ + @YKhemchandSingh, @@TRBRajaa + @mnreindia + CM @TVKVijayHQ + @YKhemchandSingh

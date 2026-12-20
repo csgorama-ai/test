@@ -1,0 +1,354 @@
+Scheduled-job failures, last 24 h (10 Dec 12:56 - 11 Dec 12:56)
+
+### ats.breezy.apply.daily1800
+10 Dec 18:00 scheduled run did not start (nothing in scheduled_breezy.log - Mac asleep, Seagate not connected, or schedule off).
+
+### ats.workday.daily1330
+10 Dec 13:30 run - scheduled ATS run (max 200, 10 per company):
+- ! zelis.wd1.myworkdayjobs.com/ZelisCareers: HTTPError HTTP Error 422: Unprocessable Entity
+- ! outsystems.wd5.myworkdayjobs.com/OutSystems: HTTPError HTTP Error 422: Unprocessable Entity
+- ! cnx.wd1.myworkdayjobs.com/es: HTTPError HTTP Error 404: Not Found
+- -> needs_review stuck on 'questions' page: Errors Found | Error-What is your desired Annual bonus? | Error: The field What is your desired Annual bonus? is required and must have a value.  (x2)
+- -> needs_review stuck on 'experience' page: Errors Found | Error-Upload a file (5MB max) | Error: The field Upload a file (5MB max) is required and must have a value.
+- -> needs_review stuck on 'questions' page: Errors Found | Error-Please check one of the boxes below: | Error: The field Please check one of the boxes below: is required and must have a value.  (x3)
+- THIS RUN: 27 applied, 11 technical failures, 6 skipped
+- technical failure: stuck on 'experience' page: Errors Found | Error-Language | Error-Comprehension | Error-Overall | Error-Reading  (x2)
+- technical failure: stuck on 'experience' page: Errors Found | Error-To (Actual or Expected) | Error: Must end after start date  (x8)
+- technical failure: could not recognise page after clicking Apply  (x7)
+- technical failure: stuck on 'terms' page: Errors Found | Error-Please indicate your citizenship (please select "Citizen" under respective country, multiple cit
+- technical failure: stuck on 'questions' page: Errors Found | Error-Please check one of the boxes below: | Error: The field Please check one of the boxes below:  (x39)
+- technical failure: stuck on 'questions' page: Errors Found | Error-What is your Highest Degree? | Error: The field What is your Highest Degree? is required and
+- technical failure: TimeoutError: Locator.focus: Timeout 15000ms exceeded.
+- technical failure: TimeoutError: Locator.click: Timeout 15000ms exceeded.  (x10)
+- technical failure: stuck on 'questions' page: Errors Found | Error-Por favor mencione su salario mensual bruto actual o del último empleo (incluyendo Comisione
+- technical failure: TimeoutError: Locator.set_input_files: Timeout 15000ms exceeded.
+- technical failure: stuck on 'terms' page: Errors Found | Error-Date of Birth | Error: Invalid Date: /24/1966  (x3)
+- technical failure: stuck on 'questions' page: Errors Found | Error-Desired Wage | Error: The field Desired Wage is required and must have a value.
+- technical failure: stuck on 'questions' page: Errors Found | Error-What is the maximum number of hours you would ever be able to work during a week? | Error: T
+- technical failure: stuck on 'info' page: Errors Found | Error-What's their name or email address? | Error: The field What's their name or email address? is req  (x3)
+- technical failure: TimeoutError: Locator.get_attribute: Timeout 15000ms exceeded.  (x6)
+- technical failure: stuck on 'questions' page: Errors Found | Error-Indique o seu salário atual mensal bruto: | Error-Indique sua expectativa salarial mensal br
+- technical failure: TimeoutError: Locator.fill: Timeout 15000ms exceeded.  (x2)
+- technical failure: stuck on 'terms' page: Errors Found | Error-Citizenship Status | Error: The field Citizenship Status is required and must have a value.  (x3)
+- technical failure: stuck on 'terms' page: Errors Found | Error-Please select your citizenship status | Error: The field Please select your citizenship status i  (x3)
+- technical failure: stuck on 'questions' page: Errors Found | Error-What total portfolio value have you had responsibility for? | Error: The field What total po  (x3)
+- technical failure: stuck on 'terms' page: Errors Found | Error-Date of Birth | Error-Date of Birth | Error: The field Date of Birth is required and must have a
+- technical failure: stuck on 'experience' page: Errors Found | Error-From | Error-To | Error: Enter a date between 1900 and 2100. | Error: Enter a date between
+- technical failure: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://veradigm.wd12.myworkdayjobs.com/en-US/VR/job/Raleigh-NC/Principal-Product-Manager--V
+- technical failure: stuck on 'questions' page: Errors Found | Error-Select your preference to receive notification updates regarding the application journey for
+- technical failure: stuck on 'questions' page: Errors Found | Error-What is your desired Annual bonus? | Error: The field What is your desired Annual bonus? is  (x2)
+- technical failure: stuck on 'experience' page: Errors Found | Error-Upload a file (5MB max) | Error: The field Upload a file (5MB max) is required and must hav
+Last line: 2026-12-10 17:38:00 ATS run finished, exit code 0, applied this run: 27 (total 885)
+
+### instagram.college.daily0520
+11 Dec 05:20 run - Instagram campaign: 10 comments per account, 0 DMs:
+- 2026-12-11 06:47:22 - INFO -   ⚠️ Like not confirmed  (x10)
+Last line: Log: Launchers/logs/scheduled_instagram.log
+
+### instagram.dm.daily2100
+10 Dec 21:00 run - Instagram campaign: 0 comments per account, 20 DMs:
+- 2026-12-10 21:24:23 - WARNING -   ⚠️  DM text box not found for @dbck_official
+- 2026-12-10 21:51:41 - WARNING -   ⚠️  DM text box not found for @msconpalai
+- 2026-12-10 21:57:34 - WARNING -   ⚠️  DM text box not found for @saintgits.scas
+- 2026-12-10 22:08:01 - WARNING -   ⚠️  DM text box not found for @st.johnthebaptist
+- 2026-12-10 22:14:15 - WARNING -   ⚠️  DM text box not found for @st.thomascollege.official
+- 2026-12-10 22:22:16 - WARNING -   ⚠️  DM text box not found for @dbpampacollege
+- 2026-12-10 22:25:15 - WARNING -   ⚠️  DM text box not found for @macfastofficial
+- 2026-12-10 22:34:35 - WARNING -   ⚠️  DM text box not found for @musaliarcollegeofengineering
+- 2026-12-10 22:44:14 - WARNING -   ⚠️  DM text box not found for @pushpagiri_pharmacy_college
+- 2026-12-10 22:52:36 - WARNING -   ⚠️  DM text box not found for @st.thomas.college
+- 2026-12-10 22:54:24 - ERROR -   ❌ College DM task error: Message: invalid session id: session deleted as the browser has closed the connection
+- (Session info: chrome=159.0.8154.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+- 2026-12-10 22:54:24 - INFO -   📨 College DMs done — sent: 0, failed: 35
+- Messages Failed         : 35
+- 1. Caritas College of Nursing, Thellakom P.O. Kottayam (@caritasnursingcollege) [failed — message button missing] (messaging_went_through=0)
+- 2. College of Pharmaceuital Sciences, Govt.Medical College, Gandhinagar P.O, Kottayam 686 008 (@cpspuri) [failed — no recent post to appreciate] (messaging_went_through=0)
+- 3. Devamatha College, Kuravilangad-686633 (@devamatha_college_) [failed — no recent post to appreciate] (messaging_went_through=0)
+- 4. Devaswom Board College, Keezhoor. P.O., Vaikom, Kottayam 686 605 (@dbck_official) [failed — dm box missing] (messaging_went_through=0)
+- 5. Ettumanoorappan College, Ettumanoor - 686 631 (@ettumanoorappan_college) [failed — no recent post to appreciate] (messaging_went_through=0)
+- 6. Henry Baker College, Melukavu, Melukavumattom P.O.-686 652 (@_department_of_tourism_) [failed — no recent post to appreciate] (messaging_went_through=0)
+- 7. Kristu Jyoti College of Management and Technology, Kurisummoodu P.O. Chethipuzha, Changanacherry 686 104 (@kristu_jyoti.official) [failed — no recent post to appreciate] (messaging_went_through=0)
+- 8. Kuriakose Gregorios College, Pampady, Kottayam 686 502 (@kgcpampady) [failed — no recent post to appreciate] (messaging_went_through=0)
+- 9. Labour India College of Teacher Education, Marangattupally P.O., Kottayam-686 635 (@labourindiacollege) [failed — no recent post to appreciate] (messaging_went_through=0)
+- 10. M C Varghese College of Arts & Science, Kumaranalloor (@mangalam_m.c_varghese_college) [failed — no recent post to appreciate] (messaging_went_through=0)
+- 11. Mangalam College of Education, Vettimukal P 0, Ettumanoor 686 631 (@mangalamcollege) [failed — no recent post to appreciate] (messaging_went_through=0)
+- 12. Mangalam College of Engineering, Mangalam Hills, Ettumanoor P.O, Kottayam-686 631 (@mangalamcampus) [failed — no recent post to appreciate] (messaging_went_through=0)
+- 13. Mar Augusthinose College, Ramapuram Bazar P.O., Kottayam-686 576 (@m_a_c_mayavi) [failed — no recent post to appreciate] (messaging_went_through=0)
+- 14. Mar Sleeva College of Nursing, Cherpumkal, Pala - 686 584 (@msconpalai) [failed — dm box missing] (messaging_went_through=0)
+- 15. Mount Carmel College of Teacher Education for Women, Kottayam- 686 004 (@mountcarmel.college) [failed — no recent post to appreciate] (messaging_went_through=0)
+- 16. Saintgits College of Applied Sciences, Kottukulam Hills, Pathamuttam P.O., Kottayam-686 532 (@saintgits.scas) [failed — dm box missing] (messaging_went_through=0)
+- 17. Saintgits College of Engineering, Kottukulam Hills, Pathamuttam P.O., Kottayam 686532 (@its_our_gits) [failed — no recent post to appreciate] (messaging_went_through=0)
+- 18. St. Dominic's College, Parathod P.O., Kanjirappally-686 512 (@sdccampus) [failed — no recent post to appreciate] (messaging_went_through=0)
+- 19. St. George's College, Aruvithura- 686 122 (@st.george.college) [failed — no recent post to appreciate] (messaging_went_through=0)
+- 20. St. John the Baptist College of Education, Nedumkunnam, Kottayam 686 542 (@st.johnthebaptist) [failed — dm box missing] (messaging_went_through=0)
+- 21. St. Stephen's College, Uzhavoor 686 634 (@st.stephencollege) [failed — no recent post to appreciate] (messaging_went_through=0)
+- 22. St. Thomas College, Arunapuram P.O., Pala-686 574 (@st.thomascollege.official) [failed — dm box missing] (messaging_went_through=0)
+- 23. Theophilus College of Nursing, MGDM Hospital, Kangazha, Devagiri P.O. Kottayam- 686 555 (@theophiluscollegeofnursing) [failed — no recent post to appreciate] (messaging_went_through=0)
+- 24. Catholicate College, Pathanamthitta - 689 645 (@catholicate_college_) [failed — no recent post to appreciate] (messaging_went_through=0)
+- 25. D B Pampa College, Parumala, Pathanamthitta 689 626 (@dbpampacollege) [failed — dm box missing] (messaging_went_through=0)
+- 26. Mar Athanasios College for Advanced Studies, Tiruvalla (@macfastofficial) [failed — dm box missing] (messaging_went_through=0)
+- 27. Mar Severios College of Teacher Education, Chengaroor P.O. Mallapally 689 594 (@mar_severians_) [failed — no recent post to appreciate] (messaging_went_through=0)
+- 28. Mar Thoma College, Kuttapuzha P.O. Tiruvalla, Pathanamthitta- 689103 (@mar.thoma.college) [failed — no recent post to appreciate] (messaging_went_through=0)
+- 29. Musaliar College of Engineering and Technology, Musaliar College P.O., Kumbazha, Pathanamthitta - 689653 (@musaliarcollegeofengineering) [failed — dm box missing] (messaging_went_through=0)
+- 30. Nazareth College of Pharmacy, Othera, Tiruvalla- 689 546 (@drrxtras) [failed — no recent post to appreciate] (messaging_went_through=0)
+- 31. Pushpagiri College of Nursing, Pushpagiri Medical College Hospital, Tiruvalla 689 101 (@jesusyouthpcon) [failed — no recent post to appreciate] (messaging_went_through=0)
+- 32. Pushpagiri College of Pharmacy, M.C. Road, Perumthuruthy P.O., Thiruvalla- 689 107 (@pushpagiri_pharmacy_college) [failed — dm box missing] (messaging_went_through=0)
+- 33. St. Gregorios College of Social Science Parumala P.O., Thiruvalla, Pathanamthitta 689 626 (@stgregorioscollege_parumala) [failed — no recent post to appreciate] (messaging_went_through=0)
+- 34. St. Marys College for Women, Paliakara, Thiruvalla 689 101 (@st_marys_bed_college) [failed — no recent post to appreciate] (messaging_went_through=0)
+- 35. St. Thomas College, Kozhencherry 689 641 (@st.thomas.college) [failed — dm box missing] (messaging_went_through=0)
+Last line: Log: Launchers/logs/scheduled_instagram.log
+
+### jobportals.daily1230
+11 Dec 12:30 run - job portals (20 min hard stop): naukrigulf:12 bayt:8:
+- DeepSeek failed: HTTPSConnectionPool(host='api.deepseek.com', port=443): Max retries exceeded with url: /chat/complet  (x2)
+- NVIDIA failed: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authorization failed'}
+- LLM error: all LLM providers failed: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authori
+- NVIDIA failed: Connection error.
+- LLM error: all LLM providers failed: Connection error.
+- 12:34:17 [naukrigulf]   could not answer 'WhatsApp Number': Locator.click: Timeout 5000ms exceeded.
+- 12:34:28 [naukrigulf] --> failed: Project Manager - Marble Industry Experience VENTI BUILDING  no next / submit button
+- 12:39:28 [naukrigulf] --> failed: Operations Manager ESG Emirates Stallions Group P.J.S.C. no confirmation after the last step
+- 12:42:24 [naukrigulf] SUMMARY: NaukriGulf (Gulf): 4 applied in 12 min. external 1, skipped 2, applied 4, failed 2
+- 12:44:05 [bayt] --> failed: CSP Project Manager no next / submit button
+- 12:44:42 [bayt]   could not answer 'Start date *': Locator.click: Timeout 5000ms exceeded.  (x3)
+- 12:44:59 [bayt]   could not answer 'Start date *': Locator.fill: Timeout 15000ms exceeded.  (x3)
+- 12:45:07 [bayt]   could not answer 'experienceForm[workMode]': Locator.click: Timeout 5000ms exceeded.  (x3)
+- 12:45:35 [bayt] --> failed:  Locator.click: Timeout 8000ms exceeded.  (x3)
+- 12:48:45 [bayt] --> failed: Program Manager no next / submit button  (x2)
+- 12:49:12 [bayt] SUMMARY: Bayt (Middle East): 0 applied in 6 min. failed 6
+Last line: 2026-12-11 12:49:53 job portals finished: 4 applied this run (total 9)
+
+### linkedin.easyapply.daily0700
+11 Dec 07:00 run (started 08:12):
+- 2026-12-11 08:13:00 [ERROR] Zlinkedin_config: Could not find any job links. Saving screenshot for debugging. Moving to next keyword (will not stick on this empty page).
+- 2026-12-11 08:13:00 [+00:00:45] - ERROR - Could not find any job links. Saving screenshot for debugging. Moving to next keyword (will not stick on this empty page).
+- 2026-12-11 08:13:58 [WARNING] Zlinkedin_config: Could not locate job 4471475813 in the virtualized list — opening dedicated job page: https://www.linkedin.com/jobs/view/4471475813/  (x38)
+- 2026-12-11 08:13:58 [+00:01:43] - WARNING - Could not locate job 4471475813 in the virtualized list — opening dedicated job page: https://www.linkedin.com/jobs/view/4471475813/  (x38)
+- 2026-12-11 08:14:31 [WARNING] Zlinkedin_config: OS click failed: module 'ctypes' has no attribute 'windll'  (x59)
+- 2026-12-11 08:14:31 [+00:02:16] - WARNING - OS click failed: module 'ctypes' has no attribute 'windll'  (x59)
+- 2026-12-11 08:14:48 [INFO] Zlinkedin_config:   ⚡ NVIDIA key failed. Enabling session-level DeepSeek bypass for all subsequent calls.
+- 2026-12-11 08:14:48 [+00:02:32] - INFO -   ⚡ NVIDIA key failed. Enabling session-level DeepSeek bypass for all subsequent calls.
+- 2026-12-11 08:14:49 [WARNING] Zlinkedin_config: Error answering form grouping 'Have you completed the following level of education: Bachelor's Degree?': Message: The element with the reference dca3739d-3b39-49a2-8b12-924c253fd3e2 is stale; either its node document is not the active document, or it i  (x3)
+- 2026-12-11 08:14:49 [+00:02:34] - WARNING - Error answering form grouping 'Have you completed the following level of education: Bachelor's Degree?': Message: The element with the reference dca3739d-3b39-49a2-8b12-924c253fd3e2 is stale; either its node document is not the active document, or it is no
+- 2026-12-11 08:14:52 [WARNING] Zlinkedin_config: Error answering form grouping 'Have you completed the following level of education: Master's Degree?': Message: The element with the reference 2c2f0109-05d2-4ff1-891a-fbf173087439 is stale; either its node document is not the active document, or it is 
+- 2026-12-11 08:14:52 [+00:02:37] - WARNING - Error answering form grouping 'Have you completed the following level of education: Master's Degree?': Message: The element with the reference 2c2f0109-05d2-4ff1-891a-fbf173087439 is stale; either its node document is not the active document, or it is no l
+- [+00:04:57]   ❌ EXCLUDED  [Page 2/3 - 66.7%]: Head – GCC Business Development & Operations Head – GCC Business Development & Operations Confidentiel Hyderabad (On-sit — Definite Exclusion: 'business development'  (x2)
+- [+00:07:00]   ❌ EXCLUDED  [Page 2/3 - 66.7%]: Head of Revenue Growth, Strategic Co-Builder Head of Revenue Growth, Strategic Co-Builder Quantility AI Bengaluru (Hybri — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a revenue-growth/sales leadership role at an AI startup, which falls ...
+- [+00:07:00]   ❌ EXCLUDED  [Page 2/3 - 66.7%]: Head of Business Development (Verified job) Head of Business Development Bhalekar Consulting India (On-site) Viewed · Ea — Definite Exclusion: 'business development'
+- [+00:07:01]   ❌ EXCLUDED  [Page 2/3 - 66.7%]: Operations Director, APAC-IMEA - ATM Managed Services (Verified job) Operations Director, APAC-IMEA - ATM Managed Servic — Definite Exclusion: 'operations'
+- [+00:07:10]   ❌ EXCLUDED  [Page 2/3 - 66.7%]: Director – Strategic Customer Acquisition & Revenue Growth (Verified job) Director – Strategic Customer Acquisition & Re — AI Decision (UNSUITABLE): This is a sales/revenue-growth leadership role focused on customer acquisition, which falls outside ...
+- [+00:07:10]   ❌ EXCLUDED  [Page 2/3 - 66.7%]: Director of Operations — Definite Exclusion: 'operations'  (x2)
+- 2026-12-11 08:20:01 [WARNING] Zlinkedin_config: Error answering form grouping 'Have you worked on Python + LLM APIs / Agent Frameworks or tools such as n8n, UiPath or Power Automate?': Message: The element with the reference b36d9d34-b800-4ac3-b3ea-b88f727b63dc is stale; either its node document is   (x2)
+- 2026-12-11 08:20:01 [+00:07:45] - WARNING - Error answering form grouping 'Have you worked on Python + LLM APIs / Agent Frameworks or tools such as n8n, UiPath or Power Automate?': Message: The element with the reference b36d9d34-b800-4ac3-b3ea-b88f727b63dc is stale; either its node document is not   (x2)
+- 2026-12-11 08:20:07 [WARNING] Zlinkedin_config: Error answering form grouping 'Do you have experience in deploying AI solutions on client data under ISO 27001/SOC 2 security and governance controls?': Message: The element with the reference 71dbcb59-f6c7-4452-95d5-7234d693feb8 is stale; either its n  (x2)
+- 2026-12-11 08:20:07 [+00:07:52] - WARNING - Error answering form grouping 'Do you have experience in deploying AI solutions on client data under ISO 27001/SOC 2 security and governance controls?': Message: The element with the reference 71dbcb59-f6c7-4452-95d5-7234d693feb8 is stale; either its node   (x2)
+- 2026-12-11 08:20:14 [WARNING] Zlinkedin_config: Error answering form grouping 'Are you comfortable re-locating to Mumbai?': Message: The element with the reference 695c2913-4345-4685-8958-46df3068a423 is stale; either its node document is not the active document, or it is no longer connected to the 
+- 2026-12-11 08:20:14 [+00:07:59] - WARNING - Error answering form grouping 'Are you comfortable re-locating to Mumbai?': Message: The element with the reference 695c2913-4345-4685-8958-46df3068a423 is stale; either its node document is not the active document, or it is no longer connected to the DOM;
+- 2026-12-11 08:20:19 [WARNING] Zlinkedin_config: Error answering form grouping 'Are you comfortable re-locating to Mumbai?': Message: The element with the reference 77e03c48-1e1a-4b40-b5cb-0e55aeda0f16 is stale; either its node document is not the active document, or it is no longer connected to the 
+- 2026-12-11 08:20:19 [+00:08:04] - WARNING - Error answering form grouping 'Are you comfortable re-locating to Mumbai?': Message: The element with the reference 77e03c48-1e1a-4b40-b5cb-0e55aeda0f16 is stale; either its node document is not the active document, or it is no longer connected to the DOM;
+- [+00:12:13]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Business Head India – Specialty Chemicals (Greenfield Plant & Market Entry)) (Verified job) Business Head India – Specia — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a specialty chemicals greenfield plant and market-entry leadership ro...  (x2)
+- [+00:12:18]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head of Call Center (Verified job) Head of Call Center Policybazaar.com Hyderabad (On-site) Viewed · Easy Apply — Definite Exclusion: 'call center'
+- [+00:12:18]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Global SAP Delivery Head (Verified job) Global SAP Delivery Head In2IT Enterprise Business Services Noida (On-site) Acti — Definite Exclusion: 'sap'
+- [+00:12:20]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head - International Business [APAC] (Electric Two-Wheelers) Head - International Business [APAC] (Electric Two-Wheelers — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a business-development/sales leadership role for electric two-wheeler...
+- [+00:12:21]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Business Head (HoReCa) (Verified job) Business Head (HoReCa) TAAS Partners Bengaluru (On-site) 1.5M INR/yr - 2.5M INR/yr — AI Decision (UNSUITABLE): This is a HoReCa (Hotels/Restaurants/Catering) business head role, a hospitality/F&B domain entirely...
+- [+00:12:23]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Delivery Leader-P&C Insurance (Verified job) Delivery Leader-P&C Insurance Genpact Gurugram (On-site) Actively reviewing — Definite Exclusion: 'insurance'
+- [+00:12:23]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Delivery Leader-Insurance Operations (Verified job) Delivery Leader-Insurance Operations Genpact Noida (On-site) Activel — Definite Exclusion: 'insurance'
+- [+00:12:24]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head of Supply Chain Management Head of Supply Chain Management TÜV SÜD Mumbai (On-site) Actively reviewing applicants V — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a supply chain management leadership role, a domain outside Sandeep J...
+- • Skipped Jobs ('just Apply' / External / Duplicates): 18  (x30)
+- • Failed Applications (Modal Stuck / Validation Error): 0  (x30)
+- [⏭] Skipped (Already in DB)    : 17  (x30)
+- [⏭] Skipped (Duplicate Title)  : 0  (x30)
+- [⏭] Skipped (Excluded Keyword): 19  (x30)
+- [⏭] Skipped (Promoted)        : 0  (x30)
+- [⏭] Skipped (Applied Badge)   : 0  (x30)
+- [⏭] Skipped (External Card)    : 0  (x30)
+- [⏭] Skipped (External Button)  : 0  (x30)
+- [⏭] Skipped (No Apply Button)  : 1  (x30)
+- [⏭] Skipped (Low Match)       : 0  (x30)
+- [⏭] Skipped (Click Failed)    : 0  (x30)
+- [⚠️] Failed (Form Error/Stuck) : 0  (x30)
+- ⏭️ SKIPPED JOBS SUMMARY:  (x30)
+- • skipped-excluded-card: 14 jobs  (x30)
+- • skipped-unsuitable: 4 jobs  (x24)
+- [+00:16:09]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Regional Business Head - Gold Loan Branch (Verified job) Regional Business Head - Gold Loan Branch Rupeek Bengaluru (On- — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a gold-loan branch sales/business role in retail financial services (...
+- [+00:16:09]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Business Head - Commercial Building Projects Business Head - Commercial Building Projects MV RAJ SALES PRIVATE LIMITED R — Definite Exclusion: 'sales'
+- [+00:16:09]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Plant Head- Offset Printing & Packaging (Verified job) Plant Head- Offset Printing & Packaging MJ Global Noida (On-site) — Definite Exclusion: 'plant head'
+- [+00:16:10]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head of Revenue — India Head of Revenue — India Discovr AI Mumbai (On-site) Viewed · Easy Apply — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a revenue/sales leadership role at an AI company, which falls outside...
+- [+00:16:10]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Business Head - Food & Beverage (Verified job) Business Head - Food & Beverage StayBird Hospitality Pune Division (On-si — Definite Exclusion: 'hospitality'
+- [+00:16:10]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: National Sales Head – Jewellery Retail National Sales Head – Jewellery Retail Kohira Diamonds Surat (On-site) Actively r — Definite Exclusion: 'sales'
+- [+00:16:10]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Founding Regional Head — Sales & Operations Founding Regional Head — Sales & Operations Rescaling AI Mumbai (Hybrid) Vie — Definite Exclusion: 'sales'
+- [+00:16:10]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: General Manager (Verified job) General Manager Shilton Hospitality Pvt Ltd Kochi (On-site) Actively reviewing applicants — Definite Exclusion: 'hospitality'
+- [+00:16:10]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: DGM - Sales & Distribution DGM - Sales & Distribution DISTY INSTAREACH LIMITED India (Remote) Actively reviewing applica — Definite Exclusion: 'sales'
+- [+00:16:12]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: State Head – Sales (Maharashtra) — Definite Exclusion: 'sales'
+- [+00:16:12]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Business Head Business Head Kripashree motors pvt ltd Patna (On-site) Viewed · Easy Apply — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is an on-site automotive dealership business head role (Kripashree Motor...
+- [+00:16:12]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Director - Operations and Growth (Education) Director - Operations and Growth (Education) Mindseed Education Mumbai (On- — Definite Exclusion: 'education'
+- [+00:16:14]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: General CEO / Business Head – JLR Patna General CEO / Business Head – JLR Patna Kripashree Motors — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a dealership General Manager/CEO role for JLR Patna (automotive retai...
+- [+00:16:14]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: General Manager Operations General Manager Operations Myfroyoland Frozen Yogurt Pune City (On-site) Actively reviewing a — Definite Exclusion: 'operations'
+- [+00:16:14]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head of Business Operations Head of Business Operations Glassworks London India (Remote) Applied · Easy Apply — Definite Exclusion: 'operations'
+- [+00:16:14]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head of Operations Head of Operations HEFCORP Diagnostic Centre Greater Delhi Area (On-site) Actively reviewing applican — Definite Exclusion: 'operations'
+- [+00:16:14]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head of Operations Head of Operations Aionion Capital Chennai (On-site) Actively reviewing applicants Viewed · Easy Appl — Definite Exclusion: 'operations'
+- 2026-12-11 08:30:04 [WARNING] Zlinkedin_config: Error answering form grouping 'I currently work here': Message: The element with the reference 10c81ef1-d49f-4e58-8d1f-e9a16e8d5440 is stale; either its node document is not the active document, or it is no longer connected to the DOM; For documentatio
+- 2026-12-11 08:30:04 [+00:17:49] - WARNING - Error answering form grouping 'I currently work here': Message: The element with the reference 10c81ef1-d49f-4e58-8d1f-e9a16e8d5440 is stale; either its node document is not the active document, or it is no longer connected to the DOM; For documentation on
+- 2026-12-11 08:30:04 [WARNING] Zlinkedin_config: Error answering form grouping 'I currently work here': Message: The element with the reference 5b7d3946-d319-4565-b348-16c63e9e2fbc is stale; either its node document is not the active document, or it is no longer connected to the DOM; For documentatio
+- 2026-12-11 08:30:04 [+00:17:49] - WARNING - Error answering form grouping 'I currently work here': Message: The element with the reference 5b7d3946-d319-4565-b348-16c63e9e2fbc is stale; either its node document is not the active document, or it is no longer connected to the DOM; For documentation on
+- 2026-12-11 08:30:04 [WARNING] Zlinkedin_config: Could not find a question label for input type select-one. Skipping.  (x2)
+- 2026-12-11 08:30:04 [+00:17:49] - WARNING - Could not find a question label for input type select-one. Skipping.  (x2)
+- 2026-12-11 08:30:54 [WARNING] Zlinkedin_config: Error answering form grouping 'I consent': Message: The element with the reference c33bcb33-c3ad-4c28-abea-c08d0893ab8f is stale; either its node document is not the active document, or it is no longer connected to the DOM; For documentation on this er
+- 2026-12-11 08:30:54 [+00:18:38] - WARNING - Error answering form grouping 'I consent': Message: The element with the reference c33bcb33-c3ad-4c28-abea-c08d0893ab8f is stale; either its node document is not the active document, or it is no longer connected to the DOM; For documentation on this error,
+- 2026-12-11 08:30:54 [WARNING] Zlinkedin_config: Error answering form grouping 'I consent': Message: The element with the reference 3683f906-105c-40ff-8280-c07fbcb4d56f is stale; either its node document is not the active document, or it is no longer connected to the DOM; For documentation on this er
+- 2026-12-11 08:30:54 [+00:18:38] - WARNING - Error answering form grouping 'I consent': Message: The element with the reference 3683f906-105c-40ff-8280-c07fbcb4d56f is stale; either its node document is not the active document, or it is no longer connected to the DOM; For documentation on this error,
+- [+00:20:27]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head - F&A Operations - GO/JC/5192/2026 (Verified job) Head - F&A Operations - GO/JC/5192/2026 Golden Opportunities Grea — Definite Exclusion: 'operations'  (x3)
+- [+00:20:28]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Zonal Head (3 Wheeler) — AI Decision (UNSUITABLE): Reason: A "Zonal Head (3 Wheeler)" role is a vehicle/automotive sales and channel-management positio...
+- [+00:20:28]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Global Head – Talent Acquisition (Verified job) Global Head – Talent Acquisition Randstad India Mumbai Metropolitan Regi — Definite Exclusion: 'talent acquisition'  (x3)
+- [+00:20:28]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head of Operations - Instawork Robotics Labs (Verified job) Head of Operations - Instawork Robotics Labs Instawork Benga — Definite Exclusion: 'operations'  (x2)
+- [+00:20:28]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Cheif Sales & Marketing Officer international Market Cheif Sales & Marketing Officer international Market Verdant Culina — Definite Exclusion: 'Marketing'
+- [+00:20:28]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head of Sales Head of Sales Habulus Groups Bengaluru (On-site) Posted 1 week ago 1 week ago · Easy Apply — Definite Exclusion: 'sales'
+- [+00:20:28]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Data Factory Head Data Factory Head Human Loops Nagpur (On-site) 1.5M INR/yr - 2M INR/yr Actively reviewing applicants A — Definite Exclusion: 'factory'  (x2)
+- [+00:20:28]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head of Global Marketing Head of Global Marketing PRED Bengaluru (On-site) Posted 1 month ago 1 month ago · Easy Apply — Definite Exclusion: 'Marketing'
+- [+00:20:28]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Regional Sales Head (Verified job) Regional Sales Head Kran Consulting Pvt. Ltd Guwahati (On-site) Posted 2 days ago 2 d — Definite Exclusion: 'sales'
+- [+00:20:28]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head of Operations (Cloud Business) Head of Operations (Cloud Business) Cruffin Premium Cakes Gurugram (On-site) Posted — Definite Exclusion: 'operations'
+- [+00:20:30]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Director Director love shrma contractor Chhata (On-site) Viewed · Be an early applicant · Easy Apply — AI Decision (UNSUITABLE): The job title "Director love shrma contractor Chhata" is garbled and gives no coherent role descript...
+- [+00:20:30]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head of Credit & Operations – Digital & Retail Lending (Verified job) Head of Credit & Operations – Digital & Retail Len — Definite Exclusion: 'operations'
+- 2026-12-11 08:33:24 [ERROR] easy_apply_sandeep_firefox: [HardStop] 21-minute limit reached — stopping Easy Apply (Firefox) now.  (x3)
+- 2026-12-11 08:33:24 [+00:21:08] - ERROR - [HardStop] 21-minute limit reached — stopping Easy Apply (Firefox) now.  (x3)
+- 2026-12-11 08:33:25 [WARNING] urllib3.connectionpool: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=59063): Failed to establish a new connection: [Errno 61] Connection refused")': /  (x36)
+- 2026-12-11 08:33:25 [+00:21:09] - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=59063): Failed to establish a new connection: [Errno 61] Connection refused")': /session/31  (x36)
+- 2026-12-11 08:33:27 [ERROR] Zlinkedin_config: Easy Apply form root disappeared on page 4 — aborting modal loop.  (x2)
+- 2026-12-11 08:33:27 [+00:21:12] - ERROR - Easy Apply form root disappeared on page 4 — aborting modal loop.  (x2)
+- 2026-12-11 08:33:27 [WARNING] Zlinkedin_config: Easy Apply state dump [modal_lost_page_4] failed: HTTPConnectionPool(host='localhost', port=59063): Max retries exceeded with url: /session/314a8b48-5285-4abe-b012-75335e246406/execute/sync (Caused by NewConnectionError("HTTPConnection(host='localhost'
+- 2026-12-11 08:33:27 [+00:21:12] - WARNING - Easy Apply state dump [modal_lost_page_4] failed: HTTPConnectionPool(host='localhost', port=59063): Max retries exceeded with url: /session/314a8b48-5285-4abe-b012-75335e246406/execute/sync (Caused by NewConnectionError("HTTPConnection(host='localhost', po
+- 2026-12-11 08:33:27 [ERROR] Zlinkedin_config: Error processing job card 15: HTTPConnectionPool(host='localhost', port=59063): Max retries exceeded with url: /session/314a8b48-5285-4abe-b012-75335e246406/url (Caused by NewConnectionError("HTTPConnection(host='localhost', port=59063): Failed to establ
+- 2026-12-11 08:33:27 [+00:21:12] - ERROR - Error processing job card 15: HTTPConnectionPool(host='localhost', port=59063): Max retries exceeded with url: /session/314a8b48-5285-4abe-b012-75335e246406/url (Caused by NewConnectionError("HTTPConnection(host='localhost', port=59063): Failed to establish 
+- [+00:21:12]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: VP, APAC Operations (Verified job) VP, APAC Operations CoreWeave Delhi (Remote) Actively reviewing applicants Viewed · E — Definite Exclusion: 'operations'
+- [+00:21:12]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: AI Cloud Engineering Practice Head - Global (Verified job) AI Cloud Engineering Practice Head - Global Coforge Noida (On — Definite Exclusion: 'engineering'  (x3)
+- 2026-12-11 08:33:30 [WARNING] Zlinkedin_config: Direct open failed for job 4499350284: HTTPConnectionPool(host='localhost', port=59063): Max retries exceeded with url: /session/314a8b48-5285-4abe-b012-75335e246406/url (Caused by NewConnectionError("HTTPConnection(host='localhost', port=59063): Faile
+- 2026-12-11 08:33:30 [+00:21:15] - WARNING - Direct open failed for job 4499350284: HTTPConnectionPool(host='localhost', port=59063): Max retries exceeded with url: /session/314a8b48-5285-4abe-b012-75335e246406/url (Caused by NewConnectionError("HTTPConnection(host='localhost', port=59063): Failed to
+- 2026-12-11 08:33:30 [INFO] Zlinkedin_config: JOB_DECISION: #20|Regional Head – South India|Click failed
+- 2026-12-11 08:33:30 [+00:21:15] - INFO - JOB_DECISION: #20|Regional Head – South India|Click failed
+- #20  Regional Head – South India           →  Click failed  (x3)
+- [+00:37:31]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Senior Director - Growth (Japan Business Unit) (Verified job) Senior Director - Growth (Japan Business Unit) Incture Gre — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a Japan Business Unit growth leadership role requiring Japan market/G...
+- [+00:37:39]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head – Customer Service & Documentation (Verified job) Head – Customer Service & Documentation Adani Ports and SEZ Mundr — AI Decision (UNSUITABLE): Reason: This is a customer service and documentation leadership role at a ports/SEZ company, a domai...
+- 2026-12-11 08:50:27 [+00:38:11] - WARNING - Error answering form grouping 'Have you completed the following level of education: Bachelor's Degree?': Message: The element with the reference 12bb17dd-f180-4eb0-b1bd-61580db1c95c is stale; either its node document is not the active document, or it is no
+- 2026-12-11 08:50:27 [+00:38:11] - WARNING - Error answering form grouping 'Have you completed the following level of education: Bachelor's Degree?': Message: The element with the reference ec70bb65-d6e2-4341-9bc4-4065b64cee5b is stale; either its node document is not the active document, or it is no
+- [+00:40:29]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head of Operations & Execution Cotton - India (Verified job) Head of Operations & Execution Cotton - India ED&F Man Comm — Definite Exclusion: 'operations'
+- [+00:40:31]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Regional Manager Regional Manager SMC India Kochi (On-site) Actively reviewing applicants Viewed · Easy Apply — AI Decision (UNSUITABLE): This is a retail/regional sales management role (SMC India, Kochi) focused on channel/field sales op...
+- [+00:40:32]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head of Supply Chain Management Head of Supply Chain Management Confidentiel New Delhi (On-site) Actively reviewing appl — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — Head of Supply Chain Management is a domain outside Sandeep Jain's career exp...
+- [+00:40:33]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Vice President - Circle Commercial Head (Verified job) Vice President - Circle Commercial Head Vodafone Idea Limited Luc — AI Decision (UNSUITABLE): This is a telecom commercial/sales leadership role (circle-level P&L, distribution, and revenue owne...
+- [+00:40:35]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Operations Manager (Verified job) Operations Manager TBO.COM Gurugram (On-site) Actively reviewing applicants Posted 3 d — Definite Exclusion: 'operations'
+- [+00:40:36]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Regional Business Head Regional Business Head Consolidated Hyderabad (On-site) 350K INR/yr + Commission Applied · Easy A — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a commission-based regional business/sales head role at a modest 350K...
+- [+00:40:36]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head of Service Delivery & Transformation - Talent Operations (Recruitment, BGV & Onboarding) Head of Service Delivery & — Definite Exclusion: 'operations'
+- [+00:40:38]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Regional Manager Regional Manager SMC India Bengaluru (On-site) Actively reviewing applicants Viewed · Easy Apply — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — "Regional Manager, SMC India, Bengaluru" appears to be a field sales/channel-...
+- [+00:40:39]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head - Automotive Exports (Verified job) Head - Automotive Exports KNR Management Consultants Pune/Pimpri-Chinchwad Area — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a domain-specific automotive exports/sales leadership role, entirely ...
+- [+00:41:52]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: General Manager - Airports (Verified job) General Manager - Airports Assystem Mumbai Metropolitan Region (On-site) Appli — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is an airports/aviation operations leadership role outside Sandeep Jain'...
+- [+00:41:54]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: AGM /GM Construction (Verified job) AGM /GM Construction Aarvi Encon Mumbai (On-site) Viewed · Easy Apply — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a construction leadership role, a domain entirely outside Sandeep Jai...
+- [+00:41:55]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Senior Director & GM – AI Labs Business (Human Data, RLHF & Model Evaluation) (Verified job) Senior Director & GM – AI L — AI Decision (UNSUITABLE): Reason: This is a senior AI/ML research and data-annotation business leadership role centered on RLH...
+- [+00:41:56]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: General Manager - Terminal & Runway General Manager - Terminal & Runway Marwah steels pvt ltd Mumbai (On-site) Viewed · — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a terminal and runway construction/infrastructure role at a steel com...
+- 2026-12-11 08:54:45 [WARNING] Zlinkedin_config: Error answering form grouping 'Have you independently owned a business vertical or P&L?': Message: The element with the reference 134681b3-44fd-41ce-a383-b9ace97cdc3b is stale; either its node document is not the active document, or it is no longer con
+- 2026-12-11 08:54:45 [+00:42:30] - WARNING - Error answering form grouping 'Have you independently owned a business vertical or P&L?': Message: The element with the reference 134681b3-44fd-41ce-a383-b9ace97cdc3b is stale; either its node document is not the active document, or it is no longer connect
+- 2026-12-11 08:54:48 [WARNING] Zlinkedin_config: Error answering form grouping 'Have you independently owned a business vertical or P&L?': Message: The element with the reference 07473d0c-1eb7-4456-bf84-e2eab3b46dbe is stale; either its node document is not the active document, or it is no longer con
+- 2026-12-11 08:54:48 [+00:42:33] - WARNING - Error answering form grouping 'Have you independently owned a business vertical or P&L?': Message: The element with the reference 07473d0c-1eb7-4456-bf84-e2eab3b46dbe is stale; either its node document is not the active document, or it is no longer connect
+- 2026-12-11 08:54:51 [WARNING] Zlinkedin_config: Error answering form grouping 'Have you managed cross-functional teams?': Message: The element with the reference 695b7206-013c-48f5-90bd-17875ecff44a is stale; either its node document is not the active document, or it is no longer connected to the DO
+- 2026-12-11 08:54:51 [+00:42:36] - WARNING - Error answering form grouping 'Have you managed cross-functional teams?': Message: The element with the reference 695b7206-013c-48f5-90bd-17875ecff44a is stale; either its node document is not the active document, or it is no longer connected to the DOM; F
+- 2026-12-11 08:54:53 [WARNING] Zlinkedin_config: Error answering form grouping 'Have you managed cross-functional teams?': Message: The element with the reference b9f96e8a-38bf-42fb-9772-1c44ec7782db is stale; either its node document is not the active document, or it is no longer connected to the DO
+- 2026-12-11 08:54:53 [+00:42:38] - WARNING - Error answering form grouping 'Have you managed cross-functional teams?': Message: The element with the reference b9f96e8a-38bf-42fb-9772-1c44ec7782db is stale; either its node document is not the active document, or it is no longer connected to the DOM; F
+- 2026-12-11 08:54:56 [WARNING] Zlinkedin_config: Error answering form grouping 'Have you built or scaled a new business or revenue stream?': Message: The element with the reference f7c2409e-27a4-43bd-b7fc-5c59e87f1180 is stale; either its node document is not the active document, or it is no longer c
+- 2026-12-11 08:54:56 [+00:42:40] - WARNING - Error answering form grouping 'Have you built or scaled a new business or revenue stream?': Message: The element with the reference f7c2409e-27a4-43bd-b7fc-5c59e87f1180 is stale; either its node document is not the active document, or it is no longer conne
+- 2026-12-11 08:54:58 [WARNING] Zlinkedin_config: Error answering form grouping 'Have you built or scaled a new business or revenue stream?': Message: The element with the reference 3f7b0dd1-6b49-47fc-b25f-74dc30ab02c0 is stale; either its node document is not the active document, or it is no longer c
+- 2026-12-11 08:54:58 [+00:42:43] - WARNING - Error answering form grouping 'Have you built or scaled a new business or revenue stream?': Message: The element with the reference 3f7b0dd1-6b49-47fc-b25f-74dc30ab02c0 is stale; either its node document is not the active document, or it is no longer conne
+- [+00:44:35]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head Operations Head Operations Thompsons HR Consulting Pvt Ltd Bangalore Urban (On-site) Applied · Easy Apply — Definite Exclusion: 'operations'  (x2)
+- [+00:44:37]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: General Manager - Shop-in Shop and LFR General Manager - Shop-in Shop and LFR Westbury Sportswear Bengaluru (On-site) Vi — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a retail sportswear shop-in-shop/LFR (large format retail) channel ma...  (x4)
+- [+00:44:37]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Country Manager I CFDs Industry I India Market Country Manager I CFDs Industry I India Market Arvion Services Mumbai (On — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a CFDs (contracts for difference) trading industry country manager ro...  (x2)
+- [+00:44:39]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Unit Head-Hospital Unit Head-Hospital InfoWryt Solutions LLP Hyderabad (On-site) 1M INR/yr - 3M INR/yr Viewed · Easy App — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a hospital unit head role requiring healthcare/hospital operations do...  (x2)
+- [+00:44:40]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head of Transmission & Distribution Head of Transmission & Distribution PMC Vadodara (On-site) Viewed · Easy Apply — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a Transmission & Distribution (electrical/power grid) engineering lea...
+- [+00:46:54]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head - Property & Casualty Insurance - GO/JC/5172/2026 (Verified job) Head - Property & Casualty Insurance - GO/JC/5172/ — Definite Exclusion: 'insurance'
+- [+00:48:07]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Senior Group Manager - IBA Operations — Definite Exclusion: 'operations'
+- [+00:48:09]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head - Networking - GO/JC/4909/2026 (Verified job) Head - Networking - GO/JC/4909/2026 Golden Opportunities Kolkata Acti — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — "Head - Networking" is a hands-on network infrastructure leadership role (rou...
+- [+00:48:10]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Vice President / Project Director – Project Logistics (m/f/d) (Verified job) Vice President / Project Director – Project — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a Project Logistics (freight forwarding/heavy-lift cargo) leadership ...  (x2)
+- [+00:48:11]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: General Manager - Shop-in Shop and LFR General Manager - Shop-in Shop and LFR Westbury Sportswear Bangalore Urban distri — AI Decision (UNSUITABLE): This is a retail sales/operations leadership role for a sportswear brand (Shop-in-Shop and Large For...  (x2)
+- [+00:48:11]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Global Marketing Science Leader (Verified job) Global Marketing Science Leader NielsenIQ Gurgaon (On-site) Actively revi — Definite Exclusion: 'Marketing'  (x2)
+- [+00:48:11]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: CEO Geology/Business Head Geology & Project Operations (Verified job) CEO Geology/Business Head Geology & Project Operat — Definite Exclusion: 'operations'
+- [+00:48:19]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Business Head - Home Loan and LAP Business Head - Home Loan and LAP TRANSEARCH Mumbai (On-site) Actively reviewing appli — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a Home Loan/LAP (Loan Against Property) lending business leadership r...
+- [+00:48:20]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: SVP/VP Finance — AI Decision (UNSUITABLE): SVP/VP Finance is a finance-domain leadership role requiring deep financial expertise (accounting, F...
+- [+00:48:20]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Lead - Retail Banking - GO/JC/5193/2026 (Verified job) Lead - Retail Banking - GO/JC/5193/2026 Golden Opportunities Hyde — Definite Exclusion: 'banking'
+- [+00:48:21]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Business Head – Fabrication Business Head – Fabrication Welspun Corp Limited Anjar (On-site) Posted 1 day ago 1 day ago — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a fabrication/steel manufacturing business leadership role, a domain ...
+- [+00:51:05]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head- Data Engineering & Analytics Head- Data Engineering & Analytics Trinity Consulting Services (“TRINITY”) Chennai (H — Definite Exclusion: 'engineering'
+- [+00:51:05]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Sales Operations Leader - GO/JC/5002/2026 (Verified job) Sales Operations Leader - GO/JC/5002/2026 Golden Opportunities — Definite Exclusion: 'sales'
+- [+00:51:05]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Operations Manager / Head - F&B Business and Expansion (Verified job) Operations Manager / Head - F&B Business and Expan — Definite Exclusion: 'operations'
+- [+00:51:06]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Zonal Head North (Verified job) Zonal Head North Apollo Tyres Ltd Gurugram (On-site) Actively reviewing applicants Viewe — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a sales/channel-distribution leadership role at a tyre manufacturer (...
+- [+00:52:13]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: D2C Head – AURAWILL BUSINESS D2C Head – AURAWILL BUSINESS Aurawill Greater Coimbatore Area (On-site) Actively reviewing — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a D2C (direct-to-consumer) business/commerce leadership role, a domai...  (x2)
+- [+00:52:15]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: General Manager - Shop-in Shop and LFR General Manager - Shop-in Shop and LFR Westbury Sportswear Bengaluru South (On-si — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a retail sales/operations leadership role in sportswear (shop-in-shop...  (x2)
+- [+00:52:15]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: SAP Global sales Head (Onsite: Pune) (Verified job) SAP Global sales Head (Onsite: Pune) TechOrbit Solutions Private Lim — Definite Exclusion: 'sales'
+- [+00:52:16]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: GM SCM GM SCM PMI India Tambaram (On-site) Actively reviewing applicants Applied · Easy Apply — AI Decision (UNSUITABLE): Reason: This is a Supply Chain Management (SCM) leadership role, a domain outside Sandeep Jain's 25+...
+- [+00:55:21]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Lead Insurance Operations- Pune / Gurgaon - GO/JC/4888/2026 (Verified job) Lead Insurance Operations- Pune / Gurgaon - G — Definite Exclusion: 'insurance'
+- [+00:55:22]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head- Ecommerce – Sebamed (Verified job) Head- Ecommerce – Sebamed USV PRIVATE LIMITED Mumbai (On-site) 40 INR/yr Active — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a domain-specific e-commerce leadership role for a consumer skincare/...
+- [+00:55:23]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head of Supply Chain Management Head of Supply Chain Management SRMB Steel Greater Kolkata Area (On-site) Actively revie — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a supply chain/manufacturing leadership role in the steel industry, a...
+- [+00:55:25]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head of Accessories (Automotive Industry) (Verified job) Head of Accessories (Automotive Industry) KNR Management Consul — AI Decision (UNSUITABLE): Reason: This is an automotive accessories domain leadership role requiring automotive industry produ...
+- [+00:55:26]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Service Delivery Leader - Reinsurance (London Markets) (Verified job) Service Delivery Leader - Reinsurance (London Mark — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a Service Delivery Leader role specifically for Reinsurance (London M...
+- [+00:55:27]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Plant Head Hosur (Verified job) Plant Head Hosur Symbiosis Management Consultants P Limited Hosur (On-site) $5M/yr - $6M — Definite Exclusion: 'plant head'
+- [+00:55:28]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head Receivable Management (Collections) (Verified job) Head Receivable Management (Collections) Antal International Gur — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a collections/receivable management role requiring deep credit-and-co...
+- [+00:57:58]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: General Manager / Head - Adolescent Programmes (Verified job) General Manager / Head - Adolescent Programmes Magic Bus I — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a social-sector/NGO role heading adolescent development programmes, a...
+- [+00:57:58]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Executive Director - Steel Plant Executive Director - Steel Plant BDG GROUP Barjora (On-site) Actively reviewing applica — Definite Exclusion: 'executive'
+- [+00:57:59]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: GM Operation-Battery Energy Storage System GM Operation-Battery Energy Storage System Alliance Recruitment Agency Raipur — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — The role is a GM Operations position in Battery Energy Storage Systems, a dom...
+- [+01:15:16]   ⚠️  FAILED      [Page 3/3 - 100.0%]: RDC Site Leader (Verified job) RDC Site Leader TMF Group Pune City (Hybrid) Viewed · Easy Apply @ TMF Group
+- 2026-12-11 09:27:32 [INFO] Zlinkedin_config: 🔊 VERBAL AUDIO ALERT: Application failed: RDC Site Leader (Verified job) RDC Site Leader TMF Group Pune City (Hybrid) Viewed · Easy Apply
+- 2026-12-11 09:27:32 [+01:15:16] - INFO - 🔊 VERBAL AUDIO ALERT: Application failed: RDC Site Leader (Verified job) RDC Site Leader TMF Group Pune City (Hybrid) Viewed · Easy Apply
+- [+01:17:48]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head of IT and ERP - Real Estate (Verified job) Head of IT and ERP - Real Estate The Management Recruitment Group (MRG) — Definite Exclusion: 'real estate'
+- 2026-12-11 09:30:44 [WARNING] Zlinkedin_config: Error answering form grouping ' What is your current CTC in Lacs per annum?': Message: The element with the reference 1dc32328-f0d9-4606-82bb-b3fe55018137 is stale; either its node document is not the active document, or it is no longer connected to th
+- 2026-12-11 09:30:44 [+01:18:29] - WARNING - Error answering form grouping ' What is your current CTC in Lacs per annum?': Message: The element with the reference 1dc32328-f0d9-4606-82bb-b3fe55018137 is stale; either its node document is not the active document, or it is no longer connected to the DO
+- 2026-12-11 09:30:49 [WARNING] Zlinkedin_config: Error answering form grouping ' What is your current CTC in Lacs per annum?': Message: The element with the reference 4c7d1f79-22b5-4c39-a2ad-caed6fb0adb3 is stale; either its node document is not the active document, or it is no longer connected to th
+- 2026-12-11 09:30:49 [+01:18:34] - WARNING - Error answering form grouping ' What is your current CTC in Lacs per annum?': Message: The element with the reference 4c7d1f79-22b5-4c39-a2ad-caed6fb0adb3 is stale; either its node document is not the active document, or it is no longer connected to the DO
+- 2026-12-11 09:31:13 [WARNING] Zlinkedin_config: Error answering form grouping ' What is your current CTC in Lacs per annum?': Message: The element with the reference 23989d79-2b98-4604-a544-04fc18b15def is stale; either its node document is not the active document, or it is no longer connected to th
+- 2026-12-11 09:31:13 [+01:18:58] - WARNING - Error answering form grouping ' What is your current CTC in Lacs per annum?': Message: The element with the reference 23989d79-2b98-4604-a544-04fc18b15def is stale; either its node document is not the active document, or it is no longer connected to the DO
+- 2026-12-11 09:31:13 [WARNING] Zlinkedin_config: Error answering form grouping ' What is your current CTC in Lacs per annum?': Message: The element with the reference 4ec00115-5cde-4802-90f4-899b90a3dab9 is stale; either its node document is not the active document, or it is no longer connected to th
+- 2026-12-11 09:31:13 [+01:18:58] - WARNING - Error answering form grouping ' What is your current CTC in Lacs per annum?': Message: The element with the reference 4ec00115-5cde-4802-90f4-899b90a3dab9 is stale; either its node document is not the active document, or it is no longer connected to the DO
+- 2026-12-11 09:31:28 [WARNING] Zlinkedin_config: Error answering form grouping ' What is your current CTC in Lacs per annum?': Message: The element with the reference 2cdad57b-7134-49df-9eef-4fd76195de0b is stale; either its node document is not the active document, or it is no longer connected to th
+- 2026-12-11 09:31:28 [+01:19:13] - WARNING - Error answering form grouping ' What is your current CTC in Lacs per annum?': Message: The element with the reference 2cdad57b-7134-49df-9eef-4fd76195de0b is stale; either its node document is not the active document, or it is no longer connected to the DO
+- 2026-12-11 09:31:44 [WARNING] Zlinkedin_config: Error answering form grouping ' What is your current CTC in Lacs per annum?': Message: The element with the reference 81b34bd6-5ee2-4fd3-b321-2d823cfa4ef0 is stale; either its node document is not the active document, or it is no longer connected to th
+- 2026-12-11 09:31:44 [+01:19:28] - WARNING - Error answering form grouping ' What is your current CTC in Lacs per annum?': Message: The element with the reference 81b34bd6-5ee2-4fd3-b321-2d823cfa4ef0 is stale; either its node document is not the active document, or it is no longer connected to the DO
+- 2026-12-11 09:31:44 [WARNING] Zlinkedin_config: Error answering form grouping ' What is your current CTC in Lacs per annum?': Message: The element with the reference e9a59b81-5661-4a97-b9b2-431caa8df2f1 is stale; either its node document is not the active document, or it is no longer connected to th
+- 2026-12-11 09:31:44 [+01:19:28] - WARNING - Error answering form grouping ' What is your current CTC in Lacs per annum?': Message: The element with the reference e9a59b81-5661-4a97-b9b2-431caa8df2f1 is stale; either its node document is not the active document, or it is no longer connected to the DO
+- 2026-12-11 09:31:54 [WARNING] Zlinkedin_config: EASY APPLY FAILED: Stuck on page 7 after 3 force-fill attempts. Skipping this job.
+- 2026-12-11 09:31:54 [+01:19:39] - WARNING - EASY APPLY FAILED: Stuck on page 7 after 3 force-fill attempts. Skipping this job.
+- [+01:19:40]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: General Manager Operations General Manager Operations Sigachi — Definite Exclusion: 'operations'
+- [+01:19:44]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Assistant Vice President Operations (Verified job) Assistant Vice President Operations Awfis Space Solutions Limited Pun — Definite Exclusion: 'operations'
+- [+01:19:45]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: APMEA Chief Digital & AI Officer APMEA Chief Digital & AI Officer Sodexo Mumbai (On-site) Actively reviewing applicants — AI Decision (UNSUITABLE): Reason: This is a top-level C-suite digital/AI strategy role requiring deep enterprise-scale AI tran...
+- [+01:19:48]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Delivery Head - Customer service operations - GO/JC/5006/2026 (Verified job) Delivery Head - Customer service operations — Definite Exclusion: 'operations'
+- [+01:20:06]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head of Information Technology - Real Estate (Verified job) Head of Information Technology - Real Estate The Management — Definite Exclusion: 'real estate'
+- 2026-12-11 09:32:22 [INFO] Zlinkedin_config: JOB_DECISION: #2|RDC Site Leader (Verified job) RDC S…|Form failed
+- 2026-12-11 09:32:22 [+01:20:06] - INFO - JOB_DECISION: #2|RDC Site Leader (Verified job) RDC S…|Form failed
+- #02  RDC Site Leader (Verified job) RDC S…  →  Form failed  (x3)
+- ❌ FAILED APPLICATION ATTEMPTS:  (x3)
+- 1. [RDC Site Leader (Verified job) RDC Site Leader TMF Group Pune City (Hybrid) Viewed · Easy Apply] at [TMF Group] (Job ID: 4467053640) - Status: failed-easy  (x3)
+- [+01:21:24]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: VP - Finance (Global Capability Center) (Verified job) VP - Finance (Global Capability Center) Randstad Hyderabad (Hybri — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a VP of Finance role requiring deep finance/accounting leadership exp...
+- [+01:21:24]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: GM - Sales Export GM - Sales Export GoodSpace AI Bengaluru (On-site) 3.5M INR/yr Posted 1 week ago 1 week ago · Easy App — Definite Exclusion: 'sales'
+- [+01:21:30]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head of Finance Operations (Verified job) Head of Finance Operations Credence HR Services Noida (On-site) Actively revie — Definite Exclusion: 'operations'
+- [+01:21:31]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Director – Data, Analytics & AI – India GCC [T500-29655] (Verified job) Director – Data, Analytics & AI – India GCC [T50 — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a Director-level Data, Analytics & AI GCC role that primarily demands...
+- [+01:21:33]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head of Engineering Head of Engineering Igloo Pune Division (On-site) Actively reviewing applicants Applied · Easy Apply — Definite Exclusion: 'engineering'
+- [+01:21:37]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Practice Head – ERP MDM & Migration IndexCo.ai (an Index Infotech company) (Verified job) Practice Head – ERP MDM & Migr — Definite Exclusion: 'erp'
+- [+01:21:40]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Vice President/Senior Vice President, Industrial Development & Techno-Commercial Vice President/Senior Vice President, I — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a senior industrial development and techno-commercial leadership role...
+- [+01:22:50]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head - Manufacturing & Process Excellence Head - Manufacturing & Process Excellence Aurassure Bhubaneswar (On-site) Appl — Definite Exclusion: 'manufacturing'
+- [+01:22:50]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head of Wholesale - Business Development Head of Wholesale - Business Development CEQUENS India (Remote) Posted 4 months — Definite Exclusion: 'business development'
+- [+01:22:59]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Service Head (EV 3-Wheeler) Service Head (EV 3-Wheeler) Exponent Energy Bengaluru (On-site) Viewed · Easy Apply — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a hands-on EV 3-wheeler service/after-sales operations leadership rol...
+- [+01:22:59]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Regional Director/Sales Leader, West Regional Director/Sales Leader, West Jobgether India (Remote) Posted 3 days ago 3 d — Definite Exclusion: 'sales'
+- [+01:22:59]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head of Sales HeyBrain - Asia Head of Sales HeyBrain - Asia ChainGPT India (Remote) Viewed · Easy Apply — Definite Exclusion: 'sales'
+- [+01:23:00]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Head of Global Safety and Regional H&S APAC (Verified job) Head of Global Safety and Regional H&S APAC SGS Mumbai Metrop — AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a Health & Safety (H&S) leadership role requiring EHS/safety domain e...
+- [+01:23:00]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Executive Director, Health Economics Executive Director, Health Economics Jobgether India (Remote) Posted 21 hours ago 2 — Definite Exclusion: 'executive'
+- [+01:23:01]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: General Manager - Raffles Ranthambore (Verified job) General Manager - Raffles Ranthambore Raffles Hotels & Resorts Grea — AI Decision (UNSUITABLE): Reason: This is a hotel General Manager role in hospitality operations, a domain entirely outside Sa...
+- [+01:23:01]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: GM Sales -South - AIR Freight GM Sales -South - AIR Freight LogJobs Bengaluru (On-site) 3.5M INR/yr - 4M INR/yr Actively — Definite Exclusion: 'sales'
+- [+01:23:01]   ❌ EXCLUDED  [Page 3/3 - 100.0%]: Director, Talent Acquisition – South Asia (Verified job) Director, Talent Acquisition – South Asia WPP Delhi, India (On- — Definite Exclusion: 'talent acquisition'
+- [+01:31:48] Wave 3/5 failed (code=1) — aborting schedule. Fix bugs, wait 15-15 min, then restart a full prove cycle.
+- 2026-12-11 09:44:03 [ERROR] easy_apply_sandeep_firefox: Wave schedule aborted after failed wave 3/5 (code=1) — no further waves
+- 2026-12-11 09:44:03 [+01:31:48] - ERROR - Wave schedule aborted after failed wave 3/5 (code=1) — no further waves
+- Cycle 1: 2/5 waves clean — W1/5 OK=5; W2/5 OK=6; W3/5 FAIL=1. Total Easy Applies: 12. Outcome: aborted — wave 3/5 failed (code=1).
+- 2026-12-11 09:44:03 [INFO] easy_apply_sandeep_firefox: Cycle 1 cumulative: Cycle 1: 2/5 waves clean — W1/5 OK=5; W2/5 OK=6; W3/5 FAIL=1. Total Easy Applies: 12. Outcome: aborted — wave 3/5 failed (code=1).
+- 2026-12-11 09:44:03 [+01:31:48] - INFO - Cycle 1 cumulative: Cycle 1: 2/5 waves clean — W1/5 OK=5; W2/5 OK=6; W3/5 FAIL=1. Total Easy Applies: 12. Outcome: aborted — wave 3/5 failed (code=1).
+
+### naukri.gomathy.daily1030
+11 Dec 10:30 scheduled run did not start (nothing in scheduled_${WHO}.log - Mac asleep, Seagate not connected, or schedule off).
+
+### naukri.jain35.daily0830
+11 Dec 08:30 scheduled run did not start (nothing in scheduled_${WHO}.log - Mac asleep, Seagate not connected, or schedule off).
+
+### whatsapp.alerts.hourly
+10 Dec 21:05 run - scheduled WhatsApp check:
+- [ntfy] failed (URLError): WhatsApp: no new messages

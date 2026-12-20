@@ -1,0 +1,100 @@
+Scheduled-job failures, last 24 h (17 Dec 09:00 - 18 Dec 09:00)
+
+## MAJOR failures (whole run failed)
+
+### ADP follow-up + applications (17:35)
+17 Dec 17:35 scheduled run did not start (nothing in scheduled_adp.log - Mac asleep, Seagate not connected, or schedule off).
+
+### Breezy job applications (18:00)
+17 Dec 18:00 scheduled run did not start (nothing in scheduled_breezy.log - Mac asleep, Seagate not connected, or schedule off).
+
+### Company career sites applications: Phenom, Teamtailor, Manatal, Zoho (19:45)
+17 Dec 19:45 scheduled run did not start (nothing in scheduled_guest_ats.log - Mac asleep, Seagate not connected, or schedule off).
+
+### Email check + questions for Sandeep (08:00 / 20:30)
+17 Dec 20:30 scheduled run did not start (nothing in scheduled_email_actions.log - Mac asleep, Seagate not connected, or schedule off).
+
+### gmail.archive.daily2130
+17 Dec 21:30 scheduled run did not start (nothing in scheduled_archive_job_mails.log - Mac asleep, Seagate not connected, or schedule off).
+
+### LinkedIn Inbox Hiring Emailer (21:15)
+17 Dec 21:15 scheduled run did not start (nothing in scheduled_inbox_hiring.log - Mac asleep, Seagate not connected, or schedule off).
+
+### Instagram college comments, evening, @jain35 + @internsafar2026 (22:30)
+17 Dec 22:30 scheduled run did not start (nothing in scheduled_instagram.log - Mac asleep, Seagate not connected, or schedule off).
+
+### Job portals: NaukriGulf, Bayt, Hiredly (12:30)
+17 Dec 12:30 run - job portals (30 min hard stop): naukrigulf:10 bayt:8 hiredly:8:
+- Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Last line: <no Python frame>
+
+### Naukri apply, Gomathy (15:30, alternate days)
+17 Dec 15:30 scheduled run did not start (nothing in scheduled_gomathy.log - Mac asleep, Seagate not connected, or schedule off).
+
+### Naukri apply, Milind (15:30, alternate days)
+17 Dec 15:30 scheduled run did not start (nothing in scheduled_milind.log - Mac asleep, Seagate not connected, or schedule off).
+
+### Email reply needed check (21:05)
+17 Dec 21:05 scheduled run did not start (nothing in scheduled_email_reply_needed.log - Mac asleep, Seagate not connected, or schedule off).
+
+### Job-application responses (every 2 hours)
+17 Dec 16:10 scheduled run did not start (nothing in scheduled_responses.log - Mac asleep, Seagate not connected, or schedule off).
+
+### Job-application responses (every 2 hours)
+17 Dec 18:10 scheduled run did not start (nothing in scheduled_responses.log - Mac asleep, Seagate not connected, or schedule off).
+
+### Job-application responses (every 2 hours)
+17 Dec 20:10 scheduled run did not start (nothing in scheduled_responses.log - Mac asleep, Seagate not connected, or schedule off).
+
+### Job-application responses (every 2 hours)
+17 Dec 22:10 scheduled run did not start (nothing in scheduled_responses.log - Mac asleep, Seagate not connected, or schedule off).
+
+### Telegram joined-chat cleanup (22:00)
+17 Dec 22:00 scheduled run did not start (nothing in scheduled_telegram_cleanup.log - Mac asleep, Seagate not connected, or schedule off).
+
+### Twitter/X MSEDCL complaint, @AppKiAawaz (22:15)
+17 Dec 22:15 scheduled run did not start (nothing in scheduled_msedcl_tweet.log - Mac asleep, Seagate not connected, or schedule off).
+
+### WhatsApp new-message check (every 2 hours)
+17 Dec 16:05 scheduled run did not start (nothing in scheduled_whatsapp_alerts.log - Mac asleep, Seagate not connected, or schedule off).
+
+### WhatsApp new-message check (every 2 hours)
+17 Dec 18:05 scheduled run did not start (nothing in scheduled_whatsapp_alerts.log - Mac asleep, Seagate not connected, or schedule off).
+
+### WhatsApp new-message check (every 2 hours)
+17 Dec 20:05 scheduled run did not start (nothing in scheduled_whatsapp_alerts.log - Mac asleep, Seagate not connected, or schedule off).
+
+### WhatsApp new-message check (every 2 hours)
+17 Dec 22:05 scheduled run did not start (nothing in scheduled_whatsapp_alerts.log - Mac asleep, Seagate not connected, or schedule off).
+
+## Minor failures (single items)
+
+### Workday job applications (13:30)
+17 Dec 13:30 run - scheduled ATS run (max 200, 10 per company):
+- Traceback (most recent call last):  (x2)
+- child.wait(timeout=tmo)
+- return self._wait(timeout=timeout)
+- [failed] Technical Program Manager | https://ensemblehp.wd5.myworkdayjobs.com/en-US/EnsembleIndia/job/Remote---India/Technical-Program-Manager_R051344
+- [failed] Senior Product Manager, Product Management | https://ensemblehp.wd5.myworkdayjobs.com/en-US/EnsembleIndia/job/Hyderabad---Hybrid/Senior-Product-Manager--Product-Management_R049470
+
+### Job portals: NaukriGulf, Bayt, Hiredly (12:30)
+17 Dec 12:30 run - job portals (30 min hard stop): naukrigulf:10 bayt:8 hiredly:8:
+- 12:41:13 [naukrigulf] SUMMARY: NaukriGulf (Gulf): 2 applied in 11 min. failed 3, applied 2, external 2
+- Traceback (most recent call last):
+
+### LinkedIn Easy Apply, Sandeep (07:00)
+18 Dec 07:00 run (started 08:23):
+- 2026-12-18 08:38:01 [INFO] Zlinkedin_config: Easy Apply native click did not open modal; trying next method.  (x2)
+- 2026-12-18 08:38:08 [INFO] Zlinkedin_config: Easy Apply js click did not open modal; trying next method.  (x2)
+
+### Job-application responses (every 2 hours)
+17 Dec 12:10 run - job responses:
+- 2026-12-17 12:11:21 could not save draft: Header values may not contain linefeed or carriage return characters
+
+### Twitter/X InternSafar campaign (06:00)
+18 Dec 06:00 run - scheduled Twitter run 06:00 (10 tweets, internsafar_cascade_to_colleges):
+- 2026-12-18 06:35:03 Twitter run finished, exit code 0 | posted 20/10 | failed attempts 0 | pending handles 2589
+
+### Twitter/X InternSafar campaign (12:30)
+17 Dec 12:30 run - scheduled Twitter run 12:30 (10 tweets, internsafar_cascade_to_colleges):
+- 2026-12-17 13:03:32 Twitter run finished, exit code 0 | posted 20/10 | failed attempts 0 | pending handles 2609

@@ -1,0 +1,234 @@
+Scheduled-job failures, last 24 h (14 Dec 09:00 - 15 Dec 09:00)
+
+### ats.breezy.apply.daily1800
+14 Dec 18:00 run - Breezy HR apply (max 60):
+- 18:51:11   ERROR: Page.goto: Target page, context or browser has been closed  (x39)
+Last line: 20:03:56   (human pace: waiting 76s)
+
+### ats.workday.daily1330
+14 Dec 13:30 run - scheduled ATS run (max 200, 10 per company):
+- [failed] Technical Program Manager | https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Basking-Ridge-New-Jersey/Technical-Program-Manager_1216651
+Last line: 2026-12-14 17:32:02 ATS run finished, exit code 0, applied this run: 25 (total 963)
+
+### inbox.hiring.daily1630
+14 Dec 21:15 run - inbox hiring emailer:
+- 2026-12-14 21:51:34 - INFO -   skipped    location_or_permit_restricted                                | Program Manager @ Halian
+- 2026-12-14 21:51:34 - INFO -   skipped    location_or_permit_restricted                                | Senior Project Manager @ Finesse Global
+- 2026-12-14 21:51:34 - INFO -   skipped    location_or_permit_restricted                                | IT Project Manager & IT Program Manager @ Talent Arabia (recruiter)
+- 2026-12-14 21:51:34 - INFO -   skipped    not_relevant                                                 | Director – Talent Acquisition @ Innorenovate
+Last line: 2026-12-14 21:51:41 inbox hiring emailer finished, exit 0
+
+### instagram.college.daily0520
+15 Dec 05:20 run - Instagram campaign: 10 comments per account, 0 DMs:
+- 2026-12-15 05:20:20 - ERROR - ❌ Fatal: Could not launch or connect Firefox (PlacementHub / jain35) for Instagram.
+- Python exit code: 1  (0 ok, 1 error, 2 stopped by an Instagram block, 3 block cool-down still active)
+- 05:20:28 END comments jain35 exit 1
+- Exit codes: jain35 1, internsafar 0, DMs skipped (0 ok, 1 error, 2 Instagram block, 8 hard stop).
+Last line: Log: Launchers/logs/scheduled_instagram.log
+
+### jobportals.daily1230
+14 Dec 12:30 run - job portals (30 min hard stop): naukrigulf:10 bayt:8 hiredly:8:
+- 12:48:21 [naukrigulf] SUMMARY: NaukriGulf (Gulf): 1 applied in 12 min. external 1, skipped 2, failed 4, applied 1
+- 12:52:23 [bayt] SUMMARY: Bayt (Middle East): 0 applied in 3 min. failed 3
+- 13:01:15 [hiredly] SUMMARY: Hiredly (Malaysia): 0 applied in 8 min. failed 14, skipped 1
+Last line: 2026-12-14 13:01:55 job portals finished: 1 applied this run (total 13)
+
+### linkedin.easyapply.daily0700
+15 Dec 07:00 run (started 07:00):
+- 2026-12-15 07:04:25 [ERROR] Zlinkedin_config: DeepSeek fallback also failed for 'Delivery Leader-Wealth Management (Verified job) Delivery Leader-Wealth Management Incedo Inc. Hyderabad (On-site) Poste': cannot access local variable 'os' where it is not associated with a value  (x2)
+- 2026-12-15 08:14:40 [INFO] Zlinkedin_config: DeepSeek key deepseek_key.json failed (Request timed out....) — switching key  (x6)
+- 2026-12-15 08:53:02 [INFO] Zlinkedin_config: Easy Apply native click did not open modal; trying next method.  (x2)
+- 2026-12-15 08:53:08 [INFO] Zlinkedin_config: Easy Apply js click did not open modal; trying next method.  (x2)
+
+### naukri.external.daily0015
+15 Dec 00:15 run - Naukri external links (max 40):
+- 00:15:05 [naukri_ext] 40 skipped Naukri job(s) from the last 30 days to check
+- 00:40:21 [jobindex_dk]   BLOCKED by jobindex.dk ('429') - stopping all activity to it for 45 min
+- 00:40:21 [jobindex_dk] STOP: blocked: jobindex.dk: 429
+- Exiting due to channel error.  (x6)
+
+### naukri.milind.daily1530
+14 Dec 15:30 run - scheduled milind run:
+- console.error: RSLoader:  (x4)
+- Failed to retrieve recipes from Remote Settings  (x4)
+- Message: Error: Could not sync nimbus-desktop-experiments: backwards-sync  (x4)
+- 2026-12-14 17:33:00 [+00:00:30] - ERROR - Gatekeeper AI evaluation error for 'Zonal Training Manager': Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': "The model 'meta/llama-3.3-70b-instruct' has reached its end of life on 2026-08-26T09:00:00Z and is no longer ava
+- 2026-12-14 17:33:05,625 - INFO - ❌ SKIPPED [Page 1/15 - 6.7%]: Company Apply Limit Reached (9 times) ('Fulfillment Specialist')  (x2)
+- 2026-12-14 17:33:10,633 - INFO - ❌ SKIPPED [Page 1/15 - 6.7%]: Company Apply Limit Reached (3 times) ('Human Resources professional')  (x2)
+- 2026-12-14 17:33:14,915 - INFO - ❌ SKIPPED [Page 1/15 - 6.7%]: Company Apply Limit Reached (3 times) ('AVP- L&D')  (x2)
+- 2026-12-14 17:33:15,124 - INFO - ❌ SKIPPED [Page 1/15 - 6.7%]: Company Apply Limit Reached (17 times) ('Lead - IA HR/Senior Lead - IA HR')  (x2)
+- 2026-12-14 17:33:18,802 - INFO - ❌ SKIPPED [Page 1/15 - 6.7%]: Company Apply Limit Reached (9 times) ('People Analytics Consulting Partner')  (x2)
+- 2026-12-14 17:33:51,177 - INFO - ❌ SKIPPED [Page 2/15 - 13.3%]: Company Apply Limit Reached (7 times) ('Manager - Talent Acquisition')  (x2)
+- 2026-12-14 17:33:51,198 - INFO - ❌ SKIPPED [Page 2/15 - 13.3%]: Company Apply Limit Reached (3 times) ('Talent Acquisition Manager')  (x2)
+- 2026-12-14 17:33:58,936 - INFO - ❌ SKIPPED [Page 2/15 - 13.3%]: Company Apply Limit Reached (4 times) ('Senior HR Business Partner (HRBP) - Sales')  (x2)
+- 2026-12-14 17:34:00,484 - INFO - ❌ SKIPPED [Page 2/15 - 13.3%]: Company Apply Limit Reached (3 times) ('HR Manager(Strategic TA & TM)(Work from Ofc - Mahadevpura, Blore)')  (x2)
+- 2026-12-14 17:34:02,846 - INFO - ❌ SKIPPED [Page 2/15 - 13.3%]: Company Apply Limit Reached (4 times) ('HRBP Manager')  (x4)
+- 2026-12-14 17:34:03,627 - INFO - ❌ SKIPPED [Page 2/15 - 13.3%]: AI Decision (UNSUITABLE): Reason: This is a non-HR operations role in life sciences research delivery, which does not align wi... ('Operations Manager - Life Sciences Research')  (x2)
+- 2026-12-14 17:35:16,031 - INFO - ❌ SKIPPED [Page 3/15 - 20.0%]: Company Excluded: 'Accenture' ('HR Service Delivery Associate Manager')  (x4)
+- 2026-12-14 17:35:16,058 - INFO - ❌ SKIPPED [Page 3/15 - 20.0%]: Company Excluded: 'Construction' ('Sr. Manager - Human Resources')  (x2)
+- 2026-12-14 17:35:17,065 - INFO - ❌ SKIPPED [Page 3/15 - 20.0%]: Company Apply Limit Reached (3 times) ('Talent Acquisition Manager - Kandivali')  (x2)
+- 2026-12-14 17:35:18,134 - INFO - ❌ SKIPPED [Page 3/15 - 20.0%]: Company Excluded: 'Hexaware' ('Deputy Manager / Manager_ Talent Acquisition Lateral_ Mumbai')  (x2)
+- 2026-12-14 17:35:19,273 - INFO - ❌ SKIPPED [Page 3/15 - 20.0%]: Company Apply Limit Reached (25 times) ('Project Manager-Business Consulting PI-Transformation Delivery')  (x2)
+- 2026-12-14 17:35:22,031 - INFO - ❌ SKIPPED [Page 3/15 - 20.0%]: Company Apply Limit Reached (3 times) ('Head Human Resource')  (x4)
+- 2026-12-14 17:35:23,004 - INFO - ❌ SKIPPED [Page 3/15 - 20.0%]: Company Apply Limit Reached (3 times) ('HRBP - Sales - FMCG/FMCD/FMEG - Mumbai')  (x2)
+- 2026-12-14 17:35:35,760 - INFO - ❌ SKIPPED [Page 4/15 - 26.7%]: Company Apply Limit Reached (3 times) ('Head of RevOps')  (x2)
+- 2026-12-14 17:35:35,796 - INFO - ❌ SKIPPED [Page 4/15 - 26.7%]: Company Apply Limit Reached (5 times) ('Asst Manager / Dy Manager (Talent Acquisition & Employer Branding)')  (x2)
+- 2026-12-14 17:35:35,819 - INFO - ❌ SKIPPED [Page 4/15 - 26.7%]: Company Apply Limit Reached (3 times) ('PGT Physics')  (x2)
+- 2026-12-14 17:35:36,687 - INFO - ❌ SKIPPED [Page 4/15 - 26.7%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a hands-on Gen AI/LLM/ML engineering role, a pure technical software ... ('Hiring - Gen AI/Generative AI/LLM/ML - Engineer - MNC - Pan India')  (x2)
+- 2026-12-14 17:35:37,496 - INFO - ❌ SKIPPED [Page 4/15 - 26.7%]: AI Decision (UNSUITABLE): This is a technical SAP BTP/CPI consulting role requiring hands-on SAP integration/development exper... ('Hiring - SAP - BTP/CPI- Pan India')  (x2)
+- 2026-12-14 17:35:38,500 - INFO - ❌ SKIPPED [Page 4/15 - 26.7%]: AI Decision (UNSUITABLE): This is a functional SAP FI consulting/implementation role, not an HR leadership position, and Milin... ('Hiring - SAP FI - MNC - Pan India')  (x2)
+- 2026-12-14 17:35:39,151 - INFO - ❌ SKIPPED [Page 4/15 - 26.7%]: AI Decision (UNSUITABLE): This is a Quality Manager - Banking role focused on banking quality/process assurance, not an HR lea... ('Quality Manager - Banking')  (x2)
+- 2026-12-14 17:35:39,842 - INFO - ❌ SKIPPED [Page 4/15 - 26.7%]: AI Decision (UNSUITABLE): Teamcenter Functional Testing is a technical PLM software testing role, clearly a mismatch for a sen... ('Teamcenter Functional Testing')  (x2)
+- 2026-12-14 17:35:40,483 - INFO - ❌ SKIPPED [Page 4/15 - 26.7%]: AI Decision (UNSUITABLE): This is a finance/accounting role (accounts receivable) with no overlap with Milind's 20+ years of H... ('Assistant Manager - Accounts Receivable')  (x2)
+- 2026-12-14 17:35:40,530 - INFO - ❌ SKIPPED [Page 4/15 - 26.7%]: Company Apply Limit Reached (5 times) ('Paint Shop Manager')  (x2)
+- 2026-12-14 17:35:40,557 - INFO - ❌ SKIPPED [Page 4/15 - 26.7%]: Company Apply Limit Reached (3 times) ('Iot Engineer')  (x2)
+- 2026-12-14 17:35:40,577 - INFO - ❌ SKIPPED [Page 4/15 - 26.7%]: Company Apply Limit Reached (3 times) ('Key Accounts Manager')  (x2)
+- 2026-12-14 17:35:40,597 - INFO - ❌ SKIPPED [Page 4/15 - 26.7%]: Company Apply Limit Reached (3 times) ('Senior ServiceNow Developer App Engine Custom applications')  (x2)
+- 2026-12-14 17:35:41,356 - INFO - ❌ SKIPPED [Page 4/15 - 26.7%]: AI Decision (UNSUITABLE): This is a hands-on software development role (ServiceNow App Engine custom applications) requiring t... ('Senior ServiceNow Developer App Engine Custom applications')  (x2)
+- 2026-12-14 17:35:41,376 - INFO - ❌ SKIPPED [Page 4/15 - 26.7%]: Company Apply Limit Reached (3 times) ('Leading Agro Chemical company Looking -Technology Transfer Pilot Plant')  (x2)
+- 2026-12-14 17:35:41,414 - INFO - ❌ SKIPPED [Page 4/15 - 26.7%]: Company Apply Limit Reached (3 times) ('Lead the Brand, Drive Growth! | Marketing Manager')  (x2)
+- 2026-12-14 17:35:42,255 - INFO - ❌ SKIPPED [Page 4/15 - 26.7%]: AI Decision (UNSUITABLE): Reason: This is a financial accounting/consolidation role (BU & Group financial reporting), not an H... ('Manager / Senior Manager – BU & Group Consolidation')  (x2)
+- 2026-12-14 17:38:07,500 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: Company Apply Limit Reached (3 times) ('Release Manager')  (x2)
+- 2026-12-14 17:38:07,522 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: Company Apply Limit Reached (3 times) ('Electrical Maintenance Engineer / PLC')  (x2)
+- 2026-12-14 17:38:08,491 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: AI Decision (UNSUITABLE): This is an R&D technical role in the phthalocyanine pigment/chemical industry, which does not align ... ('R&D Manager For Phthalocyanine Pigment Industry')  (x2)
+- 2026-12-14 17:38:09,254 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: AI Decision (UNSUITABLE): E-commerce Manager is an operations/commercial role focused on online sales, merchandising and chann... ('E-commerce Manager')  (x2)
+- 2026-12-14 17:38:10,217 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: AI Decision (UNSUITABLE): This is a finance/treasury role requiring banking and cash management expertise, which is clearly ou... ('Manager Treasury & Banking')  (x2)
+- 2026-12-14 17:38:10,261 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: Company Apply Limit Reached (5 times) ('Manager Winding')  (x2)
+- 2026-12-14 17:38:10,859 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: AI Decision (UNSUITABLE): This is a hands-on technical Azure DevOps engineering lead role, clearly a mismatch with Milind's 20... ('Azure Devops Lead')  (x2)
+- 2026-12-14 17:38:10,902 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: Company Apply Limit Reached (3 times) ('Academic Coordinator Cambridge For school')  (x2)
+- 2026-12-14 17:38:11,712 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: AI Decision (UNSUITABLE): GCP Architect is a hands-on cloud/software engineering role, a clear mismatch with Milind's 20+ year... ('Gcp Architect')  (x2)
+- 2026-12-14 17:38:12,511 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — GCP Cloud Infrastructure Lead is a hands-on cloud engineering/technical role ... ('GCP Cloud Infrastructure Lead')  (x2)
+- 2026-12-14 17:38:13,342 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: AI Decision (UNSUITABLE): This is a commercial/business development role in the garment industry, not an HR leadership positio... ('Commercial Manager - Garment/Apparel Industry')  (x2)
+- 2026-12-14 17:38:14,064 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: AI Decision (UNSUITABLE): This is a finance/accounting leadership role (AGM Accounts), which is clearly outside Milind Bhore's... ('Assistant General Manager Accounts')  (x2)
+- 2026-12-14 17:38:14,981 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: AI Decision (UNSUITABLE): Reason: This is a plant administration and government liaisoning role, not a senior HR leadership po... ('Plant Head-Administration & Liaisoning')  (x2)
+- 2026-12-14 17:38:15,701 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: AI Decision (UNSUITABLE): Reason: This is a hands-on quality assurance/QC role in rigid packaging manufacturing, a technical o... ('QA/QC Manager/Quality Assurance - Rigid Packaging Company')  (x2)
+- 2026-12-14 17:38:16,571 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: AI Decision (UNSUITABLE): This is a hands-on technical data engineering role requiring Python/data pipeline expertise, which i... ('Lead Data Engineer_Python')  (x2)
+- 2026-12-14 17:38:17,235 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: AI Decision (UNSUITABLE): Lead Data Engineer is a pure software engineering/data role, which is clearly outside Milind Bhore's... ('Lead Data Engineer')  (x2)
+- 2026-12-14 17:38:17,858 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: AI Decision (UNSUITABLE): Electrical Engineer is a pure technical engineering role with no overlap with Milind's 20+ years of ... ('Electrical Engineer 4')  (x2)
+- 2026-12-14 17:38:17,902 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: Company Apply Limit Reached (3 times) ('Deputy Manager - Door Installation - Hyderabad')  (x2)
+- 2026-12-14 17:38:17,931 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: Company Apply Limit Reached (3 times) ('Store Manager')  (x2)
+- 2026-12-14 17:38:18,642 - INFO - ❌ SKIPPED [Page 5/15 - 33.3%]: AI Decision (UNSUITABLE): This is a sales/business development role in cybersecurity with quota-carrying targets, which is a c... ('Cyber Security - Business Development (SMB & Partner Ecosystem)')  (x2)
+- 2026-12-14 17:38:28,779 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: Company Apply Limit Reached (3 times) ('Quality Engineer')  (x2)
+- 2026-12-14 17:38:29,617 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: AI Decision (UNSUITABLE): This is a technical/vocational welding instruction role, which is clearly outside Milind's 20+ year ... ('Welding Trainer')  (x2)
+- 2026-12-14 17:38:30,447 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: AI Decision (UNSUITABLE): The role of CNC Trainer is a technical/shop-floor manufacturing training position, not an HR leaders... ('Cnc Trainer')  (x2)
+- 2026-12-14 17:38:31,169 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: AI Decision (UNSUITABLE): This is a technical trainer role in additive manufacturing, unrelated to Milind's 20+ years of senio... ('Additive Manufacturing Trainer')  (x2)
+- 2026-12-14 17:38:33,834 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: AI Decision (UNSUITABLE): Category Manager is a procurement/supply-chain role, not an HR leadership position, and does not ali... ('Category Manager')  (x2)
+- 2026-12-14 17:38:34,860 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: AI Decision (UNSUITABLE): Category Manager (Vendor Acquisition) is a procurement/supply-chain vendor sourcing role, not an HR ... ('Category Manager (Vendor Acquisition)')  (x2)
+- 2026-12-14 17:38:35,570 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: AI Decision (UNSUITABLE): Reason: Ping Developer is a technical software engineering role, which is clearly outside Milind Bho... ('Ping Developer')  (x2)
+- 2026-12-14 17:38:35,618 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: Company Apply Limit Reached (3 times) ('Lead. Strategize. Grow! | Media Account Director | Pune')  (x2)
+- 2026-12-14 17:38:35,642 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: Company Apply Limit Reached (3 times) ('Servicenow Architect')  (x2)
+- 2026-12-14 17:38:36,297 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: AI Decision (UNSUITABLE): This is a creative social media content role, which is a clear mismatch with Milind's 20+ years of s... ('Senior Creative Social Specialist')  (x2)
+- 2026-12-14 17:38:37,202 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: Company Apply Limit Reached (3 times) ('Markets NFR Foreign Exchange')  (x2)
+- 2026-12-14 17:38:37,222 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: Company Apply Limit Reached (3 times) ('Markets NFR Rates & Credit')  (x2)
+- 2026-12-14 17:38:37,240 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: Company Apply Limit Reached (3 times) ('Servicenow Developer')  (x2)
+- 2026-12-14 17:38:37,984 - INFO - ❌ SKIPPED [Page 6/15 - 40.0%]: AI Decision (UNSUITABLE): This is a hands-on AI product management/technical BA role requiring AI product and technical analys... ('AI Product Manager / Technical Business Analyst Agentic AI')  (x2)
+- 2026-12-14 17:46:40,517 - INFO - ❌ SKIPPED [Page 7/15 - 46.7%]: Company Apply Limit Reached (3 times) ('SAP VIM OPEN TEXT ROLL OUT 1 YEAR C2H 17 DEC')  (x2)
+- 2026-12-14 17:46:40,545 - INFO - ❌ SKIPPED [Page 7/15 - 46.7%]: Company Apply Limit Reached (3 times) ('Adobe AEP / RTCDP XDM Architect 15 DEC')  (x2)
+- 2026-12-14 17:46:40,567 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head Human Resource' @ 'Wishup Technology Pvt Ltd' (same title+company already queued/handled this run).  (x4)
+- 2026-12-14 17:46:40,587 - INFO - ❌ SKIPPED [Page 7/15 - 46.7%]: Company Apply Limit Reached (3 times) ('Datacore SAN Symphony 1 YEAR C2H 08 DEC')  (x2)
+- 2026-12-14 17:46:40,610 - INFO - ❌ SKIPPED [Page 7/15 - 46.7%]: Company Apply Limit Reached (3 times) ('Eightfold AI 1 YEAR C2H 01 DEC')  (x2)
+- 2026-12-14 17:46:40,630 - INFO - ❌ SKIPPED [Page 7/15 - 46.7%]: Company Apply Limit Reached (3 times) ('SAP TM S4 HANA 1 YEAR C2H')  (x2)
+- 2026-12-14 17:46:40,649 - INFO - ❌ SKIPPED [Page 7/15 - 46.7%]: Company Apply Limit Reached (3 times) ('SAP PCC Austrlia Payroll 1 YEAR C2H')  (x2)
+- 2026-12-14 17:46:41,444 - INFO - ❌ SKIPPED [Page 7/15 - 46.7%]: Company Apply Limit Reached (3 times) ('Sap Gts Consultant')  (x2)
+- 2026-12-14 17:46:41,470 - INFO - ❌ SKIPPED [Page 7/15 - 46.7%]: Company Apply Limit Reached (3 times) ('Pyhton ELK SQL LITE 1 YEAR C2H 26 NOV')  (x2)
+- 2026-12-14 17:46:41,491 - INFO - ❌ SKIPPED [Page 7/15 - 46.7%]: Company Apply Limit Reached (30 times) ('Sr Manager- Talent Acquisition')  (x2)
+- 2026-12-14 17:46:42,044 - INFO - ❌ SKIPPED [Page 7/15 - 46.7%]: AI Decision (UNSUITABLE): "Accounts Head" is a finance/accounting leadership role, which is clearly outside Milind's 20+ years... ('Accounts Head')  (x2)
+- 2026-12-14 17:51:41,744 - INFO - ❌ SKIPPED [Page 8/15 - 53.3%]: AI Decision (UNSUITABLE): DECISION: UNSUITABLE — This is a quota-carrying business development/sales leadership role, which is... ('Vice President – Business Development')  (x4)
+- 2026-12-14 17:51:43,255 - INFO - ❌ SKIPPED [Page 8/15 - 53.3%]: AI Decision (UNSUITABLE): Reason: This is a procurement/supply chain role, not an HR leadership position, and does not align w... ('Senior Manager - Procurement - IPC')  (x2)
+- 2026-12-14 17:51:43,944 - INFO - ❌ SKIPPED [Page 8/15 - 53.3%]: AI Decision (UNSUITABLE): Principal Agilist is a technical agile coaching/agile transformation practitioner role (typically re... ('Principal Agilist')  (x4)
+- 2026-12-14 17:51:45,261 - INFO - ❌ SKIPPED [Page 8/15 - 53.3%]: AI Decision (UNSUITABLE): Oculoplasty consultant is a medical/clinical ophthalmology role, which is a clear mismatch with Mili... ('Oculoplasty consultant')  (x2)
+- 2026-12-14 17:51:46,723 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Consultant' @ 'Sir Hn Reliance Foundation Hospital' (same title+company already queued/handled this run).  (x2)
+- 2026-12-14 17:51:46,749 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Manager - Human Resource' @ 'Everise India BPO Services' (same title+company already queued/handled this run).  (x4)
+- 2026-12-14 17:51:46,779 - INFO - ❌ SKIPPED [Page 8/15 - 53.3%]: Company Apply Limit Reached (4 times) ('HR Head / HR Lead (D2C)')  (x4)
+- 2026-12-14 17:52:26,944 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'PMS and OD Specialist' @ 'General Energy Management Systems' (same title+company already queued/handled this run).  (x2)
+- 2026-12-14 17:52:27,672 - INFO - ❌ SKIPPED [Page 9/15 - 60.0%]: AI Decision (UNSUITABLE): This is a technical engineering management role in power electronics, clearly mismatched with Milind... ('Engineering Manager - Power Electronics')  (x2)
+- 2026-12-14 17:52:30,075 - INFO - ❌ SKIPPED [Page 9/15 - 60.0%]: AI Decision (UNSUITABLE): Reason: "Manager - Corp Systems" indicates a corporate IT/systems management role focused on technol... ('Manager - Corp Systems')  (x2)
+- 2026-12-14 17:55:02,494 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Senior HRBP' @ 'A global technology company' (same title+company already queued/handled this run).  (x2)
+- 2026-12-14 17:55:02,516 - INFO - ❌ SKIPPED [Page 10/15 - 66.7%]: Company Apply Limit Reached (6 times) ('Assistant Manager - HRBP (Contract)')  (x2)
+- 2026-12-14 17:55:03,418 - INFO - ❌ SKIPPED [Page 10/15 - 66.7%]: Company Apply Limit Reached (4 times) ('Manager-HRBP & Talent Acquisition- Insurance/BFSI- 6+ Years- Bangalore')  (x2)
+- 2026-12-14 17:55:05,106 - INFO - ❌ SKIPPED [Page 10/15 - 66.7%]: Company Apply Limit Reached (4 times) ('Human Resources Business Partner')  (x4)
+- 2026-12-14 17:55:05,215 - INFO - ❌ SKIPPED [Page 10/15 - 66.7%]: Company Apply Limit Reached (4 times) ('SM/AVP - Business HR Partner - Analytics & AI Business')  (x2)
+- 2026-12-14 17:55:05,253 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Manager / Senior Manager - Human Resources' @ 'Sahajanand Medical Technologies' (same title+company already queued/handled this run).  (x2)
+- 2026-12-14 17:55:05,941 - INFO - ❌ SKIPPED [Page 10/15 - 66.7%]: Company Excluded: 'Construction' ('HR Manager')  (x4)
+- 2026-12-14 17:55:16,170 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Regional HR- Mumbai (6 Days)' @ 'Nikos Consulting' (same title+company already queued/handled this run).  (x2)
+- 2026-12-14 17:55:20,787 - INFO - ❌ SKIPPED [Page 11/15 - 73.3%]: AI Decision (UNSUITABLE): SAP EWM Consultant is a hands-on functional/technical consulting role requiring SAP Extended Warehou... ('SAP EWM Consultant?')  (x2)
+- 2026-12-14 17:55:21,552 - INFO - ❌ SKIPPED [Page 11/15 - 73.3%]: Company Apply Limit Reached (4 times) ('Manager - Business HR')  (x2)
+- 2026-12-14 18:04:14,069 - INFO - ❌ SKIPPED [Page 12/15 - 80.0%]: Company Apply Limit Reached (4 times) ('Manager -BHR For Data & AI Business Noida Sec 144 & Gurgaon Cyber City')  (x2)
+- 2026-12-14 18:04:16,207 - INFO - ❌ SKIPPED [Page 12/15 - 80.0%]: Company Apply Limit Reached (3 times) ('HR Manager - PMS- Plant HR- Healthcare/FMCG/Pharma-9 Years-New Delhi')  (x2)
+- 2026-12-14 18:04:17,477 - INFO - ❌ SKIPPED [Page 12/15 - 80.0%]: Company Apply Limit Reached (3 times) ('HR Manager - Andheri')  (x2)
+- 2026-12-14 18:04:21,508 - INFO - ❌ SKIPPED [Page 12/15 - 80.0%]: Company Apply Limit Reached (4 times) ('Manager - Business HR - Noida Sec 144 & Gurgaon Cyber City')  (x2)
+- 2026-12-14 18:04:23,032 - INFO - ❌ SKIPPED [Page 12/15 - 80.0%]: Company Apply Limit Reached (3 times) ('HR Manager')  (x4)
+- 2026-12-14 18:04:23,061 - INFO - ❌ SKIPPED [Page 12/15 - 80.0%]: Company Apply Limit Reached (3 times) ('HR Manager - Nigeria')  (x2)
+- 2026-12-14 18:04:23,106 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'HR Shared Services | Leading FMCG MNC' @ 'Leading Client' (same title+company already queued/handled this run).  (x2)
+- 2026-12-14 18:06:35,377 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Assistant Manager - Talent Acquisition & Business Partner' @ 'Aspire Lifestyles' (same title+company already queued/handled this run).  (x2)
+- 2026-12-14 18:06:36,682 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Manager, People Intelligence International HR' @ 'Danaher' (same title+company already queued/handled this run).  (x2)
+- 2026-12-14 18:06:36,707 - INFO - ❌ SKIPPED [Page 13/15 - 86.7%]: Company Apply Limit Reached (4 times) ('HRBP India')  (x2)
+- 2026-12-14 18:06:36,729 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Human Resources Manager' @ 'Hilton' (same title+company already queued/handled this run).  (x2)
+- 2026-12-14 18:06:37,484 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Human Resource Manager' @ 'Crestfoods' (same title+company already queued/handled this run).  (x2)
+- 2026-12-14 18:06:37,527 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Human Resource Manager' @ 'Non Profit Healthcare Organization' (same title+company already queued/handled this run).  (x28)
+- 2026-12-14 18:36:06,444 - INFO - ❌ SKIPPED [Page 15/15 - 100.0%]: Company Apply Limit Reached (4 times) ('HR Solutions Partner, India')  (x2)
+- 2026-12-14 18:36:08,280 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Human Resource Business Partner -- Consultant - Bengaluru' @ 'Angel One' (same title+company already queued/handled this run).  (x2)
+- 2026-12-14 18:36:08,301 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Assistant Manager- Talent Acquisition & Business Partner' @ 'International Sos' (same title+company already queued/handled this run).  (x2)
+- 2026-12-14 18:36:08,488 - INFO - ❌ SKIPPED [Page 15/15 - 100.0%]: Company Excluded: 'Construction' ('Human Resource Manager')  (x2)
+Last line: [18:47:59] Email sent to sandeepjain200019@gmail.com: Naukri Milind run finished 14 Dec 18:47 - applied: 30
+
+### rcs.bizathon.4xdaily
+14 Dec 13:00 scheduled run did not start (nothing in scheduled_rcs.log - Mac asleep, Seagate not connected, or schedule off).
+
+### rcs.bizathon.4xdaily
+14 Dec 18:00 run - RCS campaign run (100):
+- [18:04:10] [Error] Failed to send to MAHABODHI LORD BUDDHA COLLEGE: Locator.is_visible: Target page, context or browser has been closed
+- [18:04:57] [Error] Failed to send to NILACHAL COLLEGE OF ALLIED HEALTH SCIENCES: Locator.is_visible: Target page, context or browser has been closed
+- [18:05:47] [Error] Failed to send to D D COLLEGE,DHANUPRA,BHOJPUR: Locator.is_visible: Target page, context or browser has been closed
+- [18:06:39] [Error] Failed to send to Post Graduate Government College, Sector-46: Locator.is_visible: Target page, context or browser has been closed
+- [18:07:38] [Error] Failed to send to Chhattisgarh Vanijya Avam Vigyan Mahavidyalaya: Locator.is_visible: Target page, context or browser has been closed
+- [18:08:49] [Error] Failed to send to ISIC Institute of Rehabilitation Sciences: Locator.is_visible: Target page, context or browser has been closed
+- [18:09:39] [Error] Failed to send to GOA COLLEGE OF HOSPITALITY AND CULINARY EDUCATION, CIDADE-DE-GOA: Locator.is_visible: Target page, context or browser has been closed
+- [18:10:35] [Error] Failed to send to M. P. Arts & M. H. Commerce College for Women: Locator.is_visible: Target page, context or browser has been closed
+- [18:11:39] [Error] Failed to send to Institute of Law & Research: Locator.is_visible: Target page, context or browser has been closed
+- [18:13:02] [Error] Failed to send to Venkateshwar Vidyapeeth, Village Dhillo, Kumarhatti, Distt. solan: Locator.is_visible: Target page, context or browser has been closed
+- [18:14:17] [Error] Failed to send to GOVERNMENT DEGREE COLLEGE, KHOUR: Locator.is_visible: Target page, context or browser has been closed
+- [18:15:15] [Error] Failed to send to GRIZZLY COLLEGE OF EDUCATION, JHUMRI TELAIYA: Locator.is_visible: Target page, context or browser has been closed
+- [18:16:23] [Error] Failed to send to SHRAVANA INSTITUTE OF SPEECH AND HEARING: Locator.is_visible: Target page, context or browser has been closed
+- [18:17:53] [Error] Failed to send to Hillvalley College of Education for Women, Changampuzha Nagar P.O, Thrikkakara, Kochi - 682 033: Locator.is_visible: Target page, context or browser has been closed
+- [18:19:21] [Error] Failed to send to DR SHANKAR DAYAL SHARMA AYURVED COLLEGE: Locator.is_visible: Target page, context or browser has been closed
+- [18:20:47] [Error] Failed to send to College of Engineering & Technology, Akola.: Locator.is_visible: Target page, context or browser has been closed
+- [18:22:05] [Error] Failed to send to Yaima College of Optometry: Locator.is_visible: Target page, context or browser has been closed
+- [18:23:10] [Error] Failed to send to Mendipathar College: Locator.is_visible: Target page, context or browser has been closed
+- [18:24:33] [Error] Failed to send to Govt. Aizawl North College: Locator.is_visible: Target page, context or browser has been closed
+- [18:25:47] [Error] Failed to send to Bosco College of Teacher Education: Locator.is_visible: Target page, context or browser has been closed
+- [18:26:44] [Error] Failed to send to KASTURABA COLLEGE OF NURSING GANJAM: Locator.is_visible: Target page, context or browser has been closed
+- [18:27:51] [Error] Failed to send to Christ College of Engineering and Technology: Locator.is_visible: Target page, context or browser has been closed
+- [18:29:21] [Error] Failed to send to MAJHA COLLEGE OF PHARMACY: Locator.is_visible: Target page, context or browser has been closed
+- [18:30:48] [Error] Failed to send to CAMBRIDGE COLLEGE OF NURSING BARMER: Locator.is_visible: Target page, context or browser has been closed
+- [18:32:12] [Error] Failed to send to Himalayan Pharmacy Institute, Majhitar: Locator.is_visible: Target page, context or browser has been closed
+- [18:33:27] [Error] Failed to send to ANNAI VEILANKANNIS COLLEGE OF NURSING (Inst. Code - 352), CHENNAI: Locator.is_visible: Target page, context or browser has been closed
+- [18:34:23] [Error] Failed to send to Kamineni Institute of Paramedical Sciences (B.Sc MLT), Hyderabad: Locator.is_visible: Target page, context or browser has been closed
+- [18:35:31] [Error] Failed to send to GOVERNMENT POLYTECHNIC, DIU: Locator.is_visible: Target page, context or browser has been closed
+- [18:36:59] [Error] Failed to send to Dasarathdeb Memorial College: Locator.is_visible: Target page, context or browser has been closed
+- [18:38:27] [Error] Failed to send to UTTAM INSTITUTE OF TECHNOLOGY & MANAGEMENT,RUNKATA,AGRA: Locator.is_visible: Target page, context or browser has been closed
+- [18:39:49] [Error] Failed to send to KINGSTON IMPERIAL INSTITUTE OF MEDICAL SCIENCE: Locator.is_visible: Target page, context or browser has been closed
+- [18:40:59] [Error] Failed to send to MODEL EDUCATION COLLEGE: Locator.is_visible: Target page, context or browser has been closed
+- [18:41:49] [Error] Failed to send to International School of Technology and Sciences for  Women: Locator.is_visible: Target page, context or browser has been closed
+- [18:42:43] [Error] Failed to send to MUDO TAMO MEMORIAL COLLEGE, ZIRO: Locator.is_visible: Target page, context or browser has been closed
+- [18:43:45] [Error] Failed to send to Rahman Institute of Pharmaceutical Sciences and Research: Locator.is_visible: Target page, context or browser has been closed
+- 2026-12-14 18:44:42 RCS run finished, exit 143: sent this run 2, today 103, colleges left 2030
+
+### rcs.bizathon.4xdaily
+15 Dec 08:00 run - RCS campaign run (100):
+- [Replies] Unread threads: 13 | today's date: 0 | skipped older: 13
+- [08:09:51] [Error] Failed to send to Christ College of Engineering and Technology: Failed to send
+- [08:30:50] [Error] Failed to send to ELITE PUBLIC B.Ed. COLLEGE: Failed to send
+- [08:35:39] [Error] Failed to send to Govt. J. Thankima College: Failed to send
+Last line: [08:59:33] [Sleep] Waiting 88 seconds before next contact...
+
+### twitter.internsafar.daily0600
+15 Dec 06:00 run - scheduled Twitter run 06:00 (10 tweets, internsafar_cascade_to_colleges):
+- [06:01:37] FAILED @tourismbengal + @UPSCPCS360 + CM @SuvenduWB + @DrMohanYadav51: Selenium error: Message: No compose textbox found: Message:  (x3)
+- [06:06:19] Cycle finished | campaign: internsafar_cascade_to_colleges | posted: 0 | failed: 3
+- [06:06:19]     failed: @@tourismbengal + @UPSCPCS360 + CM @SuvenduWB + @DrMohanYadav51, @@tourismbengal + @UPSCPCS360 + CM @SuvenduWB + @DrMohanYadav51, @@tourismbengal + @UPSCPCS360 + CM @SuvenduWB + @DrMohanYadav51
+- 2026-12-15 06:06:19 Twitter run finished, exit code 1 | posted 0/10 | failed attempts 6 | pending handles 2659
+- Exiting due to channel error.  (x6)
+
+### twitter.internsafar.daily1230
+14 Dec 12:30 scheduled run did not start (nothing in scheduled_twitter.log - Mac asleep, Seagate not connected, or schedule off).
