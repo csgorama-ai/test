@@ -1,0 +1,243 @@
+"""Post the competition certificates on Instagram (user 2026-12-20, task 50) - for now on @internsafar2026 (Brave,
+profile ~/Downloads/Claudes/Instagram_Internsafar/brave_profile, debug port 9227); later PlacementHub Official.
+
+Folders (Seagate): input/ = certificates to post (PNG / JPG); processed/ = moved there once posted.
+Caption from the file name: PlacementHub_Certificate_<First>_<Last>_<Winner|Winner_2ND|Full_College>.png
+Pace (user rule for posts): 60-150 s between posts, 3-7 s after each step, 0.6-1.8 s before clicks.
+Not while another Instagram run uses this Brave (shared/ig_run.lock or the college comment scripts).
+Stops at once on an Instagram block / "try again later".
+    python3 post_certificates.py [--dry-run] [--max N]      # dry run: goes up to the caption, does NOT share
+Log: logs/post_certificates_<time>.log
+"""
+from __future__ import annotations
+import random, re, shutil, subprocess, sys, time, urllib.request
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+HERE = Path(__file__).resolve().parent
+INPUT, DONE = HERE / "input", HERE / "processed"
+PROFILE = Path.home() / "Downloads" / "Claudes" / "Instagram_Internsafar" / "brave_profile"
+PORT = 9227
+BRAVE = "/Applications/Brave Browser.app/Contents/MacOS/Brave Browser"
+LOCK = Path("/Volumes/Seagate/Claudes/shared/ig_run.lock")
+DRY = "--dry-run" in sys.argv
+MAX = int(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else 0
+LOG = HERE / "logs" / f"post_certificates_{time.strftime('%Y%m%d_%H%M%S')}.log"
+BLOCK_RE = re.compile(r"try again later|action blocked|we restrict certain activity|suspicious activity|"
+                      r"too many|temporarily blocked", re.I)
+EVENT = "Intercollegiate Business Case Competition"
+COLLEGE = "iLEAD - Institute of Leadership, Entrepreneurship and Development, Kolkata"
+TAGS = "#PlacementHub #InternSafar #BusinessCaseCompetition #iLEAD #Kolkata #StudentAchievers"
+
+
+def log(*a):
+    line = time.strftime("%H:%M:%S ") + " ".join(str(x) for x in a)
+    print(line, flush=True)
+    LOG.parent.mkdir(exist_ok=True)
+    with open(LOG, "a", encoding="utf-8") as f:
+        f.write(line + "\n")
+
+
+def pause(a, b):
+    time.sleep(random.uniform(a, b))
+
+
+def caption_for(p: Path) -> str:
+    stem = p.stem.replace("PlacementHub_Certificate_", "")
+    kind = "participant"
+    if stem.endswith("_Winner_2ND"):
+        kind, stem = "second", stem[: -len("_Winner_2ND")]
+    elif stem.endswith("_Winner"):
+        kind, stem = "winner", stem[: -len("_Winner")]
+    elif stem.endswith("_Full_College"):
+        stem = stem[: -len("_Full_College")]
+    name = stem.replace("_", " ").strip()
+    if kind == "winner":
+        head = f"Congratulations, {name}! Winner of the PlacementHub {EVENT}."
+    elif kind == "second":
+        head = f"Congratulations, {name}, on securing 2nd position in the PlacementHub {EVENT}!"
+    else:
+        head = f"Well done, {name}, for taking part in the PlacementHub {EVENT}."
+    return (f"{head}\n\n{COLLEGE} | 23 Nov - 8 Dec 2026.\n"
+            f"Thank you for your creativity, teamwork and problem-solving.\n\n{TAGS}")
+
+
+def brave_busy() -> str:
+    if LOCK.exists():
+        return "an Instagram run holds shared/ig_run.lock"
+    r = subprocess.run(["pgrep", "-f", "college_suite|scheduled_instagram.sh"], capture_output=True, text=True)
+    return "an Instagram comment run is going" if r.stdout.strip() else ""
+
+
+def ensure_brave():
+    try:
+        urllib.request.urlopen(f"http://127.0.0.1:{PORT}/json/version", timeout=3).read(); return
+    except Exception:
+        pass
+    subprocess.Popen([BRAVE, f"--user-data-dir={PROFILE}", f"--remote-debugging-port={PORT}", "--no-first-run",
+                      "https://www.instagram.com/"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    time.sleep(12)
+
+
+def click_text(page, rx, scope="[role=dialog]") -> bool:
+    loc = page.locator(f"{scope} div[role=button], {scope} button").filter(has_text=re.compile(rx, re.I))
+    for i in range(loc.count()):
+        el = loc.nth(i)
+        try:
+            if el.is_visible() and re.fullmatch(rx, (el.inner_text() or "").strip(), re.I):
+                pause(0.6, 1.8); el.click(); return True
+        except Exception:
+            continue
+    return False
+
+
+def post_one(page, img: Path, caption: str) -> tuple[bool, str]:
+    page.goto("https://www.instagram.com/"); pause(6, 12)
+    body = page.inner_text("body")[:3000]
+    if BLOCK_RE.search(body):
+        return False, "BLOCK"
+    # left sidebar create icon: labelled "New post" / "Create" or (narrow layout, Dec 2026) "Post"
+    create = None
+    for lab in ("New post", "Create", "Post"):
+        loc = page.locator(f"svg[aria-label='{lab}']")
+        for i in range(loc.count()):
+            bb = loc.nth(i).bounding_box()
+            if bb and bb["x"] < 260:
+                create = loc.nth(i); break
+        if create:
+            break
+    if not create:
+        return False, "no Create / New post button (logged in?)"
+    pause(0.6, 1.8); create.click(); pause(3, 7)
+    fi = page.locator("[role=dialog] input[type=file], input[type=file][accept*='image']").first
+    if not fi.count():
+        # a small menu (Post / Live / AI) opened instead of the upload box
+        sub = page.locator("a, div[role=button], span").filter(has_text=re.compile(r"^Post$"))
+        for i in range(sub.count()):
+            el = sub.nth(i); bb = el.bounding_box()
+            if el.is_visible() and bb and bb["x"] > 60:
+                pause(0.6, 1.8); el.click(); pause(3, 7); break
+    try:
+        fi.set_input_files(str(img), timeout=15000)
+    except Exception as e:
+        return False, f"file upload box not found ({str(e).splitlines()[0][:60]})"
+    pause(4, 7)
+    # crop step: keep the whole certificate (aspect "Original" instead of the default square)
+    crop = page.locator("[role=dialog] svg[aria-label='Select crop' i]")
+    if crop.count():
+        pause(0.6, 1.8); crop.first.click(); pause(1.5, 3)
+        orig = page.locator("[role=dialog] span, [role=dialog] div[role=button]").filter(has_text=re.compile(r"^Original$"))
+        if orig.count():
+            pause(0.6, 1.8); orig.first.click(); pause(1.5, 3)
+        else:
+            log("    note: no 'Original' crop option - posting the default crop")
+        page.screenshot(path=str(HERE / "logs" / f"crop_{img.stem}.png"))
+    else:
+        labs = page.evaluate("()=>[...document.querySelectorAll('[role=dialog] svg[aria-label]')].map(s=>s.getAttribute('aria-label'))")
+        page.screenshot(path=str(HERE / "logs" / f"crop_{img.stem}.png"))
+        log(f"    note: no crop button - posting the default crop (dialog icons: {labs})")
+    # crop -> Next, filters -> Next
+    for step in ("crop", "edit"):
+        if not click_text(page, r"Next"):
+            page.screenshot(path=str(HERE / "logs" / f"fail_{step}_{img.stem}.png"))
+            return False, f"no Next on the {step} step"
+        pause(3, 7)
+    box = page.locator("[role=dialog] div[aria-label^='Write a caption'], [role=dialog] div[contenteditable=true], "
+                       "[role=dialog] textarea").first
+    try:
+        box.wait_for(state="visible", timeout=15000)
+    except Exception:
+        page.screenshot(path=str(HERE / "logs" / f"fail_caption_{img.stem}.png"))
+        return False, "no caption box (screenshot logs/fail_caption_*.png)"
+    pause(0.6, 1.8); box.click()
+    for ch in caption:
+        if ch == "\n":
+            page.keyboard.press("Shift+Enter")
+        else:
+            page.keyboard.type(ch)
+        time.sleep(random.uniform(0.03, 0.08))
+    pause(3, 7)
+    if DRY:
+        page.screenshot(path=str(HERE / "logs" / f"dry_{img.stem}.png"))
+        page.keyboard.press("Escape"); pause(1, 2)
+        discard = page.locator("button").filter(has_text=re.compile(r"^Discard$"))
+        if discard.count():
+            discard.first.click(); pause(1, 2)
+        return True, "dry run - not shared"
+    if not click_text(page, r"Share"):
+        return False, "no Share button"
+    for _ in range(40):
+        time.sleep(3)
+        t = page.inner_text("body")[:4000]
+        if re.search(r"your post has been shared|post shared", t, re.I):
+            pause(2, 4); page.keyboard.press("Escape")
+            return True, ""
+        if BLOCK_RE.search(t):
+            return False, "BLOCK"
+    return False, "no 'post shared' confirmation within 2 min - check the profile before posting again"
+
+
+def main() -> int:
+    INPUT.mkdir(exist_ok=True); DONE.mkdir(exist_ok=True)
+    files = sorted(p for p in INPUT.iterdir() if p.suffix.lower() in (".png", ".jpg", ".jpeg") and not p.name.startswith("._"))
+    if not files:
+        log("nothing in input/"); return 0
+    why = brave_busy()
+    if why:
+        log(f"not run: {why}"); return 0
+    ensure_brave()
+    posted = failed = 0
+    with sync_playwright() as p:
+        b = p.chromium.connect_over_cdp(f"http://127.0.0.1:{PORT}")
+        ctx = b.contexts[0]
+        page = next((pg for pg in ctx.pages if "instagram.com" in pg.url), None) or ctx.new_page()
+        log(f"{'DRY RUN' if DRY else 'LIVE'}: {len(files)} certificate(s) in input/")
+        for n, img in enumerate(files, 1):
+            if MAX and n > MAX:
+                break
+            cap = caption_for(img)
+            log(f"[{n}/{len(files)}] {img.name}\n    caption: {cap.splitlines()[0]}")
+            try:
+                ok, err = post_one(page, img, cap)
+            except Exception as e:
+                if "closed" not in str(e).lower():
+                    raise
+                # 2026-12-20: the page handle was lost after a share (tab still open) - take the tab again, retry once
+                log("    page handle lost - re-attaching to the Instagram tab and retrying")
+                pause(6, 12)
+                ctx = b.contexts[0] if b.contexts else b.new_context()
+                page = next((pg for pg in ctx.pages if "instagram.com" in pg.url and not pg.is_closed()), None) \
+                    or ctx.new_page()
+                ok, err = post_one(page, img, cap)
+            if err == "BLOCK":
+                log("[STOP] Instagram shows a block / 'try again later' - stopping; wait at least 45 min")
+                failed += 1; break
+            if ok and not DRY:
+                shutil.move(str(img), str(DONE / img.name)); posted += 1
+                log("    POSTED -> moved to processed/")
+            elif ok:
+                posted += 1; log(f"    {err}")
+            else:
+                failed += 1; log(f"    FAILED: {err}")
+                if failed >= 2:
+                    log("    2 failures - stopping"); break
+            if n < len(files) and not (MAX and n >= MAX):
+                gap = random.uniform(60, 150) if not DRY else random.uniform(6, 15)
+                log(f"    waiting {gap:.0f} s"); time.sleep(gap)
+    log(f"DONE: {'checked' if DRY else 'posted'} {posted}, failed {failed}, left in input/ {len(list(INPUT.glob('*.png')))}")
+    try:
+        subprocess.run(["pkill", "-f", f"--user-data-dir={PROFILE}"], capture_output=True)   # browser closed after the job
+    except Exception:
+        pass
+    if not DRY and failed:
+        try:
+            sys.path.insert(0, "/Volumes/Seagate/Claudes/shared")
+            from ntfy_gate import _telegram
+            _telegram("Instagram certificates (@internsafar2026): FAILED", f"{posted} posted, {failed} failed. See {LOG.name}.")
+        except Exception:
+            pass
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
