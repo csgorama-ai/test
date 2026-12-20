@@ -1,0 +1,13 @@
+{
+  "_note": "WhatsApp new-message alerts. Reads the WhatsApp Mac app's local database READ-ONLY (a copy); never changes WhatsApp.",
+  "whatsapp_container": "~/Library/Group Containers/group.net.whatsapp.WhatsApp.shared",
+  "recipient_email": "sandeepjain200019@gmail.com",
+  "sender_email": "jainsandeep729@gmail.com",
+  "_sender_note": "Testing: Gmail app password for jainsandeep729 from email_config_path. Replace sender_email + file when the new app password is ready.",
+  "email_config_path": "/Users/sandeepjain/Downloads/Claudes/gmail_jainsandeep729/email_config729.json",
+  "ntfy_helper_dir": "/Users/sandeepjain/Downloads/Claudes/ntfy",
+  "no_message_ntfy_hours": 4,
+  "_ntfy_note": "If no new message for this many hours, one ntfy 'no new messages' is sent and the period restarts. Never more often than every 4 hours, whatever the check frequency.",
+  "include_groups": true,
+  "max_text_chars": 2000
+}
