@@ -1,0 +1,96 @@
+# ADP Recruiting (myjobs.adp.com)
+
+## What it does
+Finds open jobs on ADP Recruiting career sites (`myjobs.adp.com/<site>/cx`, applications run on `recruiting.adp.com`), applies to the ones whose title matches `config/search_terms.json`, and later finishes applications that ADP reports as incomplete. ADP needs an account-like sign-in with the shared user id (`data/ats_credentials.json`) and a one-time code that is read from Gmail, so this is not a pure guest form. Each employer has its own career site (769 sites known).
+
+## Status
+Working and scheduled. From `data/apply_results.jsonl` (97 rows, 2026-12-09 and 2026-12-11):
+- 25 live applications with status `applied` (14 on 2026-12-09, 11 on 2026-12-11).
+- 30 live `needs_review` (a required field or question the script could not answer), 10 live `skipped` (closed job / no Apply button), 5 live `failed`.
+- 27 dry-run rows (`live: false`): 19 `needs_review`, 6 `failed`, 2 `skipped`.
+- `data/links_pulled.txt` holds 772 pulled job links waiting for the next apply run; `data/links_incomplete.txt` holds 11 links the follow-up step found.
+The `applied` count does not include applications ADP later called incomplete; those are retried by the follow-up step (see below). The results of the scheduled runs on and after 2026-12-12 were not in the file when this README was written.
+
+## Schedule
+| Run | launchd label | Time | helper .command (`/Users/sandeepjain/Downloads/Claudes/helper_scripts/`) | Launchers script |
+| --- | --- | --- | --- | --- |
+| pull | `com.sandeep.ats.adp.pull.daily0200` | 02:00 | `adp_pull_scheduled_daily0200.command` | `/Volumes/Seagate/Launchers/scheduled_adp.sh pull 15` |
+| apply | `com.sandeep.ats.adp.apply.daily1735` | 17:35 | `adp_apply_scheduled_daily1735.command` | `/Volumes/Seagate/Launchers/scheduled_adp.sh apply 15` |
+
+- launchd opens the `.command` in Terminal (Terminal can read the Seagate disk), the `.command` calls the `.sh`, and closes its Terminal window at the end.
+- Pull runs `pull_adp_jobs.py --max-pages 10 --max-sites 120` with no hard stop of its own.
+- Apply: hard stop of 80 minutes in total (`APPLY_MINUTES=80`). First `followup_incomplete.py --days 3 --live --hard-stop-minutes 45`, then `apply_adp_job.py --links-file data/links_pulled.txt --max 15 --live --hard-stop-minutes <minutes left>`. If fewer than 5 minutes are left, no new jobs are started. Log: `/Volumes/Seagate/Launchers/logs/scheduled_adp.log`.
+- Waits for (checks once a minute, up to 60 minutes, then skips the run and sends an alert): an Instagram event campaign (this one makes the run exit at once, nothing is waited for), the Twitter run, the LinkedIn daily job, a Naukri run, the Workday run, the Workday pull, a Breezy run, any other guest-form ATS run (Teamtailor, Manatal, Zoho, Phenom). The pull run does not wait.
+- The Breezy run at 18:00 waits for ADP, so ADP's 80 minutes hard stop also limits how long Breezy waits.
+
+## How to run by hand
+Run from `/Volumes/Seagate/Claudes/ATS` (the scripts find `config/`, `CV/`, `data/` from their own location). Only one automation at a time: do not start these while a scheduled run is going.
+```
+# pull: refresh career sites and job lists
+python3 ADP/01_Pull_Jobs/pull_adp_jobs.py --max-pages 10 --max-sites 120
+python3 ADP/01_Pull_Jobs/pull_adp_jobs.py --skip-crawl            # only re-read sites already in data/companies.txt
+
+# apply: dry run (default) fills every step and stops before Submit
+python3 ADP/02_Apply_Jobs/apply_adp_job.py --job https://myjobs.adp.com/<site>/cx/job-details/<id>
+python3 ADP/02_Apply_Jobs/apply_adp_job.py --links-file ADP/data/links_pulled.txt --max 15 --live --hard-stop-minutes 80
+python3 ADP/02_Apply_Jobs/apply_adp_job.py --job URL --live --retry   # also a job already marked applied
+
+# follow-up of applications ADP reported incomplete
+python3 ADP/03_Followup_Incomplete/followup_incomplete.py --days 3 --list-only   # only list them
+python3 ADP/03_Followup_Incomplete/followup_incomplete.py --days 3 --live --hard-stop-minutes 45
+```
+Options of `apply_adp_job.py`: `--job` (repeatable), `--from-links` (uses `Survey/links_adp.txt`), `--links-file`, `--max` (default 5), `--live`, `--retry`, `--hard-stop-minutes`. Options of `pull_adp_jobs.py`: `--skip-crawl`, `--max-pages` (Internet Archive pages, default 20), `--max-sites` (default 120). Options of `followup_incomplete.py`: `--days` (default 7), `--live`, `--list-only`, `--hard-stop-minutes`. Without `--live` the follow-up script runs `apply_adp_job.py` as a dry run on the listed links.
+
+## Files
+Scripts:
+- `01_Pull_Jobs/pull_adp_jobs.py`: career-site discovery plus job pull. Backup: `pull_adp_jobs.py.bak_20261209`.
+- `02_Apply_Jobs/apply_adp_job.py` (1148 lines): the apply flow. Backups: `.bak_20261209_restored`, `.bak_20261212`, `.broken_1024` (a broken copy kept for reference, not used).
+- `03_Followup_Incomplete/followup_incomplete.py`: reads ADP's "incomplete" emails and re-runs the apply script on them. Backup: `.bak_20261212`.
+- `_probe/`: one-off probe scripts used while building (`probe_adp*.py`, `cx*.py`, `emp*.py`, `stepbar.py`); output in `_probe/out/`. Not scheduled.
+
+Config used (shared, in `ATS/config` and `ATS/data`): `applicant.json`, `answers.json` (rules, with `abroad` answers), `search_terms.json` (`apply_title_keywords`, `apply_title_exclude`), `cover_letter.md`, `settings.json` (`human_pace`), `ats_credentials.json` (shared user id and password, gitignored), `email_config729.json` (Gmail app password, gitignored). Shared code: `shared/human.py`, `shared/otp.py`, `shared/llm_answer.py`, `shared/dns_pin.py` (resolves the ADP hosts through 1.1.1.1 / 8.8.8.8 because the home router's DNS fails intermittently).
+
+Data (`ADP/data/`):
+- `apply_results.jsonl`: one JSON row per job attempt (`job`, `live`, `company`, `title`, `status`, `error`, `step`, `finished`). 97 rows.
+- `companies.txt`: known ADP career-site names, cumulative. 769 lines.
+- `sites_read.json`: site -> last read time and job count (the oldest read site is read first).
+- `pulled_jobs.jsonl`: matching jobs with location. 789 lines.
+- `links_pulled.txt`: job-details URLs for `--links-file`, newest first, already applied removed. 772 lines.
+- `links_incomplete.txt`: links written by the follow-up step. 11 lines.
+- `live_batch.txt`, `live_batch2.txt`, `live5.txt`, `test3.txt`: hand-made URL lists from earlier tests. Not read by the scheduled runs.
+
+Logs: `ADP/logs/<yyyymmdd_hhmmss>/run.log` plus numbered step screenshots (`01_step1.png`, ...) for each apply run (71 run folders), and `ADP/logs/pull_adp.log` for the pull. Launcher log: `/Volumes/Seagate/Launchers/logs/scheduled_adp.log`.
+
+## How it works
+1. Pull (02:00). New `myjobs.adp.com/<site>/cx` site names come from the Internet Archive CDX index (plus `Survey/links_adp.txt`) into `data/companies.txt`. Each site's job-listing page is opened in a headless browser, the job-requisitions API request it makes is captured and repeated with `$top=500`, so one call returns every open job of the site. Jobs whose title passes the title filter are written to `pulled_jobs.jsonl` and `links_pulled.txt`; jobs already in `apply_results.jsonl` are removed.
+2. Follow-up (17:35, first). `followup_incomplete.py` searches Gmail (read-only IMAP, All Mail, last N days) for ADP mails saying "profile is incomplete", "Additional Information Needed", "More information is required" or "complete your application". It reads the job title from every ADP wording, matches each mail to a job by requisition number and title, never matches a mail without a title, skips titles excluded by the title filter, skips jobs submitted after the mail arrived, writes the rest to `links_incomplete.txt`, and runs `apply_adp_job.py --retry` on them. ADP resumes the saved application.
+3. Apply (17:35, then). For each link: open the job page, click Apply, enter the shared email, read the one-time code from Gmail (`shared/otp.py`), accept the Employer Privacy Policy, then go through the multi-step form on `recruiting.adp.com`. Each step fills known fields from `applicant.json`, uploads the CV, answers questions and clicks Next. Submit is clicked only with `--live`. A required field that stays empty, or a step that does not advance, stops the job with `needs_review` (and the step name is saved in `step`).
+4. Answer order for every question: `answers.json` rule, then DeepSeek (`shared/llm_answer.py`, from the CV and approved answers), then the option that keeps the application in consideration (user decision 2026-12-07: pick the option that maximises the chance of being considered). EEO answers are the user's own.
+5. Abroad answers: the job location (title and location block of the job page) decides India or abroad. Outside India the `abroad` part of a rule is merged in (for example authorized to work: Yes in India, No abroad; sponsorship: No in India, Yes abroad; salary in USD).
+6. Title filter: only titles that contain an `apply_title_keywords` entry and no `apply_title_exclude` entry are pulled or applied. `apply_title_exclude` was extended on 2026-12-12 (construction, civil, roofing, medical, clinical, nursing, funeral, music, household, safety director and others).
+7. Captcha: a visible captcha (reCAPTCHA, hCaptcha, Turnstile) before or at Submit is never solved; the job gets `captcha` or `captcha_at_submit` and is skipped.
+
+Answer rules added on 2026-12-12: "authorized to work ... without sponsorship" (Yes in India, No abroad); Phone Type = Mobile; "Mailing Address (Line 1/2)" filled from `applicant.json`; an "Other" source box = LinkedIn; "days of the week willing to work" ticks all days.
+
+## Rules it follows
+- Human pace from `config/settings.json` -> `human_pace`, via `shared/human.py`: 60-150 s between applications, 6-15 s between page loads / API reads, 3-7 s after each form step, 0.6-1.8 s before clicks, 60-140 ms per typed key.
+- At most 4 sign-in / one-time-code requests per site per hour (`signin_allowed`, counted across all runs, state in `data/site_blocks.json` and `data/signin_log.json`). On "too many attempts", HTTP 429 or a block page the site is paused for 45 minutes and the script stops for that site (`SiteBlocked`); no workaround.
+- One automation at a time (the waits listed under Schedule).
+- Marketing consent boxes and talent-community opt-ins are never ticked.
+- Captchas are never solved.
+- Alerts only at the end of a run (`ADP run finished: N applied`, and a skipped-run warning), sent through `shared.common.notify`, which uses the shared gate `/Volumes/Seagate/Claudes/shared/ntfy_gate.py`: conclusion messages only, one combined message per 2 hours to ntfy and Telegram, no "nothing to report" messages. ntfy itself is paused until 13 Dec 05:35; Telegram still works.
+- Jobs already in `apply_results.jsonl` are not applied to twice (except with `--retry`, used by the follow-up step).
+
+## Known issues / limits
+- Some ADP companies list follow-up "Tasks" in the career site after applying. These are not handled yet.
+- A dijit Country/State dropdown on some forms stays empty, so those jobs end as `needs_review`.
+- Most `needs_review` rows stop at "Preliminary Questions", "Select Source", "Contact Information" or "Application Form / Employment History", or have no step recorded (17 rows).
+- ADP can report an application as incomplete even after a "Thank you!" page; the `applied` count is therefore an upper bound until the follow-up step has run.
+- The home router's DNS fails for some ADP hosts; `shared/dns_pin.py` works around it, so a failure of 1.1.1.1 / 8.8.8.8 lookups also stops the run.
+- Needs the Seagate disk connected; the scripts exit with an error if `/Volumes/Seagate/Claudes/ATS/ADP` is missing.
+
+## History
+- 2026-12-07: user decision to choose the answer option that maximises the chance of being considered (comment in `apply_adp_job.py`).
+- 2026-12-09: first live runs (14 applied); `pull_adp_jobs.py` and `apply_adp_job.py` backed up (`.bak_20261209`, `.bak_20261209_restored`); DNS workaround `shared/dns_pin.py` added for the router; human-speed rule (AGENTS.md section 3) built in.
+- 2026-12-11: second live batch (11 applied).
+- 2026-12-12: `followup_incomplete.py` extended to all ADP wordings, titles read from every wording, untitled emails never matched, excluded titles skipped; follow-up added to the 17:35 run with a 45-minute hard stop inside an 80-minute total; new answer rules (authorized without sponsorship, Phone Type, Mailing Address lines, "Other" source = LinkedIn, all days of the week); title filter extended; abroad answers applied by job location; scheduled jobs skip while an Instagram event campaign runs.
