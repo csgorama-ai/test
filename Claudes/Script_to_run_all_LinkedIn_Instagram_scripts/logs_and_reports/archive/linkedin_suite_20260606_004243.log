@@ -1,0 +1,251 @@
+2026-06-06 00:42:43 - INFO - ============================================================
+2026-06-06 00:42:43 - INFO - 🚀 LinkedIn Suite Starting  (Z-edition)
+2026-06-06 00:42:43 - INFO -    Log: /Users/sandeepjain/Downloads/Claudes/Script_to_run_all_LinkedIn_Instagram_scripts/logs_and_reports/linkedin_suite_20260606_004243.log
+2026-06-06 00:42:43 - INFO -   AI provider : NVIDIA NIM (meta/llama-3.3-70b-instruct)
+2026-06-06 00:42:43 - INFO -   Keys folder : /Users/sandeepjain/Downloads/Claudes/nvidia_keys
+2026-06-06 00:42:43 - INFO -   Keys pool   : 30 file(s) — key1.json, key10.json, key11.json, key12.json, key13.json, key14.json, key15.json, key16.json, key17.json, key18.json, key19.json, key2.json, key20.json, key21.json, key22.json, key23.json, key24.json, key25.json, key26.json, key27.json, key28.json, key29.json, key3.json, key30.json, key4.json, key5.json, key6.json, key7.json, key8.json, key9.json
+2026-06-06 00:42:43 - INFO - ============================================================
+2026-06-06 00:42:59 - INFO -   Tasks selected: Comment=True TPO-Comment=True Fundraising-Comment=True Congratulate=False Likes=False Post=False Instagram=False
+2026-06-06 00:42:59 - INFO - 
+🔍 Scanning open windows for LinkedIn (or Instagram)...
+2026-06-06 00:42:59 - INFO -   Scanning 16 open windows...
+2026-06-06 00:42:59 - INFO -   🔍 Found LinkedIn Firefox window: 'Feed | LinkedIn — Mozilla Firefox'
+2026-06-06 00:43:00 - INFO -   ✅ LinkedIn window brought to front
+2026-06-06 00:43:00 - INFO - 
+🔌 Attaching Selenium to existing Firefox (Marionette port 2828)...
+2026-06-06 00:43:00 - INFO - ====== WebDriver manager ======
+2026-06-06 00:43:02 - INFO - Get LATEST geckodriver version for 151.0 firefox
+2026-06-06 00:43:03 - INFO - Get LATEST geckodriver version for 151.0 firefox
+2026-06-06 00:43:03 - INFO - Driver [C:\Users\HP\.wdm\drivers\geckodriver\win64\v0.37.0\geckodriver.exe] found in cache
+2026-06-06 00:43:03 - INFO -   Trying port 2828...
+2026-06-06 00:43:06 - INFO -   ✓ Attached to existing Firefox (port 2828)
+2026-06-06 00:43:06 - INFO - 
+🔐 Verifying LinkedIn session...
+2026-06-06 00:43:06 - INFO -   ✓ Session OK — current page: https://www.linkedin.com/feed/
+2026-06-06 00:43:06 - INFO - 
+============================================================
+2026-06-06 00:43:06 - INFO - 🤖 TASK 1: AI Comment on Advocate Post
+2026-06-06 00:43:06 - INFO - ============================================================
+2026-06-06 00:43:06 - INFO - NVIDIA key selected: key10.json model=meta/llama-3.3-70b-instruct
+2026-06-06 00:43:17 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-06 00:43:17 - INFO -   🧠 AI augmented keyword: 'advocate criminal delhi' -> 'criminal lawyer delhi'
+2026-06-06 00:43:17 - INFO -   🔑 Keyword: criminal lawyer delhi
+2026-06-06 00:43:27 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=criminal%20lawyer%20delhi&origin=SWITCH_SEARCH_VERTICAL&sortBy=%22date_posted%22
+2026-06-06 00:43:27 - INFO -   Title: Search | LinkedIn
+2026-06-06 00:44:19 - INFO -   🎲 Random pre-scroll: 2 page(s) (max 6)
+2026-06-06 00:44:27 - INFO -   Found 3 posts after scroll
+2026-06-06 00:44:27 - INFO -   🕐 Hour offset: 0
+2026-06-06 00:44:33 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/feed/update/urn:li:groupPost:1927070-746873383758637875
+2026-06-06 00:44:39 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/criminallawyerdelhi-legaladvicedelhi-knowyourrigh
+2026-06-06 00:44:45 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/pal-b-8212b5272_loeg-people-employees-share-74686
+2026-06-06 00:44:45 - INFO -   3 candidate(s) queued
+2026-06-06 00:44:45 - INFO - 
+  🔗 https://www.linkedin.com/feed/update/urn:li:groupPost:1927070-7468733837586378753/
+2026-06-06 00:44:55 - INFO -   📂 Comment mode: advocate
+2026-06-06 00:44:55 - INFO - NVIDIA key selected: key5.json model=meta/llama-3.3-70b-instruct
+2026-06-06 00:45:02 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-06 00:45:02 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: key5.json
+2026-06-06 00:45:02 - INFO - NVIDIA key selected: key10.json model=meta/llama-3.3-70b-instruct
+2026-06-06 00:45:03 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-06 00:45:03 - INFO -   🧪 Comment validation (AI, key=key10.json): PASS
+2026-06-06 00:45:03 - INFO -   ✅ Comment approved for posting (attempt 1)
+2026-06-06 00:45:03 - INFO -   💬 Comment: The complexities of family relationships and the potential for external influences to hinder the mediation process are indeed challenges that courts and legal practitioners face in matrimonial matters. It is crucial for all parties involved to approach these situations with sensitivity and a commitment to evidence-based decision-making, rather than relying on assumptions or emotional appeals.
+2026-06-06 00:45:04 - WARNING -   🚫 Comments are turned off on this post — skipping
+2026-06-06 00:45:04 - WARNING -   Could not open comments
+2026-06-06 00:45:04 - INFO - 
+  🔗 https://www.linkedin.com/posts/criminallawyerdelhi-legaladvicedelhi-knowyourrights-share-7468668450157084672-PRSW/
+2026-06-06 00:45:14 - INFO -   📂 Comment mode: advocate
+2026-06-06 00:45:14 - INFO - NVIDIA key selected: key2.json model=meta/llama-3.3-70b-instruct
+2026-06-06 00:45:29 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-06 00:45:29 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: key2.json
+2026-06-06 00:45:29 - INFO - NVIDIA key selected: key24.json model=meta/llama-3.3-70b-instruct
+2026-06-06 00:45:30 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-06 00:45:30 - INFO -   🧪 Comment validation (AI, key=key24.json): PASS
+2026-06-06 00:45:30 - INFO -   ✅ Comment approved for posting (attempt 1)
+2026-06-06 00:45:30 - INFO -   💬 Comment: The nuances of arrest procedures under Indian law are often misunderstood, and it's crucial for both citizens and practitioners to be aware of the specific rights and protocols in place, particularly regarding cognizable offences. Timely legal advice can indeed be pivotal in navigating such situations effectively.
+2026-06-06 00:45:31 - INFO -   ✅ Comment box already visible — focusing
+2026-06-06 00:45:39 - INFO -   ✍️  Typed via clipboard paste (315 chars)
+2026-06-06 00:45:42 - INFO -   🎯 Submit btn found via DOM traversal (S0)
+2026-06-06 00:45:45 - INFO -   🖱️  Clicked submit button
+2026-06-06 00:45:48 - INFO -   ✅ Comment box cleared — submission confirmed
+2026-06-06 00:45:51 - INFO -   🎉 Comment posted! (1/4)
+2026-06-06 00:46:05 - INFO - 
+  🔗 https://www.linkedin.com/posts/pal-b-8212b5272_loeg-people-employees-share-7468621623605055488-FByz/
+2026-06-06 00:46:15 - INFO -   📂 Comment mode: advocate
+2026-06-06 00:46:15 - INFO - NVIDIA key selected: key20.json model=meta/llama-3.3-70b-instruct
+2026-06-06 00:46:35 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-06 00:46:35 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: key20.json
+2026-06-06 00:46:35 - INFO - NVIDIA key selected: key29.json model=meta/llama-3.3-70b-instruct
+2026-06-06 00:47:07 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-06 00:47:07 - INFO -   🧪 Comment validation (AI, key=key29.json): PASS
+2026-06-06 00:47:07 - INFO -   ✅ Comment approved for posting (attempt 1)
+2026-06-06 00:47:07 - INFO -   💬 Comment: The intersection of technology and the judiciary raises critical questions about the integrity of evidence and the potential for manipulation, highlighting the need for robust safeguards to ensure the accuracy and reliability of digital records in court proceedings. As we consider the role of AI in legal procedures, it's essential to prioritize transparency, accountability, and the protection of individual rights to prevent the misuse of technology in the pursuit of justice.
+2026-06-06 00:47:07 - WARNING -   🚫 Comments are turned off on this post — skipping
+2026-06-06 00:47:08 - WARNING -   Could not open comments
+2026-06-06 00:47:08 - INFO -   Finished run. Total comments posted: 1
+2026-06-06 00:47:11 - INFO - NVIDIA key selected: key13.json model=meta/llama-3.3-70b-instruct
+2026-06-06 00:47:17 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-06 00:47:17 - INFO -   🧠 AI augmented keyword: 'training & placement office tpo college placements india' -> 'campus recruitment india'
+2026-06-06 00:47:17 - INFO -   🔑 TPO Keyword: campus recruitment india
+2026-06-06 00:47:17 - INFO - 
+============================================================
+2026-06-06 00:47:17 - INFO - 🎓 TASK 1B: AI Comment on TPO Post
+2026-06-06 00:47:17 - INFO - ============================================================
+2026-06-06 00:47:26 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=campus%20recruitment%20india&origin=SWITCH_SEARCH_VERTICAL&sortBy=%22date_posted%22
+2026-06-06 00:47:26 - INFO -   Title: Search | LinkedIn
+2026-06-06 00:48:19 - INFO -   🎲 Random pre-scroll: 5 page(s) (max 6)
+2026-06-06 00:48:41 - INFO -   Found 6 posts after scroll
+2026-06-06 00:48:41 - INFO -   🕐 Hour offset: 0
+2026-06-06 00:48:46 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/amitji1989_smarthire-hiring-startupindia-share-74
+2026-06-06 00:48:52 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/leela-susmitha-kodavalla-397a7739b_aincat2026-nau
+2026-06-06 00:48:58 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/amarjeet-kaur-b4b08025a_hiring-idfcfirstbank-bank
+2026-06-06 00:49:03 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/durgam-karthik-a319b3191_vendorpartnership-staffi
+2026-06-06 00:49:09 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/vendorpartnership-staffingpartner-freelancerecrui
+2026-06-06 00:49:15 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/jeel-dave-b9976935b_tcs-tcsnqt-campusplacement-ug
+2026-06-06 00:49:15 - INFO -   4 candidate(s) queued
+2026-06-06 00:49:15 - INFO - 
+  🔗 https://www.linkedin.com/posts/amitji1989_smarthire-hiring-startupindia-share-7468726439824146432-MNnn/
+2026-06-06 00:49:25 - INFO - NVIDIA key selected: key21.json model=meta/llama-3.3-70b-instruct
+2026-06-06 00:49:30 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-06 00:49:30 - INFO -   🧪 Comment validation (AI, key=key21.json): FAIL — lacks specific relevance to the hiring opportunities mentioned in the post.
+2026-06-06 00:49:30 - WARNING -   ⚠️  Hiring comment failed validation: lacks specific relevance to the hiring opportunities mentioned in the post.
+2026-06-06 00:49:30 - INFO -   📂 Comment mode: tpo
+2026-06-06 00:49:30 - INFO - NVIDIA key selected: key25.json model=meta/llama-3.3-70b-instruct
+2026-06-06 00:49:41 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-06 00:49:41 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: key25.json
+2026-06-06 00:49:41 - INFO - NVIDIA key selected: key29.json model=meta/llama-3.3-70b-instruct
+2026-06-06 00:49:44 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-06 00:49:44 - INFO -   🧪 Comment validation (AI, key=key29.json): PASS
+2026-06-06 00:49:44 - INFO -   ✅ Comment approved for posting (attempt 1)
+2026-06-06 00:49:44 - INFO -   💬 Comment: Exciting times ahead for our students as innovative platforms like SmartHire revolutionize the hiring landscape in India, bridging the gap between talent and opportunity. This is a fantastic chance for them to leverage cutting-edge technology and networking to kickstart their careers.
+2026-06-06 00:49:44 - INFO -   ✅ Comment box already visible — focusing
+2026-06-06 00:49:52 - INFO -   ✍️  Typed via clipboard paste (285 chars)
+2026-06-06 00:49:56 - INFO -   🎯 Submit btn found via DOM traversal (S0)
+2026-06-06 00:49:58 - INFO -   🖱️  Clicked submit button
+2026-06-06 00:50:03 - INFO -   ✅ Comment box cleared — submission confirmed
+2026-06-06 00:50:05 - INFO -   🎉 Comment posted! (1/4)
+2026-06-06 00:50:19 - INFO - 
+  🔗 https://www.linkedin.com/posts/leela-susmitha-kodavalla-397a7739b_aincat2026-naukricampus-aptitudetest-share-7468711072133345280-g3cq/
+2026-06-06 00:50:29 - INFO - NVIDIA key selected: key16.json model=meta/llama-3.3-70b-instruct
+2026-06-06 00:51:05 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-06 00:51:05 - INFO -   🧪 Comment validation (AI, key=key16.json): FAIL — promotion.
+2026-06-06 00:51:05 - WARNING -   ⚠️  Hiring comment failed validation: promotion.
+2026-06-06 00:51:05 - INFO -   📂 Comment mode: tpo
+2026-06-06 00:51:05 - INFO - NVIDIA key selected: key22.json model=meta/llama-3.3-70b-instruct
+2026-06-06 00:51:23 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-06 00:51:23 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: key22.json
+2026-06-06 00:51:23 - INFO - NVIDIA key selected: key14.json model=meta/llama-3.3-70b-instruct
+2026-06-06 00:51:31 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-06 00:51:31 - INFO -   🧪 Comment validation (AI, key=key14.json): FAIL — promotion and unrelated to the post topic, focusing on expanding the commenter's network rather than engaging with the AINCAT 2026 experience.
+2026-06-06 00:51:31 - WARNING -   ↳ Rejected draft: Excited to expand my network and hoping this post catches the attention of potential collaborators and like-minded professionals. By sharing my AINCAT 2026 expe...
+2026-06-06 00:51:31 - INFO - NVIDIA key selected: key20.json model=meta/llama-3.3-70b-instruct
+2026-06-06 00:51:36 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-06 00:51:36 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: key20.json
+2026-06-06 00:51:36 - INFO - NVIDIA key selected: key6.json model=meta/llama-3.3-70b-instruct
+2026-06-06 00:51:38 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-06 00:51:38 - INFO -   🧪 Comment validation (AI, key=key6.json): PASS
+2026-06-06 00:51:38 - INFO -   ✅ Comment approved for posting (attempt 2)
+2026-06-06 00:51:38 - INFO -   💬 Comment: Congratulations on successfully participating in AINCAT 2026, it's great that you had the opportunity to assess and evaluate your skills on a national platform. This experience will undoubtedly help you identify areas of strength and improvement, setting you up for future success.
+2026-06-06 00:51:38 - INFO -   ✅ Comment box already visible — focusing
+2026-06-06 00:51:47 - INFO -   ✍️  Typed via clipboard paste (281 chars)
+2026-06-06 00:51:50 - INFO -   🎯 Submit btn found via DOM traversal (S0)
+2026-06-06 00:51:52 - INFO -   🖱️  Clicked submit button
+2026-06-06 00:51:56 - INFO -   ✅ Comment box cleared — submission confirmed
+2026-06-06 00:51:59 - INFO -   🎉 Comment posted! (2/4)
+2026-06-06 00:52:13 - INFO - 
+  🔗 https://www.linkedin.com/posts/amarjeet-kaur-b4b08025a_hiring-idfcfirstbank-bankingjobs-share-7468709130502037504-3BM9/
+2026-06-06 00:52:23 - INFO - NVIDIA key selected: key18.json model=meta/llama-3.3-70b-instruct
+2026-06-06 00:52:25 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-06 00:52:25 - INFO -   🧪 Comment validation (AI, key=key18.json): FAIL — lacks specific relevance to the hiring opportunity or the Elevate Program.
+2026-06-06 00:52:25 - WARNING -   ⚠️  Hiring comment failed validation: lacks specific relevance to the hiring opportunity or the Elevate Program.
+2026-06-06 00:52:25 - INFO -   📂 Comment mode: tpo
+2026-06-06 00:52:25 - INFO - NVIDIA key selected: key12.json model=meta/llama-3.3-70b-instruct
+2026-06-06 00:52:28 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-06 00:52:28 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: key12.json
+2026-06-06 00:52:28 - INFO - NVIDIA key selected: key29.json model=meta/llama-3.3-70b-instruct
+2026-06-06 00:52:49 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-06 00:52:49 - INFO -   🧪 Comment validation (AI, key=key29.json): PASS
+2026-06-06 00:52:49 - INFO -   ✅ Comment approved for posting (attempt 1)
+2026-06-06 00:52:49 - INFO -   💬 Comment: Exciting career opportunities are now within reach for our students, thanks to IDFC FIRST Bank's Elevate Program, offering a chance to kickstart their journey in the banking sector with comprehensive training and a competitive package. This is a great chance for young graduates to launch their careers with a renowned institution.
+2026-06-06 00:52:50 - INFO -   ✅ Comment box already visible — focusing
+2026-06-06 00:52:58 - INFO -   ✍️  Typed via clipboard paste (331 chars)
+2026-06-06 00:53:01 - INFO -   🎯 Submit btn found via DOM traversal (S0)
+2026-06-06 00:53:03 - INFO -   🖱️  Clicked submit button
+2026-06-06 00:53:08 - INFO -   ✅ Comment box cleared — submission confirmed
+2026-06-06 00:53:11 - INFO -   🎉 Comment posted! (3/4)
+2026-06-06 00:53:25 - INFO - 
+  🔗 https://www.linkedin.com/posts/durgam-karthik-a319b3191_vendorpartnership-staffingpartner-freelancerecruiter-share-7468705587682521088-b1vU/
+2026-06-06 00:53:35 - INFO - NVIDIA key selected: key17.json model=meta/llama-3.3-70b-instruct
+2026-06-06 00:53:47 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-06 00:53:47 - INFO -   🧪 Comment validation (AI, key=key17.json): FAIL — lacks direct relevance and specificity to the hiring partnership opportunity.
+2026-06-06 00:53:47 - WARNING -   ⚠️  Hiring comment failed validation: lacks direct relevance and specificity to the hiring partnership opportunity.
+2026-06-06 00:53:47 - INFO -   📂 Comment mode: tpo
+2026-06-06 00:53:47 - INFO - NVIDIA key selected: key10.json model=meta/llama-3.3-70b-instruct
+2026-06-06 00:53:49 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-06 00:53:49 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: key10.json
+2026-06-06 00:53:49 - INFO - NVIDIA key selected: key24.json model=meta/llama-3.3-70b-instruct
+2026-06-06 00:54:10 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-06 00:54:10 - INFO -   🧪 Comment validation (AI, key=key24.json): PASS
+2026-06-06 00:54:10 - INFO -   ✅ Comment approved for posting (attempt 1)
+2026-06-06 00:54:10 - INFO -   💬 Comment: Exciting opportunities await our students through this strategic partnership with BK Nexus Enterprises, enhancing their employability prospects. By collaborating with BK Nexus, we can unlock new avenues for our students to thrive in their careers.
+2026-06-06 00:54:10 - INFO -   ✅ Comment box already visible — focusing
+2026-06-06 00:54:18 - INFO -   ✍️  Typed via clipboard paste (247 chars)
+2026-06-06 00:54:21 - INFO -   🎯 Submit btn found via DOM traversal (S0)
+2026-06-06 00:54:24 - INFO -   🖱️  Clicked submit button
+2026-06-06 00:54:28 - INFO -   ✅ Comment box cleared — submission confirmed
+2026-06-06 00:54:31 - INFO -   🎉 Comment posted! (4/4)
+2026-06-06 00:54:35 - INFO - 
+============================================================
+2026-06-06 00:54:35 - INFO - 💰 TASK 1C: AI Comment on Fund Raising
+2026-06-06 00:54:35 - INFO - ============================================================
+2026-06-06 00:54:46 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=startup%20funding&origin=SWITCH_SEARCH_VERTICAL
+2026-06-06 00:54:46 - INFO -   Title: Search | LinkedIn
+2026-06-06 00:55:40 - INFO -   🎲 Random pre-scroll: 2 page(s) (max 5)
+2026-06-06 00:55:46 - INFO -   Found 6 posts after scroll
+2026-06-06 00:55:46 - INFO -   🎲 Post order shuffled for random selection
+2026-06-06 00:55:52 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/zaavianhashim_startupstrategy-vcfunding-entrepren
+2026-06-06 00:55:58 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/jehanzebsultan_after-reviewing-more-than-1100-sta
+2026-06-06 00:56:03 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/im-divya-soni_startups-founders-venturecapital-ug
+2026-06-06 00:56:09 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/mehak-brand-designer_opentowork-freelancedesigner
+2026-06-06 00:56:15 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/startups-founders-innovation-ugcPost-746805872820
+2026-06-06 00:56:20 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/saffia-yasmeen-04a32b22a_what-founders-can-expect
+2026-06-06 00:56:20 - INFO -   🎲 Random pick: 1 post(s) from 1 eligible (not top-of-feed)
+2026-06-06 00:56:20 - INFO -   1 candidate(s) queued
+2026-06-06 00:56:20 - INFO - 
+  🔗 https://www.linkedin.com/posts/mehak-brand-designer_opentowork-freelancedesigner-pitchdeckdesign-ugcPost-7468582810279370752-8b8I/
+2026-06-06 00:56:29 - INFO -   📂 Comment mode: fundraising
+2026-06-06 00:56:30 - INFO - NVIDIA key selected: key19.json model=meta/llama-3.3-70b-instruct
+2026-06-06 00:56:32 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-06 00:56:32 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: key19.json
+2026-06-06 00:56:32 - INFO - NVIDIA key selected: key17.json model=meta/llama-3.3-70b-instruct
+2026-06-06 00:56:34 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-06 00:56:34 - INFO -   🧪 Comment validation (AI, key=key17.json): PASS
+2026-06-06 00:56:34 - INFO -   ✅ Comment approved for posting (attempt 1)
+2026-06-06 00:56:34 - INFO -   💬 Comment: A well-crafted pitch deck can indeed make all the difference in securing funding, as it's not just about showcasing your product, but about clearly communicating your vision, traction, and potential to investors. By focusing on the problem, market opportunity, and why now, founders can create a compelling narrative that resonates with investors and sets their startup up for success.
+2026-06-06 00:56:42 - INFO -   🖱️  Clicking Comment action button (label='2 comments on mehak designer’s post')
+2026-06-06 00:56:46 - INFO -   🖱️  Clicking Comment action button (label='2 comments on mehak designer’s post')
+2026-06-06 00:56:51 - INFO -   🖱️  Clicking Comment action button (label='comment')
+2026-06-06 00:56:55 - INFO -   🖱️  Clicking Comment action button (label='comment')
+2026-06-06 00:56:59 - INFO -   🖱️  Clicking Comment action button (label='comment')
+2026-06-06 00:57:02 - INFO -   🖱️  Clicking Comment action button (label='comment')
+2026-06-06 00:57:06 - WARNING -   ⚠️  No comment box found after all strategies
+2026-06-06 00:57:06 - WARNING -   Could not open comments
+2026-06-06 00:57:06 - INFO -   Finished run. Total comments posted: 0
+2026-06-06 00:57:11 - INFO - 
+============================================================
+2026-06-06 00:57:11 - INFO - 📋 SUITE SUMMARY
+2026-06-06 00:57:11 - INFO - ============================================================
+2026-06-06 00:57:11 - INFO -   Task 1  — AI Comment (Advocate) : ✅ Posted
+2026-06-06 00:57:11 - INFO -   Task 1B — AI Comment (TPO)      : ✅ Posted
+2026-06-06 00:57:11 - INFO -   Task 1C — AI Comment (Fundraise): ❌ None
+2026-06-06 00:57:11 - INFO -   Task 2  — Congratulate          : ⏭ Skipped
+2026-06-06 00:57:11 - INFO -   Task 3  — Likes                 : ⏭ Skipped
+2026-06-06 00:57:11 - INFO -   Task 4  — Post                  : ⏭ Skipped
+2026-06-06 00:57:11 - INFO -   Task 7  — Instagram             : ⏭ Skipped
+2026-06-06 00:57:11 - INFO -   NVIDIA keys used      : key10.json, key12.json, key13.json, key14.json, key16.json, key17.json, key18.json, key19.json, key2.json, key20.json, key21.json, key22.json, key24.json, key25.json, key29.json, key5.json, key6.json
+2026-06-06 00:57:11 - INFO -   Log saved to          : /Users/sandeepjain/Downloads/Claudes/Script_to_run_all_LinkedIn_Instagram_scripts/logs_and_reports/linkedin_suite_20260606_004243.log
+2026-06-06 00:57:11 - INFO - ============================================================
+2026-06-06 00:57:13 - INFO - ✓ Selenium session closed
+2026-06-06 00:57:13 - INFO -   Sent close signal to Firefox window
+2026-06-06 00:57:14 - INFO - ✓ Browser closed
+2026-06-06 00:57:14 - INFO - 👋 Suite finished. Goodbye!

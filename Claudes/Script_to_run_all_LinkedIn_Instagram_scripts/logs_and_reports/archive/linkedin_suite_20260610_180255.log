@@ -1,0 +1,259 @@
+2026-06-10 18:02:55 - INFO - ============================================================
+2026-06-10 18:02:55 - INFO - 🚀 LinkedIn Suite Starting  (Z-edition)
+2026-06-10 18:02:55 - INFO -    Log: /Users/sandeepjain/Downloads/Claudes/Script_to_run_all_LinkedIn_Instagram_scripts/logs_and_reports/linkedin_suite_20260610_180255.log
+2026-06-10 18:02:55 - INFO -   AI provider : NVIDIA NIM (meta/llama-3.3-70b-instruct)
+2026-06-10 18:02:55 - INFO -   Keys folder : /Users/sandeepjain/Downloads/Claudes/nvidia_keys
+2026-06-10 18:02:55 - INFO -   Keys pool   : 30 file(s) — key1.json, key10.json, key11.json, key12.json, key13.json, key14.json, key15.json, key16.json, key17.json, key18.json, key19.json, key2.json, key20.json, key21.json, key22.json, key23.json, key24.json, key25.json, key26.json, key27.json, key28.json, key29.json, key3.json, key30.json, key4.json, key5.json, key6.json, key7.json, key8.json, key9.json
+2026-06-10 18:02:55 - INFO - ============================================================
+2026-06-10 18:02:56 - INFO -   Firefox PIDs: {'15256', '3604', '8144', '18904', '23936', '11892', '14012', '12892', '11332', '14468', '16888', '4452', '24152', '8716', '14216', '15524', '22376'}
+2026-06-10 18:02:56 - INFO -   Firefox listening ports: [2828]
+2026-06-10 18:03:04 - INFO -   Tasks selected: Comment=False TPO-Comment=False Fundraising-Comment=False Seed-Funding-Comment=True Congratulate=False Likes=False Post=False Instagram=False
+2026-06-10 18:03:04 - INFO - 
+🔍 Scanning open windows for LinkedIn (or Instagram)...
+2026-06-10 18:03:04 - INFO -   Scanning 13 open windows...
+2026-06-10 18:03:04 - INFO -   🔍 Found LinkedIn Firefox window: 'Feed | LinkedIn — Mozilla Firefox'
+2026-06-10 18:03:05 - INFO -   ✅ LinkedIn window brought to front
+2026-06-10 18:03:05 - INFO - 
+🔌 Attaching Selenium to existing Firefox (Marionette port 2828)...
+2026-06-10 18:03:05 - INFO - ====== WebDriver manager ======
+2026-06-10 18:03:06 - INFO - Get LATEST geckodriver version for 151.0 firefox
+2026-06-10 18:03:07 - INFO - Get LATEST geckodriver version for 151.0 firefox
+2026-06-10 18:03:07 - INFO - Driver [C:\Users\HP\.wdm\drivers\geckodriver\win64\v0.37.0\geckodriver.exe] found in cache
+2026-06-10 18:03:07 - INFO -   Trying port 2828...
+2026-06-10 18:03:17 - INFO -   ✓ Attached to existing Firefox (port 2828)
+2026-06-10 18:03:17 - INFO - 
+🔐 Verifying LinkedIn session...
+2026-06-10 18:03:17 - INFO -   ✓ Session OK — current page: https://www.linkedin.com/feed/
+2026-06-10 18:03:17 - INFO - NVIDIA key selected: key27.json model=meta/llama-3.3-70b-instruct
+2026-06-10 18:03:29 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 18:03:29 - INFO -   🧠 AI generated seed funding keyword: 'early stage venture financing'
+2026-06-10 18:03:29 - INFO - 
+============================================================
+2026-06-10 18:03:29 - INFO - 🌱 TASK 1D: AI Comment on Seed Funding (Search 1/4)
+2026-06-10 18:03:29 - INFO - ============================================================
+2026-06-10 18:03:40 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=early%20stage%20venture%20financing&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 18:03:40 - INFO -   Title: Search | LinkedIn
+2026-06-10 18:04:34 - INFO -   🎲 Random pre-scroll: 2 page(s) (max 5)
+2026-06-10 18:04:40 - INFO -   Found 6 posts after scroll
+2026-06-10 18:04:40 - INFO -   🎲 Post order shuffled for random selection
+2026-06-10 18:04:46 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/saurav-dhakal_venturecapital-startupfunding-fundr
+2026-06-10 18:04:51 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/startupfunding-indianstartups-venturecapital-ugcP
+2026-06-10 18:04:56 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/akshat-trivedi_venturedebt-d2cindia-venturecapita
+2026-06-10 18:05:02 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/gagan-chaurasia_startupindia-indianstartups-start
+2026-06-10 18:05:07 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/sanjeev-jain-62314b284_we-propose-a-structured-an
+2026-06-10 18:05:12 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/zaavianhashim_startupstrategy-vcfunding-entrepren
+2026-06-10 18:05:12 - INFO -   0 candidate(s) queued
+2026-06-10 18:05:12 - INFO - NVIDIA key selected: key6.json model=meta/llama-3.3-70b-instruct
+2026-06-10 18:05:18 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 18:05:18 - INFO -   🧠 AI generated seed funding keyword: 'early stage venture funding'
+2026-06-10 18:05:18 - INFO -   🔄 Pool exhausted — retry 1: trying new keyword...
+2026-06-10 18:05:26 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=early%20stage%20venture%20funding&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 18:05:26 - INFO -   Title: Search | LinkedIn
+2026-06-10 18:05:32 - INFO -   Found 6 posts on retry keyword
+2026-06-10 18:05:38 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/agnikhil_rtih-sidbi-andhrapradesh-ugcPost-7460173
+2026-06-10 18:05:43 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/startupfunding-indianstartups-venturecapital-ugcP
+2026-06-10 18:05:49 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/er-veer-singh-549380245_startup-angelinvestor-fun
+2026-06-10 18:05:54 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/ca-ankit-kaushik-86427b31_financialmodeling-start
+2026-06-10 18:06:00 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/vipulpandit_startupindia-indianstartups-funding-s
+2026-06-10 18:06:05 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/satyendra-kumar-singh-business-mentor-career-stra
+2026-06-10 18:06:05 - INFO -   0 candidate(s) after retry
+2026-06-10 18:06:05 - INFO - NVIDIA key selected: key9.json model=meta/llama-3.3-70b-instruct
+2026-06-10 18:06:06 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 403 Forbidden"
+2026-06-10 18:06:06 - WARNING -   ⚠️ AI keyword generation failed: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authorization failed'}
+2026-06-10 18:06:06 - INFO -   🔄 Pool exhausted — retry 2: trying new keyword...
+2026-06-10 18:06:13 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=seed%20round&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 18:06:13 - INFO -   Title: Search | LinkedIn
+2026-06-10 18:06:15 - INFO -   Found 6 posts on retry keyword
+2026-06-10 18:06:21 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/sandeep-sharma-341419172_attention-early-stage-fo
+2026-06-10 18:06:26 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/kdiaz1_contentstrategy-socialmedia-creatoreconomy
+2026-06-10 18:06:32 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/ninadkarpe_artificialintelligence-ai-ugcPost-7455
+2026-06-10 18:06:37 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/etiennefrelechoz_last-year-i-was-setting-up-hubsp
+2026-06-10 18:06:46 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/amitashu07_were-not-hiring-for-a-sales-queue-were
+2026-06-10 18:06:46 - INFO -   1 candidate(s) after retry
+2026-06-10 18:06:46 - INFO - 
+  🔗 https://www.linkedin.com/posts/etiennefrelechoz_last-year-i-was-setting-up-hubspot-for-fonioais-ugcPost-7469823518852116480-Hy0i/
+2026-06-10 18:06:58 - INFO -   📂 Comment mode: fundraising
+2026-06-10 18:06:58 - INFO - NVIDIA key selected: key25.json model=meta/llama-3.3-70b-instruct
+2026-06-10 18:07:01 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 18:07:01 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: key25.json
+2026-06-10 18:07:01 - INFO - NVIDIA key selected: key8.json model=meta/llama-3.3-70b-instruct
+2026-06-10 18:07:07 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 18:07:07 - INFO -   🧪 Comment validation (AI, key=key8.json): PASS
+2026-06-10 18:07:07 - INFO -   ✅ Comment approved for posting (attempt 1)
+2026-06-10 18:07:07 - INFO -   💬 Comment: Huge milestone for fonio.ai, and what stands out is their focus on profitability before raising, which is a testament to their strong fundamentals and a rarity in the startup ecosystem. This approach not only de-risks the business but also gives them a strong negotiating position with investors.
+2026-06-10 18:07:10 - INFO -   ✅ Comment box already visible — focusing
+2026-06-10 18:07:18 - INFO -   ✍️  Typed via clipboard paste (296 chars)
+2026-06-10 18:07:22 - INFO -   🎯 Submit btn found via DOM traversal (S0)
+2026-06-10 18:07:25 - INFO -   🖱️  Clicked submit button
+2026-06-10 18:07:28 - INFO -   ✅ Comment box cleared — submission confirmed
+2026-06-10 18:07:31 - INFO -   🎉 Comment posted! (1/1)
+2026-06-10 18:07:32 - INFO -   ⏳ Waiting to post additional referral comment...
+2026-06-10 18:07:40 - INFO -   ✅ Comment box already visible — focusing
+2026-06-10 18:07:46 - INFO -   ✍️  Typed via clipboard paste (112 chars)
+2026-06-10 18:07:50 - INFO -   🎯 Submit btn found via DOM traversal (S0)
+2026-06-10 18:07:52 - INFO -   🖱️  Clicked submit button
+2026-06-10 18:07:56 - INFO -   ✅ Comment box cleared — submission confirmed
+2026-06-10 18:07:59 - INFO -   🎉 Additional pre-seed Ed-Tech referral comment posted successfully!
+2026-06-10 18:08:02 - INFO - NVIDIA key selected: key2.json model=meta/llama-3.3-70b-instruct
+2026-06-10 18:08:12 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 18:08:12 - INFO -   🧠 AI generated seed funding keyword: 'early stage venture funding'
+2026-06-10 18:08:12 - INFO - 
+============================================================
+2026-06-10 18:08:12 - INFO - 🌱 TASK 1D: AI Comment on Seed Funding (Search 2/4)
+2026-06-10 18:08:12 - INFO - ============================================================
+2026-06-10 18:08:21 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=early%20stage%20venture%20funding&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 18:08:21 - INFO -   Title: Search | LinkedIn
+2026-06-10 18:09:12 - INFO -   🎲 Random pre-scroll: 3 page(s) (max 5)
+2026-06-10 18:09:24 - INFO -   Found 6 posts after scroll
+2026-06-10 18:09:24 - INFO -   🎲 Post order shuffled for random selection
+2026-06-10 18:09:30 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/vipulpandit_startupindia-indianstartups-funding-s
+2026-06-10 18:09:35 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/startupfunding-indianstartups-venturecapital-ugcP
+2026-06-10 18:09:41 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/satyendra-kumar-singh-business-mentor-career-stra
+2026-06-10 18:09:46 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/agnikhil_rtih-sidbi-andhrapradesh-ugcPost-7460173
+2026-06-10 18:09:51 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/ca-ankit-kaushik-86427b31_financialmodeling-start
+2026-06-10 18:09:57 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/er-veer-singh-549380245_startup-angelinvestor-fun
+2026-06-10 18:09:57 - INFO -   0 candidate(s) queued
+2026-06-10 18:09:57 - INFO - NVIDIA key selected: key19.json model=meta/llama-3.3-70b-instruct
+2026-06-10 18:09:58 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 18:09:58 - INFO -   🧠 AI generated seed funding keyword: 'early stage venture financing'
+2026-06-10 18:09:58 - INFO -   🔄 Pool exhausted — retry 1: trying new keyword...
+2026-06-10 18:10:06 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=early%20stage%20venture%20financing&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 18:10:06 - INFO -   Title: Search | LinkedIn
+2026-06-10 18:10:08 - INFO -   Found 6 posts on retry keyword
+2026-06-10 18:10:14 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/sanjeev-jain-62314b284_we-propose-a-structured-an
+2026-06-10 18:10:20 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/zaavianhashim_startupstrategy-vcfunding-entrepren
+2026-06-10 18:10:26 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/startupfunding-indianstartups-venturecapital-ugcP
+2026-06-10 18:10:31 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/akshat-trivedi_venturedebt-d2cindia-venturecapita
+2026-06-10 18:10:36 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/saurav-dhakal_venturecapital-startupfunding-fundr
+2026-06-10 18:10:42 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/gagan-chaurasia_startupindia-indianstartups-start
+2026-06-10 18:10:42 - INFO -   0 candidate(s) after retry
+2026-06-10 18:10:42 - INFO - NVIDIA key selected: key19.json model=meta/llama-3.3-70b-instruct
+2026-06-10 18:10:43 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 18:10:43 - INFO -   🧠 AI generated seed funding keyword: 'early stage venture funding'
+2026-06-10 18:10:43 - INFO -   🔄 Pool exhausted — retry 2: trying new keyword...
+2026-06-10 18:10:50 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=early%20stage%20venture%20funding&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 18:10:50 - INFO -   Title: Search | LinkedIn
+2026-06-10 18:10:54 - INFO -   Found 6 posts on retry keyword
+2026-06-10 18:10:59 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/agnikhil_rtih-sidbi-andhrapradesh-ugcPost-7460173
+2026-06-10 18:11:05 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/startupfunding-indianstartups-venturecapital-ugcP
+2026-06-10 18:11:10 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/er-veer-singh-549380245_startup-angelinvestor-fun
+2026-06-10 18:11:16 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/ca-ankit-kaushik-86427b31_financialmodeling-start
+2026-06-10 18:11:21 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/vipulpandit_startupindia-indianstartups-funding-s
+2026-06-10 18:11:27 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/satyendra-kumar-singh-business-mentor-career-stra
+2026-06-10 18:11:27 - INFO -   0 candidate(s) after retry
+2026-06-10 18:11:27 - INFO -   No eligible posts found across all keyword attempts
+2026-06-10 18:11:30 - INFO - NVIDIA key selected: key6.json model=meta/llama-3.3-70b-instruct
+2026-06-10 18:11:31 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 18:11:31 - INFO -   🧠 AI generated seed funding keyword: 'early stage venture funding'
+2026-06-10 18:11:31 - INFO - 
+============================================================
+2026-06-10 18:11:31 - INFO - 🌱 TASK 1D: AI Comment on Seed Funding (Search 3/4)
+2026-06-10 18:11:31 - INFO - ============================================================
+2026-06-10 18:11:41 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=early%20stage%20venture%20funding&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 18:11:41 - INFO -   Title: Search | LinkedIn
+2026-06-10 18:12:33 - INFO -   🎲 Random pre-scroll: 5 page(s) (max 5)
+2026-06-10 18:12:54 - INFO -   Found 6 posts after scroll
+2026-06-10 18:12:54 - INFO -   🎲 Post order shuffled for random selection
+2026-06-10 18:12:59 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/ca-ankit-kaushik-86427b31_financialmodeling-start
+2026-06-10 18:13:05 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/vipulpandit_startupindia-indianstartups-funding-s
+2026-06-10 18:13:10 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/satyendra-kumar-singh-business-mentor-career-stra
+2026-06-10 18:13:15 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/startupfunding-indianstartups-venturecapital-ugcP
+2026-06-10 18:13:20 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/agnikhil_rtih-sidbi-andhrapradesh-ugcPost-7460173
+2026-06-10 18:13:26 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/er-veer-singh-549380245_startup-angelinvestor-fun
+2026-06-10 18:13:26 - INFO -   0 candidate(s) queued
+2026-06-10 18:13:26 - INFO - NVIDIA key selected: key11.json model=meta/llama-3.3-70b-instruct
+2026-06-10 18:13:27 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 18:13:27 - INFO -   🧠 AI generated seed funding keyword: 'early stage venture financing'
+2026-06-10 18:13:27 - INFO -   🔄 Pool exhausted — retry 1: trying new keyword...
+2026-06-10 18:13:36 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=early%20stage%20venture%20financing&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 18:13:36 - INFO -   Title: Search | LinkedIn
+2026-06-10 18:13:40 - INFO -   Found 6 posts on retry keyword
+2026-06-10 18:13:46 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/sanjeev-jain-62314b284_we-propose-a-structured-an
+2026-06-10 18:13:51 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/zaavianhashim_startupstrategy-vcfunding-entrepren
+2026-06-10 18:13:57 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/startupfunding-indianstartups-venturecapital-ugcP
+2026-06-10 18:14:02 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/akshat-trivedi_venturedebt-d2cindia-venturecapita
+2026-06-10 18:14:07 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/saurav-dhakal_venturecapital-startupfunding-fundr
+2026-06-10 18:14:13 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/gagan-chaurasia_startupindia-indianstartups-start
+2026-06-10 18:14:13 - INFO -   0 candidate(s) after retry
+2026-06-10 18:14:13 - INFO - NVIDIA key selected: key25.json model=meta/llama-3.3-70b-instruct
+2026-06-10 18:14:14 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 18:14:14 - INFO -   🧠 AI generated seed funding keyword: 'early stage venture funding'
+2026-06-10 18:14:14 - INFO -   🔄 Pool exhausted — retry 2: trying new keyword...
+2026-06-10 18:14:21 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=early%20stage%20venture%20funding&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 18:14:21 - INFO -   Title: Search | LinkedIn
+2026-06-10 18:14:24 - INFO -   Found 6 posts on retry keyword
+2026-06-10 18:14:29 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/agnikhil_rtih-sidbi-andhrapradesh-ugcPost-7460173
+2026-06-10 18:14:34 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/startupfunding-indianstartups-venturecapital-ugcP
+2026-06-10 18:14:40 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/er-veer-singh-549380245_startup-angelinvestor-fun
+2026-06-10 18:14:46 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/ca-ankit-kaushik-86427b31_financialmodeling-start
+2026-06-10 18:14:51 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/vipulpandit_startupindia-indianstartups-funding-s
+2026-06-10 18:14:56 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/satyendra-kumar-singh-business-mentor-career-stra
+2026-06-10 18:14:56 - INFO -   0 candidate(s) after retry
+2026-06-10 18:14:56 - INFO -   No eligible posts found across all keyword attempts
+2026-06-10 18:15:00 - INFO - NVIDIA key selected: key2.json model=meta/llama-3.3-70b-instruct
+2026-06-10 18:15:02 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 18:15:02 - INFO -   🧠 AI generated seed funding keyword: 'early stage venture funding'
+2026-06-10 18:15:02 - INFO - 
+============================================================
+2026-06-10 18:15:02 - INFO - 🌱 TASK 1D: AI Comment on Seed Funding (Search 4/4)
+2026-06-10 18:15:02 - INFO - ============================================================
+2026-06-10 18:15:11 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=early%20stage%20venture%20funding&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 18:15:11 - INFO -   Title: Search | LinkedIn
+2026-06-10 18:16:05 - INFO -   🎲 Random pre-scroll: 5 page(s) (max 5)
+2026-06-10 18:16:27 - INFO -   Found 6 posts after scroll
+2026-06-10 18:16:27 - INFO -   🎲 Post order shuffled for random selection
+2026-06-10 18:16:33 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/er-veer-singh-549380245_startup-angelinvestor-fun
+2026-06-10 18:16:38 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/satyendra-kumar-singh-business-mentor-career-stra
+2026-06-10 18:16:44 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/startupfunding-indianstartups-venturecapital-ugcP
+2026-06-10 18:16:49 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/agnikhil_rtih-sidbi-andhrapradesh-ugcPost-7460173
+2026-06-10 18:16:55 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/vipulpandit_startupindia-indianstartups-funding-s
+2026-06-10 18:17:00 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/ca-ankit-kaushik-86427b31_financialmodeling-start
+2026-06-10 18:17:00 - INFO -   0 candidate(s) queued
+2026-06-10 18:17:00 - INFO - NVIDIA key selected: key26.json model=meta/llama-3.3-70b-instruct
+2026-06-10 18:17:02 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 18:17:02 - INFO -   🧠 AI generated seed funding keyword: 'early stage venture financing'
+2026-06-10 18:17:02 - INFO -   🔄 Pool exhausted — retry 1: trying new keyword...
+2026-06-10 18:17:09 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=early%20stage%20venture%20financing&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 18:17:09 - INFO -   Title: Search | LinkedIn
+2026-06-10 18:17:11 - INFO -   Found 6 posts on retry keyword
+2026-06-10 18:17:17 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/sanjeev-jain-62314b284_we-propose-a-structured-an
+2026-06-10 18:17:22 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/zaavianhashim_startupstrategy-vcfunding-entrepren
+2026-06-10 18:17:28 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/startupfunding-indianstartups-venturecapital-ugcP
+2026-06-10 18:17:33 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/akshat-trivedi_venturedebt-d2cindia-venturecapita
+2026-06-10 18:17:39 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/saurav-dhakal_venturecapital-startupfunding-fundr
+2026-06-10 18:17:45 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/gagan-chaurasia_startupindia-indianstartups-start
+2026-06-10 18:17:45 - INFO -   0 candidate(s) after retry
+2026-06-10 18:17:45 - INFO - NVIDIA key selected: key19.json model=meta/llama-3.3-70b-instruct
+2026-06-10 18:17:49 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 18:17:49 - INFO -   🧠 AI generated seed funding keyword: 'early stage venture funding'
+2026-06-10 18:17:49 - INFO -   🔄 Pool exhausted — retry 2: trying new keyword...
+2026-06-10 18:17:57 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=early%20stage%20venture%20funding&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 18:17:57 - INFO -   Title: Search | LinkedIn
+2026-06-10 18:18:00 - INFO -   Found 6 posts on retry keyword
+2026-06-10 18:18:06 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/agnikhil_rtih-sidbi-andhrapradesh-ugcPost-7460173
+2026-06-10 18:18:11 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/startupfunding-indianstartups-venturecapital-ugcP
+2026-06-10 18:18:17 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/er-veer-singh-549380245_startup-angelinvestor-fun
+2026-06-10 18:18:22 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/ca-ankit-kaushik-86427b31_financialmodeling-start
+2026-06-10 18:18:28 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/vipulpandit_startupindia-indianstartups-funding-s
+2026-06-10 18:18:34 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/satyendra-kumar-singh-business-mentor-career-stra
+2026-06-10 18:18:34 - INFO -   0 candidate(s) after retry
+2026-06-10 18:18:34 - INFO -   No eligible posts found across all keyword attempts
+2026-06-10 18:18:38 - INFO - 
+============================================================
+2026-06-10 18:18:38 - INFO - 📋 SUITE SUMMARY
+2026-06-10 18:18:38 - INFO - ============================================================
+2026-06-10 18:18:38 - INFO -   Task 1  — AI Comment (Advocate) : ⏭ Skipped
+2026-06-10 18:18:38 - INFO -   Task 1B — AI Comment (TPO)      : ⏭ Skipped
+2026-06-10 18:18:38 - INFO -   Task 1C — AI Comment (Fundraise): ⏭ Skipped
+2026-06-10 18:18:38 - INFO -   Task 1D — AI Comment (Seed Fnd) : ✅ Posted
+2026-06-10 18:18:38 - INFO -   Task 2  — Congratulate          : ⏭ Skipped
+2026-06-10 18:18:38 - INFO -   Task 3  — Likes                 : ⏭ Skipped
+2026-06-10 18:18:38 - INFO -   Task 4  — Post                  : ⏭ Skipped
+2026-06-10 18:18:38 - INFO -   Task 7  — Instagram             : ⏭ Skipped
+2026-06-10 18:18:38 - INFO -   NVIDIA keys used      : key11.json, key19.json, key2.json, key25.json, key26.json, key27.json, key6.json, key8.json
+2026-06-10 18:18:38 - INFO -   Log saved to          : /Users/sandeepjain/Downloads/Claudes/Script_to_run_all_LinkedIn_Instagram_scripts/logs_and_reports/linkedin_suite_20260610_180255.log
+2026-06-10 18:18:38 - INFO - ============================================================
+2026-06-10 18:18:41 - INFO - ✓ Selenium session closed
+2026-06-10 18:18:41 - INFO -   Sent close signal to Firefox window
+2026-06-10 18:18:41 - INFO - ✓ Browser closed
+2026-06-10 18:18:41 - INFO - 👋 Suite finished. Goodbye!

@@ -1,0 +1,515 @@
+2026-06-02 00:57:39 - INFO - ============================================================
+2026-06-02 00:57:39 - INFO - 🚀 LinkedIn Suite Starting  (Z-edition)
+2026-06-02 00:57:39 - INFO -    Log: /Users/sandeepjain/Downloads/Claudes/Script_to_run_all_LinkedIn_Instagram_scripts/logs_and_reports/linkedin_suite_20260602_005739.log
+2026-06-02 00:57:39 - INFO -   AI provider : NVIDIA NIM (meta/llama-3.3-70b-instruct)
+2026-06-02 00:57:39 - INFO -   Keys folder : /Users/sandeepjain/Downloads/Claudes/nvidia_keys
+2026-06-02 00:57:39 - INFO -   Keys pool   : 30 file(s) — key1.json, key10.json, key11.json, key12.json, key13.json, key14.json, key15.json, key16.json, key17.json, key18.json, key19.json, key2.json, key20.json, key21.json, key22.json, key23.json, key24.json, key25.json, key26.json, key27.json, key28.json, key29.json, key3.json, key30.json, key4.json, key5.json, key6.json, key7.json, key8.json, key9.json
+2026-06-02 00:57:39 - INFO - ============================================================
+2026-06-02 00:57:59 - INFO -   Tasks selected: Comment=True TPO-Comment=True Fundraising-Comment=True Congratulate=True Likes=True Post=True Instagram=True
+2026-06-02 00:57:59 - INFO - 
+🔍 Scanning open windows for LinkedIn (or Instagram)...
+2026-06-02 00:57:59 - INFO -   Scanning 25 open windows...
+2026-06-02 00:57:59 - INFO -   🔍 Found LinkedIn Firefox window: 'Feed | LinkedIn — Mozilla Firefox'
+2026-06-02 00:58:00 - INFO -   ✅ LinkedIn window brought to front
+2026-06-02 00:58:00 - INFO - 
+🔌 Attaching Selenium to existing Firefox (Marionette port 2828)...
+2026-06-02 00:58:00 - INFO - ====== WebDriver manager ======
+2026-06-02 00:58:01 - INFO - Get LATEST geckodriver version for 151.0 firefox
+2026-06-02 00:58:02 - INFO - There is no [win64] geckodriver "v0.36.0" for browser firefox "151.0" in cache
+2026-06-02 00:58:03 - INFO - There is no [win64] geckodriver "v0.36.0" for browser firefox "151.0" in cache
+2026-06-02 00:58:03 - INFO - Get LATEST geckodriver version for 151.0 firefox
+2026-06-02 00:58:03 - INFO - Getting latest mozilla release info for v0.36.0
+2026-06-02 00:58:04 - INFO - About to download new driver from https://github.com/mozilla/geckodriver/releases/download/v0.36.0/geckodriver-v0.36.0-win64.zip
+2026-06-02 00:58:05 - INFO - Driver downloading response is 200
+2026-06-02 00:58:05 - INFO - Driver has been saved in cache [C:\Users\testuser\.wdm\drivers\geckodriver\win64\v0.36.0]
+2026-06-02 00:58:05 - INFO -   Trying port 2828...
+2026-06-02 00:58:08 - INFO -   ✓ Attached to existing Firefox (port 2828)
+2026-06-02 00:58:08 - INFO - 
+🔐 Verifying LinkedIn session...
+2026-06-02 00:58:08 - INFO -   ✓ Session OK — current page: https://www.linkedin.com/feed/
+2026-06-02 00:58:08 - INFO - 
+============================================================
+2026-06-02 00:58:08 - INFO - 🤖 TASK 1: AI Comment on Advocate Post
+2026-06-02 00:58:08 - INFO - ============================================================
+2026-06-02 00:58:08 - INFO -   🔑 Keyword: advocate consumer court chennai
+2026-06-02 00:58:16 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=advocate%20consumer%20court%20chennai&origin=SWITCH_SEARCH_VERTICAL&sortBy=%22date_posted%22
+2026-06-02 00:58:16 - INFO -   Title: Search | LinkedIn
+2026-06-02 00:59:07 - INFO -   🎲 Random pre-scroll: 4 page(s) (max 6)
+2026-06-02 00:59:21 - INFO -   Found 6 posts after scroll
+2026-06-02 00:59:21 - INFO -   🕐 Hour offset: 0
+2026-06-02 00:59:27 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/adv-kotla-shiva-kumar-080b19118_rouseavenuecourts
+2026-06-02 00:59:33 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/kishore-kumar-vs-4709bb397_ugcPost-74607566414839
+2026-06-02 00:59:39 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/advocate-bhupender-kumar-gupta-7b06302b_this-arti
+2026-06-02 00:59:45 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/chennaibusiness-bakerymanagement-legalretainer-ug
+2026-06-02 00:59:50 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/michelle-milu_ugcPost-7457726744935190529-GTL6/
+2026-06-02 00:59:56 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/alisha-azeem-9a1062292_the-moot-court-society-amu
+2026-06-02 00:59:56 - INFO -   1 candidate(s) queued
+2026-06-02 00:59:56 - INFO - 
+  🔗 https://www.linkedin.com/posts/adv-kotla-shiva-kumar-080b19118_rouseavenuecourts-acjm-advocate-share-7465737497474469888-3peV/
+2026-06-02 01:00:05 - INFO - NVIDIA key selected: key10.json model=meta/llama-3.3-70b-instruct
+2026-06-02 01:00:07 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-02 01:00:07 - INFO -   🧪 Comment validation (AI, key=key10.json): FAIL — comment is too generic and lacks direct relevance to the hiring post.
+2026-06-02 01:00:07 - WARNING -   ⚠️  Hiring comment failed validation: comment is too generic and lacks direct relevance to the hiring post.
+2026-06-02 01:00:07 - INFO -   📂 Comment mode: advocate
+2026-06-02 01:00:07 - INFO - NVIDIA key selected: key24.json model=meta/llama-3.3-70b-instruct
+2026-06-02 01:00:19 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-02 01:00:19 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: key24.json
+2026-06-02 01:00:19 - INFO - NVIDIA key selected: key20.json model=meta/llama-3.3-70b-instruct
+2026-06-02 01:00:20 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-02 01:00:20 - INFO -   🧪 Comment validation (AI, key=key20.json): FAIL — the comment is generic and focuses on expanding professional networks rather than directly addressing the job posting.
+2026-06-02 01:00:20 - WARNING -   ↳ Rejected draft: Expanding our professional network through thoughtful comments can significantly boost visibility, and this job posting presents a fantastic chance for legal ex...
+2026-06-02 01:00:20 - INFO - NVIDIA key selected: key24.json model=meta/llama-3.3-70b-instruct
+2026-06-02 01:00:30 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-02 01:00:30 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: key24.json
+2026-06-02 01:00:30 - INFO - NVIDIA key selected: key15.json model=meta/llama-3.3-70b-instruct
+2026-06-02 01:00:31 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-02 01:00:31 - INFO -   🧪 Comment validation (AI, key=key15.json): PASS
+2026-06-02 01:00:31 - INFO -   ✅ Comment approved for posting (attempt 2)
+2026-06-02 01:00:31 - INFO -   💬 Comment: This is a fantastic opportunity for junior lawyers to gain hands-on experience in a wide range of practice areas, including civil and criminal litigation, under the guidance of a seasoned Advocate-on-Record. With a focus on Supreme Court practice and procedure, this role could be a great fit for recent law graduates or those with up to 3 years of PQE looking to build a strong foundation in their careers.
+2026-06-02 01:00:31 - INFO -   ✅ Comment box already visible — focusing
+2026-06-02 01:00:39 - INFO -   ✍️  Typed via clipboard paste (407 chars)
+2026-06-02 01:00:43 - INFO -   🎯 Submit btn found via DOM traversal (S0)
+2026-06-02 01:00:45 - INFO -   🖱️  Clicked submit button
+2026-06-02 01:00:50 - INFO -   ✅ Comment box cleared — submission confirmed
+2026-06-02 01:00:52 - INFO -   🎉 Comment posted!
+2026-06-02 01:00:58 - INFO -   🔑 TPO Keyword: training & placement office tpo corporate tie ups
+2026-06-02 01:00:58 - INFO - 
+============================================================
+2026-06-02 01:00:58 - INFO - 🎓 TASK 1B: AI Comment on TPO Post
+2026-06-02 01:00:58 - INFO - ============================================================
+2026-06-02 01:01:08 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=training%20%26%20placement%20office%20tpo%20corporate%20tie%20ups&origin=SWITCH_SEARCH_VERTICAL&sortBy=%22date_posted%22
+2026-06-02 01:01:08 - INFO -   Title: Search | LinkedIn
+2026-06-02 01:02:00 - INFO -   🎲 Random pre-scroll: 5 page(s) (max 6)
+2026-06-02 01:02:21 - INFO -   Found 6 posts after scroll
+2026-06-02 01:02:21 - INFO -   🕐 Hour offset: 1
+2026-06-02 01:02:27 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/madhushreemu_psti-isetacdemy-tpo-share-7401973531
+2026-06-02 01:02:32 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/pinjari-halima-aa9555366_business-development-ass
+2026-06-02 01:02:38 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/pushpa-latha-708849373_business-development-assoc
+2026-06-02 01:02:43 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/sayali-kad-18230515a_bdm-trainingplacement-traini
+2026-06-02 01:02:49 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/jcboseust-ymca-mou-share-6839511355783999489-SsHp
+2026-06-02 01:02:54 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/veerappaji-shivanna-phd-7411a314_the-jd-says-ai-r
+2026-06-02 01:02:54 - INFO -   1 candidate(s) queued
+2026-06-02 01:02:54 - INFO - 
+  🔗 https://www.linkedin.com/posts/madhushreemu_psti-isetacdemy-tpo-share-7401973531015864321-VaY_/
+2026-06-02 01:03:04 - INFO - NVIDIA key selected: key16.json model=meta/llama-3.3-70b-instruct
+2026-06-02 01:03:05 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-02 01:03:05 - INFO -   🧪 Comment validation (AI, key=key16.json): FAIL — the comment is too generic and not directly relevant to the job posting.
+2026-06-02 01:03:05 - WARNING -   ⚠️  Hiring comment failed validation: the comment is too generic and not directly relevant to the job posting.
+2026-06-02 01:03:05 - INFO -   📂 Comment mode: tpo
+2026-06-02 01:03:05 - INFO - NVIDIA key selected: key23.json model=meta/llama-3.3-70b-instruct
+2026-06-02 01:03:07 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-02 01:03:07 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: key23.json
+2026-06-02 01:03:07 - INFO - NVIDIA key selected: key16.json model=meta/llama-3.3-70b-instruct
+2026-06-02 01:03:07 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-02 01:03:07 - INFO -   🧪 Comment validation (AI, key=key16.json): PASS
+2026-06-02 01:03:07 - INFO -   ✅ Comment approved for posting (attempt 1)
+2026-06-02 01:03:07 - INFO -   💬 Comment: Exciting career opportunities ahead for our students, let's increase the visibility of this post to reach a wider audience, bringing them closer to their dream jobs at renowned companies like Pi Square Technologies. This role is a fantastic chance for them to explore the corporate world and build meaningful connections.
+2026-06-02 01:03:08 - INFO -   ✅ Comment box already visible — focusing
+2026-06-02 01:03:16 - INFO -   ✍️  Typed via clipboard paste (321 chars)
+2026-06-02 01:03:19 - INFO -   🎯 Submit btn found via DOM traversal (S0)
+2026-06-02 01:03:21 - INFO -   🖱️  Clicked submit button
+2026-06-02 01:03:25 - INFO -   ✅ Comment box cleared — submission confirmed
+2026-06-02 01:03:28 - INFO -   🎉 Comment posted!
+2026-06-02 01:03:33 - INFO - 
+============================================================
+2026-06-02 01:03:33 - INFO - 💰 TASK 1C: AI Comment on Fund Raising (SaaS)
+2026-06-02 01:03:33 - INFO - ============================================================
+2026-06-02 01:03:43 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=SaaS%20fundraising&origin=SWITCH_SEARCH_VERTICAL
+2026-06-02 01:03:43 - INFO -   Title: Search | LinkedIn
+2026-06-02 01:04:36 - INFO -   🎲 Random pre-scroll: 2 page(s) (max 5)
+2026-06-02 01:04:44 - INFO -   Found 6 posts after scroll
+2026-06-02 01:04:44 - INFO -   🎲 Post order shuffled for random selection
+2026-06-02 01:04:49 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/mann-bandooni_day-19-of-raising-funding-in-30-day
+2026-06-02 01:04:55 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/pcsprernajain_b2bsaas-indianstartups-saas-ugcPost
+2026-06-02 01:05:00 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/shosi-abdi-a0b572334_saas-saasfounder-churnrate-s
+2026-06-02 01:05:05 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/dhirajsinghrajput-digiguruhub_startupfounders-fir
+2026-06-02 01:05:11 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/saas-platforms-are-changing-ugcPost-7467214674036
+2026-06-02 01:05:16 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/prabhakar-jr_startups-fundraising-venturecapital-
+2026-06-02 01:05:16 - INFO -   🎲 Random pick: 1 post from 5 eligible (not top-of-feed)
+2026-06-02 01:05:16 - INFO -   1 candidate(s) queued
+2026-06-02 01:05:16 - INFO - 
+  🔗 https://www.linkedin.com/posts/dhirajsinghrajput-digiguruhub_startupfounders-firsttimefounder-founderlife-ugcPost-7467121950125940736-5Ilb/
+2026-06-02 01:05:25 - INFO -   📂 Comment mode: fundraising
+2026-06-02 01:05:25 - INFO - NVIDIA key selected: key3.json model=meta/llama-3.3-70b-instruct
+2026-06-02 01:05:28 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-02 01:05:28 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: key3.json
+2026-06-02 01:05:28 - INFO - NVIDIA key selected: key21.json model=meta/llama-3.3-70b-instruct
+2026-06-02 01:05:29 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-02 01:05:29 - INFO -   🧪 Comment validation (AI, key=key21.json): PASS
+2026-06-02 01:05:29 - INFO -   ✅ Comment approved for posting (attempt 1)
+2026-06-02 01:05:29 - INFO -   💬 Comment: The transparency about early mistakes is invaluable for new founders, and I appreciate you highlighting the importance of timely decision-making - it's indeed costly to delay the right calls, especially when it comes to hiring and product direction.
+2026-06-02 01:05:29 - INFO -   ✅ Comment box already visible — focusing
+2026-06-02 01:05:37 - INFO -   ✍️  Typed via clipboard paste (249 chars)
+2026-06-02 01:05:40 - INFO -   🎯 Submit btn found via DOM traversal (S0)
+2026-06-02 01:05:43 - INFO -   🖱️  Clicked submit button
+2026-06-02 01:05:46 - INFO -   ✅ Comment box cleared — submission confirmed
+2026-06-02 01:05:48 - INFO -   🎉 Comment posted!
+2026-06-02 01:05:53 - INFO - 
+============================================================
+2026-06-02 01:05:53 - INFO - 🎉 TASK 2: Congratulate Achievement Post
+2026-06-02 01:05:53 - INFO - ============================================================
+2026-06-02 01:05:53 - INFO -   🔍 Congrats search: keyword='delighted to announce'
+2026-06-02 01:06:11 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=delighted%20to%20announce&origin=GLOBAL_SEARCH_HEADER&sortBy=%22date_posted%22
+2026-06-02 01:06:11 - INFO -   Title: Search | LinkedIn
+2026-06-02 01:06:59 - INFO -   🎲 Scrolling 2 time(s) to vary post pool...
+2026-06-02 01:07:09 - INFO -   Found 3 posts
+2026-06-02 01:07:09 - INFO -   🕐 Hour offset: 1 (current hour 1)
+2026-06-02 01:07:09 - INFO - 
+  ── Post #2 (scan position 1/3) ──
+2026-06-02 01:07:09 - INFO -   👤 Unknown | Zimbabwean Society Of Archivists (ZIMSA) 2m •  SEE YOU IN NYANGA
+
+As part of our...
+2026-06-02 01:07:09 - INFO -   🔓 Opening comments section...
+2026-06-02 01:07:17 - INFO -   🖱️  Clicking Comment action button (label='comment')
+2026-06-02 01:07:22 - INFO -   ✅ Comment editor appeared after clicking action button
+2026-06-02 01:07:26 - INFO -   💬 This is fantastic news! Congratulations! 🎉
+2026-06-02 01:07:26 - INFO -   Found comment box, label='Text editor for creating comment'
+2026-06-02 01:07:33 - INFO -   Comment form container found: True
+2026-06-02 01:07:33 - INFO -   Found 0 primary button(s)
+2026-06-02 01:07:33 - INFO -   Trying text-based button search inside comment form...
+2026-06-02 01:07:34 - INFO -   Clicked submit button by text: 'comment'
+2026-06-02 01:07:38 - INFO -   💾 Saved to DB — key: https://www.linkedin.com/search/results/content/?keywords=delighted%20to%20annou
+2026-06-02 01:07:38 - INFO -   🎉 Congratulation posted!
+2026-06-02 01:07:44 - INFO - 
+============================================================
+2026-06-02 01:07:44 - INFO - 👍 TASK 3: Like Advocate Posts (target: 20)
+2026-06-02 01:07:44 - INFO - ============================================================
+2026-06-02 01:07:44 - INFO -   🔑 Keyword: advocate civil delhi
+2026-06-02 01:07:52 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=advocate%20civil%20delhi&origin=SWITCH_SEARCH_VERTICAL&sortBy=%22date_posted%22
+2026-06-02 01:07:52 - INFO -   Title: Search | LinkedIn
+2026-06-02 01:07:52 - INFO -   🎲 Initial scroll: 3 round(s) to vary post pool
+2026-06-02 01:08:04 - INFO - 
+  Post #1 | Unknown | Ambaar J.  
+ • 3rd+ Legal Consultant | Advocate | Expertise in Arbitration, Comm...
+2026-06-02 01:08:10 - INFO -   ✅ Liked (native click)
+2026-06-02 01:08:10 - INFO -   🎉 LIKED (1/20)
+2026-06-02 01:08:23 - INFO - 
+  Post #2 | Unknown | JJSR Legal Partners LLP 4h •  🏛️ About JJSR Legal Partners LLP
+
+⚖️ JJSR Legal Pa...
+2026-06-02 01:08:29 - INFO -   ✅ Liked (native click)
+2026-06-02 01:08:29 - INFO -   🎉 LIKED (2/20)
+2026-06-02 01:08:46 - INFO - 
+  Post #3 | Unknown | Juris Publica 6h •  The Central Government on Monday notified the appointment of...
+2026-06-02 01:08:54 - INFO -   ✅ Liked (native click)
+2026-06-02 01:08:54 - INFO -   🎉 LIKED (3/20)
+2026-06-02 01:11:18 - INFO - 
+  Post #4 | Unknown | Sanyukta Suryawanshi  • 3rd+ Advocate, Supreme Court of India 10h •  I’m pleased...
+2026-06-02 01:11:25 - INFO -   ✅ Liked (native click)
+2026-06-02 01:11:25 - INFO -   🎉 LIKED (4/20)
+2026-06-02 01:11:39 - INFO - 
+  Post #5 | Unknown | Lexpress.in - Legal Jobs and Internships 12h •  Job Opportunity: Junior Associat...
+2026-06-02 01:11:48 - INFO -   ✅ Liked (native click)
+2026-06-02 01:11:48 - INFO -   🎉 LIKED (5/20)
+2026-06-02 01:11:58 - INFO - 
+  Post #6 | Unknown | Sneha Chauhan  • 3rd+ Final Year BBA LLB (Hn.) Student | Exploring Litigation & ...
+2026-06-02 01:12:07 - INFO -   ✅ Liked (native click)
+2026-06-02 01:12:07 - INFO -   🎉 LIKED (6/20)
+2026-06-02 01:12:24 - INFO - 
+  Post #7 | Unknown | ADV RAHUL YADAV  
+ • 2nd Advocate @ Rewari District Courts | Master of Laws (LL....
+2026-06-02 01:12:32 - INFO -   ✅ Liked (native click)
+2026-06-02 01:12:32 - INFO -   🎉 LIKED (7/20)
+2026-06-02 01:12:44 - INFO - 
+  Post #8 | Unknown | Juris Publica 6h •  The Central Government on Monday notified the appointment of...
+2026-06-02 01:12:55 - INFO -   ✅ Liked (native click)
+2026-06-02 01:12:55 - INFO -   🎉 LIKED (8/20)
+2026-06-02 01:13:09 - INFO - 
+  Post #9 | Unknown | Ansh Sinha  
+ • 3rd+ Legal Intern at the office of Mr. Vivek K. Tankha, Senior A...
+2026-06-02 01:13:19 - INFO -   ✅ Liked (native click)
+2026-06-02 01:13:19 - INFO -   🎉 LIKED (9/20)
+2026-06-02 01:13:41 - INFO - 
+  Post #10 | Unknown | Disha Choudhary  • 3rd+ Advocate 1d •  ⚖️ Master Legal Drafting with a Practicin...
+2026-06-02 01:13:53 - INFO -   ✅ Liked (native click)
+2026-06-02 01:13:53 - INFO -   🎉 LIKED (10/20)
+2026-06-02 01:14:07 - INFO - 
+  Post #11 | Unknown | GenRegal Legal 1d •  𝗣𝗮𝗶𝗱 𝗟𝗮𝘄 𝗔𝘀𝘀𝗲𝘀𝘀𝗺𝗲𝗻𝘁 𝗜𝗻𝘁𝗲𝗿𝗻𝘀𝗵𝗶𝗽 𝗢𝗽𝗽𝗼𝗿𝘁𝘂𝗻𝗶𝘁𝘆 𝗮𝘁 𝗦𝗶𝗿𝗺𝗮𝗰𝘀 𝗖𝗼𝗻𝘀𝘂...
+2026-06-02 01:14:18 - INFO -   ✅ Liked (native click)
+2026-06-02 01:14:18 - INFO -   🎉 LIKED (11/20)
+2026-06-02 01:14:31 - INFO - 
+  Post #12 | Unknown | Shobhit Mathur  
+ • 2nd Co-Founder and Vice Chancellor @ Rishihood University | ...
+2026-06-02 01:14:42 - INFO -   ✅ Liked (native click)
+2026-06-02 01:14:42 - INFO -   🎉 LIKED (12/20)
+2026-06-02 01:14:58 - INFO - 
+  Post #13 | Unknown | Adv. Harsh Domadiya  • 3rd+ Advocate at Surat District Court 2d •  ⚖️ A Memorabl...
+2026-06-02 01:15:10 - INFO -   ✅ Liked (native click)
+2026-06-02 01:15:10 - INFO -   🎉 LIKED (13/20)
+2026-06-02 01:15:25 - INFO - 
+  Post #14 | Unknown | ADV RAHUL YADAV  
+ • 2nd Advocate @ Rewari District Courts | Master of Laws (LL....
+2026-06-02 01:15:35 - INFO -   ✅ Liked (native click)
+2026-06-02 01:15:35 - INFO -   🎉 LIKED (14/20)
+2026-06-02 01:15:50 - INFO - 
+  Post #15 | Unknown | Delhi Legal Expert lawyer  • 3rd+ Top-Rated Advocates in Delhi | High Court · Su...
+2026-06-02 01:16:02 - INFO -   ✅ Liked (native click)
+2026-06-02 01:16:02 - INFO -   🎉 LIKED (15/20)
+2026-06-02 01:16:25 - INFO - 
+  Post #16 | Unknown | Niharika Raina  
+ • 3rd+ law student at Amity Law school, Noida 2d • Edited •  G...
+2026-06-02 01:16:37 - INFO -   ✅ Liked (native click)
+2026-06-02 01:16:37 - INFO -   🎉 LIKED (16/20)
+2026-06-02 01:16:51 - INFO - 
+  Post #17 | Unknown | Arvind Rao  • 2nd Advocate, Supreme Court of India & Delhi High Court | Lead Cou...
+2026-06-02 01:17:03 - INFO -   ✅ Liked (native click)
+2026-06-02 01:17:03 - INFO -   🎉 LIKED (17/20)
+2026-06-02 01:17:20 - INFO - 
+  Post #18 | Unknown | Neelanjit Das  
+ • 2nd Journalist | Personal income tax and legal money matters ...
+2026-06-02 01:17:32 - INFO -   ✅ Liked (native click)
+2026-06-02 01:17:32 - INFO -   🎉 LIKED (18/20)
+2026-06-02 01:17:49 - INFO - 
+  Post #19 | Unknown | ADV RAHUL YADAV  
+ • 2nd Advocate @ Rewari District Courts | Master of Laws (LL....
+2026-06-02 01:18:02 - INFO -   ✅ Liked (native click)
+2026-06-02 01:18:02 - INFO -   🎉 LIKED (19/20)
+2026-06-02 01:18:13 - INFO - 
+  Post #20 | Unknown | Vanshika Khator  
+ • 3rd+ Law Student’29 3d •  Grateful to have completed an enr...
+2026-06-02 01:18:26 - INFO -   ✅ Liked (native click)
+2026-06-02 01:18:26 - INFO -   🎉 LIKED (20/20)
+2026-06-02 01:18:28 - INFO - 
+  ✅ Task 3 done — 20 like(s)
+2026-06-02 01:18:33 - INFO - 
+============================================================
+2026-06-02 01:18:33 - INFO - 📝 TASK 4: Post Today's Content
+2026-06-02 01:18:33 - INFO - ============================================================
+2026-06-02 01:18:33 - INFO -   📅 Loaded post for day 2 from DB
+2026-06-02 01:18:33 - INFO -   📄 Content preview: AI agents are not just chatbots. They are a new category of software.
+
+Traditional software: You wri...
+2026-06-02 01:18:33 - INFO - NVIDIA key selected: key23.json model=meta/llama-3.3-70b-instruct
+2026-06-02 01:18:38 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-02 01:18:39 - INFO -   🧪 Post validation (AI, key=key23.json): PASS
+2026-06-02 01:18:59 - INFO -   ✅ Firefox window brought to front
+2026-06-02 01:18:59 - INFO -   🔍 Looking for 'Start a post' on screen (OCR)...
+2026-06-02 01:19:01 - INFO -   OCR: found 'start a post' at (723,303)
+2026-06-02 01:19:02 - INFO -   ⏳ Waiting for post modal to open...
+2026-06-02 01:19:05 - INFO -   🔍 Anchoring inside the text area...
+2026-06-02 01:19:06 - INFO -   OCR: found 'what do you want' at (627,319)
+2026-06-02 01:19:08 - INFO -   ⌨️  Typing 676 chars with human-like timing...
+2026-06-02 01:21:43 - INFO -   ✓ Typing done — pausing for review...
+2026-06-02 01:21:47 - INFO -   🔍 Looking for activated blue Post button (CV2)...
+2026-06-02 01:21:47 - INFO -   CV2: found Post button at (1355,846)
+2026-06-02 01:21:48 - INFO -   ⏳ Waiting for post to submit...
+2026-06-02 01:21:53 - INFO -   🎉 Post published!
+2026-06-02 01:21:58 - INFO - 
+============================================================
+2026-06-02 01:21:58 - INFO - 📸 TASK 7: Instagram Like & Comment
+2026-06-02 01:21:58 - INFO - ============================================================
+2026-06-02 01:21:58 - INFO -   ➕ Opening new tab for Instagram...
+2026-06-02 01:21:59 - INFO -   🌐 Navigating to Instagram home to warm up session...
+2026-06-02 01:22:14 - INFO - --------------------------------------------------
+2026-06-02 01:22:14 - INFO -   [1/10] @fabricjourneywithakshaytholia — will target post #34
+2026-06-02 01:22:23 - INFO -   🎲 IG pre-scroll: 3 page(s)
+2026-06-02 01:22:25 - INFO -   📜 Scroll 1/3: 0 posts visible
+2026-06-02 01:22:28 - INFO -   📜 Scroll 2/3: 0 posts visible
+2026-06-02 01:22:30 - INFO -   📜 Scroll 3/3: 0 posts visible
+2026-06-02 01:22:30 - INFO -   📜 Loading posts: 0 visible (need 34)
+2026-06-02 01:22:32 - INFO -   📜 Loading posts: 0 visible (need 34)
+2026-06-02 01:22:35 - INFO -   📜 Loading posts: 0 visible (need 34)
+2026-06-02 01:22:38 - INFO -   📜 Loading posts: 1 visible (need 34)
+2026-06-02 01:22:40 - INFO -   📜 Loading posts: 2 visible (need 34)
+2026-06-02 01:22:42 - INFO -   📜 Loading posts: 3 visible (need 34)
+2026-06-02 01:22:45 - INFO -   📜 Loading posts: 4 visible (need 34)
+2026-06-02 01:22:48 - INFO -   📜 Loading posts: 5 visible (need 34)
+2026-06-02 01:22:51 - INFO -   📜 Loading posts: 4 visible (need 34)
+2026-06-02 01:22:54 - INFO -   📜 Loading posts: 3 visible (need 34)
+2026-06-02 01:22:57 - INFO -   📜 Loading posts: 2 visible (need 34)
+2026-06-02 01:23:00 - INFO -   📜 Loading posts: 2 visible (need 34)
+2026-06-02 01:23:03 - INFO -   📜 Loading posts: 1 visible (need 34)
+2026-06-02 01:23:05 - INFO -   📜 Loading posts: 1 visible (need 34)
+2026-06-02 01:23:08 - INFO -   📜 Loading posts: 1 visible (need 34)
+2026-06-02 01:23:12 - INFO -   📜 Loading posts: 1 visible (need 34)
+2026-06-02 01:23:15 - INFO -   📜 Loading posts: 1 visible (need 34)
+2026-06-02 01:23:17 - INFO -   📜 Loading posts: 0 visible (need 34)
+2026-06-02 01:23:20 - INFO -   📜 Loading posts: 1 visible (need 34)
+2026-06-02 01:23:23 - INFO -   📜 Loading posts: 5 visible (need 34)
+2026-06-02 01:23:26 - WARNING -   ⚠️  Only 6 posts — using last one
+2026-06-02 01:23:26 - INFO -   🖼️  Post #6: https://www.instagram.com/fabricjourneywithakshaytholia/p/CzGcLqEI34P/
+2026-06-02 01:23:36 - INFO -   👍 Clicking Like on @fabricjourneywithakshaytholia post #6...
+2026-06-02 01:23:42 - INFO -   ✅ Like confirmed
+2026-06-02 01:23:48 - INFO -   💬 Posting comment '✨' on @fabricjourneywithakshaytholia post #6
+2026-06-02 01:23:54 - INFO -   ✓ Clicked Post button
+2026-06-02 01:23:58 - INFO -   ✅ Comment '✨' posted on @fabricjourneywithakshaytholia post #6
+2026-06-02 01:24:01 - INFO - --------------------------------------------------
+2026-06-02 01:24:01 - INFO -   [2/10] @sparklebysalika — will target post #20
+2026-06-02 01:24:12 - INFO -   🎲 IG pre-scroll: 5 page(s)
+2026-06-02 01:24:14 - INFO -   📜 Scroll 1/5: 5 posts visible
+2026-06-02 01:24:16 - INFO -   📜 Scroll 2/5: 9 posts visible
+2026-06-02 01:24:18 - INFO -   📜 Scroll 3/5: 16 posts visible
+2026-06-02 01:24:21 - INFO -   📜 Scroll 4/5: 25 posts visible
+2026-06-02 01:24:23 - INFO -   📜 Scroll 5/5: 33 posts visible
+2026-06-02 01:24:23 - INFO -   📜 Loading posts: 33 visible (need 20)
+2026-06-02 01:24:23 - INFO -   🖼️  Post #20: https://www.instagram.com/sparklebysalika/p/ClVXqvWSJUH/
+2026-06-02 01:24:33 - INFO -   👍 Clicking Like on @sparklebysalika post #20...
+2026-06-02 01:24:40 - INFO -   ✅ Like confirmed
+2026-06-02 01:24:44 - INFO -   💬 Posting comment '✨' on @sparklebysalika post #20
+2026-06-02 01:24:51 - INFO -   ✓ Clicked Post button
+2026-06-02 01:24:55 - INFO -   ✅ Comment '✨' posted on @sparklebysalika post #20
+2026-06-02 01:24:58 - INFO - --------------------------------------------------
+2026-06-02 01:24:58 - INFO -   [3/10] @zedekventures — will target post #32
+2026-06-02 01:25:09 - INFO -   🎲 IG pre-scroll: 6 page(s)
+2026-06-02 01:25:11 - INFO -   📜 Scroll 1/6: 16 posts visible
+2026-06-02 01:25:13 - INFO -   📜 Scroll 2/6: 24 posts visible
+2026-06-02 01:25:16 - INFO -   📜 Scroll 3/6: 29 posts visible
+2026-06-02 01:25:19 - INFO -   📜 Scroll 4/6: 29 posts visible
+2026-06-02 01:25:21 - INFO -   📜 Scroll 5/6: 25 posts visible
+2026-06-02 01:25:23 - INFO -   📜 Scroll 6/6: 25 posts visible
+2026-06-02 01:25:23 - INFO -   📜 Loading posts: 25 visible (need 32)
+2026-06-02 01:25:26 - INFO -   📜 Loading posts: 25 visible (need 32)
+2026-06-02 01:25:29 - INFO -   📜 Loading posts: 25 visible (need 32)
+2026-06-02 01:25:31 - INFO -   📜 Loading posts: 25 visible (need 32)
+2026-06-02 01:25:34 - INFO -   📜 Loading posts: 25 visible (need 32)
+2026-06-02 01:25:37 - INFO -   📜 Loading posts: 25 visible (need 32)
+2026-06-02 01:25:40 - INFO -   📜 Loading posts: 25 visible (need 32)
+2026-06-02 01:25:43 - INFO -   📜 Loading posts: 25 visible (need 32)
+2026-06-02 01:25:46 - INFO -   📜 Loading posts: 25 visible (need 32)
+2026-06-02 01:25:49 - INFO -   📜 Loading posts: 25 visible (need 32)
+2026-06-02 01:25:51 - INFO -   📜 Loading posts: 25 visible (need 32)
+2026-06-02 01:25:54 - INFO -   📜 Loading posts: 25 visible (need 32)
+2026-06-02 01:25:57 - INFO -   📜 Loading posts: 25 visible (need 32)
+2026-06-02 01:25:59 - INFO -   📜 Loading posts: 25 visible (need 32)
+2026-06-02 01:26:01 - INFO -   📜 Loading posts: 25 visible (need 32)
+2026-06-02 01:26:04 - INFO -   📜 Loading posts: 25 visible (need 32)
+2026-06-02 01:26:06 - INFO -   📜 Loading posts: 25 visible (need 32)
+2026-06-02 01:26:09 - INFO -   📜 Loading posts: 25 visible (need 32)
+2026-06-02 01:26:12 - INFO -   📜 Loading posts: 25 visible (need 32)
+2026-06-02 01:26:15 - INFO -   📜 Loading posts: 25 visible (need 32)
+2026-06-02 01:26:18 - WARNING -   ⚠️  Only 25 posts — using last one
+2026-06-02 01:26:18 - INFO -   🖼️  Post #25: https://www.instagram.com/zedekventures/p/DSJfzJTEtdj/
+2026-06-02 01:26:26 - INFO -   ⏭ Already liked @zedekventures post #25 — skipping like + comment
+2026-06-02 01:26:28 - INFO - --------------------------------------------------
+2026-06-02 01:26:28 - INFO -   [4/10] @ajaysenjain8 — will target post #34
+2026-06-02 01:26:37 - INFO -   🎲 IG pre-scroll: 5 page(s)
+2026-06-02 01:26:39 - INFO -   📜 Scroll 1/5: 1 posts visible
+2026-06-02 01:26:41 - INFO -   📜 Scroll 2/5: 1 posts visible
+2026-06-02 01:26:43 - INFO -   📜 Scroll 3/5: 3 posts visible
+2026-06-02 01:26:46 - INFO -   📜 Scroll 4/5: 14 posts visible
+2026-06-02 01:26:48 - INFO -   📜 Scroll 5/5: 26 posts visible
+2026-06-02 01:26:48 - INFO -   📜 Loading posts: 26 visible (need 34)
+2026-06-02 01:26:52 - INFO -   📜 Loading posts: 37 visible (need 34)
+2026-06-02 01:26:52 - INFO -   🖼️  Post #34: https://www.instagram.com/ajaysenjain8/p/BgWfssVnRA1/
+2026-06-02 01:27:01 - INFO -   👍 Clicking Like on @ajaysenjain8 post #34...
+2026-06-02 01:27:07 - INFO -   ✅ Like confirmed
+2026-06-02 01:27:12 - INFO -   💬 Posting comment '✨' on @ajaysenjain8 post #34
+2026-06-02 01:27:19 - INFO -   ✓ Clicked Post button
+2026-06-02 01:27:22 - INFO -   ✅ Comment '✨' posted on @ajaysenjain8 post #34
+2026-06-02 01:27:26 - INFO - --------------------------------------------------
+2026-06-02 01:27:26 - INFO -   [5/10] @saanyajain — will target post #28
+2026-06-02 01:27:38 - INFO -   🎲 IG pre-scroll: 6 page(s)
+2026-06-02 01:27:40 - INFO -   📜 Scroll 1/6: 15 posts visible
+2026-06-02 01:27:43 - INFO -   📜 Scroll 2/6: 22 posts visible
+2026-06-02 01:27:46 - INFO -   📜 Scroll 3/6: 28 posts visible
+2026-06-02 01:27:49 - INFO -   📜 Scroll 4/6: 28 posts visible
+2026-06-02 01:27:51 - INFO -   📜 Scroll 5/6: 28 posts visible
+2026-06-02 01:27:53 - INFO -   📜 Scroll 6/6: 35 posts visible
+2026-06-02 01:27:53 - INFO -   📜 Loading posts: 35 visible (need 28)
+2026-06-02 01:27:53 - INFO -   🖼️  Post #28: https://www.instagram.com/saanyajain/p/CcggqKRuuNadXctduGFuO3PdcGwLeA2Y2auAuE0/
+2026-06-02 01:28:02 - INFO -   ⏭ Already liked @saanyajain post #28 — skipping like + comment
+2026-06-02 01:28:04 - INFO - --------------------------------------------------
+2026-06-02 01:28:04 - INFO -   [6/10] @akshay.tholia — will target post #19
+2026-06-02 01:28:13 - INFO -   🎲 IG pre-scroll: 3 page(s)
+2026-06-02 01:28:15 - INFO -   📜 Scroll 1/3: 7 posts visible
+2026-06-02 01:28:18 - INFO -   📜 Scroll 2/3: 16 posts visible
+2026-06-02 01:28:20 - INFO -   📜 Scroll 3/3: 18 posts visible
+2026-06-02 01:28:21 - INFO -   📜 Loading posts: 18 visible (need 19)
+2026-06-02 01:28:24 - INFO -   📜 Loading posts: 18 visible (need 19)
+2026-06-02 01:28:26 - INFO -   📜 Loading posts: 18 visible (need 19)
+2026-06-02 01:28:29 - INFO -   📜 Loading posts: 18 visible (need 19)
+2026-06-02 01:28:32 - INFO -   📜 Loading posts: 18 visible (need 19)
+2026-06-02 01:28:36 - INFO -   📜 Loading posts: 18 visible (need 19)
+2026-06-02 01:28:38 - INFO -   📜 Loading posts: 18 visible (need 19)
+2026-06-02 01:28:41 - INFO -   📜 Loading posts: 18 visible (need 19)
+2026-06-02 01:28:44 - INFO -   📜 Loading posts: 18 visible (need 19)
+2026-06-02 01:28:47 - INFO -   📜 Loading posts: 18 visible (need 19)
+2026-06-02 01:28:49 - INFO -   📜 Loading posts: 18 visible (need 19)
+2026-06-02 01:28:53 - INFO -   📜 Loading posts: 18 visible (need 19)
+2026-06-02 01:28:56 - INFO -   📜 Loading posts: 18 visible (need 19)
+2026-06-02 01:28:58 - INFO -   📜 Loading posts: 18 visible (need 19)
+2026-06-02 01:29:01 - INFO -   📜 Loading posts: 18 visible (need 19)
+2026-06-02 01:29:04 - INFO -   📜 Loading posts: 18 visible (need 19)
+2026-06-02 01:29:07 - INFO -   📜 Loading posts: 18 visible (need 19)
+2026-06-02 01:29:09 - INFO -   📜 Loading posts: 18 visible (need 19)
+2026-06-02 01:29:12 - INFO -   📜 Loading posts: 18 visible (need 19)
+2026-06-02 01:29:15 - INFO -   📜 Loading posts: 18 visible (need 19)
+2026-06-02 01:29:18 - WARNING -   ⚠️  Only 18 posts — using last one
+2026-06-02 01:29:18 - INFO -   🖼️  Post #18: https://www.instagram.com/akshay.tholia/p/CVeafwfq94c/
+2026-06-02 01:29:27 - INFO -   ⏭ Already liked @akshay.tholia post #18 — skipping like + comment
+2026-06-02 01:29:29 - INFO - --------------------------------------------------
+2026-06-02 01:29:29 - INFO -   [7/10] @ysimages_by_yuvraj — will target post #16
+2026-06-02 01:29:38 - INFO -   🎲 IG pre-scroll: 6 page(s)
+2026-06-02 01:29:40 - INFO -   📜 Scroll 1/6: 12 posts visible
+2026-06-02 01:29:43 - INFO -   📜 Scroll 2/6: 18 posts visible
+2026-06-02 01:29:46 - INFO -   📜 Scroll 3/6: 23 posts visible
+2026-06-02 01:29:48 - INFO -   📜 Scroll 4/6: 28 posts visible
+2026-06-02 01:29:50 - INFO -   📜 Scroll 5/6: 28 posts visible
+2026-06-02 01:29:53 - INFO -   📜 Scroll 6/6: 35 posts visible
+2026-06-02 01:29:53 - INFO -   📜 Loading posts: 35 visible (need 16)
+2026-06-02 01:29:53 - INFO -   🖼️  Post #16: https://www.instagram.com/ysimages_by_yuvraj/p/CQg1RZpFTBr/
+2026-06-02 01:30:02 - INFO -   👍 Clicking Like on @ysimages_by_yuvraj post #16...
+2026-06-02 01:30:07 - INFO -   ✅ Like confirmed
+2026-06-02 01:30:11 - INFO -   💬 Posting comment '✨' on @ysimages_by_yuvraj post #16
+2026-06-02 01:30:18 - INFO -   ✓ Clicked Post button
+2026-06-02 01:30:22 - INFO -   ✅ Comment '✨' posted on @ysimages_by_yuvraj post #16
+2026-06-02 01:30:25 - INFO - --------------------------------------------------
+2026-06-02 01:30:25 - INFO -   [8/10] @coolarchiek — will target post #16
+2026-06-02 01:30:35 - INFO -   🎲 IG pre-scroll: 3 page(s)
+2026-06-02 01:30:37 - INFO -   📜 Scroll 1/3: 11 posts visible
+2026-06-02 01:30:40 - INFO -   📜 Scroll 2/3: 19 posts visible
+2026-06-02 01:30:43 - INFO -   📜 Scroll 3/3: 27 posts visible
+2026-06-02 01:30:43 - INFO -   📜 Loading posts: 27 visible (need 16)
+2026-06-02 01:30:43 - INFO -   🖼️  Post #16: https://www.instagram.com/coolarchiek/p/DQifeS8CG7W9xsdpwvi4p-Lbsomaz_IEIMGnA80/
+2026-06-02 01:30:52 - INFO -   👍 Clicking Like on @coolarchiek post #16...
+2026-06-02 01:30:58 - INFO -   ✅ Like confirmed
+2026-06-02 01:31:03 - INFO -   💬 Posting comment '✨' on @coolarchiek post #16
+2026-06-02 01:31:10 - INFO -   ✓ Clicked Post button
+2026-06-02 01:31:13 - INFO -   ✅ Comment '✨' posted on @coolarchiek post #16
+2026-06-02 01:31:16 - INFO - --------------------------------------------------
+2026-06-02 01:31:16 - INFO -   [9/10] @charu.bansal311 — will target post #33
+2026-06-02 01:31:25 - INFO -   🎲 IG pre-scroll: 5 page(s)
+2026-06-02 01:31:27 - INFO -   📜 Scroll 1/5: 19 posts visible
+2026-06-02 01:31:30 - INFO -   📜 Scroll 2/5: 29 posts visible
+2026-06-02 01:31:33 - INFO -   📜 Scroll 3/5: 39 posts visible
+2026-06-02 01:31:36 - INFO -   📜 Scroll 4/5: 44 posts visible
+2026-06-02 01:31:39 - INFO -   📜 Scroll 5/5: 40 posts visible
+2026-06-02 01:31:39 - INFO -   📜 Loading posts: 40 visible (need 33)
+2026-06-02 01:31:39 - INFO -   🖼️  Post #33: https://www.instagram.com/charu.bansal311/p/DCSKj1rTBdL/
+2026-06-02 01:31:49 - INFO -   👍 Clicking Like on @charu.bansal311 post #33...
+2026-06-02 01:31:55 - INFO -   ✅ Like confirmed
+2026-06-02 01:32:00 - INFO -   💬 Posting comment '✨' on @charu.bansal311 post #33
+2026-06-02 01:32:07 - INFO -   ✓ Clicked Post button
+2026-06-02 01:32:10 - INFO -   ✅ Comment '✨' posted on @charu.bansal311 post #33
+2026-06-02 01:32:13 - INFO - --------------------------------------------------
+2026-06-02 01:32:13 - INFO -   [10/10] @serena.moses6 — will target post #32
+2026-06-02 01:32:23 - INFO -   🎲 IG pre-scroll: 3 page(s)
+2026-06-02 01:32:26 - INFO -   📜 Scroll 1/3: 14 posts visible
+2026-06-02 01:32:28 - INFO -   📜 Scroll 2/3: 14 posts visible
+2026-06-02 01:32:31 - INFO -   📜 Scroll 3/3: 19 posts visible
+2026-06-02 01:32:31 - INFO -   📜 Loading posts: 19 visible (need 32)
+2026-06-02 01:32:34 - INFO -   📜 Loading posts: 24 visible (need 32)
+2026-06-02 01:32:37 - INFO -   📜 Loading posts: 28 visible (need 32)
+2026-06-02 01:32:39 - INFO -   📜 Loading posts: 31 visible (need 32)
+2026-06-02 01:32:43 - INFO -   📜 Loading posts: 32 visible (need 32)
+2026-06-02 01:32:43 - INFO -   🖼️  Post #32: https://www.instagram.com/serena.moses6/p/BQK7hqCA91T/
+2026-06-02 01:32:52 - INFO -   ⏭ Already liked @serena.moses6 post #32 — skipping like + comment
+2026-06-02 01:32:53 - INFO -   📸 Instagram done — liked: 6, commented: 6
+2026-06-02 01:32:53 - INFO - 
+============================================================
+2026-06-02 01:32:53 - INFO - 📋 SUITE SUMMARY
+2026-06-02 01:32:53 - INFO - ============================================================
+2026-06-02 01:32:53 - INFO -   Task 1  — AI Comment (Advocate) : ✅ Posted
+2026-06-02 01:32:53 - INFO -   Task 1B — AI Comment (TPO)      : ✅ Posted
+2026-06-02 01:32:53 - INFO -   Task 1C — AI Comment (Fundraise): ✅ Posted
+2026-06-02 01:32:53 - INFO -   Task 2  — Congratulate          : ✅ Posted
+2026-06-02 01:32:53 - INFO -   Task 3  — Likes                 : 20 like(s)
+2026-06-02 01:32:53 - INFO -   Task 4  — Post                  : ✅ Published
+2026-06-02 01:32:53 - INFO -   Task 7  — Instagram             : ✅ 6 like(s), 6 comment(s)
+2026-06-02 01:32:53 - INFO -   NVIDIA keys used      : key10.json, key15.json, key16.json, key20.json, key21.json, key23.json, key24.json, key3.json
+2026-06-02 01:32:53 - INFO -   Log saved to          : /Users/sandeepjain/Downloads/Claudes/Script_to_run_all_LinkedIn_Instagram_scripts/logs_and_reports/linkedin_suite_20260602_005739.log
+2026-06-02 01:32:53 - INFO - ============================================================
+2026-06-02 01:32:58 - INFO - ✓ Selenium session closed
+2026-06-02 01:32:58 - INFO -   Sent close signal to Firefox window
+2026-06-02 01:32:58 - INFO - ✓ Browser closed
+2026-06-02 01:32:58 - INFO - 👋 Suite finished. Goodbye!

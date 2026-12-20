@@ -1,0 +1,1059 @@
+2026-06-10 21:10:26 - INFO - ============================================================
+2026-06-10 21:10:26 - INFO - 🚀 LinkedIn Suite Starting  (Z-edition)
+2026-06-10 21:10:26 - INFO -    Log: /Users/sandeepjain/Downloads/Claudes/Script_to_run_all_LinkedIn_Instagram_scripts/logs_and_reports/linkedin_suite_20260610_211026.log
+2026-06-10 21:10:26 - INFO -   AI provider : NVIDIA NIM (meta/llama-3.3-70b-instruct)
+2026-06-10 21:10:26 - INFO -   Keys folder : /Users/sandeepjain/Downloads/Claudes/nvidia_keys
+2026-06-10 21:10:26 - INFO -   Keys pool   : 30 file(s) — key1.json, key10.json, key11.json, key12.json, key13.json, key14.json, key15.json, key16.json, key17.json, key18.json, key19.json, key2.json, key20.json, key21.json, key22.json, key23.json, key24.json, key25.json, key26.json, key27.json, key28.json, key29.json, key3.json, key30.json, key4.json, key5.json, key6.json, key7.json, key8.json, key9.json
+2026-06-10 21:10:26 - INFO - ============================================================
+2026-06-10 21:10:27 - WARNING -   ⚠️  No Firefox process found via Get-Process
+2026-06-10 21:11:11 - INFO -   Tasks selected: Comment=True TPO-Comment=True Fundraising-Comment=True Seed-Funding-Comment=True Congratulate=True Likes=True Post=True Instagram=True
+2026-06-10 21:11:11 - INFO - 
+🔍 Scanning open windows for LinkedIn (or Instagram)...
+2026-06-10 21:11:11 - INFO -   Scanning 14 open windows...
+2026-06-10 21:11:11 - INFO -   🔍 Found LinkedIn Firefox window: 'Feed | LinkedIn — Mozilla Firefox'
+2026-06-10 21:11:12 - INFO -   ✅ LinkedIn window brought to front
+2026-06-10 21:11:14 - INFO - 
+🔌 Attaching Selenium to existing Firefox (Marionette port 2828)...
+2026-06-10 21:11:14 - INFO - ====== WebDriver manager ======
+2026-06-10 21:11:16 - INFO - Get LATEST geckodriver version for 151.0 firefox
+2026-06-10 21:11:16 - INFO - Get LATEST geckodriver version for 151.0 firefox
+2026-06-10 21:11:17 - INFO - Driver [C:\Users\HP\.wdm\drivers\geckodriver\win64\v0.37.0\geckodriver.exe] found in cache
+2026-06-10 21:11:17 - INFO -   Trying port 2828...
+2026-06-10 21:11:20 - INFO -   ✓ Attached to existing Firefox (port 2828)
+2026-06-10 21:11:20 - INFO - 
+🔐 Verifying LinkedIn session...
+2026-06-10 21:11:20 - INFO -   ✓ Session OK — current page: https://www.linkedin.com/feed/
+2026-06-10 21:11:20 - INFO - 
+============================================================
+2026-06-10 21:11:20 - INFO - 🤖 TASK 1: AI Comment on Advocate Post
+2026-06-10 21:11:20 - INFO - ============================================================
+2026-06-10 21:11:20 - INFO - NVIDIA key selected: key19.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:11:23 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:11:23 - INFO -   🧠 AI augmented keyword: 'lawyer data privacy bangalore india' -> 'law firms bangalore privacy'
+2026-06-10 21:11:23 - INFO -   🔑 Keyword: law firms bangalore privacy
+2026-06-10 21:11:34 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=law%20firms%20bangalore%20privacy&origin=SWITCH_SEARCH_VERTICAL&sortBy=%22date_posted%22
+2026-06-10 21:11:34 - INFO -   Title: Search | LinkedIn
+2026-06-10 21:12:25 - INFO -   🎲 Random pre-scroll: 3 page(s) (max 6)
+2026-06-10 21:12:38 - INFO -   Found 6 posts after scroll
+2026-06-10 21:12:38 - INFO -   🕐 Hour offset: 9
+2026-06-10 21:12:43 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/tolulope-edun-7a8668222_roleskill-legal-operation
+2026-06-10 21:12:49 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/ssonam-agarwaal_ibm-hiring-legaljobs-share-746748
+2026-06-10 21:12:54 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/kalashbhalotia18_lawstudents-corporatelaw-swayam-
+2026-06-10 21:12:59 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/vasanthika-srinath_arnava-legal-bangalore-technol
+2026-06-10 21:13:05 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/nasrin-khalil-shaikh-7aa80a6_in-house-opportunity
+2026-06-10 21:13:10 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/amitanand-adobe-bangaloreevents-share-74689279962
+2026-06-10 21:13:10 - INFO -   6 candidate(s) queued
+2026-06-10 21:13:10 - INFO - 
+  🔗 https://www.linkedin.com/posts/tolulope-edun-7a8668222_roleskill-legal-operations-specialist-ugcPost-7467896124775895040-shiz/
+2026-06-10 21:13:19 - INFO - NVIDIA key selected: key1.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:13:22 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:13:22 - INFO -   🧪 Comment validation (AI, key=key1.json): FAIL — promotion.
+2026-06-10 21:13:22 - WARNING -   ⚠️  Hiring comment failed validation: promotion.
+2026-06-10 21:13:22 - INFO -   📂 Comment mode: advocate
+2026-06-10 21:13:22 - INFO - NVIDIA key selected: key9.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:13:23 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 403 Forbidden"
+2026-06-10 21:13:23 - WARNING -   ⚠️  NVIDIA API failed (attempt 1): Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authorization failed'}
+2026-06-10 21:13:23 - WARNING -   ⚠️  Using hiring fallback after validation failures
+2026-06-10 21:13:23 - INFO -   💬 Comment: Commenting for better reach — great opportunity for legal professionals!
+2026-06-10 21:13:24 - INFO -   ✅ Comment box already visible — focusing
+2026-06-10 21:13:32 - INFO -   ✍️  Typed via clipboard paste (72 chars)
+2026-06-10 21:13:36 - INFO -   🎯 Submit btn found via DOM traversal (S0)
+2026-06-10 21:13:37 - INFO -   🖱️  Clicked submit button
+2026-06-10 21:13:42 - INFO -   ✅ Comment box cleared — submission confirmed
+2026-06-10 21:13:44 - INFO -   🎉 Comment posted! (1/8)
+2026-06-10 21:13:57 - INFO - 
+  🔗 https://www.linkedin.com/posts/ssonam-agarwaal_ibm-hiring-legaljobs-share-7467489005551472641-sWrE/
+2026-06-10 21:14:07 - INFO - NVIDIA key selected: key26.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:14:09 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:14:09 - INFO -   🧪 Comment validation (AI, key=key26.json): FAIL — lacks substance and specificity to the job posting.
+2026-06-10 21:14:09 - WARNING -   ⚠️  Hiring comment failed validation: lacks substance and specificity to the job posting.
+2026-06-10 21:14:09 - INFO -   📂 Comment mode: advocate
+2026-06-10 21:14:09 - INFO - NVIDIA key selected: key28.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:14:13 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:14:13 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: key28.json
+2026-06-10 21:14:13 - INFO - NVIDIA key selected: key25.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:14:18 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:14:18 - INFO -   🧪 Comment validation (AI, key=key25.json): FAIL — the comment is generic and unrelated to the hiring post.
+2026-06-10 21:14:18 - WARNING -   ↳ Rejected draft: Engaging with posts like this can significantly boost visibility, and it's a fantastic chance for legal experts to expand their network and explore new opportun...
+2026-06-10 21:14:18 - INFO - NVIDIA key selected: key5.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:15:06 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:15:06 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: key5.json
+2026-06-10 21:15:06 - INFO - NVIDIA key selected: key23.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:15:12 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:15:12 - INFO -   🧪 Comment validation (AI, key=key23.json): PASS
+2026-06-10 21:15:12 - INFO -   ✅ Comment approved for posting (attempt 2)
+2026-06-10 21:15:12 - INFO -   💬 Comment: This senior attorney role at IBM India and South Asia offers a unique chance for experienced legal professionals to apply their expertise in complex commercial transactions and technology law, driving innovation and growth in a leading tech organization. By joining the team, the successful candidate will play a pivotal role in supporting IBM's operations and contributing to the company's continued success.
+2026-06-10 21:15:13 - INFO -   ✅ Comment box already visible — focusing
+2026-06-10 21:15:21 - INFO -   ✍️  Typed via clipboard paste (409 chars)
+2026-06-10 21:15:25 - INFO -   🎯 Submit btn found via DOM traversal (S0)
+2026-06-10 21:15:26 - INFO -   🖱️  Clicked submit button
+2026-06-10 21:15:30 - INFO -   ✅ Comment box cleared — submission confirmed
+2026-06-10 21:15:33 - INFO -   🎉 Comment posted! (2/8)
+2026-06-10 21:15:49 - INFO - 
+  🔗 https://www.linkedin.com/posts/kalashbhalotia18_lawstudents-corporatelaw-swayam-share-7465830716249985024-3LLr/
+2026-06-10 21:15:59 - INFO -   📂 Comment mode: advocate
+2026-06-10 21:15:59 - INFO - NVIDIA key selected: key25.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:16:02 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:16:02 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: key25.json
+2026-06-10 21:16:02 - INFO - NVIDIA key selected: key9.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:16:03 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 403 Forbidden"
+2026-06-10 21:16:03 - WARNING -   ⚠️  Comment AI validation error: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authorization failed'} — allowing rule-checked comment
+2026-06-10 21:16:03 - INFO -   ✅ Comment approved for posting (attempt 1)
+2026-06-10 21:16:03 - INFO -   💬 Comment: Continuous learning and acquiring skills beyond traditional legal knowledge are indeed crucial for law students to enhance their employability in today's fast-evolving legal industry. Combining legal knowledge with technology awareness, compliance understanding, and strong communication skills can significantly differentiate a candidate in the hiring market.
+2026-06-10 21:16:04 - INFO -   ✅ Comment box already visible — focusing
+2026-06-10 21:16:12 - INFO -   ✍️  Typed via clipboard paste (360 chars)
+2026-06-10 21:16:15 - INFO -   🎯 Submit btn found via DOM traversal (S0)
+2026-06-10 21:16:16 - INFO -   🖱️  Clicked submit button
+2026-06-10 21:16:21 - INFO -   ✅ Comment box cleared — submission confirmed
+2026-06-10 21:16:24 - INFO -   🎉 Comment posted! (3/8)
+2026-06-10 21:16:39 - INFO - 
+  🔗 https://www.linkedin.com/posts/vasanthika-srinath_arnava-legal-bangalore-technology-contracts-share-7470036277162270720--LuN/
+2026-06-10 21:16:50 - INFO - NVIDIA key selected: key27.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:16:52 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:16:52 - INFO -   🧪 Comment validation (AI, key=key27.json): FAIL — promotion.
+2026-06-10 21:16:52 - WARNING -   ⚠️  Hiring comment failed validation: promotion.
+2026-06-10 21:16:52 - INFO -   📂 Comment mode: advocate
+2026-06-10 21:16:52 - INFO - NVIDIA key selected: key28.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:16:58 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:16:58 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: key28.json
+2026-06-10 21:16:58 - INFO - NVIDIA key selected: key24.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:17:02 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:17:02 - INFO -   🧪 Comment validation (AI, key=key24.json): FAIL — the comment is generic advice on networking and not directly relevant to the hiring post.
+2026-06-10 21:17:02 - WARNING -   ↳ Rejected draft: Expanding your professional network through thoughtful comments can significantly boost your visibility, and for legal experts, it's a chance to shine. By engag...
+2026-06-10 21:17:02 - INFO - NVIDIA key selected: key24.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:17:07 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:17:07 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: key24.json
+2026-06-10 21:17:07 - INFO - NVIDIA key selected: key25.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:17:09 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:17:09 - INFO -   🧪 Comment validation (AI, key=key25.json): PASS
+2026-06-10 21:17:09 - INFO -   ✅ Comment approved for posting (attempt 2)
+2026-06-10 21:17:09 - INFO -   💬 Comment: This role at Arnava Legal presents a fantastic chance for legal professionals to specialize in technology contracts and intellectual property, with a focus on drafting and negotiating key agreements. By joining their growing practice in Bangalore, a Legal Associate can develop expertise in SaaS agreements, software licensing, and commercial negotiations.
+2026-06-10 21:17:10 - INFO -   ✅ Comment box already visible — focusing
+2026-06-10 21:17:18 - INFO -   ✍️  Typed via clipboard paste (356 chars)
+2026-06-10 21:17:22 - INFO -   🎯 Submit btn found via DOM traversal (S0)
+2026-06-10 21:17:22 - INFO -   🖱️  Clicked submit button
+2026-06-10 21:17:27 - INFO -   ✅ Comment box cleared — submission confirmed
+2026-06-10 21:17:30 - INFO -   🎉 Comment posted! (4/8)
+2026-06-10 21:17:44 - INFO - 
+  🔗 https://www.linkedin.com/posts/nasrin-khalil-shaikh-7aa80a6_in-house-opportunity-bangalore-we-are-share-7469612623278501888-meKu/
+2026-06-10 21:17:53 - INFO - NVIDIA key selected: key4.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:17:55 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:17:55 - INFO -   🧪 Comment validation (AI, key=key4.json): FAIL — promotion.
+2026-06-10 21:17:55 - WARNING -   ⚠️  Hiring comment failed validation: promotion.
+2026-06-10 21:17:55 - INFO -   📂 Comment mode: advocate
+2026-06-10 21:17:55 - INFO - NVIDIA key selected: key28.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:18:00 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:18:00 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: key28.json
+2026-06-10 21:18:00 - INFO - NVIDIA key selected: key16.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:18:02 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:18:02 - INFO -   🧪 Comment validation (AI, key=key16.json): PASS
+2026-06-10 21:18:02 - INFO -   ✅ Comment approved for posting (attempt 1)
+2026-06-10 21:18:02 - INFO -   💬 Comment: Expanding your professional network through thoughtful comments can significantly boost visibility, and opportunities like this in-house role at a thriving EdTech company in Bangalore are a prime example of how legal professionals can leverage such connections to transition into strategic, business-facing positions. This role offers a unique chance for law firm professionals to dive into commercial and data privacy matters with a high-growth company.
+2026-06-10 21:18:03 - INFO -   ✅ Comment box already visible — focusing
+2026-06-10 21:18:11 - INFO -   ✍️  Typed via clipboard paste (454 chars)
+2026-06-10 21:18:15 - INFO -   🎯 Submit btn found via DOM traversal (S0)
+2026-06-10 21:18:16 - INFO -   🖱️  Clicked submit button
+2026-06-10 21:18:20 - INFO -   ✅ Comment box cleared — submission confirmed
+2026-06-10 21:18:23 - INFO -   🎉 Comment posted! (5/8)
+2026-06-10 21:18:40 - INFO - 
+  🔗 https://www.linkedin.com/posts/amitanand-adobe-bangaloreevents-share-7468927996226289665-IaSl/
+2026-06-10 21:18:49 - INFO -   📂 Comment mode: advocate
+2026-06-10 21:18:49 - INFO - NVIDIA key selected: key6.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:19:08 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:19:08 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: key6.json
+2026-06-10 21:19:08 - INFO - NVIDIA key selected: key23.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:19:11 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:19:11 - INFO -   🧪 Comment validation (AI, key=key23.json): PASS
+2026-06-10 21:19:11 - INFO -   ✅ Comment approved for posting (attempt 1)
+2026-06-10 21:19:11 - INFO -   💬 Comment: Amit Anand's participation will undoubtedly elevate the discussions at the LexTalk World Conference, given his extensive experience in navigating complex global legal issues. His session is poised to offer valuable insights, especially on the intersection of technology law, data privacy, and corporate governance, making this a must-attend event for legal professionals in the APAC region.
+2026-06-10 21:19:12 - INFO -   ✅ Comment box already visible — focusing
+2026-06-10 21:19:20 - INFO -   ✍️  Typed via clipboard paste (390 chars)
+2026-06-10 21:19:23 - INFO -   🎯 Submit btn found via DOM traversal (S0)
+2026-06-10 21:19:24 - INFO -   🖱️  Clicked submit button
+2026-06-10 21:19:28 - INFO -   ✅ Comment box cleared — submission confirmed
+2026-06-10 21:19:31 - INFO -   🎉 Comment posted! (6/8)
+2026-06-10 21:19:46 - INFO -   Finished run. Total comments posted: 6
+2026-06-10 21:19:51 - INFO -   🔑 TPO Priority Institute Keyword: SPA
+2026-06-10 21:19:51 - INFO - 
+============================================================
+2026-06-10 21:19:51 - INFO - 🎓 TASK 1B: AI Comment on TPO Post
+2026-06-10 21:19:51 - INFO - ============================================================
+2026-06-10 21:20:01 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=SPA&origin=SWITCH_SEARCH_VERTICAL&sortBy=%22date_posted%22
+2026-06-10 21:20:01 - INFO -   Title: Search | LinkedIn
+2026-06-10 21:20:52 - INFO -   🎲 Random pre-scroll: 4 page(s) (max 6)
+2026-06-10 21:21:08 - INFO -   Found 3 posts after scroll
+2026-06-10 21:21:08 - INFO -   🕐 Hour offset: 9
+2026-06-10 21:21:13 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/ceramichepiemme-ceramicsofitaly-share-74705024530
+2026-06-10 21:21:13 - INFO -   🧪 Institute Validation (SPA): FAIL — Author 'Unknown' does not match acronym
+2026-06-10 21:21:18 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/paulette-villalobos-sejas-5b31b0196_muy-feliz-de-
+2026-06-10 21:21:18 - INFO -   🧪 Institute Validation (SPA): FAIL — Author 'Unknown' does not match acronym
+2026-06-10 21:21:24 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/rachel-chonko_the-attendee-list-for-the-2026-pick
+2026-06-10 21:21:24 - INFO -   🧪 Institute Validation (SPA): FAIL — Author 'Unknown' does not match acronym
+2026-06-10 21:21:24 - INFO -   0 candidate(s) queued
+2026-06-10 21:21:24 - INFO -   🔑 TPO Priority Institute Keyword: ISB
+2026-06-10 21:21:24 - INFO -   🔄 Pool exhausted — retry 1: trying new keyword...
+2026-06-10 21:21:32 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=ISB&origin=SWITCH_SEARCH_VERTICAL&sortBy=%22date_posted%22
+2026-06-10 21:21:32 - INFO -   Title: Search | LinkedIn
+2026-06-10 21:21:37 - INFO -   Found 6 posts on retry keyword
+2026-06-10 21:21:43 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/isb-admit-despite-15-years-in-it-full-share-74705
+2026-06-10 21:21:43 - INFO -   🧪 Institute Validation (ISB): FAIL — Author 'Unknown' does not match acronym
+2026-06-10 21:21:48 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/were-hiring-at-natchkin-if-youre-share-7470498203
+2026-06-10 21:21:48 - INFO -   🧪 Institute Validation (ISB): FAIL — Author 'Unknown' does not match acronym
+2026-06-10 21:21:54 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/manpinder06_were-hiring-at-natchkin-if-youre-shar
+2026-06-10 21:21:54 - INFO -   🧪 Institute Validation (ISB): FAIL — Author 'Unknown' does not match acronym
+2026-06-10 21:21:59 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/nextstep-ged-summervacation-share-747049436747714
+2026-06-10 21:21:59 - INFO -   🧪 Institute Validation (ISB): FAIL — Author 'Unknown' does not match acronym
+2026-06-10 21:22:05 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/anil-kumar-066430104_isbhyderabad-leadershipprogr
+2026-06-10 21:22:05 - INFO -   🧪 Institute Validation (ISB): FAIL — Author 'Unknown' does not match acronym
+2026-06-10 21:22:10 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/ktr-vulkan-heico-share-7470472301382144000-8LiB/
+2026-06-10 21:22:10 - INFO -   🧪 Institute Validation (ISB): FAIL — Author 'Unknown' does not match acronym
+2026-06-10 21:22:10 - INFO -   0 candidate(s) after retry
+2026-06-10 21:22:10 - INFO -   🔑 TPO Priority Institute Keyword: ISB
+2026-06-10 21:22:10 - INFO -   🔄 Pool exhausted — retry 2: trying new keyword...
+2026-06-10 21:22:19 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=ISB&origin=SWITCH_SEARCH_VERTICAL&sortBy=%22date_posted%22
+2026-06-10 21:22:19 - INFO -   Title: Search | LinkedIn
+2026-06-10 21:22:25 - INFO -   Found 6 posts on retry keyword
+2026-06-10 21:22:30 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/isb-admit-despite-15-years-in-it-full-share-74705
+2026-06-10 21:22:30 - INFO -   🧪 Institute Validation (ISB): FAIL — Author 'Unknown' does not match acronym
+2026-06-10 21:22:36 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/were-hiring-at-natchkin-if-youre-share-7470498203
+2026-06-10 21:22:36 - INFO -   🧪 Institute Validation (ISB): FAIL — Author 'Unknown' does not match acronym
+2026-06-10 21:22:42 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/manpinder06_were-hiring-at-natchkin-if-youre-shar
+2026-06-10 21:22:42 - INFO -   🧪 Institute Validation (ISB): FAIL — Author 'Unknown' does not match acronym
+2026-06-10 21:22:47 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/nextstep-ged-summervacation-share-747049436747714
+2026-06-10 21:22:47 - INFO -   🧪 Institute Validation (ISB): FAIL — Author 'Unknown' does not match acronym
+2026-06-10 21:22:52 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/anil-kumar-066430104_isbhyderabad-leadershipprogr
+2026-06-10 21:22:52 - INFO -   🧪 Institute Validation (ISB): FAIL — Author 'Unknown' does not match acronym
+2026-06-10 21:22:57 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/ktr-vulkan-heico-share-7470472301382144000-8LiB/
+2026-06-10 21:22:57 - INFO -   🧪 Institute Validation (ISB): FAIL — Author 'Unknown' does not match acronym
+2026-06-10 21:22:57 - INFO -   0 candidate(s) after retry
+2026-06-10 21:22:57 - INFO -   No eligible posts found across all keyword attempts
+2026-06-10 21:23:02 - INFO - NVIDIA key selected: key2.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:23:04 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:23:04 - INFO -   🧠 AI generated fundraising keyword: 'startup equity investment news'
+2026-06-10 21:23:04 - INFO - 
+============================================================
+2026-06-10 21:23:04 - INFO - 💰 TASK 1C: AI Comment on Fund Raising (Search 1/8)
+2026-06-10 21:23:04 - INFO - ============================================================
+2026-06-10 21:23:15 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=startup%20equity%20investment%20news&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 21:23:15 - INFO -   Title: Search | LinkedIn
+2026-06-10 21:24:07 - INFO -   🎲 Random pre-scroll: 4 page(s) (max 5)
+2026-06-10 21:24:23 - INFO -   Found 3 posts after scroll
+2026-06-10 21:24:23 - INFO -   🎲 Post order shuffled for random selection
+2026-06-10 21:24:29 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/feed/update/urn:li:groupPost:7041748-746682343446392832
+2026-06-10 21:24:34 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/jevgenijs-sokolovs-47540089_crowdfunding-equitycr
+2026-06-10 21:24:40 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/saffia-yasmeen-04a32b22a_what-founders-can-expect
+2026-06-10 21:24:40 - INFO -   🎲 Random pick: 1 post(s) from 2 eligible (not top-of-feed)
+2026-06-10 21:24:40 - INFO -   1 candidate(s) queued
+2026-06-10 21:24:40 - INFO - 
+  🔗 https://www.linkedin.com/feed/update/urn:li:groupPost:7041748-7466823434463928320/
+2026-06-10 21:24:58 - INFO -   📂 Comment mode: fundraising
+2026-06-10 21:24:58 - INFO - NVIDIA key selected: key3.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:25:00 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:25:00 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: key3.json
+2026-06-10 21:25:00 - INFO - NVIDIA key selected: key19.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:25:00 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:25:00 - INFO -   🧪 Comment validation (AI, key=key19.json): PASS
+2026-06-10 21:25:00 - INFO -   ✅ Comment approved for posting (attempt 1)
+2026-06-10 21:25:00 - INFO -   💬 Comment: The shift towards fewer but larger funding rounds suggests a flight to quality, where investors are prioritizing scalability and potential for outsized returns. Founders who can demonstrate strong unit economics and a clear path to growth will be well-positioned to secure capital in this more selective market.
+2026-06-10 21:25:01 - WARNING -   🚫 Comments are turned off on this post — skipping
+2026-06-10 21:25:01 - WARNING -   Could not open comments
+2026-06-10 21:25:01 - INFO -   Finished run. Total comments posted: 0
+2026-06-10 21:25:06 - INFO - NVIDIA key selected: key19.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:25:09 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:25:09 - INFO -   🧠 AI generated fundraising keyword: 'startup venture capital announcements'
+2026-06-10 21:25:09 - INFO - 
+============================================================
+2026-06-10 21:25:09 - INFO - 💰 TASK 1C: AI Comment on Fund Raising (Search 2/8)
+2026-06-10 21:25:09 - INFO - ============================================================
+2026-06-10 21:25:18 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=startup%20venture%20capital%20announcements&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 21:25:18 - INFO -   Title: Search | LinkedIn
+2026-06-10 21:26:11 - INFO -   🎲 Random pre-scroll: 5 page(s) (max 5)
+2026-06-10 21:26:30 - INFO -   Found 5 posts after scroll
+2026-06-10 21:26:30 - INFO -   🎲 Post order shuffled for random selection
+2026-06-10 21:26:36 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/top-cee-funding-rounds-closed-in-may-2026-share-7
+2026-06-10 21:26:41 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/saffia-yasmeen-04a32b22a_what-founders-can-expect
+2026-06-10 21:26:46 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/zaavianhashim_startupstrategy-vcfunding-entrepren
+2026-06-10 21:26:52 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/oliver-risse-7a043b6_oceanopportunity-oceanenergy
+2026-06-10 21:26:58 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/vimlendu-mishra_why-venture-capital-is-more-than-
+2026-06-10 21:26:58 - INFO -   🎲 Random pick: 1 post(s) from 3 eligible (not top-of-feed)
+2026-06-10 21:26:58 - INFO -   1 candidate(s) queued
+2026-06-10 21:26:58 - INFO - 
+  🔗 https://www.linkedin.com/posts/top-cee-funding-rounds-closed-in-may-2026-share-7467490530642489344-2B9k/
+2026-06-10 21:27:07 - INFO -   📂 Comment mode: fundraising
+2026-06-10 21:27:07 - INFO - NVIDIA key selected: key30.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:27:17 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:27:17 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: key30.json
+2026-06-10 21:27:17 - INFO - NVIDIA key selected: key19.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:27:32 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:27:32 - INFO -   🧪 Comment validation (AI, key=key19.json): PASS
+2026-06-10 21:27:32 - INFO -   ✅ Comment approved for posting (attempt 1)
+2026-06-10 21:27:32 - INFO -   💬 Comment: The diversity of sectors and investor participation in these funding rounds is a testament to the growing maturity and attractiveness of the CEE startup ecosystem. Congratulations to all the startups and investors involved, it's exciting to see such a strong month for funding in the region.
+2026-06-10 21:27:33 - INFO -   ✅ Comment box already visible — focusing
+2026-06-10 21:27:42 - INFO -   ✍️  Typed via clipboard paste (291 chars)
+2026-06-10 21:27:45 - INFO -   🎯 Submit btn found via DOM traversal (S0)
+2026-06-10 21:27:46 - INFO -   🖱️  Clicked submit button
+2026-06-10 21:27:50 - INFO -   ✅ Comment box cleared — submission confirmed
+2026-06-10 21:27:53 - INFO -   🎉 Comment posted! (1/1)
+2026-06-10 21:27:55 - INFO -   ⏳ Waiting to post additional referral comment...
+2026-06-10 21:28:01 - INFO -   ✅ Comment box already visible — focusing
+2026-06-10 21:28:07 - INFO -   ✍️  Typed via clipboard paste (112 chars)
+2026-06-10 21:28:10 - INFO -   🎯 Submit btn found via DOM traversal (S0)
+2026-06-10 21:28:11 - INFO -   🖱️  Clicked submit button
+2026-06-10 21:28:16 - INFO -   ✅ Comment box cleared — submission confirmed
+2026-06-10 21:28:19 - INFO -   🎉 Additional pre-seed Ed-Tech referral comment posted successfully!
+2026-06-10 21:28:24 - INFO - NVIDIA key selected: key18.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:28:39 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:28:39 - INFO -   🧠 AI generated fundraising keyword: 'venture capital funding announcements'
+2026-06-10 21:28:39 - INFO - 
+============================================================
+2026-06-10 21:28:39 - INFO - 💰 TASK 1C: AI Comment on Fund Raising (Search 3/8)
+2026-06-10 21:28:39 - INFO - ============================================================
+2026-06-10 21:28:49 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=venture%20capital%20funding%20announcements&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 21:28:49 - INFO -   Title: Search | LinkedIn
+2026-06-10 21:29:41 - INFO -   🎲 Random pre-scroll: 2 page(s) (max 5)
+2026-06-10 21:29:49 - INFO -   Found 6 posts after scroll
+2026-06-10 21:29:49 - INFO -   🎲 Post order shuffled for random selection
+2026-06-10 21:29:55 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/thomas-allgeyer_venture-capital-cw-2122-rounds-up
+2026-06-10 21:30:01 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/vimlendu-mishra_why-venture-capital-is-more-than-
+2026-06-10 21:30:06 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/venture-capital-firms-are-institutional-investors
+2026-06-10 21:30:12 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/zaavianhashim_startupstrategy-vcfunding-entrepren
+2026-06-10 21:30:17 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/entrepreneur-startup-techstartup-share-7465667848
+2026-06-10 21:30:22 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/harshvardhan-dhadse_startups-venturecapital-found
+2026-06-10 21:30:22 - INFO -   🎲 Random pick: 1 post(s) from 4 eligible (not top-of-feed)
+2026-06-10 21:30:22 - INFO -   1 candidate(s) queued
+2026-06-10 21:30:22 - INFO - 
+  🔗 https://www.linkedin.com/posts/entrepreneur-startup-techstartup-share-7465667848137457665-uUXX/
+2026-06-10 21:30:33 - INFO -   📂 Comment mode: fundraising
+2026-06-10 21:30:33 - INFO - NVIDIA key selected: key1.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:30:37 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:30:37 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: key1.json
+2026-06-10 21:30:37 - INFO - NVIDIA key selected: key3.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:30:50 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:30:50 - INFO -   🧪 Comment validation (AI, key=key3.json): PASS
+2026-06-10 21:30:50 - INFO -   ✅ Comment approved for posting (attempt 1)
+2026-06-10 21:30:50 - INFO -   💬 Comment: Understanding what drives venture capitalists to invest in startups is crucial for founders, as it helps them tailor their pitches and highlight the aspects of their business that align with investor interests, ultimately increasing their chances of securing the funding they need to scale.
+2026-06-10 21:30:51 - INFO -   ✅ Comment box already visible — focusing
+2026-06-10 21:30:59 - INFO -   ✍️  Typed via clipboard paste (290 chars)
+2026-06-10 21:31:02 - INFO -   🎯 Submit btn found via DOM traversal (S0)
+2026-06-10 21:31:03 - INFO -   🖱️  Clicked submit button
+2026-06-10 21:31:08 - INFO -   ✅ Comment box cleared — submission confirmed
+2026-06-10 21:31:11 - INFO -   🎉 Comment posted! (1/1)
+2026-06-10 21:31:12 - INFO -   ⏳ Waiting to post additional referral comment...
+2026-06-10 21:31:17 - INFO -   ✅ Comment box already visible — focusing
+2026-06-10 21:31:23 - INFO -   ✍️  Typed via clipboard paste (112 chars)
+2026-06-10 21:31:27 - INFO -   🎯 Submit btn found via DOM traversal (S0)
+2026-06-10 21:31:28 - INFO -   🖱️  Clicked submit button
+2026-06-10 21:31:33 - INFO -   ✅ Comment box cleared — submission confirmed
+2026-06-10 21:31:35 - INFO -   🎉 Additional pre-seed Ed-Tech referral comment posted successfully!
+2026-06-10 21:31:39 - INFO - NVIDIA key selected: key15.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:31:40 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:31:40 - INFO -   🧠 AI generated fundraising keyword: 'venture capital investment announcements'
+2026-06-10 21:31:40 - INFO - 
+============================================================
+2026-06-10 21:31:40 - INFO - 💰 TASK 1C: AI Comment on Fund Raising (Search 4/8)
+2026-06-10 21:31:40 - INFO - ============================================================
+2026-06-10 21:31:51 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=venture%20capital%20investment%20announcements&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 21:31:51 - INFO -   Title: Search | LinkedIn
+2026-06-10 21:32:45 - INFO -   🎲 Random pre-scroll: 4 page(s) (max 5)
+2026-06-10 21:33:02 - INFO -   Found 5 posts after scroll
+2026-06-10 21:33:02 - INFO -   🎲 Post order shuffled for random selection
+2026-06-10 21:33:07 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/proud-to-support-organizations-that-are-creating-
+2026-06-10 21:33:12 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/thomas-allgeyer_venture-capital-cw-2122-rounds-up
+2026-06-10 21:33:18 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/venture-capital-firms-are-institutional-investors
+2026-06-10 21:33:23 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/oliver-risse-7a043b6_oceanopportunity-oceanenergy
+2026-06-10 21:33:28 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/vimlendu-mishra_why-venture-capital-is-more-than-
+2026-06-10 21:33:28 - INFO -   🎲 Random pick: 1 post(s) from 4 eligible (not top-of-feed)
+2026-06-10 21:33:28 - INFO -   1 candidate(s) queued
+2026-06-10 21:33:28 - INFO - 
+  🔗 https://www.linkedin.com/posts/vimlendu-mishra_why-venture-capital-is-more-than-just-money-ugcPost-7469822125235732480-nQl5/
+2026-06-10 21:33:48 - INFO -   📂 Comment mode: fundraising
+2026-06-10 21:33:48 - INFO - NVIDIA key selected: key7.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:33:56 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:33:56 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: key7.json
+2026-06-10 21:33:56 - INFO - NVIDIA key selected: key30.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:33:58 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:33:58 - INFO -   🧪 Comment validation (AI, key=key30.json): PASS
+2026-06-10 21:33:58 - INFO -   ✅ Comment approved for posting (attempt 1)
+2026-06-10 21:33:58 - INFO -   💬 Comment: The right VC partner can indeed supercharge a startup's growth trajectory, bringing invaluable expertise and network effects to the table. By focusing on the strategic value add beyond just the capital, founders can unlock true partnerships that propel their businesses forward.
+2026-06-10 21:33:59 - INFO -   ✅ Comment box already visible — focusing
+2026-06-10 21:34:06 - INFO -   ✍️  Typed via clipboard paste (278 chars)
+2026-06-10 21:34:10 - INFO -   🎯 Submit btn found via DOM traversal (S0)
+2026-06-10 21:34:11 - INFO -   🖱️  Clicked submit button
+2026-06-10 21:34:15 - INFO -   ✅ Comment box cleared — submission confirmed
+2026-06-10 21:34:18 - INFO -   🎉 Comment posted! (1/1)
+2026-06-10 21:34:19 - INFO -   ⏳ Waiting to post additional referral comment...
+2026-06-10 21:34:25 - INFO -   ✅ Comment box already visible — focusing
+2026-06-10 21:34:31 - INFO -   ✍️  Typed via clipboard paste (112 chars)
+2026-06-10 21:34:34 - INFO -   🎯 Submit btn found via DOM traversal (S0)
+2026-06-10 21:34:35 - INFO -   🖱️  Clicked submit button
+2026-06-10 21:34:39 - INFO -   ✅ Comment box cleared — submission confirmed
+2026-06-10 21:34:41 - INFO -   🎉 Additional pre-seed Ed-Tech referral comment posted successfully!
+2026-06-10 21:34:46 - INFO - NVIDIA key selected: key11.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:34:47 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:34:47 - INFO -   🧠 AI generated fundraising keyword: 'raised venture capital recently'
+2026-06-10 21:34:47 - INFO - 
+============================================================
+2026-06-10 21:34:47 - INFO - 💰 TASK 1C: AI Comment on Fund Raising (Search 5/8)
+2026-06-10 21:34:47 - INFO - ============================================================
+2026-06-10 21:35:00 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=raised%20venture%20capital%20recently&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 21:35:00 - INFO -   Title: Search | LinkedIn
+2026-06-10 21:35:53 - INFO -   🎲 Random pre-scroll: 2 page(s) (max 5)
+2026-06-10 21:36:01 - INFO -   Found 6 posts after scroll
+2026-06-10 21:36:01 - INFO -   🎲 Post order shuffled for random selection
+2026-06-10 21:36:07 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/saffia-yasmeen-04a32b22a_what-founders-can-expect
+2026-06-10 21:36:12 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/thomas-allgeyer_venture-capital-cw-2122-rounds-up
+2026-06-10 21:36:17 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/k-e-o_%F0%9D%90%8C%F0%9D%90%A8%F0%9D%90%AB%F0%9D%
+2026-06-10 21:36:23 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/10xvj_founders-startupadvisory-venturecapital-ugc
+2026-06-10 21:36:28 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/nirupa-shankar-1309371_raising-capital-is-never-a
+2026-06-10 21:36:34 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/ragini-tripathi-991774209_startupfunding-fundrais
+2026-06-10 21:36:34 - INFO -   🎲 Random pick: 1 post(s) from 4 eligible (not top-of-feed)
+2026-06-10 21:36:34 - INFO -   1 candidate(s) queued
+2026-06-10 21:36:34 - INFO - 
+  🔗 https://www.linkedin.com/posts/thomas-allgeyer_venture-capital-cw-2122-rounds-up-72-posts-ugcPost-7468207946125168640-Ubrc/
+2026-06-10 21:36:44 - INFO -   📂 Comment mode: fundraising
+2026-06-10 21:36:44 - INFO - NVIDIA key selected: key5.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:36:48 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:36:48 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: key5.json
+2026-06-10 21:36:48 - INFO - NVIDIA key selected: key1.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:36:55 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:36:55 - INFO -   🧪 Comment validation (AI, key=key1.json): PASS
+2026-06-10 21:36:55 - INFO -   ✅ Comment approved for posting (attempt 1)
+2026-06-10 21:36:55 - INFO -   💬 Comment: The trend of a smaller number of bets absorbing most of the capital highlights the increasing importance of standing out in a crowded market, and it will be interesting to see how this dynamic evolves as AI continues to shape the venture capital landscape.
+2026-06-10 21:36:59 - INFO -   ✅ Comment box already visible — focusing
+2026-06-10 21:37:07 - INFO -   ✍️  Typed via clipboard paste (256 chars)
+2026-06-10 21:37:11 - INFO -   🎯 Submit btn found via DOM traversal (S0)
+2026-06-10 21:37:11 - INFO -   🖱️  Clicked submit button
+2026-06-10 21:37:16 - INFO -   ✅ Comment box cleared — submission confirmed
+2026-06-10 21:37:19 - INFO -   🎉 Comment posted! (1/1)
+2026-06-10 21:37:20 - INFO -   ⏳ Waiting to post additional referral comment...
+2026-06-10 21:37:29 - INFO -   ✅ Comment box already visible — focusing
+2026-06-10 21:37:34 - INFO -   ✍️  Typed via clipboard paste (112 chars)
+2026-06-10 21:37:38 - INFO -   🎯 Submit btn found via DOM traversal (S0)
+2026-06-10 21:37:39 - INFO -   🖱️  Clicked submit button
+2026-06-10 21:37:43 - INFO -   ✅ Comment box cleared — submission confirmed
+2026-06-10 21:37:45 - INFO -   🎉 Additional pre-seed Ed-Tech referral comment posted successfully!
+2026-06-10 21:37:49 - INFO - NVIDIA key selected: key4.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:37:54 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:37:54 - INFO -   🧠 AI generated fundraising keyword: 'venture capital investment announcements'
+2026-06-10 21:37:54 - INFO - 
+============================================================
+2026-06-10 21:37:54 - INFO - 💰 TASK 1C: AI Comment on Fund Raising (Search 6/8)
+2026-06-10 21:37:54 - INFO - ============================================================
+2026-06-10 21:38:16 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=venture%20capital%20investment%20announcements&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 21:38:16 - INFO -   Title: Search | LinkedIn
+2026-06-10 21:39:06 - INFO -   🎲 Random pre-scroll: 3 page(s) (max 5)
+2026-06-10 21:39:20 - INFO -   Found 5 posts after scroll
+2026-06-10 21:39:20 - INFO -   🎲 Post order shuffled for random selection
+2026-06-10 21:39:25 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/vimlendu-mishra_why-venture-capital-is-more-than-
+2026-06-10 21:39:30 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/oliver-risse-7a043b6_oceanopportunity-oceanenergy
+2026-06-10 21:39:36 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/venture-capital-firms-are-institutional-investors
+2026-06-10 21:39:41 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/thomas-allgeyer_venture-capital-cw-2122-rounds-up
+2026-06-10 21:39:47 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/proud-to-support-organizations-that-are-creating-
+2026-06-10 21:39:47 - INFO -   🎲 Random pick: 1 post(s) from 2 eligible (not top-of-feed)
+2026-06-10 21:39:47 - INFO -   1 candidate(s) queued
+2026-06-10 21:39:47 - INFO - 
+  🔗 https://www.linkedin.com/posts/proud-to-support-organizations-that-are-creating-ugcPost-7468307487532720128-nvti/
+2026-06-10 21:39:56 - INFO -   📂 Comment mode: fundraising
+2026-06-10 21:39:56 - INFO - NVIDIA key selected: key24.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:39:59 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:39:59 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: key24.json
+2026-06-10 21:39:59 - INFO - NVIDIA key selected: key8.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:40:02 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:40:02 - INFO -   🧪 Comment validation (AI, key=key8.json): PASS
+2026-06-10 21:40:02 - INFO -   ✅ Comment approved for posting (attempt 1)
+2026-06-10 21:40:02 - INFO -   💬 Comment: Regional initiatives like Kalamazoo Forward Ventures play a crucial role in nurturing local startup ecosystems, and it's great to see their efforts fostering innovation and economic growth in Michigan. By supporting such organizations, we can help create a more vibrant and inclusive environment for founders to thrive.
+2026-06-10 21:40:03 - INFO -   ✅ Comment box already visible — focusing
+2026-06-10 21:40:10 - INFO -   ✍️  Typed via clipboard paste (319 chars)
+2026-06-10 21:40:14 - INFO -   🎯 Submit btn found via DOM traversal (S0)
+2026-06-10 21:40:15 - INFO -   🖱️  Clicked submit button
+2026-06-10 21:40:19 - INFO -   ✅ Comment box cleared — submission confirmed
+2026-06-10 21:40:22 - INFO -   🎉 Comment posted! (1/1)
+2026-06-10 21:40:24 - INFO -   ⏳ Waiting to post additional referral comment...
+2026-06-10 21:40:30 - INFO -   ✅ Comment box already visible — focusing
+2026-06-10 21:40:40 - INFO -   🎯 Submit btn found via DOM traversal (S0)
+2026-06-10 21:40:41 - INFO -   🖱️  Clicked submit button
+2026-06-10 21:40:46 - INFO -   ✅ Comment box cleared — submission confirmed
+2026-06-10 21:40:49 - INFO -   🎉 Additional pre-seed Ed-Tech referral comment posted successfully!
+2026-06-10 21:40:53 - INFO - NVIDIA key selected: key16.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:40:59 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:40:59 - INFO -   🧠 AI generated fundraising keyword: 'seed funding announcements 2024'
+2026-06-10 21:40:59 - INFO - 
+============================================================
+2026-06-10 21:40:59 - INFO - 💰 TASK 1C: AI Comment on Fund Raising (Search 7/8)
+2026-06-10 21:40:59 - INFO - ============================================================
+2026-06-10 21:41:10 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=seed%20funding%20announcements%202024&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 21:41:10 - INFO -   Title: Search | LinkedIn
+2026-06-10 21:42:03 - INFO -   🎲 Random pre-scroll: 2 page(s) (max 5)
+2026-06-10 21:42:12 - INFO -   Found 6 posts after scroll
+2026-06-10 21:42:12 - INFO -   🎲 Post order shuffled for random selection
+2026-06-10 21:42:17 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/senthea-cross-139998336_homestead-project-charter
+2026-06-10 21:42:23 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/indiraaitkulova_im-extremely-happy-to-announce-th
+2026-06-10 21:42:29 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/budget-2026-ugcPost-7468154263006011393-UoX-/
+2026-06-10 21:42:34 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/funding-opportunity-micro-grants-for-food-share-7
+2026-06-10 21:42:40 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/usda-announces-drought-assistance-programs-share-
+2026-06-10 21:42:45 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/public-sector-report-10-of-2026-the-respective-ug
+2026-06-10 21:42:45 - INFO -   🎲 Random pick: 1 post(s) from 1 eligible (not top-of-feed)
+2026-06-10 21:42:45 - INFO -   1 candidate(s) queued
+2026-06-10 21:42:45 - INFO - 
+  🔗 https://www.linkedin.com/posts/funding-opportunity-micro-grants-for-food-share-7465511677392838657-ZxYz/
+2026-06-10 21:42:55 - INFO -   📂 Comment mode: fundraising
+2026-06-10 21:42:55 - INFO - NVIDIA key selected: key17.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:43:03 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:43:03 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: key17.json
+2026-06-10 21:43:03 - INFO - NVIDIA key selected: key18.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:43:04 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:43:04 - INFO -   🧪 Comment validation (AI, key=key18.json): PASS
+2026-06-10 21:43:04 - INFO -   ✅ Comment approved for posting (attempt 1)
+2026-06-10 21:43:04 - INFO -   💬 Comment: Exciting opportunity for state, territory, and tribal governments to enhance food security through micro-grants, leveraging small-scale agriculture and food access initiatives can have a significant impact on local communities. The focus on community food systems is particularly noteworthy, as it addresses a critical aspect of food security and access.
+2026-06-10 21:43:05 - INFO -   ✅ Comment box already visible — focusing
+2026-06-10 21:43:13 - INFO -   ✍️  Typed via clipboard paste (354 chars)
+2026-06-10 21:43:17 - INFO -   🎯 Submit btn found via DOM traversal (S0)
+2026-06-10 21:43:17 - INFO -   🖱️  Clicked submit button
+2026-06-10 21:43:21 - INFO -   ✅ Comment box cleared — submission confirmed
+2026-06-10 21:43:23 - INFO -   🎉 Comment posted! (1/1)
+2026-06-10 21:43:25 - INFO -   ⏳ Waiting to post additional referral comment...
+2026-06-10 21:43:32 - INFO -   ✅ Comment box already visible — focusing
+2026-06-10 21:43:37 - INFO -   ✍️  Typed via clipboard paste (112 chars)
+2026-06-10 21:43:41 - INFO -   🎯 Submit btn found via DOM traversal (S0)
+2026-06-10 21:43:41 - INFO -   🖱️  Clicked submit button
+2026-06-10 21:43:46 - INFO -   ✅ Comment box cleared — submission confirmed
+2026-06-10 21:43:48 - INFO -   🎉 Additional pre-seed Ed-Tech referral comment posted successfully!
+2026-06-10 21:43:53 - INFO - NVIDIA key selected: key25.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:44:02 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:44:02 - INFO -   🧠 AI generated fundraising keyword: 'venture capital funding announcements'
+2026-06-10 21:44:02 - INFO - 
+============================================================
+2026-06-10 21:44:02 - INFO - 💰 TASK 1C: AI Comment on Fund Raising (Search 8/8)
+2026-06-10 21:44:02 - INFO - ============================================================
+2026-06-10 21:44:12 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=venture%20capital%20funding%20announcements&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 21:44:12 - INFO -   Title: Search | LinkedIn
+2026-06-10 21:45:05 - INFO -   🎲 Random pre-scroll: 2 page(s) (max 5)
+2026-06-10 21:45:14 - INFO -   Found 3 posts after scroll
+2026-06-10 21:45:14 - INFO -   🎲 Post order shuffled for random selection
+2026-06-10 21:45:22 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/venture-capital-firms-are-institutional-investors
+2026-06-10 21:45:28 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/vimlendu-mishra_why-venture-capital-is-more-than-
+2026-06-10 21:45:28 - INFO -   0 candidate(s) queued
+2026-06-10 21:45:28 - INFO - NVIDIA key selected: key25.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:46:10 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:46:10 - INFO -   🧠 AI generated fundraising keyword: 'venture capital funding announcements'
+2026-06-10 21:46:10 - INFO -   🔄 Pool exhausted — retry 1: trying new keyword...
+2026-06-10 21:46:16 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=venture%20capital%20funding%20announcements&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 21:46:16 - INFO -   Title: Search | LinkedIn
+2026-06-10 21:46:20 - INFO -   Found 3 posts on retry keyword
+2026-06-10 21:46:26 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/zaavianhashim_startupstrategy-vcfunding-entrepren
+2026-06-10 21:46:33 - INFO -   0 candidate(s) after retry
+2026-06-10 21:46:33 - INFO - NVIDIA key selected: key24.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:46:36 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:46:36 - INFO -   🧠 AI generated fundraising keyword: 'venture capital funding announcements'
+2026-06-10 21:46:36 - INFO -   🔄 Pool exhausted — retry 2: trying new keyword...
+2026-06-10 21:46:44 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=venture%20capital%20funding%20announcements&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 21:46:44 - INFO -   Title: Search | LinkedIn
+2026-06-10 21:46:49 - INFO -   Found 3 posts on retry keyword
+2026-06-10 21:46:57 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/zaavianhashim_startupstrategy-vcfunding-entrepren
+2026-06-10 21:47:03 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/venture-capital-firms-are-institutional-investors
+2026-06-10 21:47:03 - INFO -   0 candidate(s) after retry
+2026-06-10 21:47:03 - INFO -   No eligible posts found across all keyword attempts
+2026-06-10 21:47:06 - INFO - NVIDIA key selected: key21.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:47:24 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:47:24 - INFO -   🧠 AI generated seed funding keyword: 'early stage venture financing'
+2026-06-10 21:47:24 - INFO - 
+============================================================
+2026-06-10 21:47:24 - INFO - 🌱 TASK 1D: AI Comment on Seed Funding (Search 1/4)
+2026-06-10 21:47:24 - INFO - ============================================================
+2026-06-10 21:47:39 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=early%20stage%20venture%20financing&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 21:47:39 - INFO -   Title: Search | LinkedIn
+2026-06-10 21:48:28 - INFO -   🎲 Random pre-scroll: 4 page(s) (max 5)
+2026-06-10 21:48:46 - INFO -   Found 9 posts after scroll
+2026-06-10 21:48:46 - INFO -   🎲 Post order shuffled for random selection
+2026-06-10 21:48:52 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/maria-ignatenko-93b1442a0_picking-the-wrong-mvp-d
+2026-06-10 21:48:57 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/gagan-chaurasia_startupindia-indianstartups-start
+2026-06-10 21:49:02 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/ragini-tripathi-991774209_startupfunding-fundrais
+2026-06-10 21:49:08 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/ayousfi_founders-venturecapital-startups-share-74
+2026-06-10 21:49:13 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/sanjeev-jain-62314b284_we-propose-a-structured-an
+2026-06-10 21:49:19 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/rakshith-s-57a8b7180_fundraising-startups-venture
+2026-06-10 21:49:24 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/zaavianhashim_startupstrategy-vcfunding-entrepren
+2026-06-10 21:49:30 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/akshat-trivedi_venturedebt-d2cindia-venturecapita
+2026-06-10 21:49:35 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/safdar-awan_fractionalcfo-startupadvisory-sme-sha
+2026-06-10 21:49:35 - INFO -   0 candidate(s) queued
+2026-06-10 21:49:35 - INFO - NVIDIA key selected: key24.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:49:47 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:49:47 - INFO -   🧠 AI generated seed funding keyword: 'early stage venture funding'
+2026-06-10 21:49:47 - INFO -   🔄 Pool exhausted — retry 1: trying new keyword...
+2026-06-10 21:49:56 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=early%20stage%20venture%20funding&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 21:49:56 - INFO -   Title: Search | LinkedIn
+2026-06-10 21:49:58 - INFO -   Found 6 posts on retry keyword
+2026-06-10 21:50:03 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/agnikhil_rtih-sidbi-andhrapradesh-ugcPost-7460173
+2026-06-10 21:50:09 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/zaavianhashim_startupstrategy-vcfunding-entrepren
+2026-06-10 21:50:14 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/rakshith-s-57a8b7180_fundraising-startups-venture
+2026-06-10 21:50:19 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/ayousfi_founders-venturecapital-startups-share-74
+2026-06-10 21:50:24 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/er-veer-singh-549380245_startup-angelinvestor-fun
+2026-06-10 21:50:30 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/ragini-tripathi-991774209_startupfunding-fundrais
+2026-06-10 21:50:30 - INFO -   0 candidate(s) after retry
+2026-06-10 21:50:30 - INFO - NVIDIA key selected: key4.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:50:31 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:50:31 - INFO -   🧠 AI generated seed funding keyword: 'early stage venture funding'
+2026-06-10 21:50:31 - INFO -   🔄 Pool exhausted — retry 2: trying new keyword...
+2026-06-10 21:50:39 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=early%20stage%20venture%20funding&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 21:50:39 - INFO -   Title: Search | LinkedIn
+2026-06-10 21:50:44 - INFO -   Found 6 posts on retry keyword
+2026-06-10 21:50:50 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/agnikhil_rtih-sidbi-andhrapradesh-ugcPost-7460173
+2026-06-10 21:51:06 - INFO -   0 candidate(s) after retry
+2026-06-10 21:51:06 - INFO -   No eligible posts found across all keyword attempts
+2026-06-10 21:51:10 - INFO - NVIDIA key selected: key12.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:51:11 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:51:11 - INFO -   🧠 AI generated seed funding keyword: 'early stage venture funding'
+2026-06-10 21:51:11 - INFO - 
+============================================================
+2026-06-10 21:51:11 - INFO - 🌱 TASK 1D: AI Comment on Seed Funding (Search 2/4)
+2026-06-10 21:51:11 - INFO - ============================================================
+2026-06-10 21:51:21 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=early%20stage%20venture%20funding&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 21:51:21 - INFO -   Title: Search | LinkedIn
+2026-06-10 21:52:16 - INFO -   🎲 Random pre-scroll: 5 page(s) (max 5)
+2026-06-10 21:52:37 - INFO -   Found 9 posts after scroll
+2026-06-10 21:52:37 - INFO -   🎲 Post order shuffled for random selection
+2026-06-10 21:52:42 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/rakshith-s-57a8b7180_fundraising-startups-venture
+2026-06-10 21:52:47 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/kapil-jc_startups-venturecapital-indiastartups-sh
+2026-06-10 21:52:53 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/agnikhil_rtih-sidbi-andhrapradesh-ugcPost-7460173
+2026-06-10 21:52:58 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/safdar-awan_fractionalcfo-startupadvisory-sme-sha
+2026-06-10 21:53:04 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/er-veer-singh-549380245_startup-angelinvestor-fun
+2026-06-10 21:53:09 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/zaavianhashim_startupstrategy-vcfunding-entrepren
+2026-06-10 21:53:15 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/komalsibraan_women-get-21-of-vc-funding-in-2026-n
+2026-06-10 21:53:20 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/ragini-tripathi-991774209_startupfunding-fundrais
+2026-06-10 21:53:26 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/ayousfi_founders-venturecapital-startups-share-74
+2026-06-10 21:53:26 - INFO -   0 candidate(s) queued
+2026-06-10 21:53:26 - INFO - NVIDIA key selected: key24.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:53:26 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:53:26 - INFO -   🧠 AI generated seed funding keyword: 'early stage venture financing'
+2026-06-10 21:53:26 - INFO -   🔄 Pool exhausted — retry 1: trying new keyword...
+2026-06-10 21:53:34 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=early%20stage%20venture%20financing&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 21:53:34 - INFO -   Title: Search | LinkedIn
+2026-06-10 21:53:37 - INFO -   Found 6 posts on retry keyword
+2026-06-10 21:53:43 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/sanjeev-jain-62314b284_we-propose-a-structured-an
+2026-06-10 21:53:49 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/zaavianhashim_startupstrategy-vcfunding-entrepren
+2026-06-10 21:53:58 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/rakshith-s-57a8b7180_fundraising-startups-venture
+2026-06-10 21:54:04 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/akshat-trivedi_venturedebt-d2cindia-venturecapita
+2026-06-10 21:54:09 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/ayousfi_founders-venturecapital-startups-share-74
+2026-06-10 21:54:09 - INFO -   0 candidate(s) after retry
+2026-06-10 21:54:09 - INFO - NVIDIA key selected: key14.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:54:10 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:54:10 - INFO -   🧠 AI generated seed funding keyword: 'early stage venture financing'
+2026-06-10 21:54:10 - INFO -   🔄 Pool exhausted — retry 2: trying new keyword...
+2026-06-10 21:54:18 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=early%20stage%20venture%20financing&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 21:54:18 - INFO -   Title: Search | LinkedIn
+2026-06-10 21:54:22 - INFO -   Found 6 posts on retry keyword
+2026-06-10 21:54:30 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/sanjeev-jain-62314b284_we-propose-a-structured-an
+2026-06-10 21:54:36 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/zaavianhashim_startupstrategy-vcfunding-entrepren
+2026-06-10 21:54:45 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/ayousfi_founders-venturecapital-startups-share-74
+2026-06-10 21:54:51 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/safdar-awan_fractionalcfo-startupadvisory-sme-sha
+2026-06-10 21:54:51 - INFO -   0 candidate(s) after retry
+2026-06-10 21:54:51 - INFO -   No eligible posts found across all keyword attempts
+2026-06-10 21:54:56 - INFO - NVIDIA key selected: key6.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:55:01 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:55:01 - INFO -   🧠 AI generated seed funding keyword: 'early stage venture funding'
+2026-06-10 21:55:01 - INFO - 
+============================================================
+2026-06-10 21:55:01 - INFO - 🌱 TASK 1D: AI Comment on Seed Funding (Search 3/4)
+2026-06-10 21:55:01 - INFO - ============================================================
+2026-06-10 21:55:09 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=early%20stage%20venture%20funding&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 21:55:09 - INFO -   Title: Search | LinkedIn
+2026-06-10 21:55:59 - INFO -   🎲 Random pre-scroll: 2 page(s) (max 5)
+2026-06-10 21:56:08 - INFO -   Found 3 posts after scroll
+2026-06-10 21:56:08 - INFO -   🎲 Post order shuffled for random selection
+2026-06-10 21:56:18 - INFO -   0 candidate(s) queued
+2026-06-10 21:56:18 - INFO - NVIDIA key selected: key12.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:56:20 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:56:20 - INFO -   🧠 AI generated seed funding keyword: 'early stage venture funding'
+2026-06-10 21:56:20 - INFO -   🔄 Pool exhausted — retry 1: trying new keyword...
+2026-06-10 21:56:28 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=early%20stage%20venture%20funding&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 21:56:28 - INFO -   Title: Search | LinkedIn
+2026-06-10 21:56:34 - INFO -   Found 3 posts on retry keyword
+2026-06-10 21:56:40 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/agnikhil_rtih-sidbi-andhrapradesh-ugcPost-7460173
+2026-06-10 21:56:45 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/zaavianhashim_startupstrategy-vcfunding-entrepren
+2026-06-10 21:56:51 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/rakshith-s-57a8b7180_fundraising-startups-venture
+2026-06-10 21:56:51 - INFO -   0 candidate(s) after retry
+2026-06-10 21:56:51 - INFO - NVIDIA key selected: key22.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:56:52 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:56:52 - INFO -   🧠 AI generated seed funding keyword: 'early stage venture funding'
+2026-06-10 21:56:52 - INFO -   🔄 Pool exhausted — retry 2: trying new keyword...
+2026-06-10 21:57:02 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=early%20stage%20venture%20funding&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 21:57:02 - INFO -   Title: Search | LinkedIn
+2026-06-10 21:57:09 - INFO -   Found 3 posts on retry keyword
+2026-06-10 21:57:18 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/zaavianhashim_startupstrategy-vcfunding-entrepren
+2026-06-10 21:57:23 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/rakshith-s-57a8b7180_fundraising-startups-venture
+2026-06-10 21:57:23 - INFO -   0 candidate(s) after retry
+2026-06-10 21:57:23 - INFO -   No eligible posts found across all keyword attempts
+2026-06-10 21:57:27 - INFO - NVIDIA key selected: key28.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:57:37 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:57:37 - INFO -   🧠 AI generated seed funding keyword: 'early stage venture funding'
+2026-06-10 21:57:37 - INFO - 
+============================================================
+2026-06-10 21:57:37 - INFO - 🌱 TASK 1D: AI Comment on Seed Funding (Search 4/4)
+2026-06-10 21:57:37 - INFO - ============================================================
+2026-06-10 21:57:46 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=early%20stage%20venture%20funding&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 21:57:46 - INFO -   Title: Search | LinkedIn
+2026-06-10 21:58:37 - INFO -   🎲 Random pre-scroll: 2 page(s) (max 5)
+2026-06-10 21:58:45 - INFO -   Found 6 posts after scroll
+2026-06-10 21:58:45 - INFO -   🎲 Post order shuffled for random selection
+2026-06-10 21:58:51 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/zaavianhashim_startupstrategy-vcfunding-entrepren
+2026-06-10 21:58:56 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/agnikhil_rtih-sidbi-andhrapradesh-ugcPost-7460173
+2026-06-10 21:59:02 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/er-veer-singh-549380245_startup-angelinvestor-fun
+2026-06-10 21:59:07 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/ragini-tripathi-991774209_startupfunding-fundrais
+2026-06-10 21:59:13 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/rakshith-s-57a8b7180_fundraising-startups-venture
+2026-06-10 21:59:18 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/ayousfi_founders-venturecapital-startups-share-74
+2026-06-10 21:59:18 - INFO -   0 candidate(s) queued
+2026-06-10 21:59:18 - INFO - NVIDIA key selected: key24.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:59:19 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:59:19 - INFO -   🧠 AI generated seed funding keyword: 'early stage venture funding'
+2026-06-10 21:59:19 - INFO -   🔄 Pool exhausted — retry 1: trying new keyword...
+2026-06-10 21:59:28 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=early%20stage%20venture%20funding&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 21:59:28 - INFO -   Title: Search | LinkedIn
+2026-06-10 21:59:35 - INFO -   Found 3 posts on retry keyword
+2026-06-10 21:59:40 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/agnikhil_rtih-sidbi-andhrapradesh-ugcPost-7460173
+2026-06-10 21:59:47 - INFO -   0 candidate(s) after retry
+2026-06-10 21:59:47 - INFO - NVIDIA key selected: key11.json model=meta/llama-3.3-70b-instruct
+2026-06-10 21:59:57 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 21:59:57 - INFO -   🧠 AI generated seed funding keyword: 'early stage venture financing'
+2026-06-10 21:59:57 - INFO -   🔄 Pool exhausted — retry 2: trying new keyword...
+2026-06-10 22:00:04 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=early%20stage%20venture%20financing&origin=SWITCH_SEARCH_VERTICAL
+2026-06-10 22:00:04 - INFO -   Title: Search | LinkedIn
+2026-06-10 22:00:12 - INFO -   Found 3 posts on retry keyword
+2026-06-10 22:00:17 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/sanjeev-jain-62314b284_we-propose-a-structured-an
+2026-06-10 22:00:24 - INFO -   0 candidate(s) after retry
+2026-06-10 22:00:24 - INFO -   No eligible posts found across all keyword attempts
+2026-06-10 22:00:30 - INFO - 
+============================================================
+2026-06-10 22:00:30 - INFO - 🎉 TASK 2: Congratulate Achievement Post
+2026-06-10 22:00:30 - INFO - ============================================================
+2026-06-10 22:00:30 - INFO -   🔍 Congrats search: keyword='glad to share'
+2026-06-10 22:00:50 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=glad%20to%20share&origin=GLOBAL_SEARCH_HEADER&sortBy=%22date_posted%22
+2026-06-10 22:00:50 - INFO -   Title: Search | LinkedIn
+2026-06-10 22:01:36 - INFO -   🎲 Scrolling 2 time(s) to vary post pool...
+2026-06-10 22:01:44 - INFO -   Found 6 posts
+2026-06-10 22:01:44 - INFO -   🕐 Hour offset: 10 (current hour 22)
+2026-06-10 22:01:44 - INFO - 
+  ── Post #5 (scan position 1/6) ──
+2026-06-10 22:01:44 - INFO -   ⏩ Skipping — no achievement keywords found: Mattheis Carley  
+ • 3rd+ Partnerships Director – Attraction...
+2026-06-10 22:01:44 - INFO - 
+  ── Post #6 (scan position 2/6) ──
+2026-06-10 22:01:44 - INFO -   👤 Unknown | Murat Korkmaz  
+ • 2nd Senior Privacy Counsel - Legal & Compliance Manager | CIP...
+2026-06-10 22:01:44 - INFO -   🔓 Opening comments section...
+2026-06-10 22:01:55 - INFO -   🖱️  Clicking Comment action button (label='comment')
+2026-06-10 22:01:59 - INFO -   ✅ Comment editor appeared after clicking action button
+2026-06-10 22:02:03 - INFO -   💬 What a great achievement! Congrats! 🌟
+2026-06-10 22:02:04 - INFO -   Found comment box, label='Text editor for creating comment'
+2026-06-10 22:02:10 - INFO -   Comment form container found: True
+2026-06-10 22:02:11 - INFO -   Found 0 primary button(s)
+2026-06-10 22:02:11 - INFO -   Trying text-based button search inside comment form...
+2026-06-10 22:02:12 - INFO -   Clicked submit button by text: 'comment'
+2026-06-10 22:02:16 - INFO -   💾 Saved to DB — key: https://www.linkedin.com/feed/update/urn:li:activity:7470512032866422785/
+2026-06-10 22:02:16 - INFO -   🎉 Congratulation posted! (1/2)
+2026-06-10 22:02:33 - INFO - 
+  ── Post #1 (scan position 3/6) ──
+2026-06-10 22:02:33 - INFO -   👤 Unknown | Lisa Messina  
+ • 3rd+ Chief Sales Officer - Visit Orlando now •  I was honored ...
+2026-06-10 22:02:33 - INFO -   🔓 Opening comments section...
+2026-06-10 22:02:35 - INFO -   ✅ Comment box already visible — focusing
+2026-06-10 22:02:40 - INFO -   💬 Outstanding work! Congratulations! 💪
+2026-06-10 22:02:40 - INFO -   Found comment box, label='Text editor for creating comment'
+2026-06-10 22:02:47 - INFO -   Comment form container found: True
+2026-06-10 22:02:47 - INFO -   Found 0 primary button(s)
+2026-06-10 22:02:47 - INFO -   Trying text-based button search inside comment form...
+2026-06-10 22:02:48 - INFO -   Clicked submit button by text: 'comment'
+2026-06-10 22:02:52 - INFO -   💾 Saved to DB — key: https://www.linkedin.com/search/results/content/?keywords=glad%20to%20share&orig
+2026-06-10 22:02:52 - INFO -   🎉 Congratulation posted! (2/2)
+2026-06-10 22:02:59 - INFO - 
+============================================================
+2026-06-10 22:02:59 - INFO - 👍 TASK 3: Like Advocate Posts (target: 2)
+2026-06-10 22:02:59 - INFO - ============================================================
+2026-06-10 22:02:59 - INFO -   🔑 Keyword: indian lawyer tax gurgaon india
+2026-06-10 22:03:08 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=indian%20lawyer%20tax%20gurgaon%20india&origin=SWITCH_SEARCH_VERTICAL&sortBy=%22date_posted%22
+2026-06-10 22:03:08 - INFO -   Title: Search | LinkedIn
+2026-06-10 22:03:08 - INFO -   🎲 Initial scroll: 2 round(s) to vary post pool
+2026-06-10 22:03:17 - INFO - 
+  Post #1 | Unknown | Spandan Neogy  
+ • 2nd Chairman of Chiseled | Please state the agenda in all ema...
+2026-06-10 22:03:23 - INFO -   ✅ Liked (native click)
+2026-06-10 22:03:23 - INFO -   🎉 LIKED (1/2)
+2026-06-10 22:03:33 - INFO - 
+  Post #2 | Unknown | Sumita Jetley  
+ • 2nd Storyteller, Poet, Vlogger, AI Writer 1mo •  Most people ...
+2026-06-10 22:03:41 - INFO -   ✅ Liked (ActionChains)
+2026-06-10 22:03:41 - INFO -   🎉 LIKED (2/2)
+2026-06-10 22:03:42 - INFO - 
+  ✅ Task 3 done — 2 like(s)
+2026-06-10 22:03:47 - INFO - 
+============================================================
+2026-06-10 22:03:47 - INFO - 📝 TASK 4: Post Today's Content
+2026-06-10 22:03:47 - INFO - ============================================================
+2026-06-10 22:03:47 - INFO -   📅 Loaded post for day 10 from DB
+2026-06-10 22:03:47 - INFO -   📄 Content preview: Monetizing AI products is genuinely hard. Here's what's working.
+
+The challenge: AI inference costs ...
+2026-06-10 22:03:47 - INFO - NVIDIA key selected: key29.json model=meta/llama-3.3-70b-instruct
+2026-06-10 22:03:51 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 22:03:51 - INFO -   🧪 Post validation (AI, key=key29.json): PASS
+2026-06-10 22:04:12 - INFO -   ✅ Firefox window brought to front
+2026-06-10 22:04:12 - INFO -   🔍 Looking for 'Start a post' on screen (OCR)...
+2026-06-10 22:04:16 - INFO -   OCR: found 'start a post' at (476,243)
+2026-06-10 22:04:16 - WARNING -   OCR click error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+2026-06-10 22:04:17 - INFO -   OCR: found 'Start a post' at (476,243)
+2026-06-10 22:04:17 - WARNING -   OCR click error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+2026-06-10 22:04:17 - ERROR -   ❌ Could not find 'Start a post' on screen — is the feed loaded?
+2026-06-10 22:04:22 - INFO - 
+============================================================
+2026-06-10 22:04:22 - INFO - 📸 TASK 7: Instagram Like & Comment
+2026-06-10 22:04:22 - INFO - ============================================================
+2026-06-10 22:04:22 - INFO -   ➕ Opening new tab for Instagram...
+2026-06-10 22:04:24 - INFO -   🌐 Navigating to Instagram home to warm up session...
+2026-06-10 22:04:37 - INFO - --------------------------------------------------
+2026-06-10 22:04:37 - INFO -   [1/10] @sparklebysalika — will target post #17
+2026-06-10 22:04:47 - INFO -   🎲 IG pre-scroll: 3 page(s)
+2026-06-10 22:04:50 - INFO -   📜 Scroll 1/3: 5 posts visible
+2026-06-10 22:04:53 - INFO -   📜 Scroll 2/3: 5 posts visible
+2026-06-10 22:04:55 - INFO -   📜 Scroll 3/3: 9 posts visible
+2026-06-10 22:04:55 - INFO -   📜 Loading posts: 9 visible (need 17)
+2026-06-10 22:04:58 - INFO -   📜 Loading posts: 9 visible (need 17)
+2026-06-10 22:05:01 - INFO -   📜 Loading posts: 16 visible (need 17)
+2026-06-10 22:05:04 - INFO -   📜 Loading posts: 22 visible (need 17)
+2026-06-10 22:05:04 - INFO -   🖼️  Post #17: https://www.instagram.com/sparklebysalika/p/CqrNBbQI-pU/
+2026-06-10 22:05:14 - INFO -   ⏭ Already liked @sparklebysalika post #17 — skipping like + comment
+2026-06-10 22:05:15 - INFO - --------------------------------------------------
+2026-06-10 22:05:15 - INFO -   [2/10] @fabricjourneywithakshaytholia — will target post #24
+2026-06-10 22:05:27 - INFO -   🎲 IG pre-scroll: 4 page(s)
+2026-06-10 22:05:29 - INFO -   📜 Scroll 1/4: 0 posts visible
+2026-06-10 22:05:32 - INFO -   📜 Scroll 2/4: 0 posts visible
+2026-06-10 22:05:34 - INFO -   📜 Scroll 3/4: 0 posts visible
+2026-06-10 22:05:37 - INFO -   📜 Scroll 4/4: 0 posts visible
+2026-06-10 22:05:37 - INFO -   📜 Loading posts: 0 visible (need 24)
+2026-06-10 22:05:39 - INFO -   📜 Loading posts: 0 visible (need 24)
+2026-06-10 22:05:41 - INFO -   📜 Loading posts: 0 visible (need 24)
+2026-06-10 22:05:44 - INFO -   📜 Loading posts: 0 visible (need 24)
+2026-06-10 22:05:47 - INFO -   📜 Loading posts: 2 visible (need 24)
+2026-06-10 22:05:50 - INFO -   📜 Loading posts: 3 visible (need 24)
+2026-06-10 22:05:52 - INFO -   📜 Loading posts: 3 visible (need 24)
+2026-06-10 22:05:55 - INFO -   📜 Loading posts: 4 visible (need 24)
+2026-06-10 22:05:58 - INFO -   📜 Loading posts: 4 visible (need 24)
+2026-06-10 22:06:01 - INFO -   📜 Loading posts: 4 visible (need 24)
+2026-06-10 22:06:04 - INFO -   📜 Loading posts: 3 visible (need 24)
+2026-06-10 22:06:07 - INFO -   📜 Loading posts: 2 visible (need 24)
+2026-06-10 22:06:11 - INFO -   📜 Loading posts: 2 visible (need 24)
+2026-06-10 22:06:13 - INFO -   📜 Loading posts: 0 visible (need 24)
+2026-06-10 22:06:16 - INFO -   📜 Loading posts: 0 visible (need 24)
+2026-06-10 22:06:18 - INFO -   📜 Loading posts: 1 visible (need 24)
+2026-06-10 22:06:22 - INFO -   📜 Loading posts: 1 visible (need 24)
+2026-06-10 22:06:25 - INFO -   📜 Loading posts: 1 visible (need 24)
+2026-06-10 22:06:28 - INFO -   📜 Loading posts: 1 visible (need 24)
+2026-06-10 22:06:31 - INFO -   📜 Loading posts: 1 visible (need 24)
+2026-06-10 22:06:33 - WARNING -   ⚠️  Only 1 posts — using last one
+2026-06-10 22:06:33 - INFO -   🖼️  Post #1: https://www.instagram.com/fabricjourneywithakshaytholia/p/C8zlzRuyoyy/
+2026-06-10 22:06:43 - INFO -   ⏭ Already liked @fabricjourneywithakshaytholia post #1 — skipping like + comment
+2026-06-10 22:06:45 - INFO - --------------------------------------------------
+2026-06-10 22:06:45 - INFO -   [3/10] @zedekventures — will target post #25
+2026-06-10 22:06:55 - INFO -   🎲 IG pre-scroll: 4 page(s)
+2026-06-10 22:06:57 - INFO -   📜 Scroll 1/4: 17 posts visible
+2026-06-10 22:07:00 - INFO -   📜 Scroll 2/4: 17 posts visible
+2026-06-10 22:07:03 - INFO -   📜 Scroll 3/4: 17 posts visible
+2026-06-10 22:07:05 - INFO -   📜 Scroll 4/4: 24 posts visible
+2026-06-10 22:07:05 - INFO -   📜 Loading posts: 24 visible (need 25)
+2026-06-10 22:07:09 - INFO -   📜 Loading posts: 28 visible (need 25)
+2026-06-10 22:07:09 - INFO -   🖼️  Post #25: https://www.instagram.com/zedekventures/p/DTZUdhkEaie/
+2026-06-10 22:07:19 - INFO -   👍 Clicking Like on @zedekventures post #25...
+2026-06-10 22:07:24 - INFO -   ✅ Like confirmed
+2026-06-10 22:07:30 - INFO -   💬 Posting comment '✨' on @zedekventures post #25
+2026-06-10 22:07:36 - INFO -   ✓ Clicked Post button
+2026-06-10 22:07:39 - INFO -   ✅ Comment '✨' posted on @zedekventures post #25
+2026-06-10 22:07:42 - INFO - --------------------------------------------------
+2026-06-10 22:07:42 - INFO -   [4/10] @ajaysenjain8 — will target post #30
+2026-06-10 22:07:54 - INFO -   🎲 IG pre-scroll: 5 page(s)
+2026-06-10 22:07:56 - INFO -   📜 Scroll 1/5: 0 posts visible
+2026-06-10 22:07:59 - INFO -   📜 Scroll 2/5: 0 posts visible
+2026-06-10 22:08:02 - INFO -   📜 Scroll 3/5: 1 posts visible
+2026-06-10 22:08:04 - INFO -   📜 Scroll 4/5: 1 posts visible
+2026-06-10 22:08:07 - INFO -   📜 Scroll 5/5: 3 posts visible
+2026-06-10 22:08:07 - INFO -   📜 Loading posts: 3 visible (need 30)
+2026-06-10 22:08:09 - INFO -   📜 Loading posts: 13 visible (need 30)
+2026-06-10 22:08:13 - INFO -   📜 Loading posts: 13 visible (need 30)
+2026-06-10 22:08:16 - INFO -   📜 Loading posts: 24 visible (need 30)
+2026-06-10 22:08:19 - INFO -   📜 Loading posts: 36 visible (need 30)
+2026-06-10 22:08:19 - INFO -   🖼️  Post #30: https://www.instagram.com/ajaysenjain8/p/B6Fa76ZnQ3X/
+2026-06-10 22:08:30 - INFO -   ⏭ Already liked @ajaysenjain8 post #30 — skipping like + comment
+2026-06-10 22:08:32 - INFO - --------------------------------------------------
+2026-06-10 22:08:32 - INFO -   [5/10] @drsonalitholia — will target post #18
+2026-06-10 22:08:43 - INFO -   🎲 IG pre-scroll: 6 page(s)
+2026-06-10 22:08:46 - INFO -   📜 Scroll 1/6: 1 posts visible
+2026-06-10 22:08:48 - INFO -   📜 Scroll 2/6: 1 posts visible
+2026-06-10 22:08:51 - INFO -   📜 Scroll 3/6: 2 posts visible
+2026-06-10 22:08:53 - INFO -   📜 Scroll 4/6: 2 posts visible
+2026-06-10 22:08:56 - INFO -   📜 Scroll 5/6: 2 posts visible
+2026-06-10 22:08:58 - INFO -   📜 Scroll 6/6: 2 posts visible
+2026-06-10 22:08:58 - INFO -   📜 Loading posts: 2 visible (need 18)
+2026-06-10 22:09:01 - INFO -   📜 Loading posts: 2 visible (need 18)
+2026-06-10 22:09:04 - INFO -   📜 Loading posts: 5 visible (need 18)
+2026-06-10 22:09:07 - INFO -   📜 Loading posts: 4 visible (need 18)
+2026-06-10 22:09:10 - INFO -   📜 Loading posts: 8 visible (need 18)
+2026-06-10 22:09:13 - INFO -   📜 Loading posts: 7 visible (need 18)
+2026-06-10 22:09:16 - INFO -   📜 Loading posts: 7 visible (need 18)
+2026-06-10 22:09:18 - INFO -   📜 Loading posts: 8 visible (need 18)
+2026-06-10 22:09:21 - INFO -   📜 Loading posts: 4 visible (need 18)
+2026-06-10 22:09:25 - INFO -   📜 Loading posts: 1 visible (need 18)
+2026-06-10 22:09:28 - INFO -   📜 Loading posts: 1 visible (need 18)
+2026-06-10 22:09:31 - INFO -   📜 Loading posts: 4 visible (need 18)
+2026-06-10 22:09:33 - INFO -   📜 Loading posts: 3 visible (need 18)
+2026-06-10 22:09:36 - INFO -   📜 Loading posts: 4 visible (need 18)
+2026-06-10 22:09:39 - INFO -   📜 Loading posts: 6 visible (need 18)
+2026-06-10 22:09:42 - INFO -   📜 Loading posts: 6 visible (need 18)
+2026-06-10 22:09:45 - INFO -   📜 Loading posts: 5 visible (need 18)
+2026-06-10 22:09:48 - INFO -   📜 Loading posts: 4 visible (need 18)
+2026-06-10 22:09:51 - INFO -   📜 Loading posts: 3 visible (need 18)
+2026-06-10 22:09:54 - INFO -   📜 Loading posts: 6 visible (need 18)
+2026-06-10 22:09:57 - WARNING -   ⚠️  Only 6 posts — using last one
+2026-06-10 22:09:57 - INFO -   🖼️  Post #6: https://www.instagram.com/fabricjourneywithakshaytholia/p/CsKvfptyW6G/
+2026-06-10 22:10:09 - INFO -   👍 Clicking Like on @drsonalitholia post #6...
+2026-06-10 22:10:16 - INFO -   ✅ Like confirmed
+2026-06-10 22:10:20 - INFO -   💬 Posting comment '✨' on @drsonalitholia post #6
+2026-06-10 22:10:27 - INFO -   ✓ Clicked Post button
+2026-06-10 22:10:30 - INFO -   ✅ Comment '✨' posted on @drsonalitholia post #6
+2026-06-10 22:10:33 - INFO - --------------------------------------------------
+2026-06-10 22:10:33 - INFO -   [6/10] @serena.moses6 — will target post #30
+2026-06-10 22:10:45 - INFO -   🎲 IG pre-scroll: 5 page(s)
+2026-06-10 22:10:47 - INFO -   📜 Scroll 1/5: 8 posts visible
+2026-06-10 22:10:50 - INFO -   📜 Scroll 2/5: 14 posts visible
+2026-06-10 22:10:53 - INFO -   📜 Scroll 3/5: 19 posts visible
+2026-06-10 22:10:55 - INFO -   📜 Scroll 4/5: 19 posts visible
+2026-06-10 22:10:58 - INFO -   📜 Scroll 5/5: 21 posts visible
+2026-06-10 22:10:58 - INFO -   📜 Loading posts: 21 visible (need 30)
+2026-06-10 22:11:00 - INFO -   📜 Loading posts: 22 visible (need 30)
+2026-06-10 22:11:03 - INFO -   📜 Loading posts: 18 visible (need 30)
+2026-06-10 22:11:07 - INFO -   📜 Loading posts: 28 visible (need 30)
+2026-06-10 22:11:10 - INFO -   📜 Loading posts: 28 visible (need 30)
+2026-06-10 22:11:13 - INFO -   📜 Loading posts: 26 visible (need 30)
+2026-06-10 22:11:16 - INFO -   📜 Loading posts: 24 visible (need 30)
+2026-06-10 22:11:18 - INFO -   📜 Loading posts: 24 visible (need 30)
+2026-06-10 22:11:21 - INFO -   📜 Loading posts: 24 visible (need 30)
+2026-06-10 22:11:24 - INFO -   📜 Loading posts: 24 visible (need 30)
+2026-06-10 22:11:27 - INFO -   📜 Loading posts: 24 visible (need 30)
+2026-06-10 22:11:30 - INFO -   📜 Loading posts: 24 visible (need 30)
+2026-06-10 22:11:33 - INFO -   📜 Loading posts: 24 visible (need 30)
+2026-06-10 22:11:35 - INFO -   📜 Loading posts: 24 visible (need 30)
+2026-06-10 22:11:38 - INFO -   📜 Loading posts: 24 visible (need 30)
+2026-06-10 22:11:41 - INFO -   📜 Loading posts: 24 visible (need 30)
+2026-06-10 22:11:44 - INFO -   📜 Loading posts: 24 visible (need 30)
+2026-06-10 22:11:46 - INFO -   📜 Loading posts: 24 visible (need 30)
+2026-06-10 22:11:49 - INFO -   📜 Loading posts: 24 visible (need 30)
+2026-06-10 22:11:52 - INFO -   📜 Loading posts: 24 visible (need 30)
+2026-06-10 22:11:55 - WARNING -   ⚠️  Only 24 posts — using last one
+2026-06-10 22:11:55 - INFO -   🖼️  Post #24: https://www.instagram.com/serena.moses6/p/BQK7hqCA91T/
+2026-06-10 22:12:05 - INFO -   ⏭ Already liked @serena.moses6 post #24 — skipping like + comment
+2026-06-10 22:12:07 - INFO - --------------------------------------------------
+2026-06-10 22:12:07 - INFO -   [7/10] @charu.bansal311 — will target post #21
+2026-06-10 22:12:16 - INFO -   🎲 IG pre-scroll: 5 page(s)
+2026-06-10 22:12:19 - INFO -   📜 Scroll 1/5: 9 posts visible
+2026-06-10 22:12:22 - INFO -   📜 Scroll 2/5: 19 posts visible
+2026-06-10 22:12:25 - INFO -   📜 Scroll 3/5: 19 posts visible
+2026-06-10 22:12:27 - INFO -   📜 Scroll 4/5: 19 posts visible
+2026-06-10 22:12:30 - INFO -   📜 Scroll 5/5: 29 posts visible
+2026-06-10 22:12:30 - INFO -   📜 Loading posts: 29 visible (need 21)
+2026-06-10 22:12:30 - INFO -   🖼️  Post #21: https://www.instagram.com/charu.bansal311/p/DSK2UDcD2mu/
+2026-06-10 22:12:39 - INFO -   ⏭ Already liked @charu.bansal311 post #21 — skipping like + comment
+2026-06-10 22:12:41 - INFO - --------------------------------------------------
+2026-06-10 22:12:41 - INFO -   [8/10] @sandhya_moses_ — will target post #27
+2026-06-10 22:12:50 - INFO -   🎲 IG pre-scroll: 4 page(s)
+2026-06-10 22:12:53 - INFO -   📜 Scroll 1/4: 11 posts visible
+2026-06-10 22:12:56 - INFO -   📜 Scroll 2/4: 11 posts visible
+2026-06-10 22:12:59 - INFO -   📜 Scroll 3/4: 18 posts visible
+2026-06-10 22:13:02 - INFO -   📜 Scroll 4/4: 23 posts visible
+2026-06-10 22:13:02 - INFO -   📜 Loading posts: 23 visible (need 27)
+2026-06-10 22:13:04 - INFO -   📜 Loading posts: 15 visible (need 27)
+2026-06-10 22:13:07 - INFO -   📜 Loading posts: 13 visible (need 27)
+2026-06-10 22:13:11 - INFO -   📜 Loading posts: 13 visible (need 27)
+2026-06-10 22:13:13 - INFO -   📜 Loading posts: 13 visible (need 27)
+2026-06-10 22:13:16 - INFO -   📜 Loading posts: 13 visible (need 27)
+2026-06-10 22:13:20 - INFO -   📜 Loading posts: 13 visible (need 27)
+2026-06-10 22:13:22 - INFO -   📜 Loading posts: 13 visible (need 27)
+2026-06-10 22:13:25 - INFO -   📜 Loading posts: 13 visible (need 27)
+2026-06-10 22:13:28 - INFO -   📜 Loading posts: 13 visible (need 27)
+2026-06-10 22:13:31 - INFO -   📜 Loading posts: 13 visible (need 27)
+2026-06-10 22:13:34 - INFO -   📜 Loading posts: 13 visible (need 27)
+2026-06-10 22:13:37 - INFO -   📜 Loading posts: 13 visible (need 27)
+2026-06-10 22:13:40 - INFO -   📜 Loading posts: 13 visible (need 27)
+2026-06-10 22:13:43 - INFO -   📜 Loading posts: 13 visible (need 27)
+2026-06-10 22:13:45 - INFO -   📜 Loading posts: 13 visible (need 27)
+2026-06-10 22:13:48 - INFO -   📜 Loading posts: 13 visible (need 27)
+2026-06-10 22:13:51 - INFO -   📜 Loading posts: 13 visible (need 27)
+2026-06-10 22:13:53 - INFO -   📜 Loading posts: 13 visible (need 27)
+2026-06-10 22:13:56 - INFO -   📜 Loading posts: 13 visible (need 27)
+2026-06-10 22:13:59 - WARNING -   ⚠️  Only 13 posts — using last one
+2026-06-10 22:13:59 - INFO -   🖼️  Post #13: https://www.instagram.com/sandhya_moses_/p/BJhtSH-gxtGRkhTGUUbzVqm6TgQncJAduZauwU0/
+2026-06-10 22:14:11 - INFO -   ⏭ Already liked @sandhya_moses_ post #13 — skipping like + comment
+2026-06-10 22:14:12 - INFO - --------------------------------------------------
+2026-06-10 22:14:12 - INFO -   [9/10] @coolarchiek — will target post #17
+2026-06-10 22:14:23 - INFO -   🎲 IG pre-scroll: 6 page(s)
+2026-06-10 22:14:25 - INFO -   📜 Scroll 1/6: 0 posts visible
+2026-06-10 22:14:28 - INFO -   📜 Scroll 2/6: 0 posts visible
+2026-06-10 22:14:31 - INFO -   📜 Scroll 3/6: 0 posts visible
+2026-06-10 22:14:33 - INFO -   📜 Scroll 4/6: 0 posts visible
+2026-06-10 22:14:36 - INFO -   📜 Scroll 5/6: 0 posts visible
+2026-06-10 22:14:38 - INFO -   📜 Scroll 6/6: 0 posts visible
+2026-06-10 22:14:38 - INFO -   📜 Loading posts: 0 visible (need 17)
+2026-06-10 22:14:41 - INFO -   📜 Loading posts: 0 visible (need 17)
+2026-06-10 22:14:44 - INFO -   📜 Loading posts: 0 visible (need 17)
+2026-06-10 22:14:46 - INFO -   📜 Loading posts: 0 visible (need 17)
+2026-06-10 22:14:48 - INFO -   📜 Loading posts: 0 visible (need 17)
+2026-06-10 22:14:52 - INFO -   📜 Loading posts: 0 visible (need 17)
+2026-06-10 22:14:54 - INFO -   📜 Loading posts: 0 visible (need 17)
+2026-06-10 22:14:57 - INFO -   📜 Loading posts: 0 visible (need 17)
+2026-06-10 22:15:00 - INFO -   📜 Loading posts: 0 visible (need 17)
+2026-06-10 22:15:03 - INFO -   📜 Loading posts: 0 visible (need 17)
+2026-06-10 22:15:05 - INFO -   📜 Loading posts: 0 visible (need 17)
+2026-06-10 22:15:09 - INFO -   📜 Loading posts: 0 visible (need 17)
+2026-06-10 22:15:11 - INFO -   📜 Loading posts: 0 visible (need 17)
+2026-06-10 22:15:15 - INFO -   📜 Loading posts: 0 visible (need 17)
+2026-06-10 22:15:17 - INFO -   📜 Loading posts: 0 visible (need 17)
+2026-06-10 22:15:19 - INFO -   📜 Loading posts: 0 visible (need 17)
+2026-06-10 22:15:22 - INFO -   📜 Loading posts: 0 visible (need 17)
+2026-06-10 22:15:25 - INFO -   📜 Loading posts: 0 visible (need 17)
+2026-06-10 22:15:28 - INFO -   📜 Loading posts: 0 visible (need 17)
+2026-06-10 22:15:31 - INFO -   📜 Loading posts: 0 visible (need 17)
+2026-06-10 22:15:33 - WARNING -   ⚠️  No posts found on @coolarchiek — skipping
+2026-06-10 22:15:33 - INFO - --------------------------------------------------
+2026-06-10 22:15:33 - INFO -   [10/10] @ysimages_by_yuvraj — will target post #30
+2026-06-10 22:15:45 - INFO -   🎲 IG pre-scroll: 4 page(s)
+2026-06-10 22:15:48 - INFO -   📜 Scroll 1/4: 12 posts visible
+2026-06-10 22:15:51 - INFO -   📜 Scroll 2/4: 12 posts visible
+2026-06-10 22:15:54 - INFO -   📜 Scroll 3/4: 18 posts visible
+2026-06-10 22:15:56 - INFO -   📜 Scroll 4/4: 23 posts visible
+2026-06-10 22:15:56 - INFO -   📜 Loading posts: 23 visible (need 30)
+2026-06-10 22:15:59 - INFO -   📜 Loading posts: 18 visible (need 30)
+2026-06-10 22:16:02 - INFO -   📜 Loading posts: 20 visible (need 30)
+2026-06-10 22:16:06 - INFO -   📜 Loading posts: 23 visible (need 30)
+2026-06-10 22:16:09 - INFO -   📜 Loading posts: 18 visible (need 30)
+2026-06-10 22:16:12 - INFO -   📜 Loading posts: 28 visible (need 30)
+2026-06-10 22:16:16 - INFO -   📜 Loading posts: 36 visible (need 30)
+2026-06-10 22:16:16 - INFO -   🖼️  Post #30: https://www.instagram.com/ysimages_by_yuvraj/p/B1Rjv3nFSSS/
+2026-06-10 22:16:25 - INFO -   👍 Clicking Like on @ysimages_by_yuvraj post #30...
+2026-06-10 22:16:32 - INFO -   ✅ Like confirmed
+2026-06-10 22:16:36 - INFO -   💬 Posting comment '✨' on @ysimages_by_yuvraj post #30
+2026-06-10 22:16:43 - INFO -   ✓ Clicked Post button
+2026-06-10 22:16:46 - INFO -   ✅ Comment '✨' posted on @ysimages_by_yuvraj post #30
+2026-06-10 22:16:49 - INFO -   📸 Instagram done — liked: 3, commented: 3
+2026-06-10 22:16:49 - INFO - 
+============================================================
+2026-06-10 22:16:49 - INFO - 📋 SUITE SUMMARY
+2026-06-10 22:16:49 - INFO - ============================================================
+2026-06-10 22:16:49 - INFO -   Task 1  — AI Comment (Advocate) : ✅ Posted
+2026-06-10 22:16:49 - INFO -   Task 1B — AI Comment (TPO)      : ❌ None
+2026-06-10 22:16:49 - INFO -   Task 1C — AI Comment (Fundraise): ✅ Posted
+2026-06-10 22:16:49 - INFO -   Task 1D — AI Comment (Seed Fnd) : ❌ None
+2026-06-10 22:16:49 - INFO -   Task 2  — Congratulate          : ✅ Posted
+2026-06-10 22:16:49 - INFO -   Task 3  — Likes                 : 2 like(s)
+2026-06-10 22:16:49 - INFO -   Task 4  — Post                  : ❌ None
+2026-06-10 22:16:49 - INFO -   Task 7  — Instagram             : ✅ 3 like(s), 3 comment(s)
+2026-06-10 22:16:49 - INFO -   NVIDIA keys used      : key1.json, key11.json, key12.json, key14.json, key15.json, key16.json, key17.json, key18.json, key19.json, key2.json, key21.json, key22.json, key23.json, key24.json, key25.json, key26.json, key27.json, key28.json, key29.json, key3.json, key30.json, key4.json, key5.json, key6.json, key7.json, key8.json
+2026-06-10 22:16:49 - INFO -   Log saved to          : /Users/sandeepjain/Downloads/Claudes/Script_to_run_all_LinkedIn_Instagram_scripts/logs_and_reports/linkedin_suite_20260610_211026.log
+2026-06-10 22:16:49 - INFO - ============================================================
+2026-06-10 22:16:58 - INFO - ✓ Selenium session closed
+2026-06-10 22:16:58 - INFO -   Sent close signal to Firefox window
+2026-06-10 22:16:58 - INFO - ✓ Browser closed
+2026-06-10 22:16:58 - INFO - 👋 Suite finished. Goodbye!

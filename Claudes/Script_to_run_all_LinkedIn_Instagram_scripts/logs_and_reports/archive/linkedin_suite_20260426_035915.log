@@ -1,0 +1,525 @@
+2026-04-26 03:59:15 - INFO - ============================================================
+2026-04-26 03:59:15 - INFO - 🚀 LinkedIn Suite Starting  (Z-edition)
+2026-04-26 03:59:15 - INFO -    Log: /Users/sandeepjain/Downloads/Claudes/LinkedIn_All/logs_and_reports/linkedin_suite_20260426_035915.log
+2026-04-26 03:59:15 - INFO - ============================================================
+2026-04-26 03:59:19 - INFO -   Tasks selected: Comment=True TPO-Comment=True Congratulate=True Likes=True Post=True Instagram=True
+2026-04-26 03:59:19 - INFO - 
+🔍 Scanning open windows for LinkedIn...
+2026-04-26 03:59:19 - INFO -   Scanning 25 open windows...
+2026-04-26 03:59:19 - INFO -   🔍 Found LinkedIn Firefox window: 'Feed | LinkedIn — jainsandeep729 — Mozilla Firefox'
+2026-04-26 03:59:20 - INFO -   ✅ LinkedIn window brought to front
+2026-04-26 03:59:20 - INFO - 
+🔌 Attaching Selenium to existing Firefox (Marionette port 2828)...
+2026-04-26 03:59:20 - INFO - ====== WebDriver manager ======
+2026-04-26 03:59:21 - INFO - Get LATEST geckodriver version for 149.0 firefox
+2026-04-26 03:59:22 - INFO - Get LATEST geckodriver version for 149.0 firefox
+2026-04-26 03:59:22 - INFO - Driver [C:\Users\sandeep\.wdm\drivers\geckodriver\win64\v0.36.0\geckodriver.exe] found in cache
+2026-04-26 03:59:22 - INFO -   Trying port 2828...
+2026-04-26 04:00:29 - WARNING -   ⚠️  connect on port 2828 failed: Message: unknown error
+
+2026-04-26 04:00:29 - INFO -   Auto-detecting Marionette port via netstat...
+2026-04-26 04:00:30 - INFO -   Firefox PIDs: {'30944', '47664', '48040', '10372', '37780', '10688', '4296', '14688', '50768', '8692', '21332', '11256', '33260', '34492', '50480', '48496', '44228', '11588', '6444', '43716', '31616'}
+2026-04-26 04:00:30 - INFO -   Firefox listening ports: [63442]
+2026-04-26 04:00:30 - INFO -   Retrying with detected port 63442...
+2026-04-26 04:00:33 - INFO -   ✓ Attached to existing Firefox (port 63442)
+2026-04-26 04:00:33 - INFO - 
+🔐 Verifying LinkedIn session...
+2026-04-26 04:00:33 - INFO -   ✓ Session OK — current page: https://www.linkedin.com/feed/
+2026-04-26 04:00:33 - INFO - 
+============================================================
+2026-04-26 04:00:33 - INFO - 🤖 TASK 1: AI Comment on Advocate Post
+2026-04-26 04:00:33 - INFO - ============================================================
+2026-04-26 04:00:33 - INFO -   🔑 Keyword: advocate property ahmedabad
+2026-04-26 04:00:41 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=advocate%20property%20ahmedabad&origin=SWITCH_SEARCH_VERTICAL&sortBy=%22date_posted%22
+2026-04-26 04:00:41 - INFO -   Title: Search | LinkedIn
+2026-04-26 04:01:36 - INFO -   🎲 Random pre-scroll: 6 page(s)
+2026-04-26 04:01:59 - INFO -   Found 3 posts after scroll
+2026-04-26 04:01:59 - INFO -   🕐 Hour offset: 4
+2026-04-26 04:02:05 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/were-extremely-elated-to-announce-that-dmd-share-
+2026-04-26 04:02:05 - INFO -   1 candidate(s) queued
+2026-04-26 04:02:05 - INFO - 
+  🔗 https://www.linkedin.com/posts/were-extremely-elated-to-announce-that-dmd-share-7452936650852089856-ldz2
+2026-04-26 04:02:14 - INFO -   📂 Comment mode: advocate
+2026-04-26 04:02:16 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-04-26 04:02:16 - INFO -   🤖 Comment via Anthropic API
+2026-04-26 04:02:16 - INFO -   💬 Comment: Marking my place here—this is fantastic exposure for anyone in the legal field! Thrilled to see DMD Advocates stepping up as a Supporting Partner for such a prestigious competition.
+2026-04-26 04:02:16 - INFO -   ✅ Comment box already visible — focusing
+2026-04-26 04:02:24 - INFO -   ✍️  Typed via clipboard paste (181 chars)
+2026-04-26 04:02:28 - INFO -   🎯 Submit btn found via DOM traversal (S0)
+2026-04-26 04:02:30 - INFO -   🖱️  Clicked submit button
+2026-04-26 04:02:34 - INFO -   ✅ Comment box cleared — submission confirmed
+2026-04-26 04:02:37 - INFO -   🎉 Comment posted!
+2026-04-26 04:02:44 - INFO -   🔑 TPO Keyword: training & placement office tpo employability
+2026-04-26 04:02:44 - INFO - 
+============================================================
+2026-04-26 04:02:44 - INFO - 🎓 TASK 1B: AI Comment on TPO Post
+2026-04-26 04:02:44 - INFO - ============================================================
+2026-04-26 04:02:52 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=training%20%26%20placement%20office%20tpo%20employability&origin=SWITCH_SEARCH_VERTICAL&sortBy=%22date_posted%22
+2026-04-26 04:02:52 - INFO -   Title: Search | LinkedIn
+2026-04-26 04:03:44 - INFO -   🎲 Random pre-scroll: 3 page(s)
+2026-04-26 04:03:56 - INFO -   Found 3 posts after scroll
+2026-04-26 04:03:56 - INFO -   🕐 Hour offset: 4
+2026-04-26 04:04:02 - INFO -   🔗 Permalink (JS interceptor): https://www.linkedin.com/posts/inderjit_in-many-colleges-thetraining-and-placeme
+2026-04-26 04:04:02 - INFO -   1 candidate(s) queued
+2026-04-26 04:04:02 - INFO - 
+  🔗 https://www.linkedin.com/posts/inderjit_in-many-colleges-thetraining-and-placement-ugcPost-7447180185675661313-eDT6
+2026-04-26 04:04:10 - INFO -   📂 Comment mode: tpo
+2026-04-26 04:04:12 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-04-26 04:04:12 - INFO -   🤖 Comment via Anthropic API
+2026-04-26 04:04:12 - INFO -   💬 Comment: Engaging here to amplify this important message — hoping it connects with decision-makers who can champion dedicated TPO roles!
+2026-04-26 04:04:12 - INFO -   ✅ Comment box already visible — focusing
+2026-04-26 04:04:20 - INFO -   ✍️  Typed via clipboard paste (127 chars)
+2026-04-26 04:04:24 - INFO -   🎯 Submit btn found via DOM traversal (S0)
+2026-04-26 04:04:27 - INFO -   🖱️  Clicked submit button
+2026-04-26 04:04:31 - INFO -   ✅ Comment box cleared — submission confirmed
+2026-04-26 04:04:34 - INFO -   🎉 Comment posted!
+2026-04-26 04:04:40 - INFO - 
+============================================================
+2026-04-26 04:04:40 - INFO - 🎉 TASK 2: Congratulate Achievement Post
+2026-04-26 04:04:40 - INFO - ============================================================
+2026-04-26 04:04:40 - INFO -   🔍 Congrats search: keyword='career milestone'
+2026-04-26 04:05:00 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=career%20milestone&origin=GLOBAL_SEARCH_HEADER&sortBy=%22date_posted%22
+2026-04-26 04:05:00 - INFO -   Title: Search | LinkedIn
+2026-04-26 04:05:46 - INFO -   🎲 Scrolling 3 time(s) to vary post pool...
+2026-04-26 04:05:58 - INFO -   Found 6 posts
+2026-04-26 04:05:58 - INFO -   🕐 Hour offset: 4 (current hour 4)
+2026-04-26 04:05:58 - INFO - 
+  ── Post #5 (scan position 1/6) ──
+2026-04-26 04:05:58 - INFO -   👤 Unknown | Taher Amine ELHOUARI, mMBA, CISSP-SME, CISO, CMSA, ISMS-BCMS Master, SecX, GRCP,...
+2026-04-26 04:05:58 - INFO -   🔓 Opening comments section...
+2026-04-26 04:06:06 - INFO -   🖱️  Clicking Comment action button (label='comment')
+2026-04-26 04:06:11 - INFO -   ✅ Comment editor appeared after clicking action button
+2026-04-26 04:06:15 - INFO -   💬 This is fantastic news! Congratulations! 🎉
+2026-04-26 04:06:15 - INFO -   Found comment box, label='Text editor for creating comment'
+2026-04-26 04:06:20 - INFO -   Comment form container found: True
+2026-04-26 04:06:20 - INFO -   Found 0 primary button(s)
+2026-04-26 04:06:20 - INFO -   Trying text-based button search inside comment form...
+2026-04-26 04:06:21 - INFO -   Clicked submit button by text: 'comment'
+2026-04-26 04:06:25 - INFO -   💾 Saved to DB — key: https://www.linkedin.com/search/results/content/?keywords=career%20milestone&ori
+2026-04-26 04:06:25 - INFO -   🎉 Congratulation posted!
+2026-04-26 04:06:32 - INFO - 
+============================================================
+2026-04-26 04:06:32 - INFO - 👍 TASK 3: Like Advocate Posts (target: 20)
+2026-04-26 04:06:32 - INFO - ============================================================
+2026-04-26 04:06:32 - INFO -   🔑 Keyword: advocate practice general kolkata
+2026-04-26 04:06:40 - INFO -   URL  : https://www.linkedin.com/search/results/content/?keywords=advocate%20practice%20general%20kolkata&origin=SWITCH_SEARCH_VERTICAL&sortBy=%22date_posted%22
+2026-04-26 04:06:40 - INFO -   Title: Search | LinkedIn
+2026-04-26 04:06:40 - INFO -   🎲 Initial scroll: 2 round(s) to vary post pool
+2026-04-26 04:06:49 - INFO - 
+  Post #1 | Unknown | Dr Rakesh Varma Ex IAS VR  
+ • 2nd Connecting Government to Business | Helped Co...
+2026-04-26 04:06:56 - INFO -   ✅ Liked (native click)
+2026-04-26 04:06:56 - INFO -   🎉 LIKED (1/20)
+2026-04-26 04:07:12 - INFO - 
+  Post #2 | Unknown | Oral Health & Dental Care by Oracura 1w •  Why You Need to Floss Every Day  Oral...
+2026-04-26 04:07:18 - INFO -   ✅ Liked (native click)
+2026-04-26 04:07:18 - INFO -   🎉 LIKED (2/20)
+2026-04-26 04:07:28 - INFO - 
+  Post #3 | Unknown | Trendy Socks & Gifting by Soxytoes 1w •  The Secret to All-Day Comfort: Why You ...
+2026-04-26 04:07:36 - INFO -   ✅ Liked (native click)
+2026-04-26 04:07:36 - INFO -   🎉 LIKED (3/20)
+2026-04-26 04:07:48 - INFO - 
+  Post #4 | Unknown | LawFoyer 1mo •  🟥 Internship and Job Opportunities Today | 13th March 2026
+
+🟢 In...
+2026-04-26 04:07:54 - INFO -   ✅ Liked (native click)
+2026-04-26 04:07:54 - INFO -   🎉 LIKED (4/20)
+2026-04-26 04:08:09 - INFO - 
+  Post #5 | Unknown | Maria Marshall-Clarke - née Martinez Serrano  
+ • 2nd Global Executive Director ...
+2026-04-26 04:08:09 - INFO -   Already liked (DB) — skip
+2026-04-26 04:08:09 - INFO - 
+  Post #6 | Unknown | Jo Madnani  
+ • 2nd Healthcare Marketing Leader | Omnichannel Branding & Strateg...
+2026-04-26 04:08:09 - INFO -   Already liked (DB) — skip
+2026-04-26 04:08:16 - INFO - 
+  Post #7 | Unknown | Harshad Shah  • 2nd Chartered Accountant 2mo •  *Lawyer fees in India are signif...
+2026-04-26 04:08:24 - INFO -   ✅ Liked (native click)
+2026-04-26 04:08:24 - INFO -   🎉 LIKED (5/20)
+2026-04-26 04:08:36 - INFO - 
+  Post #8 | Unknown | CS Kumar Madhukar  
+ • 3rd+ Company Secretary | Specialist in Income Tax, GST, R...
+2026-04-26 04:08:45 - INFO -   ✅ Liked (native click)
+2026-04-26 04:08:45 - INFO -   🎉 LIKED (6/20)
+2026-04-26 04:08:57 - INFO - 
+  Post #9 | Unknown | Ayusha Sarmah  
+ • 3rd+ Student at BITS Law School, Mumbai 2mo • Edited •  I am ...
+2026-04-26 04:09:05 - INFO -   ✅ Liked (native click)
+2026-04-26 04:09:05 - INFO -   🎉 LIKED (7/20)
+2026-04-26 04:09:26 - INFO - 
+  Post #10 | Unknown | Muhammad Zeeshan Mohsen  • 3rd+ Founder and Partner at AAZ & Partners, Law Offic...
+2026-04-26 04:09:34 - INFO -   ✅ Liked (native click)
+2026-04-26 04:09:34 - INFO -   🎉 LIKED (8/20)
+2026-04-26 04:09:45 - INFO - 
+  Post #11 | Unknown | Dr. Tanvi Sharma  
+ • 2nd Assistant Professor of Law at Amity University 4mo •  ...
+2026-04-26 04:09:55 - INFO -   ✅ Liked (native click)
+2026-04-26 04:09:55 - INFO -   🎉 LIKED (9/20)
+2026-04-26 04:10:06 - INFO - 
+  Post #12 | Unknown | Lexpress.in - Legal Jobs and Internships 4mo • Edited •  Job Opportunity: Associ...
+2026-04-26 04:10:14 - INFO -   ✅ Liked (native click)
+2026-04-26 04:10:14 - INFO -   🎉 LIKED (10/20)
+2026-04-26 04:10:25 - INFO - 
+  Post #13 | Unknown | Advocate Dr Ajay Kummar Pandey  
+ • 2nd Advocate and Consultant @ 4C SupremeLawI...
+2026-04-26 04:10:25 - INFO -   Already liked (DB) — skip
+2026-04-26 04:10:25 - INFO - 
+  Post #14 | Unknown | AKSHITA JAIN  
+ • 3rd+ Founder @Delibrnc | Digital Marketing & Brand Strategy | ...
+2026-04-26 04:10:35 - INFO -   ✅ Liked (native click)
+2026-04-26 04:10:35 - INFO -   🎉 LIKED (11/20)
+2026-04-26 04:10:48 - INFO - 
+  Post #15 | Unknown | Indranil Das  
+ • 2nd Prescient Agriculture Architect | AgTech Systems Architect...
+2026-04-26 04:10:58 - INFO -   ✅ Liked (native click)
+2026-04-26 04:10:58 - INFO -   🎉 LIKED (12/20)
+2026-04-26 04:11:15 - INFO - 
+  Post #16 | Unknown | Earth Refuge 6mo • Edited •  We are excited to introduce the speakers for the pa...
+2026-04-26 04:11:25 - INFO -   ✅ Liked (native click)
+2026-04-26 04:11:25 - INFO -   🎉 LIKED (13/20)
+2026-04-26 04:11:39 - INFO - 
+  Post #17 | Unknown | Dr. Moksha Kalyanram Abhiramula, Advocate  
+ • 2nd Specialised in Corporate, Tax...
+2026-04-26 04:11:49 - INFO -   ✅ Liked (native click)
+2026-04-26 04:11:49 - INFO -   🎉 LIKED (14/20)
+2026-04-26 04:12:00 - INFO - 
+  Post #18 | Unknown | LawFoyer 7mo •  Internships & Job Opportunities Today | 27th August 2025
+
+🟢 Inte...
+2026-04-26 04:12:11 - INFO -   ✅ Liked (native click)
+2026-04-26 04:12:11 - INFO -   🎉 LIKED (15/20)
+2026-04-26 04:12:32 - INFO - 
+  Post #19 | Unknown | Mejo Mathew P  
+ • 3rd+ Mental Health Counselor | CSR Partnerships & Fundraising...
+2026-04-26 04:12:42 - INFO -   ✅ Liked (native click)
+2026-04-26 04:12:42 - INFO -   🎉 LIKED (16/20)
+2026-04-26 04:12:57 - INFO - 
+  Post #20 | Unknown | RAJNEESH M.  • 2nd Company Secretary & Legal Professional | FCS, LL.B & B.COM(H)...
+2026-04-26 04:13:07 - INFO -   ✅ Liked (native click)
+2026-04-26 04:13:07 - INFO -   🎉 LIKED (17/20)
+2026-04-26 04:13:24 - INFO - 
+  Post #21 | Unknown | subrata das  • 3rd+ Attended sonargaon collage 8mo •  Achieving Affordable DIY R...
+2026-04-26 04:13:35 - INFO -   ✅ Liked (native click)
+2026-04-26 04:13:35 - INFO -   🎉 LIKED (18/20)
+2026-04-26 04:13:46 - INFO - 
+  Post #22 | Unknown | Prachi Verma  
+ • 2nd Sustainability postgraduate scholar                       ...
+2026-04-26 04:13:56 - INFO -   ✅ Liked (native click)
+2026-04-26 04:13:56 - INFO -   🎉 LIKED (19/20)
+2026-04-26 04:14:12 - INFO - 
+  Post #23 | Unknown | Daksh Shah  • 3rd+ Corporate Compliance(s) & Governance | SEBI & MCA Compliance ...
+2026-04-26 04:14:22 - WARNING -   No Like button found
+2026-04-26 04:14:22 - WARNING -   Could not like — trying next
+2026-04-26 04:14:22 - INFO - 
+  Post #24 | Unknown | ILS Moot Court Society  • 3rd+ Moot Court Society at ILS Law College, Pune 9mo •...
+2026-04-26 04:14:31 - WARNING -   No Like button found
+2026-04-26 04:14:31 - WARNING -   Could not like — trying next
+2026-04-26 04:14:37 - INFO - 
+  Post #25 | Unknown | Dhruti Patel  
+ • 3rd+ Associate Advocate at Vidhikarya | Barasat District Judge...
+2026-04-26 04:14:48 - WARNING -   No Like button found
+2026-04-26 04:14:48 - WARNING -   Could not like — trying next
+2026-04-26 04:14:48 - INFO - 
+  Post #26 | Unknown | Lexibal 1yr •  LAWFER JOB UPDATE
+
+
+
+Legal Contracts Administrator at Oracle
+
+📍 L...
+2026-04-26 04:14:59 - WARNING -   No Like button found
+2026-04-26 04:14:59 - WARNING -   Could not like — trying next
+2026-04-26 04:14:59 - INFO - 
+  Post #27 | Unknown | Manava Bharati Int. School  • 3rd+ Director at Manava Bharati International Scho...
+2026-04-26 04:15:10 - WARNING -   No Like button found
+2026-04-26 04:15:10 - WARNING -   Could not like — trying next
+2026-04-26 04:15:16 - INFO - 
+  Post #28 | Unknown | Syndicated Reports (WorldWide) 1yr •  The India Telemedicine Market stood at USD...
+2026-04-26 04:15:25 - WARNING -   No Like button found
+2026-04-26 04:15:25 - WARNING -   Could not like — trying next
+2026-04-26 04:15:25 - INFO - 
+  Post #29 | Unknown | Advocate Supreme Court of India 1yr •  Best SEO Expert in the World, Best SEO Ex...
+2026-04-26 04:15:35 - WARNING -   No Like button found
+2026-04-26 04:15:35 - WARNING -   Could not like — trying next
+2026-04-26 04:15:35 - INFO - 
+  Post #30 | Unknown | Best SEO Experts 1yr •  SEO Expert in India, Google Ranking Expert, Google SEO R...
+2026-04-26 04:15:44 - WARNING -   No Like button found
+2026-04-26 04:15:44 - WARNING -   Could not like — trying next
+2026-04-26 04:15:44 - INFO - 
+  Post #31 | Unknown | Advocate Supreme Court of India 1yr •  Google Ranking Expert, Google SEO Ranking...
+2026-04-26 04:15:55 - WARNING -   No Like button found
+2026-04-26 04:15:55 - WARNING -   Could not like — trying next
+2026-04-26 04:18:55 - INFO - 
+  ✅ Task 3 done — 19 like(s)
+2026-04-26 04:18:59 - INFO - 
+============================================================
+2026-04-26 04:18:59 - INFO - 📝 TASK 4: Post Today's Content
+2026-04-26 04:18:59 - INFO - ============================================================
+2026-04-26 04:18:59 - INFO -   📅 Loaded post for day 26 from DB
+2026-04-26 04:18:59 - INFO -   📄 Content preview: Precision agriculture powered by AI is one of the largest untapped opportunities in technology.
+
+The...
+2026-04-26 04:19:18 - INFO -   ✅ Firefox window brought to front
+2026-04-26 04:19:18 - INFO -   🔍 Looking for 'Start a post' on screen (OCR)...
+2026-04-26 04:19:19 - INFO -   OCR: found 'start a post' at (723,317)
+2026-04-26 04:19:21 - INFO -   ⏳ Waiting for post modal to open...
+2026-04-26 04:19:24 - INFO -   🔍 Anchoring inside the text area...
+2026-04-26 04:19:24 - INFO -   OCR: found 'what do you want' at (627,320)
+2026-04-26 04:19:27 - INFO -   ⌨️  Typing 921 chars with human-like timing...
+2026-04-26 04:22:54 - INFO -   ✓ Typing done — pausing for review...
+2026-04-26 04:22:58 - INFO -   🔍 Looking for activated blue Post button (CV2)...
+2026-04-26 04:22:58 - INFO -   CV2: found Post button at (1355,847)
+2026-04-26 04:22:59 - INFO -   ⏳ Waiting for post to submit...
+2026-04-26 04:23:04 - INFO -   🎉 Post published!
+2026-04-26 04:23:09 - INFO - 
+============================================================
+2026-04-26 04:23:09 - INFO - 📸 TASK 7: Instagram Like & Comment
+2026-04-26 04:23:09 - INFO - ============================================================
+2026-04-26 04:23:09 - INFO -   ➕ Opening new tab for Instagram...
+2026-04-26 04:23:11 - INFO -   🌐 Navigating to Instagram home to warm up session...
+2026-04-26 04:23:22 - INFO - --------------------------------------------------
+2026-04-26 04:23:22 - INFO -   [1/10] @ysimages_by_yuvraj — will target post #32
+2026-04-26 04:23:32 - INFO -   🎲 IG pre-scroll: 3 page(s)
+2026-04-26 04:23:34 - INFO -   📜 Scroll 1/3: 12 posts visible
+2026-04-26 04:23:37 - INFO -   📜 Scroll 2/3: 18 posts visible
+2026-04-26 04:23:39 - INFO -   📜 Scroll 3/3: 23 posts visible
+2026-04-26 04:23:39 - INFO -   📜 Loading posts: 23 visible (need 32)
+2026-04-26 04:23:43 - INFO -   📜 Loading posts: 28 visible (need 32)
+2026-04-26 04:23:46 - INFO -   📜 Loading posts: 28 visible (need 32)
+2026-04-26 04:23:48 - INFO -   📜 Loading posts: 35 visible (need 32)
+2026-04-26 04:23:48 - INFO -   🖼️  Post #32: https://www.instagram.com/ysimages_by_yuvraj/p/B_9aUz9lbb1/
+2026-04-26 04:23:59 - INFO -   👍 Clicking Like on @ysimages_by_yuvraj post #32...
+2026-04-26 04:24:06 - INFO -   ✅ Like confirmed
+2026-04-26 04:24:11 - INFO -   💬 Posting comment '✨' on @ysimages_by_yuvraj post #32
+2026-04-26 04:24:18 - INFO -   ✓ Clicked Post button
+2026-04-26 04:24:22 - INFO -   ✅ Comment '✨' posted on @ysimages_by_yuvraj post #32
+2026-04-26 04:24:25 - INFO - --------------------------------------------------
+2026-04-26 04:24:25 - INFO -   [2/10] @drsonalitholia — will target post #35
+2026-04-26 04:24:35 - INFO -   🎲 IG pre-scroll: 3 page(s)
+2026-04-26 04:24:38 - INFO -   📜 Scroll 1/3: 0 posts visible
+2026-04-26 04:24:40 - INFO -   📜 Scroll 2/3: 2 posts visible
+2026-04-26 04:24:43 - INFO -   📜 Scroll 3/3: 2 posts visible
+2026-04-26 04:24:43 - INFO -   📜 Loading posts: 2 visible (need 35)
+2026-04-26 04:24:45 - INFO -   📜 Loading posts: 3 visible (need 35)
+2026-04-26 04:24:48 - INFO -   📜 Loading posts: 8 visible (need 35)
+2026-04-26 04:24:51 - INFO -   📜 Loading posts: 8 visible (need 35)
+2026-04-26 04:24:54 - INFO -   📜 Loading posts: 8 visible (need 35)
+2026-04-26 04:24:57 - INFO -   📜 Loading posts: 8 visible (need 35)
+2026-04-26 04:25:00 - INFO -   📜 Loading posts: 5 visible (need 35)
+2026-04-26 04:25:02 - INFO -   📜 Loading posts: 2 visible (need 35)
+2026-04-26 04:25:05 - INFO -   📜 Loading posts: 5 visible (need 35)
+2026-04-26 04:25:07 - INFO -   📜 Loading posts: 6 visible (need 35)
+2026-04-26 04:25:10 - INFO -   📜 Loading posts: 6 visible (need 35)
+2026-04-26 04:25:12 - INFO -   📜 Loading posts: 6 visible (need 35)
+2026-04-26 04:25:15 - INFO -   📜 Loading posts: 7 visible (need 35)
+2026-04-26 04:25:18 - INFO -   📜 Loading posts: 6 visible (need 35)
+2026-04-26 04:25:20 - INFO -   📜 Loading posts: 7 visible (need 35)
+2026-04-26 04:25:23 - INFO -   📜 Loading posts: 12 visible (need 35)
+2026-04-26 04:25:26 - INFO -   📜 Loading posts: 16 visible (need 35)
+2026-04-26 04:25:28 - INFO -   📜 Loading posts: 20 visible (need 35)
+2026-04-26 04:25:30 - INFO -   📜 Loading posts: 24 visible (need 35)
+2026-04-26 04:25:34 - INFO -   📜 Loading posts: 24 visible (need 35)
+2026-04-26 04:25:37 - WARNING -   ⚠️  Only 18 posts — using last one
+2026-04-26 04:25:37 - INFO -   🖼️  Post #18: https://www.instagram.com/drsonalitholia/p/CkIZPckOk4E2dXlnrVaIwNMZQK-siaWCWOehVE0/
+2026-04-26 04:25:48 - INFO -   👍 Clicking Like on @drsonalitholia post #18...
+2026-04-26 04:25:54 - INFO -   ✅ Like confirmed
+2026-04-26 04:25:59 - INFO -   💬 Posting comment '✨' on @drsonalitholia post #18
+2026-04-26 04:26:05 - INFO -   ✓ Clicked Post button
+2026-04-26 04:26:08 - INFO -   ✅ Comment '✨' posted on @drsonalitholia post #18
+2026-04-26 04:26:11 - INFO - --------------------------------------------------
+2026-04-26 04:26:11 - INFO -   [3/10] @ajaysenjain8 — will target post #30
+2026-04-26 04:26:22 - INFO -   🎲 IG pre-scroll: 4 page(s)
+2026-04-26 04:26:24 - INFO -   📜 Scroll 1/4: 1 posts visible
+2026-04-26 04:26:26 - INFO -   📜 Scroll 2/4: 1 posts visible
+2026-04-26 04:26:28 - INFO -   📜 Scroll 3/4: 4 posts visible
+2026-04-26 04:26:31 - INFO -   📜 Scroll 4/4: 15 posts visible
+2026-04-26 04:26:31 - INFO -   📜 Loading posts: 15 visible (need 30)
+2026-04-26 04:26:34 - INFO -   📜 Loading posts: 27 visible (need 30)
+2026-04-26 04:26:37 - INFO -   📜 Loading posts: 38 visible (need 30)
+2026-04-26 04:26:37 - INFO -   🖼️  Post #30: https://www.instagram.com/ajaysenjain8/p/B6Fa76ZnQ3X/
+2026-04-26 04:26:46 - INFO -   👍 Clicking Like on @ajaysenjain8 post #30...
+2026-04-26 04:26:53 - INFO -   ✅ Like confirmed
+2026-04-26 04:26:58 - INFO -   💬 Posting comment '✨' on @ajaysenjain8 post #30
+2026-04-26 04:27:05 - INFO -   ✓ Clicked Post button
+2026-04-26 04:27:09 - INFO -   ✅ Comment '✨' posted on @ajaysenjain8 post #30
+2026-04-26 04:27:13 - INFO - --------------------------------------------------
+2026-04-26 04:27:13 - INFO -   [4/10] @fabricjourneywithakshaytholia — will target post #33
+2026-04-26 04:27:24 - INFO -   🎲 IG pre-scroll: 6 page(s)
+2026-04-26 04:27:26 - INFO -   📜 Scroll 1/6: 0 posts visible
+2026-04-26 04:27:28 - INFO -   📜 Scroll 2/6: 0 posts visible
+2026-04-26 04:27:31 - INFO -   📜 Scroll 3/6: 0 posts visible
+2026-04-26 04:27:33 - INFO -   📜 Scroll 4/6: 0 posts visible
+2026-04-26 04:27:35 - INFO -   📜 Scroll 5/6: 1 posts visible
+2026-04-26 04:27:38 - INFO -   📜 Scroll 6/6: 2 posts visible
+2026-04-26 04:27:38 - INFO -   📜 Loading posts: 2 visible (need 33)
+2026-04-26 04:27:40 - INFO -   📜 Loading posts: 3 visible (need 33)
+2026-04-26 04:27:43 - INFO -   📜 Loading posts: 5 visible (need 33)
+2026-04-26 04:27:46 - INFO -   📜 Loading posts: 4 visible (need 33)
+2026-04-26 04:27:48 - INFO -   📜 Loading posts: 4 visible (need 33)
+2026-04-26 04:27:50 - INFO -   📜 Loading posts: 2 visible (need 33)
+2026-04-26 04:27:53 - INFO -   📜 Loading posts: 2 visible (need 33)
+2026-04-26 04:27:55 - INFO -   📜 Loading posts: 1 visible (need 33)
+2026-04-26 04:27:58 - INFO -   📜 Loading posts: 1 visible (need 33)
+2026-04-26 04:28:01 - INFO -   📜 Loading posts: 1 visible (need 33)
+2026-04-26 04:28:03 - INFO -   📜 Loading posts: 1 visible (need 33)
+2026-04-26 04:28:06 - INFO -   📜 Loading posts: 1 visible (need 33)
+2026-04-26 04:28:08 - INFO -   📜 Loading posts: 0 visible (need 33)
+2026-04-26 04:28:11 - INFO -   📜 Loading posts: 0 visible (need 33)
+2026-04-26 04:28:15 - INFO -   📜 Loading posts: 3 visible (need 33)
+2026-04-26 04:28:18 - INFO -   📜 Loading posts: 6 visible (need 33)
+2026-04-26 04:28:21 - INFO -   📜 Loading posts: 6 visible (need 33)
+2026-04-26 04:28:24 - INFO -   📜 Loading posts: 7 visible (need 33)
+2026-04-26 04:28:26 - INFO -   📜 Loading posts: 7 visible (need 33)
+2026-04-26 04:28:29 - INFO -   📜 Loading posts: 3 visible (need 33)
+2026-04-26 04:28:31 - WARNING -   ⚠️  Only 2 posts — using last one
+2026-04-26 04:28:31 - INFO -   🖼️  Post #2: https://www.instagram.com/fabricjourneywithakshaytholia/p/CvULUCGSt57/
+2026-04-26 04:28:42 - INFO -   ⏭ Already liked @fabricjourneywithakshaytholia post #2 — skipping like + comment
+2026-04-26 04:28:44 - INFO - --------------------------------------------------
+2026-04-26 04:28:44 - INFO -   [5/10] @serena.moses6 — will target post #20
+2026-04-26 04:28:53 - INFO -   🎲 IG pre-scroll: 4 page(s)
+2026-04-26 04:28:56 - INFO -   📜 Scroll 1/4: 15 posts visible
+2026-04-26 04:28:59 - INFO -   📜 Scroll 2/4: 20 posts visible
+2026-04-26 04:29:01 - INFO -   📜 Scroll 3/4: 25 posts visible
+2026-04-26 04:29:03 - INFO -   📜 Scroll 4/4: 26 posts visible
+2026-04-26 04:29:03 - INFO -   📜 Loading posts: 26 visible (need 20)
+2026-04-26 04:29:03 - INFO -   🖼️  Post #20: https://www.instagram.com/serena.moses6/p/C4Kvraohmjc/
+2026-04-26 04:29:13 - INFO -   👍 Clicking Like on @serena.moses6 post #20...
+2026-04-26 04:29:19 - INFO -   ✅ Like confirmed
+2026-04-26 04:29:24 - INFO -   💬 Posting comment '✨' on @serena.moses6 post #20
+2026-04-26 04:29:30 - INFO -   ✓ Clicked Post button
+2026-04-26 04:29:33 - INFO -   ✅ Comment '✨' posted on @serena.moses6 post #20
+2026-04-26 04:29:38 - INFO - --------------------------------------------------
+2026-04-26 04:29:38 - INFO -   [6/10] @sandhya_moses_ — will target post #25
+2026-04-26 04:29:49 - INFO -   🎲 IG pre-scroll: 5 page(s)
+2026-04-26 04:29:51 - INFO -   📜 Scroll 1/5: 11 posts visible
+2026-04-26 04:29:53 - INFO -   📜 Scroll 2/5: 18 posts visible
+2026-04-26 04:29:56 - INFO -   📜 Scroll 3/5: 23 posts visible
+2026-04-26 04:29:58 - INFO -   📜 Scroll 4/5: 20 posts visible
+2026-04-26 04:30:00 - INFO -   📜 Scroll 5/5: 20 posts visible
+2026-04-26 04:30:00 - INFO -   📜 Loading posts: 20 visible (need 25)
+2026-04-26 04:30:04 - INFO -   📜 Loading posts: 20 visible (need 25)
+2026-04-26 04:30:07 - INFO -   📜 Loading posts: 20 visible (need 25)
+2026-04-26 04:30:09 - INFO -   📜 Loading posts: 20 visible (need 25)
+2026-04-26 04:30:12 - INFO -   📜 Loading posts: 20 visible (need 25)
+2026-04-26 04:30:14 - INFO -   📜 Loading posts: 20 visible (need 25)
+2026-04-26 04:30:18 - INFO -   📜 Loading posts: 20 visible (need 25)
+2026-04-26 04:30:21 - INFO -   📜 Loading posts: 20 visible (need 25)
+2026-04-26 04:30:24 - INFO -   📜 Loading posts: 20 visible (need 25)
+2026-04-26 04:30:26 - INFO -   📜 Loading posts: 20 visible (need 25)
+2026-04-26 04:30:29 - INFO -   📜 Loading posts: 20 visible (need 25)
+2026-04-26 04:30:31 - INFO -   📜 Loading posts: 20 visible (need 25)
+2026-04-26 04:30:35 - INFO -   📜 Loading posts: 20 visible (need 25)
+2026-04-26 04:30:37 - INFO -   📜 Loading posts: 20 visible (need 25)
+2026-04-26 04:30:40 - INFO -   📜 Loading posts: 20 visible (need 25)
+2026-04-26 04:30:42 - INFO -   📜 Loading posts: 20 visible (need 25)
+2026-04-26 04:30:45 - INFO -   📜 Loading posts: 20 visible (need 25)
+2026-04-26 04:30:47 - INFO -   📜 Loading posts: 20 visible (need 25)
+2026-04-26 04:30:51 - INFO -   📜 Loading posts: 20 visible (need 25)
+2026-04-26 04:30:54 - INFO -   📜 Loading posts: 20 visible (need 25)
+2026-04-26 04:30:57 - WARNING -   ⚠️  Only 20 posts — using last one
+2026-04-26 04:30:57 - INFO -   🖼️  Post #20: https://www.instagram.com/sandhya_moses_/p/BJhtSH-gxtGRkhTGUUbzVqm6TgQncJAduZauwU0/
+2026-04-26 04:31:06 - INFO -   ⏭ Already liked @sandhya_moses_ post #20 — skipping like + comment
+2026-04-26 04:31:08 - INFO - --------------------------------------------------
+2026-04-26 04:31:08 - INFO -   [7/10] @sparklebysalika — will target post #22
+2026-04-26 04:31:21 - INFO -   🎲 IG pre-scroll: 6 page(s)
+2026-04-26 04:31:23 - INFO -   📜 Scroll 1/6: 2 posts visible
+2026-04-26 04:31:26 - INFO -   📜 Scroll 2/6: 5 posts visible
+2026-04-26 04:31:29 - INFO -   📜 Scroll 3/6: 9 posts visible
+2026-04-26 04:31:31 - INFO -   📜 Scroll 4/6: 16 posts visible
+2026-04-26 04:31:33 - INFO -   📜 Scroll 5/6: 25 posts visible
+2026-04-26 04:31:35 - INFO -   📜 Scroll 6/6: 31 posts visible
+2026-04-26 04:31:35 - INFO -   📜 Loading posts: 31 visible (need 22)
+2026-04-26 04:31:35 - INFO -   🖼️  Post #22: https://www.instagram.com/sparklebysalika/p/CcszFOroDOz/
+2026-04-26 04:31:46 - INFO -   👍 Clicking Like on @sparklebysalika post #22...
+2026-04-26 04:31:53 - INFO -   ✅ Like confirmed
+2026-04-26 04:31:57 - INFO -   💬 Posting comment '✨' on @sparklebysalika post #22
+2026-04-26 04:32:04 - INFO -   ✓ Clicked Post button
+2026-04-26 04:32:08 - INFO -   ✅ Comment '✨' posted on @sparklebysalika post #22
+2026-04-26 04:32:12 - INFO - --------------------------------------------------
+2026-04-26 04:32:12 - INFO -   [8/10] @akshay.tholia — will target post #23
+2026-04-26 04:32:24 - INFO -   🎲 IG pre-scroll: 5 page(s)
+2026-04-26 04:32:26 - INFO -   📜 Scroll 1/5: 7 posts visible
+2026-04-26 04:32:29 - INFO -   📜 Scroll 2/5: 16 posts visible
+2026-04-26 04:32:31 - INFO -   📜 Scroll 3/5: 18 posts visible
+2026-04-26 04:32:34 - INFO -   📜 Scroll 4/5: 18 posts visible
+2026-04-26 04:32:37 - INFO -   📜 Scroll 5/5: 18 posts visible
+2026-04-26 04:32:37 - INFO -   📜 Loading posts: 18 visible (need 23)
+2026-04-26 04:32:39 - INFO -   📜 Loading posts: 18 visible (need 23)
+2026-04-26 04:32:42 - INFO -   📜 Loading posts: 18 visible (need 23)
+2026-04-26 04:32:46 - INFO -   📜 Loading posts: 18 visible (need 23)
+2026-04-26 04:32:49 - INFO -   📜 Loading posts: 18 visible (need 23)
+2026-04-26 04:32:51 - INFO -   📜 Loading posts: 18 visible (need 23)
+2026-04-26 04:32:55 - INFO -   📜 Loading posts: 18 visible (need 23)
+2026-04-26 04:32:57 - INFO -   📜 Loading posts: 18 visible (need 23)
+2026-04-26 04:33:00 - INFO -   📜 Loading posts: 18 visible (need 23)
+2026-04-26 04:33:03 - INFO -   📜 Loading posts: 18 visible (need 23)
+2026-04-26 04:33:06 - INFO -   📜 Loading posts: 18 visible (need 23)
+2026-04-26 04:33:10 - INFO -   📜 Loading posts: 18 visible (need 23)
+2026-04-26 04:33:12 - INFO -   📜 Loading posts: 18 visible (need 23)
+2026-04-26 04:33:14 - INFO -   📜 Loading posts: 18 visible (need 23)
+2026-04-26 04:33:17 - INFO -   📜 Loading posts: 18 visible (need 23)
+2026-04-26 04:33:19 - INFO -   📜 Loading posts: 18 visible (need 23)
+2026-04-26 04:33:22 - INFO -   📜 Loading posts: 18 visible (need 23)
+2026-04-26 04:33:25 - INFO -   📜 Loading posts: 18 visible (need 23)
+2026-04-26 04:33:28 - INFO -   📜 Loading posts: 18 visible (need 23)
+2026-04-26 04:33:31 - INFO -   📜 Loading posts: 18 visible (need 23)
+2026-04-26 04:33:34 - WARNING -   ⚠️  Only 18 posts — using last one
+2026-04-26 04:33:34 - INFO -   🖼️  Post #18: https://www.instagram.com/akshay.tholia/p/CVeafwfq94c/
+2026-04-26 04:33:46 - INFO -   ⏭ Already liked @akshay.tholia post #18 — skipping like + comment
+2026-04-26 04:33:47 - INFO - --------------------------------------------------
+2026-04-26 04:33:47 - INFO -   [9/10] @coolarchiek — will target post #18
+2026-04-26 04:33:59 - INFO -   🎲 IG pre-scroll: 4 page(s)
+2026-04-26 04:34:02 - INFO -   📜 Scroll 1/4: 0 posts visible
+2026-04-26 04:34:05 - INFO -   📜 Scroll 2/4: 0 posts visible
+2026-04-26 04:34:07 - INFO -   📜 Scroll 3/4: 0 posts visible
+2026-04-26 04:34:09 - INFO -   📜 Scroll 4/4: 0 posts visible
+2026-04-26 04:34:09 - INFO -   📜 Loading posts: 0 visible (need 18)
+2026-04-26 04:34:12 - INFO -   📜 Loading posts: 0 visible (need 18)
+2026-04-26 04:34:15 - INFO -   📜 Loading posts: 0 visible (need 18)
+2026-04-26 04:34:18 - INFO -   📜 Loading posts: 0 visible (need 18)
+2026-04-26 04:34:21 - INFO -   📜 Loading posts: 0 visible (need 18)
+2026-04-26 04:34:23 - INFO -   📜 Loading posts: 0 visible (need 18)
+2026-04-26 04:34:26 - INFO -   📜 Loading posts: 0 visible (need 18)
+2026-04-26 04:34:28 - INFO -   📜 Loading posts: 0 visible (need 18)
+2026-04-26 04:34:31 - INFO -   📜 Loading posts: 0 visible (need 18)
+2026-04-26 04:34:34 - INFO -   📜 Loading posts: 0 visible (need 18)
+2026-04-26 04:34:37 - INFO -   📜 Loading posts: 0 visible (need 18)
+2026-04-26 04:34:39 - INFO -   📜 Loading posts: 0 visible (need 18)
+2026-04-26 04:34:42 - INFO -   📜 Loading posts: 0 visible (need 18)
+2026-04-26 04:34:44 - INFO -   📜 Loading posts: 0 visible (need 18)
+2026-04-26 04:34:47 - INFO -   📜 Loading posts: 0 visible (need 18)
+2026-04-26 04:34:50 - INFO -   📜 Loading posts: 0 visible (need 18)
+2026-04-26 04:34:52 - INFO -   📜 Loading posts: 0 visible (need 18)
+2026-04-26 04:34:54 - INFO -   📜 Loading posts: 0 visible (need 18)
+2026-04-26 04:34:58 - INFO -   📜 Loading posts: 0 visible (need 18)
+2026-04-26 04:35:00 - INFO -   📜 Loading posts: 0 visible (need 18)
+2026-04-26 04:35:03 - WARNING -   ⚠️  No posts found on @coolarchiek — skipping
+2026-04-26 04:35:03 - INFO - --------------------------------------------------
+2026-04-26 04:35:03 - INFO -   [10/10] @saanyajain — will target post #31
+2026-04-26 04:35:13 - INFO -   🎲 IG pre-scroll: 4 page(s)
+2026-04-26 04:35:15 - INFO -   📜 Scroll 1/4: 15 posts visible
+2026-04-26 04:35:18 - INFO -   📜 Scroll 2/4: 22 posts visible
+2026-04-26 04:35:21 - INFO -   📜 Scroll 3/4: 28 posts visible
+2026-04-26 04:35:23 - INFO -   📜 Scroll 4/4: 34 posts visible
+2026-04-26 04:35:23 - INFO -   📜 Loading posts: 34 visible (need 31)
+2026-04-26 04:35:23 - INFO -   🖼️  Post #31: https://www.instagram.com/saanyajain/p/CqjtHbVy1y45FvV4Uy8eBzXh9AJtejc3EsKR100/
+2026-04-26 04:35:35 - INFO -   👍 Clicking Like on @saanyajain post #31...
+2026-04-26 04:35:42 - INFO -   ✅ Like confirmed
+2026-04-26 04:35:47 - INFO -   💬 Posting comment '✨' on @saanyajain post #31
+2026-04-26 04:35:54 - INFO -   ✓ Clicked Post button
+2026-04-26 04:35:58 - INFO -   ✅ Comment '✨' posted on @saanyajain post #31
+2026-04-26 04:36:02 - INFO -   📸 Instagram done — liked: 6, commented: 6
+2026-04-26 04:36:02 - INFO - 
+============================================================
+2026-04-26 04:36:02 - INFO - 📋 SUITE SUMMARY
+2026-04-26 04:36:02 - INFO - ============================================================
+2026-04-26 04:36:02 - INFO -   Task 1  — AI Comment (Advocate) : ✅ Posted
+2026-04-26 04:36:02 - INFO -   Task 1B — AI Comment (TPO)      : ✅ Posted
+2026-04-26 04:36:02 - INFO -   Task 2  — Congratulate          : ✅ Posted
+2026-04-26 04:36:02 - INFO -   Task 3  — Likes                 : 19 like(s)
+2026-04-26 04:36:02 - INFO -   Task 4  — Post                  : ✅ Published
+2026-04-26 04:36:02 - INFO -   Task 7  — Instagram             : ✅ 6 like(s), 6 comment(s)
+2026-04-26 04:36:02 - INFO -   Log saved to          : /Users/sandeepjain/Downloads/Claudes/LinkedIn_All/logs_and_reports/linkedin_suite_20260426_035915.log
+2026-04-26 04:36:02 - INFO - ============================================================
+2026-04-26 04:36:04 - INFO - ✓ geckodriver service stopped (Firefox window left open)
+2026-04-26 04:36:04 - INFO - 👋 Suite finished. Goodbye!
