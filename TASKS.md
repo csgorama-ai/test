@@ -420,7 +420,7 @@ Last updated: 2026-12-16 18:05 IST.
   profile files (checked). 1st attempt failed (one 2.46 GB push, HTTP 401) - fixed: parts ~0.9 GB.
   On demand: Launchers/github_backup/Backup_Seagate_to_GitHub.command (README there; central README row + rule).
   Old copy script + temp files deleted. OPEN: /Volumes/Seagate/GitHub_Backup (3 GB temp copy) - Sandeep to drag to
-  Trash (rm -rf blocked by his rule; Finder move did not go through). Downloads/Claudes NOT backed up (scope = Seagate).
+  Trash: DONE 20 Dec (moved to the Seagate Trash via Finder after Sandeep approved the access). Downloads/Claudes NOT backed up (scope = Seagate).
 - Sandeep gives the repository; agent sets up git. Must NOT push secrets (keys, tokens, passwords, mail configs),
   browser profiles (cookies = logins), databases / contact lists, logs, screenshots, CVs. Private repos.
 - Sandeep 19 Dec: ONE repository for all projects, PUBLIC for now. -> stricter: also scan the CODE for personal data
