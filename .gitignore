@@ -1,0 +1,81 @@
+# Backup of the whole Seagate disk to github.com/csgorama-ai/test (public; user 2026-12-20, task 46).
+# Rule (Sandeep): everything is uploaded EXCEPT keys, passwords and credentials.
+# Keys / passwords live in the files and folders below, never inside scripts.
+
+# --- keys, passwords, credentials ---
+.env
+.env.*
+*.env
+!.env.example
+*credential*
+*Credential*
+*secret*
+*Secret*
+*password*
+*Password*
+*token*.json
+*token*.txt
+*_token
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+.netrc
+keysai/
+nvidia_keys/
+nvidia keys2/
+email_config*.json
+mail_config*.json
+mail_config*.json.bak*
+/Claudes/shared/secrets/
+/Launchers/secrets/
+keys.json
+keys_*.json
+*_keys.json
+email[0-9]*.json
+naukri_credentials.json
+naukri_config.json.bak*
+*.bak_20261220_cred
+
+# --- saved web pages from logged-in sessions (they carry the site's session tokens) ---
+page_at_stop.html
+/Claudes/FacebookComment/debug_*.html
+/Claudes/ATS/Survey/saved_searches/
+/Claudes/ATS/Workday/downloaded/*.html
+/Claudes/ATS/LinkedIn-Post*.html
+/Claudes/ATS/Eightfold/logs/**/form.html
+/Claudes/Script_to_run_all_LinkedIn_Instagram_scripts/logs_and_reports/jobs_failure.html
+*_files/
+
+# --- logged-in browser sessions (cookies = credentials) ---
+*profile*/
+*Profile*/
+user_data*/
+*_user_data/
+*user_data_*/
+.chrome_*/
+
+# --- old per-project Git history (may hold old keys) ---
+.git_local_history/
+
+# --- system / cache files ---
+._*
+.DS_Store
+.fseventsd/
+.Spotlight-V100/
+.Trashes/
+$RECYCLE.BIN/
+System Volume Information/
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.pytest_cache/
+
+# --- temporary copy from 20 Dec (to be deleted) ---
+/GitHub_Backup/
+
+# --- files over GitHub's 100 MB limit (added by the backup script) ---

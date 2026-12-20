@@ -1,0 +1,632 @@
+# Task list / pipeline (Sandeep + agent)
+
+Rule (user, 2026-12-16): EVERY scripting request and every major task is written into this list first, with all its
+requirements (later additions go into the same task), before work starts - so nothing given in the chat is missed.
+Rule (user, 2026-12-13): when Sandeep asks for something while a task is in progress, the new request goes into this
+list; the work in progress is NOT stopped. Tasks are taken top to bottom from "Pending" unless Sandeep says otherwise.
+Each task moves to "Done" with the date when finished.
+Rule (user, 2026-12-13 23:40): the agent does NOT wait for Sandeep between tasks. As soon as the current task or run
+is over, it takes the next pending task. Tasks blocked on Sandeep (credentials, account lists) are skipped and
+listed under "Waiting for Sandeep"; work continues with the next task.
+
+Last updated: 2026-12-16 18:05 IST.
+
+## In progress
+
+### 11. Close the browser when a job ends (user 2026-12-16)
+- The X / Twitter Firefox window stayed open after the InternSafar run finished. Rule: every job closes ITS OWN
+  browser (its own profile only, never Sandeep's personal browsers) when the job or process is over.
+- To do: (1) Twitter InternSafar runner + scheduled wrapper, (2) check every other scheduled job for browsers left
+  open, (3) the rule in AGENTS.md and the central README.
+
+### 12. Email campaign to colleges: GPT GURU contest invitation (user 2026-12-16)
+- Step 1 (now): email draft for Sandeep's review (subject + body, from the GPT GURU poster:
+  `Mumbai_Colleges_RCS/shared/assets/GPT_Guru_light_v5_footer_portrait.png`).
+- Decided 16 Dec: NO registration link - colleges register / show interest by REPLYING to the email.
+- Last date to show interest (reply): 2 January 2027 (user 16 Dec).
+- Signature: Sandeep Jain, Founder, PlacementHub (user 16 Dec). Signature email: placementhubsupport@gmail.com.
+- Who can take part: all college students (user 16 Dec).
+- Decided 16 Dec: send through Elastic Email to the EXISTING college database used by the earlier college campaigns
+  (elasticmail, India/colleges); the reply address is the one Elastic Email is set up with (agent checks).
+- Contact line (user 16 Dec): "For details, please contact us by email" (placementhubsupport@gmail.com); no phone.
+- Found 16 Dec: `elasticmail/India/colleges` (send_emails.py, mail_config.json), DB
+  `CRM/databases/colleges/india/faculty_emails.db`; last campaign_6 (BIZATHON) reached 10,005 colleges (5-8 Dec).
+  Sender sandeep@internsafar.com; PlacementHub campaigns 4-6: sender name "PlacementHub", reply-to
+  support@placementhub.online (default reply-to jainsandeep729@gmail.com). New campaign = campaign_7.
+- Practice (user 16 Dec): (1) a TEST mail goes DIRECTLY to csgorama@gmail.com first, with a sample college name
+  filled in (send_emails.py test mode sends to sandeepjain200019@gmail.com today -> change to csgorama for campaign_7);
+  (2) in the live run ONLY the FIRST email of the whole run is BCC'd to csgorama@gmail.com (already so:
+  monitor_email, send_attempts == 1). csgorama gets exactly 2 mails per campaign.
+- Gap: send_emails.py cannot attach files yet -> add attachments, or put the poster in the body as an image.
+- 17 Dec 02:31: campaign_7 set up in elasticmail/India/colleges (template + poster attached, NOT active) and the
+  TEST mail sent to csgorama@gmail.com (id 9b1dc13a..., sample college SIDDARTHA COLLEGE OF EDUCATION, JAMKHANDI).
+  17 Dec: "approximate number of students" point removed from the reply list (user).
+  17 Dec: Sandeep checked the test -> GO. 5000 per run: `elasticmail/India/colleges/
+  Run_Colleges_Campaign7_GPTGuru_5000.command` (Sandeep runs it; first email BCC csgorama).
+  Reply-to confirmed: support@placementhub.online. BCC: exactly one per run, on the first email actually sent
+  (send_emails.py bcc_done, 17 Dec).
+- Open for Sandeep: reply-to address (support@placementhub.online or placementhubsupport@gmail.com?), who may take part (UG / PG, years), sender address,
+  which college list and how many a day. Then: campaign set-up in `elasticmail` (verify -> send Valid only), test mail
+  to Sandeep, schedule.
+
+
+
+
+### 17. ATS processes: hard stop 30 minutes each (user 2026-12-17)
+- Every ATS job (Workday, ADP, Breezy, company career sites / guest ATS - pulls and applies) stops after 30 min.
+  The browser of a stopped run is closed (task 11 rule).
+- 17 Dec status: shared watchdog written (`Launchers/hard_stop.sh`: `hard_stop_watchdog 30` kills the job's own
+  process tree incl. its browsers). NOT yet wired in. To do: Workday apply (scheduled_ats.sh, no limit today),
+  Workday pull (MAX_MINUTES 45 -> 30), ADP pull (none) / apply (APPLY_MINUTES 80, follow-up 45 -> fit 30), Breezy
+  pull (none) / apply (165 -> fit 30 incl. verify), guest pull (45) / apply (75) -> 30, Naukri external (00:15,
+  ATS/JobPortals) -> 30; job portals already 30. Then test + README + schedule table.
+
+### 19. Telegram still too detailed (user 2026-12-17)
+- Find the detailed message(s) and cut every job's Telegram to status (+ action) only; log what the gate sends so
+  the source of a message can be found.
+
+### 20. RCS: both phones sent nothing on 17 Dec (user 2026-12-17)
+- Find out why (first co-scheduled day; phone 2 marked 91 of 100 "no RCS" although phone 1 had reached them),
+  fix, and test before the next runs. 91 colleges already unblocked (backup ..._phone2_norcs).
+- 17 Dec 09:50 facts: phone 1 (Bizathon) 37 sent / 24 no RCS / 1 failed (08:00-09:47); phone 2 (GPT GURU) 9 sent /
+  91 wrongly "no RCS" (now retryable). Both runs stopped by the agent at ~09:47 to check; both browsers closed.
+  To do: confirm with Sandeep whether phone 1's 37 really arrived; find why phone 2 reads RCS chats as "Text
+  message" (slow phone: label checked before RCS shows?); fix before the 13:00 / 13:15 runs.
+
+### 21. RCS: restart when sending stops (user 2026-12-17)
+- If RCS messages are not going out (hang, technical errors in a row, phone not reachable), RESTART the sender
+  (close the browser, open it again, carry on) instead of sitting until the hard stop. Both phones.
+
+### 22. RCS: end-of-run poster check, last 10 numbers (user 2026-12-17)
+- Some chats show the text / "Text message" but no image. Part of the sender script: when a run ends, open the
+  chats of the last 10 numbers sent in that run; where the chat has no failure and no image, attach and send
+  the poster again. Both phones. Report the count only (status rule).
+- 17 Dec: BUILT in rcs_sender_mumbai_colleges.py (runs after every live run; `--recheck-only` by hand). Not yet seen
+  in a real run. Also: image-only runs no longer type + erase the text; slow-phone RCS label wait 30 s.
+
+### 25. RCS: poster delivery check + rerun skipped numbers (user 2026-12-17)
+- After sending the poster, wait until the chat shows it went through (not just clicked); after 60 s without that =
+  poster not confirmed -> sent again in the end-of-run recheck. Skipped numbers (wrong "no RCS") are rerun.
+- 17 Dec: BUILT. Test 3 colleges on phone 2 (11:00): 3 sent, recheck found the image in all 3; 2 posters took >60 s
+  to show as sent -> phone 2 wait raised to 120 s (`poster_confirm_wait`). Both phones run on schedule from 13:00
+  / 13:15 (user). Naukri Sandeep stopped at 11:10 on request (RCS priority today).
+- 17 Dec 11:21 (user: start RCS now): phone 1 started 11:21 via scheduled_rcs.sh, phone 2 queued for 11:36
+  (15 min later). The 13:00 / 13:15 slots skip while their own phone's run is still going.
+
+### 26. RCS: count the ticks on sent messages - TOMORROW 18 Dec (user 2026-12-17)
+- Look at the ticks Google Messages shows under each sent message and image (one tick = sent, two ticks =
+  delivered to the phone, "Read" = opened, only if the college has read receipts on). Feature: per run / per day,
+  count sent / delivered / read for the text and the image, per phone; status count only on Telegram.
+- User: count the DOUBLE TICKS IN BLUE (= the college has read / seen the message). Grey double ticks = delivered,
+  not read yet; one tick = sent. Count blue ones separately for the text and for the image.
+- First check (with the 25 delivery check): read the tick state of the newest message in a few chats.
+
+### 28. RCS only, never SMS / MMS (user 2026-12-17)
+- The text (and the image) must go ONLY as RCS; if it cannot go as RCS it must not go - no SMS quota used.
+  Script: click only a Send button labelled RCS; no SMS / MMS / Enter fallback. Phones: turn off "Automatically
+  resend as text (SMS/MMS)" in Google Messages (Sandeep, both phones).
+
+### 29. Bizathon poster not on phone 1 (user 2026-12-17)
+- Phone 1 (7249072620, Bizathon): the poster shows as sent in the browser but NOT in the phone's chat; phone 2
+  (GPT GURU) shows it on the phone. Find out whether colleges receive it: test to 9860090620 from phone 1, compare
+  poster files (Bizathon JPG vs GPT GURU PNG), check phone 1's Messages settings.
+- 17 Dec: 8855956464 (11:24) has the image on phone 1; NONE after it (both attach ways) -> not the method; MMS
+  download is on. Suspect: phone 1 storage full. Phone 1 run STOPPED (user). Next: Sandeep checks storage; test
+  to 9860090620; then resend the poster to phone 1's colleges sent after 11:24 (rerun script).
+- 17 Dec 12:03: batch of 10 on phone 1 - the 1st college (Maharaja Agrasen Intl College, 9770971171) shows NEITHER
+  text NOR image on phone 1 although the browser shows both sent. Batch stopped (1 sent). Phone 1 on HOLD.
+  Open question: do colleges receive phone 1's messages at all? (the test to Sandeep's own number arrived)
+- 17 Dec 11:58 TEST from phone 1 to 9860090620: text AND poster RECEIVED (user). Storage fine (23 GB free).
+  => phone 1 sends images correctly; only phone 1's own chat view does not show images sent from the browser.
+  No resend to the 12 colleges (they would get it twice). Phone 1 resumes on schedule (13:00). Low priority:
+  why phone 1's app does not show them (display only).
+
+### 30. RCS: target as a command-line parameter; phone 1 test batch of 10 (user 2026-12-17)
+- scheduled_rcs.sh / scheduled_rcs_phone2.sh take the batch size as an argument (default 100). Now: phone 1 runs
+  10, Sandeep checks whether the images show on phone 1 for those 10 (the last one, the test, had it).
+
+### 31. RCS: Bizathon to the 10 latest GPT GURU numbers (user 2026-12-17)
+- Take the 10 numbers most recently sent the GPT GURU campaign (phone 2) and send them the Bizathon campaign from
+  phone 1 (comparison: do the images show on phone 1 for numbers that show them on phone 2?).
+- 17 Dec: all 10 had Bizathon from phone 1 already on 14 Dec -> sending again = duplicate. ON HOLD, asked Sandeep.
+- 17 Dec 12:20 Sandeep: duplicates are fine for 10 numbers; try ALL approaches and eliminate. Phone 1 schedule stays
+  paused until solved. Built `--plan "id:mode,..."` in rcs_sender_mumbai_colleges.py (backup .bak_20261217_exp):
+  text_image (current), image_text, caption (one send), text_wait (page reload + 60 s gap), text_only + image_only
+  later. No end-of-run recheck. Telegram at the end lists numbers per approach -> Sandeep checks phone 1.
+- 17 Dec Sandeep RULE: every live batch (any size, both phones) also goes to 9860090620 first (control copy;
+  CONTROL_PHONE, does not take a college's place). Not in test / recheck / rerun runs.
+- 17 Dec 12:20 result 1: 7908075765 (BELARANI, a GPT GURU number that phone 2 reached at 12:07), sent from phone 1
+  the CURRENT way (text then image): Sandeep sees the image on phone 1. -> phone 1 + current method work for a
+  number that is really on RCS. Points to the earlier colleges not really being on RCS. Rest of the test running.
+- 12:24 Sandeep: so far (text_image x2, image_text, caption) text AND image both show on phone 1.
+- Sandeep plan once all test sends are done: (1) test ends, (2) phone 1 schedule back on (current method),
+  (3) text "Delivered" check. Step 3 built in OBSERVE mode: wait_text_delivered() logs [Text status]
+  delivered / sent_only / unknown per number (45 s), TEXT_DELIVERED_GATE False = nothing skipped yet. Backup
+  .bak_20261217_exp2. Next: compare the logged status with what phone 1 shows, then decide on the gate.
+- 12:28 Sandeep: when the test ends, resume from where it stopped, batch of 10, no waiting; Telegram at start.
+  Watcher /Volumes/Seagate/Launchers/rcs_phone1_after_experiment.sh (waits for the --plan run, Telegram, then
+  scheduled_rcs.sh 10). Phone 1 schedule LOADED again (13:00 slot skips itself while the batch runs; 18:00 normal).
+- 12:30 Sandeep leaving, test taken as SUCCESSFUL: test stopped after 6 sends (control, text_image, image_text,
+  caption, text_wait done; text_only / image_only not tried). Batch of 10 resumed 12:30 from the original point
+  (NIFT Mumbai onwards) + control copy. Telegram sent at start.
+- 12:45 Sandeep: in the 12:30 batch the number right after 9860090620 (9868021120) shows text + image on phone 1,
+  later ones do not. -> LONG RUN of 200 after the batch of 10 (watcher rcs_phone1_long_run.sh, hard stop 540 min,
+  Telegram at start; 18:00 slot skips itself). Then compare: numbers the GPT GURU phone also reached (overlap) vs not.
+  Overlap so far: 38 numbers got both; only 5 on phone 1 TODAY (the test, 12:18-12:28: 7908075765, 9897403933,
+  9846389369, 8872009950, 8015773942); 14 Dec chats were deleted by the 06:30 cleanup. The long run (ids 1500+)
+  does not overlap with phone 2 (ids 13-309).
+- Text 'Delivered' check: the status shown is only the time ('12:32 PM ·'), so every text logs 'unknown'; the
+  selector needs fixing (needs a DOM look at a chat when no run is going).
+- 12:53 Sandeep checked phone 1: college chats have NO images on the phone; the browser showed them only temporarily
+  (browser is not proof - it keeps its own saved copy). Phone 1 runs stopped + schedule unloaded, then at Sandeep's
+  request a LONG RUN of 200 restarted 12:54 (until he is back) to settle whether it is the numbers.
+- 14:05 phone 1 long run stopped itself: 3 technical errors in a row ('Could not find message input text box',
+  13:54-14:05; 18 sent). Restarted 14:11 (200, hard stop 480). Sandeep 14:10: on phone 1 images + text show for
+  SOME numbers, not all; the chat with the number is there. Plan: let both campaigns run a significant amount,
+  then compare number by number (list per phone: time, number, image on the phone yes/no).
+- 14:15 Sandeep: phone 1 cleanup OFF today + tomorrow: scheduled_rcs_cleanup.sh skips the 18 + 19 Dec 06:30 runs
+  (date check), back by itself on 20 Dec. Comparison when both campaigns have run a lot.
+- 14:20 Sandeep: ALL job-application schedules paused 17 + 18 Dec (focus on RCS): 14 plists unloaded (list in
+  Launchers/paused_job_schedules_20261217.txt: ATS adp/breezy/guest/pull/workday, jobportals, LinkedIn, Naukri x4).
+  Running Workday pipeline stopped, browsers closed. One-time launchd com.sandeep.resume.jobs.once (19 Dec 00:05,
+  resume_job_schedules.sh) loads them again + Telegram. README schedule table: mark paused.
+- 14:18 Sandeep: GPT GURU (phone 2) to restart from the FIRST college Bizathon attempted today (record 1011) - built
+  --start-id N in the sender (backup .bak_20261217_startid); phone 2 wrapper + restart pending.
+- COMPARISON (phone 2 GPT GURU from record 1011, Sandeep checks phone 2):
+  | number | phone 2 GPT GURU | on phone 2 | phone 1 Bizathon (browser) |
+  | 9860090620 | sent 14:21 | YES | sent |
+  | 9942924421 Dr B R Ambedkar Nursing | NO RCS 14:23 (not sent) | no (expected) | 'sent' 08:01 |
+  | 7996155957 KLE Commerce Chikodi | sent 14:24 | YES | 'sent' 08:03 |
+  -> 9942924421: phone 1 says RCS + sent, phone 2 says no RCS. Sandeep: check 9942924421 + 7996155957 on phone 1.
+- 14:40 Sandeep: 9942924421 - no image on phone 1 from the 08:01 Bizathon; he sent the image BY HAND from the phone:
+  SINGLE tick = sent, not received (double tick = received). -> not reached; fits phone 2's 'no RCS'. Stays blocked.
+- 14:50 Sandeep tapped the image for 9942924421: Google Messages says "offline, waiting to deliver" -> the number
+  IS on RCS, the college's phone is offline; RCS holds the message until it comes online (single tick until then).
+  So single tick != failure, and phone 2's 'no RCS' for it was probably because it was offline. Recheck the tick
+  tomorrow; consider a later retry of today's 'no RCS' numbers on both phones.
+- 14:45 Sandeep: 9860080013 (Rajarshi Shahu College of Pharmacy, Buldana; phone 1 Bizathon 08:08) has a DOUBLE tick.
+  NEXT: read the ticks (single / double) in the browser after each send = the real delivery check.
+- 14:27 fix: phone 1 long run stopped twice on the SAME 3 numbers ('Could not find message input text box' ->
+  failed_technical stays first in the queue). Numbers with a technical error today now wait for tomorrow. Restarted.
+- 14:35 Sandeep: no work on other scripts; EVERY other schedule suspended for today. 15 more plists unloaded
+  (Launchers/paused_other_schedules_20261217.txt: Twitter x3, Instagram x2, email actions, responses x2, Gmail
+  archive, inbox hiring, failure report, status, WhatsApp alerts, Telegram cleanup, cache cleanup). Twitter run
+  stopped. Kept: RCS phone 2 schedule, keep-awake, ntfy queue (delivers the RCS Telegrams). One-time
+  com.sandeep.resume.other.once 18 Dec 00:01 loads them again (job applications: 19 Dec 00:05).
+- Long runs both phones (phone 1 200 from 14:31, hard stop 450; phone 2 from record 1011, then 18:15 slot);
+  6 hours is fine. Compare ONLY after the long runs (not number by number now).
+### 33. RCS: rerun = resend only where the message / image did not go (user 2026-12-17) - BUILT, NOT TESTED
+- Run AFTER the long runs, not now. `--rerun` (last 20) or `--rerun-last N` (e.g. 200) per phone + campaign.
+- Change: the tick decides. Single tick (sent, waiting for an offline phone) or double tick (received) -> left alone,
+  RCS delivers it later. No tick / missing text / missing image / failure -> only the missing part is sent again.
+  Logs `[Rerun] <name>: tick=...` + counts tick_single / tick_double. Backup .bak_20261217_rerun_ticks.
+- First test: read the tick status lines on ~5 chats (the browser may word it differently) before trusting it.
+### 34. RCS: college numbers in Google Contacts (user 2026-12-17) - BUILT, NOT RUN
+- make_google_contacts_csv.py writes logs_and_reports/google_contacts/colleges_part_N.csv (2808 numbers, 2 files
+  of 2000): name 'PHC <college> <last 4 digits>', mobile +91..., label 'PlacementHub Colleges'. No network; Sandeep
+  imports at contacts.google.com into the Google account phones 1 + 2 sync with (which account? ask).
+- college_contact_names.py = one name rule for export + cleanup. delete_campaign_messages.py now also deletes chats
+  titled 'PHC ...' (mapped back to the number); Sandeep's own contacts still never touched.
+- Check after import: the sender types the number in 'Start chat'; with a saved contact the suggestion shows the
+  name -> test one live send that it still opens the right chat.
+### 21. RCS restart when sending stops - BUILT 17 Dec 15:48 (user: "continuous monitor, restart if it crashes")
+- Launchers/rcs_watchdog.sh --loop (background, every 5 min). Per phone a keep-running file
+  Launchers/rcs_keep_running/phone1|phone2 ("UNTIL=2026-12-17T22:00 LIMIT=200|100"). Run not running -> restart
+  after 10 min, max 12 restarts per phone per day, then ONE Telegram action; at UNTIL one summary Telegram, file
+  retired, loop ends by itself. Skips at the daily limit 300. Restarts are quiet (RCS_QUIET in both wrappers).
+- After a Mac restart: helper_scripts/rcs_watchdog_start.command. Watches the RUN, not a frozen browser.
+- Phone 1 stops 13:54-14:45: 'Could not find message input text box' (chat did not open in 7 s), also for the
+  test number -> phone 1 side, not the colleges. Wait now 23 s + screenshot no_compose_*.png when it happens.
+- 16:50 ROOT CAUSE phone 1 stops (screenshot no_compose_7249072620_164657.png): after the number is picked it
+  stays as a chip in "To:" on the "New conversation" page and the chat never opens -> no message box -> 3 errors ->
+  stop (also for 9860090620). Phone 1 also showed "Phone battery low - connect to a charger" from 16:26.
+  Fix: recovery inside the 23 s wait (Enter, then Next button, then type + pick again). Backup .bak_20261217_chip.
+  Watchdog restarted phone 1 twice (16:23, 16:38); next restart picks up the fix. Phone 2: no such errors.
+- 17:06 INCIDENT: the 16:50 chat-open recovery pressed Enter while waiting; it hit the previous chat's smart-reply
+  chip and sent "Thanks" to 9470940816 (Vidya Memorial). Recovery removed (wait only, no keys/clicks). Phone 1
+  stopped, watchdog keep file -> phone1.hold (no restarts) until Sandeep says.
+- 17:10 phone 2 check: many phone 2 chats have neither text nor image = the 'no RCS' skips (83 of 107 since 14:19;
+  chat opened, text erased, nothing sent). 9558726558 (sent 17:08): image there + single tick -> phone 2 sends
+  correctly; waiting for the college's phone. Skip rate 83/107 is high (9942924421 was RCS but offline) - later.
+- 17:15 phone 2 checks: 9923430341 (skipped 'no RCS' 17:06) empty = as expected. 9909382170 (Arush Physiotherapy,
+  GPT GURU SENT 09:56, browser OK; skipped 'no RCS' at 08:18 the same morning): image on the phone but "Not sent"
+  -> a real failure the browser did not show. Possible: the number flips between RCS / not RCS (offline), RCS send
+  then fails. Rerun (task 33) must treat "Not sent" as resend; DB has it as sent.
+- 17:15 Sandeep tried to send an image by hand into one of the blank (skipped) chats: "Attachments are not
+  supported in this conversation" -> that college's number has no RCS (SMS only). Confirms the 'no RCS' skip is
+  right for it; the blank chats are colleges that cannot get the poster by RCS at all.
+- 17:20 Sandeep: "complete the entire list, don't stop until I say stop." Watchdog keep files now
+  UNTIL=2027-03-31T23:00 LIMIT=300 for both phones (each run max 10 h, then restarted; 300/day per phone stays).
+  Phone 2: when record 1011+ is done it goes back to the earlier records by itself. STOP = remove
+  Launchers/rcs_keep_running/phone1 + phone2 and stop the runs. Note: the 06:30 cleanup skips while a run is
+  going, so phone 1 chats pile up (Sandeep to say if the phone fills).
+- 17:50 Sandeep: restarting the browser does not help - right. Every restart's 'OK' is only the control copy to
+  9860090620 (saved contact "Sandeep India", existing chat). NEW numbers fail ~2 of 3 since 13:54 (49 failures;
+  phone 2: 0). Phone 1 had ~380 new chats from the web since 14 Dec -> possibly Google throttling new chats to
+  unknown numbers. Per the human-speed rule: phone 1 paused 45 min (keep file -> phone1.hold), one retry 18:34.
+  If it fails the same way: phone 1 rests until tomorrow; Bizathon can go from phone 2 (task 32).
+- 17:57 DECISION (Sandeep): phone 1 STOPPED - new chats do not open from the browser (also after re-check of the
+  pairing, also for 9860090620), although Sandeep can send by hand from the browser. Deep-rooted, no more time on it.
+  Phone 1 schedule unloaded, watchdog keep file removed. Phone 2 does BOTH: GPT GURU to the end of the list, then
+  Bizathon (file rcs_keep_running/phone2_then_bizathon; scheduled_rcs_phone2.sh switches when GPT GURU has 0 left).
+  Open later: why phone 1's browser stopped opening new chats at 13:54.
+- 18:00 Sandeep: phone 2 runs continuously, MORE HUMAN: gap 110-150 s (was 80-100, sms_config.json), number +
+  message typed key by key 60-140 ms, 0.6-1.8 s pause before every click (backups .bak_20261217_human). Restarted
+  18:00 (300, hard stop 600). Watchdog now sends a Telegram when a restart sends nothing to a college in 10 min.
+  When GPT GURU is complete, phone 2 continues with Bizathon by itself.
+- 18:40 gaps of 8 min between SENT messages = 'no RCS' numbers in between (4 skips x ~90 s, mostly typing the
+  318-char text key by key before the RCS check). Fix: RCS label read FIRST, text typed only for RCS chats
+  (skip now ~50 s). Backup .bak_20261217_labelfirst.
+- 18:20 phone 2 now ALSO fails to open new chats ('Could not find message input text box', also for 9860090620) -
+  same symptom as phone 1 since 13:54. Both phones -> Google Messages Web side (UI change or a daily limit on new
+  chats), not one phone. Probe (probe_start_chat.py): 'Start chat' no longer found as a button by role.
+- 19:05 Sandeep: leave phone 2 running at whatever speed (many new chats fail since 18:20; watchdog restarts, max 12
+  per day, Telegram if a restart sends nothing). No more analysis today. Tomorrow: check whether new chats open again.
+### 35. RCS phone 3 = Sandeep's OnePlus 13, 9860090620 (user 2026-12-17) - PREPARED, pairing now
+- Test whether phone performance causes the chats that do not open. sms_config.json sender 3 (backup
+  .bak_20261217_phone3): Chrome, own profile Mumbai_Colleges_RCS/user_data_phone3_oneplus13, label wait 30 s,
+  poster check 120 s, 300/day. Run: rcs_sender_mumbai_colleges.py --live --sender 3 [--campaign ...] --limit N.
+- 9860090620 is also the control number: no control copy when phone 3 sends (no message to itself).
+- 19:10 STARTED on Bizathon from where it stopped (Sandeep). Wrapper Launchers/scheduled_rcs_phone3.sh, log
+  logs/scheduled_rcs_phone3.log, watchdog keep file rcs_keep_running/phone3. Reply scan OFF on phone 3 (personal).
+- 19:12 bug: typing key by key pressed Enter at the line break of the Bizathon text -> 9016424815 (Adamali Mulla
+  Ibrahimji Arts College) got line 1 alone, then the rest, then the full text again on the restart. Fixed: a new
+  line is Shift+Enter. Stopped 1 min, restarted 19:13.
+- 19:17 Sandeep: first college on phone 3 shows text AND image on the phone. Test pace for now: gap 60-90 s
+  (rule floor), no 45 s text-status wait. Decide pace + which phone after the test.
+- 19:25 test over, phone 3 STOPPED (Sandeep): same results as phones 1 + 2 except speed (blank chats = 'no RCS'
+  skips). Keep file removed. Gap still 60-90 s in sms_config.json (phone 2 uses it too) - Sandeep decides pace.
+- 19:27 Sandeep: phone 2 runs 24 hours (watchdog). Gap stays 60-90 s random (60 s floor); the time per sent
+  message is 8-10 min anyway (skips + slow chats). Quiet hours at night: offered, not chosen -> 24 h.
+### 36. Twitter: delete all tweets of the "Bangles 65" account (jain35 login) - ONE-TIME (user 2026-12-17)
+- Keep 10 tweets about InternSafar / internships, each from a DIFFERENT date; delete everything else (posts,
+  replies, reposts). One-time script, not scheduled. Dry run first, then live; human pace; stop on any X block.
+- Script: Twitter_Campaigns/Python_Scripts/delete_tweets_once.py (written 17 Dec, compiled, NOT run).
+  `--handle <x>` (dry run) then `--live`; campaign Firefox profile; stops unless logged in as --handle; keeps the
+  newest InternSafar/internship tweet of each of 10 different dates; deletes own posts + replies, undoes reposts;
+  other people's tweets never touched; max 400 actions / 180 min per run; stops on any X rate limit / block.
+- Sandeep: same account + browser as the InternSafar internship tweets (colleges / CMs / MPs / MLAs) -> no handle
+  needed; the script works on the account logged in to the campaign Firefox. Run: `python3 delete_tweets_once.py`
+  (dry run), then `--live`. Not run yet.
+- 17 Dec 22:59 task 36 RUN: @bangles65 (Internsafar). X dropped its test ids - script reads text/links now.
+  55 deleted so far over 4 passes, 2 kept (8 + 9 Dec; only 2 InternSafar/internship tweets on different dates
+  exist). Older tweets keep appearing (back to 19 Nov) -> delete_tweets_loop_once.sh runs pass after pass until
+  nothing is left / X block / 05:30, then closes the campaign Firefox. Log logs/delete_tweets_loop_once.log.
+- 22:44 Sandeep: ALL RCS STOPPED (watchdog off, phone 2 schedule unloaded). 22:59: all 29 paused schedules loaded
+  again (regular jobs back); one-time resume jobs removed.
+### 38. Telegram "joined Telegram" cleanup: ONE long run in the free RCS slot (user 2026-12-17)
+- RCS is stopped, so its 13:00 slot is free: one-time run 18 Dec 13:00, hard stop 180 min (daily 22:00 run stays
+  10 min). Own Firefox profile (Marionette 2834) on Telegram Web only; nothing else uses Telegram Web. Other jobs in
+  13:00-16:00 are other sites/browsers (Workday 13:30 Chrome, Naukri 15:30). One-time launchd removes itself.
+- 18 Dec: the 13:00 one-time run deleted 0 - the script was broken by Telegram Web changes: (1) a search panel left
+  open hid the chat list, (2) the list is virtual (~1300 chats) and the script jumped to the end, skipping everything,
+  (3) the chat header moved (hidden duplicate .topbar). Fixed in cleanup_joined.py (backup .bak_20261218): closes
+  search, uses the All folder, scrolls one screen at a time from the top, reads the visible header. Dry run found 134
+  in 4 min. Long run (180 min) started 17:22 by hand, deleting. Daily 22:00 run uses the same fixed script.
+- 18 Dec 00:15 task 36 DONE: 68 more deleted (loop of 7 passes, total ~123 deleted), 2 kept (8 + 9 Dec) - only 2
+  InternSafar/internship tweets on different dates existed, so not 10. Campaign Firefox closed.
+### 39. Twitter: InternSafar as REPLIES to tweets of major personalities (user 2026-12-18) - DESIGN, not built
+- User 18 Dec 18:25: PAUSE the InternSafar tweet runs (06:00 + 12:30 unloaded; list
+  Launchers/paused_internsafar_tweets_20261218.txt). Complaint tweets 22:15 keep running.
+- New approach, like the Instagram college comments: pick a recent tweet by a major personality, mainly political
+  leaders (CMs: handles/india_28_state_chief_ministers_x_handles.csv, MPs/MLAs: mp_mla_x_handles_2026-10-18.csv,
+  govt handles), and post the InternSafar message as a reply under it. Open points asked: replies per day,
+  which leaders first, relevance to the tweet, link or not.
+- Sandeep 18 Dec: ONLY MPs + MLAs first (mp_mla handle list). Reply = 1) praise their stance, align with whatever
+  the tweet is about; 2) next paragraph: InternSafar. Written by DeepSeek. Later: same for sports / film
+  celebrities. Account = @bangles65 campaign Firefox.
+- Sandeep 18 Dec: NO website in the replies - only the word "InternSafar" (option 2). Proposed: ~10 replies a day,
+  one reply per MP per 7 days; dry run first.
+- Sandeep 18 Dec (all confirmed): 10 replies a day = 5 in the 06:00 + 5 in the 12:30 slot (the paused InternSafar
+  slots); one reply per MP per 7 days; skip condolence / death / accident / disaster, attacks on parties or people,
+  religious / communal, court / allegations; reply ALWAYS in English whatever the tweet language; only tweets of the
+  last 2 days; InternSafar last, wording different every time (DeepSeek); NO Telegram unless something FAILS.
+### 40. Complaint tweets: one more PMC topic (user 2026-12-18) - DONE 18:29
+- post_msedcl_complaint.py TOPICS (msedcl, pmc = Hadapsar station roads, mygate): add a second PMC complaint, same
+  22:15 run, same @AppKiAawaz Brave, DeepSeek + date. Asked Sandeep: subject, place, which handles.
+- Topic `pmc_parking`: parking / vehicle encroachment at the Hadapsar station crossroad, narrow, deadlock when two
+  cars cross. @PMCPune @CPPuneCity. DeepSeek redrafts every post (user). Dry run OK. First post tonight 22:15.
+### 41. Telegram: delete every chat named "Deleted Account" (user 2026-12-18)
+- Any chat whose name is exactly "Deleted Account" (the person deleted their Telegram), whatever is inside it.
+  Same script cleanup_joined.py with --deleted-accounts, same Firefox (port 2834), human pace, "Delete for me".
+- Not while the long joined-chat run (until ~20:22) uses that Firefox: one-time run straight after it.
+- 19 Dec Sandeep: run the "Deleted Account" cleanup NOW in a PARALLEL browser (Telegram is not a limit):
+  second Firefox profile firefox_profile_2 (copy of the logged-in one), Marionette 2835, --profile/--port options.
+- 19 Dec Sandeep: use Microsoft Edge instead (free since RCS stopped): own profile
+  Telegram_Joined_Cleanup/edge_profile (NOT phone 2's RCS Edge profile), debug port 9241, Telegram Web QR scanned once.
+  Deleted Account route to build: chat list right-click -> Delete -> confirm. firefox_profile_2 test copy can go.
+- 19 Dec 11:56 Edge LONG RUN started: Telegram_Joined_Cleanup/delete_deleted_accounts_edge.py (Playwright over CDP,
+  port 9241): list right-click -> Delete Chat -> Delete. Test 3/3 deleted. Up to 10 h; log logs/edge_deleted_*.log.
+  Firefox joined-chat loop (cleanup_until_done.sh) runs in parallel until 05:10.
+- 12:05 Sandeep: restart browsers every hour (RAM). Edge now edge_until_done.sh: 55-min passes, Edge closed + fresh
+  each pass, ends at 2 empty passes or 05:10. Firefox loop already starts a fresh Firefox every pass (~30 min
+  delete + check). First Edge long run had deleted 17 before the switch.
+- 18 Dec 17:22-18:50 long run deleted 142 joined chats, then stalled from 18:43: the Telegram Web session went bad
+  (chats / menus stopped responding). Fixes: open chats by #peer-id, menu text by textContent, the open chat's own
+  menu, no stale marks; a FRESH Firefox per pass. --deleted-accounts mode added (task 41).
+- 19:47 Telegram/cleanup_until_done.sh running overnight (Sandeep: verify + rerun until done): pass (30 min) ->
+  dry-run check of the whole list -> next pass, until the check finds 0; then the same for "Deleted Account".
+  2 passes with 0 deleted while chats remain -> one failure Telegram, stop. Ends 05:10. Daily 22:00 run skips while
+  it runs. Log Telegram_Joined_Cleanup/logs/cleanup_until_done.log. Sandeep checks the account in the morning.
+- Instagram (Sandeep 18 Dec): comments keep running (05:20 + 22:30, 0 DMs); the DM run (21:00) is not loaded = paused.
+### 42. Telegram for job-application runs: ONLY "N submitted, M failed" (user 2026-12-18)
+- No company names, no job titles, no details (not even in brief). Details stay in the separate major / minor
+  failure report (09:00). Applies to every job-application run (ATS, portals, LinkedIn, Naukri).
+- DONE 18 Dec: ADP / Breezy / Job portals / Guest ATS wrappers count submitted + failed from apply_results.jsonl
+  since the run start (Launchers/job_counts.py; failed = failed, needs_review, stuck, unconfirmed); Workday pipeline
+  sends "Workday: N submitted, M failed"; per-portal messages with job titles removed. Safety net in
+  shared/ntfy_gate.py job_short(): every job-application message becomes "<source>: N submitted, M failed", no body;
+  LinkedIn per-wave messages dropped (cycle total kept). LinkedIn + Naukri do not count failed applications ->
+  they show 0 failed (their failures are in the failure report). Skipped / crash messages unchanged.
+### 43. Email campaign 8: GPT GURU long invitation to colleges, 10,000 (user 2026-12-18)
+- Text given by Sandeep (subject "An Invitation to [College Name] - GPT Guru: The AI Problem-Solving Contest"),
+  poster attached, test email to Sandeep first, first campaign email BCC csgorama@gmail.com, 10,000 per run.
+  Same setup as campaign_7 (send_emails.py, faculty_emails.db). Sandeep runs it himself (command given).
+- READY 18 Dec: campaign_8 in mail_config.json (backup .bak_20261218), template templates/campaign_8/email_draft.html
+  (Sandeep's text, {College} placeholder, unsubscribe line), poster attached, reply-to support@placementhub.online,
+  tracking email_sent_campaign_8, exclude_tables = email_sent_campaign_7 (the 5,000 colleges that already got GPT GURU
+  are skipped; new option in send_emails.py, backup .bak_20261218), monitor_email csgorama = first email BCC.
+  Test sent to csgorama@gmail.com (id 9d1dc15f...). Launcher Run_Colleges_Campaign8_GPTGuru_10000.command.
+- 18 Dec 22:15 complaint run: MSEDCL posted, PMC / PMC parking / MyGate FAILED "box holds 0 chars": the script
+  found X's composer while the home page was still re-rendering and typed into the replaced (dead) box. Fixed
+  (always reload home + settle, type into the live box, one retry; backup .bak_20261218b). The 3 posted by hand run
+  22:37-22:44. Nothing to do with the account or the wording.
+### 44. Telegram for job RESPONSES (rejections / confirmations): numbers only (user 2026-12-18)
+- The responses Telegram lists every rejection and application; Sandeep wants only the counts (e.g. "Job responses:
+  N rejections, M confirmations"). Action items (replies needed) stay.
+- DONE 18 Dec: handle_responses.py (backup .bak_20261218) summary = one count line for rejections / confirmations /
+  incomplete / verification codes; names listed ONLY under "ACTION -" (interviews, recruiter questions,
+  questionnaires). "Not worth your time" = count only. Interview / recruiter alerts with the draft unchanged.
+- 19 Dec Sandeep: Naukri finish EMAIL off for jain35 (Sandeep) only; Milind + Gomathy keep it
+  (scheduled_naukri.sh, backup .bak_20261219). Telegram count unchanged.
+- 19 Dec 11:45 Sandeep: job-application schedules PAUSED for today only (14 plists, same list as 17 Dec), back 20 Dec
+  00:05 (resume_job_schedules.sh, one-time com.sandeep.resume.jobs.once). Telegram cleanups get a long run.
+### 45. Daily cleanup of BROWSER caches in every automation profile (user 2026-12-19)
+- Browser profiles (Firefox / Chrome / Edge / Brave) grow with cache; clean the cache folders daily so storage does
+  not fill. Logins / sessions (cookies, IndexedDB, Local Storage) must stay. Only when that browser is not running.
+- Already existed: Launchers/cleanup_caches.py daily 04:00 cleans browser-profile caches in every folder (freed
+  1.4 GB today) but SKIPS a profile whose browser is open. 19 Dec fixes: (1) second run 15:00 (same plist,
+  com.sandeep.cleanup.caches.daily0400) for profiles skipped at 04:00; (2) scheduled_naukri_external.sh closes the
+  jain35 Naukri Firefox at the end (3.8 GB profile, skipped 3 days running); (3) the Telegram Firefox + Edge loops
+  clean their own profile cache at every hourly browser restart (from their next start). README table: 04:00+15:00.
+- 19 Dec 12:20 Sandeep: Telegram cleanups run as long as there is work: 05:10 limit removed from both loops
+  (Firefox cleanup_until_done.sh, Edge edge_until_done.sh), restarted 12:20. Instagram (05:20, 22:30) + X complaint
+  tweets (22:15) PAUSED for today (Launchers/paused_other_schedules_20261219.txt), back 20 Dec 00:05 with the job
+  schedules (resume_job_schedules.sh). X InternSafar slots were already paused; MP replies not loaded.
+- 19 Dec 13:02 Edge loop stopped by mistake: the 12:23 pass deleted 100, then crashed after a page reload without
+  its "DONE" line; the loop read that as 0 and, with the cut-short 12:20 pass also 0, decided "none left". Fixed
+  (backups .bak_20261219): page errors caught + one reload (pass never ends silently), DONE line reports "found";
+  the loop counts deletions from the per-chat log and stops only after 2 COMPLETE passes that found none; 3 passes
+  that find chats but delete none -> one failure Telegram. Restarted 13:12, deleting again.
+### 46. Push all projects to GitHub (user 2026-12-19) - WAITING for repo details
+- 20 Dec (user): repo https://github.com/csgorama-ai/test, PUBLIC, backup of ALL projects; copying is fine.
+  Git 2.50.1 present; gh 2.108.0 installed. Waiting: Sandeep runs `gh auth login`; answers on data / keys / others' data.
+  Scan: 21 browser profiles, 1491 db, 294 csv/xlsx/jsonl, 107 docx/pdf, 89 credential-like files, 8 files with keys.
+  Plan: code-only allow-list copy (staging folder) -> push; live folders untouched; no profiles / data / logs.
+- 20 Dec: gh logged in as csgorama-ai (via CSG-MM Chrome, Profile 7). Backup repo /Volumes/Seagate/GitHub_Backup
+  (git init, remote origin = csgorama-ai/test, local user + gh credential helper; global git config untouched).
+  NOTHING pushed. Waiting on: public/private, key placeholders OK?, Gomathy/Milind/Amatullah projects.
+- 20 Dec (user): PUBLIC; personal details OK (incl. Gomathy / Milind / Amatullah); NEVER keys, passwords,
+  credentials. NO redacted copy (wrong practice). Keep every sensitive value OUTSIDE the scripts (move it out where
+  needed) and use .gitignore. Separate project per Mac project. Partial copy /Volumes/Seagate/GitHub_Backup to be
+  deleted by Sandeep (rm -rf blocked by his permission rule).
+- 20 Dec (user): EVERYTHING on the Seagate disk to GitHub (only keys / passwords / credentials out).
+  Repo = /Volumes/Seagate (.git there), rules = /Volumes/Seagate/.gitignore only (projects' own .gitignore not used).
+  7 nested .git renamed .git_local_history (kept, not uploaded). Naukri passwords moved out of naukri_config.json
+  + test script into naukri_credentials.json (Naukri_37 via CRM/Configs, Gomathy, Amatullah, Milind, ATS/JobPortals
+  loaders merge it; verified same login). Backups *.bak_20261220_cred. Saved logged-in pages left out (tokens).
+  Script: Launchers/github_backup/backup_seagate_to_github.py (gitleaks gate, commit per project, parts <1.5 GB).
+  First upload started 20 Dec ~15:40. After it: delete GitHub_Backup (user OK) + old backup_to_github.py.
+- Sandeep gives the repository; agent sets up git. Must NOT push secrets (keys, tokens, passwords, mail configs),
+  browser profiles (cookies = logins), databases / contact lists, logs, screenshots, CVs. Private repos.
+- Sandeep 19 Dec: ONE repository for all projects, PUBLIC for now. -> stricter: also scan the CODE for personal data
+  (his phone numbers, emails, birth date, home address / society name, family names, account handles) and show the
+  findings before any push. Waiting for the repository URL + access (token typed in Terminal, never in chat).
+### 47. Telegram: delete the OLDEST chats from the bottom of the list, whatever they are (user 2026-12-19)
+- Sandeep accepts the risk: in Edge, scroll to the very bottom (oldest chats), delete upwards; Telegram message
+  after every 100; HARD STOP at 500, then he decides. Replaces the Edge "Deleted Account" loop for now.
+- Kept anyway (agent's guard): Saved Messages, Archived Chats, pinned chats, the alert bot SandeepMacbookAlerts,
+  BotFather, Telegram official. "Delete for me" only (no "also delete for the other person").
+- 15:10 live: delete_oldest_edge.py (groups / channels too: "Delete Group" / "Leave"). Sandeep: FASTER for Telegram
+  (exception to the human-speed rule): 1.5-3 s between deletions, 0.2-0.5 s before clicks; stops at once on a
+  Telegram rate limit. Telegram at 100 / 200 ... , hard stop 500 (5 done before the restart -> --max 495).
+- Sandeep: channels may be deleted but leave them (at most ~15) - script keeps skipping "Delete Channel".
+- 15:14 the run died when a page reload itself crashed (33 deleted). Fixed: reconnect + retry the reload 3 times.
+  Restarted 16:51 with --max 467 (500 in total).
+- Firefox joined-chat loop FINISHED 16:48: 251 deleted today in that loop; the check finds 1 chat left (no name) that
+  cannot be deleted -> stopped as stuck (one failure Telegram), Firefox closed. Joined-chat cleanup = done.
+### 48. Telegram: delete UNANSWERED private chats, in Firefox, from the top (user 2026-12-19)
+- People pinged Sandeep and he never replied: private chats with 1-5 messages from them and NONE from him ->
+  delete. Groups and channels ignored. Kept: Saved Messages, pinned, bots / alert bot, Telegram, BotFather.
+- 17:14 RUNNING: cleanup_joined.py --unanswered (Firefox), loop unanswered_until_done.sh (50-min passes, fresh
+  Firefox + cache each pass, kept chats remembered in logs/unanswered_kept.txt, ends at 2 empty passes).
+  Dry run OK (Hoyt Ritchie = would delete; Tanvi Jain / Voicy / Keepa kept). Faster pace (1.5-3 s).
+- Edge oldest run: fixed to move up past kept chats (channels) instead of stopping; restarted 17:08, --max 433.
+- 19 Dec 19:22 Sandeep: "delete movie channel" + "delete Books channels": folder "Books /Movie" had 5; deleted
+  Startup Movies, Tanvi's Books, Digital Business Books (Edge, delete_folder_edge.py --folder Books --only books|movie).
+  Left: Innovation links, Digital Business Presentations (not books / movies).
+- 19 Dec 20:15 Sandeep: delete everything starting with "NIOS": folder "NIOS" = 3 NIOS ... Payment Audit chats +
+  3 Deleted Account -> deleted in Edge (delete_folder_edge.py --folder NIOS). Edge oldest run (248) restarted after.
+- 19 Dec 20:55 Telegram cleanup DONE (Sandeep): oldest-chats run reached its 500 limit (252 + 248); unanswered
+  chats finished 20:01 (21 deleted); movie channels deleted (Martial Arts, SciFi, Classic Movies + Startup Movies
+  earlier). Both Telegram browsers (Edge + Firefox) closed. All 17 paused schedules LOADED again now (14 job
+  applications + Instagram 05:20 / 22:30 + complaint tweets 22:15); one-time resume job removed.
+  Still OFF on purpose: RCS (phones 1 + 2), InternSafar tweets 06:00 / 12:30 (MP replies not approved yet).
+### 49. More Instagram comments (double) via extra runs; ATS jobs get hard stops (user 2026-12-20)
+- Option 2 (extra runs, no clash) + "reduce the time of ATS jobs, put a hard stop" (= task 17, 30 min each).
+- DONE 20 Dec: 30-min hard stops: Workday (hard_stop.sh), ADP apply (APPLY_MINUTES 30, follow-up 15), Breezy apply
+  (30), guest ATS apply (30, moved 19:45 -> 18:40). New Instagram runs 14:05 (deadline 15:25, up to 6 each) and
+  19:15 (deadline 21:10, up to 7 each). Expected ~ +10-12 comments per account a day (16 -> ~27); deadlines cut a
+  run short when the slot is used up. Check the first runs (14:05 / 19:15) for clashes. Task 17 = done.
+### 50. Instagram: post certificates from a folder on @internsafar2026 (user 2026-12-20)
+- Sandeep: post ALL certificates from iLEAD_participantsandWinners.zip; folders on Seagate:
+  Instagram_Certificates/input -> processed after posting. PlacementHub Official account not set up -> InternSafar for now.
+- Script takes certificate images from a folder and posts them on the InternSafar Instagram account.
+- 20 Dec 13:37: live run, 9 certificates (one restart after the tab handle was lost at #6).
+- 20 Dec (user): must run WITHOUT agent supervision next time; restart the browser for each post.
+  -> fresh Brave per post, unclear result -> needs_check/ (no repost), block cool-down file, logged-out /
+  block / failure -> Telegram action item, per-run cap, double-click launcher.
+- 20 Dec 14:15: DONE. 9/9 posted, profile shows 10 posts (9 certificates + 1 older), no duplicates.
+  Unattended version built + tested (dry run + live Tanvir): Instagram_Certificates/Post_Certificates.command.
+  Fixed: pkill pattern needed '--' (Brave was never closed before). Holds shared/ig_run.lock while running.
+  User 20 Dec: ON DEMAND only (no schedule, no auto-run). Double-click Post_Certificates.command when needed.
+### 51. Instagram: add a 3rd account "PlacementHub Official" to the college comments (user 2026-12-20) - DETAILS ASKED
+### 37. RCS: numbers that never get the message = failed, excluded from later campaigns (user 2026-12-17)
+- A number where the message / image did not reach the college (no delivery, even without a "Not sent" note) means
+  no working RCS -> treat as failed, add to failed_numbers, so the next campaign skips it and runs much faster.
+- To build after task 36. Source of truth = ticks (double tick = delivered), checked some time after sending.
+### 32. RCS: send Bizathon from phone 2 too, alongside GPT GURU (user 2026-12-17, LATER)
+- Phone 2 (8275472153) delivers properly. Alternative to try later: while phone 2 sends GPT GURU, it also sends
+  Bizathon (to the same colleges / in the same run). Design after the phone 1 long run is checked.
+
+## Pending (in order)
+### 27. RCS: on-demand RERUN script for the last 20 numbers (user 2026-12-17) - BUILT, first run pending
+- Separate script, run BY HAND for now (no schedule). Per phone + campaign, the last 20 numbers attempted today:
+  open the chat; if the message text is missing or the image is missing (incl. numbers skipped as "no RCS" - the
+  slow-RCS-label case), send the missing message and/or image again. Still RCS only: a chat that stays "Text
+  message" after a longer wait is left. Numbers that get through are marked sent and taken off the block list.
+- Run only when that phone's own campaign run is NOT running (one browser per phone profile).
+- 17 Dec 11:45: BUILT (`--rerun` mode + launchers 5 / 6 in Mumbai_Colleges_RCS/launchers). Not run yet: both phones'
+  campaign runs are going (11:21 / 11:36). First run by hand after they finish.
+### 0d. Bayt CV completion (approved by Sandeep 2026-12-14 03:10)
+- Fill on the Bayt CV page: target job Programme Director / Head of Delivery; locations UAE, Saudi Arabia, Qatar, India;
+  career level Management; nationality Indian; languages English, Hindi; skills programme management, delivery, PMO,
+  transformation; birth date 1966-05-24 (confirmed 2026-12-14); full work history from the CV (only the latest job is
+  there now). (Restored 2026-12-14 19:45: it had been dropped from this list by mistake.)
+### 5. DeepSeek help when a script meets something unexpected (added 2026-12-15) - ANALYSIS FIRST
+- Idea (user): while a script runs, if it hits something it is not prepared for (an unknown page, popup, question,
+  error or layout change), it asks DeepSeek for help instead of failing.
+- User rule: do NOT start building this. First an analysis for Sandeep to review and approve: which scripts and which
+  unexpected cases (from the failure reports and logs), what DeepSeek would get (screenshot / page text / error) and
+  may do (suggest only, or act), limits and safety (never submit or send on a guess, human-speed rules, cost),
+  and what already exists (e.g. `ATS/shared/llm_answer.py` answers form questions). Build only after approval.
+### 6. Instagram: double the comments, 20 per account instead of 10 (added 2026-12-16) - PARTLY DONE
+- 16 Dec: evening run 22:30 added, 6 per account (hard stop 00:10), from 17 Dec = 16 per account a day. For the full
+  20, Sandeep to decide: move the 00:15 Naukri external run later (e.g. 01:25) so the evening slot is ~150 min.
+- User: double the daily Instagram comments, without running into the next job's window.
+- Timing (05:20 run, last 4 days): @jain35 10 comments = 61-67 min; @internsafar2026 10 comments = 77-89 min; together
+  about 2 h 30 min incl. the 90 s gap, i.e. 05:20 -> about 07:50. Hard stop today: 08:25 (next: 08:00 RCS / email check,
+  08:30 Naukri; LinkedIn 07:00 waits for Instagram). 20 each = about 5 h, so it does NOT fit in the 05:20 window.
+- Options to decide: (a) a second Instagram run in a free window (10 more per account), e.g. 22:30-00:10 (after the
+  22:15 complaint tweets, before 00:15 Naukri), so the 05:20 run stays as it is; (b) start earlier - not possible,
+  02:00 / 03:00 / 04:30 pulls use the night; (c) shorter pauses - no (human-speed rule).
+- Also check before raising: "comments limited" counts and blocks over the last days (16 Dec: no block; 6 "comments
+  limited" on @internsafar2026), and the Brave crash below (fix first, otherwise the extra run crashes too).
+### 7. Brave crash (Instagram @internsafar2026 16 Dec 06:37, @AppKiAawaz 15 Dec 17:39, @internsafar2026 14 Dec 07:45)
+- Found 2026-12-16 from Brave's crash dumps (`~/Library/Application Support/BraveSoftware/Brave-Browser/Crashpad/
+  completed`): all three are the MAIN browser process, same crash each time (EXC_BAD_ACCESS, null pointer), and all three
+  profiles were on the Seagate (exFAT) disk. The @AppKiAawaz crashes stopped after its profile moved to the internal disk.
+- Done 16 Dec: profile moved to the internal disk. Open: report a browser crash as a failure (the 16 Dec summary
+  said "1 comment - OK"); watch the 17 Dec 05:20 run.
+### 8. RCS: second poster from a second phone, 8275472153 (Edge) - added 2026-12-16
+- Done: Edge pairing launcher `Mumbai_Colleges_RCS/launchers/1b_Pair_Google_Messages_8275472153_Edge.command`.
+- 16 Dec: paired; poster test to 9860090620 sent OK (Edge, `--sender 2 --campaign gpt_guru_2027`).
+- 16 Dec: SCHEDULED, image only. TRIAL from 17 Dec: both phones together, phone 2 at 08:15 / 13:15 / 18:15 (15 min
+  after phone 1), 100 a run, 300 a day; sends kept in each other's gaps (`[Sync]`, off: RCS_NO_SYNC=1).
+  17 Dec: compare both phones' results per run, then Sandeep decides.
+- Later: text with the image? (draft in CAMPAIGNS); cleanup of phone 2's chats; ignore network senders in replies.
+- (old) Waiting for Sandeep: message text (draft in the sender's CAMPAIGNS);
+  recipients (same list as Bizathon, or only colleges not reached); how many a day and when.
+- Then: sender entry in `sms_config.json` (slow phone: longer UI waits, 60-120 s between messages), launchers, a time
+  slot that never overlaps phone 1, README schedule table.
+- 16 Dec: phone 1 failures fixed (phone unreachable; technical errors no longer block numbers; 773 unblocked; run
+  stops after 3 technical errors); 10-message test OK; pace 80-100 s (random) on both phones. Sandeep: phones on the charger.
+  Open: the 18:00 silent hang (no error for 2 h) - watch the next runs.
+### 4. Reminders for Sandeep
+- Zips at the disk root: deleted by Sandeep (2026-12-14). `_staging_instagram`: Sandeep checks it.
+  `_staging_milind_inbox`: secrets not important (Sandeep) - leave.
+
+## Waiting for Sandeep
+- NVIDIA keys: all tried keys fail to call models (403 / 404; listing works) - probably credits used up. New keys or
+  accept DeepSeek (+ date) for now.
+
+## Running in the background (check now and then)
+- Instagram (user 2026-12-14 19:50): new accounts PARKED; watch the existing 05:20 run (jain35 Firefox + internsafar
+  Brave) for a couple of days - comments posted, captcha / "comments limited" / blocks - then Sandeep decides.
+  Log: `Launchers/logs/scheduled_instagram.log`. Report on 16 Dec.
+- PMC Hadapsar-roads tweet (user 2026-12-16): first one posts by itself once no job runs (waiter, log
+  `Launchers/logs/manual_pmc_20261216.log`); daily after MSEDCL at 22:15 from 16 Dec.
+- MSEDCL complaint tweet (@AppKiAawaz, Brave): first scheduled run 16 Dec 22:15. Check
+  `Launchers/logs/scheduled_msedcl_tweet.log` and the tweet on 17 Dec (box clearing + season rules fixed 15 Dec).
+- RCS Bizathon: 3 runs a day (08:00 / 13:00 / 18:00) + cleanup 06:30. Check the first cleanup on 15 Dec
+  (`Launchers/logs/scheduled_rcs_cleanup.log`).
+- Telegram joined-chat cleanup: daily 22:00, 10 min.
+- Internship email campaign_4 (started by Sandeep 12 Dec 17:07 in his Terminal).
+
+## Done
+- 2026-12-17 RCS GPT GURU text: register by email to support@placementhub.online by 2 Jan 2027; registration and
+  participation completely free.
+- 2026-12-17 RCS GPT GURU (phone 2): text + poster from the next run (was image only).
+- 2026-12-17 RCS: report + replies emails off; college replies -> one Telegram action line (network senders ignored).
+- 2026-12-17 Gmail archiver DONE + scheduled daily 21:30 (`gmail.archive.daily2130`): AI per mail (3 random NVIDIA keys
+  -> DeepSeek), received + rejections -> label ApplicationReceived + archived. Backlog run: 381 archived (190 received,
+  191 rejections), 32 kept in the Inbox.
+- 2026-12-17 Naukri hard stops: Milind 60 min, Gomathy 60 min, Sandeep / jain35 (08:30) 75 min (stops the run + its Firefox; summary email still sent).
+  First: Gomathy 17 Dec 15:30, Milind 18 Dec 15:30.
+- 2026-12-17 Naukri Gomathy and Milind: one slot (15:30), alternating days - Gomathy 17, 19 Dec ...; Milind 18, 20 Dec
+  ... (never the same day). Gomathy moved from 10:30. Tested to 1 Jan.
+- 2026-12-16 Complaint tweets: MyGate feature request added (3rd topic, @MyGate_com, DeepSeek + date); one
+  Telegram per run with the number posted ("N posted, M failed").
+- 2026-12-16 Investor scrape FINISHED (46 countries); summary sent to Telegram in 6 messages (overview + 10
+  countries each). Outreach list: 709 organisations, 918 addresses. Open for Sandeep: when / with which message to email it.
+- 2026-12-16 Naukri Milind (15:30) and Gomathy (10:30) moved to EVERY OTHER DAY (`scheduled_naukri.sh`,
+  `ALTERNATE_DAYS`): both ran 16 Dec -> next 18 Dec, 20 Dec ... Sandeep (08:30) stays daily. Tested to 2 Jan.
+- 2026-12-16 Twitter InternSafar: rotation of 50 distinct NVIDIA-made wordings (wording_rotation.py), wraps after 50.
+- 2026-12-16 X / Twitter InternSafar campaign fixed (new X composer); 3 live tweets posted OK. Telegram rule:
+  actions + run status only; routine messages trimmed (Instagram, RCS, Twitter, complaint tweets, failure report).
+- 2026-12-16 @internsafar2026 Brave profile moved to the internal disk (`~/Downloads/Claudes/Instagram_Internsafar/
+  brave_profile`, login kept; old copy `brave_profile_internsafar_OLD_20261216` on Seagate). Cache cleanup: engine
+  `Launchers/cleanup_caches.py`, `Cleanup_Cache_Temp.command` in all 67 project folders, daily 04:00 for both disks.
+- 2026-12-15 23:25 Instagram @jain35 one-time run: 10 comments posted; job removed itself. Alert wording: no short
+  forms, account named in every Instagram alert, per-account summary, plain job names in the failure report.
+- 2026-12-14 19:45 Instagram multi-account plan DROPPED (user: the new account hits a captcha). Daily 05:20 run
+  stays: jain35 (Firefox) + internsafar2026 (Brave). `config/instagram_accounts.json` kept for reference only.
+- 2026-12-14 19:30 Telegram_Joined_Cleanup (task 5): Telegram Web in its own Firefox (QR login once), deletes only
+  chats with the 'joined Telegram' notice and no real message; test deleted 5 (confirmed gone by Sandeep too);
+  daily 22:00, 10 min (user, was 5).
+- 2026-12-14 19:00 RCS cleanup: delete_campaign_messages.py (campaign chats only, since 14 Dec) scheduled 06:30 the day
+  after a campaign day; dry run: 231 campaign chats found, nothing else touched. DeepSeek checked: all 3 key files have
+  a key, test call HTTP 200. Chrome restart at ~18:40 closed the campaign browser -> 35 false failures undone; the
+  sender now stops (marks nothing) when the browser is closed.
+- 2026-12-14 RCS: 300 a day as 3 runs of 100 at 08:00, 13:00, 18:00 (user; was 400 / 4 runs).
+- 2026-12-14 18:00 RCS gap 45-90 s (user; was 60-150 s) so 100 per run fits the 3.5 h slot.
+- 2026-12-14 17:55 RCS: RCS-only rule (no-RCS chats skipped), table failed_numbers (never retried in any campaign;
+  514 backfilled), 400 a day as 4 scheduled runs of 100 (07/11/15/19, hard stop 210 min). Day 1: 100 sent,
+  105 no RCS, 24 failed.
+- 2026-12-14 04:55 Mumbai_Colleges_RCS ported to the Mac (`/Volumes/Seagate/Claudes/Mumbai_Colleges_RCS`): paired with
+  7249072620, message shortened, poster sent as the next message; test to 9860090620 delivered text + poster.
+  README + central README. Live send only when Sandeep asks.
+- 2026-12-14 03:25 Bayt 'Before you apply - you do not meet one or more requirements': now clicks 'I understand
+  and want to apply anyway' and applies (user). 'Residents only' boxes stay skipped (no apply option).
+- 2026-12-14 03:20 Bayt mobile number verified (Sandeep entered the SMS code); dry run confirms Easy Apply
+  goes straight to the form now (dry_run_ok). Script: JobPortals/bayt_verify_mobile.py (one-time).
+- 2026-12-14 00:55 Task 7 (README findings): geckodriver 'status -9' at start (2 cases ever) -> one retry after 10 s
+  in scripts/ig_mac_firefox.py attach() and JobPortals/naukri_external_links.py. Inbox Hiring Emailer moved 16:30 ->
+  21:15 (it waited 180 min behind Workday/ADP/Breezy every day). WhatsApp 'no new messages' notice no longer sent.
+  Breezy checked: healthy (188 applied; failures = one-off click timeouts; resume issue = one employer). Phenom: all
+  problem rows were 12 Dec build-time dry runs; 11 of 11 live applied.
+- 2026-12-14 00:35 JobPortals: Hiredly name ('jainsandeep729' kept), phone (+60 country stuck) and
+  Nationality (type-ahead not chosen) fixed in apply_portal.py -> dry run clean. Bayt never ran ('no time left'):
+  run 30 min, order naukrigulf 10 / bayt 8 / hiredly 8. Bayt 'For <country> residents only' = skipped (not
+  failed); Bayt mobile verification = stop with reason (waiting for Sandeep).
+- 2026-12-14 00:40 READMEs (task 3): ADP, BreezyHR, Phenom, Teamtailor, Manatal, JobPortals, EmailActions,
+  Instagram_College_Comments, Instagram_Automation, Excis, WhatsApp_New_Message_Alerts, Inbox Hiring Emailer,
+  Launchers, ATS/shared, Claudes/shared. Central README updated.
+- 2026-12-14 00:05 ADP fixes (task 2), `ADP/02_Apply_Jobs/apply_adp_job.py` (backup .bak_20261213):
+  Phone Type / Country / State now picked with a real mouse click on the visible list (the hidden copies refused
+  clicks); resume upload via the Documents arrow icon / file picker; step change detected by step name + field
+  labels (empty headings made it stop at step 3); abroad answers now used (salary USD 100,000; 'Anticipated
+  Salary/Pay Rate' added to answers.json). Dry run Auro Hotels: dry_run_ok (all steps, nothing submitted).
+  ADP 'Tasks' mails: the same unfinished application, now resumed and completed from the job page.
+- 2026-12-13 23:45 Bayt education (task 0c): the old wizard save never reached the CV (CV 37%, no education).
+  New `JobPortals/bayt_profile.py --cv-education` adds it on the CV page; verified after reload (CV now 48%).
+  ResponseHandler: new kind `profile` for Bayt / NaukriGulf / Hiredly profile nudges (once a week per portal).
+- 2026-12-13 Eligibility check (task 0): `ATS/shared/eligibility.py`, wired into ResponseHandler + ADP follow-up.
+  Backlog: 59 jobs checked, 58 not eligible (on-site US / Canada / EU, no sponsorship; many not relevant), 1 unclear;
+  only Talent500 Zurich (Hyderabad) eligible (Sandeep handles it). Telegram sent once per job.
+- 2026-12-13 Breezy verification codes (task 0b): already automated by `BreezyHR/03_Verify_Applications`;
+  LivWell Director of Client Care verified after the 13 Dec run.
+- 2026-12-13 21:10 ntfy stopped completely: `shared/ntfy_gate.py` NTFY_OFF = True; every script's alerts go to
+  Telegram only (email only if Telegram fails). Backup `ntfy_gate.py.bak_20261213`.
+- 2026-12-13 ResponseHandler: classification fixes, alert batching, IMAP reconnect, first live run (quiet backlog),
+  scheduled every 2 hours at :10 (summary 20:10), README + central README entry.
