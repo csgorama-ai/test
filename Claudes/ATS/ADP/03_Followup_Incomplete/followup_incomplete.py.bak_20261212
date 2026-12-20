@@ -1,0 +1,112 @@
+"""Finish ADP applications that ADP reports as incomplete.
+
+ADP emails "Additional Information Needed ... Our records show that your profile is incomplete" (from
+jobs@adp.com) when an application was started but not submitted. This script reads those emails from
+Gmail (read-only IMAP, shared/otp.py credentials), matches each to the job by requisition number / title
+(ADP/data/apply_results.jsonl and pulled_jobs.jsonl), skips jobs already submitted AFTER the email, and
+writes the rest to ADP/data/links_incomplete.txt. Then it runs apply_adp_job.py on them (ADP resumes the
+saved application).
+
+Usage: python3 followup_incomplete.py [--days 7] [--live] [--list-only]
+"""
+from __future__ import annotations
+
+import argparse
+import email as em
+import html
+import imaplib
+import json
+import re
+import subprocess
+import sys
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+ATS = ROOT.parent
+sys.path.insert(0, str(ATS))
+from shared.otp import _creds  # noqa: E402
+
+RESULTS = ROOT / "data" / "apply_results.jsonl"
+PULLED = ROOT / "data" / "pulled_jobs.jsonl"
+OUT = ROOT / "data" / "links_incomplete.txt"
+
+
+def incomplete_emails(days: int) -> list[dict]:
+    addr, pw = _creds()
+    m = imaplib.IMAP4_SSL("imap.gmail.com")
+    m.login(addr, pw)
+    m.select('"[Gmail]/All Mail"', readonly=True)
+    q = f'newer_than:{days}d from:jobs@adp.com "profile is incomplete"'
+    _, d = m.search(None, "X-GM-RAW", '"' + q.replace('"', '\\"') + '"')
+    out = []
+    for i in d[0].split():
+        _, raw = m.fetch(i, "(BODY.PEEK[])")
+        msg = em.message_from_bytes(raw[0][1])
+        h = ""
+        for part in msg.walk():
+            if part.get_content_type() in ("text/html", "text/plain"):
+                h = part.get_payload(decode=True).decode(part.get_content_charset() or "utf-8", "ignore")
+                if part.get_content_type() == "text/html":
+                    break
+        text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", h)))
+        ref = re.search(r"Re:\s*([^\s]+?)\s*-\s*(.+?)\s+(Dear|Our records)", text)
+        links = re.findall(r'https://myjobs\.adp\.com/([A-Za-z0-9_-]+)/', h)
+        try:
+            ts = parsedate_to_datetime(msg["Date"]).timestamp()
+        except Exception:
+            ts = 0
+        out.append({"req": ref.group(1) if ref else "", "title": (ref.group(2).strip(" -") if ref else ""),
+                    "site": links[0].lower() if links else "", "from": msg["From"] or "", "ts": ts,
+                    "subject": re.sub(r"\s+", " ", msg["Subject"] or "")})
+    m.logout()
+    return out
+
+
+def norm(t: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", (t or "").lower()).strip()
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--days", type=int, default=7)
+    ap.add_argument("--live", action="store_true")
+    ap.add_argument("--list-only", action="store_true")
+    ap.add_argument("--hard-stop-minutes", type=float, default=0)
+    a = ap.parse_args()
+    import datetime as dt
+    results = [json.loads(l) for l in RESULTS.read_text(encoding="utf-8").splitlines() if l.strip()] if RESULTS.exists() else []
+    pulled = [json.loads(l) for l in PULLED.read_text(encoding="utf-8").splitlines() if l.strip()] if PULLED.exists() else []
+    known = {}                                            # normalised title -> [job urls]
+    for r in results:
+        known.setdefault(norm(r.get("title")), set()).add(r["job"])
+    for j in pulled:
+        known.setdefault(norm(j.get("title")), set()).add(j["url"])
+    todo = []
+    for e in incomplete_emails(a.days):
+        urls = sorted(known.get(norm(e["title"]), set()))
+        if e["site"]:
+            urls = [u for u in urls if f"/{e['site']}/" in u.lower()] or urls
+        if not urls:
+            print(f"  ? no job found for: {e['subject'][:90]}")
+            continue
+        for u in urls:
+            done_after = any(r["job"] == u and r.get("status") == "applied" and
+                             dt.datetime.fromisoformat(r.get("finished", "1970-01-01T00:00:00")).timestamp() > e["ts"]
+                             for r in results)
+            print(f"  {'already submitted' if done_after else 'TO FINISH':17} {e['title'][:60]} | {u[-60:]}")
+            if not done_after:
+                todo.append(u)
+    todo = list(dict.fromkeys(todo))
+    OUT.write_text("\n".join(todo) + ("\n" if todo else ""), encoding="utf-8")
+    print(f"{len(todo)} incomplete ADP application(s) -> {OUT}")
+    if todo and not a.list_only:
+        cmd = [sys.executable, "-u", str(ROOT / "02_Apply_Jobs" / "apply_adp_job.py"), "--links-file", str(OUT),
+               "--max", str(len(todo)), "--retry", "--hard-stop-minutes", str(a.hard_stop_minutes)] + \
+            (["--live"] if a.live else [])
+        return subprocess.call(cmd)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
