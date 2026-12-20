@@ -1,0 +1,25 @@
+{
+  "query_templates": [
+    "\"{name}\" facebook",
+    "site:facebook.com \"{name}\""
+  ],
+  "engines": [
+    "yahoo",
+    "yandex",
+    "seznam"
+  ],
+  "max_results": 10,
+  "min_match_score": 0.6,
+  "keep_within_best": 0.1,
+  "max_pages_per_college": 3,
+  "include_groups": false,
+  "workers": 2,
+  "batch": 0,
+  "progress_every": 1000,
+  "notify_milestones": [
+    50,
+    75
+  ],
+  "blocked_pause_seconds": 600,
+  "blocked_pause_consecutive_seconds": 1200
+}
