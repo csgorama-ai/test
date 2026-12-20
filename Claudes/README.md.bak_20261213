@@ -1,0 +1,147 @@
+# Claudes: central directory (start here)
+
+Sandeep's MacBook automations: job applications (LinkedIn, Naukri, job portals, company career sites), Instagram and
+Twitter college campaigns, email campaigns, scrapers, alerts. This file says **which project does what and where it is**.
+Each project folder has (or will get) its own README with full details.
+
+Last updated: 2026-12-13.
+
+## 1. Where things live
+
+| Place | What is there |
+|---|---|
+| `/Volumes/Seagate/Claudes/` (this folder, Seagate disk) | All live automation projects (job applications, Instagram, LinkedIn, Naukri, Twitter, WhatsApp alerts), shared code and browser profiles |
+| `/Volumes/Seagate/Launchers/` | The scheduled run scripts (`scheduled_*.sh`), their logs (`logs/`), the daily failure report |
+| `~/Library/LaunchAgents/com.sandeep.*.plist` | The schedules (launchd). Stopped ones: `~/Library/LaunchAgents/_disabled/` |
+| `~/Downloads/Claudes/helper_scripts/` | The small `.command` files launchd opens in Terminal (one per schedule) |
+| `~/Downloads/Claudes/` (MacBook disk) | Email campaigns (`elasticmail`), CRM databases, scrapers, older Windows-era projects, Telegram token / chat id files |
+| `~/Downloads/Claudes/SCRAPE_MAP.md` | Index of the scraper projects |
+| `~/Downloads/Claudes/README/databases_master_list.md` | Master list of SQLite databases and email-campaign send status (Sep 2026) |
+
+## 2. "I want to ..." -> which project
+
+| I want to ... | Project | How |
+|---|---|---|
+| Apply to LinkedIn Easy Apply jobs | `LinkedIn_JobsAutomation` | scheduled 07:00 |
+| Apply on Naukri (Sandeep / Gomathy / Milind) | `Naukri_Automation_37`, `Chrome Gomathy_72`, `Milind_62` | scheduled 08:30 / 10:30 / 15:30 |
+| Apply on company career sites (ATS) | `ATS/` (see `ATS/ATS_RESEARCH_README.md`) | Workday, ADP, Breezy, Phenom, Teamtailor, Manatal, Zoho: scheduled |
+| Apply on job portals (NaukriGulf, Hiredly, Bayt) | `ATS/JobPortals` | scheduled 12:30 |
+| Apply to Naukri jobs that link to a company site | `ATS/JobPortals` (`naukri_external_links.py`) | scheduled 00:15 |
+| Email recruiters who post "hiring" on LinkedIn | `LinkedIn_Inbox_Hiring_Emailer_PublicLI_68` (+ `_archived_hiring_emailers`) | scheduled 16:30 |
+| See which emails need my reply | `ATS/EmailActions` | scheduled 08:00 / 20:30 |
+| Get questions only I can answer (Telegram + email) | `ATS/shared/ask_user.py` | runs after the email check |
+| Comment on college Instagram posts (competition campaign) | `Instagram_College_Comments` | scheduled 05:20 |
+| Run an Instagram event campaign for one city | `Instagram_College_Comments` -> `launchers/Run_Event_Campaign.command` | on request only (ask the agent) |
+| Delete one of our Instagram comments | `Instagram_College_Comments/src/delete_my_comment.py` | by hand |
+| Like / comment on Instagram (jain35) | `Instagram_Automation`, `Excis` | by hand (launchers) |
+| Tweet college campaigns (InternSafar) | `Twitter_Campaigns` | schedules unloaded (see its README) |
+| Email employers / colleges (InternSafari, GCC) | `~/Downloads/Claudes/elasticmail` (see its `README_FOLDERS.txt`) | by hand, batch launchers |
+| Partnership / investor outreach pipeline | `~/Downloads/Claudes/investment` (README there) | by hand |
+| Find investors for my startup (VCs, angels, seed funds, accelerators, 46 countries) | `~/Downloads/Claudes/elasticmail/investor_scrape` (README there); list: `investors_outreach.csv` | by hand, long run |
+| Get WhatsApp "new message" alerts | `WhatsApp_New_Message_Alerts` | every 2 hours |
+| Get alerts (Telegram / ntfy) | `shared/ntfy_gate.py` | used by every script |
+| See what failed in scheduled runs | `/Volumes/Seagate/Launchers/daily_failure_report.py` | 09:00 daily |
+| Find lawyers' contact details (Pune etc.) | `Lawyer_Contacts_India` | by hand (parked) |
+
+## 3. Project directory
+
+### Job applications
+| Project | What it does | Status | README |
+|---|---|---|---|
+| `LinkedIn_JobsAutomation` | LinkedIn Easy Apply for Sandeep (Firefox, Marionette 2828); 18-minute waves | live, 07:00 | yes |
+| `Naukri_Automation_37` | Naukri auto-apply for Sandeep (jain35), Firefox 2828, AI chatbot answers | live, 08:30 | yes |
+| `Chrome Gomathy_72` | Naukri auto-apply for Gomathy, Firefox 2829 (Chrome fallback) | live, 10:30 | yes |
+| `Chrome Amatullah_73` | Naukri auto-apply for Amatullah | not scheduled on the Mac | yes |
+| `Milind_62` | Naukri auto-apply for Milind Bhore (HR leadership), Firefox 2832; report email to Milind | live, 15:30 (ported 2026-12-12) | yes (Windows text, to update) |
+| `Naukri_Scripts_70_71` | Windows .bat suites only (reference) | not used on the Mac | no |
+| `LinkedIn_Inbox_Hiring_Emailer_PublicLI_68` | Reads "Jobs" emails in jainsandeep729 Gmail, opens the LinkedIn posts logged-out (Edge), emails CV applications (Gmail / Brevo) | live, 16:30 (ported 2026-12-12) | AGENTS.md only |
+| `_archived_hiring_emailers` | `Zhiring_*` modules + settings used by the Inbox Hiring Emailer | support code | no |
+| `LinkedIn_Hiring_Post_Emailer` | output folder (`generated_cvs`) of the hiring emailer | support | no |
+| `Job_Application_FAQs` | CV docx + Gmail app-password file used by the emailers | support (secrets) | no |
+| `ATS/` | Company career-site applications; one subfolder per ATS | see below | `ATS/ATS_RESEARCH_README.md` |
+
+### ATS/ subfolders
+| Subfolder | What it does | Status |
+|---|---|---|
+| `Workday` | Pull jobs + apply on myworkdayjobs sites | live: pull 04:30, apply 13:30 |
+| `ADP` | Pull + apply on myjobs.adp.com; `03_Followup_Incomplete` finishes "Additional Information Needed" applications | live: pull 02:00, apply + follow-up 17:35 |
+| `BreezyHR` | Pull + apply on *.breezy.hr; `03_Verify_Applications` enters the emailed 4-digit codes | live: pull 03:00, apply 18:00 (165-min hard stop) |
+| `Phenom` | Pull + apply on Phenom career sites (Cisco, Mastercard, Godrej, Thermo Fisher ...) | live since 2026-12-12, in the guest ATS run |
+| `Teamtailor`, `Manatal`, `ZohoRecruit` | Guest-form apply (no account) | live: pull 01:00, apply 19:45 (guest ATS run, 75 min) |
+| `JobPortals` | NaukriGulf, Hiredly, Bayt apply; Naukri external links; Europe board link collector + router | live: 12:30 and 00:15 |
+| `EmailActions` | Human emails that still need a reply (jainsandeep729) | live: 08:00, 20:30 |
+| `shared` | Common code: answers (`guest_answers.py`), human pace (`human.py`), DeepSeek (`llm_answer.py`), Gmail codes (`otp.py`), questions for Sandeep (`ask_user.py`), guest-job pull (`pull_guest_jobs.py`), notify (`common.py`) | support |
+| `config`, `CV`, `data` | Applicant profile, answer rules, search terms, human-pace settings; CV; Workday DB + credentials | support (secrets) |
+| `Survey` | Probes used for the ATS captcha research | research |
+| `SuccessFactors`, `OracleRecruiting`, `Workable`, `SmartRecruiters`, `Greenhouse`, `Lever`, `iCIMS`, `Keka`, `Darwinbox`, `UKG` | Excluded / parked / blocked (captcha, account or user decision); see `ATS_RESEARCH_README.md`, `*/EXCLUDED.txt` | not scheduled |
+| `Eightfold` | Invisible captcha; one test submit still to do | pending |
+
+### Instagram, Twitter, Facebook, WhatsApp
+| Project | What it does | Status | README |
+|---|---|---|---|
+| `Instagram_College_Comments` | PlacementHub competition comments on college posts (jain35 Firefox + internsafar2026 Brave); event campaigns per city; DM campaign stopped 2026-12-12 | comments 05:20; events on request | to write |
+| `Instagram_Automation` | Like and comment on Instagram from jain35 (Firefox 2831) | by hand | no |
+| `Excis` | Instagram comments from jain35 for Excis (Firefox 2831) | by hand | no |
+| `Twitter_Campaigns` | InternSafar tweets to college / state handles | schedules unloaded | `README_MAC.md` |
+| `CollegeXHandles`, `GovtEduSkillHandles` | Scraped X (Twitter) handles of colleges / govt education bodies | data | yes |
+| `CollegeFacebookPages`, `FacebookComment` | College Facebook pages and Facebook commenting | data / older | yes |
+| `Script_to_run_all_LinkedIn_Instagram_scripts` | Older LinkedIn/Instagram suite (comment rules, Zlinkedin modules used by Naukri gatekeeper) | support / older | readme.txt |
+| `WhatsApp_New_Message_Alerts` | Checks WhatsApp for new messages, alerts through the gate | every 2 hours (even hours :05) | no |
+| `Whatsapp` | Older WhatsApp/RCS campaign tools | not used | no |
+| `INSTAGRAM_README_MAC.md`, `Instagram_README_FOR_MACBOOK.md` (in this folder) | Notes from the Instagram move to the Mac | reference | - |
+
+### Other projects on the Seagate disk
+| Project | What it does | Status |
+|---|---|---|
+| `Lawyer_Contacts_India` | Advocates' email/phone from their own websites (city x specialty); 8 Pune lawyers so far | parked (search engines blocked; visible-browser version later) |
+| `CRM/Configs` | `common_exclusions.db`: companies excluded / apply counts (used by Naukri gatekeepers) | support |
+| `shared` | Alert gate `ntfy_gate.py` (+ queue, pause), shared Firefox profiles (e.g. `firefox_profile_jain35`) | support |
+| `scripts` | `ig_human_pace.py`, `ig_mac_firefox.py`, `nvidia_llm.py` (shared helpers) | support |
+| `keysai`, `nvidia_keys`, `nvidia keys2`, `json`, `Brevo` | API keys and mail configs (secrets; never commit or share) | support |
+| `SmallNotFrequent` | One-off Instagram / tweet scripts | rarely used |
+
+### Projects on the MacBook disk (`~/Downloads/Claudes/`)
+| Project | What it does |
+|---|---|
+| `elasticmail` | Email campaigns by country: InternSafari hire-interns + college outreach (India, Pakistan, Bangladesh, Indonesia, Sri Lanka), GCC employer outreach (Gulf, Europe, UK/US sponsors, international), shared do-not-email + verify DBs. See `README_FOLDERS.txt` and each folder's `PURPOSE.txt` |
+| `CRM` | Company and college databases (India, Gulf, Bangladesh, Indonesia, Pakistan) used by the email campaigns and Naukri |
+| `investment` | Partnership scrape and email pipeline (15 industry verticals) |
+| `elasticmail/investor_scrape` | Investor-only scrape for startup funding: 46 countries x 16 investor types, DeepSeek cleanup, own-site second pass, outreach list (`investors_outreach.csv`) |
+| `Jobs` | Shared search modules + sponsor enrichment + outreach scrapers (GovData sponsors by country) |
+| `zeroclone` | Email-format extraction and validation pipeline |
+| `gmail_jainsandeep729` | Older LinkedIn hiring-post -> CV application pipeline (Gmail) |
+| `InternComm`, `VITInternships` | InternSafari / PlacementHub internship mailings and student registration |
+| `IASGovt`, `TPO`, `CollegePhoneNumbers` | Scrapers: govt officer contacts, placement contacts, college phone numbers |
+| `ATS_JobApply_Sandeep` | Older Greenhouse-first ATS project (superseded by `ATS/` on the Seagate disk) |
+| `Firefox LinkedIn_JobsAutomation_Sandeep_79`, `Naukri_Automation` | Windows-era copies (superseded by the Seagate projects) |
+| `helper_scripts` | The launchd `.command` files + small one-off helpers |
+| `ntfy` | ntfy notifier used by older scripts (routes through the shared gate) |
+| `README` | Database master list (Sep 2026) |
+
+## 4. Schedules (daily, IST)
+00:15 Naukri external links · 01:00 guest ATS pull · 02:00 ADP pull · 03:00 Breezy pull · 04:30 Workday pull ·
+05:20 Instagram comments · 07:00 LinkedIn · 08:00 email check + questions for Sandeep · 08:30 Naukri Sandeep ·
+09:00 failure report · 10:30 Naukri Gomathy · 12:30 job portals · 13:30 Workday apply · 15:30 Naukri Milind ·
+16:30 Inbox Hiring Emailer · 17:35 ADP apply + follow-up · 18:00 Breezy apply · 19:45 guest ATS apply (Phenom, Teamtailor,
+Manatal, Zoho) · 20:30 email check + questions · WhatsApp check every 2 hours · alert flush hourly at :40 · keep-awake on AC power (`com.sandeep.keepawake.onac`).
+Twitter schedules (`com.sandeep.twitter.internsafar.daily0600` / `daily1230`) exist but are not loaded.
+Details and the full table: `/Volumes/Seagate/Launchers/` (scripts + logs).
+
+## 5. Rules every project follows
+- **Human speed** on every website and online service: 60-150 s between applications/posts/messages, 6-15 s between
+  page loads, 3-7 s per form step, typing key by key; at most 4 sign-ins per site per hour; on "too many attempts",
+  HTTP 429 or a block page: stop that site for 45 minutes. Captchas are never solved.
+- **One automation at a time**: every scheduled script waits for the others; while an Instagram event campaign runs,
+  scheduled jobs are not run.
+- **Alerts**: only when a job ends, through `shared/ntfy_gate.py`: one combined message per 2 hours to Telegram
+  (@SandeepMacbot) and ntfy; no "nothing to report" messages; serious errors only in the 09:00 failure report.
+- **Questions only Sandeep can answer**: Telegram + email to jainsandeep729 (DeepSeek drafts, FOR YOU / FOR SCRIPT).
+- **Code style**: follow the existing project patterns (`AGENTS.md`); back up a file as `<name>.bak_YYYYMMDD` before
+  changing it; delete macOS `._*` files after writing on the Seagate (exFAT) disk.
+- **Documentation**: every project has a README; when a project is created or changed, its README and this file are
+  updated in the same step.
+
+## 6. Excluded / stopped (do not restart without asking Sandeep)
+UKG, SAP SuccessFactors, Oracle Recruiting, Workable, Greenhouse, Lever, SmartRecruiters, iCIMS, Keka, Darwinbox, Ashby,
+JazzHR; job portals Dice, JobStreet SG/MY, Reed, Totaljobs, CV-Library, StepStone DE, SEEK AU, Pracuj PL; Instagram DM
+campaign (stopped 2026-12-12).
