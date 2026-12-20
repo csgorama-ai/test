@@ -1,0 +1,64 @@
+2026-08-29 16:38:36 - INFO - Successfully loaded CV text for AI form filling.
+2026-08-29 16:38:36 - INFO - Successfully connected to existing Chrome browser.
+2026-08-29 16:38:36 - INFO - Current URL: https://www.naukri.com/head-or-vp-or-director-or-president-jobs?k=head%20or%20vp%20or%20director%20or%20president&nignbevent_src=jobsearchDeskGNB&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-08-29 16:38:36 - INFO - Navigating to target search URL: https://www.naukri.com/head-or-vp-or-director-or-president-jobs?k=head%20or%20vp%20or%20director%20or%20president&nignbevent_src=jobsearchDeskGNB&ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126&industryTypeIdGid=127&industryTypeIdGid=133
+2026-08-29 16:38:42 - INFO - Waiting for page to load...
+2026-08-29 16:38:47 - ERROR - Failed during execution: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=151.0.7922.175); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff65e2eabb5+151b5]
+	chromedriver!GetHandleVerifier [0x7ff65e2eac10+15210]
+	chromedriver!(No symbol) [0x7ff65de15d6d]
+	chromedriver!(No symbol) [0x7ff65de015c2]
+	chromedriver!(No symbol) [0x7ff65de274a1]
+	chromedriver!(No symbol) [0x7ff65dea1320]
+	chromedriver!(No symbol) [0x7ff65debe4f2]
+	chromedriver!(No symbol) [0x7ff65de637cc]
+	chromedriver!(No symbol) [0x7ff65de646f3]
+	chromedriver!GetHandleVerifier [0x7ff65e90b79b+635d9b]
+	chromedriver!GetHandleVerifier [0x7ff65e905ac6+6300c6]
+	chromedriver!GetHandleVerifier [0x7ff65e92bcee+6562ee]
+	chromedriver!GetHandleVerifier [0x7ff65e308ffe+335fe]
+	chromedriver!GetHandleVerifier [0x7ff65e31147c+3ba7c]
+	chromedriver!GetHandleVerifier [0x7ff65e2f4d64+1f364]
+	chromedriver!GetHandleVerifier [0x7ff65e2f4ef4+1f4f4]
+	chromedriver!GetHandleVerifier [0x7ff65e2d7d97+2397]
+	KERNEL32!BaseThreadInitThunk [0x7ffc7f7b7374+14]
+	ntdll!RtlUserThreadStart [0x7ffc8067cc91+21]
+Traceback (most recent call last):
+  File "/Users/sandeepjain/Downloads/Claudes/Naukri_Automation/naukri_apply_jobs.py", line 119, in main
+    login_btns = driver.find_elements(By.XPATH, "//a[@id='login_Layer'] | //a[contains(@href, 'login') and contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'login')]")
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 967, in find_elements
+    return self.execute(Command.FIND_ELEMENTS, {"using": by, "value": value})["value"] or []
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 233, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=151.0.7922.175); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff65e2eabb5+151b5]
+	chromedriver!GetHandleVerifier [0x7ff65e2eac10+15210]
+	chromedriver!(No symbol) [0x7ff65de15d6d]
+	chromedriver!(No symbol) [0x7ff65de015c2]
+	chromedriver!(No symbol) [0x7ff65de274a1]
+	chromedriver!(No symbol) [0x7ff65dea1320]
+	chromedriver!(No symbol) [0x7ff65debe4f2]
+	chromedriver!(No symbol) [0x7ff65de637cc]
+	chromedriver!(No symbol) [0x7ff65de646f3]
+	chromedriver!GetHandleVerifier [0x7ff65e90b79b+635d9b]
+	chromedriver!GetHandleVerifier [0x7ff65e905ac6+6300c6]
+	chromedriver!GetHandleVerifier [0x7ff65e92bcee+6562ee]
+	chromedriver!GetHandleVerifier [0x7ff65e308ffe+335fe]
+	chromedriver!GetHandleVerifier [0x7ff65e31147c+3ba7c]
+	chromedriver!GetHandleVerifier [0x7ff65e2f4d64+1f364]
+	chromedriver!GetHandleVerifier [0x7ff65e2f4ef4+1f4f4]
+	chromedriver!GetHandleVerifier [0x7ff65e2d7d97+2397]
+	KERNEL32!BaseThreadInitThunk [0x7ffc7f7b7374+14]
+	ntdll!RtlUserThreadStart [0x7ffc8067cc91+21]
+
+2026-08-29 16:38:47 - INFO - Automation finished. Leaving browser open.

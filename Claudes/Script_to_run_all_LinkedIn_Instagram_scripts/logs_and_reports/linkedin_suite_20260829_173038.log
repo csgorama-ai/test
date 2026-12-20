@@ -1,0 +1,26 @@
+2026-08-29 17:30:38 - INFO - Successfully loaded CV text for AI form filling.
+2026-08-29 17:31:41 - ERROR - Failed to connect to Chrome: Message: session not created: cannot connect to chrome at 127.0.0.1:9222
+from chrome not reachable; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff65e2eabb5+151b5]
+	chromedriver!GetHandleVerifier [0x7ff65e2eac10+15210]
+	chromedriver!(No symbol) [0x7ff65de15b56]
+	chromedriver!(No symbol) [0x7ff65de065aa]
+	chromedriver!(No symbol) [0x7ff65de5ec3b]
+	chromedriver!(No symbol) [0x7ff65de53579]
+	chromedriver!(No symbol) [0x7ff65dea7e81]
+	chromedriver!(No symbol) [0x7ff65dea76e6]
+	chromedriver!(No symbol) [0x7ff65de637cc]
+	chromedriver!(No symbol) [0x7ff65de646f3]
+	chromedriver!GetHandleVerifier [0x7ff65e90b79b+635d9b]
+	chromedriver!GetHandleVerifier [0x7ff65e905ac6+6300c6]
+	chromedriver!GetHandleVerifier [0x7ff65e92bcee+6562ee]
+	chromedriver!GetHandleVerifier [0x7ff65e308ffe+335fe]
+	chromedriver!GetHandleVerifier [0x7ff65e31147c+3ba7c]
+	chromedriver!GetHandleVerifier [0x7ff65e2f4d64+1f364]
+	chromedriver!GetHandleVerifier [0x7ff65e2f4ef4+1f4f4]
+	chromedriver!GetHandleVerifier [0x7ff65e2d7d97+2397]
+	KERNEL32!BaseThreadInitThunk [0x7ffc7f7b7374+14]
+	ntdll!RtlUserThreadStart [0x7ffc8067cc91+21]
+
+2026-08-29 17:31:41 - INFO - Make sure Chrome is running with --remote-debugging-port=9222
