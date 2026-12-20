@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NSE Daily Briefing — 5 March 2026</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'Segoe UI',Arial,sans-serif;background:#0f1117;color:#e2e8f0;min-height:100vh}
+
+    /* HEADER */
+    .header{background:linear-gradient(135deg,#1a1f2e 0%,#0d1526 100%);border-bottom:1px solid #2d3748;padding:24px 32px;display:flex;justify-content:space-between;align-items:center}
+    .header-left h1{font-size:1.6rem;font-weight:700;color:#fff;letter-spacing:-0.5px}
+    .header-left .subtitle{font-size:0.85rem;color:#718096;margin-top:4px}
+    .header-right{text-align:right}
+    .header-right .date{font-size:1rem;font-weight:600;color:#63b3ed}
+    .header-right .time{font-size:0.8rem;color:#718096;margin-top:2px}
+    .market-status{display:inline-block;background:#2d3748;border-radius:20px;padding:3px 12px;font-size:0.75rem;color:#fc8181;margin-top:6px;border:1px solid #e53e3e33}
+    .market-status::before{content:'● ';color:#fc8181}
+
+    /* LAYOUT */
+    .container{max-width:1100px;margin:0 auto;padding:28px 24px}
+    .section-title{font-size:0.7rem;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:#4a5568;margin-bottom:14px;margin-top:28px}
+
+    /* INDEX CARDS */
+    .index-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .index-card{background:#1a1f2e;border:1px solid #2d3748;border-radius:12px;padding:20px;transition:border-color 0.2s}
+    .index-card:hover{border-color:#4a5568}
+    .index-name{font-size:0.75rem;font-weight:600;color:#718096;text-transform:uppercase;letter-spacing:0.5px}
+    .index-value{font-size:1.9rem;font-weight:700;color:#fff;margin:6px 0 4px;letter-spacing:-1px}
+    .index-change{font-size:0.95rem;font-weight:600}
+    .up{color:#48bb78}.down{color:#fc8181}.flat{color:#ecc94b}
+    .up-bg{background:rgba(72,187,120,0.08);border-color:rgba(72,187,120,0.2)!important}
+    .down-bg{background:rgba(252,129,129,0.06);border-color:rgba(252,129,129,0.2)!important}
+    .flat-bg{background:rgba(236,201,75,0.06);border-color:rgba(236,201,75,0.2)!important}
+    .index-bar-wrap{margin-top:12px;height:4px;background:#2d3748;border-radius:2px;overflow:hidden}
+    .index-bar{height:100%;border-radius:2px}
+    .up-bar{background:#48bb78}.down-bar{background:#fc8181}.flat-bar{background:#ecc94b}
+
+    /* VIX BADGE */
+    .vix-row{display:flex;align-items:center;gap:10px;margin-top:10px}
+    .vix-badge{background:#2d3748;border-radius:8px;padding:8px 16px;font-size:0.85rem;color:#a0aec0}
+    .vix-badge strong{color:#f6e05e}
+    .vix-note{font-size:0.8rem;color:#718096}
+
+    /* GOLD + CURRENCY ROW */
+    .asset-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .asset-card{background:#1a1f2e;border:1px solid #2d3748;border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:4px}
+    .asset-icon{font-size:1.4rem;margin-bottom:2px}
+    .asset-label{font-size:0.7rem;font-weight:700;text-transform:uppercase;letter-spacing:0.8px;color:#718096}
+    .asset-value{font-size:1.25rem;font-weight:700;color:#fff;letter-spacing:-0.5px}
+    .asset-sub{font-size:0.78rem;color:#718096;margin-top:1px}
+    .asset-change{font-size:0.85rem;font-weight:600;margin-top:2px}
+    .gold-border{border-color:rgba(214,158,46,0.35)!important;background:rgba(214,158,46,0.05)!important}
+    .silver-border{border-color:rgba(150,163,175,0.3)!important;background:rgba(150,163,175,0.04)!important}
+    .currency-border{border-color:rgba(99,179,237,0.25)!important;background:rgba(99,179,237,0.04)!important}
+
+    /* GAINERS/LOSERS */
+    .gl-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .gl-card{background:#1a1f2e;border:1px solid #2d3748;border-radius:12px;overflow:hidden}
+    .gl-header{padding:14px 18px 10px;border-bottom:1px solid #2d3748;display:flex;align-items:center;gap:8px}
+    .gl-header .dot{width:8px;height:8px;border-radius:50%}
+    .gl-header .dot.green{background:#48bb78}
+    .gl-header .dot.red{background:#fc8181}
+    .gl-header span{font-size:0.8rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:#a0aec0}
+    .gl-row{display:flex;justify-content:space-between;align-items:center;padding:11px 18px;border-bottom:1px solid #1e2535}
+    .gl-row:last-child{border-bottom:none}
+    .gl-name{font-size:0.9rem;font-weight:600;color:#e2e8f0}
+    .gl-pct{font-size:0.85rem;font-weight:700;padding:2px 10px;border-radius:6px}
+    .gl-pct.up-chip{background:rgba(72,187,120,0.15);color:#68d391}
+    .gl-pct.down-chip{background:rgba(252,129,129,0.12);color:#fc8181}
+
+    /* SECTOR GRID */
+    .sector-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+    .sector-card{background:#1a1f2e;border:1px solid #2d3748;border-radius:10px;padding:14px 16px;text-align:center}
+    .sector-name{font-size:0.72rem;font-weight:700;color:#718096;text-transform:uppercase;letter-spacing:0.5px}
+    .sector-value{font-size:1rem;font-weight:700;color:#fff;margin:5px 0 3px}
+    .sector-change{font-size:0.82rem;font-weight:600}
+
+    /* BROAD MARKET */
+    .broad-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .broad-card{background:#1a1f2e;border:1px solid #2d3748;border-radius:10px;padding:14px 16px;display:flex;justify-content:space-between;align-items:center}
+    .broad-label{font-size:0.83rem;font-weight:600;color:#a0aec0}
+    .broad-pct{font-size:0.9rem;font-weight:700}
+
+    /* HIGHLIGHTS */
+    .highlights-card{background:#1a1f2e;border:1px solid #2d3748;border-radius:12px;padding:20px 22px}
+    .highlight-item{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid #1e2535}
+    .highlight-item:last-child{border-bottom:none}
+    .highlight-icon{font-size:1.1rem;min-width:24px;padding-top:1px}
+    .highlight-text{font-size:0.88rem;color:#a0aec0;line-height:1.55}
+    .highlight-text strong{color:#e2e8f0}
+
+    /* FOOTER */
+    .footer{margin-top:40px;padding:16px 0;border-top:1px solid #2d3748;text-align:center;font-size:0.75rem;color:#4a5568}
+    .footer a{color:#4a5568;text-decoration:none}
+
+    @media(max-width:700px){
+      .index-grid,.gl-grid,.broad-grid{grid-template-columns:1fr}
+      .sector-grid,.asset-grid{grid-template-columns:repeat(2,1fr)}
+      .header{flex-direction:column;gap:12px;text-align:center}
+      .header-right{text-align:center}
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="header-left">
+    <h1>📊 NSE Daily Briefing</h1>
+    <div class="subtitle">National Stock Exchange of India — End of Day Summary</div>
+  </div>
+  <div class="header-right">
+    <div class="date">Thursday, 5 March 2026</div>
+    <div class="time">Market Close · 3:30 PM IST</div>
+    <div class="market-status">Market Closed</div>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- MAJOR INDICES -->
+  <div class="section-title">Major Indices</div>
+  <div class="index-grid">
+
+    <div class="index-card up-bg">
+      <div class="index-name">NIFTY 50</div>
+      <div class="index-value">24,765.90</div>
+      <div class="index-change up">▲ +285.40 &nbsp;(+1.17%)</div>
+      <div class="index-bar-wrap"><div class="index-bar up-bar" style="width:73%"></div></div>
+    </div>
+
+    <div class="index-card up-bg">
+      <div class="index-name">BSE SENSEX</div>
+      <div class="index-value">80,015.90</div>
+      <div class="index-change up">▲ +899.71 &nbsp;(+1.14%)</div>
+      <div class="index-bar-wrap"><div class="index-bar up-bar" style="width:70%"></div></div>
+    </div>
+
+    <div class="index-card down-bg">
+      <div class="index-name">BANK NIFTY</div>
+      <div class="index-value">58,755.25</div>
+      <div class="index-change down">▼ −1.81%</div>
+      <div class="index-bar-wrap"><div class="index-bar down-bar" style="width:35%"></div></div>
+    </div>
+
+  </div>
+
+  <!-- VIX -->
+  <div class="vix-row">
+    <div class="vix-badge">India VIX &nbsp;<strong>17.8</strong> &nbsp;▼ −16.0%</div>
+    <div class="vix-note">Fear gauge dropped sharply — market at monthly high confidence level</div>
+  </div>
+
+  <!-- GOLD, SILVER & CURRENCY -->
+  <div class="section-title">Commodities &amp; Currency</div>
+  <div class="asset-grid">
+
+    <div class="asset-card gold-border">
+      <div class="asset-icon">🥇</div>
+      <div class="asset-label">Gold (MCX · 10g)</div>
+      <div class="asset-value">₹1,61,525</div>
+      <div class="asset-change flat">▲ +0.02% &nbsp;<span style="color:#718096;font-weight:400">(futures settled)</span></div>
+      <div class="asset-sub">Intraday high: ₹1,63,265 · YTD: +22.4%</div>
+    </div>
+
+    <div class="asset-card gold-border" style="border-color:rgba(214,158,46,0.2)!important">
+      <div class="asset-icon">🌍</div>
+      <div class="asset-label">Gold (Intl · Troy oz)</div>
+      <div class="asset-value">$5,135</div>
+      <div class="asset-change down">▼ Retreated from record high</div>
+      <div class="asset-sub">Easing US–Iran tensions weighed on safe-haven</div>
+    </div>
+
+    <div class="asset-card silver-border">
+      <div class="asset-icon">🥈</div>
+      <div class="asset-label">Silver (MCX)</div>
+      <div class="asset-value">₹2,70,000</div>
+      <div class="asset-change up">▲ +0.4% (approx.)</div>
+      <div class="asset-sub">Per kg on MCX futures</div>
+    </div>
+
+    <div class="asset-card currency-border">
+      <div class="asset-icon">💱</div>
+      <div class="asset-label">USD / INR</div>
+      <div class="asset-value">₹91.82</div>
+      <div class="asset-change up">▲ Rupee +0.33% (stronger)</div>
+      <div class="asset-sub">RBI intervention supported Rupee; ~₹91.5 intraday</div>
+    </div>
+
+  </div>
+
+  <!-- GAINERS / LOSERS -->
+  <div class="section-title">Top Gainers &amp; Losers — Nifty 50</div>
+  <div class="gl-grid">
+
+    <div class="gl-card">
+      <div class="gl-header">
+        <div class="dot green"></div>
+        <span>Top Gainers</span>
+      </div>
+      <div class="gl-row"><div class="gl-name">Adani Ports (ADANIPORTS)</div><div class="gl-pct up-chip">#1 Gainer</div></div>
+      <div class="gl-row"><div class="gl-name">Hindalco Industries (HINDALCO)</div><div class="gl-pct up-chip">#2 Gainer</div></div>
+      <div class="gl-row"><div class="gl-name">Larsen &amp; Toubro (LT)</div><div class="gl-pct up-chip">#3 Gainer</div></div>
+      <div class="gl-row"><div class="gl-name">Nifty MidCap 100</div><div class="gl-pct up-chip">+1.52%</div></div>
+      <div class="gl-row"><div class="gl-name">Nifty SmallCap 100</div><div class="gl-pct up-chip">+1.58%</div></div>
+    </div>
+
+    <div class="gl-card">
+      <div class="gl-header">
+        <div class="dot red"></div>
+        <span>Top Losers</span>
+      </div>
+      <div class="gl-row"><div class="gl-name">Tech Mahindra (TECHM)</div><div class="gl-pct down-chip">#1 Loser</div></div>
+      <div class="gl-row"><div class="gl-name">ICICI Bank (ICICIBANK)</div><div class="gl-pct down-chip">#2 Loser</div></div>
+      <div class="gl-row"><div class="gl-name">HCL Technologies (HCLTECH)</div><div class="gl-pct down-chip">#3 Loser</div></div>
+      <div class="gl-row"><div class="gl-name">Tata Consultancy (TCS)</div><div class="gl-pct down-chip">#4 Loser</div></div>
+      <div class="gl-row"><div class="gl-name">Hindustan Unilever (HUL)</div><div class="gl-pct down-chip">#5 Loser</div></div>
+    </div>
+
+  </div>
+
+  <!-- SECTOR PERFORMANCE -->
+  <div class="section-title">Sector Performance</div>
+  <div class="sector-grid">
+    <div class="sector-card"><div class="sector-name">Nifty IT</div><div class="sector-value">30,272.95</div><div class="sector-change down">▼ −1.08%</div></div>
+    <div class="sector-card"><div class="sector-name">Nifty Pharma</div><div class="sector-value">22,956.70</div><div class="sector-change flat">▲ +0.02%</div></div>
+    <div class="sector-card"><div class="sector-name">Nifty Auto</div><div class="sector-value">27,540.10</div><div class="sector-change down">▼ −2.20%</div></div>
+    <div class="sector-card"><div class="sector-name">Nifty Bank</div><div class="sector-value">58,755.25</div><div class="sector-change down">▼ −1.81%</div></div>
+  </div>
+
+  <!-- BROADER MARKET -->
+  <div class="section-title">Broader Market</div>
+  <div class="broad-grid">
+    <div class="broad-card"><span class="broad-label">Nifty MidCap 100</span><span class="broad-pct up">▲ +1.52%</span></div>
+    <div class="broad-card"><span class="broad-label">Nifty SmallCap 100</span><span class="broad-pct up">▲ +1.58%</span></div>
+    <div class="broad-card"><span class="broad-label">India VIX</span><span class="broad-pct down">▼ −16.0% → 17.8</span></div>
+  </div>
+
+  <!-- KEY HIGHLIGHTS -->
+  <div class="section-title">Today's Highlights</div>
+  <div class="highlights-card">
+    <div class="highlight-item">
+      <div class="highlight-icon">🌍</div>
+      <div class="highlight-text"><strong>Best session in over a month</strong> — Sensex surged 900 pts and Nifty topped 24,700 as risk appetite improved on signs of US–Iran tension easing. Iran's Foreign Minister signalled readiness to abandon its nuclear programme if the US presents an acceptable alternative.</div>
+    </div>
+    <div class="highlight-item">
+      <div class="highlight-icon">🥇</div>
+      <div class="highlight-text"><strong>Gold eases from record highs</strong> — MCX Gold (April futures) settled at ₹1,61,525/10g (+0.02%) after touching ₹1,63,265 intraday. International gold pulled back to $5,135/oz as geopolitical risk receded — still up 22%+ YTD.</div>
+    </div>
+    <div class="highlight-item">
+      <div class="highlight-icon">💱</div>
+      <div class="highlight-text"><strong>Rupee strengthens</strong> — USD/INR fell to ₹91.82 (Rupee appreciated ~0.33%). RBI intervention helped stabilise the currency after it had slid to record lows earlier in the week. Intraday low was near ₹91.50.</div>
+    </div>
+    <div class="highlight-item">
+      <div class="highlight-icon">📉</div>
+      <div class="highlight-text"><strong>IT &amp; Banking drag the index</strong> — Despite the broad rally, the IT sector (TECHM, HCLTECH, TCS) and ICICIBANK were under pressure, pulling Bank Nifty down 1.81% and capping Nifty 50 upside.</div>
+    </div>
+    <div class="highlight-item">
+      <div class="highlight-icon">📊</div>
+      <div class="highlight-text"><strong>Mid &amp; Small caps outperform</strong> — MidCap (+1.52%) and SmallCap (+1.58%) both outperformed large-caps, indicating broad-based participation. Infrastructure and metals led the gains (Adani Ports, Hindalco, L&amp;T).</div>
+    </div>
+    <div class="highlight-item">
+      <div class="highlight-icon">😌</div>
+      <div class="highlight-text"><strong>India VIX drops 16%</strong> — The fear gauge slipped below 18 — biggest single-day drop in recent weeks — signalling sharply reduced market anxiety and renewed investor confidence.</div>
+    </div>
+  </div>
+
+  <div class="footer">
+    Auto-generated · 5 March 2026 · 4:00 PM IST &nbsp;·&nbsp;
+    Sources: <a href="https://www.nseindia.com">NSE India</a> &nbsp;·&nbsp;
+    <a href="https://finance.yahoo.com">Yahoo Finance</a> &nbsp;·&nbsp;
+    <a href="https://www.goodreturns.in">Goodreturns</a> &nbsp;·&nbsp;
+    <a href="https://www.poundsterlinglive.com/history/USD-INR-2026">PoundSterlingLive</a>
+  </div>
+
+</div>
+</body>
+</html>
