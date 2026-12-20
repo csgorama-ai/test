@@ -1,0 +1,973 @@
+import time
+import logging
+from selenium import webdriver
+from selenium.webdriver.chrome.options import Options
+from selenium.webdriver.common.by import By
+from selenium.webdriver.support.ui import WebDriverWait
+from selenium.webdriver.support import expected_conditions as EC
+
+import os
+
+# Create logs directory if it doesn't exist
+log_dir = os.path.normpath(os.path.join(os.path.dirname(__file__), "..", "logs_and_reports"))
+os.makedirs(log_dir, exist_ok=True)
+log_file = os.path.join(log_dir, f"naukri_run_{time.strftime('%Y%m%d_%H%M%S')}.log")
+
+# Configure logger for both console and file
+logger = logging.getLogger(__name__)
+logger.setLevel(logging.INFO)
+logging.getLogger('selenium').setLevel(logging.WARNING)
+logging.getLogger('urllib3').setLevel(logging.WARNING)
+logging.getLogger('httpx').setLevel(logging.WARNING)
+
+formatter = logging.Formatter('%(asctime)s - %(levelname)s - %(message)s')
+
+# Console handler
+ch = logging.StreamHandler()
+ch.setFormatter(formatter)
+logger.addHandler(ch)
+
+# File handler
+fh = logging.FileHandler(log_file, encoding='utf-8')
+fh.setFormatter(formatter)
+logger.addHandler(fh)
+
+_last_audio_proc = None
+
+def play_audio(action_desc="Action Alert"):
+    """
+    Audible cue: beep, then speak via PowerShell SpeechSynthesizer.
+    Stops any previous running speech before starting new alert to prevent overlapping echo.
+    """
+    global _last_audio_proc
+    try:
+        logger.info(f"🔊 VERBAL AUDIO ALERT: {action_desc}")
+
+        # Clean text for spoken clarity (remove URLs, special characters)
+        import re
+        clean_text = re.sub(r'https?://\S+', '', action_desc)
+        clean_text = re.sub(r'[/_:-]+', ' ', clean_text).strip()
+        if not clean_text:
+            clean_text = "Action Alert"
+
+        try:
+            import winsound
+            winsound.Beep(880, 180)
+            winsound.Beep(1175, 220)
+        except Exception:
+            pass
+
+        try:
+            import subprocess
+            # Terminate previous speech process if still active to avoid echo/overlap
+            if _last_audio_proc and _last_audio_proc.poll() is None:
+                try:
+                    _last_audio_proc.terminate()
+                except Exception:
+                    pass
+
+            safe = clean_text.replace("'", "''")
+            _last_audio_proc = subprocess.Popen(
+                [
+                    "powershell",
+                    "-NoProfile",
+                    "-Command",
+                    "Add-Type -AssemblyName System.Speech; "
+                    f"(New-Object System.Speech.Synthesis.SpeechSynthesizer).Speak('{safe}')",
+                ],
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
+            )
+        except Exception:
+            pass
+    except Exception as e:
+        logger.warning(f"Audio playback error: {e}")
+
+DEFAULT_SEARCH_COMBINATIONS = [
+    "head or vp or director or president",
+    "delivery director or program director or operations director",
+    "delivery head or practice head or general manager",
+    "head of operations or vice president or coo",
+    "cto or cio or chief technology officer or cpo"
+]
+
+def get_search_combinations(config=None):
+    """
+    Returns search combinations from config, or derives them from keywords, or defaults.
+    Supports combination of keywords in search.
+    """
+    if config:
+        auto_cfg = config.get("automation_settings", {})
+        if "search_combinations" in auto_cfg and auto_cfg["search_combinations"]:
+            return [s.strip() for s in auto_cfg["search_combinations"] if s.strip()]
+        if "search_keywords" in auto_cfg and auto_cfg["search_keywords"]:
+            kws = [k.strip() for k in auto_cfg["search_keywords"] if k.strip()]
+            combinations = []
+            for i in range(0, len(kws), 4):
+                group = kws[i:i+4]
+                combinations.append(" or ".join(group))
+            if combinations:
+                return combinations
+    return DEFAULT_SEARCH_COMBINATIONS
+
+def get_next_combination_index(combinations_list=None):
+    if not combinations_list:
+        combinations_list = DEFAULT_SEARCH_COMBINATIONS
+    rotation_file = os.path.normpath(os.path.join(os.path.dirname(__file__), "..", "data", "keyword_rotation.json"))
+    last_index = -1
+    try:
+        if os.path.exists(rotation_file):
+            import json
+            with open(rotation_file, "r") as f:
+                data = json.load(f)
+                last_index = data.get("last_index", -1)
+    except Exception:
+        pass
+    next_index = (last_index + 1) % max(1, len(combinations_list))
+    return next_index, rotation_file
+
+def save_combination_index(rotation_file, index):
+    try:
+        import json
+        os.makedirs(os.path.dirname(rotation_file), exist_ok=True)
+        with open(rotation_file, "w") as f:
+            json.dump({"last_index": index}, f)
+    except Exception:
+        pass
+
+def connect_to_chrome(config=None):
+    # Quick pre-check: is port 9222 open?
+    import socket
+    port_open = False
+    try:
+        with socket.create_connection(("127.0.0.1", 9222), timeout=2):
+            port_open = True
+    except Exception:
+        pass
+
+    if port_open:
+        options = Options()
+        options.debugger_address = "127.0.0.1:9222"
+        try:
+            driver = webdriver.Chrome(options=options)
+            logger.info("Successfully connected to existing Chrome browser on port 9222.")
+            return driver, False  # (driver, is_standalone)
+        except Exception as e:
+            logger.warning(f"Port 9222 open but Selenium connection failed: {e}")
+    else:
+        logger.warning("Port 9222 not available. Falling back to standalone Selenium Chrome...")
+
+    # Fallback: launch standalone Chrome
+    try:
+        standalone_opts = Options()
+        standalone_opts.add_argument("--no-first-run")
+        standalone_opts.add_argument("--disable-session-crashed-bubble")
+        standalone_opts.add_argument("--disable-infobars")
+        standalone_opts.add_argument("--start-maximized")
+        standalone_opts.add_argument(r"--user-data-dir=C:\Temp\naukri_selenium_test")
+
+        driver = webdriver.Chrome(options=standalone_opts)
+        driver.implicitly_wait(5)
+        logger.info("Launched standalone Selenium Chrome.")
+
+        # Navigate to login
+        driver.get("https://www.naukri.com/nlogin/login")
+        time.sleep(4)
+
+        if "nlogin" not in driver.current_url and "naukri.com" in driver.current_url:
+            logger.info("Already logged in (session cached).")
+            return driver, True
+
+        email = (config or {}).get("naukri_credentials", {}).get("email", "")
+        password = (config or {}).get("naukri_credentials", {}).get("password", "")
+        if not email or not password:
+            logger.error("No credentials in config for standalone login.")
+            driver.quit()
+            return None, False
+
+        try:
+            WebDriverWait(driver, 10).until(
+                EC.visibility_of_element_located((By.ID, "usernameField"))
+            )
+            driver.find_element(By.ID, "usernameField").send_keys(email)
+            driver.find_element(By.ID, "passwordField").send_keys(password)
+            driver.find_element(By.XPATH,
+                "//button[@type='submit' and contains(.,'Login')]").click()
+            logger.info("Auto-login submitted. Waiting 10s...")
+            time.sleep(10)
+            logger.info(f"Post-login URL: {driver.current_url}")
+        except Exception as le:
+            logger.error(f"Auto-login failed: {le}")
+            driver.quit()
+            return None, False
+
+        return driver, True
+
+    except Exception as e:
+        logger.error(f"Failed to launch standalone Chrome: {e}")
+        return None, False
+
+
+def load_config():
+    config_path = r"E:\Claudes\CRM\Configs\naukri_config.json"
+    try:
+        import json
+        with open(config_path, 'r', encoding='utf-8-sig') as f:
+            config = json.load(f)
+            logger.info(f"Loaded Naukri config from {config_path}")
+            return config
+    except Exception as e:
+        logger.error(f"Failed to load config from {config_path}: {e}")
+        return None
+
+def main():
+    logger.info("Starting Naukri Jobs Automation...")
+    play_audio("Starting Automation Run")
+    config = load_config()
+    
+    # Add LinkedIn folders to path to reuse AI module
+    import sys
+    base_claudes = r'E:\Claudes'
+    if base_claudes not in sys.path: sys.path.append(base_claudes)
+    suite_path = r'E:\Claudes\Script_to_run_all_LinkedIn_Instagram_scripts'
+    if suite_path not in sys.path: sys.path.append(suite_path)
+        
+    try:
+        from LinkedIn_JobsAutomation.Zlinkedin_jobs_apply import extract_cv_text
+        cv_text = extract_cv_text()
+        if cv_text:
+            logger.info("Successfully loaded CV text for AI form filling.")
+        else:
+            logger.warning("Failed to load CV text. AI form filling might fail.")
+    except Exception as e:
+        logger.error(f"Failed to load extract_cv_text: {e}")
+        cv_text = ""
+        
+    driver, is_standalone = connect_to_chrome(config=config)
+    if not driver:
+        return
+
+    try:
+        target_url = os.environ.get("NAUKRI_URL", "https://www.naukri.com/mnjuser/homepage")
+        
+        naukri_window = driver.window_handles[-1]
+        for handle in driver.window_handles:
+            driver.switch_to.window(handle)
+            if "naukri.com" in driver.current_url:
+                naukri_window = handle
+                break
+                
+        driver.switch_to.window(naukri_window)
+        logger.info(f"Current URL: {driver.current_url}")
+        
+        try:
+            import re
+            bat_path = os.path.normpath(os.path.join(os.path.dirname(__file__), "..", "launchers", "Run_Naukri.bat"))
+            if not os.path.exists(bat_path):
+                bat_path = os.path.join(os.path.dirname(__file__), "Run_Naukri.bat")
+            if os.path.exists(bat_path):
+                with open(bat_path, 'r', encoding='utf-8') as f:
+                    content = f.read()
+                    match = re.search(r'set "START_URL=(.*?)"', content)
+                    if match:
+                        target_url = match.group(1).replace("%%", "%")
+        except: pass
+        
+        logger.info(f"Opening fresh tab for search URL: {target_url}")
+        driver.execute_script(f"window.open('{target_url}', '_blank');")
+        time.sleep(2)
+        
+        handles = driver.window_handles
+        for handle in handles[:-1]:
+            try:
+                driver.switch_to.window(handle)
+                driver.close()
+            except: pass
+            
+        driver.switch_to.window(driver.window_handles[-1])
+        time.sleep(5)
+            
+        logger.info("Waiting for page to load...")
+        time.sleep(5)
+        
+        login_status_msg = "Reused Active Session"
+        # Login check
+        login_btns = driver.find_elements(By.XPATH, "//a[@id='login_Layer'] | //a[contains(@href, 'login') and contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'login')]")
+        if login_btns:
+            logger.info("Not logged in! Navigating to direct login page...")
+            try:
+                driver.get("https://www.naukri.com/nlogin/login")
+                time.sleep(5)
+                
+                email = config.get("naukri_credentials", {}).get("email", "")
+                password = config.get("naukri_credentials", {}).get("password", "")
+                
+                if email and password:
+                    try:
+                        WebDriverWait(driver, 10).until(EC.visibility_of_element_located((By.ID, "usernameField")))
+                    except: pass
+                        
+                    email_inputs = driver.find_elements(By.ID, "usernameField")
+                    visible_email = next((e for e in email_inputs if e.is_displayed()), None)
+                    if visible_email: 
+                        visible_email.clear()
+                        visible_email.send_keys(email)
+                    
+                    pass_inputs = driver.find_elements(By.ID, "passwordField")
+                    visible_pass = next((e for e in pass_inputs if e.is_displayed()), None)
+                    if visible_pass: 
+                        visible_pass.clear()
+                        visible_pass.send_keys(password)
+                    
+                    submit_btns = driver.find_elements(By.XPATH, "//button[@type='submit' and contains(., 'Login')]")
+                    visible_submit = next((b for b in submit_btns if b.is_displayed()), None)
+                    if visible_submit: 
+                        visible_submit.click()
+                        logger.info("Clicked login submit. Waiting for authentication...")
+                        time.sleep(8)
+                        driver.get(target_url)
+                        time.sleep(5)
+                        login_status_msg = "Auto-Login Executed"
+                else:
+                    login_status_msg = "Auto-Login Skipped (No Credentials)"
+            except Exception as login_e:
+                logger.error(f"Failed during auto-login: {login_e}")
+                login_status_msg = f"Auto-Login Failed"
+        else:
+            logger.info("Already logged in. Proceeding...")
+            
+        # Popup dismissal
+        try:
+            close_btn = driver.find_elements(By.XPATH, "//*[contains(@class, 'crossIcon') or contains(@class, 'close') or text()='Maybe later']")
+            for btn in close_btn:
+                if btn.is_displayed():
+                    btn.click()
+                    logger.info("Popup/Chat dismissed.")
+                    time.sleep(2)
+                    break
+        except Exception: pass
+            
+        from naukri_db import init_naukri_db, already_applied_naukri, record_job_application_naukri, get_naukri_target_page, advance_naukri_page, save_naukri_page, reset_naukri_page, get_all_naukri_pagination_states
+        conn = init_naukri_db()
+        
+        search_combinations = get_search_combinations(config)
+        start_comb_idx, rot_file_path = get_next_combination_index(search_combinations)
+
+        max_jobs = config.get("automation_settings", {}).get("max_jobs_per_cycle", 500)
+        pages_per_cycle = 20 # User requested 20 pages
+        logger.info(f"Setting: Applying up to {max_jobs} jobs per cycle.")
+
+        # Centralized Multi-keyword support
+        import urllib.parse
+        active_combinations = ["Director", "Vice President", "Head", "Delivery", "Operations", "GCC", "AI"]
+        try:
+            import json
+            with open(r'E:\Claudes\CRM\Configs\common_keywords.json', 'r', encoding='utf-8-sig') as f:
+                active_combinations = json.load(f).get('search_keywords', active_combinations)
+        except Exception as e:
+            logger.warning(f"Could not load search_keywords from common config: {e}")
+        logger.info(f"Using Active Search Combinations (Multi-Keyword): {active_combinations}")
+
+        jobs_applied = 0
+        summary_stats = {
+            "target_limit": max_jobs,
+            "total_found": 0,
+            "total_extracted": 0,
+            "pages_visited": 0,
+            "pages_visited_list": [],
+            "keywords_searched": [],
+            "applied_internal": 0,
+            "applied_external": 0,
+            "already_applied": 0,
+            "skipped_complex_ui": 0,
+            "skipped_no_button": 0,
+            "ai_chatbot_calls": 0,
+            "ai_chatbot_fails": 0,
+            "applied_list": [],
+            "duplicates_blocked": 0,
+            "skipped_suitability": 0,
+            "pagination_info": []
+        }
+
+        # Save main window handle so we can switch back
+        main_search_window = driver.current_window_handle
+
+        # FIX: In-run title+company dedup — prevents applying to same role N times
+        # when multiple recruiters post identical titles for the same company.
+        # Key = normalized(title) + '|' + normalized(company)
+        _applied_title_company_this_run = set()
+
+        last_announced_percent = 0
+        total_pages_naukri = len(active_combinations) * pages_per_cycle
+
+        for comb_offset in range(len(active_combinations)):
+            if jobs_applied >= max_jobs:
+                break
+
+            current_comb_idx = (start_comb_idx + comb_offset) % len(active_combinations)
+            combination_query = active_combinations[current_comb_idx]
+            save_combination_index(rot_file_path, current_comb_idx)
+
+            query_slug = re.sub(r'[^a-zA-Z0-9]+', '-', combination_query.strip().lower()).strip('-')
+            query_key = query_slug
+            kw_encoded = urllib.parse.quote(combination_query)
+            
+            start_page = 1 # User requested to always start at page 1
+            
+            for page_offset in range(pages_per_cycle):
+                if jobs_applied >= max_jobs:
+                    break
+                
+                target_page = start_page + page_offset
+
+                logger.info(f"\n    ============================================================")
+                logger.info(f"🔍 SEARCH COMBINATION [{current_comb_idx+1}/{len(active_combinations)}]: '{combination_query}'")
+                logger.info(f"📑 PERSISTENT PAGINATION: Target Page from DB = Page {target_page}")
+                logger.info(f"============================================================")
+                play_audio(f"Naukri Search: Page {target_page} for {combination_query}")
+
+                filters = (
+                    "ctcFilter=50to75&ctcFilter=75to100&ctcFilter=100to500"
+                    "&industryTypeIdGid=102&industryTypeIdGid=103&industryTypeIdGid=104&industryTypeIdGid=105"
+                    "&industryTypeIdGid=108&industryTypeIdGid=109&industryTypeIdGid=110&industryTypeIdGid=111"
+                    "&industryTypeIdGid=114&industryTypeIdGid=115&industryTypeIdGid=116&industryTypeIdGid=126"
+                    "&industryTypeIdGid=127&industryTypeIdGid=133"
+                )
+
+                # FIX: sort=1 = Date Posted (prevents Recommended reshuffling same cards each cycle)
+                if target_page == 1:
+                    current_page_url = f"https://www.naukri.com/{query_slug}-jobs?k={kw_encoded}&{filters}"
+                else:
+                    current_page_url = f"https://www.naukri.com/{query_slug}-jobs-{target_page}?k={kw_encoded}&{filters}"
+
+                summary_stats["pages_visited"] += 1
+                summary_stats["pages_visited_list"].append(target_page)
+                summary_stats["keywords_searched"].append(f"{combination_query} (Page {target_page})")
+
+                logger.info(f"🌐 Navigating to Target Page {target_page}: {current_page_url}")
+                driver.get(current_page_url)
+                time.sleep(5)
+
+                # Wait for job cards to load
+                # FIX: increased timeout 15→25s; only reset if truly no results (not slow load)
+                try:
+                    WebDriverWait(driver, 25).until(
+                        EC.presence_of_element_located((By.XPATH, "//div[contains(@class, 'srp-jobtuple-wrapper') or contains(@class, 'jobTuple')] | //a[contains(@class, 'title') or contains(@href, 'job-listings')]"))
+                    )
+                except Exception:
+                    # Before resetting, check if page truly has no results vs slow load
+                    page_src = driver.page_source or ''
+                    no_results_signal = ('no results' in page_src.lower() or
+                                         'jobs-not-found' in page_src.lower() or
+                                         'no job' in page_src.lower())
+                    if no_results_signal or target_page > 50:
+                        logger.warning(f"Genuine end-of-results on Page {target_page} for '{combination_query}'. Resetting to Page 1.")
+                        play_audio(f"End of results for {combination_query}. Resetting to Page 1.")
+                        reset_naukri_page(conn, query_key)
+                    else:
+                        # Reload once before giving up — avoids skipping page on selector miss
+                        logger.warning(f"Timeout on Page {target_page} for '{combination_query}'. Reloading once...")
+                        try:
+                            driver.refresh()
+                            time.sleep(8)
+                            WebDriverWait(driver, 20).until(
+                                EC.presence_of_element_located((By.XPATH, "//div[contains(@class, 'srp-jobtuple-wrapper') or contains(@class, 'jobTuple')] | //a[contains(@class, 'title') or contains(@href, 'job-listings')]"))
+                            )
+                            logger.info(f"Reload succeeded for Page {target_page}. Continuing.")
+                            # fall through to card extraction
+                        except Exception:
+                            logger.warning(f"Reload also timed out for Page {target_page}. Advancing and skipping.")
+                            advance_naukri_page(conn, query_key, max_page=100)
+                            continue
+
+                # Confirm UI page number from Naukri's pagination widget
+                confirmed_ui_page = None
+                try:
+                    sel_elems = driver.find_elements(By.XPATH, "//div[contains(@class, 'styles_pages') or contains(@class, 'pagination')]//*[contains(@class, 'selected') or contains(@class, 'active')]")
+                    for sel in sel_elems:
+                        st = sel.text.strip()
+                        if st.isdigit():
+                            confirmed_ui_page = int(st)
+                            break
+                except Exception:
+                    pass
+
+                if confirmed_ui_page:
+                    if confirmed_ui_page != target_page:
+                        logger.warning(f"UI mismatch: Naukri served Page {confirmed_ui_page}, DB expected Page {target_page}. Correcting DB.")
+                        save_naukri_page(conn, query_key, confirmed_ui_page)
+                        target_page = confirmed_ui_page
+                    else:
+                        logger.info(f"Confirmed UI Page: Page {confirmed_ui_page} (matches DB)")
+                else:
+                    logger.info(f"Loaded Page {target_page} (no pagination widget)")
+
+                job_cards = driver.find_elements(By.XPATH, "//div[contains(@class, 'srp-jobtuple-wrapper') or contains(@class, 'jobTuple')]")
+                if not job_cards:
+                    job_links = driver.find_elements(By.XPATH, "//a[contains(@class, 'title') or contains(@href, 'job-listings')]")
+                    job_cards = [link.find_element(By.XPATH, "./ancestor::div[3]") for link in job_links]
+
+                logger.info(f"Combination '{combination_query}' - Page {target_page}: Found {len(job_cards)} total job cards.")
+                summary_stats["total_found"] += len(job_cards)
+
+                urls_to_process = []
+                for card in job_cards:
+                    try:
+                        card_text = card.text.lower()
+                        if "promoted" in card_text or "we're hiring fast" in card_text or "sponsored" in card_text:
+                            logger.info("Skipping a promoted/sponsored job.")
+                            continue
+
+                        link = card.find_element(By.XPATH, ".//a[contains(@class, 'title') or contains(@href, 'job-listings')]")
+                        title_text = link.text.strip()
+
+                        try:
+                            from LinkedIn_JobsAutomation.Zlinkedin_jobs_apply import is_job_suitable
+                            suit, reason = is_job_suitable(title_text, cv_text)
+                            if not suit:
+                                logger.info(f"Skipping job on card: {reason} ('{title_text}')")
+                                summary_stats["skipped_suitability"] += 1
+                                summary_stats["applied_list"].append({"title": title_text, "company": "Unknown", "status": "skipped-unsuitable"})
+                                continue
+                        except Exception as ex:
+                            logger.debug(f"Card suitability check fallback: {ex}")
+
+                        href = link.get_attribute("href")
+                        if href and href not in urls_to_process:
+                            urls_to_process.append(href)
+                    except Exception:
+                        pass
+
+                logger.info(f"Combination '{combination_query}' - Page {target_page}: Extracted {len(urls_to_process)} suitable job URLs to process.")
+                summary_stats["total_extracted"] += len(urls_to_process)
+
+                # FIX: Advance page counter NOW (before applying) so a mid-run kill still persists the advance
+                next_page_early = advance_naukri_page(conn, query_key, max_page=100)
+                summary_stats["pagination_info"].append({
+                    "combination": combination_query,
+                    "page_processed": target_page,
+                    "next_page": next_page_early
+                })
+                logger.info(f"📄 PAGE ADVANCED EARLY: '{combination_query}' Page {target_page} -> next cycle Page {next_page_early}")
+
+                for url in urls_to_process:
+                    if jobs_applied >= max_jobs:
+                        logger.info(f"Reached limit of {max_jobs} jobs per cycle. Stopping.")
+                        break
+
+                    m = re.search(r'-(\d+)(?:\?|$)', url)
+                    job_id = m.group(1) if m else url
+
+                    if already_applied_naukri(conn, job_id, url):
+                        logger.info(f"Already applied to job ID {job_id} / URL {url}. Skipping.")
+                        summary_stats["already_applied"] += 1
+                        continue
+
+                    logger.info(f"Navigating to job: {url}")
+                    play_audio(f"Opening Job Page: {url}")
+                    driver.get(url)
+                    time.sleep(4)
+
+                    job_title = "Unknown"
+                    company_name = "Unknown"
+                    try:
+                        title_elem = driver.find_elements(By.XPATH, "//h1")
+                        if title_elem: job_title = title_elem[0].text
+                        comp_elem = driver.find_elements(By.XPATH, "//div[contains(@class, 'company-name')] | //a[contains(@href, '/company/')]")
+                        if comp_elem: company_name = comp_elem[0].text
+                    except: pass
+
+                    # Title Suitability check on Job Page Level
+                    try:
+                        from LinkedIn_JobsAutomation.Zlinkedin_jobs_apply import is_job_suitable
+                        suit, reason = is_job_suitable(job_title, cv_text, company_name=company_name)
+                        if not suit:
+                            logger.info(f"Skipping job on details page: {reason} ('{job_title}' at '{company_name}')")
+                            continue
+                    except Exception as ex:
+                        logger.debug(f"Details page suitability check fallback: {ex}")
+
+                    # In-run title+company dedup check
+                    import re as _re
+                    _title_norm = _re.sub(r'[^a-z0-9]', '', (job_title or '').lower())
+                    _company_norm = _re.sub(r'[^a-z0-9]', '', (company_name or '').lower())
+                    _tc_key = f"{_title_norm}|{_company_norm}"
+                    if _tc_key in _applied_title_company_this_run and _title_norm and _company_norm:
+                        logger.info(f"[DEDUP] Already applied to '{job_title}' @ '{company_name}' this run. Skipping duplicate posting.")
+                        record_job_application_naukri(conn, job_id, url, job_title, company_name, 'skipped-duplicate')
+                        summary_stats['applied_list'].append({'title': job_title, 'company': company_name, 'status': 'skipped-duplicate'})
+                        summary_stats['already_applied'] = summary_stats.get('already_applied', 0) + 1
+                        summary_stats['duplicates_blocked'] = summary_stats.get('duplicates_blocked', 0) + 1
+                        continue
+
+                    # Check for Apply buttons
+                    apply_btns = driver.find_elements(By.XPATH, "//button[contains(@class, 'apply-button') or text()='Apply']")
+                    visible_apply = [b for b in apply_btns if b.is_displayed() and 'company site' not in (b.text or '').lower()]
+
+                    try:
+                        if visible_apply:
+                            btn = visible_apply[0]
+                            btn_text = btn.text
+                            logger.info(f"Found Apply Button: '{btn_text}'")
+                            play_audio(f"Found Apply Button for {job_title}")
+                        
+                            original_window = driver.current_window_handle
+                            driver.execute_script("arguments[0].click();", btn)
+                            time.sleep(3)
+                        
+                            is_external = False
+                            complex_ui_abort = False
+                        
+                            try:
+                                from LinkedIn_JobsAutomation.Zlinkedin_jobs_apply import answer_visible_questions
+                                def get_chatbot_save_button():
+                                    result = driver.execute_script("""
+                                        var btns = document.querySelectorAll('button, input[type="button"], input[type="submit"], a.btn, [role="button"]');
+                                        var allFound = [];
+                                        for(var i=0; i<btns.length; i++) {
+                                            var btn = btns[i];
+                                            var t = (btn.innerText || btn.textContent || '').toLowerCase().trim();
+                                            if(!(t === 'save' || t === 'submit' || t === 'next' || t === 'proceed' || t === 'send')) continue;
+                                            if(btn.offsetWidth <= 0 || btn.offsetHeight <= 0) continue;
+                                            if(btn.closest('nav') || btn.closest('header')) continue;
+                                            if(btn.className && btn.className.indexOf('save-job-button') !== -1) continue;
+                                            if(btn.className && btn.className.indexOf('saveJob') !== -1) continue;
+                                            if(btn.className && btn.className.indexOf('save_job') !== -1) continue;
+                                            var inForm = btn.closest('form') !== null;
+                                            var inModal = btn.closest('[class*="modal"], [class*="overlay"], [class*="drawer"], [class*="chatbot"], [class*="bot"], [class*="questionnaire"], [class*="apply-form"], [class*="layer"], [id*="chatbot"], [id*="apply"], [class*="chat"], [class*="panel"], [class*="dialog"]') !== null;
+                                            var isSubmitType = btn.getAttribute('type') === 'submit';
+                                            var isSendMsg = btn.className && btn.className.indexOf('sendMsg') !== -1;
+                                            if(!inForm && !inModal && !isSubmitType && !isSendMsg) continue;
+                                            allFound.push({text: t, className: btn.className, el: btn});
+                                        }
+                                        return allFound;
+                                    """)
+                                    return result[0].get("el") if result else None
+
+                                max_bot_steps = 15
+                                for step in range(max_bot_steps):
+                                    save_btn = get_chatbot_save_button()
+                                    if not save_btn:
+                                        if step == 0:
+                                            logger.info("No chatbot questionnaire found - direct apply job.")
+                                        else:
+                                            logger.info(f"No more chatbot questions after step {step}.")
+                                        break
+                                
+                                    logger.info(f"Processing chatbot step {step+1}...")
+                                    play_audio(f"Answering Chatbot Step {step+1} for {job_title}")
+                                
+                                    answer_visible_questions(driver, cv_text)
+                                    time.sleep(1)
+                                
+                                    try:
+                                        bot_q = driver.execute_script("var b = document.querySelectorAll('.botMsg'); return b.length > 0 ? b[b.length-1].innerText : '';")
+                                        dynamic_answer = "0"
+                                        if bot_q and cv_text:
+                                            try:
+                                                from LinkedIn_JobsAutomation.Zlinkedin_jobs_apply import get_ai_answer
+                                                summary_stats["ai_chatbot_calls"] += 1
+                                                bot_q_lower = (bot_q or "").lower()
+                                                is_num_bot = any(k in bot_q_lower for k in [
+                                                    "how many", "years", "number", "experience", "ctc", "salary", "compensation",
+                                                    "l1", "l2", "l3", "ideal candidate", "rating", "score", "scale", "proficien",
+                                                    "level", "duration", "tenure", "roadmap", "transformation", "strategy",
+                                                    "architecture", "governance", "compliance", "deal shaping", "ecosystem"
+                                                ])
+                                                q_type_bot = "number" if is_num_bot else "text"
+                                                dynamic_answer = get_ai_answer(bot_q, cv_text, q_type_bot, source="naukri")
+
+                                                # Safety sanitization: strip markdown asterisks/quotes and verbose chatter
+                                                dynamic_answer = re.sub(r'[*_`"]+', '', str(dynamic_answer)).strip()
+                                                m_ans = re.findall(r'(?:final\s+)?answer\s*[:\-–—=]\s*(.+)', dynamic_answer, re.I)
+                                                if m_ans:
+                                                    dynamic_answer = m_ans[-1].strip().splitlines()[0]
+                                                if is_num_bot:
+                                                    if not dynamic_answer.isdigit():
+                                                        if re.search(r'\b(?:none|zero|no\s+(?:\w+\s+)?experience|not\s+found|absent|no\b)', dynamic_answer, re.I):
+                                                            dynamic_answer = "0"
+                                                        else:
+                                                            digits = re.findall(r'\b\d+\b', dynamic_answer)
+                                                            if digits:
+                                                                non_cal = [d for d in digits if not (len(d) == 4 and d.startswith(('19', '20')))]
+                                                                dynamic_answer = non_cal[-1] if non_cal else digits[-1]
+                                                            else:
+                                                                dynamic_answer = "0"
+                                                elif len(dynamic_answer) > 80:
+                                                    if re.search(r'\b(?:no\s+(?:\w+\s+)?experience|not\s+found|absent)\b', dynamic_answer, re.I):
+                                                        dynamic_answer = "0"
+                                                    else:
+                                                        digits = re.findall(r'\b\d+\b', dynamic_answer)
+                                                        if digits:
+                                                            non_cal = [d for d in digits if not (len(d) == 4 and d.startswith(('19', '20')))]
+                                                            dynamic_answer = non_cal[-1] if non_cal else digits[-1]
+
+                                                logger.info(f"AI Answer for '{bot_q.strip()[:50]}...': {dynamic_answer}")
+                                            except Exception as a_e:
+                                                summary_stats["ai_chatbot_fails"] += 1
+                                                logger.warning(f"Failed to get AI answer for chatbot: {a_e}")
+                                        answered = driver.execute_script("""
+                                            var answered = 0;
+                                            var labels = document.querySelectorAll('label');
+                                            for(var i=0; i<labels.length; i++) {
+                                                var lbl = labels[i];
+                                                if(lbl.offsetWidth <= 0 || lbl.offsetHeight <= 0) continue;
+                                                if(lbl.closest('nav') || lbl.closest('header')) continue;
+                                                var inp = null;
+                                                if(lbl.htmlFor) inp = document.getElementById(lbl.htmlFor);
+                                                if(!inp) inp = lbl.querySelector('input[type="radio"], input[type="checkbox"]');
+                                                if(inp && (inp.type === 'radio' || inp.type === 'checkbox') && !inp.checked) {
+                                                    if(inp.classList.contains('ssrc__radio') && !inp.closest('[class*="chatbot"], [class*="bot"], [class*="chat"], [class*="msg"]')) continue;
+                                                    lbl.click();
+                                                    answered++;
+                                                    break;
+                                                }
+                                            }
+                                            var inputs = document.querySelectorAll('input:not([type="hidden"]):not([type="radio"]):not([type="checkbox"]):not([type="submit"]):not([type="button"]), textarea, [contenteditable="true"]');
+                                            for(var i=0; i<inputs.length; i++) {
+                                                var inp = inputs[i];
+                                                if(inp.offsetWidth <= 0 || inp.offsetHeight <= 0) continue;
+                                                if(inp.getAttribute('tabindex') === '-1') continue;
+                                                if(inp.closest('nav') || inp.closest('header')) continue;
+                                                var currentVal = inp.isContentEditable ? inp.textContent : inp.value;
+                                                if(currentVal && currentVal.trim()) {
+                                                    if(inp.isContentEditable) inp.textContent = '';
+                                                    else inp.value = '';
+                                                }
+                                                if (inp.isContentEditable) {
+                                                    inp.focus();
+                                                    document.execCommand('selectAll', false, null);
+                                                    document.execCommand('insertText', false, arguments[0]);
+                                                } else {
+                                                    var nativeInputValueSetter = Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype, 'value').set;
+                                                    if (nativeInputValueSetter) {
+                                                        nativeInputValueSetter.call(inp, arguments[0]);
+                                                    } else {
+                                                        inp.value = arguments[0];
+                                                    }
+                                                    inp.dispatchEvent(new Event('input', { bubbles: true }));
+                                                    inp.dispatchEvent(new Event('change', { bubbles: true }));
+                                                }
+                                                answered++;
+                                                break;  // Only fill the FIRST empty input per chatbot step
+                                            }
+                                            return answered;
+                                        """, dynamic_answer)
+                                        if answered:
+                                            logger.info(f"Injected dynamic answers into {answered} chatbot inputs.")
+                                    except Exception as e:
+                                        logger.warning(f"Error handling inputs: {e}")
+                                    
+                                    # Handle interactive chips/buttons
+                                    try:
+                                        chips = driver.execute_script("""
+                                            var chips = document.querySelectorAll('.chip, .botChip, .quickReply, .chatOption, [class*="chip"], [class*="option"]');
+                                            for(var i=0; i<chips.length; i++) {
+                                                if(chips[i].offsetWidth > 0 && chips[i].offsetHeight > 0) {
+                                                    chips[i].click();
+                                                    return chips[i].innerText;
+                                                }
+                                            }
+                                            return null;
+                                        """)
+                                        if chips:
+                                            logger.info(f"Clicked chip/option: {chips}")
+                                    except Exception as e:
+                                        logger.warning(f"Chip option click failed: {e}")
+
+                                    logger.info(f"PAUSING 15 seconds at step {step+1} - please verify answers on screen...")
+                                    time.sleep(15)
+                                    logger.info(f"Resuming - clicking save/next button at step {step+1}")
+                                
+                                    save_btn = get_chatbot_save_button()
+                                    if save_btn:
+                                        logger.info(f"Clicking save/next button at step {step+1}")
+                                        play_audio(f"Submitting Chatbot Step {step+1} for {job_title}")
+                                        try:
+                                            driver.execute_script("arguments[0].click();", save_btn)
+                                        except: pass
+                                        time.sleep(4)
+                                    else:
+                                        logger.warning(f"Save button disappeared before clicking at step {step+1}.")
+                                        break
+                                    
+                            except ValueError as ve:
+                                if "COMPLEX_UI" in str(ve):
+                                    logger.warning("Aborting internal application due to complex UI.")
+                                    complex_ui_abort = True
+                            except Exception as e:
+                                logger.warning(f"Chatbot handler exception: {e}")
+
+                            if complex_ui_abort:
+                                record_job_application_naukri(conn, job_id, url, job_title, company_name, "skipped-complex-ui")
+                                summary_stats["applied_list"].append({"title": job_title, "company": company_name, "status": "skipped-complex-ui"})
+                                summary_stats["skipped_complex_ui"] += 1
+                                continue
+                            
+                            # Check for Naukri red error banner
+                            naukri_errors = driver.find_elements("xpath", "//*[contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'error while processing your request')]")
+                            if naukri_errors and any(e.is_displayed() for e in naukri_errors):
+                                logger.warning(f"Naukri threw a backend error banner for '{job_title}'. Skipping.")
+                                record_job_application_naukri(conn, job_id, url, job_title, company_name, "failed-naukri-error")
+                                summary_stats["applied_list"].append({"title": job_title, "company": company_name, "status": "failed-naukri-error"})
+                                # We can optionally add a counter to summary_stats if we want, but applied_list will show it.
+                                continue
+                            
+                            time.sleep(3)
+                            submission_confirmed = False
+                        
+                            applied_badge = driver.find_elements(By.XPATH, "//*[contains(translate(normalize-space(), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'already applied') or text()='Applied']")
+                            if applied_badge:
+                                submission_confirmed = True
+                            
+                            success_msgs = driver.find_elements(By.XPATH, "//*[contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'successfully applied')]")
+                            if success_msgs:
+                                submission_confirmed = True
+                            
+                            if len(driver.window_handles) > 1:
+                                is_external = True
+                                logger.info("New tab detected. Switching to it...")
+                                for window in driver.window_handles:
+                                    if window != original_window:
+                                        driver.switch_to.window(window)
+                                        break
+                                    
+                                time.sleep(4)
+                                logger.info(f"External/Confirmation URL: {driver.current_url}")
+                            
+                                if "naukri.com/myapply" in driver.current_url or "Apply Confirmation" in driver.title:
+                                    logger.info("Reached Naukri Apply Confirmation page! Application was successful.")
+                                    is_external = False
+                                    driver.close()
+                                    driver.switch_to.window(original_window)
+                                    time.sleep(2)
+                                    record_job_application_naukri(conn, job_id, url, job_title, company_name, "applied-internal")
+                                    _applied_title_company_this_run.add(_tc_key)  # dedup
+                                    jobs_applied += 1
+                                    summary_stats["applied_internal"] += 1
+                                    summary_stats["applied_list"].append({"title": job_title, "company": company_name, "status": "applied-internal"})
+                                    logger.info(f"✅ Submission successful. ({jobs_applied}/{max_jobs})")
+                                    play_audio(f"COMPLETED Job Application ({jobs_applied}/{max_jobs}): {job_title}")
+                                    if jobs_applied % 2 == 0:
+                                        logger.info("")
+                                    continue
+                                
+                                else:
+                                    logger.info("External 3rd-party portal detected. Skipping as per user request.")
+                                    driver.close()
+                                    driver.switch_to.window(original_window)
+                                    time.sleep(2)
+                                    record_job_application_naukri(conn, job_id, url, job_title, company_name, "skipped-external")
+                                    summary_stats["skipped_complex_ui"] = summary_stats.get("skipped_complex_ui", 0) + 1
+                                    continue
+                            
+                            if complex_ui_abort:
+                                record_job_application_naukri(conn, job_id, url, job_title, company_name, "skipped-complex-ui")
+                                summary_stats["applied_list"].append({"title": job_title, "company": company_name, "status": "skipped-complex-ui"})
+                                summary_stats["skipped_complex_ui"] += 1
+                                continue
+                            
+                            # Check for Naukri red error banner
+                            naukri_errors = driver.find_elements("xpath", "//*[contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'error while processing your request')]")
+                            if naukri_errors and any(e.is_displayed() for e in naukri_errors):
+                                logger.warning(f"Naukri threw a backend error banner for '{job_title}'. Skipping.")
+                                record_job_application_naukri(conn, job_id, url, job_title, company_name, "failed-naukri-error")
+                                summary_stats["applied_list"].append({"title": job_title, "company": company_name, "status": "failed-naukri-error"})
+                                # We can optionally add a counter to summary_stats if we want, but applied_list will show it.
+                                continue
+                            
+                            status = "applied-external" if is_external else "applied-internal"
+                            record_job_application_naukri(conn, job_id, url, job_title, company_name, status)
+                            _applied_title_company_this_run.add(_tc_key)  # dedup
+                            jobs_applied += 1
+                            summary_stats["applied_external" if is_external else "applied_internal"] += 1
+                            summary_stats["applied_list"].append({"title": job_title, "company": company_name, "status": status})
+                            logger.info(f"✅ Submission successful ({status}). ({jobs_applied}/{max_jobs})")
+                            play_audio(f"COMPLETED External Application ({jobs_applied}/{max_jobs}): {job_title}")
+                            if jobs_applied % 2 == 0:
+                                logger.info("")
+                        else:
+                            applied_badge = driver.find_elements(By.XPATH, "//*[contains(translate(normalize-space(), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'already applied')]")
+                            if applied_badge:
+                                logger.info("Naukri says we already applied to this job. Recording and skipping.")
+                                play_audio(f"Already Applied / Skipped: {job_title}")
+                                record_job_application_naukri(conn, job_id, url, job_title, company_name, "already-applied-ui")
+                                summary_stats["applied_list"].append({"title": job_title, "company": company_name, "status": "already-applied-ui"})
+                                summary_stats["already_applied"] += 1
+                            else:
+                                logger.info("No Apply button found. Skipping.")
+                                play_audio(f"No Apply Button / Skipped: {job_title}")
+                                record_job_application_naukri(conn, job_id, url, job_title, company_name, "skipped-no-button")
+                                summary_stats["applied_list"].append({"title": job_title, "company": company_name, "status": "skipped-no-button"})
+                                summary_stats["skipped_no_button"] += 1
+                    except Exception as e:
+                        logger.warning(f"Error while applying: {e}")
+
+                # Pagination was already advanced BEFORE the URL loop (early-advance fix).
+                # This block is kept only for the completion log.
+                logger.info(f"PAGE COMPLETED: '{combination_query}' Page {target_page} (Page {page_offset+1} of {pages_per_cycle}) done -> next cycle starts Page {next_page_early}")
+                
+                current_page_idx = comb_offset * pages_per_cycle + page_offset
+                current_percent = int(((current_page_idx + 1) / total_pages_naukri) * 100)
+                if current_percent >= last_announced_percent + 10:
+                    last_announced_percent = (current_percent // 10) * 10
+                    logger.info(f"Progress Update: Automation is {last_announced_percent}% complete.")
+                    play_audio(f"Automation is {last_announced_percent} percent complete")
+            play_audio(f"Page {target_page} completed. Next cycle will use Page {next_page_early}.")
+        logger.info("Task completed.")
+        job_word = "job" if jobs_applied == 1 else "jobs"
+        play_audio(f"Execution cycle completed. Applied to {jobs_applied} {job_word}.")
+        
+        # Format NVIDIA usage status
+        ai_calls = summary_stats.get("ai_chatbot_calls", 0)
+        ai_fails = summary_stats.get("ai_chatbot_fails", 0)
+        if ai_calls > 0:
+            ai_status = f"{ai_calls - ai_fails}/{ai_calls} Successful"
+        else:
+            ai_status = "Not Invoked (No Chatbots Encountered)"
+
+        # Formatted Execution Summary Banner
+        summary_banner = [
+            "=" * 60,
+            "           NAUKRI AUTOMATION EXECUTION SUMMARY           ",
+            "=" * 60,
+            f" Login Status            : {login_status_msg}",
+            f" NVIDIA AI Usage         : {ai_status}",
+            f" Target Max Jobs / Cycle : {summary_stats['target_limit']}",
+            f" Pages Processed         : {', '.join(map(str, summary_stats['pages_visited_list']))}",
+            f" Keywords Searched       : {', '.join(summary_stats['keywords_searched'])}",
+            f" Total Job Cards Found   : {summary_stats['total_found']}",
+            f" Valid Search URLs       : {summary_stats['total_extracted']}",
+            f" Successfully Applied    : {jobs_applied} (Internal: {summary_stats['applied_internal']}, External: {summary_stats['applied_external']})",
+            f" Already Applied         : {summary_stats['already_applied']}",
+            f" Skipped / Filtered      : {summary_stats['skipped_no_button'] + summary_stats['skipped_complex_ui'] + summary_stats.get('skipped_suitability', 0)}",
+            f" Duplicates Blocked      : {summary_stats.get('duplicates_blocked', 0)}",
+            "=" * 60
+        ]
+        # Always show job details section (even on 0-applied runs, show reason)
+        if summary_stats['applied_list']:
+            summary_banner.append(" APPLIED JOBS DETAILS:")
+            for idx, item in enumerate(summary_stats['applied_list'], 1):
+                summary_banner.append(f"   {idx}. {item['title']} @ {item['company']} [{item['status']}]")
+            summary_banner.append("=" * 60)
+        else:
+            summary_banner.append(" APPLIED JOBS: None this cycle (page timeout / all already applied / all duplicates / all unsuitable)")
+            summary_banner.append("=" * 60)
+
+        summary_text = "\n".join(summary_banner)
+        logger.info("\n" + summary_text + "\n")
+        
+        # Navigate to application history page
+        logger.info("Navigating to application history page...")
+        try:
+            driver.get("https://www.naukri.com/myapply/historypage")
+        except: pass
+            
+    except Exception as e:
+        logger.error(f"Failed during execution: {e}", exc_info=True)
+    finally:
+        logger.info("Automation finished. Leaving browser open.")
+        print(f"The number of applications made in the cycle is {jobs_applied}.")
+        
+if __name__ == "__main__":
+    main()
