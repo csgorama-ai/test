@@ -1,0 +1,21 @@
+{
+  "applicant_source_dir": "..",
+  "_applicant_note": "applicant.json, answers and the CV are read from the Workday project folder. Nothing personal is stored here.",
+  "browser": "chrome",
+  "headless": false,
+  "_headless_note": "Keep false. In headless mode SmartRecruiters serves a DataDome captcha; a normal headed browser is not challenged. If a captcha does appear, the job is marked 'captcha' and skipped (never solved).",
+  "live_apply": false,
+  "_live_note": "false = fill the form and stop before the final Submit. Use --live on the command line to submit.",
+  "max_per_run": 1,
+  "per_company_per_run": 1,
+  "job_timeout_seconds": 240,
+  "action_timeout_ms": 15000,
+  "api_pause_seconds": 8,
+  "api_page_size": 100,
+  "country_filter": ["in"],
+  "title_keywords": ["program manager", "project manager", "delivery manager", "operations manager", "programme manager", "head of operations", "transformation"],
+  "title_exclude": ["intern", "trainee", "junior", "associate", "analyst", "engineer", "developer", "sales", "recruiter"],
+  "recency_days": 45,
+  "fallback_answers": false,
+  "_fallback_note": "false = a required question not covered by the Workday project's answers.json stops the job as needs_review (nothing is guessed)."
+}
