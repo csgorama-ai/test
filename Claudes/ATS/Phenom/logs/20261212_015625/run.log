@@ -1,0 +1,45 @@
+01:56:25 4 candidate job(s), max 4, live=False, logs=/Volumes/Seagate/Claudes/ATS/Phenom/logs/20261212_015625
+01:56:37 === careers.godrejindustries.com | Technical Manager | https://careers.godrejindustries.com/in/en/apply?jobSeqNo=GGXGGZINP101564ENIN&step=1&stepname=person
+01:56:38   CV attached: Sandeep_CV.docx
+01:56:48   'Country Code' -> 'India (+91)'
+01:56:52   'Phone Number' corrected to 10 digits
+01:56:53   'Country' -> 'India'
+01:56:56   Q 'Gender' -> 'Male' (rule)
+01:56:57   Q 'Are you an Indian Army Veteran or former member of the Indian Arm' -> 'No' (rule)
+01:56:59   Q 'Disability' -> 'No' (rule)
+01:57:00   unticked pre-ticked opt-in: 'Email Opt-in By checking this box, I agree to receive update'
+01:57:01   ticked: 'I have read and agreed to the privacy notice.'
+01:57:04   'State' -> 'Maharashtra'
+01:57:08   dry run complete at step 1; 'Apply Now' NOT clicked
+01:57:08   (human pace: waiting 66s)
+01:58:27 === careers.mastercard.com | Technical Program Manager | https://careers.mastercard.com/us/en/apply?jobSeqNo=MASRUSR278490EXTERNALENUS&step=1&stepname=person
+01:58:29   CV attached: Sandeep_CV.docx
+01:58:41   'Local Given Name(s)' filled
+01:58:42   'Local Family Name' filled
+01:58:47   'Address Line 1' filled
+01:58:49   'City' filled
+01:58:51   'Postal Code' filled
+01:58:52   Q 'Phone Device Type' -> 'Mobile' (DeepSeek)
+01:58:54   'Phone number' corrected to 10 digits
+01:58:56   Q 'How Did You Hear About Us?' -> 'Job Board' (DeepSeek)
+01:58:58   Q 'Source' -> 'LinkedIn' (GUESSED)
+01:59:00   step 1 done -> 'Next'
+01:59:29   step 2: NOT continuing - missing: ['error: Please enter all required fields:\nPlease enter all required fields:\nis a required property', 'error: Please enter all required fields:\nPlease enter all required fields:', 'error: is a required property']
+01:59:29   (human pace: waiting 11s)
+01:59:53 === jobs.thermofisher.com | Staff Program Manager | https://jobs.thermofisher.com/global/en/apply?jobSeqNo=TFSCGLOBALR01372564EXTERNALENGLOBAL&step=1&st
+01:59:55   CV attached: Sandeep_CV.docx
+02:00:05   Q 'Are you currently a full time or part time employee at Thermo Fis' -> 'No' (DeepSeek)
+02:00:08   Q 'Are you an agency worker or contractor at Thermo Fisher Scientifi' -> 'No' (DeepSeek)
+02:00:09   Q 'Have you ever worked at Thermo Fisher Scientific or any of its af' -> 'No' (DeepSeek)
+02:00:13   'Email' filled
+02:00:14   step 1 done -> 'Next'
+02:00:37   'Address Line 1' filled
+02:00:41   'Address Line 2' filled
+02:00:43   'Postal Code' filled
+02:00:44   'Municipality' filled
+02:00:46   Q 'Phone Device Type' -> 'Mobile' (DeepSeek)
+02:00:47   'Phone Number' corrected to 10 digits
+02:00:49   ERROR: Page.evaluate: Target page, context or browser has been closed
+02:00:49   (human pace: waiting 10s)
+02:01:00   ERROR: Page.goto: Target page, context or browser has been closed
+02:01:00 SUMMARY: [('careers.godrejindustries.com', 'Technical Manager', 'dry_run_ok'), ('careers.mastercard.com', 'Technical Program Manager', 'needs_review'), ('', '', 'failed'), ('', '', 'failed')]
