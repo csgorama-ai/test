@@ -1,0 +1,63 @@
+{
+  "ntfy_server": "https://ntfy.sh",
+  "ntfy_topic": "sandeep-macbook-claudes",
+  "ntfy_each_job": false,
+  "ntfy_every_n_applied": 50,
+  "notify_email_fallback": true,
+  "_ntfy_note": "Set ntfy_topic to your topic (subscribe to the same name in the ntfy app). ntfy.sh topics are public: use a long, hard-to-guess name. ntfy_each_job = one low-priority ping per application; start/finish/crash pings are always sent.",
+  "search_automation": {
+    "engine": "brave",
+    "_engine_note": "brave = search.brave.com (tested: ~18 Workday sites/page vs Bing 10). bing = backup if Brave Search throttles.",
+    "pages_per_query": 1,
+    "max_queries_per_run": 5,
+    "pause_min_seconds": 45,
+    "pause_max_seconds": 120,
+    "redo_after_days": 7,
+    "page_settle_seconds": 8,
+    "page_load_timeout_seconds": 60,
+    "_pace_note": "2026-12-08: daily run at 04:30 -> slower pace: 45-120 s between Brave pages, 8 s settle, 60 s load timeout."
+  },
+  "search_browser": "firefox",
+  "browser": "chrome",
+  "zoom": 0.9,
+  "fallback_answers": true,
+  "job_timeout_seconds": 300,
+  "page_load_timeout_seconds": 40,
+  "stuck_park_after": 3,
+  "_stuck_note": "Abandoned applications are logged per employer in data\\stuck_employers.json; after stuck_park_after incidents the employer is skipped until --unpark <tenant>.",
+  "action_timeout_ms": 15000,
+  "_timeout_note": "A job that does not finish in job_timeout_seconds is killed, marked stuck (needs_review), and the run moves on.",
+  "_fallback_note": "true = feasibility mode: unknown required questions get a neutral default (listed in the report). Set false to stop and ask instead.",
+  "max_per_run": 40,
+  "per_site_per_run": 10,
+  "expand_page_size": 20,
+  "expand_pause_seconds": 3.0,
+  "ntfy_title_prefix": "[MacBook] ",
+  "api_timeout_seconds": 60,
+  "human_pace": {
+    "between_jobs": [
+      60,
+      150
+    ],
+    "between_pages": [
+      6,
+      15
+    ],
+    "between_steps": [
+      3,
+      7
+    ],
+    "think": [
+      0.6,
+      1.8
+    ],
+    "type_delay_ms": [
+      60,
+      140
+    ],
+    "signins_per_hour": 4
+  },
+  "_human_pace_note": "User rule 2026-12-09: all network activity at human speed (after UKG blocked the network). Used by ATS/shared/human.py. See Claudes/AGENTS.md section 3.",
+  "run_hard_stop_minutes": 240,
+  "_run_hard_stop_note": "Workday apply run stops after this many minutes (13:30 run ends by 17:30, before Breezy 18:00)."
+}

@@ -1,0 +1,417 @@
+{
+  "_note": "Answers for application questions, matched (case-insensitive regex, FIRST match wins) against the question text. These are commitments made in your name. type: select (dropdown or radio; falls back to 'text' when the field is a text box) | check | text | date | number (text box gets the number, dropdown of ranges gets the range containing it) | file | skip. Optional 'abroad': {...} overrides fields for jobs outside India. '{job_location}' = posting location. 'no_fallback': true = never guess another option.",
+  "rules": [
+    {
+      "match": "(?m)^\\s*currency\\b",
+      "type": "select",
+      "answer_regex": "\\bINR\\b|rupee",
+      "text": "INR",
+      "abroad": {
+        "answer_regex": "\\bUSD\\b|US dollar|U\\.S\\. dollar",
+        "text": "USD"
+      },
+      "no_fallback": true,
+      "_comment": "Synechron: the fallback picked AED"
+    },
+    {
+      "match": "disability .{0,40}(interfere|prevent|affect|limit|restrict).{0,40}(perform|ability|job|duties)",
+      "type": "select",
+      "answer": "No",
+      "text": "No",
+      "_comment": "Synechron; must come before the CC-305 disability rule"
+    },
+    {
+      "match": "undergo .{0,20}medical|medical (check|examination|exam|test|fitness)",
+      "type": "select",
+      "answer": "Yes",
+      "text": "Yes"
+    },
+    {
+      "match": "medical (history|condition)|health (condition|issue)|chronic illness",
+      "type": "select",
+      "answer": "No",
+      "text": "No"
+    },
+    {
+      "match": "court case|legal case|been convicted|convicted of|pending (criminal )?charges|ongoing litigation|criminal (conviction|charge|proceeding|case)",
+      "type": "select",
+      "answer": "No",
+      "text": "No",
+      "_comment": "Synechron: the fallback answered Yes"
+    },
+    {
+      "match": "relation .{0,30}(working|employed|works)|relatives? .{0,20}(working|employed|works)",
+      "type": "select",
+      "answer_regex": "^no\\b",
+      "text": "No"
+    },
+    {
+      "match": "reasons? (to|for) join|why (do you want|would you like|are you interested).{0,30}(join|work)|why .{0,30}(this (role|position|company)\\b|\\bus\\b)",
+      "type": "text",
+      "answer": "1) The role matches my 25 years of delivery, programme and GCC operations leadership. 2) The chance to build and scale teams and operations. 3) The company's growth and reputation for technology and people."
+    },
+    {
+      "match": "disability confident|guaranteed interview scheme",
+      "type": "select",
+      "answer_regex": "prefer not|^no\\b",
+      "_comment": "UK scheme opt-in; not applicable"
+    },
+    {
+      "match": "check one of the boxes|have a disability|disability status|self-identification of disability",
+      "type": "select",
+      "answer_regex": "no,? i do(n.t| not) have a disability|do(n.t| not) have a disability|^\\s*no\\b",
+      "_comment": "Sandeep: no disability (2026-12-07)"
+    },
+    {
+      "match": "reasonable adjustments|accommodation|adjustments to (our|the|your) (assessment|recruitment|interview|application|selection)|need to make any adjustments",
+      "type": "select",
+      "answer": "No",
+      "text": "No"
+    },
+    {
+      "match": "how many (projects|programmes|programs).{0,60}(oversight|at one time|simultaneous|concurrent|managed|manage)",
+      "type": "number",
+      "answer": "8",
+      "_comment": "CV: 8+ client engagements (Launchship)"
+    },
+    {
+      "match": "how many (employees|people|staff|team members|direct reports|reports).{0,60}(responsib|manage|led|lead|supervis)",
+      "type": "number",
+      "answer": "120",
+      "_comment": "CV: 120+ resource pool (IBM)"
+    },
+    {
+      "match": "(largest|size of).{0,30}team.{0,30}(managed|led)",
+      "type": "number",
+      "answer": "120"
+    },
+    {
+      "match": "\\bOCI\\b|\\bPIO\\b",
+      "type": "select",
+      "answer": "No"
+    },
+    {
+      "match": "\\b(over|at least|older than) (the age of )?(18|eighteen)|\\b18 years (of age )?(old )?or older|\\b(18|eighteen) or older|legal age",
+      "type": "select",
+      "answer": "Yes"
+    },
+    {
+      "match": "type of sponsorship|describe .{0,30}sponsorship|support you may require",
+      "type": "text",
+      "answer": "None",
+      "abroad": {
+        "answer": "Employment visa / work permit sponsorship"
+      }
+    },
+    {
+      "match": "sponsor",
+      "type": "select",
+      "answer": "No",
+      "abroad": {
+        "answer": "Yes"
+      },
+      "_comment": "any 'sponsor'/'sponsorship' wording. Indian citizen: none in India, needed elsewhere"
+    },
+    {
+      "match": "ever been an? employee of|been employed by .* (affiliates|in the past)|ever (previously )?(been employed by|worked for)",
+      "type": "select",
+      "answer": "No"
+    },
+    {
+      "match": "personal relationship",
+      "type": "select",
+      "answer": "No"
+    },
+    {
+      "match": "agreement.{0,40}obligation|non-?compete|restricts your ability to work|restrictive covenant|covenant not to compete|non-?solicitation",
+      "type": "select",
+      "answer": "No"
+    },
+    {
+      "match": "government official",
+      "type": "select",
+      "answer": "No"
+    },
+    {
+      "match": "security clearance",
+      "type": "select",
+      "answer": "No"
+    },
+    {
+      "match": "disciplinary",
+      "type": "select",
+      "answer": "No"
+    },
+    {
+      "match": "highest (level of )?(education|degree)|education(al)? level|degree level",
+      "type": "select",
+      "answer_regex": "master|post ?grad|mba|graduate degree|pgdm",
+      "no_fallback": true
+    },
+    {
+      "match": "high school diploma|\\bGED\\b|secondary school",
+      "type": "select",
+      "answer": "Yes"
+    },
+    {
+      "match": "bachelor.?s degree|university degree|college degree",
+      "type": "select",
+      "answer": "Yes"
+    },
+    {
+      "match": "driver.?s? licen[cs]e|driving licen[cs]e",
+      "type": "select",
+      "answer": "Yes",
+      "_comment": "PLACEHOLDER assumption - confirm"
+    },
+    {
+      "match": "(percent|percentage|%|how much|willing to) .{0,25}travel|travel (requirement|percentage)",
+      "type": "select",
+      "answer_regex": "50",
+      "text": "50%"
+    },
+    {
+      "match": "legally (permitted|authori[sz]ed|eligible|entitled) to work|eligible to work in india|authori[sz]ed to work",
+      "type": "select",
+      "answer": "Yes",
+      "abroad": {
+        "answer": "No"
+      }
+    },
+    {
+      "match": "country where you are a national|are you a national of|citizen of the country|united states citizen|u\\.s\\. citizen",
+      "type": "select",
+      "answer": "Yes",
+      "abroad": {
+        "answer": "No"
+      }
+    },
+    {
+      "match": "citizenship status|country of citizenship|nationality|citizenship\\s*\\*?\\s*$",
+      "type": "select",
+      "answer_regex": "^india|indian|non.?(us|u\\.s\\.)|foreign national|not a (us|u\\.s\\.) citizen|other",
+      "text": "Indian",
+      "no_fallback": true
+    },
+    {
+      "match": "willing to relocate|open to relocat|relocate (to|for)|interested in relocat|relocating for",
+      "type": "select",
+      "answer_regex": "^yes",
+      "text": "Yes"
+    },
+    {
+      "match": "willing to (work|be based|commute|report).{0,40}(location|office|on-?site|site)|work (in|at|from) (that|this|the) location",
+      "type": "select",
+      "answer_regex": "^yes",
+      "text": "Yes",
+      "_comment": "GE HealthCare: the fallback picked 'No, and I understand this withdraws me'"
+    },
+    {
+      "match": "address on your (resume|cv).{0,30}current address",
+      "type": "select",
+      "answer": "Yes"
+    },
+    {
+      "match": "verification of your ident|proof of identity|provide .{0,20}identity",
+      "type": "select",
+      "answer": "Yes"
+    },
+    {
+      "match": "willing to (submit|undergo|complete) .{0,20}background",
+      "type": "select",
+      "answer": "Yes"
+    },
+    {
+      "match": "typing my (full )?name|type your (full )?name|electronic signature|e-?signature|sign (your|with your) name",
+      "type": "text",
+      "answer": "Sandeep Jain"
+    },
+    {
+      "match": "preferred first name",
+      "type": "text",
+      "answer": "Sandeep"
+    },
+    {
+      "match": "(?m)^\\s*(your |full |legal |applicant |signature )?(full )?name\\s*\\*?\\s*$",
+      "type": "text",
+      "answer": "Sandeep Jain",
+      "_comment": "signature block on self-identification forms (Name / Date)"
+    },
+    {
+      "match": "(?m)^\\s*(today.?s |signature |signed )?date\\s*\\*?\\s*$",
+      "type": "date",
+      "answer": "today"
+    },
+    {
+      "match": "are you a current .{0,40}(employee|worker|contractor)|current or former employee of|currently employed (by|with)|current internal worker",
+      "type": "select",
+      "answer": "No"
+    },
+    {
+      "match": "related to (a |anyone )?.{0,40}(employee|authority)|immediate family member|close family member",
+      "type": "select",
+      "answer": "No"
+    },
+    {
+      "match": "secondary .{0,20}employment|outside (employment|business)|non-.{0,15}business activity|any other business (or employment|activit)|other business activit|non-employment position|officer of a board|board (member|position|of directors)",
+      "type": "select",
+      "answer": "No"
+    },
+    {
+      "match": "hiring certain .{0,40}(government|officials)|restrictions on .{0,60}hiring",
+      "type": "select",
+      "answer": "No"
+    },
+    {
+      "match": "intellectual property",
+      "type": "select",
+      "answer": "No"
+    },
+    {
+      "match": "serving notice period|last working day|\\bLWD\\b",
+      "type": "text",
+      "answer": "Not applicable"
+    },
+    {
+      "match": "notice period",
+      "type": "number",
+      "answer": "15",
+      "_comment": "user, 2026-12-06: 15 days. number: a dropdown of ranges gets '0 - 15 Days'"
+    },
+    {
+      "match": "(total|overall|years of).{0,30}(work )?experience|experience.{0,20}in years|years of (prior|relevant|professional)",
+      "type": "number",
+      "answer": "25",
+      "_comment": "number: dropdown buckets get the one containing 25 (Synechron's fallback picked 'Fresher')"
+    },
+    {
+      "match": "current (job )?location|where are you (currently )?(based|located)",
+      "type": "text",
+      "answer": "Pune, India"
+    },
+    {
+      "match": "preferred (job |work )?location",
+      "type": "text",
+      "answer": "Pune",
+      "abroad": {
+        "answer": "{job_location}"
+      }
+    },
+    {
+      "match": "current (fixed )?(ctc|salary|compensation)",
+      "type": "number",
+      "answer": "4000000",
+      "abroad": {
+        "answer": "45000"
+      },
+      "_comment": "user, 2026-12-06: current CTC 40 lakh INR. Abroad: approx. USD equivalent (assumption - confirm)"
+    },
+    {
+      "match": "(desired|earliest|available|possible) (start|joining) date|when can you (start|join)|earliest (date of )?availability|availability (date|to start)",
+      "type": "date",
+      "answer": "+14 days",
+      "abroad": {
+        "answer": "+60 days"
+      }
+    },
+    {
+      "match": "salary (expectation|requirement|range)|expected .{0,30}(salary|ctc|compensation|pay)|desired .{0,20}(salary|compensation|pay)|compensation expectation|base salary|salary requirement",
+      "type": "number",
+      "answer": "8000000",
+      "abroad": {
+        "answer": "100000"
+      },
+      "_comment": "user, 2026-12-06: expected 80 lakh INR in India, US$100,000 abroad"
+    },
+    {
+      "match": "date of birth|birth ?date|\\bDOB\\b",
+      "type": "date",
+      "answer": "1966-05-24",
+      "text": "24/05/1966",
+      "_comment": "user, 2026-12-06"
+    },
+    {
+      "match": "profile (picture|photo|image)|upload .{0,20}(photo|picture|headshot)|photograph",
+      "type": "file",
+      "answer": "config/DSC_0003.jpg",
+      "choice": "Yes",
+      "_comment": "user, 2026-12-06"
+    },
+    {
+      "match": "cover letter|motivation letter|letter of motivation",
+      "type": "file",
+      "answer": "CV/Cover_Letter_Sandeep_Jain.pdf",
+      "choice": "Yes",
+      "_comment": "asked as Yes/No ('would you like to upload...') -> Yes, then the upload control appears"
+    },
+    {
+      "match": "preferred (method of )?communication|communication (channel|preference)",
+      "type": "select",
+      "answer_regex": "e-?mail"
+    },
+    {
+      "match": "hispanic or latino",
+      "type": "select",
+      "answer_regex": "^\\s*no\\b|not hispanic|non-?hispanic|i am not hispanic",
+      "_comment": "Sandeep: not Hispanic/Latino (2026-12-07); must come before the ethnicity rule"
+    },
+    {
+      "match": "gender|sex\\b",
+      "type": "select",
+      "answer_regex": "^\\s*(m|male|man)\\b|^\\s*m\\s*[-–]|\\bmale\\b(?!.*female)",
+      "_comment": "Sandeep: Male (2026-12-07)"
+    },
+    {
+      "match": "ethnic|\\brace\\b",
+      "type": "select",
+      "answer_regex": "\\basian\\b",
+      "_comment": "Sandeep: Asian (2026-12-07)"
+    },
+    {
+      "match": "veteran status|protected veteran|\\bveteran\\b|served .{0,40}military|military (status|service)",
+      "type": "select",
+      "answer_regex": "not a (protected )?veteran|i am not a|not (a )?protected|^\\s*no\\b|never served|non-?veteran",
+      "_comment": "Sandeep: not a veteran (2026-12-07)"
+    },
+    {
+      "match": "disability",
+      "type": "select",
+      "answer_regex": "do(n.t| not) have a disability|^\\s*no\\b|not disabled",
+      "_comment": "Sandeep: no disability (2026-12-07)"
+    },
+    {
+      "match": "sexual orientation|religio|\\bcaste\\b|military .{0,20}(spouse|partner)",
+      "type": "select",
+      "answer_regex": "prefer not|not declared|undeclared|not (wish|want) to|decline|not to (disclose|answer|say|self)|choose not|don.t wish|do not wish|not specified|no answer",
+      "_comment": "decline (unchanged)"
+    },
+    {
+      "match": "worked (at|for) .* in the following capacity|previously (worked|employed)",
+      "type": "check",
+      "answer": "I have not worked"
+    },
+    {
+      "match": "background (check|verification|screening|investigation)",
+      "type": "select",
+      "answer_regex": "^\\s*yes\\b|i agree|i consent|willing",
+      "answer": "Yes",
+      "_comment": "Sandeep: willing to submit to background checks (2026-12-07)"
+    },
+    {
+      "match": "documentation establishing your identity|right to work",
+      "type": "select",
+      "answer": "Yes",
+      "abroad": {
+        "answer": "No"
+      }
+    },
+    {
+      "match": "relocate at your own expense|work on a daily basis",
+      "type": "skip",
+      "abroad": {
+        "type": "select",
+        "answer": "Yes"
+      }
+    }
+  ]
+}

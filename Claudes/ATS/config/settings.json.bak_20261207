@@ -1,0 +1,32 @@
+{
+  "ntfy_server": "https://ntfy.sh",
+  "ntfy_topic": "sandeep-ats",
+  "ntfy_each_job": false,
+  "ntfy_every_n_applied": 40,
+  "notify_email_fallback": true,
+  "_ntfy_note": "Set ntfy_topic to your topic (subscribe to the same name in the ntfy app). ntfy.sh topics are public: use a long, hard-to-guess name. ntfy_each_job = one low-priority ping per application; start/finish/crash pings are always sent.",
+  "search_automation": {
+    "engine": "brave",
+    "_engine_note": "brave = search.brave.com (tested: ~18 Workday sites/page vs Bing 10). bing = backup if Brave Search throttles.",
+    "pages_per_query": 1,
+    "max_queries_per_run": 5,
+    "pause_min_seconds": 25,
+    "pause_max_seconds": 60,
+    "redo_after_days": 7
+  },
+  "search_browser": "firefox",
+  "browser": "chrome",
+  "zoom": 0.9,
+  "fallback_answers": true,
+  "job_timeout_seconds": 300,
+  "page_load_timeout_seconds": 40,
+  "stuck_park_after": 3,
+  "_stuck_note": "Abandoned applications are logged per employer in data\\stuck_employers.json; after stuck_park_after incidents the employer is skipped until --unpark <tenant>.",
+  "action_timeout_ms": 15000,
+  "_timeout_note": "A job that does not finish in job_timeout_seconds is killed, marked stuck (needs_review), and the run moves on.",
+  "_fallback_note": "true = feasibility mode: unknown required questions get a neutral default (listed in the report). Set false to stop and ask instead.",
+  "max_per_run": 40,
+  "per_site_per_run": 10,
+  "expand_page_size": 20,
+  "expand_pause_seconds": 1.5
+}
