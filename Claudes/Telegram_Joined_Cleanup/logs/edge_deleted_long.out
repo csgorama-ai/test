@@ -1,0 +1,31 @@
+(node:81425) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+11:56:20 LIVE (Edge): deleting chats named 'Deleted Account' (max all)
+11:56:30   [deleted #1] Deleted Account (peer 1333146191)
+11:56:56   [deleted #2] Deleted Account (peer 6653104107)
+11:57:15   [deleted #3] Deleted Account (peer 7367776512)
+11:57:35   [deleted #4] Deleted Account (peer 8218063106)
+11:57:55   [deleted #5] Deleted Account (peer 2104935263)
+11:58:20   [deleted #6] Deleted Account (peer 7265021543)
+11:58:39   [deleted #7] Deleted Account (peer 8201417129)
+11:58:57   [deleted #8] Deleted Account (peer 8015884158)
+11:59:18   [deleted #9] Deleted Account (peer 5598261801)
+11:59:43   [deleted #10] Deleted Account (peer 8376556989)
+12:00:00   [deleted #11] Deleted Account (peer 7077539929)
+12:00:27   [deleted #12] Deleted Account (peer 7398603238)
+12:00:49   [deleted #13] Deleted Account (peer 1330884877)
+12:01:09   [deleted #14] Deleted Account (peer 7484280234)
+12:01:33   [deleted #15] Deleted Account (peer 7027550271)
+12:01:53   [deleted #16] Deleted Account (peer 7930596700)
+12:02:13   [deleted #17] Deleted Account (peer 7885158077)
+Traceback (most recent call last):
+  File "/Volumes/Seagate/Claudes/Telegram_Joined_Cleanup/delete_deleted_accounts_edge.py", line 159, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/Volumes/Seagate/Claudes/Telegram_Joined_Cleanup/delete_deleted_accounts_edge.py", line 139, in main
+    pause(2, 3)
+    ~~~~~^^^^^^
+  File "/Volumes/Seagate/Claudes/Telegram_Joined_Cleanup/delete_deleted_accounts_edge.py", line 41, in pause
+    time.sleep(random.uniform(a, b))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
