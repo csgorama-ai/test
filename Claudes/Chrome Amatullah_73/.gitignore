@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Logs and run reports (auto-generated)
+logs_and_reports/
+
+# Database (contains personal application history)
+data/*.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Screenshots and Artifact Dumps
+artifacts/screenshots/*.png
+artifacts/dumps/*.txt
+*.png
+*.jpg
+*.jpeg
+
+# Config files with credentials - NEVER commit these
+config/naukri_config.json
+naukri_config.json
+
+# Dedicated browser profiles (cookies / session)
+brave_profile/
+chrome_profile/
+firefox_profile/
+
+# Environment files
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Windows
+Thumbs.db
+Desktop.ini
