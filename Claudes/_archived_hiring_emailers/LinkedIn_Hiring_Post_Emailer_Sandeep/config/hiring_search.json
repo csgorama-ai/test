@@ -1,0 +1,19 @@
+{
+  "sort_by_latest": true,
+  "date_posted": "past-24h",
+  "minutes_per_term": 1.5,
+  "max_search_minutes": 4,
+  "max_applications_per_cycle": 3,
+  "liked_posts_per_cycle": 2,
+  "max_posts_per_profile": 5,
+  "_comments": {
+    "info": "Settings for Zhiring_search_suite.py (LinkedIn post search). The search terms are in hiring_search_terms.json. Email / CV / AI settings come from hiring_email_settings.json; the database is shared with Zhiring_suite.py so a post or job is never applied to twice.",
+    "sort_by_latest": "true = newest posts first.",
+    "date_posted": "'past-24h', 'past-week', 'past-month', or '' for any time.",
+    "minutes_per_term": "Time given to each search term. If no application is sent within it (or the term runs out of results), the next term is searched.",
+    "max_search_minutes": "Overall cap for the whole run, including the liked-posts review and today's terms. Kept short (long sessions risk a LinkedIn restriction; with max_profile_minutes in hiring_sources.json the whole cycle stays within about 30 minutes). Each day searches only half the terms (odd serials on odd days, even serials on even days — see hiring_search_terms.json), and this cap covers the liked-posts review plus about two of those terms (3 min each). The next run of the same day-parity continues after the last term searched. The run stops at max_applications_per_cycle applications or when this is used up, whichever comes first. Results without an email ID are skipped on the results page (not opened, not recorded); results with an email ID are opened in a new tab and judged by the AI.",
+    "max_applications_per_cycle": "Applications sent per run across liked posts and all terms.",
+    "liked_posts_per_cycle": "At the start of every search cycle, open Me → Manage → Posts and Activity → More → Reactions and review this many of the next recent likes that are not already in the database. Each one looked at is saved (applied or evaluated). A like that is a relevant hiring post with an email is applied to, and that application counts toward max_applications_per_cycle.",
+    "max_posts_per_profile": "In one cycle, analyze at most this many posts from the same LinkedIn profile (across every search term and the liked-posts review). Further posts from that profile are skipped, so a profile that only posts irrelevant roles does not use the rest of the cycle."
+  }
+}

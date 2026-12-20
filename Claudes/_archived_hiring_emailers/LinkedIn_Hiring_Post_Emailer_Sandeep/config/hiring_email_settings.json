@@ -1,0 +1,111 @@
+{
+  "sender_email": "jainsandeep729@gmail.com",
+  "sender_name": "Sandeep Jain",
+  "email_config_path": "/Volumes/Seagate/Claudes/Job_Application_FAQs/email_config729.json",
+  "cv_path": "/Volumes/Seagate/Claudes/Job_Application_FAQs/Profile Sandeep Sep26.docx",
+  "cv_attachment_name": "Sandeep_Jain_CV.docx",
+  "reply_to": "",
+  "test_recipient": "csgorama@gmail.com",
+  "summary_email_to": "jainsandeep729@gmail.com",
+  "signature": [
+    "Sandeep Jain",
+    "+91-98600-90620",
+    "linkedin.com/in/sandeep-jain-92b893259"
+  ],
+  "max_applications_per_cycle": 3,
+  "posts_per_batch": 3,
+  "rest_between_batches_seconds": 90,
+  "rest_after_every_n_emails": 1,
+  "same_email_cooldown_days": 1,
+  "max_posts_to_scan_per_source": 20,
+  "max_scroll_rounds": 12,
+  "dry_run": false,
+  "ai_second_opinion": false,
+  "candidate_preferences": {
+    "current_location": "Pune, India",
+    "notice_period": "As per mutual agreement with my current employer but expected time less than 30 days",
+    "salary_expectations": "Negotiable, depending on the role, location, and overall compensation package, (current CTC 40,000 USD appx)",
+    "citizenship": "Indian",
+    "work_authorization": "Authorised to work in India only. Holds no work permit / visa for any other country.",
+    "languages": ["English", "Hindi"],
+    "relevant_roles": [
+      "Program Manager / Programme Manager",
+      "Project Manager / IT Project Manager / Technical Project Manager",
+      "Delivery Manager / Delivery Head / Global Delivery Manager",
+      "PMO Lead / PMO Head",
+      "Technical Program Manager",
+      "Product Manager / Product Owner / Head of Product",
+      "GCC / Global Capability Centre setup or operations leadership",
+      "Operations Manager / Head of Operations (technology or IT services)",
+      "IT Manager / Head of IT",
+      "Telecom OSS/BSS / Billing program or delivery roles",
+      "AI / GenAI product or program leadership",
+      "Director / VP / Head of Delivery, Programs, Projects or Technology"
+    ],
+    "not_relevant_roles": [
+      "Hands-on individual-contributor coding roles (software engineer, developer, data scientist, ML engineer, DevOps engineer)",
+      "Legal / counsel / lawyer",
+      "Sales / business development / account executive",
+      "Recruiter / HR generalist / talent acquisition executive",
+      "Finance / accounting / audit / tax",
+      "Design / UX / creative / marketing content",
+      "Medical / clinical / pharma",
+      "Teaching / academic",
+      "Hardware / embedded / VLSI / mechanical / civil / electrical",
+      "Interns / freshers / junior or entry-level roles",
+      "AI data-annotation / AI-training gig tasks (labelling, rating, expert-review gigs)"
+    ]
+  },
+  "blocked_email_domains": [
+    "linkedin.com",
+    "example.com",
+    "sentry.io"
+  ],
+  "own_emails": [
+    "jainsandeep729@gmail.com",
+    "sandeepjain200019@gmail.com"
+  ],
+  "feed_hiring_hints": [
+    "hiring",
+    "we are looking for",
+    "we're looking for",
+    "job opening",
+    "vacancy",
+    "send your cv",
+    "send your resume",
+    "share your cv",
+    "share your resume",
+    "apply",
+    "@"
+  ],
+  "language_hint_words": [
+    "arabic", "french", "german", "spanish", "portuguese", "italian", "dutch",
+    "japanese", "mandarin", "chinese", "cantonese", "korean", "russian", "turkish",
+    "polish", "swedish", "norwegian", "danish", "finnish", "hebrew", "persian", "farsi",
+    "malay", "bahasa", "indonesian", "thai", "vietnamese", "greek", "czech", "hungarian",
+    "romanian", "bilingual", "native speaker", "fluent in", "fluency in", "proficiency in",
+    "language skills", "speaking"
+  ],
+  "location_restriction_hints": [
+    "citizen", "citizenship", "nationals", "national only", "nationality",
+    "permanent resident", "green card", "pr holder", "resident of", "residents only",
+    "must be based in", "must be located in", "must reside", "currently residing",
+    "currently based in", "local candidates", "locals only", "local hire", "in-country",
+    "right to work", "work permit", "work visa", "work authorization", "work authorisation",
+    "authorized to work", "authorised to work", "legally eligible to work", "eligible to work in",
+    "visa sponsorship", "no sponsorship", "sponsorship not", "without sponsorship", "valid visa",
+    "residence visa", "iqama", "transferable visa", "emirati", "saudization", "saudisation",
+    "omanisation", "emiratisation", "qatarization", "security clearance", "clearance required",
+    "us only", "usa only", "uk only", "eu only", "canada only", "w2", "w-2", "no c2c"
+  ],
+  "_comments": {
+    "info": "Settings for LinkedIn_Hiring_Post_Emailer_Sandeep. Runs on the sandeepjain200019 LinkedIn account (Firefox profile). Gmail app password is read from email_config_path under the sandeepjain200019@gmail.com key.",
+    "max_applications_per_cycle": "Target applications per run (stop once reached). Raised scan depth/time so the cycle can still land at least one when many posts are duplicates or not relevant.",
+    "posts_per_batch": "Number of source profiles to scan before closing Firefox, pausing (rest_between_batches_seconds) and reopening. Reduces continuous LinkedIn uptime to avoid triggering rate limits.",
+    "rest_after_every_n_emails": "Close Chrome and pause after this many emails sent. 1 = pause after every email (default). Change to 2 to pause after every 2 emails, etc.",
+    "rest_between_batches_seconds": "Seconds Chrome stays closed between restarts after a send (90s keeps more of max_profile_minutes for scanning so a first application is likelier).",
+    "same_email_cooldown_days": "No second application to the same email ID within this many calendar days (1 day so recently-emailed contacts can be reused sooner when fresh posts appear).",
+    "max_posts_to_scan_per_source": "How many recent posts to read per profile when collecting email-bearing hiring links (raised to find more candidates per source).",
+    "max_scroll_rounds": "Scroll rounds while collecting posts on a profile activity page (raised with max_posts_to_scan_per_source)."
+  }
+}
