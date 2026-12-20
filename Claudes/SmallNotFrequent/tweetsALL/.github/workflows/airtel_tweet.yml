@@ -1,0 +1,38 @@
+name: Airtel Complaint Tweet
+
+on:
+  workflow_dispatch:   # manual trigger from GitHub UI
+
+jobs:
+  post-tweet:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Firefox
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y firefox
+
+      - name: Install Python dependencies
+        run: pip install selenium webdriver-manager
+
+      - name: Run Airtel Tweet
+        working-directory: air
+        env:
+          TWITTER_COOKIES: ${{ secrets.TWITTER_COOKIES }}
+        run: python Airtel.py
+
+      - name: Upload error screenshot (if any)
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: airtel-error-screenshot
+          path: air/tweet_airtel_error.png
