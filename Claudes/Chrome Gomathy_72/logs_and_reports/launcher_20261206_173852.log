@@ -1,0 +1,2364 @@
+Starting Naukri Automation (Gomathy / Chrome)...
+PROJECT_ROOT=/Volumes/Seagate/Claudes/Chrome Gomathy_72
+LAUNCH_LOG=/Volumes/Seagate/Claudes/Chrome Gomathy_72/logs_and_reports/launcher_20261206_173852.log
+Started at 2026-12-06 17:38:52
+Closing any leftover Chrome using this Gomathy profile (avoids file-in-use)...
+Clearing Chrome crash-restore state so "Restore pages?" does not appear...
+Chrome crash-restore cleared: /Volumes/Seagate/Claudes/Chrome Gomathy_72/chrome_profile
+Running Python script (it opens Chrome and attaches via remote debugging)...
+RUN LOG FILE: /Volumes/Seagate/Claudes/Chrome Gomathy_72/logs_and_reports/naukri_run_20261206_173856.log
+  [ntfy] Notification failed (non-fatal): HTTP Error 429: Too Many Requests
+/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+2026-12-06 17:38:57 [+00:00:00] - INFO - Successfully loaded CV text for AI form filling.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:38:57 [+00:00:00] - INFO - Launching Chrome with remote debugging (port=9257, profile=/Volumes/Seagate/Claudes/Chrome Gomathy_72/chrome_profile)...
+
+
+DevTools listening on ws://127.0.0.1:9257/devtools/browser/7a8b7f19-5cac-431f-9c81-74324b77fc99
+Trying to load the allocator multiple times. This is *not* supported.
+2026-12-06 17:38:59 [+00:00:02] - INFO - Chrome debug port 9257 is up.
+
+2026-12-06 17:39:02 [+00:00:05] - INFO - Geolocation allowed for Naukri (location share confirmed).
+
+2026-12-06 17:39:02 [+00:00:05] - INFO - Attached Selenium to Chrome (debug port 9257).
+
+2026-12-06 17:39:02 [+00:00:05] - INFO - Opening fresh tab for Naukri: https://www.naukri.com/mnjuser/homepage
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:39:09 [+00:00:12] - INFO - Waiting for page to load...
+
+2026-12-06 17:39:14 [+00:00:17] - INFO - Not logged in! Navigating to direct login page...
+
+[14422:299608322:1206/173917.171128:VERBOSE1:chrome/updater/updater.cc:380] Version: 159.0.8140.0, opt, ARM_64, command line: /Users/sandeepjain/Library/Application Support/Google/GoogleUpdater/159.0.8140.0/GoogleUpdater.app/Contents/MacOS/GoogleUpdater --wake-all --enable-logging --vmodule=*/components/update_client/*=2,*/chrome/enterprise_companion/*=2,*/chrome/updater/*=2
+[14422:299608322:1206/173917.171739:VERBOSE1:chrome/updater/updater.cc:383] OS version: 15.8.2, arch: arm64, System uptime (seconds): 3516663, parent pid: 14335
+[14422:299608322:1206/173917.173990:VERBOSE1:chrome/updater/updater.cc:388] Available disk space in install directory (/Users/sandeepjain/Library/Application Support/Google/GoogleUpdater): 65795817472B (61.277GiB) / 245107195904B (228.274GiB)
+[14422:299608322:1206/173917.174020:VERBOSE1:chrome/updater/updater.cc:392] Available disk space in temporary directory (/var/folders/37/6yz7_xb93z9cfrnb5jvt833m0000gn/T/): 65795817472B (61.277GiB) / 245107195904B (228.274GiB)
+[14422:299608322:1206/173917.174097:VERBOSE2:chrome/updater/event_history.cc:266] Emitted a UPDATER_PROCESS START event to the history log
+[14424:299608326:1206/173917.183063:VERBOSE1:chrome/updater/updater.cc:380] Version: 159.0.8140.0, opt, ARM_64, command line: /Users/sandeepjain/Library/Application Support/Google/GoogleUpdater/159.0.8140.0/GoogleUpdater.app/Contents/MacOS/GoogleUpdater --crash-handler --database=/Users/sandeepjain/Library/Application Support/Google/GoogleUpdater/159.0.8140.0/Crashpad --url=https://clients2.google.com/cr/report --annotation=prod=Update4 --annotation=ver=159.0.8140.0 --attachment=/Users/sandeepjain/Library/Application Support/Google/GoogleUpdater/updater.log --attachment=/Users/sandeepjain/Library/Application Support/Google/GoogleUpdater/updater_history.jsonl --handshake-fd=6 --enable-logging --vmodule=*/components/update_client/*=2,*/chrome/enterprise_companion/*=2,*/chrome/updater/*=2
+[14424:299608326:1206/173917.183603:VERBOSE1:chrome/updater/updater.cc:383] OS version: 15.8.2, arch: arm64, System uptime (seconds): 3516663, parent pid: 1
+[14424:299608326:1206/173917.185441:VERBOSE1:chrome/updater/updater.cc:388] Available disk space in install directory (/Users/sandeepjain/Library/Application Support/Google/GoogleUpdater): 65795817472B (61.277GiB) / 245107195904B (228.274GiB)
+[14424:299608326:1206/173917.185466:VERBOSE1:chrome/updater/updater.cc:392] Available disk space in temporary directory (/var/folders/37/6yz7_xb93z9cfrnb5jvt833m0000gn/T/): 65795817472B (61.277GiB) / 245107195904B (228.274GiB)
+[14424:299608326:1206/173917.185536:VERBOSE2:chrome/updater/event_history.cc:266] Emitted a UPDATER_PROCESS START event to the history log
+[14422:299608322:1206/173917.185959:VERBOSE1:chrome/updater/crash_reporter.cc:121] Crash handler launched and ready.
+[14422:299608322:1206/173917.186634:VERBOSE1:chrome/updater/crash_client.cc:109] Found 0 completed crash reports
+[14422:299608322:1206/173917.186704:VERBOSE1:chrome/updater/crash_client.cc:132] Found 0 pending crash reports
+[14422:299608322:1206/173917.186772:ERROR:third_party/crashpad/crashpad/util/file/file_io_posix.cc:145] open /Users/sandeepjain/Library/Application Support/Google/RLZ/Crashpad/settings.dat: No such file or directory (2)
+[14422:299608322:1206/173917.186785:ERROR:third_party/crashpad/crashpad/util/file/file_io_posix.cc:145] open /Users/sandeepjain/Library/Application Support/Google/Measurement/Crashpad/settings.dat: No such file or directory (2)
+[14422:299608322:1206/173917.186976:VERBOSE1:chrome/updater/updater.cc:107] Crash reporting initialized.
+[14422:299608334:1206/173917.187251:VERBOSE1:chrome/updater/app/app_wakeall.cc:58] Launching `/Users/sandeepjain/Library/Application Support/Google/GoogleUpdater/159.0.8140.0/GoogleUpdater.app/Contents/MacOS/GoogleUpdater --wake`
+[14425:299608340:1206/173917.248475:VERBOSE1:chrome/updater/updater.cc:380] Version: 159.0.8140.0, opt, ARM_64, command line: /Users/sandeepjain/Library/Application Support/Google/GoogleUpdater/159.0.8140.0/GoogleUpdater.app/Contents/MacOS/GoogleUpdater --wake --enable-logging --vmodule=*/components/update_client/*=2,*/chrome/enterprise_companion/*=2,*/chrome/updater/*=2
+[14425:299608340:1206/173917.248916:VERBOSE1:chrome/updater/updater.cc:383] OS version: 15.8.2, arch: arm64, System uptime (seconds): 3516663, parent pid: 14422
+[14425:299608340:1206/173917.250603:VERBOSE1:chrome/updater/updater.cc:388] Available disk space in install directory (/Users/sandeepjain/Library/Application Support/Google/GoogleUpdater): 65795817472B (61.277GiB) / 245107195904B (228.274GiB)
+[14425:299608340:1206/173917.250626:VERBOSE1:chrome/updater/updater.cc:392] Available disk space in temporary directory (/var/folders/37/6yz7_xb93z9cfrnb5jvt833m0000gn/T/): 65795817472B (61.277GiB) / 245107195904B (228.274GiB)
+[14425:299608340:1206/173917.250687:VERBOSE2:chrome/updater/event_history.cc:266] Emitted a UPDATER_PROCESS START event to the history log
+[14427:299608344:1206/173917.257565:VERBOSE1:chrome/updater/updater.cc:380] Version: 159.0.8140.0, opt, ARM_64, command line: /Users/sandeepjain/Library/Application Support/Google/GoogleUpdater/159.0.8140.0/GoogleUpdater.app/Contents/MacOS/GoogleUpdater --crash-handler --database=/Users/sandeepjain/Library/Application Support/Google/GoogleUpdater/159.0.8140.0/Crashpad --url=https://clients2.google.com/cr/report --annotation=prod=Update4 --annotation=ver=159.0.8140.0 --attachment=/Users/sandeepjain/Library/Application Support/Google/GoogleUpdater/updater.log --attachment=/Users/sandeepjain/Library/Application Support/Google/GoogleUpdater/updater_history.jsonl --handshake-fd=6 --enable-logging --vmodule=*/components/update_client/*=2,*/chrome/enterprise_companion/*=2,*/chrome/updater/*=2
+[14427:299608344:1206/173917.258007:VERBOSE1:chrome/updater/updater.cc:383] OS version: 15.8.2, arch: arm64, System uptime (seconds): 3516663, parent pid: 1
+[14427:299608344:1206/173917.259506:VERBOSE1:chrome/updater/updater.cc:388] Available disk space in install directory (/Users/sandeepjain/Library/Application Support/Google/GoogleUpdater): 65795817472B (61.277GiB) / 245107195904B (228.274GiB)
+[14427:299608344:1206/173917.259524:VERBOSE1:chrome/updater/updater.cc:392] Available disk space in temporary directory (/var/folders/37/6yz7_xb93z9cfrnb5jvt833m0000gn/T/): 65795817472B (61.277GiB) / 245107195904B (228.274GiB)
+[14427:299608344:1206/173917.259592:VERBOSE2:chrome/updater/event_history.cc:266] Emitted a UPDATER_PROCESS START event to the history log
+[14425:299608340:1206/173917.259921:VERBOSE1:chrome/updater/crash_reporter.cc:121] Crash handler launched and ready.
+[14425:299608340:1206/173917.260472:VERBOSE1:chrome/updater/crash_client.cc:109] Found 0 completed crash reports
+[14425:299608340:1206/173917.260524:VERBOSE1:chrome/updater/crash_client.cc:132] Found 0 pending crash reports
+[14425:299608340:1206/173917.260580:ERROR:third_party/crashpad/crashpad/util/file/file_io_posix.cc:145] open /Users/sandeepjain/Library/Application Support/Google/RLZ/Crashpad/settings.dat: No such file or directory (2)
+[14425:299608340:1206/173917.260591:ERROR:third_party/crashpad/crashpad/util/file/file_io_posix.cc:145] open /Users/sandeepjain/Library/Application Support/Google/Measurement/Crashpad/settings.dat: No such file or directory (2)
+[14425:299608340:1206/173917.260768:VERBOSE1:chrome/updater/updater.cc:107] Crash reporting initialized.
+[14425:299608340:1206/173917.260938:VERBOSE1:chrome/updater/ipc/update_service_internal_proxy_mojo.cc:61] Run
+2026-12-06 17:39:20 [+00:00:23] - INFO - Clicked login submit. Waiting for authentication...
+
+[14335:299607311:1206/173926.731842:ERROR:components/device_event_log/device_event_log_impl.cc:211] [17:39:26.731] FIDO: fido_discovery_factory.cc:70 Cannot use Bluetooth because the responsible app for the process does not have Bluetooth metadata in its Info.plist. Launch from Finder to fix.
+[14335:299607311:1206/173926.732215:ERROR:components/device_event_log/device_event_log_impl.cc:211] [17:39:26.732] FIDO: fido_request_handler_base.cc:299 Cannot use Bluetooth because the responsible app for the process does not have Bluetooth metadata in its Info.plist. Launch from Finder to fix.
+Created TensorFlow Lite XNNPACK delegate for CPU.
+[14425:299608340:1206/173933.886032:VERBOSE1:chrome/updater/app/app.cc:52] Shutdown: 0
+[14425:299608340:1206/173933.886987:VERBOSE2:chrome/updater/event_history.cc:266] Emitted a UPDATER_PROCESS END event to the history log
+[14425:299608340:1206/173933.887041:VERBOSE1:chrome/updater/updater.cc:425] UpdaterMain (--wake) returned 0.
+[14422:299608334:1206/173934.036444:VERBOSE1:chrome/updater/app/app_wakeall.cc:68] `/Users/sandeepjain/Library/Application Support/Google/GoogleUpdater/159.0.8140.0/GoogleUpdater.app/Contents/MacOS/GoogleUpdater --wake` exited 0
+[14422:299608322:1206/173934.037387:VERBOSE1:chrome/updater/app/app.cc:52] Shutdown: 0
+[14422:299608322:1206/173934.038846:VERBOSE2:chrome/updater/event_history.cc:266] Emitted a UPDATER_PROCESS END event to the history log
+[14422:299608322:1206/173934.038921:VERBOSE1:chrome/updater/updater.cc:425] UpdaterMain (--wake-all) returned 0.
+2026-12-06 17:39:34 [+00:00:37] - INFO - Setting: Applying up to 30 jobs per cycle.
+
+2026-12-06 17:39:34 [+00:00:37] - INFO - Setting: First 30 technically applicable in-portal (Naukri Apply) jobs will be applied irrespective of suitability/match percentage.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:39:34 [+00:00:37] - INFO - Using Gomathy Search Keywords: ['sourcing analyst', 'operations analyst', 'procurement analyst', 'sourcing specialist', 'procurement specialist', 'supply chain analyst', 'vendor analyst', 'spend analyst', 'category analyst', 'purchasing analyst', 'business analyst procurement', 'reporting analyst', 'data analyst sourcing', 'supply chain operations analyst', 'strategic sourcing analyst']
+
+2026-12-06 17:39:34 [+00:00:37] - INFO - 
+    ============================================================
+
+2026-12-06 17:39:34 [+00:00:37] - INFO - 🔍 SEARCH COMBINATION [13/15]: 'data analyst sourcing'
+
+2026-12-06 17:39:34 [+00:00:37] - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 1
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:39:34 [+00:00:37] - INFO - ============================================================
+
+[+00:00:37] SEARCH [13/15]: 'data analyst sourcing' (page 1)
+2026-12-06 17:39:34 [+00:00:37] - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 1 for data analyst sourcing
+
+2026-12-06 17:39:34 [+00:00:37] - INFO - 🌐 Navigating to Target Page 1: https://www.naukri.com/data-analyst-sourcing-jobs?k=data%20analyst%20sourcing
+
+[14335:299607311:1206/173941.132334:ERROR:components/device_event_log/device_event_log_impl.cc:211] [17:39:41.132] FIDO: fido_discovery_factory.cc:70 Cannot use Bluetooth because the responsible app for the process does not have Bluetooth metadata in its Info.plist. Launch from Finder to fix.
+[14335:299607311:1206/173941.132713:ERROR:components/device_event_log/device_event_log_impl.cc:211] [17:39:41.132] FIDO: fido_request_handler_base.cc:299 Cannot use Bluetooth because the responsible app for the process does not have Bluetooth metadata in its Info.plist. Launch from Finder to fix.
+2026-12-06 17:39:41 [+00:00:44] - INFO - Confirmed UI Page: Page 1 (matches DB)
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:39:41 [+00:00:44] - INFO - Combination 'data analyst sourcing' - Page 1: Found 20 total job cards.
+
+2026-12-06 17:39:41 [+00:00:44] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'CRM- Customer Relationship Manager - REAL Estate' irrespective of suitability/match.
+
+2026-12-06 17:39:42 [+00:00:44] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Strategic Marketing Manager' irrespective of suitability/match.
+
+2026-12-06 17:39:42 [+00:00:44] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Walk-in || Urgent Recruitment For Operation Executive' irrespective of suitability/match.
+
+2026-12-06 17:39:42 [+00:00:44] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Walk-in || Urgent Recruitment For HR Recruiter' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:39:42 [+00:00:44] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Walk-in || Production Jobs in Pune Freshers Hiring at Emitec technologies' irrespective of suitability/match.
+
+2026-12-06 17:39:42 [+00:00:44] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'walk in interview For Lumax Industries' irrespective of suitability/match.
+
+2026-12-06 17:39:42 [+00:00:44] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Sourcing Manager/Closing Manager' irrespective of suitability/match.
+
+2026-12-06 17:39:42 [+00:00:44] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Relationship Manager - Client Servicing - Pune' irrespective of suitability/match.
+
+2026-12-06 17:39:42 [+00:00:44] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Front Desk/ Receptionist' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:39:42 [+00:00:44] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'walk in interview For GKN Fokker' irrespective of suitability/match.
+
+2026-12-06 17:39:42 [+00:00:44] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'walk in interview For Hyundai Motors' irrespective of suitability/match.
+
+2026-12-06 17:39:42 [+00:00:44] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Walk-in || Sales Executive' irrespective of suitability/match.
+
+2026-12-06 17:39:42 [+00:00:44] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Sales Leader (Builder lobby experience)' irrespective of suitability/match.
+
+2026-12-06 17:39:42 [+00:00:44] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Deputy General Manager ( Real Estate - East Pune)' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:39:42 [+00:00:44] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Sourcing Manager' irrespective of suitability/match.
+
+2026-12-06 17:39:42 [+00:00:44] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Walk-in || Functional Consultant - Oracle Fusion Cloud (Finance/SCM)' irrespective of suitability/match.
+
+2026-12-06 17:39:42 [+00:00:44] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Senior IT Sourcing Lead, Global Procurement - Hardware & Mobile' irrespective of suitability/match.
+
+2026-12-06 17:39:42 [+00:00:44] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'IT Sourcing Lead, Global Procurement - IT Contingent Labor' irrespective of suitability/match.
+
+2026-12-06 17:39:42 [+00:00:44] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Admin Executive' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:39:42 [+00:00:44] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Accounts Receivable Caller' irrespective of suitability/match.
+
+2026-12-06 17:39:42 [+00:00:44] - INFO - Combination 'data analyst sourcing' - Page 1: Extracted 20 suitable job URLs to process.
+
+2026-12-06 17:39:42 [+00:00:44] - INFO - 💾 Naukri Pagination: Page 6 processed for 'data-analyst-sourcing' -> Next run will start on Page 7
+
+2026-12-06 17:39:42 [+00:00:44] - INFO - 📄 PAGE ADVANCED EARLY: 'data analyst sourcing' Page 1 -> next cycle Page 7
+
+2026-12-06 17:39:42 [+00:00:44] - INFO - Already applied to job ID 020523005910 / URL https://www.naukri.com/job-listings-crm-customer-relationship-manager-real-estate-nirman-greens-pune-4-to-8-years-020523005910. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:39:42 [+00:00:44] - INFO - Already applied to job ID 271126014994 / URL https://www.naukri.com/job-listings-strategic-marketing-manager-combat-agrotech-pune-3-to-6-years-271126014994. Skipping.
+
+2026-12-06 17:39:42 [+00:00:44] - INFO - [Page 1/150 - 0.7%] Navigating to job: https://www.naukri.com/job-listings-urgent-recruitment-for-operation-executive-talentcorp-solutions-pune-nashik-pune-ahmednagar-1-to-3-years-231126008155
+
+2026-12-06 17:39:42 [+00:00:44] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-urgent-recruitment-for-operation-executive-talentcorp-solutions-pune-nashik-pune-ahmednagar-1-to-3-years-231126008155
+
+[14427:299608344:1206/173943.893005:VERBOSE2:chrome/updater/event_history.cc:266] Emitted a UPDATER_PROCESS END event to the history log
+[14427:299608344:1206/173943.893032:VERBOSE1:chrome/updater/updater.cc:425] UpdaterMain (--crash-handler) returned 0.
+[14424:299608326:1206/173943.893789:VERBOSE2:chrome/updater/event_history.cc:266] Emitted a UPDATER_PROCESS END event to the history log
+[14424:299608326:1206/173943.893816:VERBOSE1:chrome/updater/updater.cc:425] UpdaterMain (--crash-handler) returned 0.
+[+00:00:49] JOB: 'Walk-in || Urgent Recruitment For Operation Executive' @ 'Talentcorp Solutions Pvt Ltd'
+2026-12-06 17:39:46 [+00:00:49] - INFO - ⚡ FORCE-APPLY [1/30]: bypassing suitability/match for 'Walk-in || Urgent Recruitment For Operation Executive' at 'Talentcorp Solutions Pvt Ltd'.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:00:49]   FORCE-APPLY [1/30]
+2026-12-06 17:39:46 [+00:00:49] - INFO - ❓ NO BUTTON [Page 1/150 - 0.7%]: No Apply button found. Skipping.
+
+[+00:00:49]   NO APPLY BUTTON — skipped
+2026-12-06 17:39:46 [+00:00:49] - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Walk-in || Urgent Recruitment For Operation Executive
+
+2026-12-06 17:39:46 [+00:00:49] - INFO - [Page 1/150 - 0.7%] Navigating to job: https://www.naukri.com/job-listings-urgent-recruitment-for-hr-recruiter-talentcorp-solutions-pune-nashik-pune-ahmednagar-0-to-2-years-231126006162
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:39:46 [+00:00:49] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-urgent-recruitment-for-hr-recruiter-talentcorp-solutions-pune-nashik-pune-ahmednagar-0-to-2-years-231126006162
+
+[+00:00:53] JOB: 'Walk-in || Urgent Recruitment For HR Recruiter' @ 'Talentcorp Solutions Pvt Ltd'
+2026-12-06 17:39:51 [+00:00:53] - INFO - ⚡ FORCE-APPLY [1/30]: bypassing suitability/match for 'Walk-in || Urgent Recruitment For HR Recruiter' at 'Talentcorp Solutions Pvt Ltd'.
+
+[+00:00:53]   FORCE-APPLY [1/30]
+2026-12-06 17:39:51 [+00:00:53] - INFO - ❓ NO BUTTON [Page 1/150 - 0.7%]: No Apply button found. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:00:53]   NO APPLY BUTTON — skipped
+2026-12-06 17:39:51 [+00:00:53] - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Walk-in || Urgent Recruitment For HR Recruiter
+
+2026-12-06 17:39:51 [+00:00:53] - INFO - [Page 1/150 - 0.7%] Navigating to job: https://www.naukri.com/job-listings-production-jobs-in-pune-freshers-hiring-at-emitec-technologies-talentcorp-solutions-pune-nashik-pune-ahmedabad-0-to-1-years-300926035769
+
+2026-12-06 17:39:51 [+00:00:53] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-production-jobs-in-pune-freshers-hiring-at-emitec-technologies-talentcorp-solutions-pune-nashik-pune-ahmedabad-0-to-1-years-300926035769
+
+[14335:299607311:1206/173952.883413:ERROR:components/device_event_log/device_event_log_impl.cc:211] [17:39:52.883] FIDO: icloud_keychain.mm:672 iCKC: getAssertion failed, domain: com.apple.AuthenticationServices.AuthorizationError code: 1001 msg: The operation couldn’t be completed. (com.apple.AuthenticationServices.AuthorizationError error 1001.)
+[14335:299607311:1206/173952.884861:ERROR:components/device_event_log/device_event_log_impl.cc:211] [17:39:52.884] FIDO: get_assertion_request_handler.cc:675 Failing assertion request due to status 3 from iCloudKeychain
+[+00:00:57] JOB: 'Walk-in || Production Jobs in Pune Freshers Hiring at Emitec technologies' @ 'Emitec Technologies'
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:39:55 [+00:00:57] - INFO - ⚡ FORCE-APPLY [1/30]: bypassing suitability/match for 'Walk-in || Production Jobs in Pune Freshers Hiring at Emitec technologies' at 'Emitec Technologies'.
+
+[+00:00:57]   FORCE-APPLY [1/30]
+2026-12-06 17:39:55 [+00:00:57] - INFO - ❓ NO BUTTON [Page 1/150 - 0.7%]: No Apply button found. Skipping.
+
+[+00:00:57]   NO APPLY BUTTON — skipped
+2026-12-06 17:39:55 [+00:00:57] - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Walk-in || Production Jobs in Pune Freshers Hiring at Emitec technologies
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:39:55 [+00:00:57] - INFO - [Page 1/150 - 0.7%] Navigating to job: https://www.naukri.com/job-listings-walk-in-interview-for-lumax-industries-talentcorp-solutions-pune-nashik-pune-ahmednagar-0-to-2-years-300926035611
+
+2026-12-06 17:39:55 [+00:00:57] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-walk-in-interview-for-lumax-industries-talentcorp-solutions-pune-nashik-pune-ahmednagar-0-to-2-years-300926035611
+
+[+00:01:02] JOB: 'walk in interview For Lumax Industries' @ 'Lumax Industries'
+2026-12-06 17:39:59 [+00:01:02] - INFO - ⚡ FORCE-APPLY [1/30]: bypassing suitability/match for 'walk in interview For Lumax Industries' at 'Lumax Industries'.
+
+[+00:01:02]   FORCE-APPLY [1/30]
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:39:59 [+00:01:02] - INFO - ❓ NO BUTTON [Page 1/150 - 0.7%]: No Apply button found. Skipping.
+
+[+00:01:02]   NO APPLY BUTTON — skipped
+2026-12-06 17:39:59 [+00:01:02] - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: walk in interview For Lumax Industries
+
+2026-12-06 17:39:59 [+00:01:02] - INFO - Already applied to job ID 271026030024 / URL https://www.naukri.com/job-listings-sourcing-manager-closing-manager-shapoorji-pallonji-group-pune-3-to-8-years-271026030024. Skipping.
+
+2026-12-06 17:39:59 [+00:01:02] - INFO - Already applied to job ID 181126021062 / URL https://www.naukri.com/job-listings-relationship-manager-client-servicing-pune-tradeindia-pimpri-chinchwad-pune-bhor-1-to-6-years-181126021062. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:39:59 [+00:01:02] - INFO - Already applied to job ID 171126028560 / URL https://www.naukri.com/job-listings-front-desk-receptionist-spectra-management-consultancy-pune-0-to-5-years-171126028560. Skipping.
+
+2026-12-06 17:39:59 [+00:01:02] - INFO - [Page 1/150 - 0.7%] Navigating to job: https://www.naukri.com/job-listings-walk-in-interview-for-gkn-fokker-talentcorp-solutions-pune-nashik-pune-ahmednagar-0-to-2-years-141126011535
+
+2026-12-06 17:39:59 [+00:01:02] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-walk-in-interview-for-gkn-fokker-talentcorp-solutions-pune-nashik-pune-ahmednagar-0-to-2-years-141126011535
+
+[+00:01:06] JOB: 'walk in interview For GKN Fokker' @ 'GKN Fokker Elmo'
+2026-12-06 17:40:03 [+00:01:06] - INFO - ⚡ FORCE-APPLY [1/30]: bypassing suitability/match for 'walk in interview For GKN Fokker' at 'GKN Fokker Elmo'.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:01:06]   FORCE-APPLY [1/30]
+2026-12-06 17:40:03 [+00:01:06] - INFO - ❓ NO BUTTON [Page 1/150 - 0.7%]: No Apply button found. Skipping.
+
+[+00:01:06]   NO APPLY BUTTON — skipped
+2026-12-06 17:40:03 [+00:01:06] - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: walk in interview For GKN Fokker
+
+2026-12-06 17:40:03 [+00:01:06] - INFO - [Page 1/150 - 0.7%] Navigating to job: https://www.naukri.com/job-listings-walk-in-interview-for-hyundai-motors-talentcorp-solutions-pune-nashik-pune-ahmednagar-0-to-2-years-131126016134
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:40:03 [+00:01:06] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-walk-in-interview-for-hyundai-motors-talentcorp-solutions-pune-nashik-pune-ahmednagar-0-to-2-years-131126016134
+
+[+00:01:10] JOB: 'walk in interview For Hyundai Motors' @ 'Hyundai Motor'
+2026-12-06 17:40:08 [+00:01:10] - INFO - ⚡ FORCE-APPLY [1/30]: bypassing suitability/match for 'walk in interview For Hyundai Motors' at 'Hyundai Motor'.
+
+[+00:01:10]   FORCE-APPLY [1/30]
+2026-12-06 17:40:08 [+00:01:10] - INFO - ❓ NO BUTTON [Page 1/150 - 0.7%]: No Apply button found. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:01:10]   NO APPLY BUTTON — skipped
+2026-12-06 17:40:08 [+00:01:10] - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: walk in interview For Hyundai Motors
+
+2026-12-06 17:40:08 [+00:01:10] - INFO - [Page 1/150 - 0.7%] Navigating to job: https://www.naukri.com/job-listings-sales-executive-pride-realty-pune-1-to-4-years-121126024705
+
+2026-12-06 17:40:08 [+00:01:10] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-sales-executive-pride-realty-pune-1-to-4-years-121126024705
+
+[+00:01:15] JOB: 'Walk-in || Sales Executive' @ 'Pride Realty'
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:40:12 [+00:01:15] - INFO - ⚡ FORCE-APPLY [1/30]: bypassing suitability/match for 'Walk-in || Sales Executive' at 'Pride Realty'.
+
+[+00:01:15]   FORCE-APPLY [1/30]
+2026-12-06 17:40:12 [+00:01:15] - INFO - ❓ NO BUTTON [Page 1/150 - 0.7%]: No Apply button found. Skipping.
+
+[+00:01:15]   NO APPLY BUTTON — skipped
+2026-12-06 17:40:12 [+00:01:15] - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Walk-in || Sales Executive
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:40:12 [+00:01:15] - INFO - Already applied to job ID 111126005478 / URL https://www.naukri.com/job-listings-sales-leader-builder-lobby-experience-casagrand-pune-10-to-15-years-111126005478. Skipping.
+
+2026-12-06 17:40:12 [+00:01:15] - INFO - Already applied to job ID 040926024410 / URL https://www.naukri.com/job-listings-deputy-general-manager-real-estate-east-pune-unique-properties-pune-15-to-20-years-040926024410. Skipping.
+
+2026-12-06 17:40:12 [+00:01:15] - INFO - Already applied to job ID 031026007852 / URL https://www.naukri.com/job-listings-sourcing-manager-unique-properties-pune-2-to-7-years-031026007852. Skipping.
+
+2026-12-06 17:40:12 [+00:01:15] - INFO - [Page 1/150 - 0.7%] Navigating to job: https://www.naukri.com/job-listings-functional-consultant-oracle-fusion-cloud-finance-scm-michelin-pune-5-to-10-years-301126018756
+
+2026-12-06 17:40:12 [+00:01:15] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-functional-consultant-oracle-fusion-cloud-finance-scm-michelin-pune-5-to-10-years-301126018756
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:01:19] JOB: 'Walk-in || Functional Consultant - Oracle Fusion Cloud (Finance/SCM)' @ 'Michelin'
+2026-12-06 17:40:16 [+00:01:19] - INFO - ⚡ FORCE-APPLY [1/30]: bypassing suitability/match for 'Walk-in || Functional Consultant - Oracle Fusion Cloud (Finance/SCM)' at 'Michelin'.
+
+[+00:01:19]   FORCE-APPLY [1/30]
+2026-12-06 17:40:16 [+00:01:19] - INFO - ❓ NO BUTTON [Page 1/150 - 0.7%]: No Apply button found. Skipping.
+
+[+00:01:19]   NO APPLY BUTTON — skipped
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:40:16 [+00:01:19] - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Walk-in || Functional Consultant - Oracle Fusion Cloud (Finance/SCM)
+
+2026-12-06 17:40:16 [+00:01:19] - INFO - Already applied to job ID 051126022263 / URL https://www.naukri.com/job-listings-senior-it-sourcing-lead-global-procurement-hardware-mobile-ecolab-global-services-pune-7-to-10-years-051126022263. Skipping.
+
+2026-12-06 17:40:16 [+00:01:19] - INFO - Already applied to job ID 051126021681 / URL https://www.naukri.com/job-listings-it-sourcing-lead-global-procurement-it-contingent-labor-ecolab-global-services-pune-4-to-6-years-051126021681. Skipping.
+
+2026-12-06 17:40:16 [+00:01:19] - INFO - Already applied to job ID 100926034053 / URL https://www.naukri.com/job-listings-admin-executive-augustus-hcs-pune-2-to-5-years-100926034053. Skipping.
+
+2026-12-06 17:40:16 [+00:01:19] - INFO - Already applied to job ID 201126014233 / URL https://www.naukri.com/job-listings-accounts-receivable-caller-augustus-hcs-pune-1-to-6-years-201126014233. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:40:16 [+00:01:19] - INFO - PAGE COMPLETED: 'data analyst sourcing' Page 1 (Page 1 of 10) done -> next cycle starts Page 7
+
+2026-12-06 17:40:16 [+00:01:19] - INFO - 
+    ============================================================
+
+2026-12-06 17:40:16 [+00:01:19] - INFO - 🔍 SEARCH COMBINATION [13/15]: 'data analyst sourcing'
+
+2026-12-06 17:40:16 [+00:01:19] - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 2
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:40:16 [+00:01:19] - INFO - ============================================================
+
+[+00:01:19] SEARCH [13/15]: 'data analyst sourcing' (page 2)
+2026-12-06 17:40:16 [+00:01:19] - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 2 for data analyst sourcing
+
+2026-12-06 17:40:16 [+00:01:19] - INFO - 🌐 Navigating to Target Page 2: https://www.naukri.com/data-analyst-sourcing-jobs-2?k=data%20analyst%20sourcing
+
+2026-12-06 17:40:22 [+00:01:24] - INFO - Confirmed UI Page: Page 2 (matches DB)
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:40:22 [+00:01:24] - INFO - Combination 'data analyst sourcing' - Page 2: Found 20 total job cards.
+
+2026-12-06 17:40:22 [+00:01:24] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Store Officer' irrespective of suitability/match.
+
+2026-12-06 17:40:22 [+00:01:24] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Hiring For Hr recruiter and Team manager For Skyscraper consulting' irrespective of suitability/match.
+
+2026-12-06 17:40:22 [+00:01:24] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Hiring For Hr recruiter and Team manager For Skyscraper consulting' irrespective of suitability/match.
+
+2026-12-06 17:40:22 [+00:01:24] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'NPD Procurement' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:40:22 [+00:01:24] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Associate Procurement Lead' irrespective of suitability/match.
+
+2026-12-06 17:40:22 [+00:01:24] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Senior Technical Support Consultant' irrespective of suitability/match.
+
+2026-12-06 17:40:22 [+00:01:24] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Business Analyst' irrespective of suitability/match.
+
+2026-12-06 17:40:22 [+00:01:24] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Associate Business Analyst Manager' irrespective of suitability/match.
+
+2026-12-06 17:40:22 [+00:01:24] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Associate SCM (Sourcing)' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:40:22 [+00:01:24] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'ISC Data Analyst' irrespective of suitability/match.
+
+2026-12-06 17:40:22 [+00:01:24] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Associate SCM (Sourcing)' irrespective of suitability/match.
+
+2026-12-06 17:40:22 [+00:01:24] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Data Analyst' irrespective of suitability/match.
+
+2026-12-06 17:40:22 [+00:01:24] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'AI-Augmented Data Analyst' irrespective of suitability/match.
+
+2026-12-06 17:40:22 [+00:01:24] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Data Analyst' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:40:22 [+00:01:24] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Data Analyst - Procurement' irrespective of suitability/match.
+
+2026-12-06 17:40:22 [+00:01:24] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Data Analyst - NTaxy' irrespective of suitability/match.
+
+2026-12-06 17:40:22 [+00:01:24] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Data Analyst' irrespective of suitability/match.
+
+2026-12-06 17:40:22 [+00:01:25] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Data Governance Analyst' irrespective of suitability/match.
+
+2026-12-06 17:40:22 [+00:01:25] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Duty Manager - Kalyani Nagar' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:40:22 [+00:01:25] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Real Estate Sales Manager & Sales Executive' irrespective of suitability/match.
+
+2026-12-06 17:40:22 [+00:01:25] - INFO - Combination 'data analyst sourcing' - Page 2: Extracted 20 suitable job URLs to process.
+
+2026-12-06 17:40:22 [+00:01:25] - INFO - 💾 Naukri Pagination: Page 7 processed for 'data-analyst-sourcing' -> Next run will start on Page 8
+
+2026-12-06 17:40:22 [+00:01:25] - INFO - 📄 PAGE ADVANCED EARLY: 'data analyst sourcing' Page 2 -> next cycle Page 8
+
+2026-12-06 17:40:22 [+00:01:25] - INFO - Already applied to job ID 171126028249 / URL https://www.naukri.com/job-listings-store-officer-fidesto-projects-pune-3-to-8-years-171126028249. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:40:22 [+00:01:25] - INFO - Already applied to job ID 131126011808 / URL https://www.naukri.com/job-listings-hiring-for-hr-recruiter-and-team-manager-for-skyscraper-consulting-skyscraper-consulting-pimpri-chinchwad-pune-0-to-3-years-131126011808. Skipping.
+
+2026-12-06 17:40:22 [+00:01:25] - INFO - Already applied to job ID 061126020217 / URL https://www.naukri.com/job-listings-hiring-for-hr-recruiter-and-team-manager-for-skyscraper-consulting-skyscraper-consulting-pune-0-to-3-years-061126020217. Skipping.
+
+2026-12-06 17:40:22 [+00:01:25] - INFO - Already applied to job ID 271126037809 / URL https://www.naukri.com/job-listings-npd-procurement-citta-lexicon-lifestyle-pune-2-to-6-years-271126037809. Skipping.
+
+2026-12-06 17:40:22 [+00:01:25] - INFO - Already applied to job ID 251126022441 / URL https://www.naukri.com/job-listings-associate-procurement-lead-ecolab-global-services-pune-5-to-7-years-251126022441. Skipping.
+
+2026-12-06 17:40:22 [+00:01:25] - INFO - Already applied to job ID 210726033666 / URL https://www.naukri.com/job-listings-senior-technical-support-consultant-armor-defense-pune-8-to-13-years-210726033666. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:40:22 [+00:01:25] - INFO - Already applied to job ID 141026029620 / URL https://www.naukri.com/job-listings-business-analyst-ecolab-global-services-pune-2-to-5-years-141026029620. Skipping.
+
+2026-12-06 17:40:22 [+00:01:25] - INFO - Already applied to job ID 141026027182 / URL https://www.naukri.com/job-listings-associate-business-analyst-manager-ecolab-global-services-pune-9-to-10-years-141026027182. Skipping.
+
+2026-12-06 17:40:22 [+00:01:25] - INFO - Already applied to job ID 091126001713 / URL https://www.naukri.com/job-listings-associate-scm-sourcing-varroc-pune-6-to-10-years-091126001713. Skipping.
+
+2026-12-06 17:40:22 [+00:01:25] - INFO - Already applied to job ID 041126502278 / URL https://www.naukri.com/job-listings-isc-data-analyst-nvent-bengaluru-3-to-8-years-041126502278. Skipping.
+
+2026-12-06 17:40:22 [+00:01:25] - INFO - Already applied to job ID 101026014327 / URL https://www.naukri.com/job-listings-associate-scm-sourcing-varroc-pune-5-to-9-years-101026014327. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:40:22 [+00:01:25] - INFO - [Page 2/150 - 1.3%] Navigating to job: https://www.naukri.com/job-listings-data-analyst-golden-management-services-hyderabad-pune-bengaluru-0-to-2-years-061226002245
+
+2026-12-06 17:40:22 [+00:01:25] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-data-analyst-golden-management-services-hyderabad-pune-bengaluru-0-to-2-years-061226002245
+
+[+00:01:29] JOB: 'Data Analyst' @ 'Golden Management Services'
+2026-12-06 17:40:26 [+00:01:29] - INFO - ⚡ FORCE-APPLY [1/30]: bypassing suitability/match for 'Data Analyst' at 'Golden Management Services'.
+
+[+00:01:29]   FORCE-APPLY [1/30]
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:40:26 [+00:01:29] - INFO - Found Apply Button: 'Apply'
+
+2026-12-06 17:40:26 [+00:01:29] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Data Analyst
+
+2026-12-06 17:40:31 [+00:01:34] - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-12-06 17:40:34 [+00:01:37] - INFO - New tab detected. Switching to it...
+
+2026-12-06 17:40:35 [+00:01:37] - INFO - External/Confirmation URL: https://www.naukri.com/nlogin/login?URL=https://www.naukri.com/mnjuser/homepage
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:40:35 [+00:01:37] - INFO - 🔗 EXTERNAL [Page 2/150 - 1.3%]: 3rd-party portal detected. Skipping.
+
+[+00:01:37]   EXTERNAL: 3rd-party portal — skipped
+2026-12-06 17:40:37 [+00:01:39] - INFO - [Page 2/150 - 1.3%] Navigating to job: https://www.naukri.com/job-listings-ai-augmented-data-analyst-cognizant-chennai-5-to-7-years-041226033047
+
+2026-12-06 17:40:37 [+00:01:39] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-ai-augmented-data-analyst-cognizant-chennai-5-to-7-years-041226033047
+
+[+00:01:43] JOB: 'AI-Augmented Data Analyst' @ 'Cognizant'
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:40:41 [+00:01:43] - INFO - ⚡ FORCE-APPLY [1/30]: bypassing suitability/match for 'AI-Augmented Data Analyst' at 'Cognizant'.
+
+[+00:01:43]   FORCE-APPLY [1/30]
+2026-12-06 17:40:41 [+00:01:44] - INFO - Found Apply Button: 'Apply'
+
+2026-12-06 17:40:41 [+00:01:44] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for AI-Augmented Data Analyst
+
+2026-12-06 17:40:44 [+00:01:47] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:40:44 [+00:01:47] - INFO - Processing chatbot step 1...
+
+2026-12-06 17:40:44 [+00:01:47] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for AI-Augmented Data Analyst
+
+2026-12-06 17:40:45 [+00:01:47] - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 410 Gone"
+
+2026-12-06 17:40:45 [+00:01:48] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:40:51 [+00:01:54] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:40:52 [+00:01:54] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:40:52 [+00:01:55] - INFO - AI Answer for 'Previously Employed by Cognizant...': Yes
+
+[+00:01:55] [92m[CHATBOT Q&A] Job: AI-Augmented Data Analyst @ Cognizant[0m
+2026-12-06 17:40:52 [+00:01:55] - INFO - [CHATBOT Q&A] Job: AI-Augmented Data Analyst @ Cognizant
+
+[+00:01:55] [92m[CHATBOT Q&A] Q: Previously Employed by Cognizant[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:40:52 [+00:01:55] - INFO - [CHATBOT Q&A] Q: Previously Employed by Cognizant
+
+[+00:01:55] [92m[CHATBOT Q&A] A: Yes[0m
+2026-12-06 17:40:52 [+00:01:55] - INFO - [CHATBOT Q&A] A: Yes
+
+2026-12-06 17:40:52 [+00:01:55] - INFO - Selected on-screen radio/checkbox answer (highlighted).
+
+2026-12-06 17:40:56 [+00:01:59] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:40:57 [+00:01:59] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:40:57 [+00:02:00] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:40:58 [+00:02:00] - INFO - Clicked chip/option: Advanced Analytics
+
+[+00:02:00] [92m[CHATBOT Q&A] Job: AI-Augmented Data Analyst @ Cognizant[0m
+2026-12-06 17:40:58 [+00:02:00] - INFO - [CHATBOT Q&A] Job: AI-Augmented Data Analyst @ Cognizant
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:02:00] [92m[CHATBOT Q&A] Q: Previously Employed by Cognizant[0m
+2026-12-06 17:40:58 [+00:02:00] - INFO - [CHATBOT Q&A] Q: Previously Employed by Cognizant
+
+[+00:02:00] [92m[CHATBOT Q&A] A: Advanced Analytics[0m
+2026-12-06 17:40:58 [+00:02:00] - INFO - [CHATBOT Q&A] A: Advanced Analytics
+
+2026-12-06 17:41:01 [+00:02:03] - INFO - Resuming - clicking save/next button at step 1
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:41:01,100 - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-06 17:41:01 [+00:02:03] - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-06 17:41:04 [+00:02:06] - INFO - New tab detected. Switching to it...
+
+2026-12-06 17:41:04 [+00:02:06] - INFO - External/Confirmation URL: https://accounts.google.com/v3/signin/challenge/dp?TL=AAxq8ns-HA8DtUkoc-r9bPgfBRYDrj0jmKQeD2W0AHnwzi7uDcJY99B0kY6cm9QD&checkConnection=youtube%3A120&checkedDomains=youtube&cid=20&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Fchrome%2Fsync%2Ffinish%3Fest%3DAJD7mip-erjxPJw183XyTR5wUxirFBqihM3mgKQrGnSSnGF8cp9L1yLBSCofp4ljHvuh6WwgZdA5T9ao5fo6jY8%26continue%3Dhttps%3A%2F%2Fwww.google.com%2F&dsh=S-854366079%3A1796558966004931&flow=history_opt_in&flowName=GlifDesktopChromeSync&pstMsg=1&theme=mn
+
+2026-12-06 17:41:04 [+00:02:06] - INFO - 🔗 EXTERNAL [Page 2/150 - 1.3%]: 3rd-party portal detected. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:02:06]   EXTERNAL: 3rd-party portal — skipped
+2026-12-06 17:41:06 [+00:02:08] - INFO - [Page 2/150 - 1.3%] Navigating to job: https://www.naukri.com/job-listings-data-analyst-leaz-edutech-bengaluru-0-to-3-years-041226000090
+
+2026-12-06 17:41:06 [+00:02:08] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-data-analyst-leaz-edutech-bengaluru-0-to-3-years-041226000090
+
+[+00:02:13] JOB: 'Data Analyst' @ 'Leaz Edutech'
+2026-12-06 17:41:10 [+00:02:13] - INFO - ⚡ FORCE-APPLY [1/30]: bypassing suitability/match for 'Data Analyst' at 'Leaz Edutech'.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:02:13]   FORCE-APPLY [1/30]
+2026-12-06 17:41:10 [+00:02:13] - INFO - Found Apply Button: 'Apply'
+
+2026-12-06 17:41:10 [+00:02:13] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Data Analyst
+
+2026-12-06 17:41:13 [+00:02:16] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-06 17:41:13 [+00:02:16] - INFO - Processing chatbot step 1...
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:41:13 [+00:02:16] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Data Analyst
+
+2026-12-06 17:41:14 [+00:02:16] - WARNING - Could not find a question label for input type None. Skipping.
+
+2026-12-06 17:41:17 [+00:02:19] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:41:17 [+00:02:20] - INFO - AI Answer for 'How many years of experience do you have in Data A...': 25
+
+[+00:02:20] [92m[CHATBOT Q&A] Job: Data Analyst @ Leaz Edutech[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:41:17 [+00:02:20] - INFO - [CHATBOT Q&A] Job: Data Analyst @ Leaz Edutech
+
+[+00:02:20] [92m[CHATBOT Q&A] Q: How many years of experience do you have in Data Analytics?[0m
+2026-12-06 17:41:17 [+00:02:20] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Data Analytics?
+
+[+00:02:20] [92m[CHATBOT Q&A] A: 25[0m
+2026-12-06 17:41:17 [+00:02:20] - INFO - [CHATBOT Q&A] A: 25
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:41:17 [+00:02:20] - INFO - On-screen chatbot answer typed: '25'
+
+2026-12-06 17:41:17 [+00:02:20] - INFO - PAUSING 4s so answer is visible before Save/Next...
+
+2026-12-06 17:41:17 [+00:02:20] - INFO - 🔊 VERBAL AUDIO ALERT: Answer filled on screen: 25
+
+2026-12-06 17:41:21 [+00:02:24] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+2026-12-06 17:41:22 [+00:02:24] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:41:22 [+00:02:25] - INFO - Clicked chip/option: Data Analytics
+
+[+00:02:25] [92m[CHATBOT Q&A] Job: Data Analyst @ Leaz Edutech[0m
+2026-12-06 17:41:22 [+00:02:25] - INFO - [CHATBOT Q&A] Job: Data Analyst @ Leaz Edutech
+
+[+00:02:25] [92m[CHATBOT Q&A] Q: How many years of experience do you have in Data Analytics?[0m
+2026-12-06 17:41:22 [+00:02:25] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Data Analytics?
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:02:25] [92m[CHATBOT Q&A] A: Data Analytics[0m
+2026-12-06 17:41:22 [+00:02:25] - INFO - [CHATBOT Q&A] A: Data Analytics
+
+2026-12-06 17:41:25 [+00:02:28] - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-06 17:41:25,911 - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-06 17:41:25 [+00:02:28] - WARNING - Save button disappeared before clicking at step 1.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:41:29 [+00:02:31] - INFO - ⚡ FORCE-APPLY progress: 1/30 in-portal applications completed.
+
+2026-12-06 17:41:29 [+00:02:31] - INFO - ✅ Submission successful (applied-internal). [Page 2/150 - 1.3%]
+
+[+00:02:31]   APPLIED (applied-internal) #1: 'Data Analyst' @ 'Leaz Edutech'
+2026-12-06 17:41:29 [+00:02:31] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 2/150 - 1.3%]: Data Analyst
+
+2026-12-06 17:41:29 [+00:02:31] - INFO - [Page 2/150 - 1.3%] Navigating to job: https://www.naukri.com/job-listings-data-analyst-procurement-primera-medical-technologies-hyderabad-2-to-4-years-271126503426
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:41:29 [+00:02:31] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-data-analyst-procurement-primera-medical-technologies-hyderabad-2-to-4-years-271126503426
+
+[+00:02:35] JOB: 'Data Analyst - Procurement' @ 'Primera Medical Technologies'
+2026-12-06 17:41:33 [+00:02:35] - INFO - ⚡ FORCE-APPLY [2/30]: bypassing suitability/match for 'Data Analyst - Procurement' at 'Primera Medical Technologies'.
+
+[+00:02:35]   FORCE-APPLY [2/30]
+2026-12-06 17:41:33 [+00:02:35] - INFO - 🔗 COMPANY-SITE ONLY [Page 2/150 - 1.3%]: No in-portal Apply for 'Data Analyst - Procurement'. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:02:35]   COMPANY-SITE ONLY — skipped
+2026-12-06 17:41:33 [+00:02:35] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Data Analyst - Procurement
+
+2026-12-06 17:41:33 [+00:02:35] - INFO - [Page 2/150 - 1.3%] Navigating to job: https://www.naukri.com/job-listings-data-analyst-ntaxy-non-stop-courier-cargo-pvt-ltd-remote-0-to-2-years-021226502772
+
+2026-12-06 17:41:33 [+00:02:35] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-data-analyst-ntaxy-non-stop-courier-cargo-pvt-ltd-remote-0-to-2-years-021226502772
+
+[+00:02:40] JOB: 'Data Analyst - NTaxy' @ 'NON Stop Courier'
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:41:37 [+00:02:40] - INFO - ⚡ FORCE-APPLY [2/30]: bypassing suitability/match for 'Data Analyst - NTaxy' at 'NON Stop Courier'.
+
+[+00:02:40]   FORCE-APPLY [2/30]
+2026-12-06 17:41:37 [+00:02:40] - INFO - 🔗 COMPANY-SITE ONLY [Page 2/150 - 1.3%]: No in-portal Apply for 'Data Analyst - NTaxy'. Skipping.
+
+[+00:02:40]   COMPANY-SITE ONLY — skipped
+2026-12-06 17:41:37 [+00:02:40] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Data Analyst - NTaxy
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:41:37 [+00:02:40] - INFO - [Page 2/150 - 1.3%] Navigating to job: https://www.naukri.com/job-listings-data-analyst-u-s-bancorp-india-private-limited-chennai-5-to-10-years-011226911008
+
+2026-12-06 17:41:37 [+00:02:40] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-data-analyst-u-s-bancorp-india-private-limited-chennai-5-to-10-years-011226911008
+
+[+00:02:44] JOB: 'Data Analyst' @ 'U.S. Bancorp India'
+2026-12-06 17:41:41 [+00:02:44] - INFO - ⚡ FORCE-APPLY [2/30]: bypassing suitability/match for 'Data Analyst' at 'U.S. Bancorp India'.
+
+[+00:02:44]   FORCE-APPLY [2/30]
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:41:41 [+00:02:44] - INFO - 🔗 COMPANY-SITE ONLY [Page 2/150 - 1.3%]: No in-portal Apply for 'Data Analyst'. Skipping.
+
+[+00:02:44]   COMPANY-SITE ONLY — skipped
+2026-12-06 17:41:41 [+00:02:44] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Data Analyst
+
+2026-12-06 17:41:41 [+00:02:44] - INFO - [Page 2/150 - 1.3%] Navigating to job: https://www.naukri.com/job-listings-data-governance-analyst-msbc-group-remote-20-to-25-years-021226502770
+
+2026-12-06 17:41:41 [+00:02:44] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-data-governance-analyst-msbc-group-remote-20-to-25-years-021226502770
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:02:48] JOB: 'Data Governance Analyst' @ 'Msbc Group'
+2026-12-06 17:41:46 [+00:02:48] - INFO - ⚡ FORCE-APPLY [2/30]: bypassing suitability/match for 'Data Governance Analyst' at 'Msbc Group'.
+
+[+00:02:48]   FORCE-APPLY [2/30]
+2026-12-06 17:41:46 [+00:02:48] - INFO - 🔗 COMPANY-SITE ONLY [Page 2/150 - 1.3%]: No in-portal Apply for 'Data Governance Analyst'. Skipping.
+
+[+00:02:48]   COMPANY-SITE ONLY — skipped
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:41:46 [+00:02:48] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Data Governance Analyst
+
+2026-12-06 17:41:46 [+00:02:48] - INFO - Already applied to job ID 231126007699 / URL https://www.naukri.com/job-listings-duty-manager-kalyani-nagar-cushman-wakefield-pune-5-to-8-years-231126007699. Skipping.
+
+2026-12-06 17:41:46 [+00:02:48] - INFO - [Page 2/150 - 1.3%] Navigating to job: https://www.naukri.com/job-listings-real-estate-sales-manager-sales-executive-bangar-properties-and-devlopers-pune-1-to-6-years-061226000013
+
+2026-12-06 17:41:46 [+00:02:48] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-real-estate-sales-manager-sales-executive-bangar-properties-and-devlopers-pune-1-to-6-years-061226000013
+
+[+00:02:52] JOB: 'Real Estate Sales Manager & Sales Executive' @ 'Bangar Properties And Devlopers'
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:41:50 [+00:02:52] - INFO - ⚡ FORCE-APPLY [2/30]: bypassing suitability/match for 'Real Estate Sales Manager & Sales Executive' at 'Bangar Properties And Devlopers'.
+
+[+00:02:52]   FORCE-APPLY [2/30]
+2026-12-06 17:41:50 [+00:02:52] - INFO - Found Apply Button: 'Apply'
+
+2026-12-06 17:41:50 [+00:02:52] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Real Estate Sales Manager & Sales Executive
+
+2026-12-06 17:41:53 [+00:02:55] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:41:53 [+00:02:55] - INFO - Processing chatbot step 1...
+
+2026-12-06 17:41:53 [+00:02:55] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Real Estate Sales Manager & Sales Executive
+
+Trying to load the allocator multiple times. This is *not* supported.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796559118.340722 299614474 environment.cc:564] Selected adapter: Apple M1, arch=metal-3, vendor=apple, backend=Metal, adapterType=Integrated GPU
+I0000 00:00:1796559118.355612 299614486 environment.cc:564] Selected adapter: Apple M1, arch=metal-3, vendor=apple, backend=Metal, adapterType=Integrated GPU
+2026-12-06 17:41:58 [+00:03:01] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:41:58 [+00:03:01] - INFO - AI Answer for 'Are you a Immediate Joiner?...': Yes
+
+[+00:03:01] [92m[CHATBOT Q&A] Job: Real Estate Sales Manager & Sales Executive @ Bangar Properties And Devlopers[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:41:58 [+00:03:01] - INFO - [CHATBOT Q&A] Job: Real Estate Sales Manager & Sales Executive @ Bangar Properties And Devlopers
+
+[+00:03:01] [92m[CHATBOT Q&A] Q: Are you a Immediate Joiner?[0m
+2026-12-06 17:41:58 [+00:03:01] - INFO - [CHATBOT Q&A] Q: Are you a Immediate Joiner?
+
+[+00:03:01] [92m[CHATBOT Q&A] A: Yes[0m
+2026-12-06 17:41:58 [+00:03:01] - INFO - [CHATBOT Q&A] A: Yes
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:41:58 [+00:03:01] - INFO - Selected on-screen radio/checkbox answer (highlighted).
+
+2026-12-06 17:42:02 [+00:03:05] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+2026-12-06 17:42:03 [+00:03:06] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:42:03 [+00:03:06] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:42:04 [+00:03:06] - INFO - Clicked chip/option: Field Sales
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:03:06] [92m[CHATBOT Q&A] Job: Real Estate Sales Manager & Sales Executive @ Bangar Properties And Devlopers[0m
+2026-12-06 17:42:04 [+00:03:06] - INFO - [CHATBOT Q&A] Job: Real Estate Sales Manager & Sales Executive @ Bangar Properties And Devlopers
+
+[+00:03:06] [92m[CHATBOT Q&A] Q: Are you a Immediate Joiner?[0m
+2026-12-06 17:42:04 [+00:03:06] - INFO - [CHATBOT Q&A] Q: Are you a Immediate Joiner?
+
+[+00:03:06] [92m[CHATBOT Q&A] A: Field Sales[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:42:04 [+00:03:06] - INFO - [CHATBOT Q&A] A: Field Sales
+
+2026-12-06 17:42:07 [+00:03:09] - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-06 17:42:07,157 - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-06 17:42:07 [+00:03:09] - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-06 17:42:10 [+00:03:12] - INFO - ⚡ FORCE-APPLY progress: 2/30 in-portal applications completed.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:42:10 [+00:03:12] - INFO - ✅ Submission successful (applied-internal). [Page 2/150 - 1.3%]
+
+[+00:03:12]   APPLIED (applied-internal) #2: 'Real Estate Sales Manager & Sales Executive' @ 'Bangar Properties And Devlopers'
+2026-12-06 17:42:10 [+00:03:12] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 2/150 - 1.3%]: Real Estate Sales Manager & Sales Executive
+
+2026-12-06 17:42:10 [+00:03:12] - INFO - 
+
+2026-12-06 17:42:10 [+00:03:12] - INFO - PAGE COMPLETED: 'data analyst sourcing' Page 2 (Page 2 of 10) done -> next cycle starts Page 8
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:42:10 [+00:03:12] - INFO - 
+    ============================================================
+
+2026-12-06 17:42:10 [+00:03:12] - INFO - 🔍 SEARCH COMBINATION [13/15]: 'data analyst sourcing'
+
+2026-12-06 17:42:10 [+00:03:12] - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 3
+
+2026-12-06 17:42:10 [+00:03:12] - INFO - ============================================================
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:03:12] SEARCH [13/15]: 'data analyst sourcing' (page 3)
+2026-12-06 17:42:10 [+00:03:12] - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 3 for data analyst sourcing
+
+2026-12-06 17:42:10 [+00:03:12] - INFO - 🌐 Navigating to Target Page 3: https://www.naukri.com/data-analyst-sourcing-jobs-3?k=data%20analyst%20sourcing
+
+2026-12-06 17:42:15 [+00:03:17] - INFO - Confirmed UI Page: Page 3 (matches DB)
+
+2026-12-06 17:42:15 [+00:03:17] - INFO - Combination 'data analyst sourcing' - Page 3: Found 20 total job cards.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:42:15 [+00:03:18] - INFO - ⚡ FORCE-APPLY QUEUE [2/30 in-portal done]: keeping 'Real Estate Sales Manager- Closing Manager (CP FIRM, EAST PUNE)' irrespective of suitability/match.
+
+2026-12-06 17:42:15 [+00:03:18] - INFO - ⚡ FORCE-APPLY QUEUE [2/30 in-portal done]: keeping 'Assembler-Fresher' irrespective of suitability/match.
+
+2026-12-06 17:42:15 [+00:03:18] - INFO - ⚡ FORCE-APPLY QUEUE [2/30 in-portal done]: keeping 'Warehouse Officer' irrespective of suitability/match.
+
+2026-12-06 17:42:15 [+00:03:18] - INFO - ⚡ FORCE-APPLY QUEUE [2/30 in-portal done]: keeping 'Guest Relationship Executive - Kalyani Nagar' irrespective of suitability/match.
+
+2026-12-06 17:42:15 [+00:03:18] - INFO - ⚡ FORCE-APPLY QUEUE [2/30 in-portal done]: keeping 'Walk-in || Nurse Educator' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:42:15 [+00:03:18] - INFO - ⚡ FORCE-APPLY QUEUE [2/30 in-portal done]: keeping 'Manager - Technical - Kalyani Nagar' irrespective of suitability/match.
+
+2026-12-06 17:42:15 [+00:03:18] - INFO - ⚡ FORCE-APPLY QUEUE [2/30 in-portal done]: keeping 'Analyst-Compliance Executive-Pune' irrespective of suitability/match.
+
+2026-12-06 17:42:15 [+00:03:18] - INFO - ⚡ FORCE-APPLY QUEUE [2/30 in-portal done]: keeping 'Compliance Executive-Pune' irrespective of suitability/match.
+
+2026-12-06 17:42:15 [+00:03:18] - INFO - ⚡ FORCE-APPLY QUEUE [2/30 in-portal done]: keeping 'BDM - US IT Services- Remote- Hybrid (Pune Kharadi)' irrespective of suitability/match.
+
+2026-12-06 17:42:15 [+00:03:18] - INFO - ⚡ FORCE-APPLY QUEUE [2/30 in-portal done]: keeping 'Assistant Manager - Treasury' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:42:15 [+00:03:18] - INFO - ⚡ FORCE-APPLY QUEUE [2/30 in-portal done]: keeping 'Quality Control Officer' irrespective of suitability/match.
+
+2026-12-06 17:42:15 [+00:03:18] - INFO - ⚡ FORCE-APPLY QUEUE [2/30 in-portal done]: keeping 'Data Verification Analyst' irrespective of suitability/match.
+
+2026-12-06 17:42:15 [+00:03:18] - INFO - ⚡ FORCE-APPLY QUEUE [2/30 in-portal done]: keeping 'Data Analyst' irrespective of suitability/match.
+
+2026-12-06 17:42:15 [+00:03:18] - INFO - ⚡ FORCE-APPLY QUEUE [2/30 in-portal done]: keeping 'Data Analyst' irrespective of suitability/match.
+
+2026-12-06 17:42:15 [+00:03:18] - INFO - ⚡ FORCE-APPLY QUEUE [2/30 in-portal done]: keeping 'Data Analyst' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:42:15 [+00:03:18] - INFO - ⚡ FORCE-APPLY QUEUE [2/30 in-portal done]: keeping 'Data Analyst' irrespective of suitability/match.
+
+2026-12-06 17:42:15 [+00:03:18] - INFO - ⚡ FORCE-APPLY QUEUE [2/30 in-portal done]: keeping 'L4-Data Analyst-CRL' irrespective of suitability/match.
+
+2026-12-06 17:42:15 [+00:03:18] - INFO - ⚡ FORCE-APPLY QUEUE [2/30 in-portal done]: keeping 'Data Analyst' irrespective of suitability/match.
+
+2026-12-06 17:42:15 [+00:03:18] - INFO - ⚡ FORCE-APPLY QUEUE [2/30 in-portal done]: keeping 'Analyst Data Governance & Mgmt' irrespective of suitability/match.
+
+2026-12-06 17:42:15 [+00:03:18] - INFO - ⚡ FORCE-APPLY QUEUE [2/30 in-portal done]: keeping 'Data Analyst' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:42:15 [+00:03:18] - INFO - Combination 'data analyst sourcing' - Page 3: Extracted 20 suitable job URLs to process.
+
+2026-12-06 17:42:15 [+00:03:18] - INFO - 💾 Naukri Pagination: Page 8 processed for 'data-analyst-sourcing' -> Next run will start on Page 9
+
+2026-12-06 17:42:15 [+00:03:18] - INFO - 📄 PAGE ADVANCED EARLY: 'data analyst sourcing' Page 3 -> next cycle Page 9
+
+2026-12-06 17:42:15 [+00:03:18] - INFO - Already applied to job ID 051226017190 / URL https://www.naukri.com/job-listings-real-estate-sales-manager-closing-manager-cp-firm-east-pune-bangar-properties-and-devlopers-pune-4-to-8-years-051226017190. Skipping.
+
+2026-12-06 17:42:15 [+00:03:18] - INFO - [Page 3/150 - 2.0%] Navigating to job: https://www.naukri.com/job-listings-assembler-fresher-shavish-group-pune-0-to-1-years-051226013913
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:42:15 [+00:03:18] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-assembler-fresher-shavish-group-pune-0-to-1-years-051226013913
+
+[+00:03:22] JOB: 'Assembler-Fresher' @ 'Shavish Group'
+2026-12-06 17:42:20 [+00:03:22] - INFO - ⚡ FORCE-APPLY [3/30]: bypassing suitability/match for 'Assembler-Fresher' at 'Shavish Group'.
+
+[+00:03:22]   FORCE-APPLY [3/30]
+2026-12-06 17:42:20 [+00:03:22] - INFO - Found Apply Button: 'Apply'
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:42:20 [+00:03:22] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Assembler-Fresher
+
+2026-12-06 17:42:23 [+00:03:25] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-06 17:42:23 [+00:03:25] - INFO - Processing chatbot step 1...
+
+2026-12-06 17:42:23 [+00:03:25] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Assembler-Fresher
+
+2026-12-06 17:42:28 [+00:03:31] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:42:29 [+00:03:32] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:42:29 [+00:03:32] - INFO - AI Answer for 'Are you willing to relocate Hadpsar location?...': Yes
+
+[+00:03:32] [92m[CHATBOT Q&A] Job: Assembler-Fresher @ Shavish Group[0m
+2026-12-06 17:42:29 [+00:03:32] - INFO - [CHATBOT Q&A] Job: Assembler-Fresher @ Shavish Group
+
+[+00:03:32] [92m[CHATBOT Q&A] Q: Are you willing to relocate Hadpsar location?[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:42:29 [+00:03:32] - INFO - [CHATBOT Q&A] Q: Are you willing to relocate Hadpsar location?
+
+[+00:03:32] [92m[CHATBOT Q&A] A: Yes[0m
+2026-12-06 17:42:29 [+00:03:32] - INFO - [CHATBOT Q&A] A: Yes
+
+2026-12-06 17:42:29 [+00:03:32] - INFO - Selected on-screen radio/checkbox answer (highlighted).
+
+2026-12-06 17:42:33 [+00:03:36] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:42:34 [+00:03:36] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:42:34 [+00:03:37] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:42:35 [+00:03:37] - INFO - Clicked chip/option: Featured staffing consultancy
+
+[+00:03:37] [92m[CHATBOT Q&A] Job: Assembler-Fresher @ Shavish Group[0m
+2026-12-06 17:42:35 [+00:03:37] - INFO - [CHATBOT Q&A] Job: Assembler-Fresher @ Shavish Group
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:03:37] [92m[CHATBOT Q&A] Q: Are you willing to relocate Hadpsar location?[0m
+2026-12-06 17:42:35 [+00:03:37] - INFO - [CHATBOT Q&A] Q: Are you willing to relocate Hadpsar location?
+
+[+00:03:37] [92m[CHATBOT Q&A] A: Featured staffing consultancy[0m
+2026-12-06 17:42:35 [+00:03:37] - INFO - [CHATBOT Q&A] A: Featured staffing consultancy
+
+2026-12-06 17:42:38 [+00:03:40] - INFO - Resuming - clicking save/next button at step 1
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:42:38,070 - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-06 17:42:38 [+00:03:40] - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-06 17:42:41 [+00:03:43] - INFO - ⚡ FORCE-APPLY progress: 3/30 in-portal applications completed.
+
+2026-12-06 17:42:41 [+00:03:43] - INFO - ✅ Submission successful (applied-internal). [Page 3/150 - 2.0%]
+
+[+00:03:43]   APPLIED (applied-internal) #3: 'Assembler-Fresher' @ 'Shavish Group'
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:42:41 [+00:03:43] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 3/150 - 2.0%]: Assembler-Fresher
+
+2026-12-06 17:42:41 [+00:03:43] - INFO - [Page 3/150 - 2.0%] Navigating to job: https://www.naukri.com/job-listings-warehouse-officer-sterling-healthcare-pune-1-to-3-years-051226013110
+
+2026-12-06 17:42:41 [+00:03:43] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-warehouse-officer-sterling-healthcare-pune-1-to-3-years-051226013110
+
+[+00:03:47] JOB: 'Warehouse Officer' @ 'Sterling healthcare'
+2026-12-06 17:42:45 [+00:03:47] - INFO - ⚡ FORCE-APPLY [4/30]: bypassing suitability/match for 'Warehouse Officer' at 'Sterling healthcare'.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:03:47]   FORCE-APPLY [4/30]
+2026-12-06 17:42:45 [+00:03:47] - INFO - Found Apply Button: 'Apply'
+
+2026-12-06 17:42:45 [+00:03:47] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Warehouse Officer
+
+2026-12-06 17:42:48 [+00:03:50] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-06 17:42:48 [+00:03:50] - INFO - Processing chatbot step 1...
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:42:48 [+00:03:50] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Warehouse Officer
+
+2026-12-06 17:42:48 [+00:03:51] - WARNING - Could not find a question label for input type number. Skipping.
+
+2026-12-06 17:42:48 [+00:03:51] - WARNING - Could not find a question label for input type number. Skipping.
+
+2026-12-06 17:42:49 [+00:03:51] - WARNING - Could not find a question label for input type number. Skipping.
+
+2026-12-06 17:42:52 [+00:03:55] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:42:52 [+00:03:55] - INFO - AI Answer for 'Please tell us your date of birth....': Not stated
+
+[+00:03:55] [92m[CHATBOT Q&A] Job: Warehouse Officer @ Sterling healthcare[0m
+2026-12-06 17:42:52 [+00:03:55] - INFO - [CHATBOT Q&A] Job: Warehouse Officer @ Sterling healthcare
+
+[+00:03:55] [92m[CHATBOT Q&A] Q: Please tell us your date of birth.[0m
+2026-12-06 17:42:52 [+00:03:55] - INFO - [CHATBOT Q&A] Q: Please tell us your date of birth.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:03:55] [92m[CHATBOT Q&A] A: Not stated[0m
+2026-12-06 17:42:52 [+00:03:55] - INFO - [CHATBOT Q&A] A: Not stated
+
+2026-12-06 17:42:53 [+00:03:56] - INFO - On-screen chatbot answer typed: 'Not stated'
+
+2026-12-06 17:42:53 [+00:03:56] - INFO - PAUSING 4s so answer is visible before Save/Next...
+
+2026-12-06 17:42:53 [+00:03:56] - INFO - 🔊 VERBAL AUDIO ALERT: Answer filled on screen: Not stated
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:42:57 [+00:04:00] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+2026-12-06 17:42:58 [+00:04:00] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:42:58 [+00:04:01] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:42:58 [+00:04:01] - INFO - Clicked chip/option: Raw Material Dispensing
+
+[+00:04:01] [92m[CHATBOT Q&A] Job: Warehouse Officer @ Sterling healthcare[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:42:58 [+00:04:01] - INFO - [CHATBOT Q&A] Job: Warehouse Officer @ Sterling healthcare
+
+[+00:04:01] [92m[CHATBOT Q&A] Q: Please tell us your date of birth.[0m
+2026-12-06 17:42:58 [+00:04:01] - INFO - [CHATBOT Q&A] Q: Please tell us your date of birth.
+
+[+00:04:01] [92m[CHATBOT Q&A] A: Raw Material Dispensing[0m
+2026-12-06 17:42:58 [+00:04:01] - INFO - [CHATBOT Q&A] A: Raw Material Dispensing
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:43:01 [+00:04:04] - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-06 17:43:01,909 - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-06 17:43:01 [+00:04:04] - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-06 17:43:05 [+00:04:07] - INFO - ⚡ FORCE-APPLY progress: 4/30 in-portal applications completed.
+
+2026-12-06 17:43:05 [+00:04:07] - INFO - ✅ Submission successful (applied-internal). [Page 3/150 - 2.0%]
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:04:07]   APPLIED (applied-internal) #4: 'Warehouse Officer' @ 'Sterling healthcare'
+2026-12-06 17:43:05 [+00:04:07] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 3/150 - 2.0%]: Warehouse Officer
+
+2026-12-06 17:43:05 [+00:04:07] - INFO - 
+
+2026-12-06 17:43:05 [+00:04:07] - INFO - [Page 3/150 - 2.0%] Navigating to job: https://www.naukri.com/job-listings-guest-relationship-executive-kalyani-nagar-cushman-wakefield-pune-3-to-7-years-051226012759
+
+2026-12-06 17:43:05 [+00:04:07] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-guest-relationship-executive-kalyani-nagar-cushman-wakefield-pune-3-to-7-years-051226012759
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:04:11] JOB: 'Guest Relationship Executive - Kalyani Nagar' @ 'Cushman & Wakefield'
+2026-12-06 17:43:09 [+00:04:11] - INFO - ⚡ FORCE-APPLY [5/30]: bypassing suitability/match for 'Guest Relationship Executive - Kalyani Nagar' at 'Cushman & Wakefield'.
+
+[+00:04:11]   FORCE-APPLY [5/30]
+2026-12-06 17:43:09 [+00:04:11] - INFO - Found Apply Button: 'Apply'
+
+2026-12-06 17:43:09 [+00:04:11] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Guest Relationship Executive - Kalyani Nagar
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:43:12 [+00:04:14] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-06 17:43:12 [+00:04:14] - INFO - Processing chatbot step 1...
+
+2026-12-06 17:43:12 [+00:04:14] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Guest Relationship Executive - Kalyani Nagar
+
+2026-12-06 17:43:15 [+00:04:18] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:43:16 [+00:04:18] - INFO - AI Answer for 'How many vendors or contracts have you managed?...': 8
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:04:18] [92m[CHATBOT Q&A] Job: Guest Relationship Executive - Kalyani Nagar @ Cushman & Wakefield[0m
+2026-12-06 17:43:16 [+00:04:18] - INFO - [CHATBOT Q&A] Job: Guest Relationship Executive - Kalyani Nagar @ Cushman & Wakefield
+
+[+00:04:18] [92m[CHATBOT Q&A] Q: How many vendors or contracts have you managed?[0m
+2026-12-06 17:43:16 [+00:04:18] - INFO - [CHATBOT Q&A] Q: How many vendors or contracts have you managed?
+
+[+00:04:18] [92m[CHATBOT Q&A] A: 8[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:43:16 [+00:04:18] - INFO - [CHATBOT Q&A] A: 8
+
+2026-12-06 17:43:16 [+00:04:18] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:43:16 [+00:04:19] - INFO - Clicked chip/option: Client Meeting
+
+[+00:04:19] [92m[CHATBOT Q&A] Job: Guest Relationship Executive - Kalyani Nagar @ Cushman & Wakefield[0m
+2026-12-06 17:43:16 [+00:04:19] - INFO - [CHATBOT Q&A] Job: Guest Relationship Executive - Kalyani Nagar @ Cushman & Wakefield
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:04:19] [92m[CHATBOT Q&A] Q: How many vendors or contracts have you managed?[0m
+2026-12-06 17:43:16 [+00:04:19] - INFO - [CHATBOT Q&A] Q: How many vendors or contracts have you managed?
+
+[+00:04:19] [92m[CHATBOT Q&A] A: Client Meeting[0m
+2026-12-06 17:43:16 [+00:04:19] - INFO - [CHATBOT Q&A] A: Client Meeting
+
+2026-12-06 17:43:19 [+00:04:22] - INFO - Resuming - clicking save/next button at step 1
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:43:19,633 - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-06 17:43:19 [+00:04:22] - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-06 17:43:22 [+00:04:25] - INFO - ⚡ FORCE-APPLY progress: 5/30 in-portal applications completed.
+
+2026-12-06 17:43:22 [+00:04:25] - INFO - ✅ Submission successful (applied-internal). [Page 3/150 - 2.0%]
+
+[+00:04:25]   APPLIED (applied-internal) #5: 'Guest Relationship Executive - Kalyani Nagar' @ 'Cushman & Wakefield'
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:43:22 [+00:04:25] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 3/150 - 2.0%]: Guest Relationship Executive - Kalyani Nagar
+
+2026-12-06 17:43:22 [+00:04:25] - INFO - [Page 3/150 - 2.0%] Navigating to job: https://www.naukri.com/job-listings-nurse-educator-noble-hospital-aurabloum-mother-child-care-pune-3-to-8-years-051226012750
+
+2026-12-06 17:43:22 [+00:04:25] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-nurse-educator-noble-hospital-aurabloum-mother-child-care-pune-3-to-8-years-051226012750
+
+[+00:04:29] JOB: 'Walk-in || Nurse Educator' @ 'Noble Hospital - AuraBloum (Mother & Child Care)'
+2026-12-06 17:43:26 [+00:04:29] - INFO - ⚡ FORCE-APPLY [6/30]: bypassing suitability/match for 'Walk-in || Nurse Educator' at 'Noble Hospital - AuraBloum (Mother & Child Care)'.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:04:29]   FORCE-APPLY [6/30]
+2026-12-06 17:43:27 [+00:04:29] - INFO - ❓ NO BUTTON [Page 3/150 - 2.0%]: No Apply button found. Skipping.
+
+[+00:04:29]   NO APPLY BUTTON — skipped
+2026-12-06 17:43:27 [+00:04:29] - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Walk-in || Nurse Educator
+
+2026-12-06 17:43:27 [+00:04:29] - INFO - [Page 3/150 - 2.0%] Navigating to job: https://www.naukri.com/job-listings-manager-technical-kalyani-nagar-cushman-wakefield-pune-7-to-10-years-051226012541
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:43:27 [+00:04:29] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-manager-technical-kalyani-nagar-cushman-wakefield-pune-7-to-10-years-051226012541
+
+[+00:04:33] JOB: 'Manager - Technical - Kalyani Nagar' @ 'Cushman & Wakefield'
+2026-12-06 17:43:31 [+00:04:33] - INFO - ⚡ FORCE-APPLY [6/30]: bypassing suitability/match for 'Manager - Technical - Kalyani Nagar' at 'Cushman & Wakefield'.
+
+[+00:04:33]   FORCE-APPLY [6/30]
+2026-12-06 17:43:31 [+00:04:33] - INFO - Found Apply Button: 'Apply'
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:43:31 [+00:04:33] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Manager - Technical - Kalyani Nagar
+
+2026-12-06 17:43:36 [+00:04:38] - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-12-06 17:43:39 [+00:04:41] - INFO - ⚡ FORCE-APPLY progress: 6/30 in-portal applications completed.
+
+2026-12-06 17:43:39 [+00:04:41] - INFO - ✅ Submission successful (applied-internal). [Page 3/150 - 2.0%]
+
+[+00:04:41]   APPLIED (applied-internal) #6: 'Manager - Technical - Kalyani Nagar' @ 'Cushman & Wakefield'
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:43:39 [+00:04:41] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 3/150 - 2.0%]: Manager - Technical - Kalyani Nagar
+
+2026-12-06 17:43:39 [+00:04:41] - INFO - 
+
+2026-12-06 17:43:39 [+00:04:41] - INFO - Already applied to job ID 041226022549 / URL https://www.naukri.com/job-listings-analyst-compliance-executive-pune-bdo-india-services-private-limited-pune-0-to-1-years-041226022549. Skipping.
+
+2026-12-06 17:43:39 [+00:04:41] - INFO - [Page 3/150 - 2.0%] Navigating to job: https://www.naukri.com/job-listings-compliance-executive-pune-bdo-india-pune-0-to-0-years-041226022244
+
+2026-12-06 17:43:39 [+00:04:41] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-compliance-executive-pune-bdo-india-pune-0-to-0-years-041226022244
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:04:46] JOB: 'Compliance Executive-Pune' @ 'BDO India'
+2026-12-06 17:43:43 [+00:04:46] - INFO - ⚡ FORCE-APPLY [7/30]: bypassing suitability/match for 'Compliance Executive-Pune' at 'BDO India'.
+
+[+00:04:46]   FORCE-APPLY [7/30]
+2026-12-06 17:43:43 [+00:04:46] - INFO - Found Apply Button: 'Apply'
+
+2026-12-06 17:43:43 [+00:04:46] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Compliance Executive-Pune
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:43:48 [+00:04:51] - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-12-06 17:43:51 [+00:04:54] - INFO - ⚡ FORCE-APPLY progress: 7/30 in-portal applications completed.
+
+2026-12-06 17:43:51 [+00:04:54] - INFO - ✅ Submission successful (applied-internal). [Page 3/150 - 2.0%]
+
+[+00:04:54]   APPLIED (applied-internal) #7: 'Compliance Executive-Pune' @ 'BDO India'
+2026-12-06 17:43:51 [+00:04:54] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 3/150 - 2.0%]: Compliance Executive-Pune
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:43:51 [+00:04:54] - INFO - [Page 3/150 - 2.0%] Navigating to job: https://www.naukri.com/job-listings-bdm-us-it-services-remote-hybrid-pune-kharadi-ait-global-pune-8-to-13-years-041226018043
+
+2026-12-06 17:43:51 [+00:04:54] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-bdm-us-it-services-remote-hybrid-pune-kharadi-ait-global-pune-8-to-13-years-041226018043
+
+[+00:04:58] JOB: 'BDM - US IT Services- Remote- Hybrid (Pune Kharadi)' @ 'AIT Global'
+2026-12-06 17:43:56 [+00:04:58] - INFO - ⚡ FORCE-APPLY [8/30]: bypassing suitability/match for 'BDM - US IT Services- Remote- Hybrid (Pune Kharadi)' at 'AIT Global'.
+
+[+00:04:58]   FORCE-APPLY [8/30]
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:43:56 [+00:04:58] - INFO - Found Apply Button: 'Apply'
+
+2026-12-06 17:43:56 [+00:04:58] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for BDM - US IT Services- Remote- Hybrid (Pune Kharadi)
+
+2026-12-06 17:43:59 [+00:05:01] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-06 17:43:59 [+00:05:01] - INFO - Processing chatbot step 1...
+
+2026-12-06 17:43:59 [+00:05:01] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for BDM - US IT Services- Remote- Hybrid (Pune Kharadi)
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:43:59 [+00:05:02] - WARNING - Could not find a question label for input type None. Skipping.
+
+2026-12-06 17:44:02 [+00:05:05] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:44:03 [+00:05:05] - INFO - AI Answer for 'How many years of experience do you have in Busine...': 5
+
+[+00:05:05] [92m[CHATBOT Q&A] Job: BDM - US IT Services- Remote- Hybrid (Pune Kharadi) @ AIT Global[0m
+2026-12-06 17:44:03 [+00:05:05] - INFO - [CHATBOT Q&A] Job: BDM - US IT Services- Remote- Hybrid (Pune Kharadi) @ AIT Global
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:05:05] [92m[CHATBOT Q&A] Q: How many years of experience do you have in Business Development US Market for IT Services Lead Generation, Cold Calling?[0m
+2026-12-06 17:44:03 [+00:05:05] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Business Development US Market for IT Services Lead Generation, Cold Calling?
+
+[+00:05:05] [92m[CHATBOT Q&A] A: 5[0m
+2026-12-06 17:44:03 [+00:05:05] - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-06 17:44:03 [+00:05:05] - INFO - On-screen chatbot answer typed: '5'
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:44:03 [+00:05:05] - INFO - PAUSING 4s so answer is visible before Save/Next...
+
+2026-12-06 17:44:03 [+00:05:05] - INFO - 🔊 VERBAL AUDIO ALERT: Answer filled on screen: 5
+
+2026-12-06 17:44:07 [+00:05:10] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+2026-12-06 17:44:07 [+00:05:10] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:44:08 [+00:05:10] - INFO - Clicked chip/option: Business Development Management
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:05:10] [92m[CHATBOT Q&A] Job: BDM - US IT Services- Remote- Hybrid (Pune Kharadi) @ AIT Global[0m
+2026-12-06 17:44:08 [+00:05:10] - INFO - [CHATBOT Q&A] Job: BDM - US IT Services- Remote- Hybrid (Pune Kharadi) @ AIT Global
+
+[+00:05:10] [92m[CHATBOT Q&A] Q: How many years of experience do you have in Business Development US Market for IT Services Lead Generation, Cold Calling?[0m
+2026-12-06 17:44:08 [+00:05:10] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Business Development US Market for IT Services Lead Generation, Cold Calling?
+
+[+00:05:10] [92m[CHATBOT Q&A] A: Business Development Management[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:44:08 [+00:05:10] - INFO - [CHATBOT Q&A] A: Business Development Management
+
+2026-12-06 17:44:11 [+00:05:13] - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-06 17:44:11,131 - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-06 17:44:11 [+00:05:13] - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-06 17:44:14 [+00:05:16] - INFO - ⚡ FORCE-APPLY progress: 8/30 in-portal applications completed.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:44:14 [+00:05:16] - INFO - ✅ Submission successful (applied-internal). [Page 3/150 - 2.0%]
+
+[+00:05:16]   APPLIED (applied-internal) #8: 'BDM - US IT Services- Remote- Hybrid (Pune Kharadi)' @ 'AIT Global'
+2026-12-06 17:44:14 [+00:05:16] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 3/150 - 2.0%]: BDM - US IT Services- Remote- Hybrid (Pune Kharadi)
+
+2026-12-06 17:44:14 [+00:05:16] - INFO - 
+
+2026-12-06 17:44:14 [+00:05:16] - INFO - [Page 3/150 - 2.0%] Navigating to job: https://www.naukri.com/job-listings-assistant-manager-treasury-fibe-pune-0-to-3-years-041226012809
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:44:14 [+00:05:16] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-assistant-manager-treasury-fibe-pune-0-to-3-years-041226012809
+
+[+00:05:21] JOB: 'Assistant Manager - Treasury' @ 'Fibe'
+2026-12-06 17:44:18 [+00:05:21] - INFO - ⚡ FORCE-APPLY [9/30]: bypassing suitability/match for 'Assistant Manager - Treasury' at 'Fibe'.
+
+[+00:05:21]   FORCE-APPLY [9/30]
+2026-12-06 17:44:18 [+00:05:21] - INFO - Found Apply Button: 'Apply'
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:44:18 [+00:05:21] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Assistant Manager - Treasury
+
+2026-12-06 17:44:21 [+00:05:24] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-06 17:44:21 [+00:05:24] - INFO - Processing chatbot step 1...
+
+2026-12-06 17:44:21 [+00:05:24] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Assistant Manager - Treasury
+
+2026-12-06 17:44:21 [+00:05:24] - WARNING - Could not find a question label for input type None. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:44:25 [+00:05:27] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:44:25 [+00:05:28] - INFO - AI Answer for 'How many years of experience do you have in Treasu...': 5
+
+[+00:05:28] [92m[CHATBOT Q&A] Job: Assistant Manager - Treasury @ Fibe[0m
+2026-12-06 17:44:25 [+00:05:28] - INFO - [CHATBOT Q&A] Job: Assistant Manager - Treasury @ Fibe
+
+[+00:05:28] [92m[CHATBOT Q&A] Q: How many years of experience do you have in Treasury?[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:44:25 [+00:05:28] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Treasury?
+
+[+00:05:28] [92m[CHATBOT Q&A] A: 5[0m
+2026-12-06 17:44:25 [+00:05:28] - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-06 17:44:25 [+00:05:28] - INFO - On-screen chatbot answer typed: '5'
+
+2026-12-06 17:44:25 [+00:05:28] - INFO - PAUSING 4s so answer is visible before Save/Next...
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:44:25 [+00:05:28] - INFO - 🔊 VERBAL AUDIO ALERT: Answer filled on screen: 5
+
+2026-12-06 17:44:29 [+00:05:32] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+2026-12-06 17:44:30 [+00:05:32] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:44:30 [+00:05:32] - INFO - Clicked chip/option: Treasury
+
+[+00:05:32] [92m[CHATBOT Q&A] Job: Assistant Manager - Treasury @ Fibe[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:44:30 [+00:05:32] - INFO - [CHATBOT Q&A] Job: Assistant Manager - Treasury @ Fibe
+
+[+00:05:32] [92m[CHATBOT Q&A] Q: How many years of experience do you have in Treasury?[0m
+2026-12-06 17:44:30 [+00:05:32] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Treasury?
+
+[+00:05:32] [92m[CHATBOT Q&A] A: Treasury[0m
+2026-12-06 17:44:30 [+00:05:32] - INFO - [CHATBOT Q&A] A: Treasury
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:44:33 [+00:05:35] - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-06 17:44:33,447 - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-06 17:44:33 [+00:05:35] - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-06 17:44:36 [+00:05:39] - INFO - ⚡ FORCE-APPLY progress: 9/30 in-portal applications completed.
+
+2026-12-06 17:44:36 [+00:05:39] - INFO - ✅ Submission successful (applied-internal). [Page 3/150 - 2.0%]
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:05:39]   APPLIED (applied-internal) #9: 'Assistant Manager - Treasury' @ 'Fibe'
+2026-12-06 17:44:36 [+00:05:39] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 3/150 - 2.0%]: Assistant Manager - Treasury
+
+2026-12-06 17:44:36 [+00:05:39] - INFO - [Page 3/150 - 2.0%] Navigating to job: https://www.naukri.com/job-listings-quality-control-officer-sterling-healthcare-pune-1-to-4-years-041226012726
+
+2026-12-06 17:44:36 [+00:05:39] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-quality-control-officer-sterling-healthcare-pune-1-to-4-years-041226012726
+
+[+00:05:43] JOB: 'Quality Control Officer' @ 'Sterling Healthcare'
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:44:40 [+00:05:43] - INFO - ⚡ FORCE-APPLY [10/30]: bypassing suitability/match for 'Quality Control Officer' at 'Sterling Healthcare'.
+
+[+00:05:43]   FORCE-APPLY [10/30]
+2026-12-06 17:44:41 [+00:05:43] - INFO - Found Apply Button: 'Apply'
+
+2026-12-06 17:44:41 [+00:05:43] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Quality Control Officer
+
+2026-12-06 17:44:44 [+00:05:46] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:44:44 [+00:05:46] - INFO - Processing chatbot step 1...
+
+2026-12-06 17:44:44 [+00:05:46] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Quality Control Officer
+
+2026-12-06 17:44:47 [+00:05:50] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:44:48 [+00:05:50] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:44:48 [+00:05:51] - INFO - AI Answer for 'Please specify your current pharmaceutical special...': 25
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:05:51] [92m[CHATBOT Q&A] Job: Quality Control Officer @ Sterling Healthcare[0m
+2026-12-06 17:44:48 [+00:05:51] - INFO - [CHATBOT Q&A] Job: Quality Control Officer @ Sterling Healthcare
+
+[+00:05:51] [92m[CHATBOT Q&A] Q: Please specify your current pharmaceutical specialization? Select from the options below:[0m
+2026-12-06 17:44:48 [+00:05:51] - INFO - [CHATBOT Q&A] Q: Please specify your current pharmaceutical specialization? Select from the options below:
+
+[+00:05:51] [92m[CHATBOT Q&A] A: 25[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:44:48 [+00:05:51] - INFO - [CHATBOT Q&A] A: 25
+
+2026-12-06 17:44:48 [+00:05:51] - INFO - Selected on-screen radio/checkbox answer (highlighted).
+
+2026-12-06 17:44:52 [+00:05:55] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+2026-12-06 17:44:53 [+00:05:55] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:44:54 [+00:05:56] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:44:54 [+00:05:57] - INFO - Clicked chip/option: QC Documentation
+
+[+00:05:57] [92m[CHATBOT Q&A] Job: Quality Control Officer @ Sterling Healthcare[0m
+2026-12-06 17:44:54 [+00:05:57] - INFO - [CHATBOT Q&A] Job: Quality Control Officer @ Sterling Healthcare
+
+[+00:05:57] [92m[CHATBOT Q&A] Q: Please specify your current pharmaceutical specialization? Select from the options below:[0m
+2026-12-06 17:44:54 [+00:05:57] - INFO - [CHATBOT Q&A] Q: Please specify your current pharmaceutical specialization? Select from the options below:
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:05:57] [92m[CHATBOT Q&A] A: QC Documentation[0m
+2026-12-06 17:44:54 [+00:05:57] - INFO - [CHATBOT Q&A] A: QC Documentation
+
+2026-12-06 17:44:57 [+00:06:00] - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-06 17:44:57,932 - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-06 17:44:57 [+00:06:00] - WARNING - Save button disappeared before clicking at step 1.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:45:01 [+00:06:03] - INFO - ⚡ FORCE-APPLY progress: 10/30 in-portal applications completed.
+
+2026-12-06 17:45:01 [+00:06:03] - INFO - ✅ Submission successful (applied-internal). [Page 3/150 - 2.0%]
+
+[+00:06:03]   APPLIED (applied-internal) #10: 'Quality Control Officer' @ 'Sterling Healthcare'
+2026-12-06 17:45:01 [+00:06:03] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 3/150 - 2.0%]: Quality Control Officer
+
+2026-12-06 17:45:01 [+00:06:03] - INFO - 
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:45:01 [+00:06:03] - INFO - Already applied to job ID 101224501433 / URL https://www.naukri.com/job-listings-data-verification-analyst-foundation-ai-kolkata-mumbai-new-delhi-hyderabad-pune-chennai-bengaluru-0-to-5-years-101224501433. Skipping.
+
+2026-12-06 17:45:01 [+00:06:03] - INFO - [Page 3/150 - 2.0%] Navigating to job: https://www.naukri.com/job-listings-data-analyst-sincera-technology-india-bengaluru-7-to-12-years-301126006594
+
+2026-12-06 17:45:01 [+00:06:03] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-data-analyst-sincera-technology-india-bengaluru-7-to-12-years-301126006594
+
+[+00:06:07] JOB: 'Data Analyst' @ 'Sincera Technology India'
+2026-12-06 17:45:05 [+00:06:07] - INFO - ⚡ FORCE-APPLY [11/30]: bypassing suitability/match for 'Data Analyst' at 'Sincera Technology India'.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:06:07]   FORCE-APPLY [11/30]
+2026-12-06 17:45:05 [+00:06:07] - INFO - Found Apply Button: 'Apply'
+
+2026-12-06 17:45:05 [+00:06:07] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Data Analyst
+
+2026-12-06 17:45:08 [+00:06:10] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-06 17:45:08 [+00:06:10] - INFO - Processing chatbot step 1...
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:45:08 [+00:06:10] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Data Analyst
+
+2026-12-06 17:45:11 [+00:06:14] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:45:12 [+00:06:14] - INFO - AI Answer for 'How many years of experience do you have in Data A...': 25
+
+[+00:06:14] [92m[CHATBOT Q&A] Job: Data Analyst @ Sincera Technology India[0m
+2026-12-06 17:45:12 [+00:06:14] - INFO - [CHATBOT Q&A] Job: Data Analyst @ Sincera Technology India
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:06:14] [92m[CHATBOT Q&A] Q: How many years of experience do you have in Data Analytics?[0m
+2026-12-06 17:45:12 [+00:06:14] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Data Analytics?
+
+[+00:06:14] [92m[CHATBOT Q&A] A: 25[0m
+2026-12-06 17:45:12 [+00:06:14] - INFO - [CHATBOT Q&A] A: 25
+
+2026-12-06 17:45:12 [+00:06:15] - INFO - On-screen chatbot answer typed: '25'
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:45:12 [+00:06:15] - INFO - PAUSING 4s so answer is visible before Save/Next...
+
+2026-12-06 17:45:12 [+00:06:15] - INFO - 🔊 VERBAL AUDIO ALERT: Answer filled on screen: 25
+
+2026-12-06 17:45:16 [+00:06:19] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+2026-12-06 17:45:16 [+00:06:19] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:45:17 [+00:06:19] - INFO - Clicked chip/option: Data Analytics
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:06:19] [92m[CHATBOT Q&A] Job: Data Analyst @ Sincera Technology India[0m
+2026-12-06 17:45:17 [+00:06:19] - INFO - [CHATBOT Q&A] Job: Data Analyst @ Sincera Technology India
+
+[+00:06:19] [92m[CHATBOT Q&A] Q: How many years of experience do you have in Data Analytics?[0m
+2026-12-06 17:45:17 [+00:06:19] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Data Analytics?
+
+[+00:06:19] [92m[CHATBOT Q&A] A: Data Analytics[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:45:17 [+00:06:19] - INFO - [CHATBOT Q&A] A: Data Analytics
+
+2026-12-06 17:45:20 [+00:06:22] - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-06 17:45:20,121 - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-06 17:45:20 [+00:06:22] - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-06 17:45:23 [+00:06:25] - INFO - ⚡ FORCE-APPLY progress: 11/30 in-portal applications completed.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:45:23 [+00:06:25] - INFO - ✅ Submission successful (applied-internal). [Page 3/150 - 2.0%]
+
+[+00:06:25]   APPLIED (applied-internal) #11: 'Data Analyst' @ 'Sincera Technology India'
+2026-12-06 17:45:23 [+00:06:25] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 3/150 - 2.0%]: Data Analyst
+
+2026-12-06 17:45:23 [+00:06:25] - INFO - Already applied to job ID 100926013955 / URL https://www.naukri.com/job-listings-data-analyst-thyrocare-bengaluru-1-to-3-years-100926013955. Skipping.
+
+2026-12-06 17:45:23 [+00:06:25] - INFO - [Page 3/150 - 2.0%] Navigating to job: https://www.naukri.com/job-listings-data-analyst-cgi-information-systems-and-management-consultants-bengaluru-1-to-5-years-031126919443
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:45:23 [+00:06:25] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-data-analyst-cgi-information-systems-and-management-consultants-bengaluru-1-to-5-years-031126919443
+
+[+00:06:30] JOB: 'Data Analyst' @ 'CGI'
+2026-12-06 17:45:27 [+00:06:30] - INFO - ⚡ FORCE-APPLY [12/30]: bypassing suitability/match for 'Data Analyst' at 'CGI'.
+
+[+00:06:30]   FORCE-APPLY [12/30]
+2026-12-06 17:45:27 [+00:06:30] - INFO - Found Apply Button: 'Apply'
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:45:27 [+00:06:30] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Data Analyst
+
+2026-12-06 17:45:32 [+00:06:35] - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-12-06 17:45:35 [+00:06:38] - INFO - ⚡ FORCE-APPLY progress: 12/30 in-portal applications completed.
+
+2026-12-06 17:45:35 [+00:06:38] - INFO - ✅ Submission successful (applied-internal). [Page 3/150 - 2.0%]
+
+[+00:06:38]   APPLIED (applied-internal) #12: 'Data Analyst' @ 'CGI'
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:45:35 [+00:06:38] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 3/150 - 2.0%]: Data Analyst
+
+2026-12-06 17:45:35 [+00:06:38] - INFO - 
+
+2026-12-06 17:45:35 [+00:06:38] - INFO - [Page 3/150 - 2.0%] Navigating to job: https://www.naukri.com/job-listings-data-analyst-cgi-information-systems-and-management-consultants-bengaluru-7-to-9-years-031126915172
+
+2026-12-06 17:45:35 [+00:06:38] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-data-analyst-cgi-information-systems-and-management-consultants-bengaluru-7-to-9-years-031126915172
+
+[+00:06:42] JOB: 'Data Analyst' @ 'CGI'
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:45:40 [+00:06:42] - INFO - ⚡ FORCE-APPLY [13/30]: bypassing suitability/match for 'Data Analyst' at 'CGI'.
+
+[+00:06:42]   FORCE-APPLY [13/30]
+2026-12-06 17:45:40 [+00:06:42] - INFO - ⏭️ ALREADY DONE [Page 3/150 - 2.0%]: 'Data Analyst' @ 'CGI'
+
+[+00:06:42]   ALREADY DONE (duplicate this run)
+2026-12-06 17:45:40 [+00:06:42] - INFO - [Page 3/150 - 2.0%] Navigating to job: https://www.naukri.com/job-listings-l4-data-analyst-crl-sutherland-global-services-inc-bengaluru-5-to-10-years-011226501959
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:45:40 [+00:06:42] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-l4-data-analyst-crl-sutherland-global-services-inc-bengaluru-5-to-10-years-011226501959
+
+[+00:06:46] JOB: 'L4-Data Analyst-CRL' @ 'Sutherland'
+2026-12-06 17:45:44 [+00:06:46] - INFO - ⚡ FORCE-APPLY [13/30]: bypassing suitability/match for 'L4-Data Analyst-CRL' at 'Sutherland'.
+
+[+00:06:46]   FORCE-APPLY [13/30]
+2026-12-06 17:45:44 [+00:06:46] - INFO - 🔗 COMPANY-SITE ONLY [Page 3/150 - 2.0%]: No in-portal Apply for 'L4-Data Analyst-CRL'. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:06:46]   COMPANY-SITE ONLY — skipped
+2026-12-06 17:45:44 [+00:06:46] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: L4-Data Analyst-CRL
+
+2026-12-06 17:45:44 [+00:06:46] - INFO - [Page 3/150 - 2.0%] Navigating to job: https://www.naukri.com/job-listings-data-analyst-haleon-gurugram-4-to-6-years-041226503941
+
+2026-12-06 17:45:44 [+00:06:46] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-data-analyst-haleon-gurugram-4-to-6-years-041226503941
+
+[+00:06:51] JOB: 'Data Analyst' @ 'Haleon'
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:45:48 [+00:06:51] - INFO - ⚡ FORCE-APPLY [13/30]: bypassing suitability/match for 'Data Analyst' at 'Haleon'.
+
+[+00:06:51]   FORCE-APPLY [13/30]
+2026-12-06 17:45:48 [+00:06:51] - INFO - 🔗 COMPANY-SITE ONLY [Page 3/150 - 2.0%]: No in-portal Apply for 'Data Analyst'. Skipping.
+
+[+00:06:51]   COMPANY-SITE ONLY — skipped
+2026-12-06 17:45:48 [+00:06:51] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Data Analyst
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:45:48 [+00:06:51] - INFO - Already applied to job ID 151026504823 / URL https://www.naukri.com/job-listings-analyst-data-governance-mgmt-american-express-india-gurugram-0-to-2-years-151026504823. Skipping.
+
+2026-12-06 17:45:48 [+00:06:51] - INFO - [Page 3/150 - 2.0%] Navigating to job: https://www.naukri.com/job-listings-data-analyst-talent-seed-hr-services-sriperumbudur-chennai-kanchipuram-1-to-5-years-281126010788
+
+2026-12-06 17:45:48 [+00:06:51] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-data-analyst-talent-seed-hr-services-sriperumbudur-chennai-kanchipuram-1-to-5-years-281126010788
+
+[+00:06:55] JOB: 'Data Analyst' @ 'Global MNC Company into Manufacturing'
+2026-12-06 17:45:52 [+00:06:55] - INFO - ⚡ FORCE-APPLY [13/30]: bypassing suitability/match for 'Data Analyst' at 'Global MNC Company into Manufacturing'.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:06:55]   FORCE-APPLY [13/30]
+2026-12-06 17:45:53 [+00:06:55] - INFO - Found Apply Button: 'Apply'
+
+2026-12-06 17:45:53 [+00:06:55] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Data Analyst
+
+2026-12-06 17:45:58 [+00:07:00] - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-12-06 17:46:01 [+00:07:03] - INFO - ⚡ FORCE-APPLY progress: 13/30 in-portal applications completed.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:46:01 [+00:07:03] - INFO - ✅ Submission successful (applied-internal). [Page 3/150 - 2.0%]
+
+[+00:07:03]   APPLIED (applied-internal) #13: 'Data Analyst' @ 'Global MNC Company into Manufacturing'
+2026-12-06 17:46:01 [+00:07:03] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 3/150 - 2.0%]: Data Analyst
+
+2026-12-06 17:46:01 [+00:07:03] - INFO - PAGE COMPLETED: 'data analyst sourcing' Page 3 (Page 3 of 10) done -> next cycle starts Page 9
+
+2026-12-06 17:46:01 [+00:07:03] - INFO - 
+###############  NAUKRI-GOMATHY-CHROME  ###############
+    ============================================================
+
+2026-12-06 17:46:01 [+00:07:03] - INFO - 🔍 SEARCH COMBINATION [13/15]: 'data analyst sourcing'
+
+2026-12-06 17:46:01 [+00:07:03] - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 4
+
+2026-12-06 17:46:01 [+00:07:03] - INFO - ============================================================
+
+[+00:07:03] SEARCH [13/15]: 'data analyst sourcing' (page 4)
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:46:01 [+00:07:03] - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 4 for data analyst sourcing
+
+2026-12-06 17:46:01 [+00:07:03] - INFO - 🌐 Navigating to Target Page 4: https://www.naukri.com/data-analyst-sourcing-jobs-4?k=data%20analyst%20sourcing
+
+2026-12-06 17:46:06 [+00:07:09] - INFO - Confirmed UI Page: Page 4 (matches DB)
+
+2026-12-06 17:46:06 [+00:07:09] - INFO - Combination 'data analyst sourcing' - Page 4: Found 20 total job cards.
+
+2026-12-06 17:46:06 [+00:07:09] - INFO - ⚡ FORCE-APPLY QUEUE [13/30 in-portal done]: keeping 'Design Engineer' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:46:06 [+00:07:09] - INFO - ⚡ FORCE-APPLY QUEUE [13/30 in-portal done]: keeping 'Sales - Trainee / Executive/AM(Food products/Pickles/FMCG)' irrespective of suitability/match.
+
+2026-12-06 17:46:06 [+00:07:09] - INFO - ⚡ FORCE-APPLY QUEUE [13/30 in-portal done]: keeping 'HR Field Executive' irrespective of suitability/match.
+
+2026-12-06 17:46:06 [+00:07:09] - INFO - ⚡ FORCE-APPLY QUEUE [13/30 in-portal done]: keeping 'Senior Taxation Manager' irrespective of suitability/match.
+
+2026-12-06 17:46:06 [+00:07:09] - INFO - ⚡ FORCE-APPLY QUEUE [13/30 in-portal done]: keeping 'Senior Client Manager' irrespective of suitability/match.
+
+2026-12-06 17:46:06 [+00:07:09] - INFO - ⚡ FORCE-APPLY QUEUE [13/30 in-portal done]: keeping 'Barista Coffee Maker' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:46:06 [+00:07:09] - INFO - ⚡ FORCE-APPLY QUEUE [13/30 in-portal done]: keeping 'Sales Development Representative' irrespective of suitability/match.
+
+2026-12-06 17:46:06 [+00:07:09] - INFO - ⚡ FORCE-APPLY QUEUE [13/30 in-portal done]: keeping 'Junior Procurement Officer' irrespective of suitability/match.
+
+2026-12-06 17:46:06 [+00:07:09] - INFO - ⚡ FORCE-APPLY QUEUE [13/30 in-portal done]: keeping 'Contracts & Compliance Specialist' irrespective of suitability/match.
+
+2026-12-06 17:46:06 [+00:07:09] - INFO - ⚡ FORCE-APPLY QUEUE [13/30 in-portal done]: keeping 'Senior IT Sourcing Lead, Global Procurement - SaaS & Software' irrespective of suitability/match.
+
+2026-12-06 17:46:06 [+00:07:09] - INFO - ⚡ FORCE-APPLY QUEUE [13/30 in-portal done]: keeping 'Walk-in || Administration and Human Resource Executive' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:46:06 [+00:07:09] - INFO - ⚡ FORCE-APPLY QUEUE [13/30 in-portal done]: keeping 'Front Office Executive' irrespective of suitability/match.
+
+2026-12-06 17:46:06 [+00:07:09] - INFO - ⚡ FORCE-APPLY QUEUE [13/30 in-portal done]: keeping 'Assistant Sales Manager - Horeca' irrespective of suitability/match.
+
+2026-12-06 17:46:06 [+00:07:09] - INFO - ⚡ FORCE-APPLY QUEUE [13/30 in-portal done]: keeping 'STORE Keeper -REAL Estate /Construction .' irrespective of suitability/match.
+
+2026-12-06 17:46:06 [+00:07:09] - INFO - ⚡ FORCE-APPLY QUEUE [13/30 in-portal done]: keeping 'Receptionist -REAL Estate /Construction .' irrespective of suitability/match.
+
+2026-12-06 17:46:06 [+00:07:09] - INFO - ⚡ FORCE-APPLY QUEUE [13/30 in-portal done]: keeping 'Product & Growth Executive' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:46:06 [+00:07:09] - INFO - ⚡ FORCE-APPLY QUEUE [13/30 in-portal done]: keeping 'HR Executive-Recruitment & HR Operations' irrespective of suitability/match.
+
+2026-12-06 17:46:06 [+00:07:09] - INFO - ⚡ FORCE-APPLY QUEUE [13/30 in-portal done]: keeping 'Senior Tender Executive' irrespective of suitability/match.
+
+2026-12-06 17:46:06 [+00:07:09] - INFO - ⚡ FORCE-APPLY QUEUE [13/30 in-portal done]: keeping 'Business Development Manager For Mumbai/Pune/Bhiwandi' irrespective of suitability/match.
+
+2026-12-06 17:46:06 [+00:07:09] - INFO - ⚡ FORCE-APPLY QUEUE [13/30 in-portal done]: keeping 'Onboarding and Customer Success Manager' irrespective of suitability/match.
+
+2026-12-06 17:46:06 [+00:07:09] - INFO - Combination 'data analyst sourcing' - Page 4: Extracted 20 suitable job URLs to process.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:46:07 [+00:07:09] - INFO - 💾 Naukri Pagination: Page 9 processed for 'data-analyst-sourcing' -> Next run will start on Page 10
+
+2026-12-06 17:46:07 [+00:07:09] - INFO - 📄 PAGE ADVANCED EARLY: 'data analyst sourcing' Page 4 -> next cycle Page 10
+
+2026-12-06 17:46:07 [+00:07:09] - INFO - Already applied to job ID 291026006440 / URL https://www.naukri.com/job-listings-design-engineer-southco-pune-3-to-5-years-291026006440. Skipping.
+
+2026-12-06 17:46:07 [+00:07:09] - INFO - [Page 4/150 - 2.7%] Navigating to job: https://www.naukri.com/job-listings-sales-trainee-executive-am-food-products-pickles-fmcg-poona-flour-and-foods-pune-0-to-5-years-280926021752
+
+2026-12-06 17:46:07 [+00:07:09] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-sales-trainee-executive-am-food-products-pickles-fmcg-poona-flour-and-foods-pune-0-to-5-years-280926021752
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:07:13] JOB: 'Sales - Trainee / Executive/AM(Food products/Pickles/FMCG)' @ 'Poona Flour And Foods'
+2026-12-06 17:46:11 [+00:07:13] - INFO - ⚡ FORCE-APPLY [14/30]: bypassing suitability/match for 'Sales - Trainee / Executive/AM(Food products/Pickles/FMCG)' at 'Poona Flour And Foods'.
+
+[+00:07:13]   FORCE-APPLY [14/30]
+2026-12-06 17:46:11 [+00:07:13] - INFO - Found Apply Button: 'Apply'
+
+2026-12-06 17:46:11 [+00:07:13] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Sales - Trainee / Executive/AM(Food products/Pickles/FMCG)
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:46:14 [+00:07:16] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-06 17:46:14 [+00:07:16] - INFO - Processing chatbot step 1...
+
+2026-12-06 17:46:14 [+00:07:16] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Sales - Trainee / Executive/AM(Food products/Pickles/FMCG)
+
+2026-12-06 17:46:17 [+00:07:20] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:46:18 [+00:07:20] - INFO - AI Answer for 'How many years of experience do you have in Sales?...': 5
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:07:20] [92m[CHATBOT Q&A] Job: Sales - Trainee / Executive/AM(Food products/Pickles/FMCG) @ Poona Flour And Foods[0m
+2026-12-06 17:46:18 [+00:07:20] - INFO - [CHATBOT Q&A] Job: Sales - Trainee / Executive/AM(Food products/Pickles/FMCG) @ Poona Flour And Foods
+
+[+00:07:20] [92m[CHATBOT Q&A] Q: How many years of experience do you have in Sales?[0m
+2026-12-06 17:46:18 [+00:07:20] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Sales?
+
+[+00:07:20] [92m[CHATBOT Q&A] A: 5[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:46:18 [+00:07:20] - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-06 17:46:18 [+00:07:20] - INFO - On-screen chatbot answer typed: '5'
+
+2026-12-06 17:46:18 [+00:07:20] - INFO - PAUSING 4s so answer is visible before Save/Next...
+
+2026-12-06 17:46:18 [+00:07:20] - INFO - 🔊 VERBAL AUDIO ALERT: Answer filled on screen: 5
+
+2026-12-06 17:46:22 [+00:07:24] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:46:22 [+00:07:25] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:46:22 [+00:07:25] - INFO - Clicked chip/option: B2B
+
+[+00:07:25] [92m[CHATBOT Q&A] Job: Sales - Trainee / Executive/AM(Food products/Pickles/FMCG) @ Poona Flour And Foods[0m
+2026-12-06 17:46:22 [+00:07:25] - INFO - [CHATBOT Q&A] Job: Sales - Trainee / Executive/AM(Food products/Pickles/FMCG) @ Poona Flour And Foods
+
+[+00:07:25] [92m[CHATBOT Q&A] Q: How many years of experience do you have in Sales?[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:46:22 [+00:07:25] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Sales?
+
+[+00:07:25] [92m[CHATBOT Q&A] A: B2B[0m
+2026-12-06 17:46:22 [+00:07:25] - INFO - [CHATBOT Q&A] A: B2B
+
+2026-12-06 17:46:25 [+00:07:28] - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-06 17:46:26,005 - WARNING - Save button disappeared before clicking at step 1.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:46:26 [+00:07:28] - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-06 17:46:29 [+00:07:31] - INFO - ⚡ FORCE-APPLY progress: 14/30 in-portal applications completed.
+
+2026-12-06 17:46:29 [+00:07:31] - INFO - ✅ Submission successful (applied-internal). [Page 4/150 - 2.7%]
+
+[+00:07:31]   APPLIED (applied-internal) #14: 'Sales - Trainee / Executive/AM(Food products/Pickles/FMCG)' @ 'Poona Flour And Foods'
+2026-12-06 17:46:29 [+00:07:31] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 4/150 - 2.7%]: Sales - Trainee / Executive/AM(Food products/Pickles/FMCG)
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:46:29 [+00:07:31] - INFO - 
+
+2026-12-06 17:46:29 [+00:07:31] - INFO - Already applied to job ID 250226025109 / URL https://www.naukri.com/job-listings-hr-field-executive-abhi-impact-logistics-solutions-pune-1-to-2-years-250226025109. Skipping.
+
+2026-12-06 17:46:29 [+00:07:31] - INFO - [Page 4/150 - 2.7%] Navigating to job: https://www.naukri.com/job-listings-senior-taxation-manager-xpressbees-pune-8-to-13-years-241126019883
+
+2026-12-06 17:46:29 [+00:07:31] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-senior-taxation-manager-xpressbees-pune-8-to-13-years-241126019883
+
+[+00:07:35] JOB: 'Senior Taxation Manager' @ 'Xpressbees'
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:46:33 [+00:07:35] - INFO - ⚡ FORCE-APPLY [15/30]: bypassing suitability/match for 'Senior Taxation Manager' at 'Xpressbees'.
+
+[+00:07:35]   FORCE-APPLY [15/30]
+2026-12-06 17:46:33 [+00:07:36] - INFO - Found Apply Button: 'Apply'
+
+2026-12-06 17:46:33 [+00:07:36] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Senior Taxation Manager
+
+2026-12-06 17:46:36 [+00:07:39] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:46:36 [+00:07:39] - INFO - Processing chatbot step 1...
+
+2026-12-06 17:46:36 [+00:07:39] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Senior Taxation Manager
+
+2026-12-06 17:46:39 [+00:07:42] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:46:40 [+00:07:42] - INFO - AI Answer for 'How many years of experience do you have in Taxati...': 5
+
+[+00:07:42] [92m[CHATBOT Q&A] Job: Senior Taxation Manager @ Xpressbees[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:46:40 [+00:07:42] - INFO - [CHATBOT Q&A] Job: Senior Taxation Manager @ Xpressbees
+
+[+00:07:42] [92m[CHATBOT Q&A] Q: How many years of experience do you have in Taxation?[0m
+2026-12-06 17:46:40 [+00:07:42] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Taxation?
+
+[+00:07:42] [92m[CHATBOT Q&A] A: 5[0m
+2026-12-06 17:46:40 [+00:07:42] - INFO - [CHATBOT Q&A] A: 5
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:46:40 [+00:07:42] - INFO - On-screen chatbot answer typed: '5'
+
+2026-12-06 17:46:40 [+00:07:42] - INFO - PAUSING 4s so answer is visible before Save/Next...
+
+2026-12-06 17:46:40 [+00:07:42] - INFO - 🔊 VERBAL AUDIO ALERT: Answer filled on screen: 5
+
+2026-12-06 17:46:44 [+00:07:46] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+2026-12-06 17:46:44 [+00:07:47] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:46:44 [+00:07:47] - INFO - Clicked chip/option: Indirect Taxation
+
+[+00:07:47] [92m[CHATBOT Q&A] Job: Senior Taxation Manager @ Xpressbees[0m
+2026-12-06 17:46:44 [+00:07:47] - INFO - [CHATBOT Q&A] Job: Senior Taxation Manager @ Xpressbees
+
+[+00:07:47] [92m[CHATBOT Q&A] Q: How many years of experience do you have in Taxation?[0m
+2026-12-06 17:46:44 [+00:07:47] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Taxation?
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:07:47] [92m[CHATBOT Q&A] A: Indirect Taxation[0m
+2026-12-06 17:46:44 [+00:07:47] - INFO - [CHATBOT Q&A] A: Indirect Taxation
+
+2026-12-06 17:46:47 [+00:07:50] - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-06 17:46:47,756 - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-06 17:46:47 [+00:07:50] - WARNING - Save button disappeared before clicking at step 1.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:46:50 [+00:07:53] - INFO - ⚡ FORCE-APPLY progress: 15/30 in-portal applications completed.
+
+2026-12-06 17:46:50 [+00:07:53] - INFO - ✅ Submission successful (applied-internal). [Page 4/150 - 2.7%]
+
+[+00:07:53]   APPLIED (applied-internal) #15: 'Senior Taxation Manager' @ 'Xpressbees'
+2026-12-06 17:46:50 [+00:07:53] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 4/150 - 2.7%]: Senior Taxation Manager
+
+2026-12-06 17:46:50 [+00:07:53] - INFO - Already applied to job ID 221126003216 / URL https://www.naukri.com/job-listings-senior-client-manager-nobroker-pune-1-to-3-years-221126003216. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:46:50 [+00:07:53] - INFO - [Page 4/150 - 2.7%] Navigating to job: https://www.naukri.com/job-listings-barista-coffee-maker-elxr-hospitality-consultants-pune-pune-1-to-6-years-211126014844
+
+2026-12-06 17:46:50 [+00:07:53] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-barista-coffee-maker-elxr-hospitality-consultants-pune-pune-1-to-6-years-211126014844
+
+[+00:07:57] JOB: 'Barista Coffee Maker' @ 'Elxr Hospitality Consultants Pune'
+2026-12-06 17:46:55 [+00:07:57] - INFO - ⚡ FORCE-APPLY [16/30]: bypassing suitability/match for 'Barista Coffee Maker' at 'Elxr Hospitality Consultants Pune'.
+
+[+00:07:57]   FORCE-APPLY [16/30]
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:46:55 [+00:07:57] - INFO - Found Apply Button: 'Apply'
+
+2026-12-06 17:46:55 [+00:07:57] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Barista Coffee Maker
+
+2026-12-06 17:46:58 [+00:08:00] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-06 17:46:58 [+00:08:00] - INFO - Processing chatbot step 1...
+
+2026-12-06 17:46:58 [+00:08:00] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Barista Coffee Maker
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:47:01 [+00:08:04] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:47:02 [+00:08:04] - INFO - AI Answer for 'What type of place have you worked in? (Max 3)...': 5
+
+[+00:08:04] [92m[CHATBOT Q&A] Job: Barista Coffee Maker @ Elxr Hospitality Consultants Pune[0m
+2026-12-06 17:47:02 [+00:08:04] - INFO - [CHATBOT Q&A] Job: Barista Coffee Maker @ Elxr Hospitality Consultants Pune
+
+[+00:08:04] [92m[CHATBOT Q&A] Q: What type of place have you worked in? (Max 3)[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:47:02 [+00:08:04] - INFO - [CHATBOT Q&A] Q: What type of place have you worked in? (Max 3)
+
+[+00:08:04] [92m[CHATBOT Q&A] A: 5[0m
+2026-12-06 17:47:02 [+00:08:04] - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-06 17:47:02 [+00:08:04] - INFO - Selected on-screen radio/checkbox answer (highlighted).
+
+2026-12-06 17:47:06 [+00:08:08] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:47:06 [+00:08:09] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:47:06 [+00:08:09] - INFO - Clicked chip/option: Barista
+
+[+00:08:09] [92m[CHATBOT Q&A] Job: Barista Coffee Maker @ Elxr Hospitality Consultants Pune[0m
+2026-12-06 17:47:06 [+00:08:09] - INFO - [CHATBOT Q&A] Job: Barista Coffee Maker @ Elxr Hospitality Consultants Pune
+
+[+00:08:09] [92m[CHATBOT Q&A] Q: What type of place have you worked in? (Max 3)[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:47:06 [+00:08:09] - INFO - [CHATBOT Q&A] Q: What type of place have you worked in? (Max 3)
+
+[+00:08:09] [92m[CHATBOT Q&A] A: Barista[0m
+2026-12-06 17:47:06 [+00:08:09] - INFO - [CHATBOT Q&A] A: Barista
+
+2026-12-06 17:47:09 [+00:08:12] - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-06 17:47:09,927 - WARNING - Save button disappeared before clicking at step 1.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:47:09 [+00:08:12] - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-06 17:47:13 [+00:08:15] - INFO - ⚡ FORCE-APPLY progress: 16/30 in-portal applications completed.
+
+2026-12-06 17:47:13 [+00:08:15] - INFO - ✅ Submission successful (applied-internal). [Page 4/150 - 2.7%]
+
+[+00:08:15]   APPLIED (applied-internal) #16: 'Barista Coffee Maker' @ 'Elxr Hospitality Consultants Pune'
+2026-12-06 17:47:13 [+00:08:15] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 4/150 - 2.7%]: Barista Coffee Maker
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:47:13 [+00:08:15] - INFO - 
+
+2026-12-06 17:47:13 [+00:08:15] - INFO - Already applied to job ID 150926038478 / URL https://www.naukri.com/job-listings-sales-development-representative-ingeniworx-business-solutions-pune-2-to-5-years-150926038478. Skipping.
+
+2026-12-06 17:47:13 [+00:08:15] - INFO - [Page 4/150 - 2.7%] Navigating to job: https://www.naukri.com/job-listings-junior-procurement-officer-nirvaan-infracom-pune-1-to-3-years-051226013518
+
+2026-12-06 17:47:13 [+00:08:15] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-junior-procurement-officer-nirvaan-infracom-pune-1-to-3-years-051226013518
+
+[+00:08:19] JOB: 'Junior Procurement Officer' @ 'Nirvaan Infracom'
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:47:17 [+00:08:19] - INFO - ⚡ FORCE-APPLY [17/30]: bypassing suitability/match for 'Junior Procurement Officer' at 'Nirvaan Infracom'.
+
+[+00:08:19]   FORCE-APPLY [17/30]
+2026-12-06 17:47:17 [+00:08:19] - INFO - Found Apply Button: 'Apply'
+
+2026-12-06 17:47:17 [+00:08:19] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Junior Procurement Officer
+
+2026-12-06 17:47:20 [+00:08:22] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:47:20 [+00:08:22] - INFO - Processing chatbot step 1...
+
+2026-12-06 17:47:20 [+00:08:22] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Junior Procurement Officer
+
+2026-12-06 17:47:24 [+00:08:26] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:47:24 [+00:08:27] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:47:25 [+00:08:27] - INFO - AI Answer for 'Are you comfortable with English?...': Yes
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:08:27] [92m[CHATBOT Q&A] Job: Junior Procurement Officer @ Nirvaan Infracom[0m
+2026-12-06 17:47:25 [+00:08:27] - INFO - [CHATBOT Q&A] Job: Junior Procurement Officer @ Nirvaan Infracom
+
+[+00:08:27] [92m[CHATBOT Q&A] Q: Are you comfortable with English?[0m
+2026-12-06 17:47:25 [+00:08:27] - INFO - [CHATBOT Q&A] Q: Are you comfortable with English?
+
+[+00:08:27] [92m[CHATBOT Q&A] A: Yes[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:47:25 [+00:08:27] - INFO - [CHATBOT Q&A] A: Yes
+
+2026-12-06 17:47:25 [+00:08:27] - INFO - Selected on-screen radio/checkbox answer (highlighted).
+
+2026-12-06 17:47:29 [+00:08:31] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+2026-12-06 17:47:29 [+00:08:32] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:47:30 [+00:08:32] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:47:30 [+00:08:33] - INFO - Clicked chip/option: GOOD COMMINUCATION
+
+[+00:08:33] [92m[CHATBOT Q&A] Job: Junior Procurement Officer @ Nirvaan Infracom[0m
+2026-12-06 17:47:30 [+00:08:33] - INFO - [CHATBOT Q&A] Job: Junior Procurement Officer @ Nirvaan Infracom
+
+[+00:08:33] [92m[CHATBOT Q&A] Q: Are you comfortable with English?[0m
+2026-12-06 17:47:30 [+00:08:33] - INFO - [CHATBOT Q&A] Q: Are you comfortable with English?
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:08:33] [92m[CHATBOT Q&A] A: GOOD COMMINUCATION[0m
+2026-12-06 17:47:30 [+00:08:33] - INFO - [CHATBOT Q&A] A: GOOD COMMINUCATION
+
+2026-12-06 17:47:33 [+00:08:36] - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-06 17:47:33,819 - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-06 17:47:33 [+00:08:36] - WARNING - Save button disappeared before clicking at step 1.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:47:36 [+00:08:39] - INFO - ⚡ FORCE-APPLY progress: 17/30 in-portal applications completed.
+
+2026-12-06 17:47:36 [+00:08:39] - INFO - ✅ Submission successful (applied-internal). [Page 4/150 - 2.7%]
+
+[+00:08:39]   APPLIED (applied-internal) #17: 'Junior Procurement Officer' @ 'Nirvaan Infracom'
+2026-12-06 17:47:36 [+00:08:39] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 4/150 - 2.7%]: Junior Procurement Officer
+
+2026-12-06 17:47:36 [+00:08:39] - INFO - Already applied to job ID 051126029290 / URL https://www.naukri.com/job-listings-contracts-compliance-specialist-am-infoweb-pune-3-to-7-years-051126029290. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:47:36 [+00:08:39] - INFO - Already applied to job ID 051126022805 / URL https://www.naukri.com/job-listings-senior-it-sourcing-lead-global-procurement-saas-software-ecolab-global-services-pune-7-to-10-years-051126022805. Skipping.
+
+2026-12-06 17:47:36 [+00:08:39] - INFO - [Page 4/150 - 2.7%] Navigating to job: https://www.naukri.com/job-listings-administration-and-human-resource-executive-asp-ol-media-pune-1-to-3-years-050326026981
+
+2026-12-06 17:47:36 [+00:08:39] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-administration-and-human-resource-executive-asp-ol-media-pune-1-to-3-years-050326026981
+
+[+00:08:43] JOB: 'Walk-in || Administration and Human Resource Executive' @ 'ASP Ol Media'
+2026-12-06 17:47:41 [+00:08:43] - INFO - ⚡ FORCE-APPLY [18/30]: bypassing suitability/match for 'Walk-in || Administration and Human Resource Executive' at 'ASP Ol Media'.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:08:43]   FORCE-APPLY [18/30]
+2026-12-06 17:47:41 [+00:08:43] - INFO - ❓ NO BUTTON [Page 4/150 - 2.7%]: No Apply button found. Skipping.
+
+[+00:08:43]   NO APPLY BUTTON — skipped
+2026-12-06 17:47:41 [+00:08:43] - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Walk-in || Administration and Human Resource Executive
+
+2026-12-06 17:47:41 [+00:08:43] - INFO - Already applied to job ID 050326014369 / URL https://www.naukri.com/job-listings-front-office-executive-apollo-health-and-lifestyle-ahll-pune-1-to-5-years-050326014369. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:47:41 [+00:08:43] - INFO - [Page 4/150 - 2.7%] Navigating to job: https://www.naukri.com/job-listings-assistant-sales-manager-horeca-euro-foods-pune-2-to-7-years-041226020699
+
+2026-12-06 17:47:41 [+00:08:43] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-assistant-sales-manager-horeca-euro-foods-pune-2-to-7-years-041226020699
+
+[+00:08:48] JOB: 'Assistant Sales Manager - Horeca' @ 'Euro Foods'
+2026-12-06 17:47:45 [+00:08:48] - INFO - ⚡ FORCE-APPLY [18/30]: bypassing suitability/match for 'Assistant Sales Manager - Horeca' at 'Euro Foods'.
+
+[+00:08:48]   FORCE-APPLY [18/30]
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:47:45 [+00:08:48] - INFO - Found Apply Button: 'Apply'
+
+2026-12-06 17:47:45 [+00:08:48] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Assistant Sales Manager - Horeca
+
+2026-12-06 17:47:48 [+00:08:51] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-06 17:47:48 [+00:08:51] - INFO - Processing chatbot step 1...
+
+2026-12-06 17:47:48 [+00:08:51] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Assistant Sales Manager - Horeca
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:47:51 [+00:08:54] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:47:52 [+00:08:54] - INFO - AI Answer for 'How many years of experience do you have in Horeca...': 25
+
+[+00:08:54] [92m[CHATBOT Q&A] Job: Assistant Sales Manager - Horeca @ Euro Foods[0m
+2026-12-06 17:47:52 [+00:08:54] - INFO - [CHATBOT Q&A] Job: Assistant Sales Manager - Horeca @ Euro Foods
+
+[+00:08:54] [92m[CHATBOT Q&A] Q: How many years of experience do you have in Horeca?[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:47:52 [+00:08:54] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Horeca?
+
+[+00:08:54] [92m[CHATBOT Q&A] A: 25[0m
+2026-12-06 17:47:52 [+00:08:54] - INFO - [CHATBOT Q&A] A: 25
+
+2026-12-06 17:47:52 [+00:08:54] - INFO - On-screen chatbot answer typed: '25'
+
+2026-12-06 17:47:52 [+00:08:54] - INFO - PAUSING 4s so answer is visible before Save/Next...
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:47:52 [+00:08:54] - INFO - 🔊 VERBAL AUDIO ALERT: Answer filled on screen: 25
+
+2026-12-06 17:47:56 [+00:08:59] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+2026-12-06 17:47:56 [+00:08:59] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:47:57 [+00:08:59] - INFO - Clicked chip/option: Horeca
+
+[+00:08:59] [92m[CHATBOT Q&A] Job: Assistant Sales Manager - Horeca @ Euro Foods[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:47:57 [+00:08:59] - INFO - [CHATBOT Q&A] Job: Assistant Sales Manager - Horeca @ Euro Foods
+
+[+00:08:59] [92m[CHATBOT Q&A] Q: How many years of experience do you have in Horeca?[0m
+2026-12-06 17:47:57 [+00:08:59] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Horeca?
+
+[+00:08:59] [92m[CHATBOT Q&A] A: Horeca[0m
+2026-12-06 17:47:57 [+00:08:59] - INFO - [CHATBOT Q&A] A: Horeca
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:48:00 [+00:09:02] - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-06 17:48:00,195 - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-06 17:48:00 [+00:09:02] - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-06 17:48:03 [+00:09:05] - INFO - ⚡ FORCE-APPLY progress: 18/30 in-portal applications completed.
+
+2026-12-06 17:48:03 [+00:09:05] - INFO - ✅ Submission successful (applied-internal). [Page 4/150 - 2.7%]
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:09:05]   APPLIED (applied-internal) #18: 'Assistant Sales Manager - Horeca' @ 'Euro Foods'
+2026-12-06 17:48:03 [+00:09:05] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 4/150 - 2.7%]: Assistant Sales Manager - Horeca
+
+2026-12-06 17:48:03 [+00:09:05] - INFO - 
+
+2026-12-06 17:48:03 [+00:09:05] - INFO - [Page 4/150 - 2.7%] Navigating to job: https://www.naukri.com/job-listings-store-keeper-real-estate-construction-smiles-placements-pune-6-to-10-years-041226020425
+
+2026-12-06 17:48:03 [+00:09:05] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-store-keeper-real-estate-construction-smiles-placements-pune-6-to-10-years-041226020425
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:09:10] JOB: 'STORE Keeper -REAL Estate /Construction .' @ 'A REAL ESTATE COMPANY IN RESIDENTIAL & C...'
+2026-12-06 17:48:07 [+00:09:10] - INFO - ⚡ FORCE-APPLY [19/30]: bypassing suitability/match for 'STORE Keeper -REAL Estate /Construction .' at 'A REAL ESTATE COMPANY IN RESIDENTIAL & C...'.
+
+[+00:09:10]   FORCE-APPLY [19/30]
+2026-12-06 17:48:07 [+00:09:10] - INFO - Found Apply Button: 'Apply'
+
+2026-12-06 17:48:07 [+00:09:10] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for STORE Keeper -REAL Estate /Construction .
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:48:12 [+00:09:15] - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-12-06 17:48:15 [+00:09:18] - INFO - ⚡ FORCE-APPLY progress: 19/30 in-portal applications completed.
+
+2026-12-06 17:48:15 [+00:09:18] - INFO - ✅ Submission successful (applied-internal). [Page 4/150 - 2.7%]
+
+[+00:09:18]   APPLIED (applied-internal) #19: 'STORE Keeper -REAL Estate /Construction .' @ 'A REAL ESTATE COMPANY IN RESIDENTIAL & C...'
+2026-12-06 17:48:15 [+00:09:18] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 4/150 - 2.7%]: STORE Keeper -REAL Estate /Construction .
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:48:15 [+00:09:18] - INFO - [Page 4/150 - 2.7%] Navigating to job: https://www.naukri.com/job-listings-receptionist-real-estate-construction-smiles-placements-pune-1-to-4-years-041226020306
+
+2026-12-06 17:48:15 [+00:09:18] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-receptionist-real-estate-construction-smiles-placements-pune-1-to-4-years-041226020306
+
+[+00:09:22] JOB: 'Receptionist -REAL Estate /Construction .' @ 'A REAL ESTATE COMPANY IN RESIDENTIAL & C...'
+2026-12-06 17:48:20 [+00:09:22] - INFO - ⚡ FORCE-APPLY [20/30]: bypassing suitability/match for 'Receptionist -REAL Estate /Construction .' at 'A REAL ESTATE COMPANY IN RESIDENTIAL & C...'.
+
+[+00:09:22]   FORCE-APPLY [20/30]
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:48:20 [+00:09:22] - INFO - Found Apply Button: 'Apply'
+
+2026-12-06 17:48:20 [+00:09:22] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Receptionist -REAL Estate /Construction .
+
+2026-12-06 17:48:23 [+00:09:25] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-06 17:48:23 [+00:09:25] - INFO - Processing chatbot step 1...
+
+2026-12-06 17:48:23 [+00:09:25] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Receptionist -REAL Estate /Construction .
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:48:23 [+00:09:26] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:48:24 [+00:09:27] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:48:26 [+00:09:29] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:48:27 [+00:09:29] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:48:29 [+00:09:32] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:48:30 [+00:09:32] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-06 17:48:33,652 - WARNING - Error handling inputs: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+0   chromedriver                        0x0000000104caeac4 chromedriver + 3009220
+1   chromedriver                        0x00000001050113ec __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 147880
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2   chromedriver                        0x0000000105040724 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 341216
+3   chromedriver                        0x00000001049ec75c chromedriver + 116572
+4   chromedriver                        0x000000010505ffc8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 470404
+5   chromedriver                        0x000000010505f9b8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 468852
+6   chromedriver                        0x0000000104ff15bc __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 17272
+###############  NAUKRI-GOMATHY-CHROME  ###############
+7   chromedriver                        0x0000000104ff1af0 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 18604
+8   chromedriver                        0x0000000104ff1fb8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 19828
+9   chromedriver                        0x0000000104c6ebf8 chromedriver + 2747384
+10  chromedriver                        0x0000000104c80fb0 chromedriver + 2822064
+11  chromedriver                        0x0000000104c66974 chromedriver + 2713972
+###############  NAUKRI-GOMATHY-CHROME  ###############
+12  chromedriver                        0x0000000104c81878 chromedriver + 2824312
+13  chromedriver                        0x0000000104c5a04c chromedriver + 2662476
+14  chromedriver                        0x0000000104ff1194 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 16208
+15  chromedriver                        0x00000001049e8c2c chromedriver + 101420
+16  dyld                                0x0000000186cfab94 start + 6072
+
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:48:33 [+00:09:36] - WARNING - Error handling inputs: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+0   chromedriver                        0x0000000104caeac4 chromedriver + 3009220
+1   chromedriver                        0x00000001050113ec __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 147880
+2   chromedriver                        0x0000000105040724 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 341216
+###############  NAUKRI-GOMATHY-CHROME  ###############
+3   chromedriver                        0x00000001049ec75c chromedriver + 116572
+4   chromedriver                        0x000000010505ffc8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 470404
+5   chromedriver                        0x000000010505f9b8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 468852
+6   chromedriver                        0x0000000104ff15bc __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 17272
+7   chromedriver                        0x0000000104ff1af0 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 18604
+###############  NAUKRI-GOMATHY-CHROME  ###############
+8   chromedriver                        0x0000000104ff1fb8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 19828
+9   chromedriver                        0x0000000104c6ebf8 chromedriver + 2747384
+10  chromedriver                        0x0000000104c80fb0 chromedriver + 2822064
+11  chromedriver                        0x0000000104c66974 chromedriver + 2713972
+12  chromedriver                        0x0000000104c81878 chromedriver + 2824312
+###############  NAUKRI-GOMATHY-CHROME  ###############
+13  chromedriver                        0x0000000104c5a04c chromedriver + 2662476
+14  chromedriver                        0x0000000104ff1194 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 16208
+15  chromedriver                        0x00000001049e8c2c chromedriver + 101420
+16  dyld                                0x0000000186cfab94 start + 6072
+
+
+2026-12-06 17:48:33,702 - WARNING - Chip option click failed: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+###############  NAUKRI-GOMATHY-CHROME  ###############
+Stacktrace:
+0   chromedriver                        0x0000000104caeac4 chromedriver + 3009220
+1   chromedriver                        0x00000001050113ec __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 147880
+2   chromedriver                        0x0000000105040724 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 341216
+3   chromedriver                        0x00000001049ec75c chromedriver + 116572
+###############  NAUKRI-GOMATHY-CHROME  ###############
+4   chromedriver                        0x000000010505ffc8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 470404
+5   chromedriver                        0x000000010505f9b8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 468852
+6   chromedriver                        0x0000000104ff15bc __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 17272
+7   chromedriver                        0x0000000104ff1af0 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 18604
+8   chromedriver                        0x0000000104ff1fb8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 19828
+###############  NAUKRI-GOMATHY-CHROME  ###############
+9   chromedriver                        0x0000000104c6ebf8 chromedriver + 2747384
+10  chromedriver                        0x0000000104c80fb0 chromedriver + 2822064
+11  chromedriver                        0x0000000104c66974 chromedriver + 2713972
+12  chromedriver                        0x0000000104c81878 chromedriver + 2824312
+13  chromedriver                        0x0000000104c5a04c chromedriver + 2662476
+###############  NAUKRI-GOMATHY-CHROME  ###############
+14  chromedriver                        0x0000000104ff1194 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 16208
+15  chromedriver                        0x00000001049e8c2c chromedriver + 101420
+16  dyld                                0x0000000186cfab94 start + 6072
+
+
+2026-12-06 17:48:33 [+00:09:36] - WARNING - Chip option click failed: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+###############  NAUKRI-GOMATHY-CHROME  ###############
+0   chromedriver                        0x0000000104caeac4 chromedriver + 3009220
+1   chromedriver                        0x00000001050113ec __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 147880
+2   chromedriver                        0x0000000105040724 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 341216
+3   chromedriver                        0x00000001049ec75c chromedriver + 116572
+4   chromedriver                        0x000000010505ffc8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 470404
+###############  NAUKRI-GOMATHY-CHROME  ###############
+5   chromedriver                        0x000000010505f9b8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 468852
+6   chromedriver                        0x0000000104ff15bc __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 17272
+7   chromedriver                        0x0000000104ff1af0 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 18604
+8   chromedriver                        0x0000000104ff1fb8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 19828
+9   chromedriver                        0x0000000104c6ebf8 chromedriver + 2747384
+###############  NAUKRI-GOMATHY-CHROME  ###############
+10  chromedriver                        0x0000000104c80fb0 chromedriver + 2822064
+11  chromedriver                        0x0000000104c66974 chromedriver + 2713972
+12  chromedriver                        0x0000000104c81878 chromedriver + 2824312
+13  chromedriver                        0x0000000104c5a04c chromedriver + 2662476
+14  chromedriver                        0x0000000104ff1194 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 16208
+###############  NAUKRI-GOMATHY-CHROME  ###############
+15  chromedriver                        0x00000001049e8c2c chromedriver + 101420
+16  dyld                                0x0000000186cfab94 start + 6072
+
+
+2026-12-06 17:48:33 [+00:09:36] - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-06 17:48:33,702 - WARNING - Chatbot handler exception: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+###############  NAUKRI-GOMATHY-CHROME  ###############
+0   chromedriver                        0x0000000104caeac4 chromedriver + 3009220
+1   chromedriver                        0x00000001050113ec __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 147880
+2   chromedriver                        0x0000000105040724 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 341216
+3   chromedriver                        0x00000001049ec75c chromedriver + 116572
+4   chromedriver                        0x000000010505ffc8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 470404
+###############  NAUKRI-GOMATHY-CHROME  ###############
+5   chromedriver                        0x000000010505f9b8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 468852
+6   chromedriver                        0x0000000104ff15bc __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 17272
+7   chromedriver                        0x0000000104ff1af0 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 18604
+8   chromedriver                        0x0000000104ff1fb8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 19828
+9   chromedriver                        0x0000000104c6ebf8 chromedriver + 2747384
+###############  NAUKRI-GOMATHY-CHROME  ###############
+10  chromedriver                        0x0000000104c80fb0 chromedriver + 2822064
+11  chromedriver                        0x0000000104c66974 chromedriver + 2713972
+12  chromedriver                        0x0000000104c81878 chromedriver + 2824312
+13  chromedriver                        0x0000000104c5a04c chromedriver + 2662476
+14  chromedriver                        0x0000000104ff1194 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 16208
+###############  NAUKRI-GOMATHY-CHROME  ###############
+15  chromedriver                        0x00000001049e8c2c chromedriver + 101420
+16  dyld                                0x0000000186cfab94 start + 6072
+
+
+2026-12-06 17:48:33 [+00:09:36] - WARNING - Chatbot handler exception: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+0   chromedriver                        0x0000000104caeac4 chromedriver + 3009220
+###############  NAUKRI-GOMATHY-CHROME  ###############
+1   chromedriver                        0x00000001050113ec __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 147880
+2   chromedriver                        0x0000000105040724 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 341216
+3   chromedriver                        0x00000001049ec75c chromedriver + 116572
+4   chromedriver                        0x000000010505ffc8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 470404
+5   chromedriver                        0x000000010505f9b8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 468852
+###############  NAUKRI-GOMATHY-CHROME  ###############
+6   chromedriver                        0x0000000104ff15bc __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 17272
+7   chromedriver                        0x0000000104ff1af0 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 18604
+8   chromedriver                        0x0000000104ff1fb8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 19828
+9   chromedriver                        0x0000000104c6ebf8 chromedriver + 2747384
+10  chromedriver                        0x0000000104c80fb0 chromedriver + 2822064
+###############  NAUKRI-GOMATHY-CHROME  ###############
+11  chromedriver                        0x0000000104c66974 chromedriver + 2713972
+12  chromedriver                        0x0000000104c81878 chromedriver + 2824312
+13  chromedriver                        0x0000000104c5a04c chromedriver + 2662476
+14  chromedriver                        0x0000000104ff1194 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 16208
+15  chromedriver                        0x00000001049e8c2c chromedriver + 101420
+###############  NAUKRI-GOMATHY-CHROME  ###############
+16  dyld                                0x0000000186cfab94 start + 6072
+
+
+2026-12-06 17:48:33,703 - WARNING - ⚠️ ERROR [Page 4/150 - 2.7%]: Error while applying: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+0   chromedriver                        0x0000000104caeac4 chromedriver + 3009220
+1   chromedriver                        0x00000001050113ec __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 147880
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2   chromedriver                        0x0000000105040724 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 341216
+3   chromedriver                        0x00000001049ec75c chromedriver + 116572
+4   chromedriver                        0x000000010505ffc8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 470404
+5   chromedriver                        0x000000010505f9b8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 468852
+6   chromedriver                        0x0000000104ff15bc __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 17272
+###############  NAUKRI-GOMATHY-CHROME  ###############
+7   chromedriver                        0x0000000104ff1af0 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 18604
+8   chromedriver                        0x0000000104ff1fb8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 19828
+9   chromedriver                        0x0000000104c6ebf8 chromedriver + 2747384
+10  chromedriver                        0x0000000104c80fb0 chromedriver + 2822064
+11  chromedriver                        0x0000000104c66974 chromedriver + 2713972
+###############  NAUKRI-GOMATHY-CHROME  ###############
+12  chromedriver                        0x0000000104c81878 chromedriver + 2824312
+13  chromedriver                        0x0000000104c5a04c chromedriver + 2662476
+14  chromedriver                        0x0000000104ff1194 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 16208
+15  chromedriver                        0x00000001049e8c2c chromedriver + 101420
+16  dyld                                0x0000000186cfab94 start + 6072
+
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:48:33 [+00:09:36] - WARNING - ⚠️ ERROR [Page 4/150 - 2.7%]: Error while applying: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+0   chromedriver                        0x0000000104caeac4 chromedriver + 3009220
+1   chromedriver                        0x00000001050113ec __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 147880
+2   chromedriver                        0x0000000105040724 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 341216
+###############  NAUKRI-GOMATHY-CHROME  ###############
+3   chromedriver                        0x00000001049ec75c chromedriver + 116572
+4   chromedriver                        0x000000010505ffc8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 470404
+5   chromedriver                        0x000000010505f9b8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 468852
+6   chromedriver                        0x0000000104ff15bc __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 17272
+7   chromedriver                        0x0000000104ff1af0 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 18604
+###############  NAUKRI-GOMATHY-CHROME  ###############
+8   chromedriver                        0x0000000104ff1fb8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 19828
+9   chromedriver                        0x0000000104c6ebf8 chromedriver + 2747384
+10  chromedriver                        0x0000000104c80fb0 chromedriver + 2822064
+11  chromedriver                        0x0000000104c66974 chromedriver + 2713972
+12  chromedriver                        0x0000000104c81878 chromedriver + 2824312
+###############  NAUKRI-GOMATHY-CHROME  ###############
+13  chromedriver                        0x0000000104c5a04c chromedriver + 2662476
+14  chromedriver                        0x0000000104ff1194 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 16208
+15  chromedriver                        0x00000001049e8c2c chromedriver + 101420
+16  dyld                                0x0000000186cfab94 start + 6072
+
+
+[+00:09:36]   ERROR while applying: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+###############  NAUKRI-GOMATHY-CHROME  ###############
+Stacktrace:
+0   chromedriver                        0x0000000104caeac4 chromedriver + 3009220
+1   chromedriver                        0x00000001050113ec __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 147880
+2   chromedriver                        0x0000000105040724 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 341216
+3   chromedriver                        0x00000001049ec75c chromedriver + 116572
+###############  NAUKRI-GOMATHY-CHROME  ###############
+4   chromedriver                        0x000000010505ffc8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 470404
+5   chromedriver                        0x000000010505f9b8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 468852
+6   chromedriver                        0x0000000104ff15bc __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 17272
+7   chromedriver                        0x0000000104ff1af0 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 18604
+8   chromedriver                        0x0000000104ff1fb8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 19828
+###############  NAUKRI-GOMATHY-CHROME  ###############
+9   chromedriver                        0x0000000104c6ebf8 chromedriver + 2747384
+10  chromedriver                        0x0000000104c80fb0 chromedriver + 2822064
+11  chromedriver                        0x0000000104c66974 chromedriver + 2713972
+12  chromedriver                        0x0000000104c81878 chromedriver + 2824312
+13  chromedriver                        0x0000000104c5a04c chromedriver + 2662476
+###############  NAUKRI-GOMATHY-CHROME  ###############
+14  chromedriver                        0x0000000104ff1194 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 16208
+15  chromedriver                        0x00000001049e8c2c chromedriver + 101420
+16  dyld                                0x0000000186cfab94 start + 6072
+
+2026-12-06 17:48:33 [+00:09:36] - INFO - [Page 4/150 - 2.7%] Navigating to job: https://www.naukri.com/job-listings-product-growth-executive-glossary-hub-pune-1-to-3-years-041226016312
+
+2026-12-06 17:48:33 [+00:09:36] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-product-growth-executive-glossary-hub-pune-1-to-3-years-041226016312
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:48:33,725 - ERROR - Failed during execution: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+0   chromedriver                        0x0000000104caeac4 chromedriver + 3009220
+1   chromedriver                        0x00000001050113ec __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 147880
+2   chromedriver                        0x0000000105040724 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 341216
+###############  NAUKRI-GOMATHY-CHROME  ###############
+3   chromedriver                        0x00000001049ec75c chromedriver + 116572
+4   chromedriver                        0x000000010505ffc8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 470404
+5   chromedriver                        0x000000010505f9b8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 468852
+6   chromedriver                        0x0000000104ff15bc __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 17272
+7   chromedriver                        0x0000000104ff1af0 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 18604
+###############  NAUKRI-GOMATHY-CHROME  ###############
+8   chromedriver                        0x0000000104ff1fb8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 19828
+9   chromedriver                        0x0000000104c6ebf8 chromedriver + 2747384
+10  chromedriver                        0x0000000104c80fb0 chromedriver + 2822064
+11  chromedriver                        0x0000000104c66974 chromedriver + 2713972
+12  chromedriver                        0x0000000104c81878 chromedriver + 2824312
+###############  NAUKRI-GOMATHY-CHROME  ###############
+13  chromedriver                        0x0000000104c5a04c chromedriver + 2662476
+14  chromedriver                        0x0000000104ff1194 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 16208
+15  chromedriver                        0x00000001049e8c2c chromedriver + 101420
+16  dyld                                0x0000000186cfab94 start + 6072
+
+[+00:09:36] Traceback (most recent call last):
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:09:36]   File "/Volumes/Seagate/Claudes/Chrome Gomathy_72/src/naukri_apply_jobs.py", line 921, in main
+    driver.get(url)
+    ~~~~~~~~~~^^^^^
+[+00:09:36]   File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/remote/webdriver.py", line 589, in get
+    self.execute(Command.GET, {"url": url})
+###############  NAUKRI-GOMATHY-CHROME  ###############
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[+00:09:36]   File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/remote/webdriver.py", line 569, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+[+00:09:36]   File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/remote/errorhandler.py", line 234, in check_response
+###############  NAUKRI-GOMATHY-CHROME  ###############
+    raise exception_class(message, screen, stacktrace)
+[+00:09:36] selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+0   chromedriver                        0x0000000104caeac4 chromedriver + 3009220
+1   chromedriver                        0x00000001050113ec __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 147880
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2   chromedriver                        0x0000000105040724 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 341216
+3   chromedriver                        0x00000001049ec75c chromedriver + 116572
+4   chromedriver                        0x000000010505ffc8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 470404
+5   chromedriver                        0x000000010505f9b8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 468852
+6   chromedriver                        0x0000000104ff15bc __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 17272
+###############  NAUKRI-GOMATHY-CHROME  ###############
+7   chromedriver                        0x0000000104ff1af0 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 18604
+8   chromedriver                        0x0000000104ff1fb8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 19828
+9   chromedriver                        0x0000000104c6ebf8 chromedriver + 2747384
+10  chromedriver                        0x0000000104c80fb0 chromedriver + 2822064
+11  chromedriver                        0x0000000104c66974 chromedriver + 2713972
+###############  NAUKRI-GOMATHY-CHROME  ###############
+12  chromedriver                        0x0000000104c81878 chromedriver + 2824312
+13  chromedriver                        0x0000000104c5a04c chromedriver + 2662476
+14  chromedriver                        0x0000000104ff1194 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 16208
+15  chromedriver                        0x00000001049e8c2c chromedriver + 101420
+16  dyld                                0x0000000186cfab94 start + 6072
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:48:33 [+00:09:36] - ERROR - Failed during execution: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+0   chromedriver                        0x0000000104caeac4 chromedriver + 3009220
+1   chromedriver                        0x00000001050113ec __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 147880
+2   chromedriver                        0x0000000105040724 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 341216
+###############  NAUKRI-GOMATHY-CHROME  ###############
+3   chromedriver                        0x00000001049ec75c chromedriver + 116572
+4   chromedriver                        0x000000010505ffc8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 470404
+5   chromedriver                        0x000000010505f9b8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 468852
+6   chromedriver                        0x0000000104ff15bc __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 17272
+7   chromedriver                        0x0000000104ff1af0 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 18604
+###############  NAUKRI-GOMATHY-CHROME  ###############
+8   chromedriver                        0x0000000104ff1fb8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 19828
+9   chromedriver                        0x0000000104c6ebf8 chromedriver + 2747384
+10  chromedriver                        0x0000000104c80fb0 chromedriver + 2822064
+11  chromedriver                        0x0000000104c66974 chromedriver + 2713972
+12  chromedriver                        0x0000000104c81878 chromedriver + 2824312
+###############  NAUKRI-GOMATHY-CHROME  ###############
+13  chromedriver                        0x0000000104c5a04c chromedriver + 2662476
+14  chromedriver                        0x0000000104ff1194 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 16208
+15  chromedriver                        0x00000001049e8c2c chromedriver + 101420
+16  dyld                                0x0000000186cfab94 start + 6072
+
+[+00:09:36] Traceback (most recent call last):
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:09:36]   File "/Volumes/Seagate/Claudes/Chrome Gomathy_72/src/naukri_apply_jobs.py", line 921, in main
+    driver.get(url)
+    ~~~~~~~~~~^^^^^
+[+00:09:36]   File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/remote/webdriver.py", line 589, in get
+    self.execute(Command.GET, {"url": url})
+###############  NAUKRI-GOMATHY-CHROME  ###############
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[+00:09:36]   File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/remote/webdriver.py", line 569, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+[+00:09:36]   File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/remote/errorhandler.py", line 234, in check_response
+###############  NAUKRI-GOMATHY-CHROME  ###############
+    raise exception_class(message, screen, stacktrace)
+[+00:09:36] selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+0   chromedriver                        0x0000000104caeac4 chromedriver + 3009220
+1   chromedriver                        0x00000001050113ec __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 147880
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2   chromedriver                        0x0000000105040724 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 341216
+3   chromedriver                        0x00000001049ec75c chromedriver + 116572
+4   chromedriver                        0x000000010505ffc8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 470404
+5   chromedriver                        0x000000010505f9b8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 468852
+6   chromedriver                        0x0000000104ff15bc __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 17272
+###############  NAUKRI-GOMATHY-CHROME  ###############
+7   chromedriver                        0x0000000104ff1af0 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 18604
+8   chromedriver                        0x0000000104ff1fb8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 19828
+9   chromedriver                        0x0000000104c6ebf8 chromedriver + 2747384
+10  chromedriver                        0x0000000104c80fb0 chromedriver + 2822064
+11  chromedriver                        0x0000000104c66974 chromedriver + 2713972
+###############  NAUKRI-GOMATHY-CHROME  ###############
+12  chromedriver                        0x0000000104c81878 chromedriver + 2824312
+13  chromedriver                        0x0000000104c5a04c chromedriver + 2662476
+14  chromedriver                        0x0000000104ff1194 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 16208
+15  chromedriver                        0x00000001049e8c2c chromedriver + 101420
+16  dyld                                0x0000000186cfab94 start + 6072
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-06 17:48:33 [+00:09:36] - INFO - Automation finished. Leaving browser open for launcher cleanup.
+
+2026-12-06 17:48:33,792 - WARNING - Report email skipped: edit report_email in config/naukri_config.json (sender/email_config_path/recipient).
+
+2026-12-06 17:48:33 [+00:09:36] - WARNING - Report email skipped: edit report_email in config/naukri_config.json (sender/email_config_path/recipient).
+
+[+00:09:36]   [ntfy] Notification failed (non-fatal): HTTP Error 429: Too Many Requests
+[+00:09:36] The number of applications made in the cycle is 19.
+Closing the Gomathy Naukri Chrome window...
+
+Python exit code: 0
+Finished at 2026-12-06 17:48:34
+Full log: /Volumes/Seagate/Claudes/Chrome Gomathy_72/logs_and_reports/launcher_20261206_173852.log
+Script finished successfully. This window closes in 2 minutes (or press Enter).
+/Volumes/Seagate/Claudes/Chrome Gomathy_72/launchers/Naukri_AutoApplyJobs_Chrome_Gomathy_72.command:read:59: -p: no coprocess
