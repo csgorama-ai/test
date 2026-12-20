@@ -1,0 +1,156 @@
+"""Delete Telegram chats that contain nothing but "<name> joined Telegram" (user 2026-12-13/14).
+Telegram makes a chat + alert whenever a phone contact joins; Sandeep does not know most of them. This script uses
+Telegram Web (web.telegram.org/k) in this project's own Firefox (profile firefox_profile/, Marionette 2834, logged in
+once by QR). A chat is deleted ONLY when its last message is the "joined Telegram" notice AND, opened, it holds no
+other message (no real conversation is ever deleted). Delete = "Delete" -> "Delete for me" (only on this account).
+Human pace: 8-15 s between deletions, 6-15 s page pauses; one Firefox, one tab.
+    python3 cleanup_joined.py --dry-run          # list the matching chats, delete nothing
+    python3 cleanup_joined.py --max 5            # delete at most 5 (test)
+    python3 cleanup_joined.py --hard-stop-minutes 5   # scheduled: stop after 5 min
+"""
+from __future__ import annotations
+import random
+import re
+import sys
+import time
+from pathlib import Path
+sys.path.insert(0, "/Volumes/Seagate/Claudes/scripts")
+import ig_mac_firefox as F  # noqa: E402  (shared Firefox / Marionette helpers)
+from selenium.webdriver.common.action_chains import ActionChains  # noqa: E402
+from selenium.webdriver.common.by import By  # noqa: E402
+HERE = Path(__file__).resolve().parent
+PROFILE = str(HERE / "firefox_profile")
+PORT = 2834
+URL = "https://web.telegram.org/k/"
+JOINED = re.compile(r"\bjoined Telegram\b", re.I)
+DRY = "--dry-run" in sys.argv
+MAX = int(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else 0
+STOP_AT = (time.time() + float(sys.argv[sys.argv.index("--hard-stop-minutes") + 1]) * 60
+           if "--hard-stop-minutes" in sys.argv else 0)
+LOG = HERE / "logs" / f"cleanup_{time.strftime('%Y%m%d_%H%M%S')}.log"
+def log(*a):
+    line = time.strftime("%H:%M:%S ") + " ".join(str(x) for x in a)
+    print(line, flush=True)
+    LOG.parent.mkdir(exist_ok=True)
+    with open(LOG, "a", encoding="utf-8") as f:
+        f.write(line + "\n")
+CHATS_JS = r"""
+const out = [];
+document.querySelectorAll('.chatlist a.chatlist-chat, .chatlist .chatlist-chat').forEach((e, i) => {
+  const title = (e.querySelector('.peer-title, .row-title, .user-title') || {}).innerText || '';
+  const sub = (e.querySelector('.row-subtitle, .dialog-subtitle, .user-last-message') || {}).innerText || '';
+  const unread = (e.querySelector('.badge, .dialog-subtitle-badge') || {}).innerText || '';
+  e.setAttribute('data-sj', String(i));
+  out.push({i, peer: e.getAttribute('data-peer-id') || '', title: title.trim(), sub: sub.trim(), unread: unread.trim()});
+});
+return out;
+"""
+def chats(d) -> list[dict]:
+    return d.execute_script(CHATS_JS) or []
+def only_joined_inside(d) -> bool:
+    """With the chat open: True when every bubble is the service notice (no real message)."""
+    time.sleep(3)
+    info = d.execute_script(r"""
+      const b = [...document.querySelectorAll('.bubbles .bubble')].filter(x => x.getClientRects().length);
+      const real = b.filter(x => !x.classList.contains('service') && !x.classList.contains('is-date'));
+      const svc = b.filter(x => x.classList.contains('service')).map(x => x.innerText.trim());
+      return {real: real.length, svc};""")
+    # a "joined" chat shows only the "No messages here yet..." placeholder (the notice is not a message inside)
+    return info["real"] == 0
+def delete_open_chat(d) -> bool:
+    """Chat header menu -> Delete -> confirm 'Delete' (for me)."""
+    def click_text(rx, scope="body"):
+        return d.execute_script(r"""
+          const rx = new RegExp(arguments[0], 'i');
+          const el = [...document.querySelectorAll(arguments[1] + ' .btn-menu-item, ' + arguments[1] + ' button, ' +
+                       arguments[1] + ' .popup-button')].filter(x => x.getClientRects().length)
+                     .find(x => rx.test((x.innerText || '').replace(/[\ue000-\uf8ff]/g, '').trim()));
+          if (!el) return '';
+          el.click(); return (el.innerText || '').replace(/[\ue000-\uf8ff]/g, '').trim();""", rx, scope)
+    menu = d.find_elements(By.CSS_SELECTOR, ".topbar .chat-utils .btn-menu-toggle, .chat-utils .btn-menu-toggle")
+    menu = [m for m in menu if m.is_displayed()]
+    if not menu:
+        log("  no chat menu button"); return False
+    time.sleep(random.uniform(0.6, 1.8)); d.execute_script("arguments[0].click();", menu[-1]); time.sleep(1.2)
+    if not click_text(r"^Delete( chat)?$"):
+        log("  no 'Delete' in the chat menu"); return False
+    time.sleep(1.5)
+    got = click_text(r"^Delete( chat| for me)?$", ".popup")
+    time.sleep(2)
+    return bool(got)
+def main() -> int:
+    if not F.launch_profile(PROFILE, PORT, url=URL, wait_seconds=60):
+        log("Firefox did not start"); return 2
+    d = F.attach(PORT)
+    if not d:
+        log("could not attach to Firefox"); return 2
+    if "web.telegram.org" not in (d.current_url or ""):
+        d.get(URL)
+    time.sleep(random.uniform(6, 10))
+    if not chats(d):
+        log("chat list not visible - logged in? (scan the QR once in this Firefox)"); return 3
+    log(f"{'DRY RUN' if DRY else 'LIVE'}: looking for 'joined Telegram' chats (max {MAX or 'all'})")
+    seen, deleted, matched, idle = set(), 0, 0, 0
+    while idle < 3:
+        if STOP_AT and time.time() > STOP_AT:
+            log("hard stop: time limit reached"); break
+        if MAX and (deleted if not DRY else matched) >= MAX:
+            break
+        hit = None
+        for c in chats(d):
+            key = c["peer"] or c["title"]
+            if key in seen:
+                continue
+            if JOINED.search(c["sub"]):
+                hit = c; break
+            seen.add(key)
+        if not hit:
+            # scroll the chat list for older chats
+            before = len(seen)
+            d.execute_script("const s = document.querySelector('.chatlist-parts, .chatlist-container .scrollable');"
+                             "if (s) s.scrollTop = s.scrollHeight;")
+            time.sleep(random.uniform(3, 5))
+            idle = idle + 1 if not [c for c in chats(d) if (c["peer"] or c["title"]) not in seen] else 0
+            continue
+        seen.add(hit["peer"] or hit["title"])
+        matched += 1
+        if DRY:
+            log(f"  would delete: {hit['title'][:40]} | {hit['sub'][:60]}")
+            continue
+        el = d.find_elements(By.CSS_SELECTOR, f"[data-sj='{hit['i']}']")
+        if not el:
+            continue
+        ActionChains(d).send_keys("\ue00c").perform(); time.sleep(0.6)    # close any open menu / popup
+        time.sleep(random.uniform(0.6, 1.8))
+        opened = False
+        for how in ("mouse", "js"):
+            try:
+                if how == "mouse":
+                    d.execute_script("arguments[0].scrollIntoView({block: 'center'});", el[0]); time.sleep(0.5)
+                    ActionChains(d).move_to_element(el[0]).click().perform()
+                else:
+                    d.execute_script("arguments[0].click();", el[0])
+            except Exception:
+                pass
+            time.sleep(2.5)
+            head = d.execute_script("const h = document.querySelector('.topbar .chat-info .peer-title, .topbar .peer-title');"
+                                    "return h ? h.innerText.trim() : '';") or ""
+            if head and head[:20].lower() == hit["title"][:20].lower():
+                opened = True; break
+        if not opened:   # safety: never check / delete when the right chat is not open
+            log(f"  could not open the chat - skipped: {hit['title'][:40]}"); continue
+        if not only_joined_inside(d):
+            log(f"  KEPT (has real messages): {hit['title'][:40]}"); continue
+        if delete_open_chat(d):
+            deleted += 1
+            log(f"  [deleted #{deleted}] {hit['title'][:40]} | {hit['sub'][:50]}")
+            time.sleep(random.uniform(8, 15))
+        else:
+            log(f"  delete failed: {hit['title'][:40]}")
+            ActionChains(d).send_keys("\ue00c").perform()   # Escape
+            time.sleep(2)
+    log(f"DONE: {'would delete' if DRY else 'deleted'} {matched if DRY else deleted} chat(s); "
+        f"{len(seen) - matched} other chat(s) looked at and left untouched")
+    return 0
+if __name__ == "__main__":
+    raise SystemExit(main())
