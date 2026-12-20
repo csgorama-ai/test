@@ -1,0 +1,17 @@
+#!/bin/zsh
+# Mac version of TEST_ONLY_Dry_Run_Nothing_Is_Submitted.bat. Rehearsal of the full pipeline.
+HERE="$(cd "$(dirname "$0")" && pwd)"
+cd "$HERE/../../.." || { echo "ERROR: project folder not found"; read -r "?Press Enter to close..." _; exit 1; }
+export PATH="/Library/Frameworks/Python.framework/Versions/3.13/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin${PATH:+:$PATH}"
+echo ""
+echo "=== TEST ONLY - Workday full pipeline dry run, nothing is submitted ==="
+echo "Project: $(pwd)"
+echo ""
+read -r "OK?Type DRY to run the test (anything else cancels): "
+if [ "${OK:u}" != "DRY" ]; then echo "Cancelled. Nothing done."; read -r -t 30 _; exit 1; fi
+caffeinate -dims python3 "$HERE/../run_full_pipeline.py" --dry-run "$@"
+EXITCODE=$?
+echo ""
+echo "Finished (exit $EXITCODE) at $(date '+%Y-%m-%d %H:%M:%S')."
+read -r "?Press Enter to close..." _
+exit $EXITCODE
