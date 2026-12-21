@@ -420,7 +420,9 @@ Last updated: 2026-12-16 18:05 IST.
   profile files (checked). 1st attempt failed (one 2.46 GB push, HTTP 401) - fixed: parts ~0.9 GB.
   On demand: Launchers/github_backup/Backup_Seagate_to_GitHub.command (README there; central README row + rule).
   Old copy script + temp files deleted. OPEN: /Volumes/Seagate/GitHub_Backup (3 GB temp copy) - Sandeep to drag to
-  Trash: DONE 20 Dec (moved to the Seagate Trash via Finder after Sandeep approved the access). Downloads/Claudes NOT backed up (scope = Seagate).
+  Trash: DONE 20 Dec (moved to the Seagate Trash via Finder after Sandeep approved the access).
+- 20 Dec (user): DAILY push. launchd com.sandeep.github.backup.daily1100 (11:00, gap 09:00-12:30), helper
+  helper_scripts/github_backup_daily1100.command; test via kickstart 16:32 OK (3 commits pushed, GitHub = local). Downloads/Claudes NOT backed up (scope = Seagate).
 - Sandeep gives the repository; agent sets up git. Must NOT push secrets (keys, tokens, passwords, mail configs),
   browser profiles (cookies = logins), databases / contact lists, logs, screenshots, CVs. Private repos.
 - Sandeep 19 Dec: ONE repository for all projects, PUBLIC for now. -> stricter: also scan the CODE for personal data
@@ -474,6 +476,8 @@ Last updated: 2026-12-16 18:05 IST.
   Unattended version built + tested (dry run + live Tanvir): Instagram_Certificates/Post_Certificates.command.
   Fixed: pkill pattern needed '--' (Brave was never closed before). Holds shared/ig_run.lock while running.
   User 20 Dec: ON DEMAND only (no schedule, no auto-run). Double-click Post_Certificates.command when needed.
+- 20 Dec 16:59: batch 2 Dyal Singh College, Karnal - 6/6 posted (Kapil failed before Share once, retried OK);
+  profile 16 posts, no duplicates. Captions now from Instagram_Certificates/event.json.
 ### 51. Instagram: add a 3rd account "PlacementHub Official" to the college comments (user 2026-12-20) - DETAILS ASKED
 ### 37. RCS: numbers that never get the message = failed, excluded from later campaigns (user 2026-12-17)
 - A number where the message / image did not reach the college (no delivery, even without a "Not sent" note) means
@@ -634,3 +638,30 @@ Last updated: 2026-12-16 18:05 IST.
   Telegram only (email only if Telegram fails). Backup `ntfy_gate.py.bak_20261213`.
 - 2026-12-13 ResponseHandler: classification fixes, alert batching, IMAP reconnect, first live run (quiet backlog),
   scheduled every 2 hours at :10 (summary 20:10), README + central README entry.
+
+### 52. Free time in the daily schedule (user 2026-12-20) - ANSWERED
+- Measured from logs (work time, not waiting). With all hard stops working: busy ~19.4 h, free ~4.6 h/day;
+  longest gaps 16:30-17:35 (65 min), 01:20-02:00, 03:50-04:30, 11:56-12:30, 13:00-13:30.
+- FOUND + FIXED 20 Dec 21:13: hard_stop.sh watchdog never fired (zsh trap EXIT inside a function ran at function
+  return). Workday 13:30 ran 4 h (to 17:34) -> 14:05 Instagram skipped, Milind 15:30 skipped (180-min wait).
+  Fixed (no trap; watchdog polls wrapper; own pid excluded); tested 1-min stop + short-job cleanup. Backup
+  hard_stop.sh.bak_20261220. Only scheduled_ats.sh uses it. First real check: Workday 21 Dec 13:30 -> ends ~14:00.
+
+### 53. X complaint tweets fail every night (user 2026-12-20)
+- Since 19 Dec all 4 tweets: 'box holds 0 chars'. Probe 22:40: box is a normal textarea, focused, but X drops both
+  send_keys and CDP key input. Sandeep typed by hand in the same Brave: works, no X notice -> account fine.
+  Brave reopened ~20 old x.com tabs each run (forced close); likely typing went to a background tab.
+- Fix: keep 1 x.com tab, close the rest, Page.bringToFront. User: move to EDGE (no Firefox - conflict).
+  post_msedcl_complaint.py -> Edge, profile ~/Downloads/Claudes/Twitter_AppKiAawaz/edge_profile, port 9233.
+  Backup post_msedcl_complaint.py.bak_20261220_tabs. WAITING: Sandeep logs in to @AppKiAawaz in that Edge once;
+  then one typing test (no post). NVIDIA keys all 403/404 (DeepSeek fallback works) - separate issue.
+- 20 Dec ~23:00: Sandeep logged in (Edge). Typing test OK: account check @AppkiAawaz, box held 'hello', cleared,
+  nothing posted. Next real run 21 Dec 22:15 (Edge). Old Brave profile kept, unused.
+- 21 Dec 00:20-00:40 (user: make it work now): msedcl posted 00:27, pmc posted 00:34. X showed 'Unlock more on X'
+  (wants a human behind the account; post still sent). User: abrupt close after post was very wrong; after Post do
+  NOTHING (no scroll/click), the notice needs no action. Script now: one Edge per run, ~1-2 min on the timeline
+  before the first tweet, screen left still after each Post + 60-150 s, screenshot after Post to Telegram
+  (ntfy_gate.telegram_photo, new), normal Browser.close at the end. Stopped by user 00:40; pmc_parking failed
+  (Edge window was closed during the run), mygate not posted. Both left for 21 Dec 22:15 unless user says otherwise.
+- 21 Dec 00:45 (user): engagement needed before posting -> 22:15 schedule PAUSED (plist in LaunchAgents/_disabled,
+  note Launchers/paused_complaint_tweets_20261221.txt). Script kept, not run. WAITING: Sandeep decides the engagement plan.
