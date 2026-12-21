@@ -1,0 +1,36 @@
+#!/bin/zsh
+# Shared hard stop for scheduled jobs (user 2026-12-17: "hard stop on the ATS processes, 30 minutes each").
+# Use in a wrapper, right where the real work starts (after its wait for other jobs):
+#     source /Volumes/Seagate/Launchers/hard_stop.sh
+#     hard_stop_watchdog 30
+# After N minutes the watchdog stops everything the wrapper started (python, caffeinate, the browsers they opened -
+# the whole process tree), so the wrapper moves on to its summary lines. It never touches processes the wrapper did
+# not start (e.g. Sandeep's own browsers). HARD_STOP_DEADLINE (epoch seconds) is set for loops that want to check it.
+
+_hs_kill_tree() {   # $1 = pid: children first, then the process
+  local c
+  for c in $(pgrep -P "$1" 2>/dev/null); do _hs_kill_tree "$c"; done
+  kill -TERM "$1" 2>/dev/null
+}
+
+hard_stop_watchdog() {   # $1 = minutes
+  local minutes="${1:-30}" wrapper=$$
+  HARD_STOP_DEADLINE=$(( $(date +%s) + minutes * 60 ))
+  export HARD_STOP_DEADLINE
+  (
+    sleep $(( minutes * 60 ))
+    kids=$(pgrep -P "$wrapper" 2>/dev/null | grep -v "^$$\$")
+    if [ -n "$kids" ]; then
+      echo "$(date '+%H:%M:%S') HARD STOP: ${minutes} min reached - stopping this job (user 2026-12-17)"
+      for k in $kids; do [ "$k" != "$BASHPID" ] && _hs_kill_tree "$k"; done
+    fi
+  ) &
+  HARD_STOP_WATCHDOG_PID=$!
+  trap 'kill $HARD_STOP_WATCHDOG_PID 2>/dev/null' EXIT
+}
+
+hard_stop_left_min() {   # minutes left before the hard stop (0 when past)
+  local left=$(( (${HARD_STOP_DEADLINE:-0} - $(date +%s)) / 60 ))
+  [ "$left" -lt 0 ] && left=0
+  echo "$left"
+}

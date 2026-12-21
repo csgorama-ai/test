@@ -14,19 +14,24 @@ _hs_kill_tree() {   # $1 = pid: children first, then the process
 }
 
 hard_stop_watchdog() {   # $1 = minutes
+  # 2026-12-20 fix: it never fired. In zsh a "trap ... EXIT" set inside a function runs when the FUNCTION returns,
+  # so the watchdog was killed right after it started. Now there is no trap: the watchdog checks every 20 s and
+  # ends by itself as soon as the wrapper is gone. Its own pid ($sysparams[pid]) is left out of the stop list.
   local minutes="${1:-30}" wrapper=$$
   HARD_STOP_DEADLINE=$(( $(date +%s) + minutes * 60 ))
   export HARD_STOP_DEADLINE
   (
-    sleep $(( minutes * 60 ))
-    kids=$(pgrep -P "$wrapper" 2>/dev/null | grep -v "^$$\$")
+    zmodload zsh/system 2>/dev/null
+    local me=${sysparams[pid]:-0}
+    while kill -0 "$wrapper" 2>/dev/null && [ "$(date +%s)" -lt "$HARD_STOP_DEADLINE" ]; do sleep 20; done
+    kill -0 "$wrapper" 2>/dev/null || exit 0          # job ended in time
+    kids=$(pgrep -P "$wrapper" 2>/dev/null | grep -vx "$me")
     if [ -n "$kids" ]; then
       echo "$(date '+%H:%M:%S') HARD STOP: ${minutes} min reached - stopping this job (user 2026-12-17)"
-      for k in $kids; do [ "$k" != "$BASHPID" ] && _hs_kill_tree "$k"; done
+      for k in ${=kids}; do _hs_kill_tree "$k"; done
     fi
-  ) &
+  ) &!
   HARD_STOP_WATCHDOG_PID=$!
-  trap 'kill $HARD_STOP_WATCHDOG_PID 2>/dev/null' EXIT
 }
 
 hard_stop_left_min() {   # minutes left before the hard stop (0 when past)

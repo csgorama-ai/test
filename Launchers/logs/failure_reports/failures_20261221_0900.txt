@@ -1,0 +1,38 @@
+Scheduled-job failures, last 24 h (20 Dec 09:00 - 21 Dec 09:00)
+
+## MAJOR failures (whole run failed)
+
+### Job portals: NaukriGulf, Bayt, Hiredly (12:30)
+20 Dec 12:30 run - job portals (30 min hard stop): naukrigulf:10 bayt:8 hiredly:8:
+- 12:52:11 [bayt] SUMMARY: Bayt (Middle East): 0 applied in 9 min. external 4, failed 6
+Last line: 2026-12-20 13:00:11 job portals finished: 2 applied this run (total 22)
+
+## Minor failures (single items)
+
+### Breezy job applications (18:00)
+20 Dec 18:00 run - Breezy HR apply (max 60):
+- 18:42:20 SUMMARY: [('nyic', 'The New York Immigration Coalition (NYIC', 'applied'), ('onedome', 'Head of Network Marketing', 'applied'), ('marex', 'Global Payments Product Manager', 'applied'), ('marex', 'Global Payments Product Manager', 'applied'), ('orange-talent-group', 'Director de Operaciones 
+
+### Company career sites applications: Phenom, Teamtailor, Manatal, Zoho (19:45)
+20 Dec 18:40 run - guest ATS apply (30 min): phenom teamtailor manatal zoho:
+- 18:44:21 could not select 'No' for a job  (x6)
+- 19:10:55 SUMMARY: [('tlcworldwide', 'Head of Partnerships', 'skipped'), ('tlcworldwide', 'Account Director', 'skipped'), ('tlcworldwide', 'Strategy Director', 'skipped'), ('tlcworldwide', 'Creative Director', 'skipped'), ('tlcworldwide', 'Growth Director', 'skipped')]
+
+### gmail.archive.daily2130
+20 Dec 21:30 run - Gmail: archive job-application mails:
+- 2026-12-20 21:30:18 [archive] NVIDIA key40.json failed: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authorization failed'}  (x3)
+- 2026-12-20 21:30:27 [archive] NVIDIA key19.json failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b  (x6)
+- 2026-12-20 21:31:53 [archive] keep other by deepseek | Application failed, internal candidate applied as external
+
+### Job portals: NaukriGulf, Bayt, Hiredly (12:30)
+20 Dec 12:30 run - job portals (30 min hard stop): naukrigulf:10 bayt:8 hiredly:8:
+- 12:42:27 [naukrigulf] SUMMARY: NaukriGulf (Gulf): 2 applied in 12 min. failed 4, external 1, applied 2
+
+### Naukri jobs on company sites (00:15)
+21 Dec 00:15 run - Naukri external links (max 40):
+- 00:20:12 [naukri_ext] error: Message: The element with the reference a4547320-7428-4189-a4cc-3d1608c0c268 is Corporate Development M&A Professional |
+- 00:20:24 [naukri_ext] error: Message: The element with the reference e6927682-61c3-4759-bbf9-4df0b6cd2196 is Senior Software Engineer |
+
+### Job-application responses (every 2 hours)
+20 Dec 18:10 run - job responses:
+- 2026-12-20 18:11:48 rejection Magna | Application failed, internal candidate applied as external

@@ -1,5 +1,5 @@
 #!/bin/zsh
-# Daily complaint tweets from @AppKiAawaz (Brave, own profile, port 9230): MSEDCL power rates (user 2026-12-15),
+# Daily complaint tweets from @AppKiAawaz (Edge since 2026-12-20, own profile edge_profile, port 9233; was Brave 9230): MSEDCL power rates (user 2026-12-15),
 # then 60-150 s later PMC Hadapsar station roads to @PMCPune @CPPuneCity (user 2026-12-16, DeepSeek wording + date).
 # launchd daily 22:15, first run 16 Dec 2026 (earlier dates exit at once).
 #   Twitter_Campaigns/Python_Scripts/post_msedcl_complaint.py: new wording every day (NVIDIA, 5 random keys with a

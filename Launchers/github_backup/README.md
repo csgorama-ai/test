@@ -3,7 +3,9 @@
 Backs up **everything on the Seagate disk** to the public repository
 **https://github.com/csgorama-ai/test**, except keys, passwords, credentials and logged-in browser profiles.
 
-**On demand:** double-click `Backup_Seagate_to_GitHub.command`. Each run uploads only what changed since the last one.
+**Daily 11:00** (launchd `com.sandeep.github.backup.daily1100` -> Terminal -> `~/Downloads/Claudes/helper_scripts/github_backup_daily1100.command`).
+Any time by hand: double-click `Backup_Seagate_to_GitHub.command`. Each run uploads only what changed since the last one.
+Telegram only on failure or when a script with a key inside is found. Skipped if the Seagate disk is not mounted.
 
 ## Where things are
 | What | Where |
