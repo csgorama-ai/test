@@ -1,0 +1,56 @@
+{
+  "result": "applied",
+  "url": "https://soti.wd3.myworkdayjobs.com/en-US/careers/jobTasks/completed/application",
+  "job_url": "https://soti.wd3.myworkdayjobs.com/en-US/careers/job/Mississauga-Canada--Meadowvale-Office-HQ/Product-Manager---SOTI-MobiControl_R10648-1",
+  "title": "Product Manager - SOTI MobiControl",
+  "live": true,
+  "at": "2026-12-20T16:39:12",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261220_163659_soti",
+  "fallbacks": [
+    "Have you been referred to this job?* -> Yes",
+    "Please enter the email address of the employee who has referred you* -> Not applicable"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn - Direct Apply",
+      "source": "rule"
+    },
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you legally eligible to work in the country you are applying without sponsorship?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Have you been referred to this job?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Are you legally eligible to work in the country you are applying without sponsorship?*",
+      "answer": "No",
+      "source": "rule (already set)"
+    },
+    {
+      "question": "Please enter the email address of the employee who has referred you*",
+      "answer": "Not applicable",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}

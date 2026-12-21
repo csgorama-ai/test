@@ -1,0 +1,66 @@
+{
+  "result": "applied",
+  "url": "https://cloudera.wd5.myworkdayjobs.com/en-US/External_Career/jobTasks/completed/application",
+  "job_url": "https://cloudera.wd5.myworkdayjobs.com/en-US/External_Career/job/US-North-Carolina-Remote/Key-Account-Director_260879-1",
+  "title": "Key Account Director",
+  "live": true,
+  "at": "2026-12-20T17:09:59",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261220_170828_cloudera",
+  "fallbacks": [
+    "Will you now or in the future require employment authorization or sponsorship to work legally in the -> No, I am currently authorized to work, and I will not require sponsorship now or in the future. (rule had no matching option)",
+    "Please indicate your Veterans Status or select the option to not identify.* -> I DO NOT WISH TO SELF-IDENTIFY"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Will you now or in the future require employment authorization or sponsorship to work legally in the country for which you are applying?*",
+      "answer": "No, I am currently authorized to work, and I will not require sponsorship now or in the future.",
+      "source": "GUESS (rule had no match)"
+    },
+    {
+      "question": "Have you ever been employed by Cloudera or any of our affiliates?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have any relatives or others with close personal relationships employed by Cloudera?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you currently subject to any non-compete, non-solicitation, confidentiality, or other restrictive covenants with a current or former employer?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Please advise your current notice period in weeks.*",
+      "answer": "12 weeks +",
+      "source": "rule"
+    },
+    {
+      "question": "Please indicate your Gender or select the option to not identify.*",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Please indicate your Veterans Status or select the option to not identify.*",
+      "answer": "I DO NOT WISH TO SELF-IDENTIFY",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Please indicate your Ethnicity or select the option to not identify.*",
+      "answer": "Asian (Not Hispanic or Latino) (United States of America)",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}
