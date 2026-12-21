@@ -1,0 +1,699 @@
+2026-12-21 10:46:20,350 - INFO - Starting Naukri Jobs Automation...
+
+2026-12-21 10:46:20,350 - INFO - 🔊 VERBAL AUDIO ALERT: Starting Automation Run
+
+2026-12-21 10:46:21,889 - INFO - Loaded Naukri config from /Volumes/Seagate/Claudes/CRM/Configs/naukri_config.json
+
+2026-12-21 10:46:22,614 - INFO - Successfully loaded CV text for AI form filling.
+
+2026-12-21 10:46:22,615 - INFO - Launching Firefox with Marionette (profile: /Volumes/Seagate/Claudes/Naukri_Automation_37/firefox_profile)...
+
+2026-12-21 10:46:24,629 - INFO - Marionette port 2828 is up.
+
+2026-12-21 10:46:29,068 - INFO - Attached Selenium to Firefox (Marionette 2828).
+
+2026-12-21 10:46:29,139 - INFO - Current URL: https://www.naukri.com/mnjuser/homepage
+
+2026-12-21 10:46:29,143 - INFO - Opening fresh tab for search URL: https://www.naukri.com/
+
+2026-12-21 10:46:45,241 - INFO - Waiting for page to load...
+
+2026-12-21 10:46:50,297 - INFO - Already logged in. Proceeding...
+
+2026-12-21 10:46:50,503 - INFO - Setting: Applying up to 500 jobs per cycle.
+
+2026-12-21 10:46:50,503 - INFO - Setting: Cycle time limit 60 minutes (leave inventory for tomorrow).
+
+2026-12-21 10:46:50,503 - INFO - Setting: pages_per_cycle=10.
+
+2026-12-21 10:46:50,503 - INFO - Setting: First 20 in-portal (Naukri-only) jobs will be applied irrespective of suitability/match percentage.
+
+2026-12-21 10:46:50,503 - INFO - 4-way keyword rotation: list-1 (day%4==1), day=21, rem=1, using 17/66 keywords.
+
+2026-12-21 10:46:50,503 - INFO - Using Active Search Combinations (Multi-Keyword): ['Vice President Operations', 'General Manager Operations', 'Head of Delivery', 'Delivery Head', 'Director Service Delivery', 'Head of GCC', 'Head of Global Capability Centre', 'GBS Director', 'Head of Shared Services', 'India Center Head', 'Captive Operations Head', 'Portfolio Director', 'Director Project Management', 'AI Delivery Director', 'Chief Information Officer', 'Chief Human Resources Officer', 'Transformation Director']
+
+2026-12-21 10:46:50,571 - INFO - 
+    ============================================================
+
+2026-12-21 10:46:50,571 - INFO - 🔍 SEARCH COMBINATION [9/17]: 'Head of Shared Services'
+
+2026-12-21 10:46:50,571 - INFO - 📑 PERSISTENT PAGINATION: Resuming from DB page 13 -> Page 13
+
+2026-12-21 10:46:50,571 - INFO - ============================================================
+
+2026-12-21 10:46:50,571 - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 13 for Head of Shared Services
+
+2026-12-21 10:46:50,575 - INFO - 🌐 Navigating to Target Page 13: https://www.naukri.com/head-of-shared-services-jobs-13?k=Head%20of%20Shared%20Services
+
+2026-12-21 10:46:59,575 - INFO - Confirmed UI Page: Page 13 (matches DB)
+
+2026-12-21 10:46:59,615 - INFO - Combination 'Head of Shared Services' - Page 13: Found 20 total job cards.
+
+2026-12-21 10:46:59,635 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Support Manager' irrespective of suitability/match.
+
+2026-12-21 10:46:59,652 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Human Resource Shared Services Manager' irrespective of suitability/match.
+
+2026-12-21 10:46:59,669 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Lead - Digital Platforms & Consumer Technology/Senior Lead' irrespective of suitability/match.
+
+2026-12-21 10:46:59,685 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Senior Manager - Partner Success' irrespective of suitability/match.
+
+2026-12-21 10:46:59,701 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Head of Department (HoD) IT Operations For Hyundai PUNE' irrespective of suitability/match.
+
+2026-12-21 10:46:59,717 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'HR Service Delivery Associate Manager' irrespective of suitability/match.
+
+2026-12-21 10:46:59,734 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Assistant Manager Administration ( Township management) -AIG-Nigeria' irrespective of suitability/match.
+
+2026-12-21 10:46:59,749 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Regional Manager - Affordable Housing' irrespective of suitability/match.
+
+2026-12-21 10:46:59,766 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Regional Manager - Affordable Housing' irrespective of suitability/match.
+
+2026-12-21 10:46:59,787 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'HR & Administration Executive' irrespective of suitability/match.
+
+2026-12-21 10:46:59,803 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Relationship Manager Head - Dubai Sales' irrespective of suitability/match.
+
+2026-12-21 10:46:59,819 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Deputy Manager - Learning & Development' irrespective of suitability/match.
+
+2026-12-21 10:46:59,834 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'WFM - UKG Pro/ Kronos - Manager' irrespective of suitability/match.
+
+2026-12-21 10:46:59,850 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Human Resource Recruiter' irrespective of suitability/match.
+
+2026-12-21 10:46:59,865 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'React native /front end Architect' irrespective of suitability/match.
+
+2026-12-21 10:46:59,881 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Branch Head-Visakhapatnam' irrespective of suitability/match.
+
+2026-12-21 10:46:59,898 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'CRM (Post Sales) Sahibabad, Ghaziabad' irrespective of suitability/match.
+
+2026-12-21 10:46:59,915 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'SAP Logistics Execution Management Expert' irrespective of suitability/match.
+
+2026-12-21 10:46:59,933 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Manager - Finance' irrespective of suitability/match.
+
+2026-12-21 10:46:59,953 - INFO - ⚡ FORCE-APPLY QUEUE [0/20 in-portal done]: keeping 'Sales Associate, Venue New Business' irrespective of suitability/match.
+
+2026-12-21 10:46:59,955 - INFO - Combination 'Head of Shared Services' - Page 13: Extracted 20 suitable job URLs to process.
+
+2026-12-21 10:46:59,985 - INFO - 📄 PAGE ADVANCED EARLY: 'Head of Shared Services' Page 13 -> next cycle Page 14
+
+2026-12-21 10:47:00,256 - INFO - [Page 1/170 - 0.6%] Navigating to job: https://www.naukri.com/job-listings-support-manager-krsnaa-diagnostics-pune-5-to-8-years-101226015798
+
+2026-12-21 10:47:00,256 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-support-manager-krsnaa-diagnostics-pune-5-to-8-years-101226015798
+
+2026-12-21 10:47:08,818 - INFO - ⚡ FORCE-APPLY [1/20]: bypassing suitability/match for 'Support Manager' at 'Krsnaa Diagnostics'.
+
+2026-12-21 10:47:08,948 - INFO - Found Apply Button: 'Apply'
+
+2026-12-21 10:47:08,948 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Support Manager
+
+2026-12-21 10:47:14,020 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-12-21 10:47:17,306 - INFO - ⚡ FORCE-APPLY progress: 1/20 in-portal applications completed.
+
+2026-12-21 10:47:17,306 - INFO - ✅ Submission successful (applied-internal). [Page 1/170 - 0.6%]
+
+2026-12-21 10:47:17,306 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 1/170 - 0.6%]: Support Manager
+
+2026-12-21 10:47:17,327 - INFO - [Page 1/170 - 0.6%] Navigating to job: https://www.naukri.com/job-listings-human-resource-shared-services-manager-naukri-assist-hyderabad-14-to-22-years-111226033632
+
+2026-12-21 10:47:17,327 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-human-resource-shared-services-manager-naukri-assist-hyderabad-14-to-22-years-111226033632
+
+2026-12-21 10:47:17,330 - INFO - Human pace: waiting 109s before the next job (after an application)
+
+2026-12-21 10:49:19,026 - INFO - ⚡ FORCE-APPLY [2/20]: bypassing suitability/match for 'Human Resource Shared Services Manager' at 'Naukri Assist'.
+
+2026-12-21 10:49:19,144 - INFO - Found Apply Button: 'Apply'
+
+2026-12-21 10:49:19,144 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Human Resource Shared Services Manager
+
+2026-12-21 10:49:22,241 - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-21 10:49:22,243 - INFO - Processing chatbot step 1...
+
+2026-12-21 10:49:22,243 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Human Resource Shared Services Manager
+
+2026-12-21 10:49:26,181 - INFO - AI Answer for 'How many years of experience do you have in Payrol...': 5
+
+2026-12-21 10:49:26,181 - INFO - [CHATBOT Q&A] Job: Human Resource Shared Services Manager @ Naukri Assist
+
+2026-12-21 10:49:26,181 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Payroll Management?
+
+2026-12-21 10:49:26,182 - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-21 10:49:26,190 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-21 10:49:26,656 - INFO - Skipping unmatched skill chips (7) for Q: How many years of experience do you have in Payroll Management?
+
+2026-12-21 10:49:26,657 - INFO - PAUSING 15 seconds at step 1 - please verify answers on screen...
+
+2026-12-21 10:49:41,668 - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-21 10:49:41,822 - INFO - No Save/Next at step 1; chatbot still open — continuing.
+
+2026-12-21 10:49:43,851 - INFO - Chatbot UI present without Save/Next at step 2 — answering radios/inputs first.
+
+2026-12-21 10:49:43,852 - INFO - Processing chatbot step 2...
+
+2026-12-21 10:49:43,852 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 2 for Human Resource Shared Services Manager
+
+2026-12-21 10:49:48,458 - INFO - AI Answer for 'How many years of experience do you have in Payrol...': 5
+
+2026-12-21 10:49:48,460 - INFO - [CHATBOT Q&A] Job: Human Resource Shared Services Manager @ Naukri Assist
+
+2026-12-21 10:49:48,460 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Payroll Management?
+
+2026-12-21 10:49:48,460 - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-21 10:49:48,473 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-21 10:49:49,072 - INFO - Skipping unmatched skill chips (7) for Q: How many years of experience do you have in Payroll Management?
+
+2026-12-21 10:49:49,073 - INFO - PAUSING 15 seconds at step 2 - please verify answers on screen...
+
+2026-12-21 10:50:04,082 - INFO - Resuming - clicking save/next button at step 2
+
+2026-12-21 10:50:04,124 - INFO - No Save/Next at step 2; chatbot still open — continuing.
+
+2026-12-21 10:50:06,156 - INFO - Chatbot UI present without Save/Next at step 3 — answering radios/inputs first.
+
+2026-12-21 10:50:06,157 - INFO - Processing chatbot step 3...
+
+2026-12-21 10:50:06,157 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 3 for Human Resource Shared Services Manager
+
+2026-12-21 10:50:10,777 - INFO - AI Answer for 'How many years of experience do you have in Payrol...': 5
+
+2026-12-21 10:50:10,871 - INFO - [CHATBOT Q&A] Job: Human Resource Shared Services Manager @ Naukri Assist
+
+2026-12-21 10:50:10,871 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Payroll Management?
+
+2026-12-21 10:50:10,871 - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-21 10:50:10,875 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-21 10:50:11,321 - INFO - Skipping unmatched skill chips (7) for Q: How many years of experience do you have in Payroll Management?
+
+2026-12-21 10:50:11,322 - INFO - PAUSING 15 seconds at step 3 - please verify answers on screen...
+
+2026-12-21 10:50:26,329 - INFO - Resuming - clicking save/next button at step 3
+
+2026-12-21 10:50:26,458 - INFO - No Save/Next at step 3; chatbot still open — continuing.
+
+2026-12-21 10:50:28,485 - INFO - Chatbot UI present without Save/Next at step 4 — answering radios/inputs first.
+
+2026-12-21 10:50:28,485 - INFO - Processing chatbot step 4...
+
+2026-12-21 10:50:28,486 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 4 for Human Resource Shared Services Manager
+
+2026-12-21 10:50:32,199 - INFO - AI Answer for 'How many years of experience do you have in Payrol...': 5
+
+2026-12-21 10:50:32,200 - INFO - [CHATBOT Q&A] Job: Human Resource Shared Services Manager @ Naukri Assist
+
+2026-12-21 10:50:32,201 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Payroll Management?
+
+2026-12-21 10:50:32,201 - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-21 10:50:32,216 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-21 10:50:32,990 - INFO - Skipping unmatched skill chips (7) for Q: How many years of experience do you have in Payroll Management?
+
+2026-12-21 10:50:32,990 - INFO - PAUSING 15 seconds at step 4 - please verify answers on screen...
+
+2026-12-21 10:50:47,999 - INFO - Resuming - clicking save/next button at step 4
+
+2026-12-21 10:50:48,125 - INFO - No Save/Next at step 4; chatbot still open — continuing.
+
+2026-12-21 10:50:50,166 - INFO - Chatbot UI present without Save/Next at step 5 — answering radios/inputs first.
+
+2026-12-21 10:50:50,166 - INFO - Processing chatbot step 5...
+
+2026-12-21 10:50:50,166 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 5 for Human Resource Shared Services Manager
+
+2026-12-21 10:50:53,858 - INFO - AI Answer for 'How many years of experience do you have in Payrol...': 5
+
+2026-12-21 10:50:53,859 - INFO - [CHATBOT Q&A] Job: Human Resource Shared Services Manager @ Naukri Assist
+
+2026-12-21 10:50:53,859 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Payroll Management?
+
+2026-12-21 10:50:53,859 - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-21 10:50:53,881 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-21 10:50:54,504 - INFO - Skipping unmatched skill chips (7) for Q: How many years of experience do you have in Payroll Management?
+
+2026-12-21 10:50:54,504 - INFO - PAUSING 15 seconds at step 5 - please verify answers on screen...
+
+2026-12-21 10:51:09,513 - INFO - Resuming - clicking save/next button at step 5
+
+2026-12-21 10:51:09,561 - INFO - No Save/Next at step 5; chatbot still open — continuing.
+
+2026-12-21 10:51:11,586 - INFO - Chatbot UI present without Save/Next at step 6 — answering radios/inputs first.
+
+2026-12-21 10:51:11,587 - INFO - Processing chatbot step 6...
+
+2026-12-21 10:51:11,587 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 6 for Human Resource Shared Services Manager
+
+2026-12-21 10:51:15,699 - INFO - AI Answer for 'How many years of experience do you have in Payrol...': 5
+
+2026-12-21 10:51:15,700 - INFO - [CHATBOT Q&A] Job: Human Resource Shared Services Manager @ Naukri Assist
+
+2026-12-21 10:51:15,700 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Payroll Management?
+
+2026-12-21 10:51:15,700 - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-21 10:51:15,715 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-21 10:51:16,302 - INFO - Skipping unmatched skill chips (7) for Q: How many years of experience do you have in Payroll Management?
+
+2026-12-21 10:51:16,303 - INFO - PAUSING 15 seconds at step 6 - please verify answers on screen...
+
+2026-12-21 10:51:31,306 - INFO - Resuming - clicking save/next button at step 6
+
+2026-12-21 10:51:31,423 - INFO - No Save/Next at step 6; chatbot still open — continuing.
+
+2026-12-21 10:51:33,445 - INFO - Chatbot UI present without Save/Next at step 7 — answering radios/inputs first.
+
+2026-12-21 10:51:33,445 - INFO - Processing chatbot step 7...
+
+2026-12-21 10:51:33,446 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 7 for Human Resource Shared Services Manager
+
+2026-12-21 10:51:37,605 - INFO - AI Answer for 'How many years of experience do you have in Payrol...': 5
+
+2026-12-21 10:51:37,606 - INFO - [CHATBOT Q&A] Job: Human Resource Shared Services Manager @ Naukri Assist
+
+2026-12-21 10:51:37,606 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Payroll Management?
+
+2026-12-21 10:51:37,606 - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-21 10:51:37,617 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-21 10:51:38,066 - INFO - Skipping unmatched skill chips (7) for Q: How many years of experience do you have in Payroll Management?
+
+2026-12-21 10:51:38,066 - INFO - PAUSING 15 seconds at step 7 - please verify answers on screen...
+
+2026-12-21 10:51:53,072 - INFO - Resuming - clicking save/next button at step 7
+
+2026-12-21 10:51:53,175 - INFO - No Save/Next at step 7; chatbot still open — continuing.
+
+2026-12-21 10:51:55,207 - INFO - Chatbot UI present without Save/Next at step 8 — answering radios/inputs first.
+
+2026-12-21 10:51:55,207 - INFO - Processing chatbot step 8...
+
+2026-12-21 10:51:55,208 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 8 for Human Resource Shared Services Manager
+
+2026-12-21 10:51:59,080 - INFO - AI Answer for 'How many years of experience do you have in Payrol...': 5
+
+2026-12-21 10:51:59,080 - INFO - [CHATBOT Q&A] Job: Human Resource Shared Services Manager @ Naukri Assist
+
+2026-12-21 10:51:59,080 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Payroll Management?
+
+2026-12-21 10:51:59,081 - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-21 10:51:59,090 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-21 10:51:59,556 - INFO - Skipping unmatched skill chips (7) for Q: How many years of experience do you have in Payroll Management?
+
+2026-12-21 10:51:59,557 - INFO - PAUSING 15 seconds at step 8 - please verify answers on screen...
+
+2026-12-21 10:52:14,561 - INFO - Resuming - clicking save/next button at step 8
+
+2026-12-21 10:52:14,666 - INFO - No Save/Next at step 8; chatbot still open — continuing.
+
+2026-12-21 10:52:16,690 - INFO - Chatbot UI present without Save/Next at step 9 — answering radios/inputs first.
+
+2026-12-21 10:52:16,690 - INFO - Processing chatbot step 9...
+
+2026-12-21 10:52:16,691 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 9 for Human Resource Shared Services Manager
+
+2026-12-21 10:52:21,756 - INFO - AI Answer for 'How many years of experience do you have in Payrol...': 5
+
+2026-12-21 10:52:21,758 - INFO - [CHATBOT Q&A] Job: Human Resource Shared Services Manager @ Naukri Assist
+
+2026-12-21 10:52:21,758 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Payroll Management?
+
+2026-12-21 10:52:21,758 - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-21 10:52:21,768 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-21 10:52:23,174 - INFO - Skipping unmatched skill chips (7) for Q: How many years of experience do you have in Payroll Management?
+
+2026-12-21 10:52:23,174 - INFO - PAUSING 15 seconds at step 9 - please verify answers on screen...
+
+2026-12-21 10:52:38,181 - INFO - Resuming - clicking save/next button at step 9
+
+2026-12-21 10:52:38,287 - INFO - No Save/Next at step 9; chatbot still open — continuing.
+
+2026-12-21 10:52:40,313 - INFO - Chatbot UI present without Save/Next at step 10 — answering radios/inputs first.
+
+2026-12-21 10:52:40,314 - INFO - Processing chatbot step 10...
+
+2026-12-21 10:52:40,314 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 10 for Human Resource Shared Services Manager
+
+2026-12-21 10:52:44,073 - INFO - AI Answer for 'How many years of experience do you have in Payrol...': 5
+
+2026-12-21 10:52:44,073 - INFO - [CHATBOT Q&A] Job: Human Resource Shared Services Manager @ Naukri Assist
+
+2026-12-21 10:52:44,073 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Payroll Management?
+
+2026-12-21 10:52:44,074 - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-21 10:52:44,086 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-21 10:52:44,784 - INFO - Skipping unmatched skill chips (7) for Q: How many years of experience do you have in Payroll Management?
+
+2026-12-21 10:52:44,785 - INFO - PAUSING 15 seconds at step 10 - please verify answers on screen...
+
+2026-12-21 10:52:59,794 - INFO - Resuming - clicking save/next button at step 10
+
+2026-12-21 10:52:59,863 - INFO - No Save/Next at step 10; chatbot still open — continuing.
+
+2026-12-21 10:53:01,886 - INFO - Chatbot UI present without Save/Next at step 11 — answering radios/inputs first.
+
+2026-12-21 10:53:01,887 - INFO - Processing chatbot step 11...
+
+2026-12-21 10:53:01,887 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 11 for Human Resource Shared Services Manager
+
+2026-12-21 10:53:05,669 - INFO - AI Answer for 'How many years of experience do you have in Payrol...': 5
+
+2026-12-21 10:53:05,684 - INFO - [CHATBOT Q&A] Job: Human Resource Shared Services Manager @ Naukri Assist
+
+2026-12-21 10:53:05,685 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Payroll Management?
+
+2026-12-21 10:53:05,685 - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-21 10:53:05,694 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-21 10:53:06,898 - INFO - Skipping unmatched skill chips (7) for Q: How many years of experience do you have in Payroll Management?
+
+2026-12-21 10:53:06,898 - INFO - PAUSING 15 seconds at step 11 - please verify answers on screen...
+
+2026-12-21 10:53:21,906 - INFO - Resuming - clicking save/next button at step 11
+
+2026-12-21 10:53:22,017 - INFO - No Save/Next at step 11; chatbot still open — continuing.
+
+2026-12-21 10:53:24,047 - INFO - Chatbot UI present without Save/Next at step 12 — answering radios/inputs first.
+
+2026-12-21 10:53:24,048 - INFO - Processing chatbot step 12...
+
+2026-12-21 10:53:24,048 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 12 for Human Resource Shared Services Manager
+
+2026-12-21 10:53:27,975 - INFO - AI Answer for 'How many years of experience do you have in Payrol...': 5
+
+2026-12-21 10:53:27,976 - INFO - [CHATBOT Q&A] Job: Human Resource Shared Services Manager @ Naukri Assist
+
+2026-12-21 10:53:27,976 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Payroll Management?
+
+2026-12-21 10:53:27,976 - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-21 10:53:27,993 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-21 10:53:29,121 - INFO - Skipping unmatched skill chips (7) for Q: How many years of experience do you have in Payroll Management?
+
+2026-12-21 10:53:29,122 - INFO - PAUSING 15 seconds at step 12 - please verify answers on screen...
+
+2026-12-21 10:53:44,130 - INFO - Resuming - clicking save/next button at step 12
+
+2026-12-21 10:53:44,234 - INFO - No Save/Next at step 12; chatbot still open — continuing.
+
+2026-12-21 10:53:46,264 - INFO - Chatbot UI present without Save/Next at step 13 — answering radios/inputs first.
+
+2026-12-21 10:53:46,264 - INFO - Processing chatbot step 13...
+
+2026-12-21 10:53:46,264 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 13 for Human Resource Shared Services Manager
+
+2026-12-21 10:53:50,249 - INFO - AI Answer for 'How many years of experience do you have in Payrol...': 5
+
+2026-12-21 10:53:50,250 - INFO - [CHATBOT Q&A] Job: Human Resource Shared Services Manager @ Naukri Assist
+
+2026-12-21 10:53:50,251 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Payroll Management?
+
+2026-12-21 10:53:50,251 - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-21 10:53:50,267 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-21 10:53:50,661 - INFO - Skipping unmatched skill chips (7) for Q: How many years of experience do you have in Payroll Management?
+
+2026-12-21 10:53:50,662 - INFO - PAUSING 15 seconds at step 13 - please verify answers on screen...
+
+2026-12-21 10:54:05,671 - INFO - Resuming - clicking save/next button at step 13
+
+2026-12-21 10:54:05,776 - INFO - No Save/Next at step 13; chatbot still open — continuing.
+
+2026-12-21 10:54:07,807 - INFO - Chatbot UI present without Save/Next at step 14 — answering radios/inputs first.
+
+2026-12-21 10:54:07,807 - INFO - Processing chatbot step 14...
+
+2026-12-21 10:54:07,808 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 14 for Human Resource Shared Services Manager
+
+2026-12-21 10:54:12,239 - INFO - AI Answer for 'How many years of experience do you have in Payrol...': 5
+
+2026-12-21 10:54:12,241 - INFO - [CHATBOT Q&A] Job: Human Resource Shared Services Manager @ Naukri Assist
+
+2026-12-21 10:54:12,241 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Payroll Management?
+
+2026-12-21 10:54:12,241 - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-21 10:54:12,254 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-21 10:54:13,889 - INFO - Skipping unmatched skill chips (7) for Q: How many years of experience do you have in Payroll Management?
+
+2026-12-21 10:54:13,889 - INFO - PAUSING 15 seconds at step 14 - please verify answers on screen...
+
+2026-12-21 10:54:28,898 - INFO - Resuming - clicking save/next button at step 14
+
+2026-12-21 10:54:29,310 - INFO - No Save/Next at step 14; chatbot still open — continuing.
+
+2026-12-21 10:54:31,344 - INFO - Chatbot UI present without Save/Next at step 15 — answering radios/inputs first.
+
+2026-12-21 10:54:31,344 - INFO - Processing chatbot step 15...
+
+2026-12-21 10:54:31,344 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 15 for Human Resource Shared Services Manager
+
+2026-12-21 10:54:36,207 - INFO - AI Answer for 'How many years of experience do you have in Payrol...': 5
+
+2026-12-21 10:54:36,208 - INFO - [CHATBOT Q&A] Job: Human Resource Shared Services Manager @ Naukri Assist
+
+2026-12-21 10:54:36,208 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Payroll Management?
+
+2026-12-21 10:54:36,208 - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-21 10:54:36,226 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-21 10:54:38,246 - INFO - Skipping unmatched skill chips (7) for Q: How many years of experience do you have in Payroll Management?
+
+2026-12-21 10:54:38,247 - INFO - PAUSING 15 seconds at step 15 - please verify answers on screen...
+
+2026-12-21 10:54:53,250 - INFO - Resuming - clicking save/next button at step 15
+
+2026-12-21 10:54:53,300 - INFO - No Save/Next at step 15; chatbot still open — continuing.
+
+2026-12-21 10:54:58,535 - INFO - ⚡ FORCE-APPLY progress: 2/20 in-portal applications completed.
+
+2026-12-21 10:54:58,538 - INFO - ✅ Submission successful (applied-internal). [Page 1/170 - 0.6%]
+
+2026-12-21 10:54:58,538 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 1/170 - 0.6%]: Human Resource Shared Services Manager
+
+2026-12-21 10:54:58,545 - INFO - 
+
+2026-12-21 10:54:58,555 - INFO - [Page 1/170 - 0.6%] Navigating to job: https://www.naukri.com/job-listings-lead-digital-platforms-consumer-technology-senior-lead-bajaj-finance-limited-pune-9-to-12-years-101226929729
+
+2026-12-21 10:54:58,555 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-lead-digital-platforms-consumer-technology-senior-lead-bajaj-finance-limited-pune-9-to-12-years-101226929729
+
+2026-12-21 10:54:58,561 - INFO - Human pace: waiting 61s before the next job (after an application)
+
+2026-12-21 10:56:07,112 - INFO - ⚡ FORCE-APPLY [3/20]: bypassing suitability/match for 'Lead - Digital Platforms & Consumer Technology/Senior Lead' at 'Bajaj Finance'.
+
+2026-12-21 10:56:07,314 - INFO - Found Apply Button: 'Apply'
+
+2026-12-21 10:56:07,314 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Lead - Digital Platforms & Consumer Technology/Senior Lead
+
+2026-12-21 10:56:12,407 - INFO - No chatbot questionnaire found - direct apply job.
+
+2026-12-21 10:56:15,910 - INFO - ⚡ FORCE-APPLY progress: 3/20 in-portal applications completed.
+
+2026-12-21 10:56:16,034 - INFO - ✅ Submission successful (applied-internal). [Page 1/170 - 0.6%]
+
+2026-12-21 10:56:16,034 - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 1/170 - 0.6%]: Lead - Digital Platforms & Consumer Technology/Senior Lead
+
+2026-12-21 10:56:16,110 - INFO - [Page 1/170 - 0.6%] Navigating to job: https://www.naukri.com/job-listings-senior-manager-partner-success-isocrates-inc-mysuru-15-to-20-years-210525503790
+
+2026-12-21 10:56:16,110 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-senior-manager-partner-success-isocrates-inc-mysuru-15-to-20-years-210525503790
+
+2026-12-21 10:56:16,114 - INFO - Human pace: waiting 111s before the next job (after an application)
+
+2026-12-21 10:58:19,631 - INFO - ⚡ FORCE-APPLY [4/20]: bypassing suitability/match for 'Senior Manager - Partner Success' at 'MADTECH.AI'.
+
+2026-12-21 10:58:19,745 - INFO - ❓ NO BUTTON [Page 1/170 - 0.6%]: No Apply button found. Skipping.
+
+2026-12-21 10:58:19,745 - INFO - 🔊 VERBAL AUDIO ALERT: No Apply Button / Skipped: Senior Manager - Partner Success
+
+2026-12-21 10:58:19,823 - INFO - [Page 1/170 - 0.6%] Navigating to job: https://www.naukri.com/job-listings-head-of-department-hod-it-operations-for-hyundai-pune-hyundai-autoever-pune-17-to-25-years-221026015192
+
+2026-12-21 10:58:19,824 - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-head-of-department-hod-it-operations-for-hyundai-pune-hyundai-autoever-pune-17-to-25-years-221026015192
+
+2026-12-21 10:58:29,094 - INFO - ⚡ FORCE-APPLY [4/20]: bypassing suitability/match for 'Head of Department (HoD) IT Operations For Hyundai PUNE' at 'Hyundai Autoever'.
+
+2026-12-21 10:58:29,143 - INFO - Found Apply Button: 'Apply'
+
+2026-12-21 10:58:29,143 - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Head of Department (HoD) IT Operations For Hyundai PUNE
+
+2026-12-21 10:58:32,198 - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-21 10:58:32,199 - INFO - Processing chatbot step 1...
+
+2026-12-21 10:58:32,199 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Head of Department (HoD) IT Operations For Hyundai PUNE
+
+2026-12-21 10:58:35,969 - INFO - AI Answer for 'How many years of experience do you have in IT Inf...': 15
+
+2026-12-21 10:58:35,970 - INFO - [CHATBOT Q&A] Job: Head of Department (HoD) IT Operations For Hyundai PUNE @ Hyundai Autoever
+
+2026-12-21 10:58:35,970 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in IT Infrastructure Management?
+
+2026-12-21 10:58:35,970 - INFO - [CHATBOT Q&A] A: 15
+
+2026-12-21 10:58:35,984 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-21 10:58:36,412 - INFO - Skipping unmatched skill chips (5) for Q: How many years of experience do you have in IT Infrastructure Management?
+
+2026-12-21 10:58:36,412 - INFO - PAUSING 15 seconds at step 1 - please verify answers on screen...
+
+2026-12-21 10:58:51,421 - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-21 10:58:51,538 - INFO - No Save/Next at step 1; chatbot still open — continuing.
+
+2026-12-21 10:58:53,564 - INFO - Chatbot UI present without Save/Next at step 2 — answering radios/inputs first.
+
+2026-12-21 10:58:53,565 - INFO - Processing chatbot step 2...
+
+2026-12-21 10:58:53,565 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 2 for Head of Department (HoD) IT Operations For Hyundai PUNE
+
+2026-12-21 10:58:58,376 - INFO - AI Answer for 'How many years of experience do you have in IT Inf...': 8
+
+2026-12-21 10:58:58,543 - INFO - [CHATBOT Q&A] Job: Head of Department (HoD) IT Operations For Hyundai PUNE @ Hyundai Autoever
+
+2026-12-21 10:58:58,543 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in IT Infrastructure Management?
+
+2026-12-21 10:58:58,543 - INFO - [CHATBOT Q&A] A: 8
+
+2026-12-21 10:58:58,546 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-21 10:58:59,130 - INFO - Skipping unmatched skill chips (5) for Q: How many years of experience do you have in IT Infrastructure Management?
+
+2026-12-21 10:58:59,131 - INFO - PAUSING 15 seconds at step 2 - please verify answers on screen...
+
+2026-12-21 10:59:14,141 - INFO - Resuming - clicking save/next button at step 2
+
+2026-12-21 10:59:14,251 - INFO - No Save/Next at step 2; chatbot still open — continuing.
+
+2026-12-21 10:59:16,288 - INFO - Chatbot UI present without Save/Next at step 3 — answering radios/inputs first.
+
+2026-12-21 10:59:16,288 - INFO - Processing chatbot step 3...
+
+2026-12-21 10:59:16,288 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 3 for Head of Department (HoD) IT Operations For Hyundai PUNE
+
+2026-12-21 10:59:21,705 - INFO - AI Answer for 'How many years of experience do you have in IT Inf...': 15
+
+2026-12-21 10:59:21,741 - INFO - [CHATBOT Q&A] Job: Head of Department (HoD) IT Operations For Hyundai PUNE @ Hyundai Autoever
+
+2026-12-21 10:59:21,741 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in IT Infrastructure Management?
+
+2026-12-21 10:59:21,741 - INFO - [CHATBOT Q&A] A: 15
+
+2026-12-21 10:59:21,749 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-21 10:59:22,788 - INFO - Skipping unmatched skill chips (5) for Q: How many years of experience do you have in IT Infrastructure Management?
+
+2026-12-21 10:59:22,789 - INFO - PAUSING 15 seconds at step 3 - please verify answers on screen...
+
+2026-12-21 10:59:37,800 - INFO - Resuming - clicking save/next button at step 3
+
+2026-12-21 10:59:37,918 - INFO - No Save/Next at step 3; chatbot still open — continuing.
+
+2026-12-21 10:59:39,951 - INFO - Chatbot UI present without Save/Next at step 4 — answering radios/inputs first.
+
+2026-12-21 10:59:39,951 - INFO - Processing chatbot step 4...
+
+2026-12-21 10:59:39,951 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 4 for Head of Department (HoD) IT Operations For Hyundai PUNE
+
+2026-12-21 10:59:44,624 - INFO - AI Answer for 'How many years of experience do you have in IT Inf...': 15
+
+2026-12-21 10:59:44,670 - INFO - [CHATBOT Q&A] Job: Head of Department (HoD) IT Operations For Hyundai PUNE @ Hyundai Autoever
+
+2026-12-21 10:59:44,670 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in IT Infrastructure Management?
+
+2026-12-21 10:59:44,670 - INFO - [CHATBOT Q&A] A: 15
+
+2026-12-21 10:59:44,675 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-21 10:59:46,279 - INFO - Skipping unmatched skill chips (5) for Q: How many years of experience do you have in IT Infrastructure Management?
+
+2026-12-21 10:59:46,279 - INFO - PAUSING 15 seconds at step 4 - please verify answers on screen...
+
+2026-12-21 11:00:01,290 - INFO - Resuming - clicking save/next button at step 4
+
+2026-12-21 11:00:01,334 - INFO - No Save/Next at step 4; chatbot still open — continuing.
+
+2026-12-21 11:00:03,350 - INFO - Chatbot UI present without Save/Next at step 5 — answering radios/inputs first.
+
+2026-12-21 11:00:03,350 - INFO - Processing chatbot step 5...
+
+2026-12-21 11:00:03,350 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 5 for Head of Department (HoD) IT Operations For Hyundai PUNE
+
+2026-12-21 11:00:07,954 - INFO - AI Answer for 'How many years of experience do you have in IT Inf...': 15
+
+2026-12-21 11:00:07,955 - INFO - [CHATBOT Q&A] Job: Head of Department (HoD) IT Operations For Hyundai PUNE @ Hyundai Autoever
+
+2026-12-21 11:00:07,955 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in IT Infrastructure Management?
+
+2026-12-21 11:00:07,955 - INFO - [CHATBOT Q&A] A: 15
+
+2026-12-21 11:00:07,981 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-21 11:00:09,741 - INFO - Skipping unmatched skill chips (5) for Q: How many years of experience do you have in IT Infrastructure Management?
+
+2026-12-21 11:00:09,741 - INFO - PAUSING 15 seconds at step 5 - please verify answers on screen...
+
+2026-12-21 11:00:24,750 - INFO - Resuming - clicking save/next button at step 5
+
+2026-12-21 11:00:24,775 - INFO - No Save/Next at step 5; chatbot still open — continuing.
+
+2026-12-21 11:00:26,813 - INFO - Chatbot UI present without Save/Next at step 6 — answering radios/inputs first.
+
+2026-12-21 11:00:26,813 - INFO - Processing chatbot step 6...
+
+2026-12-21 11:00:26,813 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 6 for Head of Department (HoD) IT Operations For Hyundai PUNE
+
+2026-12-21 11:00:31,708 - INFO - AI Answer for 'How many years of experience do you have in IT Inf...': 15
+
+2026-12-21 11:00:31,721 - INFO - [CHATBOT Q&A] Job: Head of Department (HoD) IT Operations For Hyundai PUNE @ Hyundai Autoever
+
+2026-12-21 11:00:31,721 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in IT Infrastructure Management?
+
+2026-12-21 11:00:31,721 - INFO - [CHATBOT Q&A] A: 15
+
+2026-12-21 11:00:31,725 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-21 11:00:36,124 - INFO - Skipping unmatched skill chips (5) for Q: How many years of experience do you have in IT Infrastructure Management?
+
+2026-12-21 11:00:36,125 - INFO - PAUSING 15 seconds at step 6 - please verify answers on screen...
+
+2026-12-21 11:00:51,135 - INFO - Resuming - clicking save/next button at step 6
+
+2026-12-21 11:00:51,163 - INFO - No Save/Next at step 6; chatbot still open — continuing.
+
+2026-12-21 11:00:53,175 - INFO - Chatbot UI present without Save/Next at step 7 — answering radios/inputs first.
+
+2026-12-21 11:00:53,175 - INFO - Processing chatbot step 7...
+
+2026-12-21 11:00:53,175 - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 7 for Head of Department (HoD) IT Operations For Hyundai PUNE
+
+2026-12-21 11:00:57,317 - INFO - AI Answer for 'How many years of experience do you have in IT Inf...': 20
+
+2026-12-21 11:00:57,323 - INFO - [CHATBOT Q&A] Job: Head of Department (HoD) IT Operations For Hyundai PUNE @ Hyundai Autoever
+
+2026-12-21 11:00:57,323 - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in IT Infrastructure Management?
+
+2026-12-21 11:00:57,323 - INFO - [CHATBOT Q&A] A: 20
+
+2026-12-21 11:00:57,329 - INFO - Injected dynamic answers into 1 chatbot inputs.
+
+2026-12-21 11:00:58,010 - INFO - Skipping unmatched skill chips (5) for Q: How many years of experience do you have in IT Infrastructure Management?
+
+2026-12-21 11:00:58,011 - INFO - PAUSING 15 seconds at step 7 - please verify answers on screen...
+
