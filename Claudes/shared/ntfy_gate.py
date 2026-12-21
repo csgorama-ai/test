@@ -155,6 +155,25 @@ def _telegram(title: str, body: str) -> bool:
         return False
 
 
+def telegram_photo(path: str, caption: str = "") -> bool:
+    """Send one image to the same Telegram chat (user 2026-12-21: X notice screenshots). Never raises."""
+    try:
+        import re as _r, urllib.request, uuid, os as _os
+        tok = _r.search(r"\d{6,12}:[A-Za-z0-9_-]{30,}", TG_TOKEN.read_text(encoding="utf-8")).group(0)
+        chat = TG_CHAT.read_text(encoding="utf-8").strip()
+        b = uuid.uuid4().hex
+        parts = [f"--{b}\r\nContent-Disposition: form-data; name=\"chat_id\"\r\n\r\n{chat}\r\n".encode(),
+                 f"--{b}\r\nContent-Disposition: form-data; name=\"caption\"\r\n\r\n{caption[:1000]}\r\n".encode(),
+                 (f"--{b}\r\nContent-Disposition: form-data; name=\"document\"; filename=\"{_os.path.basename(path)}\"\r\n"
+                  "Content-Type: image/png\r\n\r\n").encode() + open(path, "rb").read() + b"\r\n",
+                 f"--{b}--\r\n".encode()]
+        req = urllib.request.Request(f"https://api.telegram.org/bot{tok}/sendDocument", data=b"".join(parts),
+                                     headers={"Content-Type": f"multipart/form-data; boundary={b}"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return r.status == 200
+    except Exception as e:
+        print(f"   (telegram photo failed: {type(e).__name__})")
+        return False
 def ntfy_paused() -> float:
     """Hours left of a pause set with pause_ntfy() (0 = not paused). During a pause only Telegram is used
     (same 30-min window); email still only when Telegram fails too."""
