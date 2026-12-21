@@ -7,7 +7,7 @@ Later this may move to a "PlacementHub Official" account (task 51, not set up ye
 
 ## How to run
 1. Put the certificate images (PNG / JPG) in `input/`.
-2. Check the caption details in `post_certificates.py` (see "Before a new event" below).
+2. Set the caption details for this batch in **`event.json`** (event, college, dates, hashtags).
 3. Double-click **`Post_Certificates.command`**.
    - Optional first: a dry run that stops before Share. In Terminal, run
      `./Post_Certificates.command --dry-run --max 1`, then look at `logs/dry_*.png`.
@@ -33,9 +33,9 @@ Built from the file name `PlacementHub_Certificate_<First>_<Last>_<type>.png`:
 - `_Full_College` (or anything else) -> "Well done, <name>, for taking part ..."
 
 ### Before a new event
-The event details are fixed near the top of `post_certificates.py`: `EVENT`, `COLLEGE`, `TAGS`, and the dates
-("23 Nov - 8 Dec 2026") in `caption_for()`. They are set for the iLEAD Kolkata Intercollegiate Business Case
-Competition. Change them (or ask the agent) before posting certificates from another event or college.
+Edit `event.json` (event name, college, dates, hashtags). It is now set for Dyal Singh College, Karnal.
+File names from a zip with `winner/` and `participant/` folders: add `_Winner` to the winners' names (1st position),
+`_Winner_2ND` for 2nd position; participants need no suffix.
 
 ## How it behaves
 - A fresh Brave for every post: open, post one certificate, close. Gap of 60-150 s between posts.
@@ -51,3 +51,5 @@ Competition. Change them (or ask the agent) before posting certificates from ano
 ## History
 - 2026-12-20: built (task 50); the 9 iLEAD certificates posted. Changed to one Brave session per post after the page
   handle was lost twice in one long session.
+- 2026-12-20: second batch, Dyal Singh College, Karnal (zip `Dyal_Singh_College.zip`): 3 winners + 3 participants
+  posted; profile 16 posts, no duplicates. Event details moved to `event.json`; PDFs in `originals_pdf/Dyal_Singh_College/`.

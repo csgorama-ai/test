@@ -38,9 +38,10 @@ MAX = int(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else 10
 LOG = HERE / "logs" / f"post_certificates_{time.strftime('%Y%m%d_%H%M%S')}.log"
 BLOCK_RE = re.compile(r"try again later|action blocked|we restrict certain activity|suspicious activity|"
                       r"too many|temporarily blocked", re.I)
-EVENT = "Intercollegiate Business Case Competition"
-COLLEGE = "iLEAD - Institute of Leadership, Entrepreneurship and Development, Kolkata"
-TAGS = "#PlacementHub #InternSafar #BusinessCaseCompetition #iLEAD #Kolkata #StudentAchievers"
+# caption details per batch: event.json next to this script (2026-12-20; first batch was iLEAD Kolkata)
+import json as _json
+_EV = _json.loads((HERE / "event.json").read_text(encoding="utf-8"))
+EVENT, COLLEGE, DATES, TAGS = _EV["event"], _EV["college"], _EV["dates"], _EV["tags"]
 
 
 def log(*a):
@@ -80,7 +81,7 @@ def caption_for(p: Path) -> str:
         head = f"Congratulations, {name}, on securing 2nd position in the PlacementHub {EVENT}!"
     else:
         head = f"Well done, {name}, for taking part in the PlacementHub {EVENT}."
-    return (f"{head}\n\n{COLLEGE} | 23 Nov - 8 Dec 2026.\n"
+    return (f"{head}\n\n{COLLEGE} | {DATES}.\n"
             f"Thank you for your creativity, teamwork and problem-solving.\n\n{TAGS}")
 
 
