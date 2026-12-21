@@ -42,11 +42,13 @@ import x_poster  # noqa: E402
 
 ACCOUNT = "AppKiAawaz"
 TARGET = "@MSEDCL"
-BRAVE = "/Applications/Brave Browser.app/Contents/MacOS/Brave Browser"
+# 2026-12-20 (user): posting moved from Brave to Edge - Brave ignored the script's typing every night since 19 Dec.
+# Own Edge profile for @AppKiAawaz (internal disk), own port 9233 (no clash with Telegram Edge 9241).
+BRAVE = "/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge"   # name kept: it is the browser binary
 # 2026-12-15: on the Mac's internal disk. On the Seagate (exFAT) disk Brave froze / closed twice (DevTools stopped
 # answering, "Operation not permitted" for its memory-mapped files). Old copy: Twitter_Campaigns/brave_profile_appkiaawaz.
-PROFILE = os.path.expanduser("~/Downloads/Claudes/Twitter_AppKiAawaz/brave_profile")
-PORT = 9230
+PROFILE = os.path.expanduser("~/Downloads/Claudes/Twitter_AppKiAawaz/edge_profile")   # was .../brave_profile, port 9230
+PORT = 9233
 DB = os.path.join(ROOT_DIR, "Database", "msedcl_complaints.db")
 MAX_NVIDIA_KEYS = 5
 KEY_WAIT = (20, 45)          # seconds between two NVIDIA keys
@@ -375,12 +377,12 @@ def port_open() -> bool:
 def brave_driver():
     """Open the bot's Brave (own profile, port 9230) normally and attach Selenium; check the account."""
     from selenium import webdriver
-    from selenium.webdriver.chrome.options import Options
+    from selenium.webdriver.edge.options import Options
     if not port_open():
-        log("launching Brave (profile brave_profile_appkiaawaz, port 9230)")
+        log(f"launching Edge (profile {os.path.basename(PROFILE)}, port {PORT})")
         subprocess.Popen([BRAVE, f"--remote-debugging-port={PORT}", f"--user-data-dir={PROFILE}", "--no-first-run",
                           "--disk-cache-size=52428800", "--media-cache-size=10485760",   # small cache (internal disk)
-                          "--no-default-browser-check", "https://x.com/home"],
+                          "--no-default-browser-check", "--hide-crash-restore-bubble", "https://x.com/home"],
                          stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         for _ in range(20):
             time.sleep(2)
@@ -393,12 +395,29 @@ def brave_driver():
     opts = Options()
     opts.binary_location = BRAVE
     opts.add_experimental_option("debuggerAddress", f"127.0.0.1:{PORT}")
-    driver = webdriver.Chrome(options=opts)
+    driver = webdriver.Edge(options=opts)
     driver.set_page_load_timeout(60)
-    for h in driver.window_handles:                          # use the x.com tab (Brave may restore several)
+    # 2026-12-20: Brave restored ~20 old x.com tabs after each forced close, and the script typed into one that was
+    # NOT the front tab - background tabs drop key input ("box holds 0 chars" every night since 19 Dec).
+    # Keep one x.com tab, close the rest, and bring it to the front before anything is typed.
+    keep = None
+    for h in list(driver.window_handles):
         driver.switch_to.window(h)
-        if "x.com" in (driver.current_url or ""):
-            break
+        if keep is None and "x.com" in (driver.current_url or ""):
+            keep = h
+    for h in list(driver.window_handles):
+        if h != keep and (keep is not None or h != driver.window_handles[0]):
+            try:
+                driver.switch_to.window(h); driver.close()
+            except Exception:
+                pass
+    driver.switch_to.window(keep or driver.window_handles[0])
+    try:
+        driver.execute_cdp_cmd("Page.bringToFront", {})
+    except Exception:
+        pass
+    if "x.com" not in (driver.current_url or ""):
+        driver.get("https://x.com/home"); time.sleep(random.uniform(8, 12))
     # the logged-in handle: profile link in the side bar, else the account-switcher avatar
     # (data-testid "UserAvatar-Container-<handle>"); the narrow layout shows icons only (2026-12-15)
     # 2026-12-15: X removed most data-testid attributes; the side bar still has a link with aria-label "Profile"
@@ -432,8 +451,58 @@ def brave_driver():
     return driver
 
 
-def close_brave():
+def close_brave(driver=None):
+    """2026-12-21 (user): close the browser NORMALLY, never a sudden kill right after a post. Ask the browser to
+    close; only if it is still open after 20 s, stop it."""
+    if driver is not None:
+        try:
+            driver.execute_cdp_cmd("Browser.close", {})
+        except Exception:
+            pass
+        for _ in range(20):
+            if not port_open():
+                return
+            time.sleep(1)
     subprocess.run(["pkill", "-f", "--", f"--user-data-dir={PROFILE}"], capture_output=True)
+
+
+NOTICE_JS = """
+    const b = [...document.querySelectorAll('[role=dialog] button, [role=dialog] [role=button]')]
+        .filter(x => /^(got it|not now|close|dismiss)$/i.test((x.innerText || x.getAttribute('aria-label') || '').trim())
+                     && (x.offsetWidth || x.offsetHeight));
+    return b[0] || null;"""
+
+
+def dismiss_notice(driver):
+    """X shows 'Unlock more on X ... Got it' (human check, 2026-12-21) and similar notices: click Got it / Not now."""
+    try:
+        b = driver.execute_script(NOTICE_JS)
+        if b:
+            time.sleep(random.uniform(0.6, 1.8))
+            b.click()
+            log("closed an X notice (Got it / Not now)")
+            time.sleep(random.uniform(1.5, 3))
+    except Exception:
+        pass
+
+
+def read_timeline(driver, seconds: float, why: str):
+    """Spend time on the home timeline like a person: scroll a little, pause to read, sometimes scroll back.
+    No likes, follows or replies."""
+    log(f"reading the timeline for {seconds:.0f} s ({why})")
+    try:
+        if "x.com/home" not in (driver.current_url or ""):
+            driver.execute_script("window.location.href = 'https://x.com/home';")
+            time.sleep(random.uniform(6, 10))
+        end = time.time() + seconds
+        while time.time() < end:
+            step = random.randint(250, 700) * (1 if random.random() < 0.85 else -1)
+            driver.execute_script("window.scrollBy({top: arguments[0], behavior: 'smooth'});", step)
+            time.sleep(min(random.uniform(4, 11), max(0.5, end - time.time())))
+        driver.execute_script("window.scrollTo({top: 0, behavior: 'smooth'});")
+        time.sleep(random.uniform(2, 4))
+    except Exception as e:
+        log(f"timeline reading stopped: {str(e)[:120]}")
 
 
 # 2026-12-15: X's composer is now a plain <textarea placeholder="What's happening?"> with a <button>Post</button>
@@ -550,16 +619,25 @@ def post_one(name: str, a) -> int:
     if a.dry_run:
         return 0
     slug = f"{name}_{today:%Y%m%d}"
-    ok, err = False, "could not open Brave / not logged in as @" + ACCOUNT
+    ok, err = False, "could not open Edge / not logged in as @" + ACCOUNT
+    driver = SESSION.get("driver")
     try:
-        driver = brave_driver()
         if driver:
             ok, err = post_on_x(driver, text, slug)
+            # 2026-12-21 (user): after Post do NOTHING - no scroll, no click. X's 'Unlock more on X' notice stays
+            # on screen to be read; it goes away by itself when the page is scrolled / reloaded later.
+            if ok:
+                time.sleep(5)                              # the notice appears a moment after the post
+                shot = x_poster.save_screenshot(driver, slug, "03_after_post")   # a screenshot does not touch the page
+                try:
+                    sys.path.insert(0, os.path.join(os.path.dirname(ROOT_DIR), "shared"))
+                    from ntfy_gate import telegram_photo
+                    if shot:
+                        telegram_photo(shot, f"@{ACCOUNT}: {name} tweet posted {time.strftime('%H:%M')} - screen after Post")
+                except Exception as e:
+                    log(f"screenshot to Telegram failed: {e}")
     except Exception as e:
         err = f"browser error: {str(e)[:300]}"
-    finally:
-        time.sleep(random.uniform(6, 10))
-        close_brave()
     con.execute("insert into tweets (day, at, text, provider, key_id, status, error, topic) values (?,?,?,?,?,?,?,?)",
                 (today.isoformat(), dt.datetime.now().isoformat(timespec="seconds"), text, provider, key_id,
                  "posted" if ok else "failed", err[:500], name))
@@ -572,6 +650,7 @@ def post_one(name: str, a) -> int:
 
 
 RUN_START = dt.datetime.now().isoformat(timespec="seconds")
+SESSION: dict = {}      # the run's one browser session (2026-12-21)
 
 
 def main() -> int:
@@ -585,14 +664,36 @@ def main() -> int:
     print(time.strftime("%H:%M:%S"), "topics this run:", ", ".join(names), flush=True)
     rc = 0
     results = {}
-    for n, name in enumerate(names):
-        if n and not a.dry_run:
-            w = random.uniform(60, 150)                      # human pace between two posts
-            print(time.strftime("%H:%M:%S"), f"waiting {w:.0f} s before the next tweet", flush=True)
+    # 2026-12-21 (user): ONE Edge session per run, opened once, time on the timeline before / between / after the
+    # tweets, closed normally at the end (was: open, tweet, killed 6 s later - X then asked if a human is there).
+    todo = [k for k in names if a.force or a.dry_run or not db().execute(
+        "select 1 from tweets where day = ? and status = 'posted' and coalesce(topic, 'msedcl') = ?",
+        (dt.date.today().isoformat(), k)).fetchone()]
+    if not a.dry_run and todo:
+        SESSION["driver"] = brave_driver()
+        if SESSION["driver"]:
+            read_timeline(SESSION["driver"], random.uniform(60, 120), "before the first tweet")
+    try:
+        first = True
+        for name in names:
+            if name in todo and not first and not a.dry_run and SESSION.get("driver"):
+                w = random.uniform(60, 150)                  # human pace; screen left as it is after Post
+                log(f"leaving the screen still for {w:.0f} s before the next tweet")
+                time.sleep(w)
+            r = post_one(name, a)
+            if name in todo:
+                first = False
+            results[name] = r
+            rc = max(rc, r)
+        if SESSION.get("driver") and not a.dry_run:
+            w = random.uniform(60, 90)
+            log(f"leaving the screen still for {w:.0f} s after the last tweet")
             time.sleep(w)
-        r = post_one(name, a)
-        results[name] = r
-        rc = max(rc, r)
+    finally:
+        if SESSION.get("driver"):
+            log("closing Edge normally")
+            close_brave(SESSION["driver"])
+            SESSION["driver"] = None
     # 2026-12-16 user: ONE Telegram per run with the number posted (topics can grow to 5, 10 ...); status only
     if not a.dry_run:
         con = db()
