@@ -48,7 +48,7 @@ Last updated: 2026-12-14.
 | `WhatsApp_New_Message_Alerts` | every 2 hours |
 | Get alerts (Telegram only; ntfy stopped 2026-12-13) | `shared/ntfy_gate.py` | used by every script |
 | See what failed in scheduled runs | `/Volumes/Seagate/Launchers/daily_failure_report.py` | 09:00 daily |
-| Back up the whole Seagate disk to GitHub (csgorama-ai/test, public; no keys / passwords) | `/Volumes/Seagate/Launchers/github_backup` -> double-click `Backup_Seagate_to_GitHub.command` (README there) | on demand only |
+| Back up the whole Seagate disk to GitHub (csgorama-ai/test, public; no keys / passwords) | `/Volumes/Seagate/Launchers/github_backup` (README there); by hand: `Backup_Seagate_to_GitHub.command` | daily 11:00 |
 | Find lawyers' contact details (Pune etc.) | `Lawyer_Contacts_India` | by hand (parked) |
 
 ## 3. Project directory
@@ -150,6 +150,7 @@ launchd: 2026-12-15 16:05 (29 loaded jobs); since then added: MSEDCL tweet 22:15
 | 08:15 | RCS GPT GURU text + image campaign from phone 8275472153 (Edge), 1 of 3, up to 100, hard stop 195 min - TRIAL, runs together with phone 1 (15 min later) | `Mumbai_Colleges_RCS` (`scheduled_rcs_phone2.sh`) | `rcs.gptguru.phone2.3xdaily` |
 | 08:30 | Naukri apply, Sandeep (jain35), hard stop 75 min | `Naukri_Automation_37` | `naukri.jain35.daily0830` |
 | 09:00 | Failure report: MAJOR + Minor Telegrams | `/Volumes/Seagate/Launchers/daily_failure_report.py` | `failure.report.daily0900` |
+| 11:00 | GitHub backup of the whole Seagate disk to csgorama-ai/test (only changes; keys / passwords left out; Telegram only on failure) | `Launchers/github_backup` | `github.backup.daily1100` |
 | 12:30 | Job portals (NaukriGulf, Bayt, Hiredly; 30 min) | `ATS/JobPortals` | `jobportals.daily1230` |
 | 12:30 | Twitter InternSafar campaign (10 tweets) | `Twitter_Campaigns` | `twitter.internsafar.daily1230` |
 | 13:00 | RCS Bizathon campaign (2 of 3) | `Mumbai_Colleges_RCS` | `rcs.bizathon.4xdaily` |
@@ -166,7 +167,7 @@ launchd: 2026-12-15 16:05 (29 loaded jobs); since then added: MSEDCL tweet 22:15
 | 21:15 | Inbox Hiring Emailer (label says 1630, runs 21:15) | `LinkedIn_Inbox_Hiring_Emailer_PublicLI_68` | `inbox.hiring.daily1630` |
 | 21:30 | Gmail clean-up: job mails that need nothing ("application received", "not considering you") -> label `ApplicationReceived` + archived; AI decides per mail (3 random NVIDIA keys, then DeepSeek) | `ATS/ResponseHandler/archive_confirmations.py` (`scheduled_archive_job_mails.sh`) | `gmail.archive.daily2130` |
 | 22:00 | Telegram joined-chat cleanup (10 min) | `Telegram_Joined_Cleanup` | `telegram.cleanup.daily2200` |
-| 22:15 | ALL complaint tweets from @AppKiAawaz (Brave), one after the other, 60-150 s apart, new wording daily: MSEDCL power rates, PMC Hadapsar station roads (@PMCPune @CPPuneCity), MyGate feature request (@MyGate_com); new complaints are added to this same run (`TOPICS`); first run 16 Dec 2026 | `Twitter_Campaigns/Python_Scripts/post_msedcl_complaint.py` | `twitter.msedcl.daily2215` |
+| 22:15 (PAUSED 21 Dec: engagement first, Sandeep decides) | ALL complaint tweets from @AppKiAawaz (Brave), one after the other, 60-150 s apart, new wording daily: MSEDCL power rates, PMC Hadapsar station roads (@PMCPune @CPPuneCity), MyGate feature request (@MyGate_com); new complaints are added to this same run (`TOPICS`); first run 16 Dec 2026 | `Twitter_Campaigns/Python_Scripts/post_msedcl_complaint.py` | `twitter.msedcl.daily2215` |
 | 22:30 | Instagram college comments, evening run: 6 per account (@jain35 Firefox, then @internsafar2026 Brave), hard stop 00:10; first run 17 Dec 2026 | `Instagram_College_Comments` (`scheduled_instagram.sh 6 0 00:10`) | `instagram.college.daily2230` |
 
 Repeating jobs:
