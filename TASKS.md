@@ -665,3 +665,83 @@ Last updated: 2026-12-16 18:05 IST.
   (Edge window was closed during the run), mygate not posted. Both left for 21 Dec 22:15 unless user says otherwise.
 - 21 Dec 00:45 (user): engagement needed before posting -> 22:15 schedule PAUSED (plist in LaunchAgents/_disabled,
   note Launchers/paused_complaint_tweets_20261221.txt). Script kept, not run. WAITING: Sandeep decides the engagement plan.
+
+### 54. KimiStudio project from KimiStudio_Mac.zip (user 2026-12-21) - SET UP
+- Unpacked to /Volumes/Seagate/Claudes/KimiStudio (256 files; Python unzip - plain unzip failed on a garbled name).
+- .venv + requirements installed; retry_kimi.py --list OK (3 prompts, 41 keys); local redraw test OK.
+- Public GitHub backup: keys/, shared/fonts/ (Microsoft fonts), .venv/ added to /Volumes/Seagate/.gitignore.
+- NOT started: the overnight run (3 workers in parallel to NVIDIA) - conflicts with the no-parallel rule; asked.
+- 21 Dec: migration checked (12 scripts compile; config paths + source posters + Cadra pictures present; Mac
+  notification via osascript; no Windows paths except a comment). retry_kimi.py: added --until-done and
+  one-variant-at-a-time default (--parallel = old). Launchers Run_Kimi_CadraThon.command / Stop_Kimi.command.
+  Free check: model listed, tiny test 'server busy'. Sandeep runs it himself.
+  Telegram on each finished poster (message + PNG); tested 21 Dec with an old poster (TEST tag).
+
+### 55. Instagram browser: too many tabs on the 8 GB Mac (user 2026-12-21)
+- internsafar Brave had 18 tabs (~600 MB; 33% RAM free). Cause: each run opened 1 new tab and the browser is closed
+  hard, so every old tab is restored next time. Fix: college_utils.close_extra_tabs() at the start of each run keeps
+  1 tab, closes the rest (college_suite.py + college_suite_dm.py; no new tab opened). Offline test 6 -> 1 OK.
+  Backups *.bak_20261221_tabs. Applies from the next run (22:30); the run going at 20:25 still has its tabs.
+
+### 56. WhatsApp posters to college numbers, 5 per day (user 2026-12-21) - LATER
+- Old Windows project /Volumes/Seagate/Claudes/Whatsapp (whatsapp_sender.py: Playwright WhatsApp Web, text only).
+- Sample campus_contacts_1401.csv: 31 college rows with a phone. Sandeep will give the college indicators and a new
+  CSV later. Open: poster(s), message text, time slot, WhatsApp Web vs app.
+- 21 Dec (user): WhatsApp Web in Microsoft Edge, own profile ~/Downloads/Claudes/WhatsApp_Posters/edge_profile,
+  port 9244. Opened for Sandeep to link (QR). Still open: sending number, poster(s), text, time slot, college rule.
+- 21 Dec 22:12: LINKED (chats visible). Sandeep closed a 'What's new on WhatsApp Web' pop-up himself.
+  REQUIREMENT (user): the sender must handle such pop-ups itself - 'What's new' (Continue / X), 'Use here' (open
+  in another window), update / notification / tips prompts, 'keep signed in'. Rule: before every step close any
+  known dialog; an UNKNOWN dialog -> screenshot to Telegram and that message is not sent (never click blindly);
+  QR / logged out -> stop + Telegram ACTION to re-link.
+- 21 Dec 22:16: corrected sample ~/Downloads/campus_contacts_1401_clean.csv (190 rows): Record Type College 109 /
+  Corporate 56 / Unclear 25; Phone 1, Phone 2 ('99999 99999'); Phone Status available-mobile / not available.
+  WhatsApp targets = Record Type College + a number: 31 rows, 32 distinct numbers (4 repeated). Asked: should the
+  Campus cumulative file use this same layout?
+- 21 Dec (user): poster = ~/Downloads/GPT_Guru_light_v5_footer_portrait.png (same file as the RCS asset
+  Mumbai_Colleges_RCS/shared/assets/, checksum equal). Working hours -> 12:00, 5 messages 4-6 min apart, done ~12:30
+  (free gap 11:56-12:30). New layout + Phone 3 for both Campus cumulative file and the sender (user).
+  Still needed: the message text.
+- 21 Dec (user): project folder /Volumes/Seagate/Claudes/WhatsApp_Posters (posters/ holds the GPT Guru PNG copy +
+  GPT_Guru_message.txt, 'Dear Sir/Ma'am,' ... 'Team PlacementHub' - approved). Salutation column added to the
+  Campus cumulative file (best guess, NOT used yet). Rules: FIRST an on-demand test run; the FIRST scheduled day
+  sends only ONE message (then 5/day); human gaps between messages + some scrolling (no back-to-back sends).
+- Test number (user): 9860090620 (Sandeep's OnePlus 13 = RCS phone 3). Message to be restructured from the GPT Guru email draft (intro first).
+
+### 57. Campus_Hiring_Drive_LinkedIn from Windows (user 2026-12-21) - PORTED, setup pending
+- /Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn (70 files). Windows bits ported (see its README_MAC 'DONE on
+  the Mac'); Telegram CSV step added; Google block = stop Google for the run + 45 min (user rule beats README's
+  skip-and-continue); LinkedIn 6-15 s per page. All compile; dry run lists the 8 queries (days to 20 Dec covered).
+- WAITING: Sandeep runs RUN_1_Setup_Browser.command (SingleFile + Google login), then RUN_2 test. Then schedule:
+  proposed 16:30 daily (free gap 16:30-17:35), with the usual wait-for-other-jobs check.
+- 21 Dec (user): time OK with buffer -> 16:35 start, latest start 16:55, hard stop 17:20. Plist
+  com.sandeep.campus.hiring.daily1635 created, parked in LaunchAgents/_disabled (load after RUN_1 setup + RUN_2 test). Telegram file =
+  csv/campus_contacts_cumulative.csv (all runs merged, 204 now): Record type, Phone 1-3 (split), Number type.
+- 21 Dec 23:20: Windows instructions read from Telegram (@SandeepMacbot, 2 messages). Do NOT modify README.md.
+  1a-i Script 08 fixes (phone/email only to the person who wrote them; College field over-runs / person names /
+  cut names; '(from email)' tokens; skip 'Copy' share-menu rows; sign-in pages = failed save, reopen; Record Type
+  College/Corporate/Unclear in 08; landlines; full comment text; polluted names). 2a-g data decisions = ASK.
+  3a cleanup step in the schedule (shell); 3b send _clean.csv on Telegram; 3c no new overrides after fixes.
+  BLOCKED: 10_Clean_Contacts_CSV/ (clean_contacts.py, overrides.csv) not on the Mac - asked Sandeep to copy it.
+- 21 Dec 23:45: answers 2a-g applied. Script 10 rewritten on the Mac (clean_contacts.py + overrides.csv from the
+  hand file + answers); 189/190 Record Types = hand file (Abbhishek Corporate on purpose). Pipeline: cleanup after
+  extraction, Telegram sends campus_contacts_clean.csv; Unclear -> campus_contacts_unclear.csv. NEXT: Script 08
+  fixes 1a-i (not started); schedule still parked until RUN_1 setup + RUN_2 test.
+- WhatsApp: new poster GPT_Guru_light_v5_prizelabel2_portrait.png (first one came out small/blurred) -> send in HD,
+  then the message as a separate text (user). Test to 9860090620.
+- 21 Dec 23:53: TEST OK to 9860090620 - new poster (HD button pressed; quality to be checked on the phone) delivered,
+  then the text delivered (Read more fold, bold headings OK). Edge closed normally. Next: Sandeep checks image
+  quality; then first scheduled day = 1 message, then 5/day at 12:00 from campus_contacts_clean.csv (College + phone).
+- 22 Dec 00:53: Script 08 fixes 1a-1i DONE + tested on the instruction examples; schedule com.sandeep.campus.hiring
+  .daily1635 LOADED. One-query test: Google soft block on the first search (signed-out Edge) -> Google stopped for
+  the run; 66 posts + 111 profiles read; Telegram sent campus_contacts_clean.csv. Clean file now 168 contacts
+  (same-name rows merged), Kaushiki fixed. ADVISE: Sandeep signs in to Google via RUN_1_Setup_Browser.command.
+- WhatsApp HD not applied + smaller image than a manual send (user: later).
+- 22 Dec 08:36: forward-from-own-chat (7249072620) not working (dialog opens only sometimes); ~12 tries in 35 min
+  = too fast, stopped. Nothing sent today. User: back to upload from disk; script uploads get compressed, manual
+  / phone uploads do not -> Sandeep makes a LARGER source image of the same poster. Then one test to 9860090620.
+- 22 Dec 08:58: hi-res poster (3240x4050) SENT to 9860090620 by upload, HD applied (2048x2560, 496 kB).
+  Cause of 08:50 failure: WhatsApp moved the Attach button out of <footer>; wider search fixes it (last night's
+  version also fails now). Mistake: the interrupted retry and a second run ran at the same time (only 1 sent).
+  Live code = send_posters.py (from .forward_attempt_20261222). Next: Sandeep checks quality, then poster + text.
+
