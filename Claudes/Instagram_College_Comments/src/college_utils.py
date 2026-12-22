@@ -452,6 +452,29 @@ def get_browser_for_task():
     return driver
 
 
+def close_extra_tabs(driver, keep: int = 1):
+    """2026-12-21 (Sandeep, 8 GB Mac): the browser is closed hard at the end of a run, so on the next start Brave /
+    Firefox restore every old tab (18 seen in the internsafar Brave). Keep `keep` tab(s), close the rest, at human
+    pace. Returns how many were closed. Never raises."""
+    closed = 0
+    try:
+        handles = list(driver.window_handles)
+        for h in handles[keep:]:
+            try:
+                driver.switch_to.window(h)
+                driver.close()
+                closed += 1
+                time.sleep(random.uniform(0.3, 0.8))
+            except Exception:
+                pass
+        driver.switch_to.window(driver.window_handles[0])
+        if closed:
+            logger.info(f"  🧹 closed {closed} old tab(s) left from earlier runs (keeping {keep})")
+    except Exception as e:
+        logger.warning(f"  could not tidy tabs: {e}")
+    return closed
+
+
 def close_browser(driver, close_window=True):
     """
     Detach Selenium; with close_window=True also close the suite's browser.

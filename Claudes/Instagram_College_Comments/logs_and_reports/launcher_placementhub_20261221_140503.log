@@ -1,0 +1,993 @@
+College comments - PlacementHub competition (Firefox jain35, port 2831)
+PROJECT_ROOT=/Volumes/Seagate/Claudes/Instagram_College_Comments
+PROFILE_DIR=/Volumes/Seagate/Claudes/shared/firefox_profile_jain35  (Marionette port 2831)
+LAUNCH_LOG=/Volumes/Seagate/Claudes/Instagram_College_Comments/logs_and_reports/launcher_placementhub_20261221_140503.log
+Started at 2026-12-21 14:05:03
+Closing any leftover Firefox using this Instagram profile (e.g. the login window)...
+Running Python script (it opens Firefox on this profile and attaches via Marionette)...
+2026-12-21 14:05:08 - INFO - 
+============================================================
+
+2026-12-21 14:05:08 - INFO - 🚀 RUNNING: Instagram College Comments (PlacementHub Inter-College Business Case Competition 2026) — Firefox (PlacementHub / jain35)
+
+2026-12-21 14:05:08 - INFO - ============================================================
+
+2026-12-21 14:05:08 - INFO -   📝 Log file: /Volumes/Seagate/Claudes/Instagram_College_Comments/campaigns/placementhub_bcc_2026/logs_and_reports/college_comments_20261221_140507.log
+
+2026-12-21 14:05:08 - INFO -   ⚙️  Settings: /Volumes/Seagate/Claudes/Instagram_College_Comments/campaigns/placementhub_bcc_2026/campaign.json
+
+2026-12-21 14:05:08 - INFO -   ⚙️  Input CSV: /Volumes/Seagate/Claudes/Instagram_College_Comments/college_instagram_handles.csv | comments per run: 6
+
+2026-12-21 14:05:08 - INFO -   AI provider : DeepSeek (deepseek-chat) — deepseek_key.json (priority)
+
+2026-12-21 14:05:08 - INFO -   AI fallback : HeyRoute (gpt-5.6-sol) — heyroute.json
+
+2026-12-21 14:05:08 - INFO -   AI fallback : NVIDIA NIM (meta/llama-3.2-11b-vision-instruct)
+
+2026-12-21 14:05:08 - INFO -   Keys folder : /Volumes/Seagate/Claudes/shared/nvidia keys2
+
+2026-12-21 14:05:08 - INFO -   Keys pool   : 32 file(s) — key-01.json, key-02.json, key-03.json, key-04.json, key-05.json, key-06.json, key-07.json, key-08.json, key-09.json, key-10.json, key-11.json, key-12.json, key-13.json, key-14.json, key-15.json, key-16.json, key-17.json, key-18.json, key-19.json, key-20.json, key-21.json, key-22.json, key-23.json, key-24.json, key-25.json, key-26.json, key-27.json, key-28.json, key-29.json, key-30.json, key-31.json, key-32.json
+
+2026-12-21 14:05:08 - INFO -   📄 Loaded 2048 college handle(s) from /Volumes/Seagate/Claudes/Instagram_College_Comments/college_instagram_handles.csv
+
+2026-12-21 14:05:08 - INFO -   📄 Rows filtered out — not primary: 2484, low match score: 204, duplicate handle: 126 (primary_handles_only=True, min_match_score=0.8)
+
+2026-12-21 14:05:08 - INFO -   ⏭ Skipping 407 college(s) commented in the last 36500 days
+
+2026-12-21 14:05:08 - INFO -   ⏭ Skipping 103 college(s) with no posts / private (checked in the last 7 days) / not found (last 90 days)
+
+2026-12-21 14:05:08 - INFO -   📋 Campaign 'PlacementHub Inter-College Business Case Competition 2026' — processing colleges in list order from the top (no shuffle)
+
+2026-12-21 14:05:08 - INFO - 
+
+2026-12-21 14:05:08 - INFO - ......................................................................
+
+2026-12-21 14:05:08 - INFO - ──────── 📊  PROGRESS: 0/1538 colleges completed (0% complete) ────────
+
+2026-12-21 14:05:08 - INFO - ......................................................................
+
+2026-12-21 14:05:08 - INFO - 
+
+2026-12-21 14:05:08 - INFO -   🚀 Launching Firefox (profile /Volumes/Seagate/Claudes/shared/firefox_profile_jain35, Marionette 2831)...
+
+2026-12-21 14:05:12 - INFO -   ✅ Marionette port 2831 is up
+
+2026-12-21 14:05:25 - INFO -   ✓ Attached to existing Firefox (port 2831)
+
+2026-12-21 14:05:25 - INFO - 
+🔐 Verifying Instagram session...
+
+2026-12-21 14:05:30 - INFO -   ✓ Session OK — current page: https://www.instagram.com/
+
+2026-12-21 14:05:30 - INFO - 
+============================================================
+
+2026-12-21 14:05:30 - INFO - 🎓 Instagram College Comments
+
+2026-12-21 14:05:30 - INFO - ============================================================
+
+2026-12-21 14:05:30 - INFO -   ➕ Opening new tab for Instagram...
+
+2026-12-21 14:05:32 - INFO -   🌐 Navigating to Instagram home to warm up session...
+
+2026-12-21 14:05:42 - INFO - 
+
+2026-12-21 14:05:43 - INFO - ......................................................................
+
+2026-12-21 14:05:43 - INFO -  📊  PROGRESS [College Loop]: 0/1538 colleges completed (0% complete) ─
+
+2026-12-21 14:05:43 - INFO - ......................................................................
+
+2026-12-21 14:05:43 - INFO - 
+
+2026-12-21 14:05:43 - INFO - --------------------------------------------------
+
+2026-12-21 14:05:43 - INFO -   [1/1538] Priyadarsini Institute of Pharmaceutical Science (@pipsr_kasegaon)
+
+2026-12-21 14:05:56 - INFO -   👤 @pipsr_kasegaon — already following / requested
+
+2026-12-21 14:05:56 - INFO -   🖼️  Post #2 (attempt 1/3): https://www.instagram.com/pipsr_kasegaon/reel/DesvdCxycWs/
+
+2026-12-21 14:06:10 - INFO -   🔒 Comments limited on @pipsr_kasegaon post #2 — trying another post
+
+2026-12-21 14:06:10 - INFO -   🖼️  Post #3 (attempt 2/3): https://www.instagram.com/pipsr_kasegaon/reel/DdwXbv2yCv5/
+
+2026-12-21 14:06:20 - INFO -   🔒 Comments limited on @pipsr_kasegaon post #3 — trying another post
+
+2026-12-21 14:06:20 - WARNING -   🔒 @pipsr_kasegaon: comments limited on 2 posts — recording status (will retry next cycle after Follow)
+
+2026-12-21 14:06:20 - INFO - 
+
+2026-12-21 14:06:20 - INFO - ......................................................................
+
+2026-12-21 14:06:20 - INFO - ──────── 📊  PROGRESS: 1/1538 colleges completed (0% complete) ────────
+
+2026-12-21 14:06:20 - INFO - ......................................................................
+
+2026-12-21 14:06:20 - INFO - 
+
+2026-12-21 14:06:20 - INFO - 
+
+2026-12-21 14:06:20 - INFO - ......................................................................
+
+2026-12-21 14:06:20 - INFO -  📊  PROGRESS [College Loop]: 1/1538 colleges completed (0% complete) ─
+
+2026-12-21 14:06:20 - INFO - ......................................................................
+
+2026-12-21 14:06:20 - INFO - 
+
+2026-12-21 14:06:20 - INFO - --------------------------------------------------
+
+2026-12-21 14:06:20 - INFO -   [2/1538] Mother Degree College (@mtdc.official)
+
+2026-12-21 14:06:20 - INFO -   ⏳ Waiting 13s before next college...
+
+2026-12-21 14:06:45 - INFO -   👤 @mtdc.official — already following / requested
+
+2026-12-21 14:06:45 - INFO -   🖼️  Post #2 (attempt 1/3): https://www.instagram.com/mtdc.official/reel/Dee99MRyMTe/
+
+2026-12-21 14:07:01 - INFO -   🔒 No comment box or comment icon on this post - comments are turned off
+
+2026-12-21 14:07:01 - INFO -   🔒 Comments limited on @mtdc.official post #2 — trying another post
+
+2026-12-21 14:07:01 - INFO -   🖼️  Post #3 (attempt 2/3): https://www.instagram.com/mtdc.official/reel/Dee8vnZyA3E/
+
+2026-12-21 14:07:11 - INFO -   🔒 No comment box or comment icon on this post - comments are turned off
+
+2026-12-21 14:07:11 - INFO -   🔒 Comments limited on @mtdc.official post #3 — trying another post
+
+2026-12-21 14:07:11 - WARNING -   🔒 @mtdc.official: comments limited on 2 posts — recording status (will retry next cycle after Follow)
+
+2026-12-21 14:07:11 - INFO - 
+
+2026-12-21 14:07:11 - INFO - ......................................................................
+
+2026-12-21 14:07:11 - INFO - ──────── 📊  PROGRESS: 2/1538 colleges completed (0% complete) ────────
+
+2026-12-21 14:07:11 - INFO - ......................................................................
+
+2026-12-21 14:07:11 - INFO - 
+
+2026-12-21 14:07:11 - INFO - 
+
+2026-12-21 14:07:11 - INFO - ......................................................................
+
+2026-12-21 14:07:11 - INFO -  📊  PROGRESS [College Loop]: 2/1538 colleges completed (0% complete) ─
+
+2026-12-21 14:07:11 - INFO - ......................................................................
+
+2026-12-21 14:07:11 - INFO - 
+
+2026-12-21 14:07:11 - INFO - --------------------------------------------------
+
+2026-12-21 14:07:11 - INFO -   [3/1538] Swathi College of Pharmacy (@swathicollegeofpharmacy9n)
+
+2026-12-21 14:07:11 - INFO -   ⏳ Waiting 9s before next college...
+
+2026-12-21 14:07:31 - INFO -   👤 @swathicollegeofpharmacy9n — already following / requested
+
+2026-12-21 14:07:31 - INFO -   🖼️  Post #3 (attempt 1/3): https://www.instagram.com/swathicollegeofpharmacy9n/p/DhABR4lE3P9/
+
+2026-12-21 14:07:40 - INFO -   🔒 No comment box or comment icon on this post - comments are turned off
+
+2026-12-21 14:07:40 - INFO -   🔒 Comments limited on @swathicollegeofpharmacy9n post #3 — trying another post
+
+2026-12-21 14:07:40 - INFO -   🖼️  Post #4 (attempt 2/3): https://www.instagram.com/swathicollegeofpharmacy9n/p/DhABC3ik295/
+
+2026-12-21 14:07:53 - INFO -   🔒 No comment box or comment icon on this post - comments are turned off
+
+2026-12-21 14:07:53 - INFO -   🔒 Comments limited on @swathicollegeofpharmacy9n post #4 — trying another post
+
+2026-12-21 14:07:53 - WARNING -   🔒 @swathicollegeofpharmacy9n: comments limited on 2 posts — recording status (will retry next cycle after Follow)
+
+2026-12-21 14:07:54 - INFO - 
+
+2026-12-21 14:07:54 - INFO - ......................................................................
+
+2026-12-21 14:07:54 - INFO - ──────── 📊  PROGRESS: 3/1538 colleges completed (0% complete) ────────
+
+2026-12-21 14:07:54 - INFO - ......................................................................
+
+2026-12-21 14:07:54 - INFO - 
+
+2026-12-21 14:07:54 - INFO - 
+
+2026-12-21 14:07:54 - INFO - ......................................................................
+
+2026-12-21 14:07:54 - INFO -  📊  PROGRESS [College Loop]: 3/1538 colleges completed (0% complete) ─
+
+2026-12-21 14:07:54 - INFO - ......................................................................
+
+2026-12-21 14:07:54 - INFO - 
+
+2026-12-21 14:07:54 - INFO - --------------------------------------------------
+
+2026-12-21 14:07:54 - INFO -   [4/1538] Bikali College (@_bikali_college_shoutout_)
+
+2026-12-21 14:07:54 - INFO -   ⏳ Waiting 6s before next college...
+
+2026-12-21 14:08:09 - INFO -   👤 @_bikali_college_shoutout_ — already following / requested
+
+2026-12-21 14:08:24 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 14:08:39 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 14:08:54 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 14:08:54 - INFO -   📜 No new posts after 3 scrolls — end of grid
+
+2026-12-21 14:08:54 - INFO -   🔄 No posts in grid (profile shows 112 posts) — reloading once...
+
+2026-12-21 14:09:13 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 14:09:27 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 14:09:40 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 14:09:40 - INFO -   📜 No new posts after 3 scrolls — end of grid
+
+2026-12-21 14:09:40 - WARNING -   ⚠️  Posts on @_bikali_college_shoutout_ did not load — skipping for this run only
+
+2026-12-21 14:09:41 - INFO - 
+
+2026-12-21 14:09:41 - INFO - ......................................................................
+
+2026-12-21 14:09:41 - INFO - ──────── 📊  PROGRESS: 4/1538 colleges completed (0% complete) ────────
+
+2026-12-21 14:09:41 - INFO - ......................................................................
+
+2026-12-21 14:09:41 - INFO - 
+
+2026-12-21 14:09:41 - INFO - 
+
+2026-12-21 14:09:41 - INFO - ......................................................................
+
+2026-12-21 14:09:41 - INFO -  📊  PROGRESS [College Loop]: 4/1538 colleges completed (0% complete) ─
+
+2026-12-21 14:09:41 - INFO - ......................................................................
+
+2026-12-21 14:09:41 - INFO - 
+
+2026-12-21 14:09:41 - INFO - --------------------------------------------------
+
+2026-12-21 14:09:41 - INFO -   [5/1538] Tezpur College (@tezpur__college)
+
+2026-12-21 14:09:41 - INFO -   ⏳ Waiting 7s before next college...
+
+2026-12-21 14:09:59 - INFO -   👤 @tezpur__college — already following / requested
+
+2026-12-21 14:10:08 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 14:10:14 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 14:10:25 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 14:10:25 - INFO -   📜 No new posts after 3 scrolls — end of grid
+
+2026-12-21 14:10:26 - INFO -   🔄 No posts in grid (profile shows 745 posts) — reloading once...
+
+2026-12-21 14:10:49 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 14:10:56 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 14:11:09 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 14:11:09 - INFO -   📜 No new posts after 3 scrolls — end of grid
+
+2026-12-21 14:11:10 - WARNING -   ⚠️  Posts on @tezpur__college did not load — skipping for this run only
+
+2026-12-21 14:11:10 - INFO - 
+
+2026-12-21 14:11:10 - INFO - ......................................................................
+
+2026-12-21 14:11:10 - INFO - ──────── 📊  PROGRESS: 5/1538 colleges completed (0% complete) ────────
+
+2026-12-21 14:11:10 - INFO - ......................................................................
+
+2026-12-21 14:11:10 - INFO - 
+
+2026-12-21 14:11:10 - INFO - 
+
+2026-12-21 14:11:10 - INFO - ......................................................................
+
+2026-12-21 14:11:10 - INFO -  📊  PROGRESS [College Loop]: 5/1538 colleges completed (0% complete) ─
+
+2026-12-21 14:11:10 - INFO - ......................................................................
+
+2026-12-21 14:11:10 - INFO - 
+
+2026-12-21 14:11:10 - INFO - --------------------------------------------------
+
+2026-12-21 14:11:10 - INFO -   [6/1538] St. Xavier's College (@st._xaviers_college)
+
+2026-12-21 14:11:10 - INFO -   ⏳ Waiting 9s before next college...
+
+2026-12-21 14:11:30 - INFO -   👤 @st._xaviers_college — already following / requested
+
+2026-12-21 14:11:40 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 14:11:55 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 14:12:08 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 14:12:08 - INFO -   📜 No new posts after 3 scrolls — end of grid
+
+2026-12-21 14:12:08 - INFO -   🔄 No posts in grid (profile shows 190 posts) — reloading once...
+
+2026-12-21 14:12:27 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 14:12:38 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 14:12:50 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 14:12:50 - INFO -   📜 No new posts after 3 scrolls — end of grid
+
+2026-12-21 14:12:50 - WARNING -   ⚠️  Posts on @st._xaviers_college did not load — skipping for this run only
+
+2026-12-21 14:12:50 - INFO - 
+
+2026-12-21 14:12:50 - INFO - ......................................................................
+
+2026-12-21 14:12:50 - INFO - ──────── 📊  PROGRESS: 6/1538 colleges completed (0% complete) ────────
+
+2026-12-21 14:12:50 - INFO - ......................................................................
+
+2026-12-21 14:12:50 - INFO - 
+
+2026-12-21 14:12:50 - INFO - 
+
+2026-12-21 14:12:50 - INFO - ......................................................................
+
+2026-12-21 14:12:50 - INFO -  📊  PROGRESS [College Loop]: 6/1538 colleges completed (0% complete) ─
+
+2026-12-21 14:12:50 - INFO - ......................................................................
+
+2026-12-21 14:12:50 - INFO - 
+
+2026-12-21 14:12:50 - INFO - --------------------------------------------------
+
+2026-12-21 14:12:50 - INFO -   [7/1538] Vaish College of Law (@vaishcollegeoflaw2010)
+
+2026-12-21 14:12:50 - INFO -   ⏳ Waiting 10s before next college...
+
+2026-12-21 14:13:13 - INFO -   👤 Following @vaishcollegeoflaw2010...
+
+2026-12-21 14:13:18 - INFO -   ✓ Followed @vaishcollegeoflaw2010
+
+2026-12-21 14:13:20 - INFO -   🖼️  Post #1 (attempt 1/3): https://www.instagram.com/vaishcollegeoflaw2010/p/DgpBvn9Ejuu/
+
+2026-12-21 14:13:30 - INFO -   🔒 No comment box or comment icon on this post - comments are turned off
+
+2026-12-21 14:13:30 - INFO -   🔒 Comments limited on @vaishcollegeoflaw2010 post #1 — trying another post
+
+2026-12-21 14:13:30 - INFO -   🖼️  Post #5 (attempt 2/3): https://www.instagram.com/vaishcollegeoflaw2010/p/DZPFQ-VyEQs/
+
+2026-12-21 14:13:43 - INFO -   🔒 No comment box or comment icon on this post - comments are turned off
+
+2026-12-21 14:13:43 - INFO -   🔒 Comments limited on @vaishcollegeoflaw2010 post #5 — trying another post
+
+2026-12-21 14:13:43 - WARNING -   🔒 @vaishcollegeoflaw2010: comments limited on 2 posts — recording status (will retry next cycle after Follow)
+
+2026-12-21 14:13:44 - INFO - 
+
+2026-12-21 14:13:44 - INFO - ......................................................................
+
+2026-12-21 14:13:44 - INFO - ──────── 📊  PROGRESS: 7/1538 colleges completed (0% complete) ────────
+
+2026-12-21 14:13:44 - INFO - ......................................................................
+
+2026-12-21 14:13:44 - INFO - 
+
+2026-12-21 14:13:44 - INFO - 
+
+2026-12-21 14:13:44 - INFO - ......................................................................
+
+2026-12-21 14:13:44 - INFO -  📊  PROGRESS [College Loop]: 7/1538 colleges completed (0% complete) ─
+
+2026-12-21 14:13:44 - INFO - ......................................................................
+
+2026-12-21 14:13:44 - INFO - 
+
+2026-12-21 14:13:44 - INFO - --------------------------------------------------
+
+2026-12-21 14:13:44 - INFO -   [8/1538] Shaheed Bhagat Singh College of Education, Kalanwali (@sbsc_du)
+
+2026-12-21 14:13:44 - INFO -   ⏳ Waiting 121s before next college...
+
+2026-12-21 14:15:56 - INFO -   👤 @sbsc_du — already following / requested
+
+2026-12-21 14:16:03 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 14:16:18 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 14:16:28 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 14:16:28 - INFO -   📜 No new posts after 3 scrolls — end of grid
+
+2026-12-21 14:16:28 - INFO -   🔄 No posts in grid (profile shows 1 posts) — reloading once...
+
+2026-12-21 14:16:53 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 14:17:01 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 14:17:11 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 14:17:11 - INFO -   📜 No new posts after 3 scrolls — end of grid
+
+2026-12-21 14:17:11 - WARNING -   ⚠️  Posts on @sbsc_du did not load — skipping for this run only
+
+2026-12-21 14:17:11 - INFO - 
+
+2026-12-21 14:17:11 - INFO - ......................................................................
+
+2026-12-21 14:17:11 - INFO - ──────── 📊  PROGRESS: 8/1538 colleges completed (0% complete) ────────
+
+2026-12-21 14:17:11 - INFO - ......................................................................
+
+2026-12-21 14:17:11 - INFO - 
+
+2026-12-21 14:17:11 - INFO - 
+
+2026-12-21 14:17:11 - INFO - ......................................................................
+
+2026-12-21 14:17:11 - INFO -  📊  PROGRESS [College Loop]: 8/1538 colleges completed (0% complete) ─
+
+2026-12-21 14:17:11 - INFO - ......................................................................
+
+2026-12-21 14:17:11 - INFO - 
+
+2026-12-21 14:17:11 - INFO - --------------------------------------------------
+
+2026-12-21 14:17:11 - INFO -   [9/1538] Trikuta College of Education (@trikutacollegeofeducation)
+
+2026-12-21 14:17:11 - INFO -   ⏳ Waiting 9s before next college...
+
+2026-12-21 14:17:30 - INFO -   👤 @trikutacollegeofeducation — already following / requested
+
+2026-12-21 14:17:30 - INFO -   🖼️  Post #1 (attempt 1/3): https://www.instagram.com/trikutacollegeofeducation/p/Dg972y9Esib/
+
+2026-12-21 14:17:51 - INFO -   📰 Caption: Today’s visit to Scientia School as part of the B.Ed. Internship Programme was a valuable learning experience. The visit provided student-teachers wit...
+
+2026-12-21 14:17:51 - INFO -   👍 Clicking Like on @trikutacollegeofeducation post #1...
+
+2026-12-21 14:17:57 - INFO -   ✅ Like confirmed
+
+2026-12-21 14:18:00 - INFO -   🎯 Comment plan: Institutional collaboration / Collaborative / partnership-oriented | opening=insight subject=industry PlacementHub=subtle closing=partnership ask=advise
+
+2026-12-21 14:18:00 - INFO - DeepSeek key selected: deepseek_key.json model=deepseek-chat
+
+2026-12-21 14:18:00 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-21 14:18:01 - INFO -   AI Usage (Cumulative): 1/1 Successful
+
+2026-12-21 14:18:01 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: deepseek_key.json
+
+2026-12-21 14:18:01 - INFO -   ✅ Comment approved (attempt 1)
+
+2026-12-21 14:18:01 - INFO -   📝 Comment (source: deepseek_key.json, style: Institutional collaboration):
+Observing real classrooms gives student-teachers a sense of how learning actually happens, which is the kind of practical grounding that stays with them long after the visit.
+
+That same exposure to real settings is what strengthens career readiness, and at PlacementHub we're trying to support it through the Inter-College Business Case Competition 2026 — completely free, open to UG/PG students across all disciplines, with cash prizes up to ₹5,000 and only 10 colleges selected first-come, first-served. TPOs are welcome to connect with us to get their institution involved.
+
+🌐 Website: https://placementhub.online
+📩 Contact: support@placementhub.online
+📩 Contact: placementhubsupport@gmail.com
+
+2026-12-21 14:18:01 - INFO -   ⏳ Human pace: waiting 73s before next action (comment)...
+
+2026-12-21 14:19:14 - INFO -   💬 Posting comment 'Observing real classrooms gives student-teachers a sense of how learning actuall...' on @trikutacollegeofeducation post #1
+
+2026-12-21 14:20:52 - INFO -   ✓ Clicked Post button
+
+2026-12-21 14:20:53 - INFO -   ✅ Comment posted on @trikutacollegeofeducation post #1
+
+2026-12-21 14:20:53 - INFO -   ⏳ Staying on this screen for 5s
+
+2026-12-21 14:20:58 - INFO -   🔗 Comment link: https://www.instagram.com/trikutacollegeofeducation/p/Dg972y9Esib/
+
+2026-12-21 14:21:01 - INFO - 
+
+2026-12-21 14:21:01 - INFO - ......................................................................
+
+2026-12-21 14:21:01 - INFO - ──────── 📊  PROGRESS: 9/1538 colleges completed (0% complete) ────────
+
+2026-12-21 14:21:01 - INFO - ......................................................................
+
+2026-12-21 14:21:01 - INFO - 
+
+2026-12-21 14:21:01 - INFO - 
+
+2026-12-21 14:21:01 - INFO - ......................................................................
+
+2026-12-21 14:21:01 - INFO -  📊  PROGRESS [College Loop]: 9/1538 colleges completed (0% complete) ─
+
+2026-12-21 14:21:01 - INFO - ......................................................................
+
+2026-12-21 14:21:01 - INFO - 
+
+2026-12-21 14:21:01 - INFO - --------------------------------------------------
+
+2026-12-21 14:21:01 - INFO -   [10/1538] Lal Bahadur Shastri College of Education (@lbs.pg.college.jaipur)
+
+2026-12-21 14:21:01 - INFO -   ⏳ Waiting 90s before next college...
+
+2026-12-21 14:22:41 - INFO -   👤 @lbs.pg.college.jaipur — already following / requested
+
+2026-12-21 14:22:52 - INFO -   📜 Loading posts: 1 collected (need 6)
+
+2026-12-21 14:22:59 - INFO -   📜 Loading posts: 1 collected (need 6)
+
+2026-12-21 14:23:12 - INFO -   📜 Loading posts: 1 collected (need 6)
+
+2026-12-21 14:23:12 - INFO -   📜 No new posts after 3 scrolls — end of grid
+
+2026-12-21 14:23:12 - INFO -   🖼️  Post #1 (attempt 1/1): https://www.instagram.com/lbs.pg.college.jaipur/p/Ch4cs4Uqsi-/
+
+2026-12-21 14:23:37 - INFO -   📰 Caption: (not found)
+
+2026-12-21 14:23:37 - INFO -   🗨️  1 other comment(s) read for context: LBS College
+
+2026-12-21 14:23:37 - INFO -   👍 @lbs.pg.college.jaipur post #1 already liked
+
+2026-12-21 14:23:40 - INFO -   🎯 Comment plan: Feedback and suggestions / Invite ideas from the academic community | opening=question subject=students PlacementHub=direct closing=no_cta ask=suggest
+
+2026-12-21 14:23:40 - INFO - DeepSeek key selected: deepseek_key.json model=deepseek-chat
+
+2026-12-21 14:23:40 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-21 14:23:41 - INFO -   AI Usage (Cumulative): 2/2 Successful
+
+2026-12-21 14:23:41 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: deepseek_key.json
+
+2026-12-21 14:23:41 - INFO -   ✅ Comment approved (attempt 1)
+
+2026-12-21 14:23:41 - INFO -   📝 Comment (source: deepseek_key.json, style: Feedback and suggestions):
+What does a student really need before stepping into a workplace — confidence in their ideas, or practice at defending them? Both grow when students get to work on real problems, and that's where we'd love the academic community's input.
+
+PlacementHub is running the Inter-College Business Case Competition 2026, completely free, open to UG/PG students across all disciplines, with cash prizes up to ₹5,000 and only 10 colleges selected first-come, first-served. TPOs can connect with PlacementHub to get their institution involved, and we'd welcome your suggestions on features that would make it more useful for students and placement teams.
+
+🌐 Website: https://placementhub.online
+📩 Contact: support@placementhub.online
+📩 Contact: placementhubsupport@gmail.com
+
+2026-12-21 14:23:41 - INFO -   💬 Posting comment 'What does a student really need before stepping into a workplace — confidence in...' on @lbs.pg.college.jaipur post #1
+
+2026-12-21 14:25:26 - INFO -   ✓ Clicked Post button
+
+2026-12-21 14:25:26 - INFO -   ✅ Comment posted on @lbs.pg.college.jaipur post #1
+
+2026-12-21 14:25:26 - INFO -   ⏳ Staying on this screen for 5s
+
+2026-12-21 14:25:31 - INFO -   🔗 Comment link: https://www.instagram.com/lbs.pg.college.jaipur/p/Ch4cs4Uqsi-/
+
+2026-12-21 14:25:34 - INFO - 
+
+2026-12-21 14:25:34 - INFO - ......................................................................
+
+2026-12-21 14:25:34 - INFO - ─────── 📊  PROGRESS: 10/1538 colleges completed (0% complete) ────────
+
+2026-12-21 14:25:34 - INFO - ......................................................................
+
+2026-12-21 14:25:34 - INFO - 
+
+2026-12-21 14:25:34 - INFO - 
+
+2026-12-21 14:25:34 - INFO - ......................................................................
+
+2026-12-21 14:25:34 - INFO -  📊  PROGRESS [College Loop]: 10/1538 colleges completed (0% complete) 
+
+2026-12-21 14:25:34 - INFO - ......................................................................
+
+2026-12-21 14:25:34 - INFO - 
+
+2026-12-21 14:25:34 - INFO - --------------------------------------------------
+
+2026-12-21 14:25:34 - INFO -   [11/1538] New Age College of Education (@the_new_age_school_pune)
+
+2026-12-21 14:25:34 - INFO -   ⏳ Waiting 73s before next college...
+
+2026-12-21 14:26:57 - INFO -   👤 @the_new_age_school_pune — already following / requested
+
+2026-12-21 14:26:57 - INFO -   🖼️  Post #6 (attempt 1/3): https://www.instagram.com/the_new_age_school_pune/reel/DYZg7ytMMfT/
+
+2026-12-21 14:27:15 - INFO -   📰 Caption: Every classroom has a purpose. Every corner inspires a discovery. 
+
+At The New Age School (TNASP), we know that a classroom isn’t just four walls, it’...
+
+2026-12-21 14:27:15 - INFO -   🗨️  1 other comment(s) read for context: K. E. Society's The New Age School, Pune
+
+2026-12-21 14:27:15 - INFO -   👍 Clicking Like on @the_new_age_school_pune post #6...
+
+2026-12-21 14:27:22 - INFO -   ✅ Like confirmed
+
+2026-12-21 14:27:25 - INFO -   🎯 Comment plan: Industry opportunities / Industry–academia collaboration | opening=insight subject=skills PlacementHub=subtle closing=invite_explore ask=-
+
+2026-12-21 14:27:25 - INFO - DeepSeek key selected: deepseek_key.json model=deepseek-chat
+
+2026-12-21 14:27:25 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-21 14:27:26 - INFO -   AI Usage (Cumulative): 3/3 Successful
+
+2026-12-21 14:27:26 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: deepseek_key.json
+
+2026-12-21 14:27:26 - WARNING -   ↳ Rejected draft (mentions PlacementHub 2 times (should be one subtle mention)): Spaces designed around exploration and comfort shape how children learn to think for themselves, and that early confidence often carries into how they approach ...
+
+2026-12-21 14:27:26 - INFO - DeepSeek key selected: deepseek_key.json model=deepseek-chat
+
+2026-12-21 14:27:26 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-21 14:27:27 - INFO -   AI Usage (Cumulative): 4/4 Successful
+
+2026-12-21 14:27:27 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: deepseek_key.json
+
+2026-12-21 14:27:27 - INFO -   ✅ Comment approved (attempt 2)
+
+2026-12-21 14:27:27 - INFO -   📝 Comment (source: deepseek_key.json, style: Industry opportunities):
+Spaces designed around curiosity and collaboration shape how children learn to think for themselves — and that instinct for exploration is exactly what employers look for later on.
+
+Practical exposure to real-world problem-solving is where that foundation meets career readiness, which is why at PlacementHub we're running the Inter-College Business Case Competition 2026 — completely free, open to UG/PG students across all disciplines, with cash prizes up to ₹5,000 and only 10 colleges selected first-come, first-served. TPOs are welcome to connect with us to get their institution involved, and students and placement teams can explore.
+
+🌐 Website: https://placementhub.online
+📩 Contact: support@placementhub.online
+📩 Contact: placementhubsupport@gmail.com
+
+2026-12-21 14:27:27 - INFO -   ⏳ Human pace: waiting 111s before next action (comment)...
+
+2026-12-21 14:29:18 - INFO -   💬 Posting comment 'Spaces designed around curiosity and collaboration shape how children learn to t...' on @the_new_age_school_pune post #6
+
+2026-12-21 14:31:00 - INFO -   ✓ Clicked Post button
+
+2026-12-21 14:31:00 - INFO -   ✅ Comment posted on @the_new_age_school_pune post #6
+
+2026-12-21 14:31:00 - INFO -   ⏳ Staying on this screen for 5s
+
+2026-12-21 14:31:06 - INFO -   🔗 Comment link: https://www.instagram.com/the_new_age_school_pune/reel/DYZg7ytMMfT/
+
+2026-12-21 14:31:09 - INFO - 
+
+2026-12-21 14:31:09 - INFO - ......................................................................
+
+2026-12-21 14:31:09 - INFO - ─────── 📊  PROGRESS: 11/1538 colleges completed (0% complete) ────────
+
+2026-12-21 14:31:09 - INFO - ......................................................................
+
+2026-12-21 14:31:09 - INFO - 
+
+2026-12-21 14:31:09 - INFO - 
+
+2026-12-21 14:31:09 - INFO - ......................................................................
+
+2026-12-21 14:31:09 - INFO -  📊  PROGRESS [College Loop]: 11/1538 colleges completed (0% complete) 
+
+2026-12-21 14:31:09 - INFO - ......................................................................
+
+2026-12-21 14:31:09 - INFO - 
+
+2026-12-21 14:31:09 - INFO - --------------------------------------------------
+
+2026-12-21 14:31:09 - INFO -   [12/1538] New Age Degree College (@dg_degreecollege)
+
+2026-12-21 14:31:09 - INFO -   ⏳ Waiting 121s before next college...
+
+2026-12-21 14:33:21 - INFO -   👤 @dg_degreecollege — already following / requested
+
+2026-12-21 14:33:21 - INFO -   🖼️  Post #1 (attempt 1/3): https://www.instagram.com/dg_degreecollege/reel/DJtEl3CtMGi/
+
+2026-12-21 14:33:47 - INFO -   📰 Caption: Still confused about what to study after 10th or 12th? 🤯
+
+Not sure which stream or course will actually shape your future?
+
+At DGET's Degree College, ...
+
+2026-12-21 14:33:47 - INFO -   🗨️  3 other comment(s) read for context: Original audio | College after I leave🙌🏻 | Best Wishes
+
+2026-12-21 14:33:47 - INFO -   👍 @dg_degreecollege post #1 already liked
+
+2026-12-21 14:33:51 - INFO -   🎯 Comment plan: Institutional collaboration / Collaboration with Training & Placement Officers | opening=observation subject=placements PlacementHub=subtle closing=no_cta ask=suggest
+
+2026-12-21 14:33:51 - INFO - DeepSeek key selected: deepseek_key.json model=deepseek-chat
+
+2026-12-21 14:33:51 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-21 14:33:52 - INFO -   AI Usage (Cumulative): 5/5 Successful
+
+2026-12-21 14:33:52 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: deepseek_key.json
+
+2026-12-21 14:33:52 - WARNING -   ↳ Rejected draft (too long (105 words)): Clarity at the school-leaving stage matters more than most people admit, and the range of paths on offer here speaks to how many directions a student can genuin...
+
+2026-12-21 14:33:52 - INFO - DeepSeek key selected: deepseek_key.json model=deepseek-chat
+
+2026-12-21 14:33:52 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-21 14:33:54 - INFO -   AI Usage (Cumulative): 6/6 Successful
+
+2026-12-21 14:33:54 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: deepseek_key.json
+
+2026-12-21 14:33:54 - INFO -   ✅ Comment approved (attempt 2)
+
+2026-12-21 14:33:54 - INFO -   📝 Comment (source: deepseek_key.json, style: Institutional collaboration):
+Guiding students toward the right course is one thing; helping them see where it leads is another. Placement teams sit at that junction every day, translating years of study into real career direction.
+
+That's the perspective we're building around at PlacementHub through our Inter-College Business Case Competition 2026 — free to enter, open to UG/PG students across all disciplines, with cash prizes up to ₹5,000 and just 10 colleges selected first-come, first-served. TPOs are welcome to connect, and we'd value your suggestions on what would make it genuinely useful for students and placement teams.
+
+🌐 Website: https://placementhub.online
+📩 Contact: support@placementhub.online
+📩 Contact: placementhubsupport@gmail.com
+
+2026-12-21 14:33:54 - INFO -   💬 Posting comment 'Guiding students toward the right course is one thing; helping them see where it...' on @dg_degreecollege post #1
+
+2026-12-21 14:35:31 - INFO -   ✓ Clicked Post button
+
+2026-12-21 14:35:31 - INFO -   ✅ Comment posted on @dg_degreecollege post #1
+
+2026-12-21 14:35:31 - INFO -   ⏳ Staying on this screen for 5s
+
+2026-12-21 14:35:36 - INFO -   🔗 Comment link: https://www.instagram.com/dg_degreecollege/reel/DJtEl3CtMGi/
+
+2026-12-21 14:35:40 - INFO - 
+
+2026-12-21 14:35:40 - INFO - ......................................................................
+
+2026-12-21 14:35:40 - INFO - ─────── 📊  PROGRESS: 12/1538 colleges completed (0% complete) ────────
+
+2026-12-21 14:35:40 - INFO - ......................................................................
+
+2026-12-21 14:35:40 - INFO - 
+
+2026-12-21 14:35:40 - INFO - 
+
+2026-12-21 14:35:40 - INFO - ......................................................................
+
+2026-12-21 14:35:40 - INFO -  📊  PROGRESS [College Loop]: 12/1538 colleges completed (0% complete) 
+
+2026-12-21 14:35:40 - INFO - ......................................................................
+
+2026-12-21 14:35:40 - INFO - 
+
+2026-12-21 14:35:40 - INFO - --------------------------------------------------
+
+2026-12-21 14:35:40 - INFO -   [13/1538] Govt. Degree College Tangdar Kupwara, Kashmir (@gdc_tangdhar)
+
+2026-12-21 14:35:40 - INFO -   ⏳ Waiting 88s before next college...
+
+2026-12-21 14:37:22 - INFO -   👤 @gdc_tangdhar — already following / requested
+
+2026-12-21 14:37:22 - INFO -   🖼️  Post #6 (attempt 1/3): https://www.instagram.com/gdc_tangdhar/reel/Db6FkwWJgai/
+
+2026-12-21 14:37:47 - INFO -   📰 Caption: Jana Gana Mana Echoes at LoC as Hundreds Join Tiranga Rally in Teetwal.
+
+2026-12-21 14:37:47 - INFO -   🗨️  1 other comment(s) read for context: Kandi Bala, Jammu And Kashmir, India
+
+2026-12-21 14:37:47 - INFO -   👍 Clicking Like on @gdc_tangdhar post #6...
+
+2026-12-21 14:37:52 - INFO -   ✅ Like confirmed
+
+2026-12-21 14:37:55 - INFO -   🎯 Comment plan: Student registrations / Community of participating colleges | opening=observation subject=students PlacementHub=direct closing=invite_explore ask=share
+
+2026-12-21 14:37:55 - INFO - DeepSeek key selected: deepseek_key.json model=deepseek-chat
+
+2026-12-21 14:37:55 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-21 14:37:56 - INFO -   AI Usage (Cumulative): 7/7 Successful
+
+2026-12-21 14:37:56 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: deepseek_key.json
+
+2026-12-21 14:37:56 - INFO -   ✅ Comment approved (attempt 1)
+
+2026-12-21 14:37:56 - INFO -   📝 Comment (source: deepseek_key.json, style: Student registrations):
+A rally like this shows how much energy students bring when they feel part of something larger than themselves — the same energy that carries into classrooms, campuses and careers.
+
+That spirit deserves a practical outlet, which is why PlacementHub is running the Inter-College Business Case Competition 2026 — completely free, open to UG/PG students across all disciplines, with cash prizes up to ₹5,000 and only 10 colleges selected first-come, first-served. Placement teams can connect with PlacementHub to get their institution involved, and we'd love for you to introduce it to your students so they can register and explore.
+
+🌐 Website: https://placementhub.online
+📩 Contact: support@placementhub.online
+📩 Contact: placementhubsupport@gmail.com
+
+2026-12-21 14:37:56 - INFO -   ⏳ Human pace: waiting 115s before next action (comment)...
+
+2026-12-21 14:39:51 - INFO -   💬 Posting comment 'A rally like this shows how much energy students bring when they feel part of so...' on @gdc_tangdhar post #6
+
+2026-12-21 14:41:36 - INFO -   ✓ Clicked Post button
+
+2026-12-21 14:41:36 - INFO -   ✅ Comment posted on @gdc_tangdhar post #6
+
+2026-12-21 14:41:36 - INFO -   ⏳ Staying on this screen for 5s
+
+2026-12-21 14:41:41 - INFO -   🔗 Comment link: https://www.instagram.com/gdc_tangdhar/reel/Db6FkwWJgai/
+
+2026-12-21 14:41:45 - INFO - 
+
+2026-12-21 14:41:45 - INFO - ......................................................................
+
+2026-12-21 14:41:45 - INFO - ─────── 📊  PROGRESS: 13/1538 colleges completed (0% complete) ────────
+
+2026-12-21 14:41:45 - INFO - ......................................................................
+
+2026-12-21 14:41:45 - INFO - 
+
+2026-12-21 14:41:45 - INFO - 
+
+2026-12-21 14:41:45 - INFO - ......................................................................
+
+2026-12-21 14:41:45 - INFO -  📊  PROGRESS [College Loop]: 13/1538 colleges completed (0% complete) 
+
+2026-12-21 14:41:45 - INFO - ......................................................................
+
+2026-12-21 14:41:45 - INFO - 
+
+2026-12-21 14:41:45 - INFO - --------------------------------------------------
+
+2026-12-21 14:41:45 - INFO -   [14/1538] Himalayan College of Education (@himalayacollege)
+
+2026-12-21 14:41:45 - INFO -   ⏳ Waiting 147s before next college...
+
+2026-12-21 14:44:23 - INFO -   👤 @himalayacollege — already following / requested
+
+2026-12-21 14:44:23 - INFO -   🖼️  Post #2 (attempt 1/3): https://www.instagram.com/himalayacollege/p/CtPCZgnJcCr/
+
+2026-12-21 14:44:41 - INFO -   📰 Caption: Students of  #BBS #BASW attending the seminar on Climate Justice organized by #NepalMailaEkataSamaj from 5th June to 8th of June 2023. #FundOurFuture ...
+
+2026-12-21 14:44:41 - INFO -   🗨️  1 other comment(s) read for context: 👍🏾👍🏾
+
+2026-12-21 14:44:41 - INFO -   👍 Clicking Like on @himalayacollege post #2...
+
+2026-12-21 14:44:48 - INFO -   ✅ Like confirmed
+
+2026-12-21 14:44:50 - INFO -   🎯 Comment plan: Contextual engagement with the college's post / Observational / contextual | opening=insight subject=faculty PlacementHub=none closing=student_encouragement ask=-
+
+2026-12-21 14:44:50 - INFO - DeepSeek key selected: deepseek_key.json model=deepseek-chat
+
+2026-12-21 14:44:50 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-21 14:44:51 - INFO -   AI Usage (Cumulative): 8/8 Successful
+
+2026-12-21 14:44:51 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: deepseek_key.json
+
+2026-12-21 14:44:51 - WARNING -   ↳ Rejected draft (mentions PlacementHub although this comment must not): Four days spent unpacking climate justice gives students something a textbook can't — the habit of questioning systems and arguing for change with evidence.
+
+Th...
+
+2026-12-21 14:44:51 - INFO - DeepSeek key selected: deepseek_key.json model=deepseek-chat
+
+2026-12-21 14:44:51 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-21 14:44:52 - INFO -   AI Usage (Cumulative): 9/9 Successful
+
+2026-12-21 14:44:52 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: deepseek_key.json
+
+2026-12-21 14:44:52 - WARNING -   ↳ Rejected draft (too long (103 words)): Four days spent on climate justice gives students more than notes — it shows them how policy, community and enterprise intersect in the real world. The educator...
+
+2026-12-21 14:44:52 - INFO - DeepSeek key selected: deepseek_key.json model=deepseek-chat
+
+2026-12-21 14:44:52 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-21 14:44:53 - INFO -   AI Usage (Cumulative): 10/10 Successful
+
+2026-12-21 14:44:53 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: deepseek_key.json
+
+2026-12-21 14:44:53 - WARNING -   ↳ Rejected draft (mentions PlacementHub although this comment must not): Seminars on climate justice give students a way to see how classroom learning connects to real-world problems, and the educators guiding those discussions shape...
+
+2026-12-21 14:44:53 - WARNING -   ⚠️  Using static fallback comment for style 'Contextual engagement with the college's post'
+
+2026-12-21 14:44:53 - INFO -   📝 Comment (source: fallback, style: Contextual engagement with the college's post):
+Worth sharing with your students — the PlacementHub Inter-College Business Case Competition 2026 is free and open to all UG/PG disciplines, with cash prizes up to ₹5,000. Only 10 colleges selected, first-come first-served. TPOs, reach out to PlacementHub to take part!
+
+🌐 Website: https://placementhub.online
+📩 Contact: support@placementhub.online
+📩 Contact: placementhubsupport@gmail.com
+
+2026-12-21 14:44:53 - INFO -   ⏳ Human pace: waiting 69s before next action (comment)...
+
+2026-12-21 14:46:01 - INFO -   💬 Posting comment 'Worth sharing with your students — the PlacementHub Inter-College Business Case ...' on @himalayacollege post #2
+
+2026-12-21 14:47:00 - INFO -   ✓ Clicked Post button
+
+2026-12-21 14:47:00 - INFO -   ✅ Comment posted on @himalayacollege post #2
+
+2026-12-21 14:47:00 - INFO -   ⏳ Staying on this screen for 5s
+
+2026-12-21 14:47:05 - INFO -   🔗 Comment link: https://www.instagram.com/himalayacollege/p/CtPCZgnJcCr/
+
+2026-12-21 14:47:08 - INFO - 
+
+2026-12-21 14:47:08 - INFO - ......................................................................
+
+2026-12-21 14:47:08 - INFO - ─────── 📊  PROGRESS: 14/1538 colleges completed (0% complete) ────────
+
+2026-12-21 14:47:08 - INFO - ......................................................................
+
+2026-12-21 14:47:08 - INFO - 
+
+2026-12-21 14:47:08 - INFO -   🎯 Reached 6 comments — stopping run
+
+2026-12-21 14:47:08 - INFO -   🎓 College comments done — commented: 6, liked: 4
+
+2026-12-21 14:47:08 - INFO -   ⏭ Skipped: comments limited: 4, no posts: 4
+
+2026-12-21 14:47:08 - INFO - 🧹 Cleaning up and closing browser...
+
+2026-12-21 14:47:09 - INFO - ✓ Selenium session closed
+
+2026-12-21 14:47:09 - INFO - ✓ Browser closed
+
+2026-12-21 14:47:09 - INFO - 
+============================================================
+       INSTAGRAM COLLEGE COMMENTS EXECUTION SUMMARY
+============================================================
+ Browser                 : Firefox (PlacementHub / jain35)
+ Login Status            : Logged in as @jain35
+ Comment AI Usage        : 10/10 Successful
+ Captchas / Human Checks : 0 (solved manually)
+ Input CSV               : college_instagram_handles.csv
+ Target Comments / Run   : 6
+ Colleges Visited        : 14
+ Comments Posted         : 6
+ Posts Liked             : 4
+ Comment Variants Used   : 6
+ Comment Styles Used     : Institutional collaboration: 2, Feedback and suggestions: 1, Industry opportunities: 1, Student registrations: 1, Contextual engagement with the college's post: 1
+ Colleges Skipped        : comments limited: 4, no posts: 4
+ Handles Not Found       : none  (fix in the input CSV)
+============================================================
+ COLLEGE DETAILS:
+   1. Priyadarsini Institute of Pharmaceutical Science (@pipsr_kasegaon) [skipped — comments limited]
+   2. Mother Degree College (@mtdc.official) [skipped — comments limited]
+   3. Swathi College of Pharmacy (@swathicollegeofpharmacy9n) [skipped — comments limited]
+   4. Bikali College (@_bikali_college_shoutout_) [skipped — no posts]
+   5. Tezpur College (@tezpur__college) [skipped — no posts]
+   6. St. Xavier's College (@st._xaviers_college) [skipped — no posts]
+   7. Vaish College of Law (@vaishcollegeoflaw2010) [skipped — comments limited]
+   8. Shaheed Bhagat Singh College of Education, Kalanwali (@sbsc_du) [skipped — no posts]
+   9. Trikuta College of Education (@trikutacollegeofeducation) [commented + liked]
+      Post: https://www.instagram.com/trikutacollegeofeducation/p/Dg972y9Esib/  (comment via deepseek_key.json, style: Institutional collaboration)
+   10. Lal Bahadur Shastri College of Education (@lbs.pg.college.jaipur) [commented]
+      Post: https://www.instagram.com/lbs.pg.college.jaipur/p/Ch4cs4Uqsi-/  (comment via deepseek_key.json, style: Feedback and suggestions)
+   11. New Age College of Education (@the_new_age_school_pune) [commented + liked]
+      Post: https://www.instagram.com/the_new_age_school_pune/reel/DYZg7ytMMfT/  (comment via deepseek_key.json, style: Industry opportunities)
+   12. New Age Degree College (@dg_degreecollege) [commented]
+      Post: https://www.instagram.com/dg_degreecollege/reel/DJtEl3CtMGi/  (comment via deepseek_key.json, style: Institutional collaboration)
+   13. Govt. Degree College Tangdar Kupwara, Kashmir (@gdc_tangdhar) [commented + liked]
+      Post: https://www.instagram.com/gdc_tangdhar/reel/Db6FkwWJgai/  (comment via deepseek_key.json, style: Student registrations)
+   14. Himalayan College of Education (@himalayacollege) [commented + liked]
+      Post: https://www.instagram.com/himalayacollege/p/CtPCZgnJcCr/  (comment via fallback, style: Contextual engagement with the college's post)
+============================================================
+ COMMENT VARIANTS POSTED:
+
+ --- Variant 1 (Institutional collaboration) ---
+Observing real classrooms gives student-teachers a sense of how learning actually happens, which is the kind of practical grounding that stays with them long after the visit.
+
+That same exposure to real settings is what strengthens career readiness, and at PlacementHub we're trying to support it through the Inter-College Business Case Competition 2026 — completely free, open to UG/PG students across all disciplines, with cash prizes up to ₹5,000 and only 10 colleges selected first-come, first-served. TPOs are welcome to connect with us to get their institution involved.
+
+ --- Variant 2 (Feedback and suggestions) ---
+What does a student really need before stepping into a workplace — confidence in their ideas, or practice at defending them? Both grow when students get to work on real problems, and that's where we'd love the academic community's input.
+
+PlacementHub is running the Inter-College Business Case Competition 2026, completely free, open to UG/PG students across all disciplines, with cash prizes up to ₹5,000 and only 10 colleges selected first-come, first-served. TPOs can connect with PlacementHub to get their institution involved, and we'd welcome your suggestions on features that would make it more useful for students and placement teams.
+
+ --- Variant 3 (Industry opportunities) ---
+Spaces designed around curiosity and collaboration shape how children learn to think for themselves — and that instinct for exploration is exactly what employers look for later on.
+
+Practical exposure to real-world problem-solving is where that foundation meets career readiness, which is why at PlacementHub we're running the Inter-College Business Case Competition 2026 — completely free, open to UG/PG students across all disciplines, with cash prizes up to ₹5,000 and only 10 colleges selected first-come, first-served. TPOs are welcome to connect with us to get their institution involved, and students and placement teams can explore.
+
+ --- Variant 4 (Institutional collaboration) ---
+Guiding students toward the right course is one thing; helping them see where it leads is another. Placement teams sit at that junction every day, translating years of study into real career direction.
+
+That's the perspective we're building around at PlacementHub through our Inter-College Business Case Competition 2026 — free to enter, open to UG/PG students across all disciplines, with cash prizes up to ₹5,000 and just 10 colleges selected first-come, first-served. TPOs are welcome to connect, and we'd value your suggestions on what would make it genuinely useful for students and placement teams.
+
+ --- Variant 5 (Student registrations) ---
+A rally like this shows how much energy students bring when they feel part of something larger than themselves — the same energy that carries into classrooms, campuses and careers.
+
+That spirit deserves a practical outlet, which is why PlacementHub is running the Inter-College Business Case Competition 2026 — completely free, open to UG/PG students across all disciplines, with cash prizes up to ₹5,000 and only 10 colleges selected first-come, first-served. Placement teams can connect with PlacementHub to get their institution involved, and we'd love for you to introduce it to your students so they can register and explore.
+
+ --- Variant 6 (Contextual engagement with the college's post) ---
+Worth sharing with your students — the PlacementHub Inter-College Business Case Competition 2026 is free and open to all UG/PG disciplines, with cash prizes up to ₹5,000. Only 10 colleges selected, first-come first-served. TPOs, reach out to PlacementHub to take part!
+
+🌐 Website: https://placementhub.online
+📩 Contact: support@placementhub.online
+📩 Contact: placementhubsupport@gmail.com
+============================================================
+
+
+Closing this project's Firefox window...
+
+Python exit code: 0  (0 ok, 1 error, 2 stopped by an Instagram block, 3 block cool-down still active)
+Finished at 2026-12-21 14:47:10
+Full log: /Volumes/Seagate/Claudes/Instagram_College_Comments/logs_and_reports/launcher_placementhub_20261221_140503.log

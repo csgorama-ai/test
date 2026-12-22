@@ -1,0 +1,653 @@
+College competition comments - Internsafar account (Brave, port 9227)
+PROJECT_ROOT=/Volumes/Seagate/Claudes/Instagram_College_Comments
+PROFILE_DIR=/Users/sandeepjain/Downloads/Claudes/Instagram_Internsafar/brave_profile  (Marionette port 9227)
+LAUNCH_LOG=/Volumes/Seagate/Claudes/Instagram_College_Comments/logs_and_reports/launcher_internsafar_competition_20261221_200341.log
+Started at 2026-12-21 20:03:41
+Closing any leftover Brave using this Instagram profile (e.g. the login window)...
+Running Python script (it opens Brave on this profile and attaches via remote debugging)...
+2026-12-21 20:03:45 - INFO - 
+============================================================
+
+2026-12-21 20:03:45 - INFO - 🚀 RUNNING: Instagram College Comments (PlacementHub Inter-College Business Case Competition 2026) — Brave (Internsafar)
+
+2026-12-21 20:03:45 - INFO - ============================================================
+
+2026-12-21 20:03:45 - INFO -   📝 Log file: /Volumes/Seagate/Claudes/Instagram_College_Comments/campaigns/placementhub_bcc_2026/logs_and_reports/college_comments_edge_20261221_200345.log
+
+2026-12-21 20:03:45 - INFO -   ⚙️  Settings: /Volumes/Seagate/Claudes/Instagram_College_Comments/campaigns/placementhub_bcc_2026/campaign.json
+
+2026-12-21 20:03:46 - INFO -   ⚙️  Input CSV: /Volumes/Seagate/Claudes/Instagram_College_Comments/college_instagram_handles.csv | comments per run: 7
+
+2026-12-21 20:03:46 - INFO -   AI provider : DeepSeek (deepseek-chat) — deepseek_key.json (priority)
+
+2026-12-21 20:03:46 - INFO -   AI fallback : HeyRoute (gpt-5.6-sol) — heyroute.json
+
+2026-12-21 20:03:46 - INFO -   AI fallback : NVIDIA NIM (meta/llama-3.2-11b-vision-instruct)
+
+2026-12-21 20:03:46 - INFO -   Keys folder : /Volumes/Seagate/Claudes/shared/nvidia keys2
+
+2026-12-21 20:03:46 - INFO -   Keys pool   : 32 file(s) — key-01.json, key-02.json, key-03.json, key-04.json, key-05.json, key-06.json, key-07.json, key-08.json, key-09.json, key-10.json, key-11.json, key-12.json, key-13.json, key-14.json, key-15.json, key-16.json, key-17.json, key-18.json, key-19.json, key-20.json, key-21.json, key-22.json, key-23.json, key-24.json, key-25.json, key-26.json, key-27.json, key-28.json, key-29.json, key-30.json, key-31.json, key-32.json
+
+2026-12-21 20:03:46 - INFO -   📄 Loaded 2048 college handle(s) from /Volumes/Seagate/Claudes/Instagram_College_Comments/college_instagram_handles.csv
+
+2026-12-21 20:03:46 - INFO -   📄 Rows filtered out — not primary: 2484, low match score: 204, duplicate handle: 126 (primary_handles_only=True, min_match_score=0.8)
+
+2026-12-21 20:03:46 - INFO -   ⏭ Skipping 423 college(s) commented in the last 36500 days
+
+2026-12-21 20:03:46 - INFO -   ⏭ Skipping 106 college(s) with no posts / private (checked in the last 7 days) / not found (last 90 days)
+
+2026-12-21 20:03:46 - INFO -   📋 Campaign 'PlacementHub Inter-College Business Case Competition 2026' — processing colleges in list order from the top (no shuffle)
+
+2026-12-21 20:03:46 - INFO - 
+
+2026-12-21 20:03:46 - INFO - ......................................................................
+
+2026-12-21 20:03:46 - INFO - ──────── 📊  PROGRESS: 0/1519 colleges completed (0% complete) ────────
+
+2026-12-21 20:03:46 - INFO - ......................................................................
+
+2026-12-21 20:03:46 - INFO - 
+
+2026-12-21 20:03:46 - INFO -   🚀 Launching Brave (Internsafar) with remote debugging on port 9227...
+
+
+DevTools listening on ws://127.0.0.1:9227/devtools/browser/73a90058-4dc1-44bc-b6eb-785c840d664b
+2026-12-21 20:03:50 - INFO -   ✅ Brave (Internsafar) remote debugging port is up
+
+[78920:32040458:1221/200353.388536:ERROR:base/process/process_mac.cc:45] task_policy_set TASK_CATEGORY_POLICY: (os/kern) invalid argument (4)
+[78920:32040458:1221/200353.388553:ERROR:base/process/process_mac.cc:90] task_policy_set TASK_SUPPRESSION_POLICY: (os/kern) invalid argument (4)
+[78920:32040458:1221/200357.682380:ERROR:base/process/process_mac.cc:45] task_policy_set TASK_CATEGORY_POLICY: (os/kern) invalid argument (4)
+[78920:32040458:1221/200357.682401:ERROR:base/process/process_mac.cc:90] task_policy_set TASK_SUPPRESSION_POLICY: (os/kern) invalid argument (4)
+2026-12-21 20:03:59 - INFO -   ✓ Attached to Brave (Internsafar) on port 9227
+
+2026-12-21 20:03:59 - INFO - 
+🔐 Verifying Instagram session...
+
+[78920:32040458:1221/200400.569273:ERROR:base/process/process_mac.cc:45] task_policy_set TASK_CATEGORY_POLICY: (os/kern) invalid argument (4)
+[78920:32040458:1221/200400.569331:ERROR:base/process/process_mac.cc:90] task_policy_set TASK_SUPPRESSION_POLICY: (os/kern) invalid argument (4)
+2026-12-21 20:04:03 - INFO -   ✓ Session OK — current page: https://www.instagram.com/
+
+2026-12-21 20:04:04 - INFO - 
+============================================================
+
+2026-12-21 20:04:04 - INFO - 🎓 Instagram College Comments
+
+2026-12-21 20:04:04 - INFO - ============================================================
+
+2026-12-21 20:04:04 - INFO -   ➕ Opening new tab for Instagram...
+
+2026-12-21 20:04:06 - INFO -   🌐 Navigating to Instagram home to warm up session...
+
+[79056:32042117:1221/200408.589947:ERROR:third_party/puffin/src/puffpatch.cc:122] Failed to create a temporary file for memory-mapping: Operation not permitted (1)
+[79056:32042117:1221/200408.622015:ERROR:third_party/puffin/src/puffpatch.cc:122] Failed to create a temporary file for memory-mapping: Operation not permitted (1)
+2026-12-21 20:04:18 - INFO - 
+
+2026-12-21 20:04:18 - INFO - ......................................................................
+
+2026-12-21 20:04:18 - INFO -  📊  PROGRESS [College Loop]: 0/1519 colleges completed (0% complete) ─
+
+2026-12-21 20:04:18 - INFO - ......................................................................
+
+2026-12-21 20:04:18 - INFO - 
+
+2026-12-21 20:04:18 - INFO - --------------------------------------------------
+
+2026-12-21 20:04:18 - INFO -   [1/1519] Annamacharya Institute of Technology & Sciences,Tirupati (@annamacharyaenggcollegetpt)
+
+2026-12-21 20:04:29 - INFO -   👤 @annamacharyaenggcollegetpt — already following / requested
+
+2026-12-21 20:04:30 - INFO -   🖼️  Post #6 (attempt 1/3): https://www.instagram.com/annamacharyaenggcollegetpt/reel/De14f11yYjL/
+
+2026-12-21 20:04:44 - INFO -   🔒 No comment box or comment icon on this post - comments are turned off
+
+2026-12-21 20:04:44 - INFO -   🔒 Comments limited on @annamacharyaenggcollegetpt post #6 — trying another post
+
+2026-12-21 20:04:44 - INFO -   🖼️  Post #2 (attempt 2/3): https://www.instagram.com/annamacharyaenggcollegetpt/reel/DhA4YgZSzMj/
+
+2026-12-21 20:04:56 - INFO -   🔒 No comment box or comment icon on this post - comments are turned off
+
+2026-12-21 20:04:56 - INFO -   🔒 Comments limited on @annamacharyaenggcollegetpt post #2 — trying another post
+
+2026-12-21 20:04:56 - WARNING -   🔒 @annamacharyaenggcollegetpt: comments limited on 2 posts — recording status (will retry next cycle after Follow)
+
+2026-12-21 20:04:56 - INFO - 
+
+2026-12-21 20:04:56 - INFO - ......................................................................
+
+2026-12-21 20:04:56 - INFO - ──────── 📊  PROGRESS: 1/1519 colleges completed (0% complete) ────────
+
+2026-12-21 20:04:56 - INFO - ......................................................................
+
+2026-12-21 20:04:56 - INFO - 
+
+2026-12-21 20:04:56 - INFO - 
+
+2026-12-21 20:04:56 - INFO - ......................................................................
+
+2026-12-21 20:04:56 - INFO -  📊  PROGRESS [College Loop]: 1/1519 colleges completed (0% complete) ─
+
+2026-12-21 20:04:56 - INFO - ......................................................................
+
+2026-12-21 20:04:56 - INFO - 
+
+2026-12-21 20:04:56 - INFO - --------------------------------------------------
+
+2026-12-21 20:04:56 - INFO -   [2/1519] Bhimavaram Institute of Engineering & Technology, Swamy Gnananadha Ashram Road, Pennada, Bhimavaram , PIN - 534243(CC-AP) (@biet.autonomous)
+
+2026-12-21 20:04:56 - INFO -   ⏳ Waiting 14s before next college...
+
+2026-12-21 20:05:21 - INFO -   👤 @biet.autonomous — already following / requested
+
+2026-12-21 20:05:21 - INFO -   🖼️  Post #5 (attempt 1/3): https://www.instagram.com/biet.autonomous/reel/DemHFaboAfZ/
+
+2026-12-21 20:05:32 - INFO -   🔒 Comments limited on @biet.autonomous post #5 — trying another post
+
+2026-12-21 20:05:32 - INFO -   🖼️  Post #4 (attempt 2/3): https://www.instagram.com/biet.autonomous/p/DfqdDIWozHF/
+
+2026-12-21 20:05:43 - INFO -   🔒 Comments limited on @biet.autonomous post #4 — trying another post
+
+2026-12-21 20:05:43 - WARNING -   🔒 @biet.autonomous: comments limited on 2 posts — recording status (will retry next cycle after Follow)
+
+2026-12-21 20:05:43 - INFO - 
+
+2026-12-21 20:05:43 - INFO - ......................................................................
+
+2026-12-21 20:05:43 - INFO - ──────── 📊  PROGRESS: 2/1519 colleges completed (0% complete) ────────
+
+2026-12-21 20:05:43 - INFO - ......................................................................
+
+2026-12-21 20:05:43 - INFO - 
+
+2026-12-21 20:05:43 - INFO - 
+
+2026-12-21 20:05:43 - INFO - ......................................................................
+
+2026-12-21 20:05:43 - INFO -  📊  PROGRESS [College Loop]: 2/1519 colleges completed (0% complete) ─
+
+2026-12-21 20:05:43 - INFO - ......................................................................
+
+2026-12-21 20:05:43 - INFO - 
+
+2026-12-21 20:05:43 - INFO - --------------------------------------------------
+
+2026-12-21 20:05:43 - INFO -   [3/1519] SRKR Engineering College (@srkr_engineering_college)
+
+2026-12-21 20:05:43 - INFO -   ⏳ Waiting 9s before next college...
+
+2026-12-21 20:06:03 - INFO -   👤 @srkr_engineering_college — already following / requested
+
+2026-12-21 20:06:04 - INFO -   🖼️  Post #5 (attempt 1/3): https://www.instagram.com/srkr_engineering_college/reel/Dg-ZgdZTf1e/
+
+2026-12-21 20:06:20 - INFO -   🔒 Comments limited on @srkr_engineering_college post #5 — trying another post
+
+2026-12-21 20:06:20 - INFO -   🖼️  Post #6 (attempt 2/3): https://www.instagram.com/srkr_engineering_college/p/Dg9q1zXIK86/
+
+2026-12-21 20:06:35 - INFO -   🔒 Comments limited on @srkr_engineering_college post #6 — trying another post
+
+2026-12-21 20:06:35 - WARNING -   🔒 @srkr_engineering_college: comments limited on 2 posts — recording status (will retry next cycle after Follow)
+
+2026-12-21 20:06:35 - INFO - 
+
+2026-12-21 20:06:35 - INFO - ......................................................................
+
+2026-12-21 20:06:35 - INFO - ──────── 📊  PROGRESS: 3/1519 colleges completed (0% complete) ────────
+
+2026-12-21 20:06:35 - INFO - ......................................................................
+
+2026-12-21 20:06:35 - INFO - 
+
+2026-12-21 20:06:35 - INFO - 
+
+2026-12-21 20:06:35 - INFO - ......................................................................
+
+2026-12-21 20:06:35 - INFO -  📊  PROGRESS [College Loop]: 3/1519 colleges completed (0% complete) ─
+
+2026-12-21 20:06:35 - INFO - ......................................................................
+
+2026-12-21 20:06:35 - INFO - 
+
+2026-12-21 20:06:35 - INFO - --------------------------------------------------
+
+2026-12-21 20:06:35 - INFO -   [4/1519] Bikali College (@_bikali_college_shoutout_)
+
+2026-12-21 20:06:35 - INFO -   ⏳ Waiting 15s before next college...
+
+2026-12-21 20:07:04 - INFO -   👤 @_bikali_college_shoutout_ — already following / requested
+
+2026-12-21 20:07:11 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 20:07:18 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 20:07:27 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 20:07:27 - INFO -   📜 No new posts after 3 scrolls — end of grid
+
+2026-12-21 20:07:27 - INFO -   🔄 No posts in grid (profile shows 112 posts) — reloading once...
+
+2026-12-21 20:07:46 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 20:08:01 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 20:08:09 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 20:08:09 - INFO -   📜 No new posts after 3 scrolls — end of grid
+
+2026-12-21 20:08:09 - WARNING -   ⚠️  Posts on @_bikali_college_shoutout_ did not load — skipping for this run only
+
+[78920:32040323:1221/200811.438769:ERROR:ui/compositor/compositor_animation_observer.cc:65] CompositorAnimationObserver is active for too long (61.4447s) location=StatusViewAnimation@chrome/browser/ui/views/status_bubble_views.cc:615
+2026-12-21 20:08:12 - INFO - 
+
+2026-12-21 20:08:12 - INFO - ......................................................................
+
+2026-12-21 20:08:12 - INFO - ──────── 📊  PROGRESS: 4/1519 colleges completed (0% complete) ────────
+
+2026-12-21 20:08:12 - INFO - ......................................................................
+
+2026-12-21 20:08:12 - INFO - 
+
+2026-12-21 20:08:12 - INFO - 
+
+2026-12-21 20:08:12 - INFO - ......................................................................
+
+2026-12-21 20:08:12 - INFO -  📊  PROGRESS [College Loop]: 4/1519 colleges completed (0% complete) ─
+
+2026-12-21 20:08:12 - INFO - ......................................................................
+
+2026-12-21 20:08:12 - INFO - 
+
+2026-12-21 20:08:12 - INFO - --------------------------------------------------
+
+2026-12-21 20:08:12 - INFO -   [5/1519] Tezpur College (@tezpur__college)
+
+2026-12-21 20:08:12 - INFO -   ⏳ Waiting 7s before next college...
+
+2026-12-21 20:08:31 - INFO -   👤 @tezpur__college — already following / requested
+
+2026-12-21 20:08:39 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 20:08:50 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 20:09:04 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 20:09:05 - INFO -   📜 No new posts after 3 scrolls — end of grid
+
+2026-12-21 20:09:05 - INFO -   🔄 No posts in grid (profile shows 745 posts) — reloading once...
+
+2026-12-21 20:09:24 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 20:09:35 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 20:09:47 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 20:09:47 - INFO -   📜 No new posts after 3 scrolls — end of grid
+
+2026-12-21 20:09:47 - WARNING -   ⚠️  Posts on @tezpur__college did not load — skipping for this run only
+
+2026-12-21 20:09:48 - INFO - 
+
+2026-12-21 20:09:48 - INFO - ......................................................................
+
+2026-12-21 20:09:48 - INFO - ──────── 📊  PROGRESS: 5/1519 colleges completed (0% complete) ────────
+
+2026-12-21 20:09:48 - INFO - ......................................................................
+
+2026-12-21 20:09:48 - INFO - 
+
+2026-12-21 20:09:48 - INFO - 
+
+2026-12-21 20:09:48 - INFO - ......................................................................
+
+2026-12-21 20:09:48 - INFO -  📊  PROGRESS [College Loop]: 5/1519 colleges completed (0% complete) ─
+
+2026-12-21 20:09:48 - INFO - ......................................................................
+
+2026-12-21 20:09:48 - INFO - 
+
+2026-12-21 20:09:48 - INFO - --------------------------------------------------
+
+2026-12-21 20:09:48 - INFO -   [6/1519] St. Xavier's College (@st._xaviers_college)
+
+2026-12-21 20:09:48 - INFO -   ⏳ Waiting 11s before next college...
+
+2026-12-21 20:10:10 - INFO -   👤 Following @st._xaviers_college...
+
+2026-12-21 20:10:14 - INFO -   ✓ Followed @st._xaviers_college
+
+2026-12-21 20:10:22 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 20:10:34 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 20:10:49 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 20:10:49 - INFO -   📜 No new posts after 3 scrolls — end of grid
+
+2026-12-21 20:10:50 - INFO -   🔄 No posts in grid (profile shows 190 posts) — reloading once...
+
+2026-12-21 20:11:06 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 20:11:14 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 20:11:21 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 20:11:21 - INFO -   📜 No new posts after 3 scrolls — end of grid
+
+2026-12-21 20:11:21 - WARNING -   ⚠️  Posts on @st._xaviers_college did not load — skipping for this run only
+
+2026-12-21 20:11:22 - INFO - 
+
+2026-12-21 20:11:22 - INFO - ......................................................................
+
+2026-12-21 20:11:22 - INFO - ──────── 📊  PROGRESS: 6/1519 colleges completed (0% complete) ────────
+
+2026-12-21 20:11:22 - INFO - ......................................................................
+
+2026-12-21 20:11:22 - INFO - 
+
+2026-12-21 20:11:22 - INFO - 
+
+2026-12-21 20:11:22 - INFO - ......................................................................
+
+2026-12-21 20:11:22 - INFO -  📊  PROGRESS [College Loop]: 6/1519 colleges completed (0% complete) ─
+
+2026-12-21 20:11:22 - INFO - ......................................................................
+
+2026-12-21 20:11:22 - INFO - 
+
+2026-12-21 20:11:22 - INFO - --------------------------------------------------
+
+2026-12-21 20:11:22 - INFO -   [7/1519] Shaheed Bhagat Singh College of Education, Kalanwali (@sbsc_du)
+
+2026-12-21 20:11:22 - INFO -   ⏳ Waiting 150s before next college...
+
+2026-12-21 20:14:04 - INFO -   👤 Following @sbsc_du...
+
+2026-12-21 20:14:11 - INFO -   ✓ Followed @sbsc_du
+
+2026-12-21 20:14:22 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 20:14:36 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 20:14:47 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 20:14:47 - INFO -   📜 No new posts after 3 scrolls — end of grid
+
+2026-12-21 20:14:47 - INFO -   🔄 No posts in grid (profile shows 1 posts) — reloading once...
+
+2026-12-21 20:15:05 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 20:15:18 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 20:15:28 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 20:15:29 - INFO -   📜 No new posts after 3 scrolls — end of grid
+
+2026-12-21 20:15:29 - WARNING -   ⚠️  Posts on @sbsc_du did not load — skipping for this run only
+
+2026-12-21 20:15:30 - INFO - 
+
+2026-12-21 20:15:30 - INFO - ......................................................................
+
+2026-12-21 20:15:30 - INFO - ──────── 📊  PROGRESS: 7/1519 colleges completed (0% complete) ────────
+
+2026-12-21 20:15:30 - INFO - ......................................................................
+
+2026-12-21 20:15:30 - INFO - 
+
+2026-12-21 20:15:30 - INFO - 
+
+2026-12-21 20:15:30 - INFO - ......................................................................
+
+2026-12-21 20:15:30 - INFO -  📊  PROGRESS [College Loop]: 7/1519 colleges completed (0% complete) ─
+
+2026-12-21 20:15:30 - INFO - ......................................................................
+
+2026-12-21 20:15:30 - INFO - 
+
+2026-12-21 20:15:30 - INFO - --------------------------------------------------
+
+2026-12-21 20:15:30 - INFO -   [8/1519] Ballari Institute of Technology & Management, BELLARY (@bitm.official)
+
+2026-12-21 20:15:30 - INFO -   ⏳ Waiting 66s before next college...
+
+2026-12-21 20:16:44 - INFO -   👤 Following @bitm.official...
+
+2026-12-21 20:16:48 - INFO -   ✓ Followed @bitm.official
+
+2026-12-21 20:17:04 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 20:17:12 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 20:17:23 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 20:17:24 - INFO -   📜 No new posts after 3 scrolls — end of grid
+
+2026-12-21 20:17:24 - INFO -   🔄 No posts in grid (profile shows 2 posts) — reloading once...
+
+2026-12-21 20:17:45 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 20:17:57 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 20:18:08 - INFO -   📜 Loading posts: 0 collected (need 6)
+
+2026-12-21 20:18:08 - INFO -   📜 No new posts after 3 scrolls — end of grid
+
+2026-12-21 20:18:08 - WARNING -   ⚠️  Posts on @bitm.official did not load — skipping for this run only
+
+2026-12-21 20:18:10 - INFO - 
+
+2026-12-21 20:18:10 - INFO - ......................................................................
+
+2026-12-21 20:18:10 - INFO - ──────── 📊  PROGRESS: 8/1519 colleges completed (0% complete) ────────
+
+2026-12-21 20:18:10 - INFO - ......................................................................
+
+2026-12-21 20:18:10 - INFO - 
+
+2026-12-21 20:18:10 - INFO - 
+
+2026-12-21 20:18:10 - INFO - ......................................................................
+
+2026-12-21 20:18:10 - INFO -  📊  PROGRESS [College Loop]: 8/1519 colleges completed (0% complete) ─
+
+2026-12-21 20:18:10 - INFO - ......................................................................
+
+2026-12-21 20:18:10 - INFO - 
+
+2026-12-21 20:18:10 - INFO - --------------------------------------------------
+
+2026-12-21 20:18:10 - INFO -   [9/1519] Maratha Mandals Arts and Commerce College, Khanapu (@mmdcknp)
+
+2026-12-21 20:18:10 - INFO -   ⏳ Waiting 130s before next college...
+
+2026-12-21 20:20:30 - INFO -   👤 Following @mmdcknp...
+
+2026-12-21 20:20:38 - INFO -   ✓ Followed @mmdcknp
+
+2026-12-21 20:20:40 - INFO -   🖼️  Post #5 (attempt 1/3): https://www.instagram.com/mmdcknp/reel/DXqWOCeErQU/
+
+2026-12-21 20:21:03 - INFO -   📰 Caption: Admission open for BA & B.Com 2026-27
+.
+.
+.
+.
+.
+#admissionopen #college #BA&B.Com
+
+2026-12-21 20:21:03 - INFO -   🗨️  1 other comment(s) read for context: Original audio
+
+2026-12-21 20:21:03 - INFO -   👍 Clicking Like on @mmdcknp post #5...
+
+2026-12-21 20:21:05 - INFO -   ⏳ Human pace: waiting 48s before next action (like)...
+
+2026-12-21 20:21:58 - INFO -   ⚠️ Like not confirmed
+
+2026-12-21 20:22:01 - INFO -   🎯 Comment plan: Contextual engagement with the college's post / Observational / contextual | opening=observation subject=skills PlacementHub=website closing=no_cta ask=-
+
+2026-12-21 20:22:01 - INFO - DeepSeek key selected: deepseek_key.json model=deepseek-chat
+
+2026-12-21 20:22:02 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-21 20:22:03 - INFO -   AI Usage (Cumulative): 1/1 Successful
+
+2026-12-21 20:22:03 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: deepseek_key.json
+
+2026-12-21 20:22:03 - WARNING -   ↳ Rejected draft (contains URL, email, hashtag or mention): Admissions opening for BA and B.Com programmes is a reminder of how many students are choosing their path early, and the groundwork laid in these years often sh...
+
+2026-12-21 20:22:03 - INFO - DeepSeek key selected: deepseek_key.json model=deepseek-chat
+
+2026-12-21 20:22:03 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-21 20:22:04 - INFO -   AI Usage (Cumulative): 2/2 Successful
+
+2026-12-21 20:22:04 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: deepseek_key.json
+
+2026-12-21 20:22:04 - WARNING -   ↳ Rejected draft (contains URL, email, hashtag or mention): Opening admissions for BA and B.Com programmes is a good moment to think about what students will carry into their first jobs — clear communication, comfort wit...
+
+2026-12-21 20:22:04 - INFO - DeepSeek key selected: deepseek_key.json model=deepseek-chat
+
+2026-12-21 20:22:04 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-21 20:22:05 - INFO -   AI Usage (Cumulative): 3/3 Successful
+
+2026-12-21 20:22:05 - INFO -   🤖 Draft comment via NVIDIA NIM — key file: deepseek_key.json
+
+2026-12-21 20:22:05 - WARNING -   ↳ Rejected draft (contains URL, email, hashtag or mention): Opening admissions for BA and B.Com programmes is a moment when students weigh what their degree will actually let them do — the practical, workplace-ready skil...
+
+2026-12-21 20:22:05 - WARNING -   ⚠️  Using static fallback comment for style 'Contextual engagement with the college's post'
+
+2026-12-21 20:22:05 - INFO -   📝 Comment (source: fallback, style: Contextual engagement with the college's post):
+Worth sharing with your students — the PlacementHub Inter-College Business Case Competition 2026 is free and open to all UG/PG disciplines, with cash prizes up to ₹5,000. Only 10 colleges selected, first-come first-served. TPOs, reach out to PlacementHub to take part!
+
+🌐 Website: https://placementhub.online
+📩 Contact: support@placementhub.online
+📩 Contact: placementhubsupport@gmail.com
+
+2026-12-21 20:22:05 - INFO -   ⏳ Human pace: waiting 54s before next action (comment)...
+
+2026-12-21 20:22:59 - INFO -   💬 Posting comment 'Worth sharing with your students — the PlacementHub Inter-College Business Case ...' on @mmdcknp post #5
+
+2026-12-21 20:23:56 - INFO -   ✓ Clicked Post button
+
+2026-12-21 20:23:59 - INFO -   ✅ Comment posted on @mmdcknp post #5
+
+2026-12-21 20:23:59 - INFO -   ⏳ Staying on this screen for 5s
+
+2026-12-21 20:24:05 - INFO -   🔗 Comment link: https://www.instagram.com/mmdcknp/reel/DXqWOCeErQU/
+
+2026-12-21 20:24:09 - INFO - 
+
+2026-12-21 20:24:09 - INFO - ......................................................................
+
+2026-12-21 20:24:09 - INFO - ──────── 📊  PROGRESS: 9/1519 colleges completed (0% complete) ────────
+
+2026-12-21 20:24:09 - INFO - ......................................................................
+
+2026-12-21 20:24:09 - INFO - 
+
+2026-12-21 20:24:09 - INFO - 
+
+2026-12-21 20:24:09 - INFO - ......................................................................
+
+2026-12-21 20:24:09 - INFO -  📊  PROGRESS [College Loop]: 9/1519 colleges completed (0% complete) ─
+
+2026-12-21 20:24:09 - INFO - ......................................................................
+
+2026-12-21 20:24:09 - INFO - 
+
+2026-12-21 20:24:09 - INFO - --------------------------------------------------
+
+2026-12-21 20:24:09 - INFO -   [10/1519] BHARATESH COLLEGE OF COMMERCE, BELGAUM (@bharateshpucollege)
+
+2026-12-21 20:24:09 - INFO -   ⏳ Waiting 73s before next college...
+
+2026-12-21 20:25:34 - INFO -   👤 Following @bharateshpucollege...
+
+2026-12-21 20:25:37 - INFO -   ✓ Followed @bharateshpucollege
+
+2026-12-21 20:25:39 - INFO -   🖼️  Post #1 (attempt 1/3): https://www.instagram.com/bharateshpucollege/p/DIVWZmDBgNw/
+
+2026-12-21 20:26:04 - INFO -   📰 Caption: Admissions Open 2025-26
+
+2026-12-21 20:26:04 - INFO -   🎬 No caption text or comments on @bharateshpucollege post #1 (e.g. video only) — writing a generic comment
+
+2026-12-21 20:26:04 - INFO -   👍 Clicking Like on @bharateshpucollege post #1...
+
+2026-12-21 20:26:06 - INFO -   ⏳ Human pace: waiting 81s before next action (like)...
+
+2026-12-21 20:27:28 - ERROR -   ❌ College comments task error: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+0   chromedriver                        0x0000000100c8bcc4 chromedriver + 3013828
+1   chromedriver                        0x0000000100fed9ac __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 147944
+2   chromedriver                        0x000000010101cd64 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 341408
+3   chromedriver                        0x00000001009c871c chromedriver + 116508
+4   chromedriver                        0x000000010103c608 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 470596
+5   chromedriver                        0x000000010103bff8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 469044
+6   chromedriver                        0x0000000100fcdb7c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 17336
+7   chromedriver                        0x0000000100fce0b0 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 18668
+8   chromedriver                        0x0000000100fce578 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 19892
+9   chromedriver                        0x0000000100c4bc74 chromedriver + 2751604
+10  chromedriver                        0x0000000100c5e030 chromedriver + 2826288
+11  chromedriver                        0x0000000100c439f4 chromedriver + 2718196
+12  chromedriver                        0x0000000100c5e8f8 chromedriver + 2828536
+13  chromedriver                        0x0000000100c370cc chromedriver + 2666700
+14  chromedriver                        0x0000000100fcd754 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 16272
+15  chromedriver                        0x00000001009c4bec chromedriver + 101356
+16  dyld                                0x00000001992b6b94 start + 6072
+
+
+2026-12-21 20:27:28 - INFO -   🎓 College comments done — commented: 1, liked: 0
+
+2026-12-21 20:27:28 - INFO -   ⏭ Skipped: comments limited: 3, no posts: 5
+
+2026-12-21 20:27:28 - INFO - 🧹 Cleaning up and closing browser...
+
+2026-12-21 20:27:28 - INFO - ✓ Selenium session closed
+
+2026-12-21 20:27:28 - INFO - ✓ Browser closed
+
+2026-12-21 20:27:28 - INFO - 
+============================================================
+       INSTAGRAM COLLEGE COMMENTS EXECUTION SUMMARY
+============================================================
+ Browser                 : Brave (Internsafar)
+ Login Status            : Logged in as @internsafar2026
+ Comment AI Usage        : 3/3 Successful
+ Captchas / Human Checks : 0 (solved manually)
+ Input CSV               : college_instagram_handles.csv
+ Target Comments / Run   : 7
+ Colleges Visited        : 9
+ Comments Posted         : 1
+ Posts Liked             : 0
+ Comment Variants Used   : 1
+ Comment Styles Used     : Contextual engagement with the college's post: 1
+ Colleges Skipped        : comments limited: 3, no posts: 5
+ Handles Not Found       : none  (fix in the input CSV)
+============================================================
+ COLLEGE DETAILS:
+   1. Annamacharya Institute of Technology & Sciences,Tirupati (@annamacharyaenggcollegetpt) [skipped — comments limited]
+   2. Bhimavaram Institute of Engineering & Technology, Swamy Gnananadha Ashram Road, Pennada, Bhimavaram , PIN - 534243(CC-AP) (@biet.autonomous) [skipped — comments limited]
+   3. SRKR Engineering College (@srkr_engineering_college) [skipped — comments limited]
+   4. Bikali College (@_bikali_college_shoutout_) [skipped — no posts]
+   5. Tezpur College (@tezpur__college) [skipped — no posts]
+   6. St. Xavier's College (@st._xaviers_college) [skipped — no posts]
+   7. Shaheed Bhagat Singh College of Education, Kalanwali (@sbsc_du) [skipped — no posts]
+   8. Ballari Institute of Technology & Management, BELLARY (@bitm.official) [skipped — no posts]
+   9. Maratha Mandals Arts and Commerce College, Khanapu (@mmdcknp) [commented]
+      Post: https://www.instagram.com/mmdcknp/reel/DXqWOCeErQU/  (comment via fallback, style: Contextual engagement with the college's post)
+============================================================
+ COMMENT VARIANTS POSTED:
+
+ --- Variant 1 (Contextual engagement with the college's post) ---
+Worth sharing with your students — the PlacementHub Inter-College Business Case Competition 2026 is free and open to all UG/PG disciplines, with cash prizes up to ₹5,000. Only 10 colleges selected, first-come first-served. TPOs, reach out to PlacementHub to take part!
+
+🌐 Website: https://placementhub.online
+📩 Contact: support@placementhub.online
+📩 Contact: placementhubsupport@gmail.com
+============================================================
+
+
+Closing this project's Brave window...
+
+Python exit code: 0  (0 ok, 1 error, 2 stopped by an Instagram block, 3 block cool-down still active)
+Finished at 2026-12-21 20:27:29
+Full log: /Volumes/Seagate/Claudes/Instagram_College_Comments/logs_and_reports/launcher_internsafar_competition_20261221_200341.log

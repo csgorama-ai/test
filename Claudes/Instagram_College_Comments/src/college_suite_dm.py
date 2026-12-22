@@ -765,10 +765,10 @@ def run_task_college_messages(driver, conn, colleges, step="single"):
         if message and went_through:
             summary["messages"].append((college["handle"], message))
 
-    logger.info("  ➕ Opening new tab for Instagram...")
-    driver.execute_script("window.open('');")
+    # 2026-12-21: no extra tab per run - use one tab and close the ones restored from earlier runs
+    from college_utils import close_extra_tabs
+    close_extra_tabs(driver, keep=1)
     human_delay(1.0, 2.0)
-    driver.switch_to.window(driver.window_handles[-1])
 
     try:
         open_page(driver, "https://www.instagram.com/", "home", DM_LANE)

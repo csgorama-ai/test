@@ -900,10 +900,10 @@ def run_task_college_comments(driver, conn, colleges):
             "status": status, "post_url": post_url, "source": source, "style": style,
         })
 
-    logger.info("  ➕ Opening new tab for Instagram...")
-    driver.execute_script("window.open('');")
+    # 2026-12-21: no extra tab per run - use one tab and close the ones restored from earlier runs
+    from college_utils import close_extra_tabs
+    close_extra_tabs(driver, keep=1)
     human_delay(1.0, 2.0)
-    driver.switch_to.window(driver.window_handles[-1])
 
     try:
         logger.info("  🌐 Navigating to Instagram home to warm up session...")
