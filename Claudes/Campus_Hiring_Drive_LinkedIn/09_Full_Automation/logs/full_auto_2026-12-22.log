@@ -1,0 +1,420 @@
+00:08:58  [Script 9] Campus full automation started (3 step(s)). Log: /Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn/09_Full_Automation/logs/full_auto_2026-12-22.log
+00:08:58  [Script 9] --- Step 1: campus Google searches ---
+00:08:58  Days to search: 17 Dec, 18 Dec, 19 Dec, 20 Dec, 21 Dec  (after:2026-12-16 before:2026-12-22)
+00:08:58    - Calling All TPOs
+00:08:58  note: the automation Edge has no SingleFile setup - results pages are saved by this script
+00:08:58  1 quer(ies) to do, 0 already done in an earlier session
+
+DevTools listening on ws://127.0.0.1:9333/devtools/browser/9fd35ee1-c882-424f-becc-72ee678ab233
+00:09:01  [1/1] Calling All TPOs
+00:09:06     'no results' page - one reload in 5 s
+Trying to load the allocator multiple times. This is *not* supported.
+Traceback (most recent call last):
+  File "/Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn/09_Full_Automation/search_unattended.py", line 407, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn/09_Full_Automation/search_unattended.py", line 377, in main
+    searcher.run()
+    ~~~~~~~~~~~~^^
+  File "/Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn/09_Full_Automation/search_unattended.py", line 301, in run
+    self.process(item)
+    ~~~~~~~~~~~~^^^^^^
+  File "/Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn/09_Full_Automation/search_unattended.py", line 260, in process
+    self.driver.refresh()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/remote/webdriver.py", line 831, in refresh
+    self.execute(Command.REFRESH)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/remote/webdriver.py", line 569, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/remote/errorhandler.py", line 234, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: MicrosoftEdge=159.0.4402.72); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+0   msedgedriver                        0x00000001055e6d84 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4822160
+1   msedgedriver                        0x0000000104ed0040 msedgedriver + 278592
+2   msedgedriver                        0x0000000104ebfcb8 msedgedriver + 212152
+3   msedgedriver                        0x0000000104edc7fc msedgedriver + 329724
+4   msedgedriver                        0x0000000104f3cd3c msedgedriver + 724284
+5   msedgedriver                        0x0000000104f540e0 msedgedriver + 819424
+6   msedgedriver                        0x0000000104f0f1c4 msedgedriver + 537028
+7   msedgedriver                        0x0000000104fec004 msedgedriver + 1441796
+8   msedgedriver                        0x0000000104ff7de0 msedgedriver + 1490400
+9   msedgedriver                        0x00000001055ba9a0 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4640940
+10  msedgedriver                        0x00000001055c62b0 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4688316
+11  msedgedriver                        0x00000001055b3e28 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4613428
+12  msedgedriver                        0x00000001055dc04c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4777816
+13  msedgedriver                        0x00000001055dc158 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4778084
+14  msedgedriver                        0x00000001055e69b4 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4821184
+15  libsystem_pthread.dylib             0x0000000199657bc4 _pthread_start + 132
+16  libsystem_pthread.dylib             0x0000000199652b7c thread_start + 4
+
+00:09:17  [Script 9] Step 1: campus Google searches ended with an error (exit code 1).
+00:09:18  [Script 9] starting Step 1: campus Google searches again in 60s (1/3); it carries on from where it stopped
+[88647:32597172:1222/000919.041552:VERBOSE1:chrome/updater/util/util.cc:269] Version 160.0.4442.0, log file /Library/Application Support/Microsoft/EdgeUpdater/updater.log
+[88647:32597172:1222/000919.042896:VERBOSE1:chrome/updater/event_history.cc:183] Failed to set permissions on /Library/Application Support/Microsoft/EdgeUpdater/updater_history.jsonl: Operation not permitted (1)
+[88647:32597172:1222/000919.043544:VERBOSE1:chrome/updater/updater.cc:415] Version: 160.0.4442.0, opt, ARM_64, command line: /Library/Application Support/Microsoft/EdgeUpdater/160.0.4442.0/EdgeUpdater.app/Contents/MacOS/EdgeUpdater --wake-all --system --enable-logging --vmodule=*/components/update_client/*=2,*/chrome/enterprise_companion/*=2,*/chrome/updater/*=2
+[88647:32597172:1222/000919.043575:VERBOSE1:chrome/updater/updater.cc:423] OS version: 15.8.2, arch: arm64, System uptime (seconds): 619346, parent pid: 88501
+[88647:32597172:1222/000919.046286:VERBOSE1:chrome/updater/updater.cc:428] Available disk space in install directory (/Library/Application Support/Microsoft/EdgeUpdater): 52824780800B (49.197GiB) / 245107195904B (228.274GiB)
+[88647:32597172:1222/000919.046310:VERBOSE1:chrome/updater/updater.cc:432] Available disk space in temporary directory (/var/folders/37/6yz7_xb93z9cfrnb5jvt833m0000gn/T/): 52824780800B (49.197GiB) / 245107195904B (228.274GiB)
+[88647:32597172:1222/000919.046382:VERBOSE1:chrome/updater/event_history.cc:246] Failed to write history event: logging not initialized
+[88649:32597176:1222/000919.053591:VERBOSE1:chrome/updater/util/util.cc:269] Version 160.0.4442.0, log file /Library/Application Support/Microsoft/EdgeUpdater/updater.log
+[88649:32597176:1222/000919.054880:VERBOSE1:chrome/updater/event_history.cc:183] Failed to set permissions on /Library/Application Support/Microsoft/EdgeUpdater/updater_history.jsonl: Operation not permitted (1)
+[88649:32597176:1222/000919.055744:VERBOSE1:chrome/updater/updater.cc:415] Version: 160.0.4442.0, opt, ARM_64, command line: /Library/Application Support/Microsoft/EdgeUpdater/160.0.4442.0/EdgeUpdater.app/Contents/MacOS/EdgeUpdater --crash-handler --system --database=/Library/Application Support/Microsoft/EdgeUpdater/160.0.4442.0/Crashpad --annotation=IsOfficialBuild=1 --annotation=plat=OS X --annotation=prod=EdgeUpdater --annotation=ver=160.0.4442.0 --attachment=/Library/Application Support/Microsoft/EdgeUpdater/updater.log --attachment=/Library/Application Support/Microsoft/EdgeUpdater/updater_history.jsonl --handshake-fd=4 --enable-logging --vmodule=*/components/update_client/*=2,*/chrome/enterprise_companion/*=2,*/chrome/updater/*=2
+[88649:32597176:1222/000919.055775:VERBOSE1:chrome/updater/updater.cc:423] OS version: 15.8.2, arch: arm64, System uptime (seconds): 619346, parent pid: 1
+[88649:32597176:1222/000919.058113:VERBOSE1:chrome/updater/updater.cc:428] Available disk space in install directory (/Library/Application Support/Microsoft/EdgeUpdater): 52824780800B (49.197GiB) / 245107195904B (228.274GiB)
+[88649:32597176:1222/000919.058132:VERBOSE1:chrome/updater/updater.cc:432] Available disk space in temporary directory (/var/folders/37/6yz7_xb93z9cfrnb5jvt833m0000gn/T/): 52824780800B (49.197GiB) / 245107195904B (228.274GiB)
+[88649:32597176:1222/000919.058194:VERBOSE1:chrome/updater/event_history.cc:246] Failed to write history event: logging not initialized
+[88649:32597176:1222/000919.058243:ERROR:third_party/crashpad/crashpad/client/crash_report_database_mac.mm:117] mkdir /Library/Application Support/Microsoft/EdgeUpdater/160.0.4442.0/Crashpad/new: Permission denied (13)
+[88649:32597176:1222/000919.058281:VERBOSE1:chrome/updater/util/util.cc:269] Version 160.0.4442.0, log file /Library/Application Support/Microsoft/EdgeUpdater/updater.log
+[88649:32597176:1222/000919.058295:VERBOSE1:chrome/updater/event_history.cc:246] Failed to write history event: logging not initialized
+[88649:32597176:1222/000919.058307:VERBOSE1:chrome/updater/updater.cc:465] UpdaterMain (--crash-handler) returned 1.
+[88647:32597172:1222/000919.058657:VERBOSE1:chrome/updater/crash_reporter.cc:137] Failed to start handler.
+[88647:32597172:1222/000919.058772:ERROR:third_party/crashpad/crashpad/client/crash_report_database_mac.mm:117] mkdir /Library/Application Support/Microsoft/EdgeUpdater/160.0.4442.0/Crashpad/new: Permission denied (13)
+[88647:32597172:1222/000919.058796:ERROR:chrome/updater/crash_client.cc:87] Failed to initialize Crashpad database.
+[88647:32597172:1222/000919.058808:VERBOSE1:chrome/updater/updater.cc:112] Crash reporting is not available.
+[88647:32597172:1222/000919.075480:VERBOSE1:components/update_client/edge/component_update_utils_mac.mm:209] Device is not MDM enrolled.
+[88647:32597172:1222/000919.075527:VERBOSE1:chrome/updater/util/edge_mac_utils.mm:646] IsInternalAadJoinedMac: device is not MDM enrolled
+[88647:32597182:1222/000919.075671:VERBOSE1:chrome/updater/app/app_wakeall.cc:58] Launching `/Library/Application Support/Microsoft/EdgeUpdater/160.0.4442.0/EdgeUpdater.app/Contents/MacOS/EdgeUpdater --wake --system`
+[88651:32597191:1222/000919.080906:VERBOSE1:chrome/updater/util/util.cc:269] Version 160.0.4442.0, log file /Library/Application Support/Microsoft/EdgeUpdater/updater.log
+[88651:32597191:1222/000919.082206:VERBOSE1:chrome/updater/event_history.cc:183] Failed to set permissions on /Library/Application Support/Microsoft/EdgeUpdater/updater_history.jsonl: Operation not permitted (1)
+[88651:32597191:1222/000919.082895:VERBOSE1:chrome/updater/updater.cc:415] Version: 160.0.4442.0, opt, ARM_64, command line: /Library/Application Support/Microsoft/EdgeUpdater/160.0.4442.0/EdgeUpdater.app/Contents/MacOS/EdgeUpdater --wake --system --enable-logging --vmodule=*/components/update_client/*=2,*/chrome/enterprise_companion/*=2,*/chrome/updater/*=2
+[88651:32597191:1222/000919.082919:VERBOSE1:chrome/updater/updater.cc:423] OS version: 15.8.2, arch: arm64, System uptime (seconds): 619346, parent pid: 88647
+[88651:32597191:1222/000919.085047:VERBOSE1:chrome/updater/updater.cc:428] Available disk space in install directory (/Library/Application Support/Microsoft/EdgeUpdater): 52824780800B (49.197GiB) / 245107195904B (228.274GiB)
+[88651:32597191:1222/000919.085065:VERBOSE1:chrome/updater/updater.cc:432] Available disk space in temporary directory (/var/folders/37/6yz7_xb93z9cfrnb5jvt833m0000gn/T/): 52824780800B (49.197GiB) / 245107195904B (228.274GiB)
+[88651:32597191:1222/000919.085125:VERBOSE1:chrome/updater/event_history.cc:246] Failed to write history event: logging not initialized
+[88653:32597195:1222/000919.090737:VERBOSE1:chrome/updater/util/util.cc:269] Version 160.0.4442.0, log file /Library/Application Support/Microsoft/EdgeUpdater/updater.log
+[88653:32597195:1222/000919.091764:VERBOSE1:chrome/updater/event_history.cc:183] Failed to set permissions on /Library/Application Support/Microsoft/EdgeUpdater/updater_history.jsonl: Operation not permitted (1)
+[88653:32597195:1222/000919.092354:VERBOSE1:chrome/updater/updater.cc:415] Version: 160.0.4442.0, opt, ARM_64, command line: /Library/Application Support/Microsoft/EdgeUpdater/160.0.4442.0/EdgeUpdater.app/Contents/MacOS/EdgeUpdater --crash-handler --system --database=/Library/Application Support/Microsoft/EdgeUpdater/160.0.4442.0/Crashpad --annotation=IsOfficialBuild=1 --annotation=plat=OS X --annotation=prod=EdgeUpdater --annotation=ver=160.0.4442.0 --attachment=/Library/Application Support/Microsoft/EdgeUpdater/updater.log --attachment=/Library/Application Support/Microsoft/EdgeUpdater/updater_history.jsonl --handshake-fd=4 --enable-logging --vmodule=*/components/update_client/*=2,*/chrome/enterprise_companion/*=2,*/chrome/updater/*=2
+[88653:32597195:1222/000919.092378:VERBOSE1:chrome/updater/updater.cc:423] OS version: 15.8.2, arch: arm64, System uptime (seconds): 619346, parent pid: 1
+[88653:32597195:1222/000919.094355:VERBOSE1:chrome/updater/updater.cc:428] Available disk space in install directory (/Library/Application Support/Microsoft/EdgeUpdater): 52824780800B (49.197GiB) / 245107195904B (228.274GiB)
+[88653:32597195:1222/000919.094373:VERBOSE1:chrome/updater/updater.cc:432] Available disk space in temporary directory (/var/folders/37/6yz7_xb93z9cfrnb5jvt833m0000gn/T/): 52824780800B (49.197GiB) / 245107195904B (228.274GiB)
+[88653:32597195:1222/000919.094432:VERBOSE1:chrome/updater/event_history.cc:246] Failed to write history event: logging not initialized
+[88653:32597195:1222/000919.094479:ERROR:third_party/crashpad/crashpad/client/crash_report_database_mac.mm:117] mkdir /Library/Application Support/Microsoft/EdgeUpdater/160.0.4442.0/Crashpad/new: Permission denied (13)
+[88653:32597195:1222/000919.094513:VERBOSE1:chrome/updater/util/util.cc:269] Version 160.0.4442.0, log file /Library/Application Support/Microsoft/EdgeUpdater/updater.log
+[88653:32597195:1222/000919.094526:VERBOSE1:chrome/updater/event_history.cc:246] Failed to write history event: logging not initialized
+[88653:32597195:1222/000919.094536:VERBOSE1:chrome/updater/updater.cc:465] UpdaterMain (--crash-handler) returned 1.
+[88651:32597191:1222/000919.094846:VERBOSE1:chrome/updater/crash_reporter.cc:137] Failed to start handler.
+[88651:32597191:1222/000919.094938:ERROR:third_party/crashpad/crashpad/client/crash_report_database_mac.mm:117] mkdir /Library/Application Support/Microsoft/EdgeUpdater/160.0.4442.0/Crashpad/new: Permission denied (13)
+[88651:32597191:1222/000919.094957:ERROR:chrome/updater/crash_client.cc:87] Failed to initialize Crashpad database.
+[88651:32597191:1222/000919.094968:VERBOSE1:chrome/updater/updater.cc:112] Crash reporting is not available.
+[88651:32597191:1222/000919.109685:VERBOSE1:components/update_client/edge/component_update_utils_mac.mm:209] Device is not MDM enrolled.
+[88651:32597191:1222/000919.109722:VERBOSE1:chrome/updater/util/edge_mac_utils.mm:646] IsInternalAadJoinedMac: device is not MDM enrolled
+[88651:32597191:1222/000919.109739:VERBOSE1:chrome/updater/ipc/update_service_internal_proxy_mojo.cc:64] Run
+[88651:32597191:1222/000937.133475:VERBOSE1:chrome/updater/app/app.cc:96] Shutdown: 0
+[88651:32597191:1222/000937.134738:VERBOSE1:chrome/updater/event_history.cc:246] Failed to write history event: logging not initialized
+[88651:32597191:1222/000937.134873:VERBOSE1:chrome/updater/updater.cc:465] UpdaterMain (--wake) returned 0.
+[88647:32597182:1222/000937.164876:VERBOSE1:chrome/updater/app/app_wakeall.cc:68] `/Library/Application Support/Microsoft/EdgeUpdater/160.0.4442.0/EdgeUpdater.app/Contents/MacOS/EdgeUpdater --wake --system` exited 0
+[88647:32597172:1222/000937.165451:VERBOSE1:chrome/updater/app/app.cc:96] Shutdown: 0
+[88647:32597172:1222/000937.169638:VERBOSE1:chrome/updater/event_history.cc:246] Failed to write history event: logging not initialized
+[88647:32597172:1222/000937.169753:VERBOSE1:chrome/updater/updater.cc:465] UpdaterMain (--wake-all) returned 0.
+00:10:18  [Script 9] --- Step 1: campus Google searches ---
+00:10:18  Days to search: 17 Dec, 18 Dec, 19 Dec, 20 Dec, 21 Dec  (after:2026-12-16 before:2026-12-22)
+00:10:18    - Calling All TPOs
+00:10:18  note: the automation Edge has no SingleFile setup - results pages are saved by this script
+00:10:18  1 quer(ies) to do, 0 already done in an earlier session
+00:10:18  [1/1] Calling All TPOs
+00:10:20     'no results' page - one reload in 5 s
+00:10:27     still 'no results' - checking with a control search
+00:10:28     Google block (soft_block) - stopping ALL Google searches for this run; no Google from this project for 45 min
+00:10:31  Searches finished: 0 saved, 0 genuinely empty, 1 dropped (Google block)
+00:10:31     dropped: Calling All TPOs
+00:10:31  Days NOT recorded as covered (--force / --no-record / --only).
+00:10:32  [Script 9] --- Step 2: move saved pages, open posts and profiles, extract contacts (Script 08) ---
+This run will write: csv\campus_contacts_0010.csv , csv\campus_posts_0010.csv
+Looking for campus SingleFile saves in:
+  /Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn/07_Automated_Search_Launcher/downloads
+Moved 0 campus file(s) into inbox\
+Converting to the new layout (old files backed up in backup\)...
+  posts: 66 | contacts: 2 | from saved HTML: 0
+No new .html files in inbox\
+Opening 66 post(s) in Edge InPrivate (about 4 min); each page is saved to saved_linkedin_posts\ ...
+  saved HTML looks blocked/unusable: 7538519614591311872.html
+  [1/66] new contacts=1 | saved HTML save failed | REA Cyber City
+  saved HTML looks blocked/unusable: 7538615331573874688.html
+  [2/66] new contacts=1 | saved HTML save failed | Jayant Priyadarshi
+  saved HTML looks blocked/unusable: 7538174874167468032.html
+  [3/66] new contacts=1 | saved HTML save failed | Trademo
+  saved HTML looks blocked/unusable: 7538951780634705921.html
+  [4/66] new contacts=1 | saved HTML save failed | Diggibyte
+  saved HTML looks blocked/unusable: 7538164852163428352.html
+  [5/66] new contacts=1 | saved HTML save failed | Aditya Birla Chemicals
+  saved HTML looks blocked/unusable: 7537829057183285248.html
+  [6/66] new contacts=1 | saved HTML save failed | Zaid A.
+  saved HTML looks blocked/unusable: 7538564722577580032.html
+  [7/66] new contacts=1 | saved HTML save failed | Smaranika Mohapatra
+[88501:32595408:1222/001159.785203:ERROR:services/on_device_model/ml/edge_onnxruntime_genai/oga_utils.cc:158] Edge LLM: Error getting component directory
+[88501:32595408:1222/001159.785333:ERROR:services/on_device_model/ml/edge_onnxruntime_genai/oga_utils.cc:158] Edge LLM: Error getting component directory
+[89089:32602420:1222/001159.914792:ERROR:services/on_device_model/ml/edge_onnxruntime_genai/oga_utils.cc:158] Edge LLM: Error getting component directory
+[89089:32602420:1222/001159.914944:ERROR:services/on_device_model/edge_presandbox_init.cc:114] Edge LLM Pre sandbox error: Error getting component directory
+  [8/66] page empty or blocked
+  saved HTML looks blocked/unusable: 7538449045279879169.html
+  [9/66] new contacts=1 | saved HTML save failed | SBS Prospects
+  saved HTML looks blocked/unusable: 7538164144596848640.html
+  [10/66] new contacts=1 | saved HTML save failed | Dr. RANADHEER REDDY RAGIDI, Ph.D
+    (fresh Edge: after 10 pages, to keep memory low)
+  saved HTML looks blocked/unusable: 7538251635056070656.html
+  [11/66] new contacts=1 | saved HTML save failed | G.R NARENDRA REDDY
+  saved HTML looks blocked/unusable: 7537861767977316352.html
+  [12/66] new contacts=1 | saved HTML save failed | RVS CAS Career Launchpad
+  [13/66] page empty or blocked
+  saved HTML looks blocked/unusable: 7538840833819717632.html
+  [14/66] new contacts=1 | saved HTML save failed | DEE Piping Systems
+  saved HTML looks blocked/unusable: 7538870314089336832.html
+  [15/66] new contacts=1 | saved HTML save failed | IIMT UNIVERSITY
+  saved HTML looks blocked/unusable: 7538594486013116416.html
+  [16/66] new contacts=1 | saved HTML save failed | Dr. Atul Kumar Dwivedi
+  saved HTML looks blocked/unusable: 7538466458406821888.html
+  [17/66] new contacts=1 | saved HTML save failed | Prashant Parekar
+  saved HTML looks blocked/unusable: 7539181612413063169.html
+  [18/66] new contacts=1 | saved HTML save failed | Mahendra Engineering College
+  saved HTML looks blocked/unusable: 7538155209454145537.html
+  [19/66] new contacts=1 | saved HTML save failed | PIIT Gr Noida
+  saved HTML looks blocked/unusable: 7538595473461264385.html
+  [20/66] new contacts=1 | saved HTML save failed | Nians
+    (fresh Edge: after 10 pages, to keep memory low)
+  saved HTML looks blocked/unusable: 7538151847593730048.html
+  [21/66] new contacts=1 | saved HTML save failed | Kernel Masters
+  saved HTML looks blocked/unusable: 7538253630911586305.html
+  [22/66] new contacts=1 | saved HTML save failed | Global Quest Technologies
+  saved HTML looks blocked/unusable: 7538110607066222594.html
+  [23/66] new contacts=1 | saved HTML save failed | Sister Nivedita University
+  saved HTML looks blocked/unusable: 7538560232617099264.html
+  [24/66] new contacts=1 | saved HTML save failed | Muskan Singh
+  saved HTML looks blocked/unusable: 7539206656241524736.html
+  [25/66] new contacts=11 | saved HTML save failed | Himani Khandate
+  saved HTML looks blocked/unusable: 7538413015063314434.html
+  [26/66] new contacts=1 | saved HTML save failed | Loyola Institute of Technology, Chennai
+  saved HTML looks blocked/unusable: 7538195580175527936.html
+  [27/66] new contacts=1 | saved HTML save failed | Dr. Parameshwara P
+  saved HTML looks blocked/unusable: 7538896181712797696.html
+  [28/66] new contacts=2 | saved HTML save failed | Sunsure Energy
+  saved HTML looks blocked/unusable: 7538866661106462720.html
+  [29/66] new contacts=10 | saved HTML save failed | Tushar Saxena
+  saved HTML looks blocked/unusable: 7538136460022046720.html
+  [30/66] new contacts=1 | saved HTML save failed | Wadhwani Skills
+    (fresh Edge: after 10 pages, to keep memory low)
+  saved HTML looks blocked/unusable: 7538893048773160960.html
+  [31/66] new contacts=1 | saved HTML save failed | RVS College of Arts and Science
+  saved HTML looks blocked/unusable: 7539064632804618240.html
+  [32/66] new contacts=1 | saved HTML save failed | NPR Group of Institutions
+  saved HTML looks blocked/unusable: 7538105347530731520.html
+  [33/66] new contacts=1 | saved HTML save failed | Industrial employment Services
+  saved HTML looks blocked/unusable: 7538877177044406272.html
+  [34/66] new contacts=0 | saved HTML save failed | PIIT Gr Noida
+  saved HTML looks blocked/unusable: 7538598165667622913.html
+  [35/66] new contacts=0 | saved HTML save failed | RVS College of Arts and Science
+  saved HTML looks blocked/unusable: 7538158563140198400.html
+  [36/66] new contacts=1 | saved HTML save failed | PIIT Gr Noida
+  saved HTML looks blocked/unusable: 7538631116841385984.html
+  [37/66] new contacts=1 | saved HTML save failed | ITIJobsBeta
+  saved HTML looks blocked/unusable: 7538833249360433152.html
+  [38/66] new contacts=0 | saved HTML save failed | RVS College of Arts and Science
+  saved HTML looks blocked/unusable: 7539164021200093184.html
+  [39/66] new contacts=1 | saved HTML save failed | Pratik Bharda
+  saved HTML looks blocked/unusable: 7539192908319694848.html
+  [40/66] new contacts=1 | saved HTML save failed | Kanishk Jain
+    (fresh Edge: after 10 pages, to keep memory low)
+  saved HTML looks blocked/unusable: 7538509409250017280.html
+  [41/66] new contacts=1 | saved HTML save failed | Sachin J
+  [42/66] page empty or blocked
+  saved HTML looks blocked/unusable: 7539212970409517056.html
+  [43/66] new contacts=3 | saved HTML save failed | Shreya Srivastava
+  [44/66] new contacts=1 | saved 7537920895894495232.html | HR Srinivasan - Premium MNC Job Consultancy  
+  saved HTML looks blocked/unusable: 7538464762527903745.html
+  [45/66] new contacts=1 | saved HTML save failed | Rajesh Tandon
+  saved HTML looks blocked/unusable: 7538430151987154944.html
+  [46/66] new contacts=1 | saved HTML save failed | Vishesh Kulshreshtha
+  saved HTML looks blocked/unusable: 7539286092479561728.html
+  [47/66] new contacts=1 | saved HTML save failed | Tiger Analytics
+  saved HTML looks blocked/unusable: 7538472396228284417.html
+  [48/66] new contacts=4 | saved HTML save failed | Ritika Mehta
+  saved HTML looks blocked/unusable: 7537950012190896128.html
+  [49/66] new contacts=1 | saved HTML save failed | R-SQUARE-MG
+  saved HTML looks blocked/unusable: 7537829171998236672.html
+  [50/66] new contacts=0 | saved HTML save failed | R-SQUARE-MG
+    (fresh Edge: after 10 pages, to keep memory low)
+  saved HTML looks blocked/unusable: 7538247454815789058.html
+  [51/66] new contacts=1 | saved HTML save failed | Mohit .
+  saved HTML looks blocked/unusable: 7538096286739152896.html
+  [52/66] new contacts=12 | saved HTML save failed | Jisina Ms
+  saved HTML looks blocked/unusable: 7539250657845764096.html
+  [53/66] new contacts=13 | saved HTML save failed | Kaushiki Shukla
+  saved HTML looks blocked/unusable: 7538509746404794371.html
+  [54/66] new contacts=1 | saved HTML save failed | Apptad
+  saved HTML looks blocked/unusable: 7538299599015501825.html
+  [55/66] new contacts=1 | saved HTML save failed | DEVANSH KUMAR CHATURVEDI
+  saved HTML looks blocked/unusable: 7539230500582735873.html
+  [56/66] new contacts=3 | saved HTML save failed | Ayush Keshri
+  saved HTML looks blocked/unusable: 7539456132504018947.html
+  [57/66] new contacts=1 | saved HTML save failed | David Risher
+  saved HTML looks blocked/unusable: 7538140564047785984.html
+  [58/66] new contacts=0 | saved HTML save failed | Pritirinee priyadarshini
+  saved HTML looks blocked/unusable: 7538210939016220673.html
+  [59/66] new contacts=1 | saved HTML save failed | Goin’ - Connecting your students
+  saved HTML looks blocked/unusable: 7538829428102074368.html
+  [60/66] new contacts=1 | saved HTML save failed | Anil Agarwal
+    (fresh Edge: after 10 pages, to keep memory low)
+  saved HTML looks blocked/unusable: 7539183400637710336.html
+  [61/66] new contacts=1 | saved HTML save failed | Parikh Jain
+  saved HTML looks blocked/unusable: 7538071705634848768.html
+  [62/66] new contacts=1 | saved HTML save failed | Namita Pandey
+  saved HTML looks blocked/unusable: 7537889338525642752.html
+  [63/66] new contacts=1 | saved HTML save failed | Training and Placement Department, Bharati Vi
+  saved HTML looks blocked/unusable: 7538144060742610944.html
+  [64/66] new contacts=6 | saved HTML save failed | Shivanshi Jain
+  saved HTML looks blocked/unusable: 7537799832699138048.html
+  [65/66] new contacts=2 | saved HTML save failed | KALPANAAA SOFTWARE SOLUTIONS PVT LTD
+  saved HTML looks blocked/unusable: 7538488870259290112.html
+  [66/66] new contacts=3 | saved HTML save failed | Abbhishek Kumar Choudhary
+Saving 111 LinkedIn profile(s) under saved_linkedin_profiles\ ...
+  [profile 1/111] saved company_rea-cyber-city.html | REA Cyber City
+  [profile 2/111] saved in_jayant-priyadarshi-4140b3135.html | https://www.linkedin.com/in/jayant-priyadarshi-414
+  [profile 3/111] saved company_trademo-inc.html | https://www.linkedin.com/company/trademo-inc
+  [profile 4/111] saved company_diggibyte.html | https://www.linkedin.com/company/diggibyte
+    (fresh Edge: after 10 pages, to keep memory low)
+  [profile 5/111] saved company_aditya-birla-chemicals.html | Aditya Birla Chemicals
+  [profile 6/111] saved in_hothead01th.html | https://www.linkedin.com/in/hothead01th
+  [profile 7/111] saved in_smaranika-mohapatra-a161a0200.html | https://www.linkedin.com/in/smaranika-mohapatra-a1
+  [profile 8/111] saved company_sbs-prospectss.html | https://www.linkedin.com/company/sbs-prospectss
+  [profile 9/111] saved in_dr-ranadheer-reddy-ragidi-ph-d-82178216a.html | https://www.linkedin.com/in/dr-ranadheer-reddy-rag
+  [profile 10/111] saved in_g-r-narendra-reddy-a7543733.html | https://www.linkedin.com/in/g-r-narendra-reddy-a75
+  [profile 11/111] saved company_rvs-cas-career-launchpad.html | https://www.linkedin.com/company/rvs-cas-career-la
+  [profile 12/111] saved in_tpokslondhe.html | https://www.linkedin.com/in/tpokslondhe
+  [profile 13/111] saved company_dee-piping-systems.html | https://www.linkedin.com/company/dee-piping-system
+  [profile 14/111] saved school_iimtuniversity.html | https://www.linkedin.com/school/iimtuniversity
+    (fresh Edge: after 10 pages, to keep memory low)
+  [profile 15/111] saved in_eratul.html | https://www.linkedin.com/in/eratul
+  [profile 16/111] saved in_prashant-parekar-269485119.html | https://www.linkedin.com/in/prashant-parekar-26948
+  [profile 17/111] saved company_mahendra-engineering-college-autonomous.html | https://www.linkedin.com/company/mahendra-engineer
+  [profile 18/111] saved company_piitgrnoida.html | https://www.linkedin.com/company/piitgrnoida
+  [profile 19/111] saved company_nians.html | https://www.linkedin.com/company/nians
+  [profile 20/111] saved company_kernel-masters.html | https://www.linkedin.com/company/kernel-masters
+  [profile 21/111] saved company_global-quest-technologies.html | https://www.linkedin.com/company/global-quest-tech
+  [profile 22/111] saved school_sister-nivedita-university-official.html | Sister Nivedita University
+  [profile 23/111] saved in_muskan-singh-439977294.html | https://www.linkedin.com/in/muskan-singh-439977294
+  [profile 24/111] saved in_himani-khandate-030460225.html | https://www.linkedin.com/in/himani-khandate-030460
+    (fresh Edge: after 10 pages, to keep memory low)
+  [profile 25/111] saved school_loyola-institute-of-technology.html | https://www.linkedin.com/school/loyola-institute-o
+  [profile 26/111] saved in_dr-parameshwara-p-6047bb22.html | https://www.linkedin.com/in/dr-parameshwara-p-6047
+  [profile 27/111] saved company_sunsure.html | https://www.linkedin.com/company/sunsure
+  [profile 28/111] saved in_tushar-saxena-922814140.html | Tushar Saxena - Hike Education
+  [profile 29/111] saved company_rvssulur-cas.html | RVS College of Arts and Science
+  [profile 30/111] saved school_npr-group-of-institutions-official.html | NPR Group of Institutions
+  [profile 31/111] saved in_industrial-employment-services-42a0652a6.html | https://www.linkedin.com/in/industrial-employment-
+  [profile 32/111] saved company_itijobsbeta.html | https://www.linkedin.com/company/itijobsbeta
+  [profile 33/111] saved in_pratik0227.html | https://www.linkedin.com/in/pratik0227
+  [profile 34/111] saved in_kanishk-jain-390968224.html | https://www.linkedin.com/in/kanishk-jain-390968224
+    (fresh Edge: after 10 pages, to keep memory low)
+  [profile 35/111] saved in_sachinjtaklekar.html | Sachin J - BDO India
+  [profile 36/111] saved in_shreya-srvstv.html | https://www.linkedin.com/in/shreya-srvstv
+  [profile 37/111] saved in_hr-srinivasan-premium-mnc-job-consultancy-india-l-usa-a69aa388.html | https://www.linkedin.com/in/hr-srinivasan-premium-
+  [profile 38/111] saved in_rajesh-tandon-345a2216.html | https://www.linkedin.com/in/rajesh-tandon-345a2216
+  [profile 39/111] saved in_vishesh-kulshreshtha-b72008195.html | https://www.linkedin.com/in/vishesh-kulshreshtha-b
+  [profile 40/111] saved company_tiger-analytics.html | https://www.linkedin.com/company/tiger-analytics
+  [profile 41/111] saved in_ritika-mehta-609856264.html | https://www.linkedin.com/in/ritika-mehta-609856264
+  [profile 42/111] saved company_rsquaremg.html | https://www.linkedin.com/company/rsquaremg
+  [profile 43/111] saved in_mohitpalpal.html | https://www.linkedin.com/in/mohitpalpal
+  [profile 44/111] saved in_jisina-ms-994029186.html | https://www.linkedin.com/in/jisina-ms-994029186
+    (fresh Edge: after 10 pages, to keep memory low)
+  [profile 45/111] saved in_kaushiki-shukla-9297111a3.html | https://www.linkedin.com/in/kaushiki-shukla-929711
+  [profile 46/111] saved company_apptad.html | https://www.linkedin.com/company/apptad
+  [profile 47/111] saved in_devansh-kumar-chaturvedi-96a912317.html | https://www.linkedin.com/in/devansh-kumar-chaturve
+  [profile 48/111] saved in_ayush-keshri.html | https://www.linkedin.com/in/ayush-keshri
+  [profile 49/111] saved in_jdavidrisher.html | https://www.linkedin.com/in/jdavidrisher
+  [profile 50/111] saved in_pritirinee-priyadarshini-a632b7311.html | https://www.linkedin.com/in/pritirinee-priyadarshi
+  [profile 51/111] saved company_goinconnect.html | https://www.linkedin.com/company/goinconnect
+  [profile 52/111] saved in_anil-incruiter.html | https://www.linkedin.com/in/anil-incruiter
+  [profile 53/111] saved in_parikh-jain-79568798.html | Parikh Jain - ProPeers
+  [profile 54/111] saved in_namita-pandey-65848615.html | https://www.linkedin.com/in/namita-pandey-65848615
+    (fresh Edge: after 10 pages, to keep memory low)
+  [profile 55/111] saved company_tnpbvducoe.html | Training and Placement Department, Bharati Vidyape
+  [profile 56/111] saved in_shivanshi-jain.html | https://www.linkedin.com/in/shivanshi-jain
+  [profile 57/111] saved company_kalpanaaa-software-solution-pvt-ltd.html | https://www.linkedin.com/company/kalpanaaa-softwar
+  [profile 58/111] saved in_abbhishek-kumar-choudhary-89459b73.html | https://www.linkedin.com/in/abbhishek-kumar-choudh
+  [profile 59/111] saved in_ganesh-sharma-75a32589.html | Ganesh Sharma - IIMT Group of Colleges
+  [profile 60/111] saved in_surya-sankar-0b734a59.html | https://www.linkedin.com/in/surya-sankar-0b734a59
+  [profile 61/111] saved in_neha-kangotra-656b76256.html | https://www.linkedin.com/in/neha-kangotra-656b7625
+  [profile 62/111] saved in_nikhil-singh-90b2831a3.html | https://www.linkedin.com/in/nikhil-singh-90b2831a3
+  [profile 63/111] saved in_gunjan-jain-08b255328.html | Gunjan Jain - Placement Cell - RTUK
+  [profile 64/111] saved school_heritage-institute-of-technology.html | Heritage Institute of Technology
+    (fresh Edge: after 10 pages, to keep memory low)
+  [profile 65/111] saved in_vinayak-banakar-4300ab47.html | https://www.linkedin.com/in/vinayak-banakar-4300ab
+  [profile 66/111] saved in_parag-pawar-51518b1a.html | https://www.linkedin.com/in/parag-pawar-51518b1a
+  [profile 67/111] saved in_pranay-bipin-ab7728300.html | https://www.linkedin.com/in/pranay-bipin-ab7728300
+  [profile 68/111] saved in_muskan-misra.html | https://www.linkedin.com/in/muskan-misra
+  [profile 69/111] saved in_archana-shukla-1297b3265.html | https://www.linkedin.com/in/archana-shukla-1297b32
+  [profile 70/111] saved in_sayantani-ghosh-954113173.html | Sayantani Ghosh - Dayananda Sagar University- DSU
+  [profile 71/111] saved in_avirup-de-74704932a.html | Avirup De - Training and Placement Cell,NIT Jamshe
+  [profile 72/111] saved in_dhanasekaran-r-7619a9103.html | https://www.linkedin.com/in/dhanasekaran-r-7619a91
+  [profile 73/111] saved in_training-and-placement-cell-ihms-kotdwar.html | https://www.linkedin.com/in/training-and-placement
+  [profile 74/111] saved in_hrishikesh-agashe-94719b450.html | https://www.linkedin.com/in/hrishikesh-agashe-9471
+    (fresh Edge: after 10 pages, to keep memory low)
+  [profile 75/111] saved in_sakshi-vashishtha-494776240.html | https://www.linkedin.com/in/sakshi-vashishtha-4947
+  [profile 76/111] saved in_dr-gorakhnath-bhure-a55046165.html | https://www.linkedin.com/in/dr-gorakhnath-bhure-a5
+  [profile 77/111] saved in_prashansa-chauhan-8153b0244.html | Prashansa Chauhan - New Delhi, Delhi, India | Prof
+  [profile 78/111] saved in_krishnam-saneja-907932386.html | https://www.linkedin.com/in/krishnam-saneja-907932
+  [profile 79/111] saved in_jayverdhannagayach.html | https://www.linkedin.com/in/jayverdhannagayach
+  [profile 80/111] saved in_tanisha-agarwal-45239336b.html | https://www.linkedin.com/in/tanisha-agarwal-452393
+  [profile 81/111] saved in_shraddha-parganiha-88b4ba439.html | https://www.linkedin.com/in/shraddha-parganiha-88b
+  [profile 82/111] saved in_charuvind-agarwal-7a66771ab.html | https://www.linkedin.com/in/charuvind-agarwal-7a66
+  [profile 83/111] saved in_arpit-upadhyay-191068267.html | https://www.linkedin.com/in/arpit-upadhyay-1910682
+  [profile 84/111] saved in_drvksusilkumar.html | https://www.linkedin.com/in/drvksusilkumar
+    (fresh Edge: after 10 pages, to keep memory low)
+  [profile 85/111] saved in_mr-ashish-yadav-021a3614.html | https://www.linkedin.com/in/mr-ashish-yadav-021a36
+  [profile 86/111] saved in_akshata-rgurav-a2858b3b3.html | https://www.linkedin.com/in/akshata-rgurav-a2858b3
+  [profile 87/111] saved in_atulravijai.html | https://www.linkedin.com/in/atulravijai
+  [profile 88/111] saved in_sougata-halder-b7a0a716.html | https://www.linkedin.com/in/sougata-halder-b7a0a71
+  [profile 89/111] saved in_sayesha-arora-82b688322.html | https://www.linkedin.com/in/sayesha-arora-82b68832
+  [profile 90/111] saved in_neelamrajiv.html | https://www.linkedin.com/in/neelamrajiv
+  [profile 91/111] saved in_gurmeet-singh-bedi-23856416.html | https://www.linkedin.com/in/gurmeet-singh-bedi-238
+  [profile 92/111] saved in_gaurav-gupta-59b28613.html | https://www.linkedin.com/in/gaurav-gupta-59b28613
+  [profile 93/111] saved in_priyanshu-prajapati-00114a42b.html | https://www.linkedin.com/in/priyanshu-prajapati-00
+  [profile 94/111] saved company_training-and-placement-cell-nit-mizoram.html | Training and Placement Office, NIT Mizoram
+    (fresh Edge: after 10 pages, to keep memory low)
+  [profile 95/111] saved in_rishavrajtiwari.html | https://www.linkedin.com/in/rishavrajtiwari
+  [profile 96/111] saved in_tnpmmm.html | https://www.linkedin.com/in/tnpmmm
+  [profile 97/111] saved in_anup-kumar-071a5737b.html | https://www.linkedin.com/in/anup-kumar-071a5737b
+  [profile 98/111] saved in_akshata-pare-66ba37322.html | https://www.linkedin.com/in/akshata-pare-66ba37322
+  [profile 99/111] saved in_harshit-prajesh7058.html | https://www.linkedin.com/in/harshit-prajesh7058
+  [profile 100/111] saved in_anshsahu1.html | Ansh Sahu - Bhopal, Madhya Pradesh, India | Profes
+  [profile 101/111] saved in_tnp-usct.html | https://www.linkedin.com/in/tnp-usct
+  [profile 102/111] saved in_aditya1376.html | https://www.linkedin.com/in/aditya1376
+  [profile 103/111] saved in_aniket-bambal-01376a304.html | Aniket Bambal - Pimpri Chinchwad, Maharashtra, Ind
+  [profile 104/111] saved in_tryno-hxkers-36170b335.html | https://www.linkedin.com/in/tryno-hxkers-36170b335
+    (fresh Edge: after 10 pages, to keep memory low)
+  [profile 105/111] saved in_arnavpuri231.html | https://www.linkedin.com/in/arnavpuri231
+  [profile 106/111] saved in_harshmil47.html | https://www.linkedin.com/in/harshmil47
+  [profile 107/111] saved in_kle-bba-gokak-936224251.html | https://www.linkedin.com/in/kle-bba-gokak-93622425
+  [profile 108/111] saved in_prasanta-chakraborty-19b81958.html | https://www.linkedin.com/in/prasanta-chakraborty-1
+  [profile 109/111] saved in_gaurav-yadav49.html | Gaurav Yadav - RBMI GROUP OF INSTITUTIONS
+  [profile 110/111] saved in_rishi-upadhyay-2a4281323.html | https://www.linkedin.com/in/rishi-upadhyay-2a42813
+  [profile 111/111] saved in_muditagarwal7044.html | https://www.linkedin.com/in/muditagarwal7044
+Full post text saved to /Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn/scraped_text/campus_posts_2026-12-22.txt
+LinkedIn HTML snapshots: /Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn/saved_linkedin_posts
+LinkedIn profile snapshots: /Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn/saved_linkedin_profiles
+
+Posts: 66 (+0) | {'scraped': 63, 'failed': 3}
+Contacts: 118 (+116) | with email: 65 | with phone: 31
+    49  Poster (company / agency)
+    22  College - placement cell
+    16  College - staff
+    13  College - likely (phone only)
+     5  Student
+     4  College - likely (personal mail)
+     4  Commenter (no contact details)
+     2  College - placement cell (personal mail)
+     2  Company (commented) - check
+     1  College - placement cell (check domain)
+Files: /Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn/csv/campus_contacts_0010.csv , /Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn/csv/campus_posts_0010.csv
+00:52:51  [Script 9] --- Step 3: status report (Script 04) ---
+Report written: /Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn/data/reports/status_report_2026-12-22_00-52-52.html
+Latest copy:    /Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn/data/reports/status_report_latest.html
+00:52:55  [Script 9] Telegram: sent campus_contacts_clean.csv (187 contacts, 6 new)
+00:52:56  [Script 9] === summary ===
+00:52:56  [Script 9]   OK      Step 1: campus Google searches
+00:52:56  [Script 9]   OK      Step 2: move saved pages, open posts and profiles, extract contacts (Script 08)
+00:52:56  [Script 9]   OK      Step 3: status report (Script 04)

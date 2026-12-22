@@ -1,0 +1,207 @@
+"""
+Cumulative campus contacts file (Mac, user 2026-12-21) - this is the file that goes on Telegram, and the input
+for the WhatsApp poster sender (/Volumes/Seagate/Claudes/WhatsApp_Posters).
+
+Merges EVERY csv/campus_contacts_*.csv (each run's file only partly carries the earlier contacts) into
+    csv/campus_contacts_cumulative.csv
+one row per contact (same Profile URL, else same email, else same name + college = same contact; the newest values
+win, empty fields are filled from older files). Layout = Sandeep's "clean" layout (Windows Script 10,
+campus_contacts_1401_clean.csv), plus Phone 3 and Salutation (user 2026-12-21):
+    Record Type    College / Corporate / Unclear
+    Name, College
+    Salutation     best guess only (Prof. / Dr. / Mr. / Ms. / Mrs.), empty when unknown - NOT used yet
+    Email          lower-cased
+    Phone 1..3     one number per column: mobiles "98765 43210", landlines "0755 2345678" (no +91: Excel would
+                   read a leading "+" as a formula). A cell with two numbers is split.
+    Phone Status   available-mobile / available-landline / not available (mobile wins if a row has both)
+    Profile URL, Original likely type (the extractor's "Likely type"), then the extractor's other columns.
+The extractor's raw phone cell is kept as "Phone (as extracted)" at the end.
+    python3 build_cumulative.py
+"""
+from __future__ import annotations
+import csv
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+CSV_DIR = ROOT / "csv"
+OUT = CSV_DIR / "campus_contacts_cumulative.csv"
+FRONT = ["Record Type", "Name", "College", "Salutation", "Email", "Phone 1", "Phone 2", "Phone 3", "Phone Status",
+         "Profile URL", "Original likely type"]
+DROP = {"Phone", "Likely type", "Record type", "Number type"}       # replaced by the columns above
+
+
+def record_type(likely: str) -> str:
+    t = (likely or "").strip().lower()
+    if t.startswith("college"):
+        return "College"
+    if t.startswith(("poster", "company", "corporate", "recruiter", "agency")):
+        return "Corporate"
+    return "Unclear"          # students, individual commentators, job seekers, unknown
+
+
+def split_numbers(cell: str) -> list[str]:
+    """Every phone number in a cell as digits: 10-digit mobile, 0-prefixed landline, toll-free as is."""
+    out: list[str] = []
+    for chunk in re.split(r"[;,/|]|\bor\b|\band\b", cell or ""):
+        digits = re.sub(r"\D", "", chunk)
+        if not digits:
+            continue
+        parts = [digits]
+        if len(digits) >= 20 and len(digits) % 10 == 0 and all(digits[i] in "6789" for i in range(0, len(digits), 10)):
+            parts = [digits[i:i + 10] for i in range(0, len(digits), 10)]   # two mobiles run together
+        for d in parts:
+            if len(d) == 12 and d.startswith("91"):
+                d = d[2:]
+            elif len(d) == 13 and d.startswith("091"):
+                d = d[3:]
+            elif len(d) == 11 and d.startswith("0") and d[1] in "6789":
+                d = d[1:]
+            if d and d not in out:
+                out.append(d)
+    return out
+
+
+def number_kind(d: str) -> str:
+    if len(d) == 10 and d[0] in "6789":
+        return "mobile"
+    if d.startswith(("1800", "1860")):
+        return "toll-free"
+    if d.startswith("0") and 10 <= len(d) <= 12:
+        return "landline"
+    if len(d) in (6, 7, 8):
+        return "landline"
+    return "other"
+
+
+def fmt(d: str) -> str:
+    """Mobiles '98765 43210'; landlines '0755 2345678' (STD code + number); others as digits."""
+    k = number_kind(d)
+    if k == "mobile":
+        return f"{d[:5]} {d[5:]}"
+    if k == "landline" and d.startswith("0"):
+        std = 3 if d[1:3] in ("11", "20", "22", "33", "40", "44", "79", "80") else 4   # metro codes are 2 digits
+        return f"{d[:std]} {d[std:]}"
+    return d
+
+
+def phone_status(nums: list[str]) -> str:
+    kinds = {number_kind(n) for n in nums}
+    if "mobile" in kinds:
+        return "available-mobile"
+    if kinds & {"landline", "toll-free"}:
+        return "available-landline"
+    return "not available"
+
+
+SAL_PREFIX = [(r"^(dr|doctor)\b\.?", "Dr."), (r"^(prof|professor)\b\.?", "Prof."), (r"^mr\b\.?", "Mr."),
+              (r"^mrs\b\.?", "Mrs."), (r"^(ms|miss)\b\.?", "Ms.")]
+
+
+def salutation(name: str, text: str = "") -> str:
+    """Best guess only (user 2026-12-21: 'very little information' - the column is filled but not used yet).
+    1. a title in the name itself (Dr. / Prof. / Mr. / Mrs. / Ms.)
+    2. the post text puts a title right before the person's first name ('Prof. Anita', 'Mrs. Kiran')
+    3. the person describes themself as a professor ('I am an Assistant Professor', 'Professor at ...')
+    Otherwise empty (no guessing from first names)."""
+    n = (name or "").strip()
+    for rx, val in SAL_PREFIX:
+        if re.search(rx, n, re.I):
+            return val
+    first = re.sub(r"[^A-Za-z]", "", n.split()[0]) if n.split() else ""
+    t = text or ""
+    if first and len(first) > 2:
+        m = re.search(r"\b(Dr|Prof|Professor|Mr|Mrs|Ms)\b\.?\s+" + re.escape(first) + r"\b", t, re.I)
+        if m:
+            return {"dr": "Dr.", "prof": "Prof.", "professor": "Prof.", "mr": "Mr.", "mrs": "Mrs.", "ms": "Ms."}[m.group(1).lower()]
+    if re.search(r"\bI\s+am\s+(an?\s+)?(assistant\s+|associate\s+)?professor\b", t, re.I):
+        return "Prof."
+    return ""
+
+
+def key_of(r: dict) -> str:
+    url = (r.get("Profile URL") or "").strip().lower().rstrip("/")
+    if url:
+        return "u:" + url
+    mail = (r.get("Email") or "").strip().lower()
+    if mail:
+        return "e:" + mail
+    return "n:" + (r.get("Name") or "").strip().lower() + "|" + (r.get("College") or "").strip().lower()
+
+
+def build() -> tuple[int, int, dict]:
+    files = sorted((f for f in CSV_DIR.glob("campus_contacts_*.csv")
+                    if f.name != OUT.name and not f.name.startswith("._") and not f.name.endswith("_clean.csv")),
+                   key=lambda f: f.stat().st_mtime)
+    merged: dict[str, dict] = {}
+    cols: list[str] = []
+    for f in files:
+        try:
+            with f.open(encoding="utf-8-sig", newline="") as fh:
+                rows = list(csv.DictReader(fh))
+        except Exception:  # noqa: BLE001
+            continue
+        for r in rows:
+            for c in r:
+                if c and c not in cols:
+                    cols.append(c)
+            k = key_of(r)
+            if not k.strip(":|"):
+                continue
+            old = merged.get(k, {})
+            newer = (r.get("Last seen on") or "") >= (old.get("Last seen on") or "")
+            base, top = (old, r) if newer else (r, old)
+            merged[k] = {c: ((top.get(c) or "").strip() or (base.get(c) or "").strip()) for c in set(base) | set(top)}
+    before = set()
+    if OUT.exists():
+        try:
+            with OUT.open(encoding="utf-8-sig", newline="") as fh:
+                before = {key_of(r) for r in csv.DictReader(fh)}
+        except Exception:  # noqa: BLE001
+            pass
+    rest = [c for c in cols if c not in FRONT and c not in DROP]
+    fields = FRONT + rest + ["Phone (as extracted)"]
+    out_rows = []
+    counts = {"College": 0, "Corporate": 0, "Unclear": 0, "with a number": 0, "college mobiles": 0}
+    for r in merged.values():
+        nums = split_numbers(r.get("Phone", ""))
+        row = {c: r.get(c, "") for c in rest}
+        row.update({
+            "Record Type": record_type(r.get("Likely type", "")),
+            "Name": r.get("Name", ""), "College": r.get("College", ""),
+            "Salutation": salutation(r.get("Name", ""), r.get("Text", "")),
+            "Email": (r.get("Email", "") or "").lower(),
+            "Phone 1": fmt(nums[0]) if len(nums) > 0 else "", "Phone 2": fmt(nums[1]) if len(nums) > 1 else "",
+            "Phone 3": fmt(nums[2]) if len(nums) > 2 else "", "Phone Status": phone_status(nums),
+            "Profile URL": r.get("Profile URL", ""), "Original likely type": r.get("Likely type", ""),
+            "Phone (as extracted)": r.get("Phone", ""),
+        })
+        if len(nums) > 3:
+            row["Notes"] = (row.get("Notes", "") + f" | more numbers: {', '.join(fmt(n) for n in nums[3:])}").strip(" |")
+        counts[row["Record Type"]] += 1
+        counts["with a number"] += bool(nums)
+        counts["college mobiles"] += row["Record Type"] == "College" and row["Phone Status"] == "available-mobile"
+        out_rows.append(row)
+    order = {"College": 0, "Corporate": 1, "Unclear": 2}
+    out_rows.sort(key=lambda x: (order.get(x["Record Type"], 9), x["College"].lower(), x["Name"].lower()))
+    tmp = OUT.with_suffix(".tmp")
+    with tmp.open("w", encoding="utf-8-sig", newline="") as fh:   # utf-8-sig: Excel opens it correctly
+        w = csv.DictWriter(fh, fieldnames=fields, extrasaction="ignore")
+        w.writeheader()
+        w.writerows(out_rows)
+    tmp.replace(OUT)
+    new = len(set(merged) - before) if before else len(merged)
+    return len(out_rows), new, counts
+
+
+def main() -> int:
+    total, new, c = build()
+    print(f"cumulative file: {OUT.name} - {total} contacts ({new} new since the last build); "
+          f"College {c['College']}, Corporate {c['Corporate']}, Unclear {c['Unclear']}; "
+          f"{c['with a number']} with a number; {c['college mobiles']} colleges with a mobile")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

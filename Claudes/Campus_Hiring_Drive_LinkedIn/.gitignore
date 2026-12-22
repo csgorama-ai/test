@@ -1,0 +1,34 @@
+# Runtime / local data
+data/*.db
+data/*.db-*
+data/reports/
+*.log
+__pycache__/
+*.pyc
+
+# Edge profile is shared from LinkedIn project — never commit a local copy
+07_Automated_Search_Launcher/edge_profile/
+07_Automated_Search_Launcher/downloads/
+07_Automated_Search_Launcher/rejected/
+07_Automated_Search_Launcher/logs/
+07_Automated_Search_Launcher/run_state.json
+
+09_Full_Automation/logs/
+09_Full_Automation/run_state.json
+
+# Saved pages and extracts
+inbox/
+processed/
+scraped_text/
+saved_linkedin_posts/
+saved_linkedin_profiles/
+csv/
+campus_contacts.csv
+campus_contacts_*.csv
+campus_posts.csv
+campus_posts_*.csv
+backup/
+
+# Editor
+.DS_Store
+Thumbs.db
