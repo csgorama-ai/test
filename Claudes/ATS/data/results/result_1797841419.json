@@ -1,0 +1,58 @@
+{
+  "result": "needs_review",
+  "why": "stuck on 'questions' page: Errors Found | Error-What is your required gross (before tax) annual salary? | Error: The field What is your required gross (before tax) annual salary? is required and must have a value.",
+  "job_url": "https://osfglobal.wd5.myworkdayjobs.com/en-US/OSF/job/Mexico-City/Project-Manager_JR-0003834",
+  "title": "Project Manager-IT Governance",
+  "live": true,
+  "at": "2026-12-21T13:53:39",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261221_135144_osfglobal",
+  "fallbacks": [
+    "Is relocation required to take on this role?*  -> Yes",
+    "What is your required gross (before tax) annual salary?* -> 0",
+    "Names should be typed in Proper Case - not in all CAPITALS* -> I have typed my name in Proper Case",
+    "Do you want to be considered for and contacted about other roles? If you consent, the Open Society Foundations will reta -> Yes"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "How long is your notice period in your current role?*",
+      "answer": "6+ Months",
+      "source": "rule"
+    },
+    {
+      "question": "Do you require visa sponsorship to work in the country this position is located or will you require it in the future?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Is relocation required to take on this role?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "What is your required gross (before tax) annual salary?*",
+      "answer": "0",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Currency:",
+      "answer": "USD",
+      "source": "rule"
+    },
+    {
+      "question": "Names should be typed in Proper Case - not in all CAPITALS*",
+      "answer": "I have typed my name in Proper Case",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you want to be considered for and contacted about other roles? If you consent, the Open Society Foundations will retain your application for 3 years and may contact you about relevant roles. After this time, your application and associated data will be deleted.*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    }
+  ]
+}
