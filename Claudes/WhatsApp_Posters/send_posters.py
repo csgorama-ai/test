@@ -1,0 +1,788 @@
+"""
+WhatsApp poster sender (user 2026-12-21) - WhatsApp Web in Microsoft Edge, own profile
+~/Downloads/Claudes/WhatsApp_Posters/edge_profile, port 9244 (linked to Sandeep's WhatsApp by QR).
+
+One message = the poster image with the text from posters/<name>_message.txt as its caption.
+Human pace (user rule): scroll the chat list and pause before every message, 4-6 min between messages,
+0.6-1.8 s before clicks, 3-7 s after each step, typing key by key (60-140 ms).
+Pop-ups: known ones are closed with their own button; an UNKNOWN dialog -> screenshot to Telegram and that
+message is NOT sent. Logged out (QR code) -> stop, Telegram ACTION.
+Every send is recorded in data/sent.db; a number is never sent the same poster twice.
+
+    python3 send_posters.py --test 9860090620        # one message to this number (on-demand test)
+    python3 send_posters.py --max 5                  # (later) colleges from the input CSV
+Log: logs/send_<time>.log; screenshots logs/shots/
+"""
+from __future__ import annotations
+import argparse, datetime as dt, json, os, random, re, sqlite3, subprocess, sys, time, urllib.request
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+PROFILE = Path.home() / "Downloads" / "Claudes" / "WhatsApp_Posters" / "edge_profile"
+PORT = 9244
+EDGE = "/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge"
+POSTER = HERE / "posters" / "GPT_Guru_light_v5_prizelabel2_hires_08-43_portrait.png"   # 2026-12-22: hi-res source (script uploads get compressed)
+MESSAGE = HERE / "posters" / "GPT_Guru_message.txt"
+DB = HERE / "data" / "sent.db"
+SHOTS = HERE / "logs" / "shots"
+LOG = HERE / "logs" / f"send_{time.strftime('%Y%m%d_%H%M%S')}.log"
+GAP = (240, 360)
+# the commit points: once Send / Enter is pressed a message may exist - then nothing is ever sent again automatically
+COMMIT = {"poster": False, "text": False}                 # seconds between two messages (4-6 min)
+
+
+def log(*a):
+    line = time.strftime("%H:%M:%S ") + " ".join(str(x) for x in a)
+    print(line, flush=True)
+    LOG.parent.mkdir(parents=True, exist_ok=True)
+    with open(LOG, "a", encoding="utf-8") as f:
+        f.write(line + "\n")
+
+
+def pause(a, b):
+    time.sleep(random.uniform(a, b))
+
+
+def telegram(title, body, shot: Path | None = None):
+    try:
+        sys.path.insert(0, "/Volumes/Seagate/Claudes/shared")
+        from ntfy_gate import _telegram, telegram_photo
+        _telegram(title, body)
+        if shot and shot.exists():
+            telegram_photo(str(shot), title)
+    except Exception as e:
+        log(f"(Telegram not sent: {e})")
+
+
+def shot(d, name) -> Path:
+    SHOTS.mkdir(parents=True, exist_ok=True)
+    p = SHOTS / f"{time.strftime('%Y%m%d_%H%M%S')}_{name}.png"
+    try:
+        d.save_screenshot(str(p))
+    except Exception:
+        pass
+    return p
+
+
+def db():
+    DB.parent.mkdir(parents=True, exist_ok=True)
+    c = sqlite3.connect(DB)
+    c.execute("create table if not exists sent (id integer primary key, at text, phone text, name text, college text,"
+              " poster text, status text, detail text, test integer default 0)")
+    return c
+
+
+# ---------------------------------------------------------------- browser
+def cdp_up() -> bool:
+    try:
+        urllib.request.urlopen(f"http://127.0.0.1:{PORT}/json/version", timeout=2).read(); return True
+    except Exception:
+        return False
+
+
+def edge_running() -> bool:
+    return subprocess.run(["pgrep", "-f", "--", f"--user-data-dir={PROFILE}"], capture_output=True).returncode == 0
+
+
+def wait_edge_gone(limit=40):
+    """2026-12-22: a run that starts while the previous Edge is still quitting loses its window (invalid session id).
+    Wait until no Edge uses this profile any more; stop it if it hangs."""
+    for _ in range(limit):
+        if not edge_running():
+            return
+        time.sleep(1)
+    subprocess.run(["pkill", "-f", "--", f"--user-data-dir={PROFILE}"], capture_output=True)
+    time.sleep(3)
+
+
+def open_edge():
+    if not cdp_up():
+        wait_edge_gone()
+        log("starting the WhatsApp Edge")
+        subprocess.Popen([EDGE, f"--remote-debugging-port={PORT}", f"--user-data-dir={PROFILE}", "--no-first-run",
+                          "--no-default-browser-check", "--hide-crash-restore-bubble", "https://web.whatsapp.com/"],
+                         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        for _ in range(40):
+            if cdp_up():
+                break
+            time.sleep(1)
+        pause(8, 12)
+    from selenium import webdriver
+    from selenium.webdriver.edge.options import Options
+    o = Options(); o.add_experimental_option("debuggerAddress", f"127.0.0.1:{PORT}")
+    d = webdriver.Edge(options=o)
+    keep = None
+    for h in list(d.window_handles):            # one WhatsApp tab, the others closed
+        d.switch_to.window(h)
+        if keep is None and "web.whatsapp.com" in (d.current_url or ""):
+            keep = h
+    for h in list(d.window_handles):
+        if h != keep and (keep or h != d.window_handles[0]):
+            try:
+                d.switch_to.window(h); d.close()
+            except Exception:
+                pass
+    d.switch_to.window(keep or d.window_handles[0])
+    try:
+        d.execute_cdp_cmd("Page.bringToFront", {})
+    except Exception:
+        pass
+    if "web.whatsapp.com" not in (d.current_url or ""):
+        d.get("https://web.whatsapp.com/"); pause(8, 12)
+    return d
+
+
+def close_edge(d):
+    try:
+        d.execute_cdp_cmd("Browser.close", {})     # a normal close, never a sudden kill right after a send
+    except Exception:
+        pass
+    wait_edge_gone()                      # a normal close first; the profile's processes must be gone before we return
+
+
+# ---------------------------------------------------------------- page state
+STATE_JS = """
+const vis = e => !!(e && (e.offsetWidth || e.offsetHeight));
+const qr = document.querySelector('canvas[aria-label*="Scan" i], div[data-ref] canvas, [data-testid="qrcode"]');
+const list = document.querySelector('#pane-side, [aria-label="Chat list"], div[role="grid"][aria-label*="chat" i]');
+const dlg = [...document.querySelectorAll('[role="dialog"], div[data-animate-modal-popup="true"]')].filter(vis);
+const dtext = dlg.map(x => (x.innerText || '').trim().replace(/\\s+/g, ' ').slice(0, 300));
+const composer = [...document.querySelectorAll('footer div[contenteditable="true"]')].filter(vis).length > 0;
+return {qr: vis(qr), list: vis(list), dialogs: dtext, composer: composer, url: location.href,
+        body: (document.body ? document.body.innerText : '').slice(0, 1500)};
+"""
+# known pop-ups: (text in the dialog, button to press). Anything else is "unknown" -> not sent.
+KNOWN = [
+    (r"what.s new on whatsapp web", r"^(continue|ok|got it)$"),
+    (r"now you can make voice and video calls|voice and video calls on whatsapp web", r"^(close|dismiss|ok|got it)$"),
+    (r"whatsapp is open in another window|use whatsapp in this window|use here", r"^use here$"),
+    (r"turn on (desktop )?notifications|get notified", r"^(not now|close|dismiss)$"),
+    (r"update (available|whatsapp)|new version", r"^(not now|later|close|ok)$"),
+    (r"keep (me )?signed in|stay logged in", r"^(ok|continue|yes)$"),
+    (r"tip|did you know|try the new", r"^(ok|got it|close|not now)$"),
+    (r"(try|download) (the )?whatsapp (for|app)|get the (mac|windows) app", r"^(not now|close|no thanks)$"),
+]
+CLICK_JS = """
+const rx = new RegExp(arguments[0], 'i'), drx = new RegExp(arguments[1], 'i');
+const vis = e => !!(e && (e.offsetWidth || e.offsetHeight));
+for (const d of [...document.querySelectorAll('[role="dialog"], div[data-animate-modal-popup="true"]')].filter(vis)) {
+  if (!drx.test(d.innerText || '')) continue;
+  const btns = [...d.querySelectorAll('button, div[role="button"]')].filter(vis);
+  const b = btns.find(x => rx.test((x.innerText || x.getAttribute('aria-label') || x.getAttribute('title') || '').trim()));
+  if (b) { b.click(); return true; }
+  // a KNOWN tip whose only control is an X with no label (2026-12-21: the 'voice and video calls' tip)
+  if (btns.length === 1 && !(btns[0].innerText || '').trim()) { btns[0].click(); return true; }
+}
+return false;"""
+
+
+def handle_popups(d, step: str) -> str:
+    """'' = clear; 'unknown: <text>' = a dialog we do not know (nothing clicked)."""
+    for _ in range(12):
+        st = d.execute_script(STATE_JS)
+        if not st["dialogs"]:
+            return ""
+        if all(re.search(r"starting chat|loading|connecting", t, re.I) for t in st["dialogs"]):
+            time.sleep(3)                             # WhatsApp's own loading notice: wait, do not click
+            continue
+        handled = False
+        for dtext, btn in KNOWN:
+            if any(re.search(dtext, t, re.I) for t in st["dialogs"]):
+                pause(0.6, 1.8)
+                if d.execute_script(CLICK_JS, btn, dtext):
+                    log(f"   closed a pop-up ({dtext.split('|')[0]}) at '{step}'")
+                    handled = True
+                    pause(2, 4)
+                    break
+        if not handled:
+            return "unknown: " + " | ".join(st["dialogs"])[:300]
+    return ""
+
+
+def wait_ready(d, timeout=60) -> str:
+    """'ok' / 'logged_out' / 'timeout'"""
+    end = time.time() + timeout
+    while time.time() < end:
+        st = d.execute_script(STATE_JS)
+        if st["qr"]:
+            return "logged_out"
+        if st["list"]:
+            return "ok"
+        time.sleep(2)
+    return "timeout"
+
+
+def browse_chat_list(d):
+    """Like a person: scroll the chat list a little, pause, come back up."""
+    for _ in range(random.randint(2, 4)):
+        d.execute_script("const p=document.querySelector('#pane-side, [aria-label=\"Chat list\"]');"
+                         "if(p) p.scrollBy({top: arguments[0], behavior: 'smooth'});", random.randint(200, 500))
+        pause(2.5, 6)
+    d.execute_script("const p=document.querySelector('#pane-side, [aria-label=\"Chat list\"]');"
+                     "if(p) p.scrollTo({top: 0, behavior: 'smooth'});")
+    pause(2, 4)
+
+
+# ---------------------------------------------------------------- one message
+def find(d, css_list, timeout=20):
+    end = time.time() + timeout
+    while time.time() < end:
+        for css in css_list:
+            for el in d.find_elements("css selector", css):
+                try:
+                    # 2026-12-22: Selenium's is_displayed() said no for a paperclip that was on screen (3 runs); a plain
+                    # size check says yes - accept either
+                    if el.is_displayed() or d.execute_script("return !!(arguments[0].offsetWidth || arguments[0].offsetHeight)", el):
+                        return el
+                except Exception:
+                    pass
+        time.sleep(1)
+    return None
+
+
+def norm(s: str) -> str:
+    return re.sub(r"\s+", " ", (s or "").replace("\u200b", "")).strip()
+
+
+def wait_stable_chat(d, timeout=120) -> bool:
+    """2026-12-22: the page after /send?phone= shows WhatsApp's loading screen for 20-60+ s and may reload once more.
+    Wait until the chat list AND the message box are there, twice in a row 5 s apart."""
+    end = time.time() + timeout
+    good = 0
+    while time.time() < end:
+        st = d.execute_script(STATE_JS)
+        if st["composer"] and st["list"] and not st["qr"]:
+            good += 1
+            if good >= 2:
+                return True
+            time.sleep(5)
+        else:
+            good = 0
+            time.sleep(2)
+    return False
+
+
+def upload_as_photo(image: Path) -> str:
+    """'' = ok, else the error. Needs the Attach menu to be open."""
+    try:
+        from playwright.sync_api import sync_playwright
+        with sync_playwright() as pw:
+            b = pw.chromium.connect_over_cdp(f"http://127.0.0.1:{PORT}")
+            page = None
+            for ctx in b.contexts:
+                for pg in ctx.pages:
+                    if "web.whatsapp.com" in pg.url:
+                        page = pg
+            if page is None:
+                return "no WhatsApp tab found for the upload"
+            item = page.get_by_text("Photos & videos", exact=True).first
+            with page.expect_file_chooser(timeout=15000) as fc:
+                item.click(timeout=10000)
+            fc.value.set_files(str(image))
+        return ""
+    except Exception as e:
+        return f"photo upload failed ({str(e).splitlines()[0][:110]})"
+
+
+def send_one(d, phone: str, text: str | None, image: Path) -> tuple[str, str]:
+    """('sent' | 'not_on_whatsapp' | 'failed' | 'unknown_popup' | 'logged_out', detail)"""
+    from selenium.webdriver.common.keys import Keys
+    digits = re.sub(r"\D", "", phone)
+    if len(digits) == 10:
+        digits = "91" + digits
+    log(f"   opening the chat with {digits[:4]}******{digits[-2:]}")
+    d.get(f"https://web.whatsapp.com/send?phone={digits}")
+    pause(8, 14)
+    r = wait_ready(d, timeout=120)
+    if r != "ok":
+        return ("logged_out" if r == "logged_out" else "failed"), f"WhatsApp not ready after opening the chat ({r})"
+    # 'phone number shared via url is invalid' = not on WhatsApp
+    for _ in range(60):
+        st = d.execute_script(STATE_JS)
+        if any(re.search(r"invalid|not on whatsapp|isn.t on whatsapp", t, re.I) for t in st["dialogs"]):
+            d.execute_script(CLICK_JS, r"^(ok|close)$", r"invalid|not on whatsapp|isn.t on whatsapp")
+            return "not_on_whatsapp", "WhatsApp says the number is not on WhatsApp"
+        if st["composer"]:
+            break
+        time.sleep(1.5)
+    else:
+        return "failed", "the chat did not open (no message box)"
+    if not wait_stable_chat(d):
+        shot(d, "loading_screen")
+        return "failed", "the chat page stayed on WhatsApp's loading screen - did not open"
+    p = handle_popups(d, "chat opened")
+    if p:
+        return "unknown_popup", p
+    pause(3, 7)
+    # attach the poster
+    attach = find(d, ['footer button[aria-label="Attach"]', 'button[aria-label="Attach"]', '[aria-label="Attach"]',
+                      '[title="Attach"]', 'span[data-icon="plus-rounded"]', 'span[data-icon="attach-menu-plus"]',
+                      'span[data-icon="clip"]', 'span[data-icon="attach"]'], 40)   # 2026-12-22: not always inside <footer>
+    if not attach:
+        return "failed", "no Attach button"
+    before = out_count(d)
+    pause(0.6, 1.8); safe_click(d, attach); pause(1.5, 3)
+    # 2026-12-22 FIX: the only <input type=file> on the page is the STICKER box (accept image/*, one file). The old
+    # code used it, so the poster went out as a STICKER (small, no HD). The real "Photos & videos" box exists only
+    # after that menu item is clicked: click it with a real click and answer the file chooser with the poster.
+    err = upload_as_photo(image)
+    if err:
+        shot(d, "upload_failed")
+        return "failed", err
+    pause(4, 7)
+    if not find(d, ['[aria-label="Send 1 selected"]', '[aria-label^="Send"][role="button"]'], 20):
+        shot(d, "no_preview")
+        return "failed", "the photo preview did not open after the upload"
+    if text is None:                     # 2026-12-21 (user): poster only first - no caption
+        return press_send(d, before)
+    cap = find(d, ['div[contenteditable="true"][aria-label*="caption" i]', 'div[contenteditable="true"][data-tab="10"]',
+                   'div[role="dialog"] div[contenteditable="true"]', 'span[data-icon="send"] ~ div div[contenteditable="true"]'], 20)
+    if not cap:
+        shot(d, "no_caption_box")
+        return "failed", "the photo preview has no caption box"
+    pause(0.6, 1.8); cap.click(); pause(0.6, 1.2)
+    lines = text.split("\n")
+    for i, line in enumerate(lines):
+        for ch in line:
+            cap.send_keys(ch)
+            time.sleep(random.uniform(0.06, 0.14))
+        if i < len(lines) - 1:
+            cap.send_keys(Keys.SHIFT, Keys.ENTER)
+            time.sleep(random.uniform(0.15, 0.35))
+    pause(3, 6)
+    typed = norm(cap.get_attribute("innerText") or cap.text)
+    if norm(text.replace("*", "")) not in norm(typed.replace("*", "")) and norm(text) != typed:
+        s = shot(d, "caption_mismatch")
+        return "failed", f"the caption does not match the message ({len(typed)}/{len(norm(text))} chars) - not sent ({s.name})"
+    return press_send(d, before)
+
+
+OUT_JS = """
+const st = [...document.querySelectorAll('[aria-label]')].filter(e => /^\\s*(sent|delivered|read|pending)\\s*$/i.test(e.getAttribute('aria-label')));
+const icons = [...document.querySelectorAll('span[data-icon^="msg-"]')];
+const last = st.length ? st[st.length - 1].getAttribute('aria-label').trim().toLowerCase()
+           : (icons.length ? icons[icons.length - 1].getAttribute('data-icon') : '');
+return {n: st.length + icons.length, last: last};"""
+
+
+def out_count(d) -> int:
+    try:
+        return d.execute_script(OUT_JS)["n"]
+    except Exception:
+        return 0
+
+
+def safe_click(d, el):
+    try:
+        el.click()
+    except Exception:
+        d.execute_script("arguments[0].click();", el)
+
+
+HD_JS = """
+const vis = e => !!(e && (e.offsetWidth || e.offsetHeight));
+const b = [...document.querySelectorAll('button, div[role="button"], span[role="button"]')].filter(vis)
+  .find(x => /\\bhd\\b|quality/i.test((x.getAttribute('aria-label') || '') + ' ' + (x.getAttribute('title') || '')));
+if (b) { b.click(); return true; }
+return false;"""
+HD_PICK_JS = """
+const vis = e => !!(e && (e.offsetWidth || e.offsetHeight));
+const opt = [...document.querySelectorAll('[role="radio"], label, div[role="button"], button, li, span')].filter(vis)
+  .find(x => /^hd( quality)?\\b/i.test((x.innerText || x.getAttribute('aria-label') || '').trim()));
+if (opt) { opt.click(); return (opt.innerText || opt.getAttribute('aria-label') || '').trim().slice(0, 40); }
+return '';"""
+DONE_JS = """
+const vis = e => !!(e && (e.offsetWidth || e.offsetHeight));
+const b = [...document.querySelectorAll('button, div[role="button"]')].filter(vis)
+  .find(x => /^(done|ok|save|apply)$/i.test((x.innerText || x.getAttribute('aria-label') || '').trim()));
+if (b) { b.click(); return true; }
+return false;"""
+
+
+def choose_hd(d) -> str:
+    """Photo preview: switch to HD quality (2026-12-21: the poster arrived small / blurred in standard quality)."""
+    pause(0.6, 1.8)
+    if not d.execute_script(HD_JS):
+        return "no HD button - sent in standard quality"
+    pause(1.5, 3)
+    picked = d.execute_script(HD_PICK_JS)
+    if picked:
+        pause(1, 2)
+        d.execute_script(DONE_JS)
+        pause(1.5, 3)
+        return f"HD chosen ({picked})"
+    return "HD button pressed (no options shown)"
+
+
+def press_send(d, before: int) -> tuple[str, str]:
+    """HD on, press the photo preview's Send button, then wait for the new message's status."""
+    hd = choose_hd(d)
+    log(f"   {hd}")
+    shot(d, "before_send")
+    send = find(d, ['[aria-label="Send 1 selected"]', '[aria-label^="Send"][role="button"]', 'div[aria-label="Send"]',
+                    'span[data-icon="send"]', 'span[data-icon="wds-ic-send-filled"]'], 15)
+    if not send:
+        return "failed", "no Send button in the photo preview"
+    pause(0.6, 1.8)
+    COMMIT["poster"] = True
+    safe_click(d, send)
+    for _ in range(60):                  # up to 2 min
+        time.sleep(2)
+        st = d.execute_script(OUT_JS)
+        preview_gone = not d.find_elements("css selector", '[aria-label="Send 1 selected"]')
+        # 2026-12-21 test: the poster WAS sent but the mark count did not grow (WhatsApp only keeps the visible
+        # messages on the page). Sent = the preview has closed and the newest mark is not the 'pending' clock.
+        if preview_gone and st["last"] and not re.search(r"pending|msg-time", st["last"]):
+            # 2026-12-22: judge the NEWEST message of the open chat (the chat list's top row may be an older chat)
+            last = d.execute_script("""const m=[...document.querySelectorAll('#main [data-id]')].filter(e=>e.offsetWidth);
+                const l=m[m.length-1]; if(!l) return null;
+                return {photo: !!l.querySelector('[aria-label="Open picture"]'),
+                        sticker: !!l.querySelector('img[alt*="ticker" i], [aria-label*="ticker" i]')};""")
+            if last and last.get("sticker") and not last.get("photo"):
+                return "failed", "WhatsApp sent it as a STICKER, not a photo"
+            note = "photo" if (last and last.get("photo")) else "type not confirmed"
+            return "sent", f"WhatsApp shows the new message as '{st['last']}' ({hd}); {note}"
+    st = d.execute_script(OUT_JS)
+    return "failed", f"pressed Send, but no sent/delivered mark within 2 min (last mark '{st['last']}') - check the chat"
+
+
+def send_text(d, text: str) -> tuple[str, str]:
+    """Type the message key by key into the chat's message box (Shift+Enter between lines), check it, press Enter."""
+    from selenium.webdriver.common.keys import Keys
+    box = find(d, ['footer div[contenteditable="true"][data-testid="conversation-compose-box-input"]',
+                   'footer div[contenteditable="true"][data-tab="10"]', 'footer div[contenteditable="true"]'], 20)
+    if not box:
+        return "failed", "no message box for the text"
+    pause(0.6, 1.8); safe_click(d, box); pause(0.6, 1.2)
+    if norm(box.get_attribute("innerText") or ""):
+        box.send_keys(Keys.COMMAND, "a"); box.send_keys(Keys.BACKSPACE); pause(0.6, 1.2)
+    lines = text.split("\n")
+    for i, line in enumerate(lines):
+        for ch in line:
+            box.send_keys(ch)
+            time.sleep(random.uniform(0.06, 0.14))
+        if i < len(lines) - 1:
+            box.send_keys(Keys.SHIFT, Keys.ENTER)
+            time.sleep(random.uniform(0.15, 0.35))
+    pause(3, 6)
+    typed = norm(box.get_attribute("innerText") or box.text)
+    squash = lambda x: re.sub(r"[\s\u200b\u200c\u200d\ufeff\u00a0]+", "", x or "")   # auto-linked URLs add invisible spacing
+    if squash(text) != squash(typed):
+        s = shot(d, "text_mismatch")
+        # clear it so nothing half-typed is left
+        box.send_keys(Keys.COMMAND, "a"); box.send_keys(Keys.BACKSPACE)
+        return "failed", f"the typed text does not match the message ({len(typed)}/{len(norm(text))} chars) - not sent ({s.name})"
+    shot(d, "text_before_send")
+    before = out_count(d)
+    pause(0.6, 1.8)
+    COMMIT["text"] = True
+    box.send_keys(Keys.ENTER)
+    for _ in range(45):
+        time.sleep(2)
+        st = d.execute_script(OUT_JS)
+        left = norm(box.get_attribute("innerText") or "")
+        if not left and st["last"] and not re.search(r"pending|msg-time", st["last"]):
+            return "sent", f"text shows as '{st['last']}'"
+    return "failed", "pressed Enter, but the text shows no sent mark within 90 s - check the chat"
+
+
+FWD_DIALOG_JS = """
+const vis = e => !!(e && (e.offsetWidth || e.offsetHeight));
+const d = [...document.querySelectorAll('[role="dialog"], div[data-animate-modal-popup="true"]')].filter(vis)
+  .find(x => /forward/i.test(x.innerText || x.getAttribute('aria-label') || ''));
+return d || null;"""
+
+
+def forward_poster(d, source: str, target: str) -> tuple[str, str]:
+    """2026-12-22 (user): forward the newest photo of the source chat (Sandeep's own chat, HD poster) to target.
+    Stops before the final Send unless exactly one chat is selected in the forward dialog."""
+    from selenium.webdriver.common.action_chains import ActionChains
+    src = re.sub(r"\D", "", source); src = "91" + src if len(src) == 10 else src
+    tgt = re.sub(r"\D", "", target)[-10:]
+    log(f"   opening the source chat {src[:4]}******{src[-2:]}")
+    d.get(f"https://web.whatsapp.com/send?phone={src}")
+    pause(8, 14)
+    if wait_ready(d) != "ok":
+        return "failed", "WhatsApp not ready (source chat)"
+    for _ in range(20):
+        if d.execute_script(STATE_JS)["composer"]:
+            break
+        time.sleep(1.5)
+    p = handle_popups(d, "source chat")
+    if p:
+        return "unknown_popup", p
+    pause(3, 6)
+    PHOTO_JS = """
+const vis = e => !!(e && (e.offsetWidth || e.offsetHeight));
+const imgs = [...document.querySelectorAll('img')].filter(vis)
+  .filter(i => i.getBoundingClientRect().x > window.innerWidth * 0.35 && i.getBoundingClientRect().width > 120);
+return imgs.length ? imgs[imgs.length - 1] : null;"""
+    FWD_JS = """
+const vis = e => !!(e && (e.offsetWidth || e.offsetHeight));
+const f = [...document.querySelectorAll('[aria-label="Forward media"], [aria-label="Forward"]')].filter(vis);
+return f.length ? f[f.length - 1] : null;"""
+    img = btn = None
+    for _ in range(25):                               # the photo is drawn a few seconds after the chat opens
+        btn = d.execute_script(FWD_JS)
+        img = img or d.execute_script(PHOTO_JS)
+        if btn:
+            break
+        if img:
+            try:
+                d.execute_script("arguments[0].scrollIntoView({block:'center'});", img)
+                ActionChains(d).move_to_element(img).perform()
+            except Exception:
+                pass
+        time.sleep(1)
+    if not img and not btn:
+        shot(d, "fwd_no_photo")
+        return "failed", "no photo in the source chat"
+    if btn is None:
+        shot(d, "fwd_no_button")
+        return "failed", "no Forward button next to the photo"
+    dlg = None
+    for attempt in range(2):                          # a real mouse click (a script click is ignored here)
+        pause(0.6, 1.8)
+        if img is not None:
+            try:
+                ActionChains(d).move_to_element(img).perform(); pause(1, 2)
+            except Exception:
+                pass
+        cand = None                                   # as in the 08:02 run that opened the dialog: last visible match
+        for el in d.find_elements("css selector", '[aria-label="Forward media"], [aria-label="Forward"], [aria-label^="Forward"]'):
+            try:
+                if el.is_displayed():
+                    cand = el
+            except Exception:
+                pass
+        safe_click(d, cand or btn)
+        for _ in range(6):
+            time.sleep(1)
+            dlg = d.execute_script(FWD_DIALOG_JS)
+            if dlg:
+                break
+        if dlg:
+            break
+        btn = d.execute_script(FWD_JS) or btn
+    if not dlg:
+        shot(d, "fwd_no_dialog")
+        return "failed", "the Forward dialog did not open"
+    box = None     # the SEARCH box at the top (the box at the bottom is the caption - never type there)
+    for el in dlg.find_elements("css selector", '[contenteditable="true"], input'):
+        try:
+            lab = " ".join(filter(None, [el.get_attribute(x) for x in ("aria-label", "aria-placeholder", "placeholder", "title")]))
+            if el.is_displayed() and re.search(r"search", lab, re.I):
+                box = el; break
+        except Exception:
+            pass
+    if not box:
+        shot(d, "fwd_no_search")
+        return "failed", "no search box in the Forward dialog"
+    pause(0.6, 1.8); safe_click(d, box)
+    for ch in tgt:
+        box.send_keys(ch); time.sleep(random.uniform(0.06, 0.14))
+    pause(3, 5)
+    rows = []      # one entry per chat: its checkbox, then the text of its row
+    seen_rows = set()
+    for cb in dlg.find_elements("css selector", '[role="checkbox"], input[type="checkbox"]'):
+        try:
+            if not cb.is_displayed():
+                continue
+            row = d.execute_script("let a=arguments[0]; for(let k=0;k<6&&a;k++){a=a.parentElement; if(a && (a.innerText||'').trim().length>2) return a;} return arguments[0];", cb)
+            txt = re.sub(r"\s+", " ", row.text or "").strip()
+            rid = d.execute_script("const r=arguments[0].getBoundingClientRect(); return Math.round(r.y/20);", cb)
+            if txt and not re.match(r"my status", txt, re.I) and rid not in seen_rows:
+                seen_rows.add(rid)                    # one chat row can hold two checkbox elements
+                rows.append(cb)
+        except Exception:
+            pass
+    names = [re.sub(r"\s+", " ", d.execute_script("let a=arguments[0]; for(let k=0;k<6&&a;k++){a=a.parentElement; if(a && (a.innerText||'').trim().length>2) return a.innerText;} return '';", r) or "").strip()[:50] for r in rows]
+    log(f"   forward search for the number gives: {names}")
+    if len(rows) != 1:
+        s1 = shot(d, "fwd_not_one_result")
+        return "failed", f"the Forward search did not give exactly one chat ({len(rows)}) - nothing sent ({s1.name})"
+    pause(0.6, 1.8); safe_click(d, rows[0]); pause(2, 3)
+    send = None
+    for el in d.find_elements("css selector", '[aria-label="Send"], span[data-icon="send"], [aria-label^="Send"]'):
+        try:
+            if el.is_displayed():
+                send = el
+        except Exception:
+            pass
+    if not send:
+        s1 = shot(d, "fwd_no_send")
+        return "failed", f"no Send button in the Forward dialog - nothing sent ({s1.name})"
+    shot(d, "fwd_before_send")
+    pause(0.6, 1.8); safe_click(d, send)
+    for _ in range(20):
+        time.sleep(1.5)
+        if not d.execute_script(FWD_DIALOG_JS):
+            return "sent", f"poster forwarded to {names[0]}"
+    return "failed", "pressed Send in the Forward dialog, but it did not close - check the chat"
+
+
+CONN_ERR = re.compile(r"invalid session id|disconnected|not connected to devtools|session deleted|"
+                      r"target window already closed|no such window|web view not found", re.I)
+
+
+def open_chat(d, phone: str) -> str:
+    """Open the chat of this number and wait for its message box; '' = ready, else the problem."""
+    digits = re.sub(r"\D", "", phone)
+    digits = "91" + digits if len(digits) == 10 else digits
+    d.get(f"https://web.whatsapp.com/send?phone={digits}")
+    pause(8, 14)
+    for _ in range(20):
+        if d.execute_script(STATE_JS)["composer"]:
+            break
+        time.sleep(1.5)
+    else:
+        return "the chat did not open"
+    if not wait_stable_chat(d):
+        return "the chat page stayed on WhatsApp's loading screen"
+    return handle_popups(d, "chat opened")
+
+
+def deliver(d, t: dict, text: str, a) -> tuple[str, str, object]:
+    """The poster as a photo, then the text as a separate message (user 2026-12-22).
+    2026-12-22: if Selenium's connection to Edge drops (seen 3 times: 'invalid session id'), attach again to the same
+    window and redo the step - but only while that step's Send / Enter has NOT been pressed (COMMIT)."""
+    st = {"poster": bool(a.text_only), "text": bool(a.no_text or a.with_text)}
+    need_open = bool(a.text_only)
+    detail = ""
+    for attempt in range(1, 4):
+        try:
+            if not st["poster"]:
+                COMMIT["poster"] = False
+                status, detail = send_one(d, t["phone"], text if a.with_text else None, POSTER)
+                if status == "failed" and attempt < 3 and not COMMIT["poster"] and re.search(
+                        r"no Attach|upload|preview|did not open|no message box|not ready", detail, re.I):
+                    # a failure BEFORE Send: nothing was sent - try again with a fresh connection (always re-opens the chat)
+                    log(f"   {detail} - trying again (try {attempt + 1} of 3)")
+                    time.sleep(random.uniform(15, 30))
+                    d = open_edge()
+                    continue
+                if status != "sent":
+                    return status, detail, d
+                st["poster"] = True
+                log(f"   poster {detail}")
+            if st["text"]:
+                return "sent", detail, d
+            if need_open:
+                problem = open_chat(d, t["phone"])
+                if problem:
+                    return "poster_only", f"poster sent; text not sent: {problem}", d
+                need_open = False
+            else:
+                pause(5, 12)                          # a person pauses before typing the follow-up text
+            COMMIT["text"] = False
+            t_status, t_detail = send_text(d, text)
+            st["text"] = True
+            if a.text_only:
+                return ("sent" if t_status == "sent" else "failed"), f"text only; text: {t_detail}", d
+            return ("sent" if t_status == "sent" else "poster_only"), f"poster sent; text: {t_detail}", d
+        except Exception as e:
+            msg = str(e).splitlines()[0][:150]
+            if (COMMIT["poster"] and not st["poster"]) or (COMMIT["text"] and not st["text"]):
+                what = "the poster" if not st["poster"] else "the text"
+                return ("unsure" if not st["poster"] else "poster_only"), \
+                    f"connection lost right after Send for {what} ({msg}) - check the chat before sending again", d
+            if CONN_ERR.search(str(e)) and attempt < 3:
+                log(f"   connection to Edge lost ({msg}) - attaching again (try {attempt + 1} of 3)")
+                time.sleep(random.uniform(8, 15))
+                try:
+                    d = open_edge()
+                except Exception as e2:
+                    return "failed", f"could not attach again: {str(e2).splitlines()[0][:100]}", d
+                need_open = st["poster"]
+                continue
+            return ("poster_only" if st["poster"] else "failed"), f"script error: {msg}", d
+    return "failed", "gave up after 3 tries", d
+
+
+# ---------------------------------------------------------------- main
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--test", help="send ONE message to this number (on-demand test)")
+    ap.add_argument("--max", type=int, default=5)
+    ap.add_argument("--with-text", action="store_true", help="caption under the photo (not working yet)")
+    ap.add_argument("--no-text", action="store_true", help="poster only, no separate text message")
+    ap.add_argument("--text-only", action="store_true", help="only the text message; the poster is sent by Sandeep (user 2026-12-22)")
+    ap.add_argument("--forward-from", help="forward the newest photo from this chat instead of uploading it")
+    a = ap.parse_args()
+    text = MESSAGE.read_text(encoding="utf-8").strip()
+    if not POSTER.exists():
+        log(f"poster missing: {POSTER}"); return 1
+    if any(ord(ch) > 0xFFFF for ch in text):
+        log("the message has characters outside the basic range (some emoji) - the browser cannot type them"); return 1
+    if not a.test:
+        log("only --test is built so far (user 2026-12-21: test message first)"); return 1
+    targets = [{"phone": a.test, "name": "TEST", "college": "TEST"}]
+    con = db()
+    d = open_edge()
+    sent = failed = 0
+    try:
+        r = wait_ready(d)
+        if r == "logged_out":
+            s = shot(d, "logged_out")
+            log("[STOP] WhatsApp is logged out (QR code shown)")
+            telegram("WhatsApp posters: logged out", "ACTION - open the WhatsApp Edge and scan the QR code again.", s)
+            return 1
+        if r != "ok":
+            s = shot(d, "not_ready"); log("[STOP] WhatsApp Web did not load"); return 1
+        p = handle_popups(d, "start")
+        if p:
+            s = shot(d, "unknown_popup")
+            log(f"[STOP] unknown pop-up: {p}")
+            telegram("WhatsApp posters: unknown pop-up - nothing sent", f"{p}\nACTION - see the screenshot.", s)
+            return 1
+        for n, t in enumerate(targets, 1):
+            log(f"[{n}/{len(targets)}] reading the chat list first")
+            browse_chat_list(d)
+            try:
+                if a.forward_from:
+                    status, detail = forward_poster(d, a.forward_from, t["phone"])
+                    if status == "sent" and not a.no_text:
+                        log(f"   {detail}")
+                        pause(5, 12)
+                        tp = re.sub(r"\D", "", t["phone"]); tp = "91" + tp if len(tp) == 10 else tp
+                        d.get(f"https://web.whatsapp.com/send?phone={tp}"); pause(8, 14)
+                        for _ in range(20):
+                            if d.execute_script(STATE_JS)["composer"]:
+                                break
+                            time.sleep(1.5)
+                        pp = handle_popups(d, "target chat")
+                        if pp:
+                            status, detail = "poster_only", f"poster forwarded; text not sent: {pp}"
+                        else:
+                            t_status, t_detail = send_text(d, text)
+                            status, detail = ("sent" if t_status == "sent" else "poster_only"), f"poster forwarded; text: {t_detail}"
+                else:
+                    status, detail, d = deliver(d, t, text, a)
+            except Exception as e:                   # never crash with a half-made message on screen
+                status, detail = "failed", f"script error: {str(e).splitlines()[0][:160]}"
+            s = shot(d, f"after_{status}")
+            con.execute("insert into sent (at, phone, name, college, poster, status, detail, test) values (?,?,?,?,?,?,?,?)",
+                        (dt.datetime.now().isoformat(timespec="seconds"), re.sub(r"\D", "", t["phone"])[-10:], t["name"],
+                         t["college"], POSTER.name, status, detail, 1 if a.test else 0))
+            con.commit()
+            log(f"   {status.upper()}: {detail}")
+            if status in ("sent", "poster_only"):
+                sent += 1
+            else:
+                failed += 1
+                if status in ("logged_out", "unknown_popup"):
+                    telegram(f"WhatsApp posters: {status}", f"{detail}\nACTION - see the screenshot.", s)
+                    break
+            if n < len(targets):
+                w = random.uniform(*GAP); log(f"   waiting {w:.0f} s"); time.sleep(w)
+        pause(30, 60)                               # leave the screen still after the last send
+        telegram(f"WhatsApp {'TEST ' if a.test else ''}posters: {sent} sent, {failed} failed",
+                 f"Poster {POSTER.name}." + ("" if not failed else f"\nACTION - see {LOG.name}"), s)
+    finally:
+        close_edge(d)
+    log(f"DONE: {sent} sent, {failed} failed")
+    return 0 if not failed else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
