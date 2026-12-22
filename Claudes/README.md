@@ -36,6 +36,7 @@ Last updated: 2026-12-14.
 | Run an Instagram event campaign for one city | `Instagram_College_Comments` -> `launchers/Run_Event_Campaign.command` | on request only (ask the agent) |
 | Delete one of our Instagram comments | `Instagram_College_Comments/src/delete_my_comment.py` | by hand |
 | Post certificates (one image per post) on Instagram @internsafar2026 | `Instagram_Certificates`: put images in `input/`, double-click `Post_Certificates.command` (README there) | on demand only |
+| Make posters / certificates / decks / documents with Kimi (NVIDIA) or DeepSeek; CadraThon poster designs | `KimiStudio` (README_MAC.md there; `source .venv/bin/activate` first) | by hand |
 | Like / comment on Instagram (jain35) | `Instagram_Automation`, `Excis` | by hand (launchers) |
 | Tweet college campaigns (InternSafar) | `Twitter_Campaigns` | scheduled 06:00 / 12:30 |
 | Email employers / colleges (InternSafari, GCC) | `~/Downloads/Claudes/elasticmail` (see its `README_FOLDERS.txt`) | by hand, batch launchers |
@@ -90,6 +91,8 @@ Last updated: 2026-12-14.
 |---|---|---|---|
 | `Instagram_College_Comments` | PlacementHub competition comments on college posts (jain35 Firefox + internsafar2026 Brave); event campaigns per city; DM campaign stopped 2026-12-12 | comments 05:20; events on request | to write |
 | `Instagram_Certificates` | Posts competition certificates from `input/` on @internsafar2026 (Brave 9227), fresh browser per post, max 10 per run; posted -> `processed/`, unclear -> `needs_check/`; captions set per event in the script | on demand (since 2026-12-20) | yes |
+| `KimiStudio` | Kimi / DeepSeek design studio from the Windows PC: posters, certificates, standees, decks, documents; `retry_kimi.py` keeps asking Kimi for the CadraThon poster designs. Keys in `keys/`, fonts in `shared/fonts/` - both kept out of GitHub | set up 21 Dec 2026; by hand | `README_MAC.md` |
+| `Campus_Hiring_Drive_LinkedIn` | 8 Google searches for LinkedIn "campus hiring drive" posts -> opens the posts -> college / TPO contacts CSV -> CSV on Telegram (Edge, own profile, port 9333) | live: daily 16:35 (since 22 Dec 2026), clean CSV on Telegram | `README_MAC.md` |
 | `Instagram_Automation` | Like and comment on Instagram from jain35 (Firefox 2831) | by hand | yes |
 | `Excis` | Instagram comments from jain35 for Excis (Firefox 2831) | by hand | yes |
 | `Twitter_Campaigns` | InternSafar tweets to college / state handles (Firefox); daily complaints from @AppKiAawaz (Brave, since 2026-12-16): MSEDCL power rates, PMC Hadapsar station roads | 06:00, 12:30; 22:15 | `README_MAC.md` |
@@ -157,6 +160,7 @@ launchd: 2026-12-15 16:05 (29 loaded jobs); since then added: MSEDCL tweet 22:15
 | 13:15 | RCS GPT GURU text + image campaign from phone 8275472153 (Edge), 2 of 3, up to 100, hard stop 195 min - TRIAL, runs together with phone 1 (15 min later) | `Mumbai_Colleges_RCS` (`scheduled_rcs_phone2.sh`) | `rcs.gptguru.phone2.3xdaily` |
 | 13:30 | Workday apply | `ATS/Workday` | `ats.workday.daily1330` |
 | 15:30 | Naukri apply, Gomathy OR Milind - they ALTERNATE (Gomathy 17, 19, 21 Dec ...; Milind 18, 20, 22 Dec ...); never both on one day; hard stop 60 min for both | `Chrome Gomathy_72`, `Milind_62` | `naukri.gomathy.daily1030` (runs 15:30), `naukri.milind.daily1530` |
+| 16:35 | Campus hiring drive: Google searches -> LinkedIn posts -> contacts -> Script 10 cleanup -> clean CSV on Telegram; latest start 16:55, hard stop 17:20 | `Campus_Hiring_Drive_LinkedIn` | `campus.hiring.daily1635` |
 | 17:35 | ADP follow-up of incomplete applications, then ADP apply (80 min) | `ATS/ADP` | `ats.adp.apply.daily1735` |
 | 18:00 | Breezy apply | `ATS/BreezyHR` | `ats.breezy.apply.daily1800` |
 | 18:00 | RCS Bizathon campaign (3 of 3) | `Mumbai_Colleges_RCS` | `rcs.bizathon.4xdaily` |
