@@ -19091,3 +19091,85 @@ Sites: 3m/Search=parked, abbott/abbottcareers=account, abcfinancial/ABCFinancial
 ======================================================================
 Report: /Volumes/Seagate/Claudes/ATS/data/reports/pipeline_2026-12-20_17-34-42.html
 2026-12-20 17:34:43 ATS run finished, exit code 0, applied this run: 30 (total 1087)
+================ 2026-12-21 13:30:06 scheduled ATS run (max 200, 10 per company)
+Saved result pages found: 5
+   Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Pune_ - brave p1 (11_12_2026 04_31_59).html
+   Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Bengaluru_ - brave p1 (11_12_2026 04_33_48).html
+   Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Mumbai_ - brave p1 (11_12_2026 04_37_12).html
+   Workday-Search - site_myworkdayjobs.com _Head of Delivery_ _Hyderabad_ - brave p1 (12_12_2026 04_34_46).html
+   Workday-Search - site_myworkdayjobs.com _Head of Delivery_ _Mumbai_ - brave p1 (12_12_2026 04_35_59).html
+
+$ import_workday_sites.py --expand
+Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Pune_ - brave p1 (11_12_2026 04_31_59).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Bengaluru_ - brave p1 (11_12_2026 04_33_48).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Mumbai_ - brave p1 (11_12_2026 04_37_12).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+Workday-Search - site_myworkdayjobs.com _Head of Delivery_ _Hyderabad_ - brave p1 (12_12_2026 04_34_46).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+Workday-Search - site_myworkdayjobs.com _Head of Delivery_ _Mumbai_ - brave p1 (12_12_2026 04_35_59).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+   429 rate limited, waiting 15s...
+   429 rate limited, waiting 60s...
+   429 rate limited, waiting 180s...
+   ! zelis.wd1.myworkdayjobs.com/ZelisCareers: RuntimeError still rate limited (HTTP 429)
+ expanded zelis.wd1.myworkdayjobs.com/ZelisCareers: +0 jobs
+   429 rate limited, waiting 15s...
+   429 rate limited, waiting 60s...
+   429 rate limited, waiting 180s...
+   ! outsystems.wd5.myworkdayjobs.com/OutSystems: RuntimeError still rate limited (HTTP 429)
+ expanded outsystems.wd5.myworkdayjobs.com/OutSystems: +0 jobs
+   429 rate limited, waiting 15s...
+   429 rate limited, waiting 60s...
+   429 rate limited, waiting 180s...
+   ! otis.wd5.myworkdayjobs.com/REC_Ext_Gateway: RuntimeError still rate limited (HTTP 429)
+ expanded otis.wd5.myworkdayjobs.com/REC_Ext_Gateway: +0 jobs
+   429 rate limited, waiting 15s...
+   429 rate limited, waiting 60s...
+   429 rate limited, waiting 180s...
+   ! cotality.wd5.myworkdayjobs.com/ACQ: RuntimeError still rate limited (HTTP 429)
+ expanded cotality.wd5.myworkdayjobs.com/ACQ: +0 jobs
+   429 rate limited, waiting 15s...
+   ! takeda.wd3.myworkdayjobs.com/External: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded takeda.wd3.myworkdayjobs.com/External: +0 jobs
+   429 rate limited, waiting 15s...
+   429 rate limited, waiting 60s...
+   429 rate limited, waiting 180s...
+   ! walmart.wd5.myworkdayjobs.com/WalmartExternal: RuntimeError still rate limited (HTTP 429)
+ expanded walmart.wd5.myworkdayjobs.com/WalmartExternal: +0 jobs
+DB: 282 sites, 18661 jobs (17093 pending)
+
+$ apply_workday_jobs.py --max 200 --per-site 10 --browser chrome --live
+selection: 12030 pending, 1517 filtered out by title/location, 200 picked
+LIVE: 200 job(s)
+LIVE: 1 job(s)
+
+>> Project Manager-IT Governance | https://osfglobal.wd5.myworkdayjobs.com/en-US/OSF/job/Mexico-City/Project-Manager_JR-0003834
+   registration outcome: signed_in 
+   step 1: info
+   step 2: experience
+   expanded 'Work Experience' section
+   expanded 'Education' section
+   step 3: questions
+   page reported errors, re-filling once: Errors Found | Error-What is your required gross (before tax) annual salary? | Error: The field What is your required gross (before tax) annual salary
+   step 4: questions
+   guessed: Is relocation required to take on this role?*  -> Yes
+   guessed: What is your required gross (before tax) annual salary?* -> 0
+   guessed: Names should be typed in Proper Case - not in all CAPITALS* -> I have typed my name in Proper Case
+   guessed: Do you want to be considered for and contacted about other roles? If you consent, the Open Society Foundations will reta -> Yes
+   -> needs_review stuck on 'questions' page: Errors Found | Error-What is your required gross (before tax) annual salary? | Error: The field What is your required gross (before tax) annual salary? is required and must have a value.
+  (human pace: waiting 133s)
+LIVE: 1 job(s)
+
+>> Program Manager | https://osfglobal.wd5.myworkdayjobs.com/en-US/OSF/job/Amman/Program-Manager_JR-0003835
+   diag: no Apply button at https://osfglobal.wd5.myworkdayjobs.com/en-US/OSF/job/Amman/Program-Manager_JR-0003835; buttons: ['utilityButtonSignIn:Sign In', 'navigationItem-Search for Jobs:Search for Jobs', 'hammyMenuIcon:', 'searchForJobsButton:Search for Jobs']
+   -> skipped no Apply button (posting closed?)
+  (human pace: waiting 72s)
+LIVE: 1 job(s)
+
+>> Program Manager | https://magna.wd3.myworkdayjobs.com/en-US/Magna/job/Saltillo-MX/Program-Manager_R00211864
+   registration outcome: timeout messages: 
+   no form yet - checking Gmail for an activation link...
+14:00:09 HARD STOP: 30 min reached - stopping this job (user 2026-12-17)
+2026-12-21 14:00:09 ATS run finished, exit code 143, applied this run: 0 (total 1087)

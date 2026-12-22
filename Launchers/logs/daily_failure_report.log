@@ -844,3 +844,50 @@ Last line: 2026-12-20 13:00:11 job portals finished: 2 applied this run (total 2
 - 2026-12-20 18:11:48 rejection Magna | Application failed, internal candidate applied as external
 
 Report: /Volumes/Seagate/Launchers/logs/failure_reports/failures_20261221_0900.txt
+Scheduled-job failures, last 24 h (21 Dec 09:00 - 22 Dec 09:00)
+
+## MAJOR failures (whole run failed)
+
+### Workday job applications (13:30)
+21 Dec 13:30 run - scheduled ATS run (max 200, 10 per company):
+- 2026-12-21 14:00:09 ATS run finished, exit code 143, applied this run: 0 (total 1087)
+
+### Job portals: NaukriGulf, Bayt, Hiredly (12:30)
+21 Dec 12:30 run - job portals (30 min hard stop): naukrigulf:10 bayt:8 hiredly:8:
+- 12:49:52 [bayt] SUMMARY: Bayt (Middle East): 0 applied in 9 min. failed 6, external 4
+- 12:58:52 [hiredly] SUMMARY: Hiredly (Malaysia): 0 applied in 8 min. failed 16
+Last line: 2026-12-21 12:59:24 job portals finished: 2 applied this run (total 24)
+
+### Naukri apply, Gomathy (15:30, alternate days)
+21 Dec 15:30 run - scheduled gomathy run:
+- 2026-12-21 16:30:18 gomathy run finished, exit code 143
+Last line: [16:30:22] Email sent to sandeepjain200019@gmail.com: Naukri Gomathy run finished 21 Dec 16:30 - applied: 24
+
+## Minor failures (single items)
+
+### Company career sites applications: Phenom, Teamtailor, Manatal, Zoho (19:45)
+21 Dec 18:40 run - guest ATS apply (30 min): phenom teamtailor manatal zoho:
+- 18:44:24 could not select 'No' for a job  (x3)
+- 19:09:17 SUMMARY: [('tlcworldwide', 'Head of Partnerships', 'skipped'), ('tlcworldwide', 'Account Director', 'skipped'), ('tlcworldwide', 'Strategy Director', 'skipped'), ('tlcworldwide', 'Creative Director', 'skipped'), ('tlcworldwide', 'Growth Director', 'skipped')]
+
+### gmail.archive.daily2130
+21 Dec 21:30 run - Gmail: archive job-application mails:
+- 2026-12-21 21:30:20 [archive] NVIDIA key21.json failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b  (x8)
+- 2026-12-21 21:31:02 [archive] NVIDIA key9.json failed: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authorization failed'}
+
+### Instagram college comments, @jain35 + @internsafar2026 (05:20)
+22 Dec 05:20 run - Instagram campaign: 10 comments per account, 0 DMs:
+- (telegram send failed: URLError)
+
+### Job portals: NaukriGulf, Bayt, Hiredly (12:30)
+21 Dec 12:30 run - job portals (30 min hard stop): naukrigulf:10 bayt:8 hiredly:8:
+- 12:40:19 [naukrigulf] SUMMARY: NaukriGulf (Gulf): 2 applied in 10 min. failed 2, skipped 1, applied 2, external 4
+
+### LinkedIn Easy Apply, Sandeep (07:00)
+22 Dec 07:00 run (started 07:47):
+- 2026-12-22 07:50:01 [ERROR]: DeepSeek fallback also failed for a job: cannot access local variable 'os' where it is not associated with a value
+- 2026-12-22 07:50:01 [+00:02:51] - ERROR - DeepSeek fallback also failed for a job: cannot access local variable 'os' where it is not associated with a value
+- 2026-12-22 07:50:21 [INFO] Zlinkedin_config: Easy Apply native click did not open modal; trying next method.  (x2)
+- 2026-12-22 07:50:27 [INFO] Zlinkedin_config: Easy Apply js click did not open modal; trying next method.  (x2)
+
+Report: /Volumes/Seagate/Launchers/logs/failure_reports/failures_20261222_0900.txt
