@@ -1,0 +1,76 @@
+{
+  "_note": "Config for the Mac copy of KimiStudio. This file becomes config.json inside KimiStudio_Mac.zip. Every path is relative to the project folder and uses forward slashes.",
+  "nvidia": {
+    "api_url": "https://integrate.api.nvidia.com/v1/chat/completions",
+    "model": "moonshotai/kimi-k3.1-pro",
+    "keys_dir": "keys",
+    "default_key_file": "keys/key1.json"
+  },
+  "folders": {
+    "saved_json_dir": "data",
+    "output_decks": "output/decks",
+    "output_certificates": "output/certificates",
+    "output_standees": "output/standees",
+    "output_posters": "output/posters",
+    "input_dir": "input",
+    "output_drafts": "output/drafts",
+    "output_docs": "output/docs",
+    "logs_dir": "logs"
+  },
+  "logos": {
+    "placementhub": "shared/logos/placementhub_logo_clear.png",
+    "placementhub_alt": "shared/logos/placementlogo.png",
+    "placementhub_icon": "shared/logos/Purple Gradient Graduation P Icon.png",
+    "internsafar": "shared/logos/internsafar.png"
+  },
+  "assets": {
+    "openai_blossom_white": "input/OpenAI-logos/OpenAI-logos/PNGs/OAI_OpenAI-Blossom_White.png",
+    "openai_wordmark_white": "input/OpenAI-logos/OpenAI-logos/PNGs/OAI_OpenAI_Wordmark_White.png",
+    "standee_approved_design": "shared/images/Bizathon_Standee_6ft_x_2ft_Approved_Design.png",
+    "fonts_dir": "shared/fonts"
+  },
+  "brand": {
+    "name": "PlacementHub",
+    "email": "support@placementhub.online",
+    "whatsapp": "+91 724 907 2620",
+    "website": "placementhub.online"
+  },
+  "default_brand": "placementhub",
+  "brands": {
+    "placementhub": {
+      "name": "PlacementHub",
+      "logo": "placementhub",
+      "primary": "#3D0066",
+      "secondary": "#7A00C2",
+      "accent": "#FFD600",
+      "extra": [
+        "#1D2FB8",
+        "#E5487F",
+        "#5B6B7F"
+      ],
+      "font": "Segoe UI",
+      "footer": "placementhub.online",
+      "email": "support@placementhub.online",
+      "whatsapp": "+91 724 907 2620",
+      "website": "placementhub.online",
+      "verify_url": "https://placementhub.online/verify/{id}"
+    },
+    "internsafar": {
+      "name": "InternSafar",
+      "logo": "internsafar",
+      "primary": "#2A17B8",
+      "secondary": "#6A1FF2",
+      "accent": "#FFB020",
+      "extra": [
+        "#0FA3B1",
+        "#E56B6F",
+        "#5B6B7F"
+      ],
+      "font": "Segoe UI",
+      "footer": "",
+      "email": "",
+      "whatsapp": "",
+      "website": ""
+    }
+  }
+}

@@ -1,0 +1,18 @@
+# started : 2026-12-22 06:55:25
+# script  : make_design_poster.py
+# folder  : /Volumes/Seagate/Claudes/KimiStudio
+# command : python make_design_poster.py --input prompts/cadrathon_A_purple.txt --mode new --format portrait --provider nvidia --ask --out output/posters/Cadrathon_kimi_A --ref "input/WhatsApp Image 2026-12-18 at 12.46.04.jpeg" --ref input/cadrathon_designed_here_16-03.png
+# python  : 3.13.5
+
+  log: logs/2026-12-22_06-55-25_make_design_poster.log
+  read cadrathon_A_purple.txt: brief, 4439 chars of text, 0 image(s)
+  read WhatsApp Image 2026-12-18 at 12.46.04.jpeg: poster, 0 chars of text, 1 image(s)
+  read cadrathon_designed_here_16-03.png: poster, 0 chars of text, 1 image(s)
+  mode: new
+  provider: Kimi on NVIDIA (moonshotai/kimi-k3.1-pro) (--provider nvidia)
+  using key file: key33.json (random)
+  asking moonshotai/kimi-k3.1-pro ...
+  image not accepted (HTTP 403: {"status":403,"title":"Forbidden","detail":"Authorization failed"}); sending text only
+NVIDIA API error: HTTP 403: {"status":403,"title":"Forbidden","detail":"Authorization failed"}
+
+# finished: 2026-12-22 06:55:26  status: error  took: 1.0s

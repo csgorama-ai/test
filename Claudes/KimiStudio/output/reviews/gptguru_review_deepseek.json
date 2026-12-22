@@ -1,0 +1,95 @@
+{
+  "verdict": "A well-structured, benefit-led page with strong copy and a genuinely useful problem bank, but it lacks the credibility and conversion essentials — no dates, no registration CTA, no prizes detail beyond first place, and no proof — so it reads as informative rather than actionable.",
+  "strengths": [
+    "Strong hook and framing: 'You use ChatGPT. But how well can you really use it?' immediately positions the competition as a skill test, not a giveaway.",
+    "The 'Before you join, ask yourself' self-qualification block is excellent UX — it sets expectations and filters for the right participant without gatekeeping.",
+    "Clear, scannable highlights row (180 problems / 15 categories / solo / ₹10,000 / free) gives the key facts above the fold.",
+    "Problem bank is genuinely valuable content: concrete, India-specific civic problems written as open questions, which doubles as SEO and as a reason to stay on page.",
+    "Consistent, plain-English tone with no jargon; the 'not shortcuts' framing is repeated coherently across sections.",
+    "Category grouping with counts (15 problems each) sets accurate expectations and aids navigation."
+  ],
+  "issues": [
+    {
+      "area": "Call to action",
+      "problem": "There is no primary conversion CTA anywhere in the visible text. The only button is 'Hackathon rules ↓', which is a scroll link, not an action. 'Explore the problem bank' is a secondary anchor. A visitor who is convinced has nowhere to go.",
+      "fix": "Add a single, high-contrast primary CTA (e.g. 'Register free' / 'Join GPT Guru') repeated after the hero, after the highlights, and at the end of the problem bank. Until the registration link exists, use a clearly labelled placeholder state such as 'Registration opens soon — notify me' with an email capture, and mark the destination as needs input from owner.",
+      "severity": "high",
+      "needs_owner_input": true
+    },
+    {
+      "area": "Trust and credibility",
+      "problem": "No dates, no timeline, no judging criteria, no evaluation process, no organiser/contact identity, no past-edition proof, and no explanation of how winners are selected. For a cash-prize competition, this is the single biggest credibility gap — students cannot judge whether it is real or worth their time.",
+      "fix": "Add a compact 'How it works' strip (pick a problem → build with ChatGPT → submit → judging → results) and a 'Key dates' block. If dates are genuinely unpublished, state that explicitly ('Dates to be announced') rather than omitting the section, so the absence reads as intentional. Add organiser name, contact email and a short 'How we judge' note. All of this is needs input from owner.",
+      "severity": "high",
+      "needs_owner_input": true
+    },
+    {
+      "area": "Prizes and clarity",
+      "problem": "The highlights row says '₹10,000 First prize Plus additional winners', which is vague and undersells the fixed prize structure (₹10,000 / ₹5,000 / 10 × ₹2,000). 'Plus additional winners' reads as an afterthought and invites suspicion.",
+      "fix": "Replace with an explicit prize block: 1st ₹10,000 · 2nd ₹5,000 · 10 × ₹2,000. State whether prizes are cash, whether there are certificates for all participants, and whether there is a participation certificate — only if confirmed by owner.",
+      "severity": "medium",
+      "needs_owner_input": true
+    },
+    {
+      "area": "Visual hierarchy",
+      "problem": "The page has three near-identical section openers in a row ('Why this hackathon', 'Hackathon highlights', 'Explore the problem bank') each with a heading plus a one-line subhead. Rhythm flattens — nothing signals which section matters most, and the eye has no clear path from hero to CTA.",
+      "fix": "Vary section weight: make 'Why this hackathon' a two-column or pull-quote treatment, keep 'Highlights' as a compact stat band, and give the problem bank a distinct surface (tinted background or card grid) so it reads as a tool rather than another text block. Reserve the teal accent for CTAs and active states only.",
+      "severity": "medium",
+      "needs_owner_input": false
+    },
+    {
+      "area": "Mobile layout",
+      "problem": "The problem bank renders 180 questions as a long flat list under category headings. On mobile this becomes an extremely long scroll with no way to jump between categories, and the category labels (A, B, C…) are not obviously interactive.",
+      "fix": "Make categories collapsible accordions, collapsed by default on mobile, with a sticky horizontal category chip bar at the top of the section. Show '15 problems' as a count badge on each chip. Ensure the accordion is keyboard-operable and the chip bar scrolls without trapping focus.",
+      "severity": "high",
+      "needs_owner_input": false
+    },
+    {
+      "area": "Accessibility",
+      "problem": "Category labels are single letters (A, B, C…) used as visual markers; if these are the only differentiator they are meaningless to screen readers and ambiguous visually. The 'Hackathon rules ↓' arrow is decorative and should be hidden from assistive tech. Teal accent on white is not specified, so contrast is unverified.",
+      "fix": "Give each category a proper heading (h3) with the full category name and an aria-labelledby association; mark decorative arrows aria-hidden. Verify the teal accent meets 4.5:1 against white for text and 3:1 for UI boundaries; if it fails, darken it for text use and keep the bright teal for fills only. Add visible focus styles on all interactive elements.",
+      "severity": "medium",
+      "needs_owner_input": false
+    },
+    {
+      "area": "Wording",
+      "problem": "'Hackathon' is used throughout, but the format described (pick one problem, solo, use ChatGPT) is closer to a problem-solving challenge than a hackathon. The hero eyebrow says 'AI hackathon · 100% free' while the H1 says 'The AI Problem-Solving Hackathon' — the repetition of 'hackathon' three times in the first screen dilutes impact.",
+      "fix": "Keep one term and use it consistently. Suggested: eyebrow 'Free · Solo · 180 problems', H1 'GPT Guru — The AI Problem-Solving Challenge', and reserve 'hackathon' for body copy where it aids recognition. Also tighten 'Your hackathon stack: ChatGPT' — 'stack' implies multiple tools; 'Your tool: ChatGPT' is more accurate.",
+      "severity": "low",
+      "needs_owner_input": false
+    },
+    {
+      "area": "Readability",
+      "problem": "Body copy is set in long single-column paragraphs with no measure constraint mentioned, and the 'Why this hackathon' section stacks a paragraph, a four-item question list, and a closing paragraph — a dense wall on mobile.",
+      "fix": "Constrain body text to ~65–70 characters per line. Convert the four self-question bullets into a visually distinct checklist card with generous line spacing (1.6+). Break the closing paragraph into a short bolded takeaway line.",
+      "severity": "low",
+      "needs_owner_input": false
+    },
+    {
+      "area": "Spacing and section rhythm",
+      "problem": "Section rhythm is uniform (heading, subhead, content) with no variation in vertical spacing or background treatment, so sections blur together during scroll and the page feels longer than it is.",
+      "fix": "Alternate background surfaces (white / light tint) between sections and vary vertical padding — tighter within the highlights band, more generous around the problem bank. Add a subtle divider or eyebrow label per section to aid orientation.",
+      "severity": "low",
+      "needs_owner_input": false
+    },
+    {
+      "area": "Navigation and wayfinding",
+      "problem": "The top nav lists 'GPT Guru' alongside eight other items with no active-state indication described, and there is no in-page anchor nav for a page this long (hero → why → highlights → problem bank).",
+      "fix": "Show a clear active state for GPT Guru in the nav. Add a lightweight sticky in-page nav (Why / Prizes / Problems / FAQ) that appears after the hero scrolls out of view, with the primary CTA pinned alongside it on desktop.",
+      "severity": "medium",
+      "needs_owner_input": false
+    },
+    {
+      "area": "Missing content",
+      "problem": "No FAQ, no eligibility detail beyond 'college students', no submission format, no word/format limits, no statement on whether ChatGPT Plus is required, and no mention of what happens to submitted solutions (IP, publishing). These are the questions a student will have before registering.",
+      "fix": "Add a 6–8 item FAQ covering eligibility, tool access (free ChatGPT tier sufficient?), submission format, judging criteria, IP/ownership, certificates, and team size (confirm solo only). Every answer must come from the owner — mark as needs input from owner.",
+      "severity": "high",
+      "needs_owner_input": true
+    }
+  ],
+  "top_three_changes": [
+    "Add a real primary CTA and a 'How it works + Key dates' block — without a registration path and a timeline, the page cannot convert, and the missing dates must be stated explicitly as 'to be announced' rather than omitted.",
+    "Replace 'Plus additional winners' with the full fixed prize structure (₹10,000 / ₹5,000 / 10 × ₹2,000) and add an FAQ covering eligibility, tool requirements, submission format, judging and IP.",
+    "Restructure the problem bank for mobile: collapsible categories with a sticky chip bar, proper h3 headings per category, and a tinted surface so it reads as an interactive tool rather than a 180-item wall of text."
+  ]
+}

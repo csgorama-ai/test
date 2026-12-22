@@ -1,0 +1,146 @@
+{
+  "title": "Infrastructure Monitoring",
+  "subtitle": "Complete Overview — Tools, Concepts & Best Practices | PlacementHub • 2026",
+  "slides": [
+    {
+      "layout": "agenda",
+      "title": "Your Monitoring Roadmap",
+      "items": [
+        "Why monitoring matters",
+        "Five layers of visibility",
+        "From signals to resolution",
+        "Technical vs business monitoring",
+        "Tools, alerts and best practices"
+      ]
+    },
+    {
+      "layout": "quote",
+      "text": "You can't fix what you can't see. Monitoring detects issues before users notice, protecting availability, performance and business continuity.",
+      "author": "PlacementHub • DevOps & SRE Essentials"
+    },
+    {
+      "layout": "hub",
+      "title": "Five Layers of Visibility",
+      "center": "Monitoring",
+      "spokes": [
+        "Infrastructure: system health",
+        "Synthetic: simulated user journeys",
+        "KPI: business outcomes",
+        "Logs: debugging and audits",
+        "Security: threats and vulnerabilities",
+        "Tools complement each other"
+      ]
+    },
+    {
+      "layout": "process",
+      "title": "From System Signal to Resolution",
+      "steps": [
+        {
+          "title": "Collect",
+          "text": "Metrics and logs from apps"
+        },
+        {
+          "title": "Store",
+          "text": "Time-series data and indexed logs"
+        },
+        {
+          "title": "Visualize",
+          "text": "Dashboards reveal system behavior"
+        },
+        {
+          "title": "Alert",
+          "text": "CPU > 80% for 5 minutes"
+        },
+        {
+          "title": "Act",
+          "text": "Investigate, scale, rollback or resolve"
+        }
+      ]
+    },
+    {
+      "layout": "comparison",
+      "title": "Technical vs Business Monitoring",
+      "left": {
+        "title": "Technical Monitoring",
+        "points": [
+          "CPU, memory and disk",
+          "Latency and error rates",
+          "Server and service health",
+          "DevOps and SRE focus"
+        ]
+      },
+      "right": {
+        "title": "KPI Monitoring",
+        "points": [
+          "Users, revenue and conversions",
+          "Bounce rate and AOV",
+          "Business health and growth",
+          "Product and marketing focus"
+        ]
+      }
+    },
+    {
+      "layout": "comparison",
+      "title": "Build a Complementary Tool Stack",
+      "left": {
+        "title": "Core Operational Stack",
+        "points": [
+          "Prometheus: metrics and alerting",
+          "Grafana: dashboards and visualization",
+          "Loki: log aggregation and search",
+          "GuardDuty: AWS threat detection"
+        ]
+      },
+      "right": {
+        "title": "Extend by Need",
+        "points": [
+          "CloudWatch: AWS-native metrics",
+          "Pingdom: synthetic uptime checks",
+          "Google Analytics: business KPIs",
+          "Datadog: full-stack observability"
+        ]
+      }
+    },
+    {
+      "layout": "kpis",
+      "title": "Alerts That Drive Action",
+      "cards": [
+        {
+          "value": ">80% / 5m",
+          "label": "CPU: investigate or scale"
+        },
+        {
+          "value": ">2 sec",
+          "label": "Latency: check dependencies"
+        },
+        {
+          "value": ">1%",
+          "label": "Errors: rollback or hotfix"
+        },
+        {
+          "value": ">90%",
+          "label": "Disk: clean or expand"
+        }
+      ]
+    },
+    {
+      "layout": "closing",
+      "title": "Monitor Early. Respond Deliberately.",
+      "points": [
+        "Combine all five monitoring types",
+        "Avoid noisy, non-actionable alerts",
+        "Centralize dashboards; never ignore logs",
+        "Review thresholds and document runbooks"
+      ]
+    }
+  ],
+  "_meta": {
+    "brand": "placementhub",
+    "mode": "improve",
+    "input": "Monitoring Tools.pptx",
+    "topic": "",
+    "saw_image": false,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "facts": {}
+  }
+}

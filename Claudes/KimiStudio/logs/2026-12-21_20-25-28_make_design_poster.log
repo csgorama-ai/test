@@ -1,0 +1,22 @@
+# started : 2026-12-21 20:25:28
+# script  : make_design_poster.py
+# folder  : /Volumes/Seagate/Claudes/KimiStudio
+# command : python make_design_poster.py --input prompts/cadrathon_A_purple.txt --mode new --format portrait --provider nvidia --ask --out output/posters/Cadrathon_kimi_A --ref "input/WhatsApp Image 2026-12-18 at 12.46.04.jpeg" --ref input/cadrathon_designed_here_16-03.png
+# python  : 3.13.5
+
+  log: logs/2026-12-21_20-25-28_make_design_poster.log
+  read cadrathon_A_purple.txt: brief, 4439 chars of text, 0 image(s)
+  read WhatsApp Image 2026-12-18 at 12.46.04.jpeg: poster, 0 chars of text, 1 image(s)
+  read cadrathon_designed_here_16-03.png: poster, 0 chars of text, 1 image(s)
+  mode: new
+  provider: Kimi on NVIDIA (moonshotai/kimi-k3.1-pro) (--provider nvidia)
+  using key file: key30.json (random)
+  asking moonshotai/kimi-k3.1-pro ...
+  NVIDIA busy (504), retrying in 10s (attempt 1 of 3)
+  NVIDIA busy (504), retrying in 20s (attempt 2 of 3)
+  image not accepted (HTTP 504: ); sending text only
+  NVIDIA busy (504), retrying in 10s (attempt 1 of 3)
+  NVIDIA busy (504), retrying in 20s (attempt 2 of 3)
+NVIDIA API error: HTTP 504: 
+
+# finished: 2026-12-21 20:56:42  status: error  took: 1874.3s

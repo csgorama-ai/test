@@ -1,0 +1,19 @@
+# started : 2026-12-22 07:16:15
+# script  : make_design_poster.py
+# folder  : /Volumes/Seagate/Claudes/KimiStudio
+# command : python make_design_poster.py --input prompts/cadrathon_A_purple.txt --mode new --format portrait --provider nvidia --ask --out output/posters/Cadrathon_kimi_A --ref "input/WhatsApp Image 2026-12-18 at 12.46.04.jpeg" --ref input/cadrathon_designed_here_16-03.png
+# python  : 3.13.5
+
+  log: logs/2026-12-22_07-16-15_make_design_poster.log
+  read cadrathon_A_purple.txt: brief, 4439 chars of text, 0 image(s)
+  read WhatsApp Image 2026-12-18 at 12.46.04.jpeg: poster, 0 chars of text, 1 image(s)
+  read cadrathon_designed_here_16-03.png: poster, 0 chars of text, 1 image(s)
+  mode: new
+  provider: Kimi on NVIDIA (moonshotai/kimi-k3.1-pro) (--provider nvidia)
+  using key file: key6.json (random)
+  asking moonshotai/kimi-k3.1-pro ...
+  NVIDIA busy (504), retrying in 10s (attempt 1 of 3)
+  network problem (The read operation timed out), retrying in 10s
+  image not accepted (Could not reach NVIDIA: The read operation timed out); sending text only
+  network problem (The read operation timed out), retrying in 10s
+  NVIDIA busy (504), retrying in 20s (attempt 2 of 3)
