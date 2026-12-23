@@ -87,3 +87,13 @@ node_modules/
 
 # --- flagged by the key scan (gitleaks); not uploaded ---
 /Launchers/logs/scheduled_email_actions.log
+
+# PumbleDigest (2026-12-22): keys and private team chats never go to the public repo
+/Claudes/PumbleDigest/.env
+/Claudes/PumbleDigest/api_keys.json
+/Claudes/PumbleDigest/deepseek.json
+/Claudes/PumbleDigest/raw/
+/Claudes/PumbleDigest/output/
+/Claudes/PumbleDigest/.git_local_history/
+/Claudes/PumbleDigest/.venv/
+/Claudes/PumbleDigest/logs/

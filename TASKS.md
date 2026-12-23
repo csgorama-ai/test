@@ -707,6 +707,15 @@ Last updated: 2026-12-16 18:05 IST.
   Campus cumulative file (best guess, NOT used yet). Rules: FIRST an on-demand test run; the FIRST scheduled day
   sends only ONE message (then 5/day); human gaps between messages + some scrolling (no back-to-back sends).
 - Test number (user): 9860090620 (Sandeep's OnePlus 13 = RCS phone 3). Message to be restructured from the GPT Guru email draft (intro first).
+- 22 Dec (user): TEXT ONLY (poster sent by Sandeep himself). DB data/sent.db; --report / Show_Who_We_Sent_To.command.
+  Recipient count only in the launcher (--real N). Input = fixed project output
+  Campus_Hiring_Drive_LinkedIn/csv/campus_contacts_clean.csv; --csv FILE (TEST_CSV in Send_WhatsApp_Real.command)
+  for tests only. Reads both layouts (Email / Email 1, Phone 1..n).
+- 22 Dec 11:43: FIRST REAL message sent (test CSV campus_contacts_1401_clean.csv): Rajesh Chopra, Govt. Polytechnic
+  Shergarh, Kaithal, 94*****997 - status sent. Sandeep sends the poster himself. TEST_CSV emptied afterwards.
+- 22 Dec (user): SCHEDULED daily 18:00, 5 messages from the project output: com.sandeep.whatsapp.posters.daily1800
+  -> helper_scripts/whatsapp_posters_daily1800.command -> Launchers/scheduled_whatsapp_posters.sh (RECIPIENTS=5,
+  DAY_LIMIT=10, waits only for the Campus run, latest start 18:30, hard stop 19:10). Runs next to ADP/Breezy.
 
 ### 57. Campus_Hiring_Drive_LinkedIn from Windows (user 2026-12-21) - PORTED, setup pending
 - /Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn (70 files). Windows bits ported (see its README_MAC 'DONE on
@@ -745,3 +754,75 @@ Last updated: 2026-12-16 18:05 IST.
   version also fails now). Mistake: the interrupted retry and a second run ran at the same time (only 1 sent).
   Live code = send_posters.py (from .forward_attempt_20261222). Next: Sandeep checks quality, then poster + text.
 
+
+### 58. Campus run: Google CAPTCHA monitoring (user 2026-12-22) - DONE
+- CAPTCHA that clears within 20 s: logged only, no Telegram. CAPTCHA / block that does not clear: Telegram
+  "Google CAPTCHA / block NOT handled" with screenshot (search_unattended.py; Google stopped for the run, 45-min cool-down).
+- Run or step aborted: Telegram "Campus hiring drive: FAILED" (run_full_automation.py: failed step, error, Ctrl+C;
+  scheduled_campus_hiring.sh: skipped start, Seagate missing, hard stop / killed). Backups *.bak_20261222_alert.
+- Tested offline (mock browser): clears -> 0 messages; stays -> 1 message with screenshot.
+
+### 59. Instagram search: college hackathons, 20 records, CSV on Telegram (user 2026-12-22) - DONE
+- Web search gave nothing usable, so: /Volumes/Seagate/Claudes/Instagram_Hackathon_Search/search_hackathons.py
+  (read only, internsafar Brave port 9227, ig_run.lock, 6-15 s per page, 45-min block rule, --max 20).
+- 12:32-12:37: 20 records, 22 page loads, no block. data/hackathons_20261222_1232_clean.csv sent on Telegram
+  (first raw version also went; the cleaned one replaces it).
+
+### 61. GPT Guru comments on the hackathon posts, @internsafar2026 (user 2026-12-22) - RUNNING
+- comment_gpt_guru.py (same folder): goes straight to each post link of the CSV (no college/post search), one
+  comment per account, past event and repeats skipped, varied wording, 60-150 s between comments, log
+  data/comments_done.csv, Telegram summary at the end. 13:28 first comment posted (kjsse_svu); 13:29 live run of
+  the other 16 started (holds ig_run.lock, so the 14:05 Instagram job will not run in parallel).
+- 13:29 run: the Brave tab closed while typing (cause unknown, not Workday), nothing posted; stopped. Added
+  fresh-tab / reconnect recovery (max 3) + retry. 13:32 restarted: dvcoepune, hwi_cit posted; ends ~14:20.
+
+### 60. Remove RCS from the schedule (user 2026-12-22) - DONE
+- 13:20: found 2 RCS runs going (phone 1 Bizathon started 13:00 by launchd, phone 2 GPT Guru 13:15) although the
+  notes said RCS was off. Unloaded and moved to ~/Library/LaunchAgents/_disabled: com.sandeep.rcs.bizathon.4xdaily,
+  com.sandeep.rcs.gptguru.phone2.3xdaily, com.sandeep.rcs.cleanup.daily0630. The two current runs were left
+  running at first; 13:19 Sandeep: cancel them -> both stopped (phone 1 sent 7 this run, phone 2 sent 1; browsers
+  closed). Restore: move the plist back and launchctl load it.
+
+### 62. CadraThon poster with the DeepInfra Kimi key (user 2026-12-22) - DONE
+- NVIDIA run stopped 13:45. Key from Telegram -> keys/deepinfra.json (gitignored, chmod 600, with api_url + model
+  moonshotai/Kimi-K3.1-Pro). retry_kimi.py --key-file / make_design_poster.py use it; nothing else changed.
+- 13:53 first call: HTTP 402 "You need positive balance to do inference" -> stopped. Rerun after top-up:
+  python3 retry_kimi.py --key-file keys/deepinfra.json --max-hours 3 (in .venv).
+- 15:38 after top-up: A, B, C all succeeded on the first attempt (32-49 s each), sent on Telegram. Cost about $0.10.
+  output/posters/Cadrathon_kimi_A_15-39, B_15-39, C_15-40 (_portrait.png). C: no "Cadra reads" label; button sub = cadra.work.
+
+### 63. More hackathon data, up to 50, 1-hour hard stop (user 2026-12-22) - RUNNING
+- 16:03 search_hackathons.py --max 50 --hard-stop-min 60 (skips the 20 posts already found; new keywords). Data ->
+  Instagram_Hackathon_Search/data/hackathons_<time>.csv + Telegram. comment_gpt_guru.py is NOT scheduled (run by hand).
+- Queued logs/_chain.sh: after the search ends, comment run on the new CSV (one comment per account, also across
+  runs: accounts already commented are skipped). Earlier run: 15 comments posted (13:28-14:07).
+- 16:12 (user): 19:15 Instagram job cancelled for today only: unloaded; one-shot com.sandeep.instagram.reload1915.once
+  (helper_scripts/reload_instagram1915_once.sh) loads it again at 19:45 and removes itself. Log /tmp/reload_instagram1915.log.
+
+### 64. Campus run 16:35 stopped Google - FALSE block, not a CAPTCHA (user 2026-12-22)
+- Query 1 gave "no results" (1-day window), the control search showed results, but the link counter saw 0 LinkedIn
+  links (Google-wrapped links not counted) -> 90 s timeout -> treated as block -> all 8 queries dropped.
+- Fixed: 07 run_search_and_save.py PAGE_JS + 09 search_unattended.py RESULTS_JS unwrap /url?q= / data-href links
+  (backups *.bak_20261222_links). Offline test: 4 counted, classify=results, 3 unique saved.
+- Open (asked Sandeep): his new CAPTCHA rule "close browser, reopen, next query" vs the standing 45-min rule.
+- 18:28 (user): CAPTCHA / block rule for THIS project changed: drop that query, close the browser, wait 5 min,
+  reopen, next query - every time 5 min, no 45-min stop (search_unattended.py BLOCK_REOPEN_WAIT=300, backup
+  *.bak_20261222_reopen). Telegram "NOT handled" only when every search of the run was blocked. Offline test OK.
+- 16:10 the 50-search crashed at 21 records (Brave closed the tab; CSV only written at the end) -> nothing saved.
+  The queued comment run then used the OLD raw CSV: 1 comment on nmietpune (event Jan 2026, past - mistake),
+  vigneshwara_794 no comment box. Fixed: search uses a fresh tab, 3 recoveries, CSV saved after every record;
+  comment script also skips past events by dates / posts before Oct 2026. 18:29 search restarted (1-h hard stop),
+  comments queued after it (logs/_chain.sh -> logs/live4.out).
+
+### 65. PumbleDigest project from PumbleDigest_mac(_full).zip (user 2026-12-22) - SET UP
+- /Volumes/Seagate/Claudes/PumbleDigest from the full zip (small zip = same code, checked). Nested .git ->
+  .git_local_history. Keys (.env, api_keys.json, deepseek.json, chmod 600) + raw/ output/ logs/ gitignored (public repo).
+- New: run_digest.py --telegram zips the report folder (<folder>.zip) and sends it (shared ntfy_gate; exit 1 if not sent).
+  Human speed: Pumble reads 6-15 s apart (pumble_client._pace), DeepSeek serial 6-15 s apart (was 4 parallel). Backups *.bak_20261222.
+- Schedule daily 05:45: com.sandeep.pumble.digest.daily0545 -> helper_scripts/pumble_digest_daily0545.command ->
+  Launchers/scheduled_pumble_digest.sh (DAYS=14, hard stop 90 min, Telegram FAILED on error). Log Launchers/logs/scheduled_pumble_digest.log.
+- 22:02-22:10 real test run (14 days, 7 chats, 5 developers): reports written, team_2026-12-08_to_2026-12-22.zip
+  (0.5 MB) sent on Telegram. First scheduled run 23 Dec 05:45.
+- 22:12-22:25 (user): zip was wrong (historical + digests). Now ONLY the 5 developer files <Name>_actions_<from>_to_<to>.csv
+  written by this run, flat in the zip. Chat analysis retried once on broken DeepSeek JSON; failed chats named in the
+  caption. 22:25 rerun: all chats analysed (Aniket 23, Sakshi 30, Shreekar 37, Krushna 33, Ayera 9 actions), 5-file zip sent.
