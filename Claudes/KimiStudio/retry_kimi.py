@@ -113,11 +113,12 @@ def worker(tag, prompt, a, deadline):
     cmd = [sys.executable, "make_design_poster.py", "--input", prompt, "--mode", "new", "--format", "portrait",
            "--provider", "nvidia", "--ask", "--out", out_base]
     for r in REFS: cmd += ["--ref", r]
+    if a.key_file: cmd += ["--key-file", a.key_file]          # 2026-12-22: e.g. keys/deepinfra.json (paid)
     env = dict(os.environ, PYTHONIOENCODING="utf-8", KIMI_TIMEOUT=str(int(a.call_timeout * 60)), KIMI_ATTEMPTS=str(a.calls))
     n = 0; not_listed = 0
     while not STOP.is_set() and time.time() < deadline:
         n += 1
-        kind, text = check_model(); say(tag, f"attempt {n}: model check -> {kind}: {text}")
+        kind, text = ("own key", a.key_file) if a.key_file else check_model(); say(tag, f"attempt {n}: model check -> {kind}: {text}")
         not_listed = not_listed + 1 if kind == "not_listed" else 0
         if not_listed >= 5:
             say(tag, "the model has been missing from NVIDIA's list 5 times in a row: it was probably removed or renamed. Stopping this worker.")
@@ -155,6 +156,7 @@ def main():
     ap.add_argument("--call-timeout", type=float, default=10, help="minutes to wait for one reply from Kimi (default 10)")
     ap.add_argument("--calls", type=int, default=3, help="tries inside one attempt (default 3)")
     ap.add_argument("--attempt-limit", type=float, default=45, help="hard limit in minutes for one attempt (default 45)")
+    ap.add_argument("--key-file", help="use only this key file (e.g. keys/deepinfra.json); no NVIDIA key check")
     ap.add_argument("--list", action="store_true", help="show what would run and exit")
     a = ap.parse_args()
     files = sorted(glob.glob("prompts/cadrathon_[ABC]_*.txt"))
@@ -163,7 +165,7 @@ def main():
     if not jobs: sys.exit("No prompt files found in prompts/")
     for r in REFS:
         if not os.path.exists(r): sys.exit(f"Reference picture missing: {r}")
-    if a.list or not keys():
+    if a.list or (not keys() and not a.key_file):
         for t, f in jobs: print(t, f)
         print("keys found:", len(keys()), "in", KEYS_DIR)
         if not keys(): print("-> copy your keyN.json files into that folder first (see README_MAC.md)")

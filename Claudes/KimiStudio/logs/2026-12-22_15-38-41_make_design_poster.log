@@ -1,0 +1,22 @@
+# started : 2026-12-22 15:38:41
+# script  : make_design_poster.py
+# folder  : /Volumes/Seagate/Claudes/KimiStudio
+# command : python make_design_poster.py --input prompts/cadrathon_A_purple.txt --mode new --format portrait --provider nvidia --ask --out output/posters/Cadrathon_kimi_A --ref "input/WhatsApp Image 2026-12-18 at 12.46.04.jpeg" --ref input/cadrathon_designed_here_16-03.png --key-file keys/deepinfra.json
+# python  : 3.13.5
+
+  log: logs/2026-12-22_15-38-41_make_design_poster.log
+  read cadrathon_A_purple.txt: brief, 4439 chars of text, 0 image(s)
+  read WhatsApp Image 2026-12-18 at 12.46.04.jpeg: poster, 0 chars of text, 1 image(s)
+  read cadrathon_designed_here_16-03.png: poster, 0 chars of text, 1 image(s)
+  mode: new
+  provider: Kimi on deepinfra (moonshotai/Kimi-K3.1-Pro)
+  asking moonshotai/Kimi-K3.1-Pro ...
+  reply received (finish_reason: stop, tokens: 6607)
+  content check: 29% of the brief's key words are on the poster
+    numbers / links NOT on the poster: 01, 02, 03, 1080, 1350, 3
+    words not found (may just be reworded): action, already, amount, anything, anywhere, automatically, background, banner, button, centre, change, changes, client, closest, coloured, colours, combines, confident, contacts, content, copied, counts, deadline, decided, design
+Saved design to /Volumes/Seagate/Claudes/KimiStudio/data/design_poster_Cadrathon_kimi_A_15-39.json (edit it and redraw with --from-json)
+Saved output/posters/Cadrathon_kimi_A_15-39_portrait.png (1080x1350)  layout=hero intent=promote
+Saved caption output/posters/Cadrathon_kimi_A_15-39_caption.txt
+
+# finished: 2026-12-22 15:39:15  status: ok  took: 34.0s

@@ -717,7 +717,13 @@ def pick_provider_and_key(given=None, has_images=False):
         if "deepseek" in os.path.basename(given).lower():
             return _activate_deepseek()
         _nvidia_defaults()
-        print(f"  provider: Kimi on NVIDIA ({cfg.MODEL})")
+        with open(given, encoding="utf-8-sig") as fh:            # 2026-12-22: a key file may name its own endpoint
+            kd = json.load(fh)                                   # (DeepInfra paid key: same Kimi, other address)
+        if kd.get("api_url"):
+            cfg.NIM_URL, cfg.MODEL = kd["api_url"], kd.get("model") or cfg.MODEL
+            print(f"  provider: Kimi on {kd.get('provider', 'custom endpoint')} ({cfg.MODEL})")
+        else:
+            print(f"  provider: Kimi on NVIDIA ({cfg.MODEL})")
         return cfg.key_file(given)
 
     # User forced DeepSeek on the command line (--provider deepseek, stripped by kimi_config)
