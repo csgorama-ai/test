@@ -1295,3 +1295,209 @@ from unknown error: web view not found
 Stacktrace:
 0   msedgedriver                        0x000000010173ed84 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parse
 2026-12-21 00:38:03 | [pmc_parking] leaving the screen still for 118 s before the next tweet
+2026-12-22 12:31:07 |   Port 2830 is closed. Skipping geckodriver hang.
+2026-12-22 12:31:07 | Firefox not responding on Marionette port. Cleaning up and launching via shortcut...
+2026-12-22 12:31:09 | Launching Firefox profile /Volumes/Seagate/Claudes/Twitter_Campaigns/firefox_profile (Marionette 2830)
+2026-12-22 12:31:14 |   Port 2830 is closed. Skipping geckodriver hang.
+2026-12-22 12:31:31 |   Attached to existing Firefox (port 2830)
+2026-12-23 06:00:07 |   Port 2830 is closed. Skipping geckodriver hang.
+2026-12-23 06:00:07 | Firefox not responding on Marionette port. Cleaning up and launching via shortcut...
+2026-12-23 06:00:08 | START campaign='internsafar_cascade_to_colleges' handles=['rdmodisha', 'poder360'] cms=['MohanMOdisha'] source='rotation 31 (prepared #291, key20.json)' chars=647
+2026-12-23 06:00:08 |   Port 2830 is closed. Skipping geckodriver hang.
+2026-12-23 06:00:08 | Firefox not responding on Marionette port. Cleaning up and launching via shortcut...
+2026-12-23 06:00:09 | Launching Firefox profile /Volumes/Seagate/Claudes/Twitter_Campaigns/firefox_profile (Marionette 2830)
+2026-12-23 06:00:10 | Launching Firefox profile /Volumes/Seagate/Claudes/Twitter_Campaigns/firefox_profile (Marionette 2830)
+2026-12-23 06:00:15 |   Port 2830 is closed. Skipping geckodriver hang.
+2026-12-23 06:00:18 |   Port 2830 is closed. Skipping geckodriver hang.
+2026-12-23 06:00:20 |   Port 2830 is closed. Skipping geckodriver hang.
+2026-12-23 06:00:22 |   Port 2830 is closed. Skipping geckodriver hang.
+2026-12-23 06:00:24 |   Port 2830 is closed. Skipping geckodriver hang.
+2026-12-23 06:00:25 |   Attached to existing Firefox (port 2830)
+2026-12-23 06:00:26 |   Port 2830 is closed. Skipping geckodriver hang.
+2026-12-23 06:00:27 | FAILED campaign='internsafar_cascade_to_colleges' handles=['rdmodisha', 'poder360']: Could not attach Selenium to the existing Firefox.
+2026-12-23 06:01:50 | START campaign='internsafar_cascade_to_colleges' handles=['rdmodisha', 'poder360'] cms=['MohanMOdisha'] source='rotation 31 (prepared #291, key20.json)' chars=647
+2026-12-23 06:01:50 |   Port 2830 is closed. Skipping geckodriver hang.
+2026-12-23 06:01:50 | Firefox not responding on Marionette port. Cleaning up and launching via shortcut...
+2026-12-23 06:01:53 | Launching Firefox profile /Volumes/Seagate/Claudes/Twitter_Campaigns/firefox_profile (Marionette 2830)
+2026-12-23 06:01:58 |   Attached to existing Firefox (port 2830)
+2026-12-23 06:02:23 | no plain textarea composer slug='internsafar_cascade_to_colleges_rdmodisha_poder360' - using the old editor path
+2026-12-23 06:02:23 | SELENIUM ERROR slug='internsafar_cascade_to_colleges_rdmodisha_poder360': HTTPConnectionPool(host='localhost', port=57986): Max retries exceeded with url: /session/662ff42b-05fc-4a90-aef3-49098b08be24/execute/sync (Caused by NewConnectionError("HTTPConnection(host='localhost', port=57986): Failed to establish a new connection: [Errno 61] Connection refused"))
+Traceback (most recent call last):
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/connection.py", line 239, in _new_conn
+    sock = connection.create_connection(
+        (self._dns_host, self.port),
+    ...<2 lines>...
+        socket_options=self.socket_options,
+    )
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 61] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/connectionpool.py", line 499, in _make_request
+    conn.request(
+    ~~~~~~~~~~~~^
+        method,
+        ^^^^^^^
+    ...<6 lines>...
+        enforce_content_length=enforce_content_length,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/connection.py", line 567, in request
+    self.endheaders()
+    ~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1333, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1093, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1037, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/connection.py", line 398, in connect
+    self.sock = self._new_conn()
+                ~~~~~~~~~~~~~~^^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/connection.py", line 254, in _new_conn
+    raise NewConnectionError(
+        self, f"Failed to establish a new connection: {e}"
+    ) from e
+urllib3.exceptions.NewConnectionError: HTTPConnection(host='localhost', port=57986): Failed to establish a new connection: [Errno 61] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/x_poster.py", line 683, in post_tweet
+    driver.execute_script("window.location.href = arguments[0];", COMPOSE_URL)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/remote/webdriver.py", line 680, in execute_script
+    return self.execute(command, {"script": script, "args": converted_args})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/remote/webdriver.py", line 566, in execute
+    response = cast(RemoteConnection, self.command_executor).execute(driver_command, params)
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/remote/remote_connection.py", line 435, in execute
+    return self._request(command_info[0], url, body=data)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/remote/remote_connection.py", line 459, in _request
+    response = self._conn.request(method, url, body=body, headers=headers, timeout=self._client_config.timeout)
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/_request_methods.py", line 143, in request
+    return self.request_encode_body(
+           ~~~~~~~~~~~~~~~~~~~~~~~~^
+        method, url, fields=fields, headers=headers, **urlopen_kw
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/_request_methods.py", line 278, in request_encode_body
+    return self.urlopen(method, url, **extra_kw)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/poolmanager.py", line 459, in urlopen
+    response = conn.urlopen(method, u.request_uri, **kw)
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/connectionpool.py", line 886, in urlopen
+    return self.urlopen(
+           ~~~~~~~~~~~~^
+        method,
+        ^^^^^^^
+    ...<13 lines>...
+        **response_kw,
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/connectionpool.py", line 886, in urlopen
+    return self.urlopen(
+           ~~~~~~~~~~~~^
+        method,
+        ^^^^^^^
+    ...<13 lines>...
+        **response_kw,
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/connectionpool.py", line 886, in urlopen
+    return self.urlopen(
+           ~~~~~~~~~~~~^
+        method,
+        ^^^^^^^
+    ...<13 lines>...
+        **response_kw,
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPConnectionPool(host='localhost', port=57986): Max retries exceeded with url: /session/662ff42b-05fc-4a90-aef3-49098b08be24/execute/sync (Caused by NewConnectionError("HTTPConnection(host='localhost', port=57986): Failed to establish a new connection: [Errno 61] Connection refused"))
+
+2026-12-23 06:02:23 | screenshot FAILED label='ERROR': HTTPConnectionPool(host='localhost', port=57986): Max retries exceeded with url: /session/662ff42b-05fc-4a90-aef3-49098b08be24/screenshot (Caused by NewConnectionError("HTTPConnection(host='localhost', port=57986): Failed to establish a new connection: [Errno 61] Connection refused"))
+2026-12-23 06:02:23 | close_compose_tab warning: HTTPConnectionPool(host='localhost', port=57986): Max retries exceeded with url: /session/662ff42b-05fc-4a90-aef3-49098b08be24/window (Caused by NewConnectionError("HTTPConnection(host='localhost', port=57986): Failed to establish a new connection: [Errno 61] Connection refused"))
+2026-12-23 06:02:23 | FAILED campaign='internsafar_cascade_to_colleges' handles=['rdmodisha', 'poder360']: Selenium error: HTTPConnectionPool(host='localhost', port=57986): Max retries exceeded with url: /session/662ff42b-05fc-4a90-aef3-49098b08be24/execute/sync (Caused by NewConnectionError("HTTPConnection(host='localhost', port=57986): Failed to establish a new connection: [Errno 61] Connection refused"))
+2026-12-23 06:03:55 | START campaign='internsafar_cascade_to_colleges' handles=['rdmodisha', 'poder360'] cms=['MohanMOdisha'] source='rotation 31 (prepared #291, key20.json)' chars=647
+2026-12-23 06:03:55 | Previous Firefox session no longer usable (HTTPConnectionPool(host='localhost', port=57986): Max retries exceeded with url: /session/662ff42b-05fc-4a90-aef3-49098b) - reconnecting
+2026-12-23 06:03:55 |   Port 2830 is closed. Skipping geckodriver hang.
+2026-12-23 06:03:55 | Firefox not responding on Marionette port. Cleaning up and launching via shortcut...
+2026-12-23 06:03:57 | Launching Firefox profile /Volumes/Seagate/Claudes/Twitter_Campaigns/firefox_profile (Marionette 2830)
+2026-12-23 06:04:04 |   Port 2830 is closed. Skipping geckodriver hang.
+2026-12-23 06:04:10 |   Attached to existing Firefox (port 2830)
+2026-12-23 06:04:20 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_rdmodisha_poder360_20261223_060420_040372_01_home_loaded.png
+2026-12-23 06:05:43 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_rdmodisha_poder360_20261223_060543_296377_02_typed.png
+2026-12-23 06:05:46 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_rdmodisha_poder360_20261223_060546_310047_03_posted.png
+2026-12-23 06:05:47 | Compose tab closed; Firefox remains open.
+2026-12-23 06:05:47 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['rdmodisha', 'poder360'] cms=['MohanMOdisha']
+2026-12-23 06:07:35 | START campaign='internsafar_cascade_to_colleges' handles=['APDeputyCMO', 'drshamamohd'] cms=['ncbn', 'vdsatheesan'] source='rotation 32 (prepared #310, key22.json)' chars=583
+2026-12-23 06:07:46 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_APDeputyCMO_drshamamohd_20261223_060745_269657_01_home_loaded.png
+2026-12-23 06:09:02 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_APDeputyCMO_drshamamohd_20261223_060901_866786_02_typed.png
+2026-12-23 06:09:04 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_APDeputyCMO_drshamamohd_20261223_060904_757172_03_posted.png
+2026-12-23 06:09:05 | Compose tab closed; Firefox remains open.
+2026-12-23 06:09:05 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['APDeputyCMO', 'drshamamohd'] cms=['ncbn', 'vdsatheesan']
+2026-12-23 06:11:02 | START campaign='internsafar_cascade_to_colleges' handles=['Traffic_hqrs', 'WanjunXie'] cms=['BhajanLalBjp'] source='rotation 33 (prepared #304, key15.json)' chars=697
+2026-12-23 06:11:14 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_Traffic_hqrs_WanjunXie_20261223_061114_693625_01_home_loaded.png
+2026-12-23 06:12:43 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_Traffic_hqrs_WanjunXie_20261223_061242_907748_02_typed.png
+2026-12-23 06:12:45 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_Traffic_hqrs_WanjunXie_20261223_061245_354294_03_posted.png
+2026-12-23 06:12:45 | Compose tab closed; Firefox remains open.
+2026-12-23 06:12:45 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['Traffic_hqrs', 'WanjunXie'] cms=['BhajanLalBjp']
+2026-12-23 06:14:20 | START campaign='internsafar_cascade_to_colleges' handles=['INCKerala', 'Pijush_hazarika'] cms=['vdsatheesan', 'himantabiswa'] source='rotation 34 (prepared #278, key14.json)' chars=527
+2026-12-23 06:14:31 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_INCKerala_Pijush_hazarika_20261223_061431_252076_01_home_loaded.png
+2026-12-23 06:15:39 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_INCKerala_Pijush_hazarika_20261223_061538_688751_02_typed.png
+2026-12-23 06:15:41 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_INCKerala_Pijush_hazarika_20261223_061541_340178_03_posted.png
+2026-12-23 06:15:41 | Compose tab closed; Firefox remains open.
+2026-12-23 06:15:41 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['INCKerala', 'Pijush_hazarika'] cms=['vdsatheesan', 'himantabiswa']
+2026-12-23 06:18:12 | START campaign='internsafar_cascade_to_colleges' handles=['CSIR_IND', 'KarnatakaVarthe'] cms=['DKShivakumar'] source='rotation 35 (prepared #293, key5.json)' chars=506
+2026-12-23 06:18:23 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_CSIR_IND_KarnatakaVarthe_20261223_061822_362949_01_home_loaded.png
+2026-12-23 06:19:30 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_CSIR_IND_KarnatakaVarthe_20261223_061930_572602_02_typed.png
+2026-12-23 06:19:33 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_CSIR_IND_KarnatakaVarthe_20261223_061933_699696_03_posted.png
+2026-12-23 06:19:33 | Compose tab closed; Firefox remains open.
+2026-12-23 06:19:34 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['CSIR_IND', 'KarnatakaVarthe'] cms=['DKShivakumar']
+2026-12-23 06:21:10 | START campaign='internsafar_cascade_to_colleges' handles=['AyushmanNHA', 'mumbairailusers'] cms=['YKhemchandSingh'] source='rotation 36 (prepared #323, key14.json)' chars=641
+2026-12-23 06:21:22 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_AyushmanNHA_mumbairailusers_20261223_062121_970894_01_home_loaded.png
+2026-12-23 06:22:46 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_AyushmanNHA_mumbairailusers_20261223_062245_575438_02_typed.png
+2026-12-23 06:22:49 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_AyushmanNHA_mumbairailusers_20261223_062249_235034_03_posted.png
+2026-12-23 06:22:50 | Compose tab closed; Firefox remains open.
+2026-12-23 06:22:50 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['AyushmanNHA', 'mumbairailusers'] cms=['YKhemchandSingh']
+2026-12-23 06:24:18 | START campaign='internsafar_cascade_to_colleges' handles=['MyGovHindi', 'NCMIndiaa'] cms=['MohanMOdisha'] source='rotation 37 (prepared #266, key16.json)' chars=782
+2026-12-23 06:24:28 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_MyGovHindi_NCMIndiaa_20261223_062428_032303_01_home_loaded.png
+2026-12-23 06:26:11 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_MyGovHindi_NCMIndiaa_20261223_062611_427510_02_typed.png
+2026-12-23 06:26:13 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_MyGovHindi_NCMIndiaa_20261223_062613_813713_03_posted.png
+2026-12-23 06:26:14 | Compose tab closed; Firefox remains open.
+2026-12-23 06:26:14 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['MyGovHindi', 'NCMIndiaa'] cms=['MohanMOdisha']
+2026-12-23 06:27:46 | START campaign='internsafar_cascade_to_colleges' handles=['DGP_MP', 'DC_Gurugram'] cms=['DrMohanYadav51', 'NayabSainiBJP'] source='rotation 38 (prepared #267, key17.json)' chars=636
+2026-12-23 06:27:55 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_DGP_MP_DC_Gurugram_20261223_062755_831246_01_home_loaded.png
+2026-12-23 06:29:18 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_DGP_MP_DC_Gurugram_20261223_062918_216391_02_typed.png
+2026-12-23 06:29:21 | screenshot saved: /Volumes/Seagate/Claudes/Twitter_Campaigns/logs/screenshots/internsafar_cascade_to_colleges_DGP_MP_DC_Gurugram_20261223_062921_441597_03_posted.png
+2026-12-23 06:29:21 | Compose tab closed; Firefox remains open.
+2026-12-23 06:29:21 | DONE OK campaign='internsafar_cascade_to_colleges' handles=['DGP_MP', 'DC_Gurugram'] cms=['DrMohanYadav51', 'NayabSainiBJP']
+2026-12-23 06:29:23 | OTHER STATES BATCH DONE campaign='internsafar_cascade_to_colleges' posted=8 failed=2
