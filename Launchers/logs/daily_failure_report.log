@@ -891,3 +891,124 @@ Last line: [16:30:22] Email sent to sandeepjain200019@gmail.com: Naukri Gomathy 
 - 2026-12-22 07:50:27 [INFO] Zlinkedin_config: Easy Apply js click did not open modal; trying next method.  (x2)
 
 Report: /Volumes/Seagate/Launchers/logs/failure_reports/failures_20261222_0900.txt
+Scheduled-job failures, last 24 h (22 Dec 09:00 - 23 Dec 09:00)
+
+## MAJOR failures (whole run failed)
+
+### Workday job applications (13:30)
+22 Dec 13:30 run - scheduled ATS run (max 200, 10 per company):
+- 2026-12-22 14:00:09 ATS run finished, exit code 143, applied this run: 0 (total 1087)
+
+### campus.hiring.daily1635
+22 Dec 16:35 run - campus hiring drive (end by 17:20):
+- 16:37:22 Days NOT recorded as covered: Google blocked this run, so the next run searches them again.
+- [1/3] page empty or blocked  (x3)
+Last line: 2026-12-22 16:38:07 campus hiring drive finished, exit 0
+
+### instagram.college.daily1405
+22 Dec 14:05 run - Instagram campaign: 6 comments per account, 0 DMs:
+- 14:05:26 END comments jain35 exit 1
+- 14:07:16 END comments internsafar exit 1
+Last line: @internsafar2026: 0 comments - FAILED (error)
+
+### Naukri apply, Milind (15:30, alternate days)
+22 Dec 15:30 run - scheduled milind run:
+- 2026-12-22 16:30:22 milind run finished, exit code 143
+Last line: [16:30:27] Email sent to sandeepjain200019@gmail.com: Naukri Milind run finished 22 Dec 16:30 - applied: 23
+
+### telegram.cleanup.long.once
+22 Dec 13:00 scheduled run did not start (nothing in scheduled_telegram_cleanup.log - Mac asleep, Seagate not connected, or schedule off).
+
+### twitter.mpreplies.daily0600
+23 Dec 06:00 run - MP replies run 06:00 (5):
+- 2026-12-23 06:02:03 MP replies run finished, exit 1
+
+### whatsapp.posters.daily1800
+22 Dec 18:00 run - WhatsApp posters (5 recipients, end by 19:10):
+- 2026-12-22 19:10:10 WhatsApp posters finished, exit 143
+
+## Minor failures (single items)
+
+### ADP follow-up + applications (17:35)
+22 Dec 17:35 run - ADP apply (max 15):
+- not_eligible US on-site centre director role with no sponsorship offered, and the page text is an error page with no job details.
+
+### Breezy job applications (18:00)
+22 Dec 18:00 run - Breezy HR apply (max 60):
+- 18:39:16 SUMMARY: [('renoairport', 'Director of Facilities & Maintenance', 'applied'), ('rootstock-software', 'Project Manager', 'applied'), ('rockcruit', 'TN11 - Project Manager - Ejecución Loops', 'applied'), ('rockcruit', 'TN10 - Project Manager Planta Compresora', 'applied'), ('renoairport', 'Ai
+
+### Company career sites applications: Phenom, Teamtailor, Manatal, Zoho (19:45)
+22 Dec 18:40 run - guest ATS apply (30 min): phenom teamtailor manatal zoho:
+- 18:41:24 could not select 'No' for a job  (x3)
+- 19:01:07 SUMMARY: [('tlcworldwide', 'Head of Partnerships', 'skipped'), ('tlcworldwide', 'Account Director', 'skipped')]
+
+### campus.hiring.daily1635
+22 Dec 16:35 run - campus hiring drive (end by 17:20):
+- [19318:1224831:1222/163532.872947:VERBOSE1:chrome/updater/event_history.cc:183] Failed to set permissions on /Library/Application Support/Microsoft/EdgeUpdater/updater_history.jsonl: Operation not permitted (1)  (x4)
+- [19318:1224831:1222/163532.875508:VERBOSE1:chrome/updater/event_history.cc:246] Failed to write history event: logging not initialized  (x8)
+- [19318:1224831:1222/163532.884562:VERBOSE1:chrome/updater/crash_reporter.cc:137] Failed to start handler.  (x2)
+- Posts: 66 (+0) | {'scraped': 63, 'failed': 3}
+
+### gmail.archive.daily2130
+22 Dec 21:30 run - Gmail: archive job-application mails:
+- 2026-12-22 21:30:18 [archive] NVIDIA key29.json failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b  (x8)
+- 2026-12-22 21:31:31 [archive] NVIDIA key40.json failed: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authorization failed'}
+
+### instagram.college.daily1405
+22 Dec 14:05 run - Instagram campaign: 6 comments per account, 0 DMs:
+- ERROR: another Instagram run is active (PID 14037). Wait for it to finish.  (x2)
+- 2026-12-22 14:07:17 DONE.: 0 comments - FAILED (error)
+- : 0 comments - FAILED (error)
+
+### LinkedIn Easy Apply, Sandeep (07:00)
+23 Dec 07:00 run (started 08:03):
+- 2026-12-23 08:16:27 [INFO] Zlinkedin_config: Entered 'Yes, available on request' for input in: Photo (Error Context: )  (x2)
+
+### Naukri apply, Milind (15:30, alternate days)
+22 Dec 15:30 run - scheduled milind run:
+- 2026-12-22 15:31:00 [+00:00:46] - ERROR - Gatekeeper AI evaluation error for a job: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': "The model 'meta/llama-3.3-70b-instruct' has reached its end of life on 2026-08-26T09:00:00Z and is no longer available."}
+- 2026-12-22 15:31:02,800 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head of HR' @ 'Leading Client' (same title+company already queued/handled this run).  (x14)
+- 2026-12-22 15:38:33,008 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'HR Head' @ 'Doshaheen Solution' (same title+company already queued/handled this run).  (x2)
+- 2026-12-22 15:38:34,667 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head Human Resource' @ 'WSD Consultant' (same title+company already queued/handled this run).  (x6)
+- 2026-12-22 16:05:11,411 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Lead IR and Administration' @ 'Wow.Jobs' (same title+company already queued/handled this run).  (x2)
+- 2026-12-22 16:05:14,171 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Global HR Compliance Specialist' @ 'Vanderlande Industries' (same title+company already queued/handled this run).  (x2)
+- 2026-12-22 16:07:08,298 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Senior HRBP' @ 'A global technology company' (same title+company already queued/handled this run).  (x2)
+- 2026-12-22 16:07:10,759 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head Human Resource' @ 'Wishup Technology Pvt Ltd' (same title+company already queued/handled this run).  (x2)
+- 2026-12-22 16:07:13,788 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head Human Resources - Hospitality Industry' @ 'People Alliance Workforce Private Limited' (same title+company already queued/handled this run).  (x2)
+- 2026-12-22 16:20:17,576 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Plant HR /IR' @ 'Sun Mobility' (same title+company already queued/handled this run).  (x2)
+- 2026-12-22 16:20:23,602 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head Human Resource' @ 'Sona Papers' (same title+company already queued/handled this run).  (x2)
+- 2026-12-22 16:20:23,628 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head - Human Resources' @ 'Matrix HR Technologies PVt ltd' (same title+company already queued/handled this run).  (x2)
+
+### pumble.digest.daily0545
+23 Dec 05:45 run - Pumble team digest (last 14 days, hard stop 90 min):
+- skipped #general (no messages since the start date)
+- skipped #random (no messages since the start date)
+- skipped #uiuxbp (no messages since the start date)
+- skipped #credentials (excluded in team.json)
+- skipped #newfeatures (no messages since the start date)
+- skipped #aws (no messages since the start date)
+
+### Telegram joined-chat cleanup (22:00)
+22 Dec 22:00 run - Telegram joined-chat cleanup:
+- 22:01:03 delete failed: Kuruvilla Agri HOD Karunya University
+
+### Twitter/X InternSafar campaign (06:00)
+23 Dec 06:00 run - scheduled Twitter run 06:00 (10 tweets, internsafar_cascade_to_colleges):
+- [06:00:27] FAILED: Could not attach Selenium to the existing Firefox.
+- [06:29:23] Cycle finished | campaign: internsafar_cascade_to_colleges | posted: 8 | failed: 2
+- [06:29:23] failed: @, @
+- 2026-12-23 06:29:25 Twitter run finished, exit code 0 | posted 16/10 | failed attempts 4 | pending handles 2573
+
+### twitter.mpreplies.daily0600
+23 Dec 06:00 run - MP replies run 06:00 (5):
+- Traceback (most recent call last):  (x3)
+- The above exception was the direct cause of the following exception:  (x2)
+- self, f"Failed to establish a new connection: {e}"
+- response = self._conn.request(method, url, body=body, headers=headers, timeout=self._client_config.timeout)
+
+### whatsapp.posters.daily1800
+22 Dec 18:00 run - WhatsApp posters (5 recipients, end by 19:10):
+- 18:09:24 FAILED: text only; text: the typed text does not match the message (0/1171 chars) - not sent (20261222_180923_text_mismatch.png)  (x7)
+- 2026-12-22T18:04 98*****028 failed Harsh . and Internship Cell, Shivaji College
+
+Report: /Volumes/Seagate/Launchers/logs/failure_reports/failures_20261223_0900.txt

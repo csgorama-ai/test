@@ -571,3 +571,22 @@ Next: run the pipeline (RUN_00 ... LIVE or DRY_RUN) to import and apply.
 --- import_workday_sites.py --expand-all
 05:15:10 HARD STOP after 45 min - stopping the pull (progress is saved).
 2026-12-22 05:15:16 pull finished: New companies: 0 | new jobs: 698 | companies refreshed: 36 of 281 (hard stop at 45 min) | pending jobs: 17796
+================ 2026-12-23 04:30:05 scheduled ATS pull (hard stop 45 min)
+Before: 288 companies, 19369 jobs, 17795 pending, 1329 you can apply to
+
+--- run_searches_in_brave.py 
+5 queries on brave, up to 1 page(s) each
+
+>> site:myworkdayjobs.com "Program Manager" "Pune"
+   page 1: no Workday results - query has none
+   pausing 67s
+
+>> site:myworkdayjobs.com "Program Manager" "Bengaluru"
+   CAPTCHA / bot check - stopping the whole run (not solved by policy)
+
+Saved 0 result page(s) to downloaded\. STOPPED at a captcha.
+Next: run the pipeline (RUN_00 ... LIVE or DRY_RUN) to import and apply.
+
+--- import_workday_sites.py --expand-all
+05:15:10 HARD STOP after 45 min - stopping the pull (progress is saved).
+2026-12-23 05:15:16 pull finished: New companies: 0 | new jobs: 810 | companies refreshed: 35 of 283 (hard stop at 45 min) | pending jobs: 18605

@@ -7850,3 +7850,145 @@ Starting SMS delivery...
 [Log] Record-level log kept at: /Volumes/Seagate/Claudes/Mumbai_Colleges_RCS/logs_and_reports/bizathon_jan27_LIVE_20261217_175248.log
 ==================================================
 2026-12-17 17:57:36 RCS run finished, exit 0: sent this run -1, today 86, colleges left 1807
+================ 2026-12-22 13:00:04 RCS campaign run (100)
+[Config] Loaded settings from /Volumes/Seagate/Claudes/Mumbai_Colleges_RCS/sms_config.json
+=== PlacementHub Mumbai Colleges Google Messages RCS Automation ===
+
+[✓] LIVE mode selected (--live).
+
+[✓] Campaign: bizathon_jan27
+    PlacementHub BIZATHON Inter-College Business Plan Competition Jan 2027 invite to TPOs
+    SMS: 376 sent | Remaining SMS: 2409 | Landlines skipped: 4
+
+[Message Preview]
+--------------------------------------------------
+  🏆 PlacementHub BIZATHON: free online business plan competition for UG/PG teams, Jan 2027. Cash prizes.
+  Register: https://placementhub.online/competition/
+--------------------------------------------------
+[Attachment] PDF: Bizathon_Poster.jpg [FOUND]
+
+Select the mobile number to use for sending RCS messages:
+  1. 7249072620 [Default]  (Daily Limit: 300, Profile: /Volumes/Seagate/Claudes/Mumbai_Colleges_RCS/user_data_sms)
+  2. 8275472153 (Edge, jain1001sandeep@gmail.com)  (Daily Limit: 300, Profile: /Users/sandeepjain/Downloads/Claudes/RCS_8275472153/edge_profile)
+  3. 9860090620 (OnePlus 13, Chrome, own profile)  (Daily Limit: 300, Profile: /Volumes/Seagate/Claudes/Mumbai_Colleges_RCS/user_data_phone3_oneplus13)
+[✓] Using default sender 1.
+[Status] Pace             : 60-90 s between messages
+[Status] Browser          : chrome (/Volumes/Seagate/Claudes/Mumbai_Colleges_RCS/user_data_sms)
+
+[Status] Mode             : LIVE
+[Status] Selected sender  : 7249072620
+[Status] Campaign         : bizathon_jan27
+[Status] Daily limit      : 300 messages
+[Status] Already sent today: 0 messages
+[Status] Can send up to 101 messages in this run.
+
+Starting SMS delivery...
+[Log] Record-level log: /Volumes/Seagate/Claudes/Mumbai_Colleges_RCS/logs_and_reports/bizathon_jan27_LIVE_20261222_130005.log
+[Control] 9860090620 gets this batch first (Sandeep's control copy)
+[Status] Found 2044 candidates to send SMS to.
+[Voice] Announcement: Starting SMS automation. Found 2044 candidates to send messages to.
+[Browser] Launching Chrome with persistent session in /Volumes/Seagate/Claudes/Mumbai_Colleges_RCS/user_data_sms...
+[Google Messages] Opening Messages for Web...
+[Google Messages] Checking login/pairing status...
+[!] Conversation list not detected automatically yet.
+[Voice] Announcement: Google Messages opened. Please scan the QR code to pair your device.
+[Wait] Conversation list is not visible yet. Checking for up to 3 minutes. No keypress is required.
+[Wait] Looking for the conversation list (1/36)...
+[✓] Conversation list is visible. Pausing 8 seconds, then continuing.
+[Google Messages] Resuming...
+[Voice] Announcement: Device paired successfully. Beginning message delivery.
+
+[Replies] Checking Google Messages for replies on 2026-12-22 only...
+[Replies] Unread threads: 0 | today's date: 0
+[Replies] No replies for today.
+
+[13:00:44] [DB Total: 2785 | Sent: 376 | Pending: 2044 | Cycle Limit: 101 | Cycle Sent: 0 | Cycle Pending: 101] Sending SMS to TEST - Sandeep (9860090620) (9860090620)...
+  [✓] Selected generic 'Send to' suggestion option.
+  [Info] Compose box label: 'RCS message'
+  [✓] Full message typed in compose box (153 chars).
+  [✓] Sent as RCS (button: 'Send end-to-end encrypted RCS message')
+  [Info] Attach menu text: 'Upload from device\nPhotos'
+  [✓] Attached via menu 'Upload from device': Bizathon_Poster.jpg
+  [✓] Sent as RCS (button: 'Send end-to-end encrypted RCS message')
+  [✓] Poster sent as a separate message (confirmed in the chat).
+  [13:01:48] [Sleep] Waiting 81 seconds before next contact...
+
+[13:03:09] [DB Total: 2785 | Sent: 377 | Pending: 2043 | Cycle Limit: 101 | Cycle Sent: 1 | Cycle Pending: 100] Sending SMS to Govt.College of Arts Science & Commerce Quepem (9822385035)...
+  [✓] Selected generic 'Send to' suggestion option.
+  [Info] Compose box label: 'RCS message'
+  [✓] Full message typed in compose box (153 chars).
+  [✓] Sent as RCS (button: 'Send RCS message')
+  [✓] Attached via pre-click file input 0: Bizathon_Poster.jpg
+  [✓] Sent as RCS (button: 'Send RCS message')
+  [✓] Poster sent as a separate message (confirmed in the chat).
+  [13:04:11] [Sleep] Waiting 88 seconds before next contact...
+
+[13:05:40] [DB Total: 2785 | Sent: 378 | Pending: 2042 | Cycle Limit: 101 | Cycle Sent: 2 | Cycle Pending: 99] Sending SMS to RAMZAAN COLLEGE OF NURSING, GALLANDER, PAMPORE (9797703838)...
+  [✓] Selected generic 'Send to' suggestion option.
+  [Info] Compose box label: 'RCS message'
+  [✓] Full message typed in compose box (153 chars).
+  [✓] Sent as RCS (button: 'Send RCS message')
+  [✓] Attached via pre-click file input 0: Bizathon_Poster.jpg
+  [✓] Sent as RCS (button: 'Send RCS message')
+  [✓] Poster sent as a separate message (confirmed in the chat).
+  [13:06:41] [Sleep] Waiting 70 seconds before next contact...
+
+[13:07:51] [DB Total: 2785 | Sent: 379 | Pending: 2041 | Cycle Limit: 101 | Cycle Sent: 3 | Cycle Pending: 98] Sending SMS to SHRI VARCHAS NURSING COLLEGE (8867573636)...
+  [✓] Selected generic 'Send to' suggestion option.
+  [Info] Compose box label: 'RCS message'
+  [✓] Full message typed in compose box (153 chars).
+  [✓] Sent as RCS (button: 'Send RCS message')
+  [Info] Attach menu text: 'Upload from device\nPhotos'
+  [✓] Attached via menu 'Upload from device': Bizathon_Poster.jpg
+  [✓] Sent as RCS (button: 'Send RCS message')
+  [✓] Poster sent as a separate message (confirmed in the chat).
+  [13:08:59] [Sleep] Waiting 64 seconds before next contact...
+
+[13:10:03] [DB Total: 2785 | Sent: 380 | Pending: 2040 | Cycle Limit: 101 | Cycle Sent: 4 | Cycle Pending: 97] Sending SMS to Maharshi Dyanand College of Education, Maharajpur, (9826285402)...
+  [✓] Selected generic 'Send to' suggestion option.
+  [Info] Compose box label: 'RCS message'
+  [✓] Full message typed in compose box (153 chars).
+  [✓] Sent as RCS (button: 'Send RCS message')
+  [✓] Attached via pre-click file input 0: Bizathon_Poster.jpg
+  [✓] Sent as RCS (button: 'Send RCS message')
+  [✓] Poster sent as a separate message (confirmed in the chat).
+  [13:11:06] [Sleep] Waiting 86 seconds before next contact...
+
+[13:12:32] [DB Total: 2785 | Sent: 381 | Pending: 2039 | Cycle Limit: 101 | Cycle Sent: 5 | Cycle Pending: 96] Sending SMS to CHRIST COLLEGE OF NURSING (9500233161)...
+  [✓] Selected generic 'Send to' suggestion option.
+  [Info] Compose box label: 'RCS message'
+  [✓] Full message typed in compose box (153 chars).
+  [✓] Sent as RCS (button: 'Send RCS message')
+  [✓] Attached via pre-click file input 0: Bizathon_Poster.jpg
+  [✓] Sent as RCS (button: 'Send RCS message')
+  [✓] Poster sent as a separate message (confirmed in the chat).
+  [13:13:34] [Sleep] Waiting 67 seconds before next contact...
+
+[13:14:41] [DB Total: 2785 | Sent: 382 | Pending: 2038 | Cycle Limit: 101 | Cycle Sent: 6 | Cycle Pending: 95] Sending SMS to Satyam Institute of Management and Technology, Nakodar (9336909200)...
+  [✓] Selected generic 'Send to' suggestion option.
+  [Info] Compose box label: 'RCS message'
+  [✓] Full message typed in compose box (153 chars).
+  [✓] Sent as RCS (button: 'Send RCS message')
+  [Info] Attach menu text: 'Upload from device\nPhotos'
+  [✓] Attached via menu 'Upload from device': Bizathon_Poster.jpg
+  [✓] Sent as RCS (button: 'Send RCS message')
+  [✓] Poster sent as a separate message (confirmed in the chat).
+  [13:15:48] [Sleep] Waiting 78 seconds before next contact...
+
+[13:17:06] [DB Total: 2785 | Sent: 383 | Pending: 2037 | Cycle Limit: 101 | Cycle Sent: 7 | Cycle Pending: 94] Sending SMS to SHILLONG GOVERNMENT COLLEGE OF ENGINEERING (7005180025)...
+  [✓] Selected generic 'Send to' suggestion option.
+  [Info] Compose box label: 'Text message' (after 12 s)
+  [13:17:38] [Skip] SHILLONG GOVERNMENT COLLEGE OF ENGINEERING: no RCS ('Text message') - not sent (RCS only)
+  [13:17:38] [Sleep] Waiting 10 seconds before next contact...
+  [13:17:48] [Sync] other phone is sending - waiting 60 s to send in its gap
+
+[13:18:48] [DB Total: 2785 | Sent: 383 | Pending: 2036 | Cycle Limit: 101 | Cycle Sent: 8 | Cycle Pending: 93] Sending SMS to Immaculate College of Education for Women (7708623693)...
+  [✓] Selected generic 'Send to' suggestion option.
+  [Info] Compose box label: 'Text message' (after 12 s)
+  [13:19:19] [Skip] Immaculate College of Education for Women: no RCS ('Text message') - not sent (RCS only)
+  [13:19:19] [Sleep] Waiting 15 seconds before next contact...
+
+[13:19:34] [DB Total: 2785 | Sent: 383 | Pending: 2035 | Cycle Limit: 101 | Cycle Sent: 9 | Cycle Pending: 92] Sending SMS to Marwar Mahavidyalaya, Kuchaman City (9549656788)...
+  [✓] Selected generic 'Send to' suggestion option.
+  [Info] Compose box label: 'RCS message'
+2026-12-22 13:19:55 RCS run finished, exit 143: sent this run 7, today 7, colleges left 1788

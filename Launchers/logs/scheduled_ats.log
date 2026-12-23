@@ -19173,3 +19173,95 @@ LIVE: 1 job(s)
    no form yet - checking Gmail for an activation link...
 14:00:09 HARD STOP: 30 min reached - stopping this job (user 2026-12-17)
 2026-12-21 14:00:09 ATS run finished, exit code 143, applied this run: 0 (total 1087)
+================ 2026-12-22 13:30:06 scheduled ATS run (max 200, 10 per company)
+Saved result pages found: 5
+   Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Pune_ - brave p1 (11_12_2026 04_31_59).html
+   Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Bengaluru_ - brave p1 (11_12_2026 04_33_48).html
+   Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Mumbai_ - brave p1 (11_12_2026 04_37_12).html
+   Workday-Search - site_myworkdayjobs.com _Head of Delivery_ _Hyderabad_ - brave p1 (12_12_2026 04_34_46).html
+   Workday-Search - site_myworkdayjobs.com _Head of Delivery_ _Mumbai_ - brave p1 (12_12_2026 04_35_59).html
+
+$ import_workday_sites.py --expand
+Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Pune_ - brave p1 (11_12_2026 04_31_59).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Bengaluru_ - brave p1 (11_12_2026 04_33_48).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Mumbai_ - brave p1 (11_12_2026 04_37_12).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+Workday-Search - site_myworkdayjobs.com _Head of Delivery_ _Hyderabad_ - brave p1 (12_12_2026 04_34_46).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+Workday-Search - site_myworkdayjobs.com _Head of Delivery_ _Mumbai_ - brave p1 (12_12_2026 04_35_59).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+   ! zelis.wd1.myworkdayjobs.com/ZelisCareers: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded zelis.wd1.myworkdayjobs.com/ZelisCareers: +0 jobs
+   ! outsystems.wd5.myworkdayjobs.com/OutSystems: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded outsystems.wd5.myworkdayjobs.com/OutSystems: +0 jobs
+   ! otis.wd5.myworkdayjobs.com/REC_Ext_Gateway: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded otis.wd5.myworkdayjobs.com/REC_Ext_Gateway: +0 jobs
+   ! cotality.wd5.myworkdayjobs.com/ACQ: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded cotality.wd5.myworkdayjobs.com/ACQ: +0 jobs
+   429 rate limited, waiting 15s...
+   429 rate limited, waiting 60s...
+   ! takeda.wd3.myworkdayjobs.com/External: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded takeda.wd3.myworkdayjobs.com/External: +0 jobs
+   ! walmart.wd5.myworkdayjobs.com/WalmartExternal: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded walmart.wd5.myworkdayjobs.com/WalmartExternal: +0 jobs
+DB: 286 sites, 19366 jobs (17796 pending)
+
+$ apply_workday_jobs.py --max 200 --per-site 10 --browser chrome --live
+selection: 12582 pending, 1521 filtered out by title/location, 200 picked
+LIVE: 200 job(s)
+LIVE: 1 job(s)
+
+>> Program Manager | https://magna.wd3.myworkdayjobs.com/en-US/Magna/job/Saltillo-MX/Program-Manager_R00211864
+   registration outcome: timeout messages: 
+   no form yet - checking Gmail for an activation link...
+   step 1: questions
+   -> failed TimeoutError: Locator.click: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator("[data-automation-id='pageFooterNextButton']")
+
+  (human pace: waiting 71s)
+LIVE: 1 job(s)
+
+>> Program Manager | https://magna.wd3.myworkdayjobs.com/en-US/Magna/job/Muncie-Indiana-US/Program-Manager_R00220748
+   known account (registered) - signing in with email
+   step 1: questions
+   -> failed TimeoutError: Locator.click: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator("[data-automation-id='pageFooterNextButton']")
+
+  (human pace: waiting 114s)
+LIVE: 1 job(s)
+
+>> Program Manager | https://magna.wd3.myworkdayjobs.com/en-US/Magna/job/Newaygo-Michigan-US/Program-Manager_R00231993
+   known account (registered) - signing in with email
+   step 1: questions
+   employer parked (stuck 3x): magna.wd3.myworkdayjobs.com
+   -> failed TimeoutError: Locator.click: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator("[data-automation-id='pageFooterNextButton']")
+
+  (human pace: waiting 92s)
+   skip (employer parked this run): Program Manager
+  (human pace: waiting 79s)
+   skip (employer parked this run): Program Manager
+  (human pace: waiting 83s)
+   skip (employer parked this run): Program Manager
+  (human pace: waiting 137s)
+   skip (employer parked this run): Program Manager
+  (human pace: waiting 90s)
+   skip (employer parked this run): Program Manager
+  (human pace: waiting 80s)
+   skip (employer parked this run): Program Manager
+  (human pace: waiting 127s)
+   skip (employer parked this run): Program Manager
+  (human pace: waiting 125s)
+LIVE: 1 job(s)
+
+>> Program Manager | https://mcgill.wd3.myworkdayjobs.com/en-US/McGill_Careers/job/Trottier-Building/Program-Manager_JR0000083881-1
+   diag: no Apply button at https://mcgill.wd3.myworkdayjobs.com/en-US/McGill_Careers/job/Trottier-Building/Program-Manager_JR0000083881-1; buttons: ['utilityMenuButton:English', 'utilityButtonSignIn:Sign In', 'navigationItem-Search for Jobs:Search for Jobs', 'hammyMenuIcon:', 'searchForJobsButton:Search for Jobs']
+   -> skipped no Apply button (posting closed?)
+  (human pace: waiting 143s)
+14:00:09 HARD STOP: 30 min reached - stopping this job (user 2026-12-17)
+2026-12-22 14:00:09 ATS run finished, exit code 143, applied this run: 0 (total 1087)

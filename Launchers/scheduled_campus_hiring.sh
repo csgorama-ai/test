@@ -15,6 +15,13 @@ exec >> "$LOG_DIR/scheduled_campus_hiring.log" 2>&1
 echo "================ $(date '+%Y-%m-%d %H:%M:%S') campus hiring drive (end by $END_HHMM)"
 to_epoch() { date -j -f "%Y-%m-%d %H:%M" "$(date '+%Y-%m-%d') $1" +%s; }
 end_at=$(to_epoch "$END_HHMM"); latest=$(to_epoch "$LATEST_START_HHMM")
+fail_tg() {   # user 2026-12-22: failure notification when the run is aborted (python reports its own errors)
+  python3 - "$1" <<'PY' || echo "Telegram not sent"
+import sys; sys.path.insert(0, "/Volumes/Seagate/Claudes/shared")
+from ntfy_gate import _telegram
+_telegram("Campus hiring drive: FAILED", sys.argv[1] + "\nACTION - see /Volumes/Seagate/Launchers/logs/scheduled_campus_hiring.log")
+PY
+}
 busy() {   # one automation at a time
   pgrep -f 'scheduled_instagram.sh|college_suite' >/dev/null && { echo "the Instagram run"; return 0; }
   pgrep -f 'run_easy_apply_firefox.py|run_double_prove_cycles.sh' >/dev/null && { echo "LinkedIn daily job"; return 0; }
@@ -30,18 +37,23 @@ waited=0
 while what="$(busy)"; do
   if [ "$(date +%s)" -ge "$latest" ]; then
     echo "SKIPPED: $what still running at $LATEST_START_HHMM - not enough time before $END_HHMM."
+    fail_tg "Not started today: $what was still running at $LATEST_START_HHMM. No new CSV for WhatsApp today."
     exit 1
   fi
   [ $((waited % 10)) -eq 0 ] && echo "$(date '+%H:%M') waiting: $what is running..."
   sleep 60; waited=$((waited + 1))
 done
 [ "$waited" -gt 0 ] && echo "$(date '+%H:%M') other job finished after ${waited} min; starting."
-cd "$PROJECT" || { echo "ERROR: $PROJECT not found (Seagate connected?)"; exit 1; }
+cd "$PROJECT" || { echo "ERROR: $PROJECT not found (Seagate connected?)"; fail_tg "Project folder not found (Seagate connected?)."; exit 1; }
 minutes=$(( (end_at - $(date +%s)) / 60 ))
 echo "$(date '+%H:%M') running with a hard stop in ${minutes} min ($END_HHMM)"
 source /Volumes/Seagate/Launchers/hard_stop.sh; hard_stop_watchdog "$minutes"
 caffeinate -i python3 -u 09_Full_Automation/run_full_automation.py < /dev/null
 rc=$?
 pkill -f -- "--user-data-dir=$HOME/Downloads/Claudes/Campus_Hiring_Drive/edge_profile" 2>/dev/null   # its Edge closed after the job
+if [ "$rc" -ne 0 ] && [ "$rc" -ne 1 ]; then   # 1 = python already sent the failure message
+  if [ "$(date +%s)" -ge "$end_at" ]; then fail_tg "Aborted by the hard stop at $END_HHMM (exit $rc). The CSV may not be updated."
+  else fail_tg "The run aborted (exit $rc). The CSV may not be updated."; fi
+fi
 echo "$(date '+%Y-%m-%d %H:%M:%S') campus hiring drive finished, exit $rc"
 exit "$rc"
