@@ -69,6 +69,11 @@ def db():
     c = sqlite3.connect(DB)
     c.execute("create table if not exists sent (id integer primary key, at text, phone text, name text, college text,"
               " poster text, status text, detail text, test integer default 0)")
+    have = {r[1] for r in c.execute("pragma table_info(sent)")}
+    for col in ("email", "profile_url", "message_file"):          # 2026-12-22: real recipients
+        if col not in have:
+            c.execute(f"alter table sent add column {col} text")
+    c.commit()
     return c
 
 
@@ -631,8 +636,12 @@ def open_chat(d, phone: str) -> str:
     digits = "91" + digits if len(digits) == 10 else digits
     d.get(f"https://web.whatsapp.com/send?phone={digits}")
     pause(8, 14)
-    for _ in range(20):
-        if d.execute_script(STATE_JS)["composer"]:
+    for _ in range(60):
+        st = d.execute_script(STATE_JS)
+        if any(re.search(r"invalid|not on whatsapp|isn.t on whatsapp", x, re.I) for x in st["dialogs"]):
+            d.execute_script(CLICK_JS, r"^(ok|close)$", r"invalid|not on whatsapp|isn.t on whatsapp")
+            return "NOT_ON_WHATSAPP"
+        if st["composer"]:
             break
         time.sleep(1.5)
     else:
@@ -640,6 +649,18 @@ def open_chat(d, phone: str) -> str:
     if not wait_stable_chat(d):
         return "the chat page stayed on WhatsApp's loading screen"
     return handle_popups(d, "chat opened")
+
+
+def chat_matches(d, phone: str) -> tuple[bool, str]:
+    """Is the chat that is open the one of this number? An unsaved number shows as the number in the header; a saved
+    contact shows a name (WhatsApp matched it from the number in the address)."""
+    hdr = d.execute_script("const h=document.querySelector('#main header'); "
+                           "return h ? (h.innerText||'').replace(/\\s+/g,' ').trim().slice(0,120) : '';") or ""
+    digits = re.sub(r"\D", "", hdr)
+    want = re.sub(r"\D", "", phone)[-10:]
+    if len(digits) >= 10:
+        return want in digits, hdr
+    return bool(hdr), hdr
 
 
 def deliver(d, t: dict, text: str, a) -> tuple[str, str, object]:
@@ -669,11 +690,23 @@ def deliver(d, t: dict, text: str, a) -> tuple[str, str, object]:
                 return "sent", detail, d
             if need_open:
                 problem = open_chat(d, t["phone"])
+                if problem == "NOT_ON_WHATSAPP":
+                    return "not_on_whatsapp", "WhatsApp says this number is not on WhatsApp", d
+                if problem and a.text_only:
+                    if attempt < 3:
+                        log(f"   {problem} - trying again (try {attempt + 1} of 3)")
+                        time.sleep(random.uniform(15, 30))
+                        continue
+                    return "failed", f"chat not ready: {problem}", d
                 if problem:
                     return "poster_only", f"poster sent; text not sent: {problem}", d
                 need_open = False
             else:
                 pause(5, 12)                          # a person pauses before typing the follow-up text
+            ok_chat, hdr = chat_matches(d, t["phone"])
+            if not ok_chat:
+                shot(d, "wrong_chat")
+                return "failed", f"the open chat ({hdr[:40]!r}) is not the chat of this number - nothing sent", d
             COMMIT["text"] = False
             t_status, t_detail = send_text(d, text)
             st["text"] = True
@@ -700,26 +733,118 @@ def deliver(d, t: dict, text: str, a) -> tuple[str, str, object]:
 
 
 # ---------------------------------------------------------------- main
+CSV_DIR = Path("/Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn/csv")
+
+
+# Fixed input name: written by Campus_Hiring_Drive_LinkedIn script 10 (clean_contacts.py) after every run.
+CLEAN_CSV = CSV_DIR / "campus_contacts_clean.csv"
+OWN_NUMBERS = {"9860090620", "7249072620"}      # Sandeep's own phones: never real recipients
+
+
+def mobile_of(row: dict) -> str:
+    for k in [k for k in row if k and re.fullmatch(r"Phone \d+", k.strip())]:      # Phone 1..n, whatever the layout
+        d = re.sub(r"\D", "", row.get(k) or "")
+        if len(d) == 10 and d[0] in "6789":
+            return d
+    return ""
+
+
+def real_candidates(con) -> list[dict]:
+    """College records of the cleaned CSV with a mobile number that we have not messaged yet (database), best
+    contacts first (placement cell / staff with a clear college name), then the CSV order."""
+    import csv
+    if not CLEAN_CSV.exists():
+        return []
+    blocked = {r[0] for r in con.execute(
+        "select phone from sent where test=0 and status in ('sent','poster_only','unsure','not_on_whatsapp')")}
+    tried = {r[0]: r[1] for r in con.execute("select phone, count(*) from sent where test=0 and status='failed' group by phone")}
+    out, seen = [], set()
+    with CLEAN_CSV.open(encoding="utf-8-sig", newline="") as fh:
+        for r in csv.DictReader(fh):
+            if (r.get("Record Type") or "").strip() != "College" or not (r.get("Phone Status") or "").startswith("available-mobile"):
+                continue
+            ph = mobile_of(r)
+            if not ph or ph in OWN_NUMBERS or ph in blocked or ph in seen or tried.get(ph, 0) >= 3:
+                continue
+            seen.add(ph)
+            college = (r.get("College") or "").strip()
+            good = bool(college) and college.lower() != "not clear"
+            kind = (r.get("Original likely type") or "").lower()
+            prio = 0 if good and kind.startswith(("college - placement", "college - staff")) else (1 if good else 2)
+            out.append({"phone": ph, "name": (r.get("Name") or "").strip(), "college": college,
+                        "email": (r.get("Email 1") or r.get("Email") or "").strip(), "profile": (r.get("Profile URL") or "").strip(),
+                        "type": kind, "prio": prio})
+    out.sort(key=lambda x: x["prio"])
+    return out
+
+
+def report(con) -> None:
+    """To whom did we send? (real recipients, not tests) - printed, and written to data/real_recipients.csv"""
+    import csv
+    rows = con.execute("select at, phone, name, college, status, detail, email, profile_url from sent where test=0 order by id").fetchall()
+    ok = sum(1 for r in rows if r[4] in ("sent", "poster_only"))
+    print(f"{len(rows)} real attempts, {ok} sent:")
+    for at, ph, nm, col, st, det, em, pu in rows:
+        print(f"  {at[:16]}  {ph[:2]}*****{ph[-3:]}  {st:16s} {nm[:24]:24s} {col[:38]}")
+    out = HERE / "data" / "real_recipients.csv"
+    with out.open("w", encoding="utf-8-sig", newline="") as fh:
+        w = csv.writer(fh)
+        w.writerow(["at", "phone", "name", "college", "status", "detail", "email", "profile_url"])
+        w.writerows(rows)
+    print("full list with the numbers:", out)
+
+
 def main() -> int:
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--test", help="send ONE message to this number (on-demand test)")
-    ap.add_argument("--max", type=int, default=5)
-    ap.add_argument("--with-text", action="store_true", help="caption under the photo (not working yet)")
-    ap.add_argument("--no-text", action="store_true", help="poster only, no separate text message")
-    ap.add_argument("--text-only", action="store_true", help="only the text message; the poster is sent by Sandeep (user 2026-12-22)")
-    ap.add_argument("--forward-from", help="forward the newest photo from this chat instead of uploading it")
+    ap = argparse.ArgumentParser(description="WhatsApp message sender (the text only; the poster is sent by Sandeep)")
+    ap.add_argument("--real", type=int, metavar="N",
+                    help="send to the next N real recipients of the cleaned campus CSV (N is set in the LAUNCHER)")
+    ap.add_argument("--day-limit", type=int, default=10,
+                    help="safety: never more than this many real messages in one day, whatever --real says (default 10)")
+    ap.add_argument("--list-real", action="store_true", help="show the next recipients, send nothing")
+    ap.add_argument("--report", action="store_true", help="show to whom we have already sent")
+    ap.add_argument("--csv", help="use this contacts file instead of the project output csv/campus_contacts_clean.csv (testing only)")
+    ap.add_argument("--test", help="send ONE test message to this number")
+    ap.add_argument("--with-text", action="store_true", help=argparse.SUPPRESS)
+    ap.add_argument("--no-text", action="store_true", help=argparse.SUPPRESS)
+    ap.add_argument("--text-only", action="store_true", help=argparse.SUPPRESS)
     a = ap.parse_args()
+    global CLEAN_CSV
+    if a.csv:
+        CLEAN_CSV = Path(a.csv)
+    con = db()
+    if a.report:
+        report(con)
+        return 0
+    if a.list_real:
+        c = real_candidates(con)
+        print(f"{len(c)} eligible recipients (College, mobile, not yet messaged); next:")
+        for x in c[:8]:
+            print(f"  {x['phone'][:2]}*****{x['phone'][-3:]}  {x['name'][:26]:26s} | {x['college'][:42]:42s} | {x['type'][:30]}")
+        return 0
     text = MESSAGE.read_text(encoding="utf-8").strip()
-    if not POSTER.exists():
-        log(f"poster missing: {POSTER}"); return 1
     if any(ord(ch) > 0xFFFF for ch in text):
         log("the message has characters outside the basic range (some emoji) - the browser cannot type them"); return 1
-    if not a.test:
-        log("only --test is built so far (user 2026-12-21: test message first)"); return 1
-    targets = [{"phone": a.test, "name": "TEST", "college": "TEST"}]
-    con = db()
+    a.text_only = True                                   # the poster is sent by Sandeep, not by the script
+    if a.real:
+        done_today = con.execute("select count(*) from sent where test=0 and status in ('sent','poster_only') "
+                                 "and substr(at,1,10)=date('now','localtime')").fetchone()[0]
+        want = min(a.real, a.day_limit - done_today)
+        if want <= 0:
+            log(f"day limit reached ({done_today} real messages today, limit {a.day_limit}) - nothing to send"); return 0
+        targets = real_candidates(con)[:max(want * 4, 4)]
+        if not targets:
+            log("no eligible recipients left in the cleaned CSV"); return 0
+        log(f"sending to {want} real recipient(s) (launcher: {a.real}; already today: {done_today}; day limit {a.day_limit})")
+    elif a.test:
+        targets = [{"phone": a.test, "name": "TEST", "college": "TEST", "email": "", "profile": "", "type": ""}]
+        want = 1
+    else:
+        log("give --real N, --test NUMBER, --list-real or --report"); return 1
+    msg_file = f"{MESSAGE.name} ({len(text)} chars)"
     d = open_edge()
     sent = failed = 0
+    s = None
+    lines = []
     try:
         r = wait_ready(d)
         if r == "logged_out":
@@ -736,48 +861,38 @@ def main() -> int:
             telegram("WhatsApp posters: unknown pop-up - nothing sent", f"{p}\nACTION - see the screenshot.", s)
             return 1
         for n, t in enumerate(targets, 1):
-            log(f"[{n}/{len(targets)}] reading the chat list first")
+            if sent >= want:
+                break
+            mask = f"{t['phone'][:2]}*****{t['phone'][-3:]}"
+            log(f"[{n}/{len(targets)}] {t['name'] or '-'} | {t['college'] or '-'} | {mask}")
             browse_chat_list(d)
+            COMMIT["poster"] = COMMIT["text"] = False
             try:
-                if a.forward_from:
-                    status, detail = forward_poster(d, a.forward_from, t["phone"])
-                    if status == "sent" and not a.no_text:
-                        log(f"   {detail}")
-                        pause(5, 12)
-                        tp = re.sub(r"\D", "", t["phone"]); tp = "91" + tp if len(tp) == 10 else tp
-                        d.get(f"https://web.whatsapp.com/send?phone={tp}"); pause(8, 14)
-                        for _ in range(20):
-                            if d.execute_script(STATE_JS)["composer"]:
-                                break
-                            time.sleep(1.5)
-                        pp = handle_popups(d, "target chat")
-                        if pp:
-                            status, detail = "poster_only", f"poster forwarded; text not sent: {pp}"
-                        else:
-                            t_status, t_detail = send_text(d, text)
-                            status, detail = ("sent" if t_status == "sent" else "poster_only"), f"poster forwarded; text: {t_detail}"
-                else:
-                    status, detail, d = deliver(d, t, text, a)
+                status, detail, d = deliver(d, t, text, a)
             except Exception as e:                   # never crash with a half-made message on screen
                 status, detail = "failed", f"script error: {str(e).splitlines()[0][:160]}"
             s = shot(d, f"after_{status}")
-            con.execute("insert into sent (at, phone, name, college, poster, status, detail, test) values (?,?,?,?,?,?,?,?)",
+            con.execute("insert into sent (at, phone, name, college, poster, status, detail, test, email, profile_url, message_file)"
+                        " values (?,?,?,?,?,?,?,?,?,?,?)",
                         (dt.datetime.now().isoformat(timespec="seconds"), re.sub(r"\D", "", t["phone"])[-10:], t["name"],
-                         t["college"], POSTER.name, status, detail, 1 if a.test else 0))
+                         t["college"], "text only", status, detail, 1 if a.test else 0, t.get("email", ""),
+                         t.get("profile", ""), msg_file))
             con.commit()
             log(f"   {status.upper()}: {detail}")
+            lines.append(f"{status}: {t['name'] or '-'} ({t['college'] or '-'}) {mask}")
             if status in ("sent", "poster_only"):
                 sent += 1
             else:
                 failed += 1
-                if status in ("logged_out", "unknown_popup"):
-                    telegram(f"WhatsApp posters: {status}", f"{detail}\nACTION - see the screenshot.", s)
+                if status in ("logged_out", "unknown_popup", "unsure"):
+                    telegram(f"WhatsApp: {status}", f"{detail}\nACTION - see the screenshot.", s)
                     break
-            if n < len(targets):
-                w = random.uniform(*GAP); log(f"   waiting {w:.0f} s"); time.sleep(w)
+            if sent < want and n < len(targets):
+                w = random.uniform(*GAP) if status == "sent" else random.uniform(30, 60)
+                log(f"   waiting {w:.0f} s"); time.sleep(w)
         pause(30, 60)                               # leave the screen still after the last send
-        telegram(f"WhatsApp {'TEST ' if a.test else ''}posters: {sent} sent, {failed} failed",
-                 f"Poster {POSTER.name}." + ("" if not failed else f"\nACTION - see {LOG.name}"), s)
+        telegram(f"WhatsApp {'TEST ' if a.test else ''}message: {sent} sent, {failed} failed",
+                 "\n".join(lines) + (f"\nACTION - see {LOG.name}" if failed else ""), s)
     finally:
         close_edge(d)
     log(f"DONE: {sent} sent, {failed} failed")
