@@ -396,11 +396,21 @@ PAGE_JS = """
 const t = document.body ? document.body.innerText.slice(0, 4000) : '';
 // Only real result links: the link itself must point to linkedin.com/posts/. Google's own links (Images, Videos,
 // "try fewer keywords"...) also contain the search text "site:linkedin.com/posts/" but point to google.com.
-let posts = 0;
-for (const a of document.querySelectorAll('a[href]')) {
-  try { const u = new URL(a.href, location.href);
-        if (/(^|\\.)linkedin\\.com$/i.test(u.hostname) && u.pathname.startsWith('/posts/')) posts++; } catch (e) {}
+
+function liPost(a) {   // 2026-12-22: Google may wrap result links (/url?q=..., data-href); unwrap before checking
+  const cands = [a.href, a.getAttribute('data-href') || '', a.getAttribute('data-url') || ''];
+  for (const c of cands) {
+    let u; try { u = new URL(c, location.href); } catch (e) { continue; }
+    if (/(^|\\.)google\\./i.test(u.hostname)) {
+      const inner = u.searchParams.get('q') || u.searchParams.get('url') || '';
+      try { u = new URL(inner); } catch (e) { continue; }
+    }
+    if (/(^|\\.)linkedin\\.com$/i.test(u.hostname) && u.pathname.startsWith('/posts/')) return u;
+  }
+  return null;
 }
+let posts = 0;
+for (const a of document.querySelectorAll('a[href]')) { if (liPost(a)) posts++; }
 return {url: location.href, ready: document.readyState, text: t,
         posts: posts,
         next: !!document.querySelector('#pnnext, a[aria-label="Next page"], a[aria-label="Next"]'),

@@ -52,7 +52,9 @@ RESULT_WAIT = 90                # seconds for a results page to appear
 CAPTCHA_WAIT = 20               # Mac: short (README_MAC: never hang on a block); then the run stops Google
 AUTOSAVE_WAIT = 40              # seconds for SingleFile auto-save before this script saves the page itself
 BLOCK_REST = (180, 300)         # (Windows only - not used on the Mac: a block stops Google for the run)
-GOOGLE_COOLDOWN_MIN = 45        # Mac user rule: after a block, no Google from this project for at least 45 min
+GOOGLE_COOLDOWN_MIN = 45        # (no longer used for a single block - see BLOCK_REOPEN_WAIT)
+BLOCK_REOPEN_WAIT = 300         # user 2026-12-22 (this project only): on a CAPTCHA / block close the browser, wait 5 min,
+                                # reopen and go on with the NEXT query - every time, 5 min (no 45-min stop)
 COOLDOWN_FILE = HERE / "google_block_until.txt"
 OTHER_RUN_WAIT = 10 * 3600      # wait at most this long for LinkedIn Script 7 / 9 / 10 or Campus 07
 OTHER_RUN_SCRIPTS = ("run_search_and_save.py", "run_split_title_search.py", "run_split_title_hiring_batched.py")
@@ -60,9 +62,22 @@ EXIT_STOPPED = 3
 
 RESULTS_JS = r"""
 const out = [], seen = new Set();
+
+function liPost(a) {   // 2026-12-22: Google may wrap result links (/url?q=..., data-href); unwrap before checking
+  const cands = [a.href, a.getAttribute('data-href') || '', a.getAttribute('data-url') || ''];
+  for (const c of cands) {
+    let u; try { u = new URL(c, location.href); } catch (e) { continue; }
+    if (/(^|\.)google\./i.test(u.hostname)) {
+      const inner = u.searchParams.get('q') || u.searchParams.get('url') || '';
+      try { u = new URL(inner); } catch (e) { continue; }
+    }
+    if (/(^|\.)linkedin\.com$/i.test(u.hostname) && u.pathname.startsWith('/posts/')) return u;
+  }
+  return null;
+}
 for (const a of document.querySelectorAll('a[href]')) {
-  let u; try { u = new URL(a.href, location.href); } catch (e) { continue; }
-  if (!/(^|\.)linkedin\.com$/i.test(u.hostname) || !u.pathname.startsWith('/posts/')) continue;
+  const u = liPost(a);
+  if (!u) continue;
   const href = 'https://www.linkedin.com' + u.pathname;
   if (seen.has(href)) continue;
   seen.add(href);
@@ -126,6 +141,19 @@ def wait_for_other_runs() -> None:
         time.sleep(60)
 
 
+def notify(title: str, body: str, shot: str = "") -> None:
+    """Telegram (user 2026-12-22): only when a Google CAPTCHA / block could NOT be handled. No token in the code."""
+    try:
+        sys.path.insert(0, "/Volumes/Seagate/Claudes/shared")
+        from ntfy_gate import _telegram, telegram_photo
+        if shot and Path(shot).exists():
+            telegram_photo(shot, f"{title}\n{body}"[:1000])
+        else:
+            _telegram(title, body)
+    except Exception as e:  # noqa: BLE001
+        log(f"   Telegram not sent: {e}")
+
+
 def google_bounds(dates: list[date]) -> tuple[date, date]:
     """Google after: and before: are both exclusive."""
     return dates[0] - timedelta(days=1), dates[-1] + timedelta(days=1)
@@ -143,6 +171,8 @@ class Searcher:
         self.driver = None
         self.blocks = 0
         self.stopped_by_block = False
+        self.block_shots, self.block_kinds = [], []
+        self.reopen_pending = False
 
     # ---- browser ------------------------------------------------------------------------------------
     def start(self) -> None:
@@ -181,11 +211,16 @@ class Searcher:
 
     def wait_page(self) -> tuple[str, dict]:
         """results / soft_block / captcha / timeout"""
-        start, consent_tries = time.time(), 0
+        start, consent_tries, saw_captcha = time.time(), 0, False
         while True:
             info = c7.page_info(self.driver)
             kind = c7.classify(info)
+            if kind == "captcha" and not saw_captcha:
+                saw_captcha = True
+                log(f"   Google CAPTCHA shown - waiting up to {CAPTCHA_WAIT}s for it to clear")
             if kind in ("results", "soft_block"):
+                if saw_captcha:
+                    log("   CAPTCHA cleared - carrying on (handled, no Telegram)")
                 return kind, info
             if kind == "consent" and consent_tries < 3:
                 consent_tries += 1
@@ -275,12 +310,17 @@ class Searcher:
                 return
         self.state.set(item.key, "blocked")
         self.blocks += 1
-        # Mac (user rule, 2026-12-09): on a block stop ALL activity to Google at once - no next query, no fresh
-        # browser. The run goes on to extraction, report and Telegram with what was saved.
-        COOLDOWN_FILE.write_text(str(time.time() + GOOGLE_COOLDOWN_MIN * 60), encoding="utf-8")
-        log(f"   Google block ({kind}) - stopping ALL Google searches for this run; "
-            f"no Google from this project for {GOOGLE_COOLDOWN_MIN} min")
-        self.stopped_by_block = True
+        shot = ""
+        try:
+            shot = str(c7.LOG_DIR / f"google_block_{datetime.now():%Y%m%d_%H%M%S}.png")
+            self.driver.save_screenshot(shot)
+        except Exception:  # noqa: BLE001
+            shot = ""
+        self.block_shots.append(shot)
+        self.block_kinds.append(kind)
+        log(f"   Google block ({kind}) - this query is dropped for the run (the next run searches the day again); "
+            f"closing the browser, waiting {BLOCK_REOPEN_WAIT // 60} min, then reopening for the next query")
+        self.reopen_pending = True
 
     def run(self) -> None:
         todo = [i for i in self.items if self.state.done.get(i.key) not in ("saved", "empty", "blocked")]
@@ -299,11 +339,14 @@ class Searcher:
                     time.sleep(30)
             log(f"[{n}/{len(todo)}] {item.card}")
             self.process(item)
-            if self.stopped_by_block:
-                for rest in todo[n:]:
-                    self.state.set(rest.key, "blocked")
-                    log(f"   not searched (Google block earlier in this run): {rest.card}")
-                break
+            if self.reopen_pending:
+                self.reopen_pending = False
+                if n < len(todo):
+                    self.close_browser()
+                    time.sleep(BLOCK_REOPEN_WAIT)
+                    log("   reopening the browser")
+                    self.start()
+                continue
             if n < len(todo):
                 pause = random.uniform(*QUERY_GAP)
                 log(f"   pause {pause:.0f}s")
@@ -381,9 +424,16 @@ def main() -> int:
     empty = [i for i in items if done.get(i.key) == "empty"]
     dropped = [i for i in items if done.get(i.key) == "blocked"]
     log(f"Searches finished: {len(saved)} saved, {len(empty)} genuinely empty, {len(dropped)} dropped (Google block)")
+    if dropped and not saved and not empty:
+        # Not handled: every search was blocked even with close / 5-min wait / reopen (user: Telegram only then)
+        kinds = ", ".join(sorted(set(searcher.block_kinds))) or "block"
+        notify("Campus hiring drive: Google CAPTCHA / block NOT handled",
+               f"All {len(dropped)} searches were blocked ({kinds}), even after closing the browser, waiting "
+               f"{BLOCK_REOPEN_WAIT // 60} min and reopening each time. The run goes on with pages already saved; "
+               "the next run searches these days again.", next((x for x in reversed(searcher.block_shots) if x), ""))
     for i in dropped:
         log(f"   dropped: {i.card}")
-    if searcher.stopped_by_block and not (args.force or args.no_record or args.only):
+    if dropped and not (args.force or args.no_record or args.only):
         log("Days NOT recorded as covered: Google blocked this run, so the next run searches them again.")
         state.clear()
     elif args.force or args.no_record or args.only:

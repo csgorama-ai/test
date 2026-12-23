@@ -1,0 +1,206 @@
+"""
+Script 9 - Campus Hiring Drive, fully automatic (nobody needs to be at the PC).
+
+Runs three steps one after another, each watched for hangs and crashes:
+  1. search_unattended.py  - the campus Google searches; each results page is saved (SingleFile auto-save,
+                             or by the script itself when auto-save is off)
+  2. extract_resilient.py  - Script 08 unchanged: moves the saved pages into inbox\\, opens the LinkedIn posts
+                             and profiles (self-repairing Edge), writes csv\\campus_contacts_HHMM.csv
+  3. Script 04             - the HTML status report (not opened)
+
+A step that prints nothing for its HANG_MINUTES, or ends with an error, is ended (with everything it
+started, e.g. its Edge) and started again, up to MAX_RESTARTS times; it carries on from where it stopped.
+If a step still fails, the next steps run anyway on whatever was saved.
+
+Flags (passed to step 1): --only TEXT, --force, --no-record, --reset, --dry-run (plan only, nothing opened).
+--no-scrape is passed to step 2 (import Google snippets only, no Edge).
+"""
+
+from __future__ import annotations
+
+import os
+import subprocess
+import sys
+import threading
+import time
+from datetime import date, datetime
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+LOG_DIR = HERE / "logs"
+MAX_RESTARTS = 3
+RESTART_WAIT = 60
+EXIT_STOPPED = 3
+
+STEP1_FLAGS = ("--force", "--no-record", "--reset", "--dry-run")
+
+
+class Step:
+    def __init__(self, name: str, cmd: list[str], hang_minutes: float) -> None:
+        self.name, self.cmd, self.hang = name, cmd, hang_minutes * 60
+
+
+def keep_pc_awake() -> None:
+    """Mac: caffeinate keeps the Mac from idle-sleeping while this process runs (was SetThreadExecutionState)."""
+    try:
+        subprocess.Popen(["caffeinate", "-i", "-w", str(os.getpid())],
+                         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    except Exception:  # noqa: BLE001
+        pass
+
+
+class Runner:
+    def __init__(self, log_path: Path) -> None:
+        self.log_path = log_path
+        self.last_output = time.time()
+
+    def say(self, msg: str) -> None:
+        line = f"{datetime.now():%H:%M:%S}  [Script 9] {msg}"
+        print(line, flush=True)
+        with self.log_path.open("a", encoding="utf-8") as fh:
+            fh.write(line + "\n")
+
+    def _pump(self, proc: subprocess.Popen) -> None:
+        with self.log_path.open("a", encoding="utf-8") as fh:
+            for raw in iter(proc.stdout.readline, b""):
+                self.last_output = time.time()
+                line = raw.decode("utf-8", errors="replace")
+                sys.stdout.write(line)
+                sys.stdout.flush()
+                fh.write(line)
+                fh.flush()
+
+    @staticmethod
+    def kill_tree(pid: int) -> None:
+        """Mac: end the step and everything it started, children first (was taskkill /T /F)."""
+        try:
+            kids = subprocess.run(["pgrep", "-P", str(pid)], capture_output=True, text=True).stdout.split()
+        except Exception:  # noqa: BLE001
+            kids = []
+        for k in kids:
+            if k.isdigit():
+                Runner.kill_tree(int(k))
+        try:
+            os.kill(pid, 15)
+        except OSError:
+            pass
+
+    def run_step(self, step: Step) -> int:
+        env = dict(os.environ, PYTHONUNBUFFERED="1", PYTHONIOENCODING="utf-8")
+        restarts = 0
+        while True:
+            self.say(f"--- {step.name} ---")
+            self.last_output = time.time()
+            proc = subprocess.Popen(step.cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, env=env, cwd=ROOT)
+            pump = threading.Thread(target=self._pump, args=(proc,), daemon=True)
+            pump.start()
+            while proc.poll() is None and time.time() - self.last_output < step.hang:
+                time.sleep(2)
+            code = proc.poll()
+            if code is None:
+                self.say(f"{step.name}: nothing printed for {step.hang / 60:.0f} min - it looks hung. "
+                         "Ending it (and the Edge it opened).")
+                self.kill_tree(proc.pid)
+            else:
+                pump.join(timeout=5)
+                if code == 0:
+                    return 0
+                if code == EXIT_STOPPED:
+                    self.say(f"{step.name} stopped on purpose (see above) - not restarting it.")
+                    return code
+                self.say(f"{step.name} ended with an error (exit code {code}).")
+            restarts += 1
+            if restarts > MAX_RESTARTS:
+                self.say(f"{step.name}: restarted {MAX_RESTARTS} times already - moving on. What was done is kept.")
+                return code if code else 4
+            self.say(f"starting {step.name} again in {RESTART_WAIT}s ({restarts}/{MAX_RESTARTS}); "
+                     "it carries on from where it stopped")
+            time.sleep(RESTART_WAIT)
+
+
+def send_csv_on_telegram(r: "Runner", started: float, results: list) -> None:
+    """Mac (README_MAC 3a/3b, user 2026-12-21): after extraction run the cleanup step (Script 10,
+    10_Clean_Contacts_CSV/clean_contacts.py: all runs merged, Record Type, Email 1-2, Phone 1-3, Phone Status,
+    overrides.csv) and send csv/campus_contacts_clean.csv on Telegram - also when queries were skipped.
+    The Unclear rows go to csv/campus_contacts_unclear.csv (kept separately, not sent). No token in the code."""
+    try:
+        sys.path.insert(0, "/Volumes/Seagate/Claudes/shared")
+        from ntfy_gate import _telegram, telegram_document
+    except Exception as e:  # noqa: BLE001
+        r.say(f"Telegram not available: {e}")
+        return
+    try:
+        sys.path.insert(0, str(ROOT / "10_Clean_Contacts_CSV"))
+        import clean_contacts as cc
+        old = set()
+        if cc.OUT.exists():
+            import csv as _csv
+            with cc.OUT.open(encoding="utf-8-sig", newline="") as fh:
+                old = {x["Profile URL"] or x["Name"] for x in _csv.DictReader(fh)}
+        main_rows, unclear, fields = cc.build(cc.raw_files())
+        cc.write(cc.OUT, fields, main_rows)
+        cc.write(cc.OUT_UNCLEAR, fields, unclear)
+    except Exception as e:  # noqa: BLE001
+        r.say(f"cleanup step failed: {e}")
+        _telegram("Campus hiring drive: FAILED", f"The cleanup step (Script 10) failed ({e}).\n"
+                  "ACTION - see 09_Full_Automation/logs")
+        return
+    col = sum(x["Record Type"] == "College" for x in main_rows)
+    new = sum((x["Profile URL"] or x["Name"]) not in old for x in main_rows) if old else len(main_rows)
+    phones = sum(x["Phone Status"] != "not available" for x in main_rows)
+    skipped = [name.split(":")[0] for name, code in results if code != 0]
+    caption = (f"Campus hiring drive {date.today():%d %b}: {len(main_rows)} contacts ({new} new) - College {col}, "
+               f"Corporate {len(main_rows) - col}; {phones} with a phone. {len(unclear)} Unclear kept separately."
+               + (f" Problems: {', '.join(skipped)} (see the log)." if skipped else ""))
+    ok = telegram_document(str(cc.OUT), caption, "text/csv")
+    r.say(f"Telegram: {'sent' if ok else 'FAILED to send'} {cc.OUT.name} ({len(main_rows)} contacts, {new} new)")
+
+
+def main() -> int:
+    try:
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    except Exception:  # noqa: BLE001
+        pass
+    args = sys.argv[1:]
+    day = date.today().isoformat()
+    LOG_DIR.mkdir(exist_ok=True)
+    r = Runner(LOG_DIR / f"full_auto_{day}.log")
+    keep_pc_awake()
+
+    step1 = [a for a in args if a in STEP1_FLAGS]
+    if "--only" in args and args.index("--only") + 1 < len(args):
+        step1 += ["--only", args[args.index("--only") + 1]]
+    step2 = [a for a in args if a == "--no-scrape"]
+    dry = "--dry-run" in args
+    py = [sys.executable, "-u"]
+
+    steps = [Step("Step 1: campus Google searches", [*py, str(HERE / "search_unattended.py"),
+                                                    f"--today={day}", *step1], hang_minutes=15)]
+    if not dry:
+        steps += [
+            Step("Step 2: move saved pages, open posts and profiles, extract contacts (Script 08)",
+                 [*py, str(HERE / "extract_resilient.py"), *step2], hang_minutes=10),
+            Step("Step 3: status report (Script 04)",
+                 [*py, str(ROOT / "04_Generate_Status_Report" / "generate_status_report.py"), "--no-open"],
+                 hang_minutes=5),
+        ]
+    run_started = time.time()
+    r.say(f"Campus full automation started ({len(steps)} step(s)). Log: {r.log_path}")
+    results = []
+    try:
+        for step in steps:
+            results.append((step.name, r.run_step(step)))
+    except KeyboardInterrupt:
+        r.say("stopped by you (Ctrl+C).")
+        return 1
+    if not dry:
+        send_csv_on_telegram(r, run_started, results)
+    r.say("=== summary ===")
+    for name, code in results:
+        r.say(f"  {'OK    ' if code == 0 else 'FAILED'}  {name}" + ("" if code == 0 else f" (exit code {code})"))
+    return 0 if all(code == 0 for _, code in results) else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

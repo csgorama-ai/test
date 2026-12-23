@@ -157,7 +157,27 @@ def send_csv_on_telegram(r: "Runner", started: float, results: list) -> None:
     r.say(f"Telegram: {'sent' if ok else 'FAILED to send'} {cc.OUT.name} ({len(main_rows)} contacts, {new} new)")
 
 
+def notify_failure(body: str) -> None:
+    """Failure notification (user 2026-12-22): the run or one of its steps was aborted."""
+    try:
+        sys.path.insert(0, "/Volumes/Seagate/Claudes/shared")
+        from ntfy_gate import _telegram
+        _telegram("Campus hiring drive: FAILED", body + "\nACTION - see Campus_Hiring_Drive_LinkedIn/09_Full_Automation/logs")
+    except Exception as e:  # noqa: BLE001
+        print(f"Telegram not sent: {e}")
+
+
 def main() -> int:
+    try:
+        return _main()
+    except SystemExit:
+        raise
+    except BaseException as e:  # noqa: BLE001
+        notify_failure(f"The run aborted with an error: {type(e).__name__}: {e}")
+        return 1
+
+
+def _main() -> int:
     try:
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     except Exception:  # noqa: BLE001
@@ -193,13 +213,19 @@ def main() -> int:
             results.append((step.name, r.run_step(step)))
     except KeyboardInterrupt:
         r.say("stopped by you (Ctrl+C).")
+        notify_failure("The run was stopped (Ctrl+C) before it finished.")
         return 1
     if not dry:
         send_csv_on_telegram(r, run_started, results)
     r.say("=== summary ===")
     for name, code in results:
         r.say(f"  {'OK    ' if code == 0 else 'FAILED'}  {name}" + ("" if code == 0 else f" (exit code {code})"))
-    return 0 if all(code == 0 for _, code in results) else 1
+    failed = [(name, code) for name, code in results if code != 0]
+    if failed:
+        notify_failure("Aborted step(s): " + "; ".join(
+            f"{name.split(':')[0]} (exit {code}{', stopped on purpose' if code == EXIT_STOPPED else ''})"
+            for name, code in failed) + ". The CSV was still built from what was saved.")
+    return 0 if not failed else 1
 
 
 if __name__ == "__main__":
