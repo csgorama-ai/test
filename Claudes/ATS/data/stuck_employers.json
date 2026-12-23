@@ -5260,6 +5260,46 @@
       "last_seen": "2026-12-21T13:53:39",
       "last_reason": "stuck on 'questions' page: Errors Found | Error-What is your required gross (before tax) annual salary? | Error: The field What is your required gross (before tax) annual salary? is required and must have a value.",
       "last_step": "questions"
+    },
+    "magna.wd3.myworkdayjobs.com/Magna": {
+      "tenant": "magna",
+      "host": "magna.wd3.myworkdayjobs.com",
+      "site": "Magna",
+      "first_seen": "2026-12-22T13:38:20",
+      "count": 3,
+      "parked": true,
+      "incidents": [
+        {
+          "at": "2026-12-22T13:38:20",
+          "kind": "failed",
+          "step": "questions",
+          "job": "https://magna.wd3.myworkdayjobs.com/en-US/Magna/job/Saltillo-MX/Program-Manager_R00211864",
+          "title": "Program Manager",
+          "reason": "TimeoutError: Locator.click: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-automation-id='pageFooterNextButton']\")\n",
+          "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261222_133439_magna"
+        },
+        {
+          "at": "2026-12-22T13:40:55",
+          "kind": "failed",
+          "step": "questions",
+          "job": "https://magna.wd3.myworkdayjobs.com/en-US/Magna/job/Muncie-Indiana-US/Program-Manager_R00220748",
+          "title": "Program Manager",
+          "reason": "TimeoutError: Locator.click: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-automation-id='pageFooterNextButton']\")\n",
+          "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261222_133933_magna"
+        },
+        {
+          "at": "2026-12-22T13:44:14",
+          "kind": "failed",
+          "step": "questions",
+          "job": "https://magna.wd3.myworkdayjobs.com/en-US/Magna/job/Newaygo-Michigan-US/Program-Manager_R00231993",
+          "title": "Program Manager",
+          "reason": "TimeoutError: Locator.click: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-automation-id='pageFooterNextButton']\")\n",
+          "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261222_134251_magna"
+        }
+      ],
+      "last_seen": "2026-12-22T13:44:14",
+      "last_reason": "TimeoutError: Locator.click: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-automation-id='pageFooterNextButton']\")\n",
+      "last_step": "questions"
     }
   }
 }
