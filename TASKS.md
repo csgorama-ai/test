@@ -826,3 +826,95 @@ Last updated: 2026-12-16 18:05 IST.
 - 22:12-22:25 (user): zip was wrong (historical + digests). Now ONLY the 5 developer files <Name>_actions_<from>_to_<to>.csv
   written by this run, flat in the zip. Chat analysis retried once on broken DeepSeek JSON; failed chats named in the
   caption. 22:25 rerun: all chats analysed (Aniket 23, Sakshi 30, Shreekar 37, Krushna 33, Ayera 9 actions), 5-file zip sent.
+- 22-23 Dec (user): developer sheets = ONLY incomplete actions (Open / In progress / Blocked / Unclear). Done + Cancelled
+  go to output/team_.../done/<Name>_done_<range>.csv (kept locally, never sent). team.py backup *.bak_20261222_open.
+- 23 Dec 05:45 scheduled run sent 10 files (macOS ._ side files on exFAT, and still all statuses). Fixed: zip skips ._*.
+  11:17 verified run: open sheets 43 actions (Open 24, In progress 14, Blocked 3, Unclear 2), done/ 87 (Done 85,
+  Cancelled 2). Correct 5-file zip resent on Telegram (replaces the 05:45 one).
+
+### 66. Start-up checks for all schedules: wait for internet, skip if the browser is in use (user 2026-12-23) - DONE
+- Found: only the Campus search step waited for the internet; all other jobs had no check.
+- New Launchers/preflight.sh: preflight "<label>" <profile dirs...>. Internet down at start -> wait (30 s checks, up to
+  60 min, PREFLIGHT_NET_WAIT_MIN); still down -> SKIPPED + Telegram. Job browser profile in use (process with the path
+  on its command line, Firefox .parentlock held, or Chromium SingletonLock pid alive) -> SKIPPED + Telegram. Skip = exit 0.
+- Inserted after the log line in 20 Launchers/scheduled_*.sh (backups *.bak_20261223_preflight) and in
+  helper_scripts linkedin_scheduled_daily0700.command + github_backup_daily1100.command. Fresh-Chrome jobs (ADP,
+  Breezy, Workday, guest ATS) and API/IMAP jobs: internet check only. Tests: free/busy/missing profile, offline
+  skip, internet comes back, all 20 live lines OK, simulated busy WhatsApp profile -> SKIPPED.
+- Not covered: internet dropping in the middle of a run (needs per-script changes).
+- 23 Dec (user): InternSafar tweets 06:00 + 12:30 stay ON (they were already active); pause note marked RESUMED.
+
+### 67. X engagement project for @AppKiAawaz, 22:15 slot (user 2026-12-23) - DONE, scheduled
+- /Volumes/Seagate/Claudes/Twitter_AppKiAawaz_Engage/engage_x.py (same Edge profile/port 9233 as the paused complaint
+  tweets): per cycle read timeline, open up to 4 profiles, ~3 likes, 1 follow; data/engage.db; human pace; block -> stop 45 min.
+- Wrapper Launchers/scheduled_x_engage.sh (CYCLES=3 LIKES=3 FOLLOWS=1, hard stop 60, preflight), helper
+  x_engage_daily2215.command, plist in LaunchAgents/_disabled/com.sandeep.twitter.appkiaawaz.engage.daily2215.plist.
+- 3 live test sessions 15:58-16:19: X does not accept Like / Follow clicks (plain and real mouse clicks; tooltip only,
+  nothing changes). Posting worked before; account had the "Unlock more on X" check on 21 Dec. Asked Sandeep to try
+  one Like + one Follow by hand in that Edge profile before the schedule is loaded.
+- 17:1x Sandeep liked, reposted, followed by hand: OK. Liked = aria-label "N Likes. Liked" + aria-pressed=true; script
+  likes were NOT on the Likes tab. Fix: clicks as CDP mouse events at the button centre with the tab in front (backup
+  *.bak_20261223_cdp). 17:28-17:34 live cycle: 3 likes + 1 follow (@Saurabh_MLAgk). Schedule 22:15 LOADED.
+
+### 68. WhatsApp: 3 messages per day (user 2026-12-23)
+- Schedule stays daily 18:00 (com.sandeep.whatsapp.posters.daily1800); RECIPIENTS=5 -> 3 in Launchers/scheduled_whatsapp_posters.sh.
+- 22 Dec 18:00 run: 3 sent, 9 FAILED "typed text does not match" (0-1008 of 1171 chars; Edge tab not in front while
+  ADP/Breezy open Chrome) -> hard stop 19:10. Fix in send_posters.py send_text: tab to front + focus before each line,
+  one clear-and-retype (backup *.bak_20261223_front). The 9 failed numbers stay eligible (1 failure each, limit 3).
+- 23 Dec 18:00 run: still 0/1171 chars -> stopped 18:09 after 1 failure (Harsh). Probe on own number: WhatsApp box is a
+  Lexical editor; Selenium send_keys and CDP key events are dropped unless Edge is the active app, so drafts were never
+  cleared either. Fix (backup *.bak_20261223_cdpkeys): type with Input.insertText one char at a time (60-140 ms),
+  line break = insertText "\n"; clear (Cmd+A, Backspace) and send (Enter) as key events after bringing Edge to front.
+  18:20 test to 9860090620 delivered; 18:21 real run of 3 started (Harsh delivered 18:24).
+- 23 Dec (user): footer + "Portfolio: https://jainsandeep729.wixsite.com/website/about-5" (Wix link from
+  ATS/CV/Sandeep_CV.docx) in posters/GPT_Guru_message.txt (backup GPT_Guru_message_v11_before_portfolio.txt). Used from
+  the next run on (the run started 18:21 read the old text).
+- 23 Dec (user): footer line now "Founder portfolio: ..." (backup v12_before_founder); no test, goes live 24 Dec 18:00.
+- 23 Dec 19:19: split tested to 9860090620 - main text + separate "PlacementHub Founder portfolio: <wix>" (posters/GPT_Guru_followup.txt)
+  both delivered. Then (user, no test): "A very Happy New Year to you." right after "Dear Sir/Ma'am," (backup v14_before_newyear). Live 24 Dec 18:00.
+
+### 69. Naukri jain35 hard stop 60 min (user 2026-12-23) - DONE
+- scheduled_naukri.sh: sandeep 75 -> 60 (backup *.bak_20261223_hs60). The ~200 min was mostly WAITING for LinkedIn
+  (131-161 min, 08:30 start); real runs 27-62 min (18-23 Dec).
+
+### 70. LinkedIn Easy Apply: 4 waves instead of 5 (user 2026-12-23) - DONE
+- run_easy_apply_firefox.py WAVE_COUNT 5 -> 4 (backup *.bak_20261223_4waves); per-wave hard stop 18-22 min and 15-min gaps
+  unchanged. Run ~2 h (browser ~80 min) instead of ~2 h 40.
+
+### 71. Morning schedule matched to real run times (user 2026-12-23) - DONE
+- Instagram 05:20 runs to ~08:00 (deadline 08:25); LinkedIn started 07:47-08:23 after waiting; Naukri jain35 started
+  10:41-11:11 after waiting 131-161 min. Now LinkedIn 07:00 -> 08:10, Naukri jain35 08:30 -> 10:20 (labels keep the old
+  times in their names; plist backups in LaunchAgents/_disabled/*.bak_20261223_time). Waits kept as a safety net.
+
+### 72. WhatsApp 2 sessions, LinkedIn + Naukri together, Instagram 2nd message (user 2026-12-23)
+- WhatsApp: new session com.sandeep.whatsapp.posters.daily1130 (helper whatsapp_posters_daily1130.command ->
+  scheduled_whatsapp_posters.sh 12:25 11:55) + 18:00 as before; 3 per session = 6/day (DAY_LIMIT 10). Wrapper backup *.bak_20261223_split.
+- LinkedIn + Naukri jain35 in parallel from 08:10: Naukri no longer waits for LinkedIn (scheduled_naukri.sh, backup
+  *.bak_20261223_parallel; jain35 plist 08:10). Found + fixed: LinkedIn killed ALL geckodriver and every -marionette Firefox,
+  and attached to any open Marionette port (= Naukri 2828). Now own geckodriver only, own profile only, own port 2830
+  (account_firefox.json + firefox_user_data/user.js; firefox_session.py backup *.bak_20261223_scoped). Port check OK.
+- Instagram: OPEN - asked Sandeep (campaign is still the Business Case Competition, not GPT Guru; how much more time;
+  2nd text as a 2nd comment on the same post).
+- Instagram GPT Guru (user): new campaigns/gpt_guru_2027 (mode "event": AI 1-2 sentence opening on the post + fixed
+  block = WhatsApp text from "Almost every student..." without */_ formatting + "PlacementHub Founder portfolio: <wix>";
+  "second_comment" = sponsorship text, posted 60-150 s later). college_suite.py posts campaign.json second_comment
+  (backup *.bak_20261223_second). Own database: every college gets the GPT Guru comment once.
+- 23 Dec 20:53-20:58 TEST as jain35 on own reel https://www.instagram.com/jain35/reel/DhLUodCtTEx/ (Christmas opening):
+  both comments posted (1310 + 607 chars). Live lanes still on placementhub_bcc_2026 until Sandeep OKs the text.
+- 23 Dec (user after test): newest comment shows on top -> sponsorship text posted FIRST, GPT Guru comment 60-150 s
+  later (campaign.json second_comment_first=true; college_suite.py backup *.bak_20261223_order). Blank line before
+  "WhatsApp:" and "PlacementHub Founder portfolio:". Links in Instagram comments are never clickable (Instagram rule).
+- 23 Dec (user): GPT Guru comment: removed www.placementhub.online and the Founder portfolio line; added
+  "Website and registration: link in bio @placementhubofficial" (backup campaign.json.bak_20261223_bio). The account
+  bio still needs the website / registration link (account not set up yet: captcha issues).
+- 23 Dec (user): bio line -> "Website, registration and founder profile: link in bio @placementhubofficial".
+  21:37 2nd TEST on https://www.instagram.com/jain35/reel/DhK1B4qNFNj/: sponsorship comment first, GPT Guru comment
+  second (1281 chars) - both posted, 2 comments on the reel. Live lanes still on placementhub_bcc_2026 (await OK).
+- 23 Dec (user): "WhatsApp" still joined to the email line: "@" opened the mention list, which took the line break.
+  shared/scripts/ig_human_pace.py type_human types a space before a line break after a word with "@" (backup
+  *.bak_20261223_mention). LinkedIn line removed from the GPT Guru comment. 3rd TEST https://www.instagram.com/jain35/reel/DhF5tWiNhU-/
+  both comments posted.
+- 23 Dec 22:2x (user OK): LIVE - config/run_settings.json (jain35) + run_settings_edge_competition.json (internsafar)
+  -> campaigns/gpt_guru_2027 (backups *.bak_20261223_gptguru). First live run: tonight 22:30.
+- Found: the one-shot reload of the 19:15 Instagram job failed (exit 127, launchd job reading ~/Downloads) -> 19:15
+  loaded again by hand, one-shot moved to LaunchAgents/_disabled.
