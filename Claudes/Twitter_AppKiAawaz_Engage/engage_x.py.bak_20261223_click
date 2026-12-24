@@ -1,0 +1,309 @@
+#!/usr/bin/env python3
+"""@AppKiAawaz on x.com: engagement only (user 2026-12-23) - no tweets, no replies, no comments.
+One cycle = read the home timeline (scroll up and down), like posts of other people, open a few profiles
+(scroll their posts), follow ONE account. Per cycle about LIKES likes (default 3) and FOLLOWS follow (default 1).
+Same browser as the paused complaint tweets: Microsoft Edge, profile ~/Downloads/Claudes/Twitter_AppKiAawaz/edge_profile,
+port 9233 (opened normally, closed normally at the end).
+Human speed: 6-15 s per page load, 0.6-1.8 s before a click, 20-60 s between likes, 60-150 s after a follow,
+3-6 min between cycles. X block / limit / 'unusual activity' / login page -> stop at once, Telegram, 45-min pause.
+Every action is recorded in data/engage.db (never likes the same post or follows the same account twice).
+    python3 engage_x.py --cycles 3 [--likes 3] [--follows 1]
+"""
+from __future__ import annotations
+import argparse, datetime as dt, os, random, re, sqlite3, sys, time
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts")
+import post_msedcl_complaint as xb          # Edge open / attach / account check / close / notices (shared, unchanged)
+
+ACCOUNT = "AppKiAawaz"
+DB = HERE / "data" / "engage.db"
+LOGS = HERE / "logs"
+BLOCK_FILE = LOGS / "block_until.txt"
+LOG = LOGS / f"engage_{time.strftime('%Y%m%d_%H%M%S')}.log"
+BLOCK_RE = re.compile(r"unusual activity|rate limit|try again later|temporarily (locked|restricted)|"
+                      r"you are unable to|automated|suspended|something went wrong\. try reloading", re.I)
+SKIP_HANDLES = {"home", "explore", "notifications", "messages", "i", "settings", "search", "compose", ACCOUNT.lower()}
+
+
+def log(*a):
+    line = time.strftime("%H:%M:%S ") + " ".join(str(x) for x in a)
+    print(line, flush=True)
+    LOGS.mkdir(exist_ok=True)
+    with LOG.open("a", encoding="utf-8") as f:
+        f.write(line + "\n")
+
+
+def pause(a, b):
+    time.sleep(random.uniform(a, b))
+
+
+def telegram(title, body, shot=""):
+    try:
+        sys.path.insert(0, "/Volumes/Seagate/Claudes/shared")
+        from ntfy_gate import _telegram, telegram_photo
+        if shot and os.path.exists(shot):
+            telegram_photo(shot, f"{title}\n{body}"[:1000])
+        else:
+            _telegram(title, body)
+    except Exception as e:
+        log("Telegram not sent:", e)
+
+
+def db():
+    DB.parent.mkdir(exist_ok=True)
+    con = sqlite3.connect(DB)
+    con.execute("create table if not exists actions(id integer primary key, at text, kind text, target text, "
+                "detail text)")
+    return con
+
+
+def done_before(con, kind, target) -> bool:
+    return con.execute("select 1 from actions where kind=? and target=?", (kind, target)).fetchone() is not None
+
+
+def record(con, kind, target, detail=""):
+    con.execute("insert into actions(at, kind, target, detail) values (?,?,?,?)",
+                (dt.datetime.now().isoformat(timespec="seconds"), kind, target, detail))
+    con.commit()
+
+
+def shot(d, name) -> str:
+    p = str(LOGS / f"{time.strftime('%Y%m%d_%H%M%S')}_{name}.png")
+    try:
+        d.save_screenshot(p)
+        return p
+    except Exception:
+        return ""
+
+
+def state(d) -> str:
+    """OK / BLOCK / LOGGED_OUT"""
+    try:
+        url = d.current_url or ""
+        body = d.execute_script("return document.body ? document.body.innerText.slice(0, 4000) : ''") or ""
+    except Exception:
+        return "OK"
+    if "/login" in url or "/i/flow/login" in url:
+        return "LOGGED_OUT"
+    if BLOCK_RE.search(body):
+        return "BLOCK"
+    return "OK"
+
+
+def go(d, url):
+    d.execute_script("window.location.href = arguments[0];", url)
+    pause(6, 15)
+    xb.dismiss_notice(d)
+    return state(d)
+
+
+def scroll_around(d, seconds):
+    """Scroll down to read, sometimes back up, like a person."""
+    end = time.time() + seconds
+    while time.time() < end:
+        step = random.randint(250, 700) * (1 if random.random() < 0.8 else -1)
+        d.execute_script("window.scrollBy({top: arguments[0], behavior: 'smooth'});", step)
+        time.sleep(min(random.uniform(3, 9), max(0.5, end - time.time())))
+    xb.dismiss_notice(d)
+
+
+# visible posts: link to the post, author handle, Like button ("553 Likes. Like" / "... Liked" when already liked)
+POSTS_JS = r"""
+const out = [];
+for (const a of document.querySelectorAll('article')) {
+  const r = a.getBoundingClientRect();
+  if (r.bottom < 80 || r.top > window.innerHeight - 80) continue;
+  const st = [...a.querySelectorAll('a[href*="/status/"]')].map(l => l.getAttribute('href'))
+              .find(h => /^\/[A-Za-z0-9_]+\/status\/\d+$/.test(h || ''));
+  if (!st) continue;
+  const btn = [...a.querySelectorAll('button, [role=button]')].find(b => /(^|\. )Like$/.test((b.getAttribute('aria-label') || '').trim()));
+  const liked = [...a.querySelectorAll('button, [role=button]')].some(b => /Liked$/.test((b.getAttribute('aria-label') || '').trim()));
+  const ad = /\bAd\b|Promoted/.test(a.innerText.slice(0, 300));
+  out.push({status: st, author: st.split('/')[1], like: btn || null, liked: liked, ad: ad});
+}
+return out;"""
+
+
+def like_visible(d, con, want, where) -> int:
+    got = 0
+    for _ in range(6):                       # a few screens
+        if got >= want:
+            break
+        for p in d.execute_script(POSTS_JS) or []:
+            if got >= want:
+                break
+            if p["liked"] or p["ad"] or not p["like"] or p["author"].lower() in SKIP_HANDLES \
+                    or done_before(con, "like", p["status"]):
+                continue
+            pause(0.6, 1.8)
+            try:
+                d.execute_script("arguments[0].scrollIntoView({block: 'center'});", p["like"])
+                pause(0.8, 1.6)
+                p["like"].click()
+            except Exception as e:
+                log(f"   like click failed ({str(e)[:60]})")
+                continue
+            pause(2, 4)
+            if state(d) != "OK":
+                return -1
+            ok = d.execute_script("""const a = [...document.querySelectorAll('article')].find(x =>
+                    x.querySelector('a[href="' + arguments[0] + '"]'));
+                return !!(a && [...a.querySelectorAll('button, [role=button]')].some(b =>
+                    /Liked$/.test((b.getAttribute('aria-label') || '').trim())));""", p["status"])
+            if not ok:
+                log(f"   like not confirmed on {p['status']} - stopping likes here")
+                return got
+            record(con, "like", p["status"], where)
+            got += 1
+            log(f"   liked https://x.com{p['status']} ({where})")
+            if got < want:
+                pause(20, 60)
+        scroll_around(d, random.uniform(8, 15))
+    return got
+
+
+FOLLOW_JS = r"""
+const want = arguments[0].toLowerCase();
+const bs = [...document.querySelectorAll('button, [role=button]')].filter(b => b.offsetWidth || b.offsetHeight);
+const f = bs.find(b => { const l = (b.getAttribute('aria-label') || '').toLowerCase(), t = (b.innerText || '').trim();
+                         return (l === 'follow @' + want) || (t === 'Follow' && !l.startsWith('follow @')) || t === 'Follow back'; });
+const already = bs.some(b => /^(following|unfollow @)/i.test((b.getAttribute('aria-label') || '').trim()) ||
+                             (b.innerText || '').trim() === 'Following');
+return {btn: f || null, already: already};"""
+
+
+def follow_on_profile(d, con, handle) -> str:
+    """FOLLOWED / ALREADY / NO_BUTTON / FAIL / BLOCK"""
+    r = d.execute_script(FOLLOW_JS, handle) or {}
+    if r.get("already"):
+        record(con, "already_following", handle)
+        return "ALREADY"
+    if not r.get("btn"):
+        return "NO_BUTTON"
+    pause(0.6, 1.8)
+    try:
+        r["btn"].click()
+    except Exception:
+        return "FAIL"
+    pause(3, 6)
+    if state(d) != "OK":
+        return "BLOCK"
+    if (d.execute_script(FOLLOW_JS, handle) or {}).get("already"):
+        record(con, "follow", handle)
+        return "FOLLOWED"
+    shot(d, f"follow_unsure_{handle}")
+    return "FAIL"
+
+
+def cycle(d, con, n, likes, follows) -> tuple[int, int, str]:
+    log(f"--- cycle {n}: {likes} like(s), {follows} follow(s)")
+    st = go(d, "https://x.com/home")
+    if st != "OK":
+        return 0, 0, st
+    scroll_around(d, random.uniform(40, 90))                 # read the timeline first
+    d.execute_script("window.scrollTo({top: 0, behavior: 'smooth'});"); pause(2, 4)
+    timeline_likes = max(0, likes - 1)                       # most likes on the timeline, one on a profile
+    got = like_visible(d, con, timeline_likes, "timeline")
+    if got < 0:
+        return 0, 0, state(d) or "BLOCK"
+    # authors seen on the timeline -> open a few profiles
+    authors = []
+    for p in d.execute_script(POSTS_JS.replace("if (r.bottom < 80 || r.top > window.innerHeight - 80) continue;", "")) or []:
+        h = p["author"]
+        if h.lower() not in SKIP_HANDLES and h not in authors and not p["ad"]:
+            authors.append(h)
+    random.shuffle(authors)
+    followed = 0
+    for h in authors[:4]:
+        st = go(d, f"https://x.com/{h}")
+        if st != "OK":
+            return got, followed, st
+        log(f"   opened profile @{h}")
+        scroll_around(d, random.uniform(20, 45))
+        if got < likes:
+            g = like_visible(d, con, 1, f"profile @{h}")
+            if g < 0:
+                return got, followed, "BLOCK"
+            got += g
+        if followed < follows and not done_before(con, "follow", h):
+            d.execute_script("window.scrollTo({top: 0, behavior: 'smooth'});"); pause(2, 4)
+            res = follow_on_profile(d, con, h)
+            log(f"   follow @{h}: {res}")
+            if res == "BLOCK":
+                return got, followed, "BLOCK"
+            if res == "FOLLOWED":
+                followed += 1
+                pause(60, 150)
+        if got >= likes and followed >= follows:
+            break
+        pause(6, 15)
+    return got, followed, "OK"
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--cycles", type=int, default=3)
+    ap.add_argument("--likes", type=int, default=3, help="likes per cycle")
+    ap.add_argument("--follows", type=int, default=1, help="follows per cycle")
+    a = ap.parse_args()
+    try:
+        if time.time() < float(BLOCK_FILE.read_text().strip()):
+            log("not run: 45-min pause after an X block"); return 0
+    except Exception:
+        pass
+    con = db()
+    d = xb.brave_driver()
+    if not d:
+        telegram("X engagement (@AppKiAawaz): NOT run", "Edge did not open or the account is not logged in.\n"
+                 "ACTION - open Edge with the AppKiAawaz profile and sign in to x.com")
+        return 1
+    tl = tf = 0
+    stop = ""
+    try:
+        reattach = 0
+        for n in range(1, a.cycles + 1):
+            while True:
+                try:
+                    l, f, st = cycle(d, con, n, a.likes, a.follows)
+                    break
+                except Exception as e:      # the Selenium link to Edge drops now and then; Edge itself stays open
+                    if "invalid session id" not in str(e) or reattach >= 3:
+                        raise
+                    reattach += 1
+                    log(f"   Selenium lost the Edge connection - re-attaching ({reattach}/3), cycle {n} again")
+                    pause(6, 15)
+                    d = xb.brave_driver()
+                    if not d:
+                        raise RuntimeError("could not re-attach to Edge")
+            tl += l; tf += f
+            log(f"cycle {n} done: {l} like(s), {f} follow(s) ({st})")
+            if st != "OK":
+                stop = st; break
+            if n < a.cycles:
+                w = random.uniform(180, 360)
+                log(f"next cycle in {w / 60:.1f} min"); time.sleep(w)
+    except Exception as e:
+        stop = f"error: {str(e).splitlines()[0][:120]}"
+        log(stop)
+    last = shot(d, "end")
+    xb.close_brave(d)
+    summary = f"{tl} like(s), {tf} follow(s) in {a.cycles} cycle(s)"
+    if stop == "BLOCK":
+        BLOCK_FILE.write_text(str(time.time() + 45 * 60))
+        telegram("X engagement (@AppKiAawaz): STOPPED", f"{summary}. X showed a block / limit page - stopped at "
+                 "once, no X from this script for 45 min.\nACTION - check the account on x.com", last)
+    elif stop == "LOGGED_OUT":
+        telegram("X engagement (@AppKiAawaz): STOPPED", f"{summary}. x.com is logged out.\n"
+                 "ACTION - sign in again in the AppKiAawaz Edge profile", last)
+    elif stop:
+        telegram("X engagement (@AppKiAawaz): FAILED", f"{summary}. {stop}", last)
+    else:
+        telegram("X engagement (@AppKiAawaz)", summary, last)
+    log("DONE:", summary, stop or "")
+    return 0 if not stop else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
