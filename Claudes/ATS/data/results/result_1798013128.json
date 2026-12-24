@@ -1,0 +1,81 @@
+{
+  "result": "failed",
+  "why": "TimeoutError: Locator.click: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-automation-id='pageFooterNextButton']\")\n",
+  "job_url": "https://cdw.wd5.myworkdayjobs.com/en-US/Careers/job/Toronto-Downtown---ON-17/Project-Manager_R26_00003582-1",
+  "title": "Project Manager",
+  "live": true,
+  "at": "2026-12-23T13:35:27",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261223_133042_cdw",
+  "fallbacks": [
+    "Are you a member of a visible minority?* -> Yes, I identify as a visible minority (Canada)",
+    "Do you identify as an Indigenous or Aboriginal person?* -> Yes"
+  ],
+  "step": "questions",
+  "qa": [
+    {
+      "question": "Skills",
+      "answer": "Program Management",
+      "source": "rule"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Are you legally entitled to work in Canada?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Are you currently subject to any noncompete or nonsolicitation agreements from current or former employers?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "Do you have any relatives currently employed at CDW?*",
+      "answer": "No",
+      "source": "rule"
+    },
+    {
+      "question": "What is your desired compensation?*",
+      "answer": "100000",
+      "source": "rule"
+    },
+    {
+      "question": "Please select your gender:*",
+      "answer": "Male",
+      "source": "rule"
+    },
+    {
+      "question": "Are you a member of a visible minority?*",
+      "answer": "Yes, I identify as a visible minority (Canada)",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you identify as an Indigenous or Aboriginal person?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "How do you identify your gender?*",
+      "answer": "Male/Man",
+      "source": "rule"
+    },
+    {
+      "question": "Do you consider yourself to be a person with a disability?",
+      "answer": "",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}
