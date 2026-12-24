@@ -1,0 +1,2870 @@
+Starting Naukri Automation (Gomathy / Firefox)...
+PROJECT_ROOT=/Volumes/Seagate/Claudes/Chrome Gomathy_72
+LAUNCH_LOG=/Volumes/Seagate/Claudes/Chrome Gomathy_72/logs_and_reports/launcher_20261223_153005.log
+Started at 2026-12-23 15:30:05
+Closing any leftover Firefox using this Gomathy profile...
+Running Python script (it opens Firefox and attaches via Marionette)...
+RUN LOG FILE: /Volumes/Seagate/Claudes/Chrome Gomathy_72/logs_and_reports/naukri_run_20261223_153009.log
+/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+2026-12-23 15:30:10 [+00:00:00] - INFO - Successfully loaded CV text for AI form filling.
+
+2026-12-23 15:30:10 [+00:00:00] - INFO - Launching Firefox with Marionette (port=2829, profile=/Volumes/Seagate/Claudes/Chrome Gomathy_72/firefox_profile)...
+
+2026-12-23 10:00:11.477 Firefox GPU Helper[55720:6234882] Failure on line 687 in function id scheduleApplicationNotification(LSNotificationCode, NSWorkspaceNotificationCenter *): noErr == _LSModifyNotification(notificationID, 1, &code, 0, NULL, NULL, NULL)
+2026-12-23 10:00:11.493 Firefox GPU Helper[55720:6234882] Unable to find feedback application.
+2026-12-23 10:00:11.578 Firefox GPU Helper[55720:6234891] Connection Invalid error for service com.apple.hiservices-xpcservice.
+2026-12-23 10:00:11.578 Firefox GPU Helper[55720:6234882] Error received in message reply handler: Connection invalid
+1798020012258	Marionette	INFO	Listening on port 2829
+UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:30:14 [+00:00:04] - INFO - Marionette port 2829 is up.
+
+2026-12-23 15:30:14 [+00:00:04] - INFO - ====== WebDriver manager ======
+
+2026-12-23 15:30:14 [+00:00:04] - INFO - Driver [/Users/sandeepjain/.wdm/drivers/geckodriver/mac-arm64/v0.37.1/geckodriver] found in cache by browser version
+
+1798020022482	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+2026-12-23 15:30:23 [+00:00:14] - INFO - Geolocation allowed for Naukri (location share confirmed).
+
+2026-12-23 15:30:24 [+00:00:14] - INFO - Attached Selenium to Firefox (Marionette 2829).
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:30:24 [+00:00:14] - INFO - Opening fresh tab for Naukri: https://www.naukri.com/mnjuser/homepage
+
+sysctlbyname for kern.hv_vmm_present failed with status -12026-12-23 15:30:31 [+00:00:21] - INFO - Waiting for page to load...
+
+1798020036525	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 15:30:36 [+00:00:26] - INFO - Already logged in. Proceeding...
+
+1798020036529	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 15:30:36 [+00:00:26] - INFO - Setting: Applying up to 500 jobs per cycle.
+
+2026-12-23 15:30:36 [+00:00:26] - INFO - Setting: Cycle time limit 60 minutes (hard stop).
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:30:36 [+00:00:26] - INFO - Setting: First 30 technically applicable in-portal (Naukri Apply) jobs will be applied irrespective of suitability/match percentage.
+
+2026-12-23 15:30:36 [+00:00:26] - INFO - Using Gomathy Search Keywords: ['sourcing analyst', 'operations analyst', 'procurement analyst', 'sourcing specialist', 'procurement specialist', 'supply chain analyst', 'vendor analyst', 'spend analyst', 'category analyst', 'purchasing analyst', 'business analyst procurement', 'reporting analyst', 'data analyst sourcing', 'supply chain operations analyst', 'strategic sourcing analyst']
+
+2026-12-23 15:30:37 [+00:00:27] - INFO - 
+    ============================================================
+
+2026-12-23 15:30:37 [+00:00:27] - INFO - 🔍 SEARCH COMBINATION [6/15]: 'supply chain analyst'
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:30:37 [+00:00:27] - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 1
+
+2026-12-23 15:30:37 [+00:00:27] - INFO - ============================================================
+
+[+00:00:27] SEARCH [6/15]: 'supply chain analyst' (page 1)
+2026-12-23 15:30:37 [+00:00:27] - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 1 for supply chain analyst
+
+2026-12-23 15:30:37 [+00:00:27] - INFO - 🌐 Navigating to Target Page 1: https://www.naukri.com/supply-chain-analyst-jobs?k=supply%20chain%20analyst
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:30:46 [+00:00:36] - INFO - Confirmed UI Page: Page 1 (matches DB)
+
+2026-12-23 15:30:46 [+00:00:36] - INFO - Combination 'supply chain analyst' - Page 1: Found 20 total job cards.
+
+2026-12-23 15:30:46 [+00:00:36] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Trainee - Supply Chain Analyst - Walk in Drive 23rd December' irrespective of suitability/match.
+
+2026-12-23 15:30:46 [+00:00:36] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Supply Chain Analyst' irrespective of suitability/match.
+
+2026-12-23 15:30:46 [+00:00:36] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'SUPPLY CHAIN ANALYST I' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:30:46 [+00:00:36] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Supply Chain Analyst' irrespective of suitability/match.
+
+2026-12-23 15:30:46 [+00:00:36] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Supply Chain Analyst-Leading Retail Company-Mumbai' irrespective of suitability/match.
+
+2026-12-23 15:30:46 [+00:00:36] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Analyst - Supply Chain Analytics' irrespective of suitability/match.
+
+2026-12-23 15:30:46 [+00:00:36] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Supply Chain Analyst' irrespective of suitability/match.
+
+2026-12-23 15:30:46 [+00:00:36] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Supply Chain Analyst' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:30:46 [+00:00:36] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Supply Chain Analyst' irrespective of suitability/match.
+
+2026-12-23 15:30:46 [+00:00:36] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Supply Chain Analyst' irrespective of suitability/match.
+
+2026-12-23 15:30:46 [+00:00:36] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Supply Chain Technical Analyst' irrespective of suitability/match.
+
+2026-12-23 15:30:46 [+00:00:36] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Analyst- Supply Chain Analytics' irrespective of suitability/match.
+
+2026-12-23 15:30:46 [+00:00:36] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Supply Chain Analyst' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:30:46 [+00:00:36] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Supply Chain Analyst' irrespective of suitability/match.
+
+2026-12-23 15:30:46 [+00:00:36] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Supply Chain Analyst' irrespective of suitability/match.
+
+2026-12-23 15:30:46 [+00:00:36] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Supply Chain Analyst' irrespective of suitability/match.
+
+2026-12-23 15:30:46 [+00:00:36] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Supply Chain Analyst' irrespective of suitability/match.
+
+2026-12-23 15:30:46 [+00:00:36] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Supply Chain Analyst' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:30:46 [+00:00:36] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'E-Commerce & Supply Chain Analyst' irrespective of suitability/match.
+
+2026-12-23 15:30:46 [+00:00:36] - INFO - ⚡ FORCE-APPLY QUEUE [0/30 in-portal done]: keeping 'Supply Chain Analyst' irrespective of suitability/match.
+
+2026-12-23 15:30:46 [+00:00:36] - INFO - Combination 'supply chain analyst' - Page 1: Extracted 20 suitable job URLs to process.
+
+2026-12-23 15:30:46 [+00:00:36] - INFO - 💾 Naukri Pagination: Page 23 processed for 'supply-chain-analyst' -> Next run will start on Page 24
+
+2026-12-23 15:30:46 [+00:00:36] - INFO - 📄 PAGE ADVANCED EARLY: 'supply chain analyst' Page 1 -> next cycle Page 24
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:30:46 [+00:00:36] - INFO - [Page 1/150 - 0.7%] Navigating to job: https://www.naukri.com/job-listings-trainee-supply-chain-analyst-walk-in-drive-23rd-december-wyzmindz-solutions-bengaluru-0-to-1-years-211226004259
+
+2026-12-23 15:30:46 [+00:00:36] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-trainee-supply-chain-analyst-walk-in-drive-23rd-december-wyzmindz-solutions-bengaluru-0-to-1-years-211226004259
+
+[+00:00:48] JOB: 'Trainee - Supply Chain Analyst - Walk in Drive 23rd December' @ 'Wyzmindz Solutions'
+2026-12-23 15:30:58 [+00:00:48] - INFO - ⚡ FORCE-APPLY [1/30]: bypassing suitability/match for 'Trainee - Supply Chain Analyst - Walk in Drive 23rd December' at 'Wyzmindz Solutions'.
+
+[+00:00:48]   FORCE-APPLY [1/30]
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:30:58 [+00:00:48] - INFO - Found Apply Button: 'Apply'
+
+2026-12-23 15:30:58 [+00:00:48] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Trainee - Supply Chain Analyst - Walk in Drive 23rd December
+
+2026-12-23 15:31:01 [+00:00:51] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-23 15:31:01 [+00:00:51] - INFO - Processing chatbot step 1...
+
+2026-12-23 15:31:01 [+00:00:51] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Trainee - Supply Chain Analyst - Walk in Drive 23rd December
+
+1798020061990	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798020061994	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798020062045	RemoteAgent	WARN	PollPromise timed out after 0 ms
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:31:02 [+00:00:52] - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 410 Gone"
+
+2026-12-23 15:31:05 [+00:00:55] - INFO - AI Answer for 'What is your functional area?...': Procurement Management
+
+[+00:00:55] [92m[CHATBOT Q&A] Job: Trainee - Supply Chain Analyst - Walk in Drive 23rd December @ Wyzmindz Solutions[0m
+2026-12-23 15:31:05 [+00:00:55] - INFO - [CHATBOT Q&A] Job: Trainee - Supply Chain Analyst - Walk in Drive 23rd December @ Wyzmindz Solutions
+
+[+00:00:55] [92m[CHATBOT Q&A] Q: What is your functional area?[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:31:05 [+00:00:55] - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+[+00:00:55] [92m[CHATBOT Q&A] A: Procurement Management[0m
+2026-12-23 15:31:05 [+00:00:55] - INFO - [CHATBOT Q&A] A: Procurement Management
+
+2026-12-23 15:31:08 [+00:00:58] - INFO - On-screen chatbot answer typed: 'Procurement Management'
+
+2026-12-23 15:31:08 [+00:00:58] - INFO - PAUSING 4s so answer is visible before Save/Next...
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:31:08 [+00:00:58] - INFO - 🔊 VERBAL AUDIO ALERT: Answer filled on screen: Procurement Management
+
+2026-12-23 15:31:12 [+00:01:02] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+2026-12-23 15:31:12 [+00:01:02] - INFO - Clicked chip/option: Procurement Management
+
+[+00:01:02] [92m[CHATBOT Q&A] Job: Trainee - Supply Chain Analyst - Walk in Drive 23rd December @ Wyzmindz Solutions[0m
+2026-12-23 15:31:12 [+00:01:02] - INFO - [CHATBOT Q&A] Job: Trainee - Supply Chain Analyst - Walk in Drive 23rd December @ Wyzmindz Solutions
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:01:02] [92m[CHATBOT Q&A] Q: What is your functional area?[0m
+2026-12-23 15:31:12 [+00:01:02] - INFO - [CHATBOT Q&A] Q: What is your functional area?
+
+[+00:01:02] [92m[CHATBOT Q&A] A: Procurement Management[0m
+2026-12-23 15:31:12 [+00:01:02] - INFO - [CHATBOT Q&A] A: Procurement Management
+
+2026-12-23 15:31:15 [+00:01:05] - INFO - Resuming - clicking save/next button at step 1
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:31:15,333 - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-23 15:31:15 [+00:01:05] - WARNING - Save button disappeared before clicking at step 1.
+
+1798020075351	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798020078375	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798020078391	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 15:31:18 [+00:01:08] - INFO - New tab detected. Switching to it...
+
+2026-12-23 15:31:18 [+00:01:08] - INFO - External/Confirmation URL: https://www.naukri.com/mnjuser/homepage
+
+2026-12-23 15:31:18 [+00:01:08] - INFO - 🔗 EXTERNAL [Page 1/150 - 0.7%]: 3rd-party portal detected. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:01:08]   EXTERNAL: 3rd-party portal — skipped
+2026-12-23 15:31:20 [+00:01:10] - INFO - Already applied to job ID 251126015815 / URL https://www.naukri.com/job-listings-supply-chain-analyst-synergy-business-bengaluru-7-to-9-years-251126015815. Skipping.
+
+2026-12-23 15:31:20 [+00:01:10] - INFO - [Page 1/150 - 0.7%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-analyst-i-te-connectivity-india-private-limited-bengaluru-1-to-6-years-091226946612
+
+2026-12-23 15:31:20 [+00:01:10] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-analyst-i-te-connectivity-india-private-limited-bengaluru-1-to-6-years-091226946612
+
+[+00:01:19] JOB: 'SUPPLY CHAIN ANALYST I' @ 'TE Connectivity'
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:31:29 [+00:01:19] - INFO - ⚡ FORCE-APPLY [1/30]: bypassing suitability/match for 'SUPPLY CHAIN ANALYST I' at 'TE Connectivity'.
+
+[+00:01:19]   FORCE-APPLY [1/30]
+2026-12-23 15:31:29 [+00:01:19] - INFO - Found Apply Button: 'Apply'
+
+2026-12-23 15:31:29 [+00:01:19] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for SUPPLY CHAIN ANALYST I
+
+2026-12-23 15:31:35 [+00:01:25] - INFO - No chatbot questionnaire found - direct apply job.
+
+1798020095077	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798020098104	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798020098123	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798020098137	RemoteAgent	WARN	PollPromise timed out after 0 ms
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:31:38 [+00:01:28] - INFO - ⚡ FORCE-APPLY progress: 1/30 in-portal applications completed.
+
+2026-12-23 15:31:38 [+00:01:28] - INFO - ✅ Submission successful (applied-internal). [Page 1/150 - 0.7%]
+
+[+00:01:28]   APPLIED (applied-internal) #1: 'SUPPLY CHAIN ANALYST I' @ 'TE Connectivity'
+2026-12-23 15:31:38 [+00:01:28] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 1/150 - 0.7%]: SUPPLY CHAIN ANALYST I
+
+2026-12-23 15:31:38 [+00:01:28] - INFO - [Page 1/150 - 0.7%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-analyst-orcapod-consulting-services-hyderabad-4-to-7-years-171226011095
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:31:38 [+00:01:28] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-analyst-orcapod-consulting-services-hyderabad-4-to-7-years-171226011095
+
+2026-12-23 15:31:38 [+00:01:28] - INFO - Human pace: waiting 113s before the next job (after an application)
+
+[+00:03:30] JOB: 'Supply Chain Analyst' @ 'Orcapod Consulting Services Private Limi...'
+2026-12-23 15:33:40 [+00:03:30] - INFO - ⚡ FORCE-APPLY [2/30]: bypassing suitability/match for 'Supply Chain Analyst' at 'Orcapod Consulting Services Private Limi...'.
+
+[+00:03:30]   FORCE-APPLY [2/30]
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:33:40 [+00:03:30] - INFO - Found Apply Button: 'Apply'
+
+2026-12-23 15:33:40 [+00:03:30] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Supply Chain Analyst
+
+2026-12-23 15:33:43 [+00:03:33] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-23 15:33:43 [+00:03:33] - INFO - Processing chatbot step 1...
+
+2026-12-23 15:33:43 [+00:03:33] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Supply Chain Analyst
+
+1798020223571	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798020223573	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798020223608	RemoteAgent	WARN	PollPromise timed out after 0 ms
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:33:44 [+00:03:34] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 15:33:49 [+00:03:39] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 15:33:50 [+00:03:40] - INFO - AI Answer for 'How many years of experience do you have in Supply...': 25
+
+[+00:03:40] [92m[CHATBOT Q&A] Job: Supply Chain Analyst @ Orcapod Consulting Services Private Limi...[0m
+2026-12-23 15:33:50 [+00:03:40] - INFO - [CHATBOT Q&A] Job: Supply Chain Analyst @ Orcapod Consulting Services Private Limi...
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:03:40] [92m[CHATBOT Q&A] Q: How many years of experience do you have in Supply Chain Management?[0m
+2026-12-23 15:33:50 [+00:03:40] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Supply Chain Management?
+
+[+00:03:40] [92m[CHATBOT Q&A] A: 25[0m
+2026-12-23 15:33:50 [+00:03:40] - INFO - [CHATBOT Q&A] A: 25
+
+2026-12-23 15:33:50 [+00:03:40] - INFO - On-screen chatbot answer typed: '25'
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:33:50 [+00:03:40] - INFO - PAUSING 4s so answer is visible before Save/Next...
+
+2026-12-23 15:33:50 [+00:03:40] - INFO - 🔊 VERBAL AUDIO ALERT: Answer filled on screen: 25
+
+2026-12-23 15:33:54 [+00:03:44] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+2026-12-23 15:33:54 [+00:03:44] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 15:33:55 [+00:03:45] - INFO - Clicked chip/option: Supply Chain Management
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:03:45] [92m[CHATBOT Q&A] Job: Supply Chain Analyst @ Orcapod Consulting Services Private Limi...[0m
+2026-12-23 15:33:55 [+00:03:45] - INFO - [CHATBOT Q&A] Job: Supply Chain Analyst @ Orcapod Consulting Services Private Limi...
+
+[+00:03:45] [92m[CHATBOT Q&A] Q: How many years of experience do you have in Supply Chain Management?[0m
+2026-12-23 15:33:55 [+00:03:45] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Supply Chain Management?
+
+[+00:03:45] [92m[CHATBOT Q&A] A: Supply Chain Management[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:33:55 [+00:03:45] - INFO - [CHATBOT Q&A] A: Supply Chain Management
+
+2026-12-23 15:33:58 [+00:03:48] - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-23 15:33:58,642 - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-23 15:33:58 [+00:03:48] - WARNING - Save button disappeared before clicking at step 1.
+
+1798020238648	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798020241680	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798020241695	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798020241707	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 15:34:01 [+00:03:51] - INFO - ⚡ FORCE-APPLY progress: 2/30 in-portal applications completed.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:34:01 [+00:03:51] - INFO - ✅ Submission successful (applied-internal). [Page 1/150 - 0.7%]
+
+[+00:03:51]   APPLIED (applied-internal) #2: 'Supply Chain Analyst' @ 'Orcapod Consulting Services Private Limi...'
+2026-12-23 15:34:01 [+00:03:51] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 1/150 - 0.7%]: Supply Chain Analyst
+
+2026-12-23 15:34:01 [+00:03:51] - INFO - 
+
+2026-12-23 15:34:01 [+00:03:51] - INFO - [Page 1/150 - 0.7%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-analyst-leading-retail-company-mumbai-vsquare-consultants-mumbai-5-to-7-years-151226012222
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:34:01 [+00:03:51] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-analyst-leading-retail-company-mumbai-vsquare-consultants-mumbai-5-to-7-years-151226012222
+
+2026-12-23 15:34:01 [+00:03:51] - INFO - Human pace: waiting 141s before the next job (after an application)
+
+[+00:06:26] JOB: 'Supply Chain Analyst-Leading Retail Company-Mumbai' @ 'Client of VSquare Consultants'
+2026-12-23 15:36:37 [+00:06:27] - INFO - ⚡ FORCE-APPLY [3/30]: bypassing suitability/match for 'Supply Chain Analyst-Leading Retail Company-Mumbai' at 'Client of VSquare Consultants'.
+
+[+00:06:27]   FORCE-APPLY [3/30]
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:36:37 [+00:06:27] - INFO - Found Apply Button: 'Apply'
+
+2026-12-23 15:36:37 [+00:06:27] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Supply Chain Analyst-Leading Retail Company-Mumbai
+
+2026-12-23 15:36:42 [+00:06:32] - INFO - No chatbot questionnaire found - direct apply job.
+
+1798020402173	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798020405216	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798020405231	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798020405244	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 15:36:45 [+00:06:35] - INFO - ⚡ FORCE-APPLY progress: 3/30 in-portal applications completed.
+
+2026-12-23 15:36:45 [+00:06:35] - INFO - ✅ Submission successful (applied-internal). [Page 1/150 - 0.7%]
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:06:35]   APPLIED (applied-internal) #3: 'Supply Chain Analyst-Leading Retail Company-Mumbai' @ 'Client of VSquare Consultants'
+2026-12-23 15:36:45 [+00:06:35] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 1/150 - 0.7%]: Supply Chain Analyst-Leading Retail Company-Mumbai
+
+2026-12-23 15:36:45 [+00:06:35] - INFO - [Page 1/150 - 0.7%] Navigating to job: https://www.naukri.com/job-listings-analyst-supply-chain-analytics-aelux-a-division-of-wesco-bengaluru-3-to-8-years-221226504442
+
+2026-12-23 15:36:45 [+00:06:35] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-analyst-supply-chain-analytics-aelux-a-division-of-wesco-bengaluru-3-to-8-years-221226504442
+
+2026-12-23 15:36:45 [+00:06:35] - INFO - Human pace: waiting 129s before the next job (after an application)
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:08:56] JOB: 'Analyst - Supply Chain Analytics' @ 'Wesco'
+2026-12-23 15:39:06 [+00:08:56] - INFO - ⚡ FORCE-APPLY [4/30]: bypassing suitability/match for 'Analyst - Supply Chain Analytics' at 'Wesco'.
+
+[+00:08:56]   FORCE-APPLY [4/30]
+1798020546986	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 15:39:06 [+00:08:56] - INFO - 🔗 COMPANY-SITE ONLY [Page 1/150 - 0.7%]: No in-portal Apply for 'Analyst - Supply Chain Analytics'. Skipping.
+
+[+00:08:56]   COMPANY-SITE ONLY — skipped
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:39:06 [+00:08:56] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Analyst - Supply Chain Analytics
+
+2026-12-23 15:39:07 [+00:08:57] - INFO - Already applied to job ID 241126012117 / URL https://www.naukri.com/job-listings-supply-chain-analyst-manpowergroup-services-india-bengaluru-1-to-5-years-241126012117. Skipping.
+
+2026-12-23 15:39:07 [+00:08:57] - INFO - Already applied to job ID 261126036664 / URL https://www.naukri.com/job-listings-supply-chain-analyst-mccormick-india-gurugram-5-to-7-years-261126036664. Skipping.
+
+2026-12-23 15:39:07 [+00:08:57] - INFO - [Page 1/150 - 0.7%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-analyst-skyline-semiconductors-mohali-1-to-4-years-181226502638
+
+2026-12-23 15:39:07 [+00:08:57] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-analyst-skyline-semiconductors-mohali-1-to-4-years-181226502638
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:09:04] JOB: 'Supply Chain Analyst' @ 'Skyline Semiconductors'
+2026-12-23 15:39:14 [+00:09:04] - INFO - ⚡ FORCE-APPLY [4/30]: bypassing suitability/match for 'Supply Chain Analyst' at 'Skyline Semiconductors'.
+
+[+00:09:04]   FORCE-APPLY [4/30]
+1798020554532	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 15:39:14 [+00:09:04] - INFO - 🔗 COMPANY-SITE ONLY [Page 1/150 - 0.7%]: No in-portal Apply for 'Supply Chain Analyst'. Skipping.
+
+[+00:09:04]   COMPANY-SITE ONLY — skipped
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:39:14 [+00:09:04] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Supply Chain Analyst
+
+2026-12-23 15:39:14 [+00:09:04] - INFO - [Page 1/150 - 0.7%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-analyst-orcapod-consulting-services-hyderabad-2-to-7-years-181226012318
+
+2026-12-23 15:39:14 [+00:09:04] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-analyst-orcapod-consulting-services-hyderabad-2-to-7-years-181226012318
+
+[+00:09:12] JOB: 'Supply Chain Analyst' @ 'Orcapod Consulting Services Private Limi...'
+2026-12-23 15:39:22 [+00:09:12] - INFO - ⚡ FORCE-APPLY [4/30]: bypassing suitability/match for 'Supply Chain Analyst' at 'Orcapod Consulting Services Private Limi...'.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:09:12]   FORCE-APPLY [4/30]
+2026-12-23 15:39:22 [+00:09:12] - INFO - ⏭️ ALREADY DONE [Page 1/150 - 0.7%]: 'Supply Chain Analyst' @ 'Orcapod Consulting Services Private Limi...'
+
+[+00:09:12]   ALREADY DONE (duplicate this run)
+2026-12-23 15:39:22 [+00:09:12] - INFO - [Page 1/150 - 0.7%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-technical-analyst-intel-technology-india-pvt-ltd-bengaluru-5-to-10-years-111226914782
+
+2026-12-23 15:39:22 [+00:09:12] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-technical-analyst-intel-technology-india-pvt-ltd-bengaluru-5-to-10-years-111226914782
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:09:23] JOB: 'Supply Chain Technical Analyst' @ 'Intel'
+2026-12-23 15:39:33 [+00:09:23] - INFO - ⚡ FORCE-APPLY [4/30]: bypassing suitability/match for 'Supply Chain Technical Analyst' at 'Intel'.
+
+[+00:09:23]   FORCE-APPLY [4/30]
+2026-12-23 15:39:33 [+00:09:23] - INFO - Found Apply Button: 'Apply'
+
+2026-12-23 15:39:33 [+00:09:23] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Supply Chain Technical Analyst
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:39:38 [+00:09:28] - INFO - No chatbot questionnaire found - direct apply job.
+
+1798020578288	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798020581313	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798020581331	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798020581344	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 15:39:41 [+00:09:31] - INFO - ⚡ FORCE-APPLY progress: 4/30 in-portal applications completed.
+
+2026-12-23 15:39:41 [+00:09:31] - INFO - ✅ Submission successful (applied-internal). [Page 1/150 - 0.7%]
+
+[+00:09:31]   APPLIED (applied-internal) #4: 'Supply Chain Technical Analyst' @ 'Intel'
+2026-12-23 15:39:41 [+00:09:31] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 1/150 - 0.7%]: Supply Chain Technical Analyst
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:39:41 [+00:09:31] - INFO - 
+
+2026-12-23 15:39:41 [+00:09:31] - INFO - [Page 1/150 - 0.7%] Navigating to job: https://www.naukri.com/job-listings-analyst-supply-chain-analytics-cushman-wakefield-india-pvt-ltd-kochi-3-to-8-years-171226928860
+
+2026-12-23 15:39:41 [+00:09:31] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-analyst-supply-chain-analytics-cushman-wakefield-india-pvt-ltd-kochi-3-to-8-years-171226928860
+
+2026-12-23 15:39:41 [+00:09:31] - INFO - Human pace: waiting 71s before the next job (after an application)
+
+[+00:10:53] JOB: 'Analyst- Supply Chain Analytics' @ 'Cushman & Wakefield'
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:41:03 [+00:10:53] - INFO - ⚡ FORCE-APPLY [5/30]: bypassing suitability/match for 'Analyst- Supply Chain Analytics' at 'Cushman & Wakefield'.
+
+[+00:10:53]   FORCE-APPLY [5/30]
+2026-12-23 15:41:03 [+00:10:53] - INFO - Found Apply Button: 'Apply'
+
+2026-12-23 15:41:03 [+00:10:53] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Analyst- Supply Chain Analytics
+
+2026-12-23 15:41:09 [+00:10:59] - INFO - No chatbot questionnaire found - direct apply job.
+
+1798020669092	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798020672129	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798020672144	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798020672156	RemoteAgent	WARN	PollPromise timed out after 0 ms
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:41:12 [+00:11:02] - INFO - ⚡ FORCE-APPLY progress: 5/30 in-portal applications completed.
+
+2026-12-23 15:41:12 [+00:11:02] - INFO - ✅ Submission successful (applied-internal). [Page 1/150 - 0.7%]
+
+[+00:11:02]   APPLIED (applied-internal) #5: 'Analyst- Supply Chain Analytics' @ 'Cushman & Wakefield'
+2026-12-23 15:41:12 [+00:11:02] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 1/150 - 0.7%]: Analyst- Supply Chain Analytics
+
+2026-12-23 15:41:12 [+00:11:02] - INFO - [Page 1/150 - 0.7%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-analyst-manpowergroup-services-india-gurugram-3-to-5-years-161226012962
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:41:12 [+00:11:02] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-analyst-manpowergroup-services-india-gurugram-3-to-5-years-161226012962
+
+2026-12-23 15:41:12 [+00:11:02] - INFO - Human pace: waiting 134s before the next job (after an application)
+
+[+00:13:26] JOB: 'Supply Chain Analyst' @ 'Accenture'
+2026-12-23 15:43:36 [+00:13:26] - INFO - ⚡ FORCE-APPLY [6/30]: bypassing suitability/match for 'Supply Chain Analyst' at 'Accenture'.
+
+[+00:13:26]   FORCE-APPLY [6/30]
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:43:36 [+00:13:26] - INFO - Found Apply Button: 'Apply'
+
+2026-12-23 15:43:36 [+00:13:26] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Supply Chain Analyst
+
+2026-12-23 15:43:39 [+00:13:29] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-23 15:43:39 [+00:13:29] - INFO - Processing chatbot step 1...
+
+2026-12-23 15:43:39 [+00:13:29] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Supply Chain Analyst
+
+1798020819947	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798020819950	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798020820001	RemoteAgent	WARN	PollPromise timed out after 0 ms
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:43:40 [+00:13:30] - WARNING - Could not find a question label for input type None. Skipping.
+
+2026-12-23 15:43:45 [+00:13:35] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 15:43:45 [+00:13:35] - INFO - AI Answer for 'How many years of experience do you have in Supply...': 25
+
+[+00:13:35] [92m[CHATBOT Q&A] Job: Supply Chain Analyst @ Accenture[0m
+2026-12-23 15:43:45 [+00:13:35] - INFO - [CHATBOT Q&A] Job: Supply Chain Analyst @ Accenture
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:13:35] [92m[CHATBOT Q&A] Q: How many years of experience do you have in Supply Chain Management?[0m
+2026-12-23 15:43:45 [+00:13:35] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Supply Chain Management?
+
+[+00:13:35] [92m[CHATBOT Q&A] A: 25[0m
+2026-12-23 15:43:45 [+00:13:35] - INFO - [CHATBOT Q&A] A: 25
+
+2026-12-23 15:43:45 [+00:13:35] - INFO - On-screen chatbot answer typed: '25'
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:43:45 [+00:13:35] - INFO - PAUSING 4s so answer is visible before Save/Next...
+
+2026-12-23 15:43:45 [+00:13:35] - INFO - 🔊 VERBAL AUDIO ALERT: Answer filled on screen: 25
+
+2026-12-23 15:43:50 [+00:13:39] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+2026-12-23 15:43:51 [+00:13:41] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 15:43:51 [+00:13:41] - INFO - Clicked chip/option: Supply Chain Management
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:13:41] [92m[CHATBOT Q&A] Job: Supply Chain Analyst @ Accenture[0m
+2026-12-23 15:43:51 [+00:13:41] - INFO - [CHATBOT Q&A] Job: Supply Chain Analyst @ Accenture
+
+[+00:13:41] [92m[CHATBOT Q&A] Q: How many years of experience do you have in Supply Chain Management?[0m
+2026-12-23 15:43:51 [+00:13:41] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Supply Chain Management?
+
+[+00:13:41] [92m[CHATBOT Q&A] A: Supply Chain Management[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:43:51 [+00:13:41] - INFO - [CHATBOT Q&A] A: Supply Chain Management
+
+2026-12-23 15:43:54 [+00:13:44] - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-23 15:43:54,124 - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-23 15:43:54 [+00:13:44] - WARNING - Save button disappeared before clicking at step 1.
+
+1798020834140	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798020837171	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798020837186	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798020837198	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 15:43:57 [+00:13:47] - INFO - ⚡ FORCE-APPLY progress: 6/30 in-portal applications completed.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:43:57 [+00:13:47] - INFO - ✅ Submission successful (applied-internal). [Page 1/150 - 0.7%]
+
+[+00:13:47]   APPLIED (applied-internal) #6: 'Supply Chain Analyst' @ 'Accenture'
+2026-12-23 15:43:57 [+00:13:47] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 1/150 - 0.7%]: Supply Chain Analyst
+
+2026-12-23 15:43:57 [+00:13:47] - INFO - 
+
+2026-12-23 15:43:57 [+00:13:47] - INFO - Already applied to job ID 251126505500 / URL https://www.naukri.com/job-listings-supply-chain-analyst-vserve-ebusiness-solutions-pvt-ltd-coimbatore-2-to-5-years-251126505500. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:43:57 [+00:13:47] - INFO - Already applied to job ID 250926500104 / URL https://www.naukri.com/job-listings-supply-chain-analyst-a-one-softs-gurugram-2-to-4-years-250926500104. Skipping.
+
+2026-12-23 15:43:57 [+00:13:47] - INFO - Already applied to job ID 010726501572 / URL https://www.naukri.com/job-listings-supply-chain-analyst-jmc-overseas-private-ltd-gurugram-2-to-7-years-010726501572. Skipping.
+
+2026-12-23 15:43:57 [+00:13:47] - INFO - Already applied to job ID 251126504787 / URL https://www.naukri.com/job-listings-supply-chain-analyst-cummins-india-ltd-pune-7-to-8-years-251126504787. Skipping.
+
+2026-12-23 15:43:57 [+00:13:47] - INFO - Already applied to job ID 251126018580 / URL https://www.naukri.com/job-listings-supply-chain-analyst-emerson-pune-talegaon-dabhade-3-to-5-years-251126018580. Skipping.
+
+2026-12-23 15:43:57 [+00:13:47] - INFO - Already applied to job ID 071026501189 / URL https://www.naukri.com/job-listings-e-commerce-supply-chain-analyst-aimler-solutions-ahmedabad-1-to-3-years-071026501189. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:43:57 [+00:13:47] - INFO - Already applied to job ID 301026500680 / URL https://www.naukri.com/job-listings-supply-chain-analyst-union-foods-pvt-ltd-new-delhi-2-to-5-years-301026500680. Skipping.
+
+2026-12-23 15:43:57 [+00:13:47] - INFO - PAGE COMPLETED: 'supply chain analyst' Page 1 (Page 1 of 10) done -> next cycle starts Page 24
+
+2026-12-23 15:43:57 [+00:13:47] - INFO - 
+    ============================================================
+
+2026-12-23 15:43:57 [+00:13:47] - INFO - 🔍 SEARCH COMBINATION [6/15]: 'supply chain analyst'
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:43:57 [+00:13:47] - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 2
+
+2026-12-23 15:43:57 [+00:13:47] - INFO - ============================================================
+
+[+00:13:47] SEARCH [6/15]: 'supply chain analyst' (page 2)
+2026-12-23 15:43:57 [+00:13:47] - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 2 for supply chain analyst
+
+2026-12-23 15:43:57 [+00:13:47] - INFO - 🌐 Navigating to Target Page 2: https://www.naukri.com/supply-chain-analyst-jobs-2?k=supply%20chain%20analyst
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:44:05 [+00:13:55] - INFO - Confirmed UI Page: Page 2 (matches DB)
+
+2026-12-23 15:44:05 [+00:13:55] - INFO - Combination 'supply chain analyst' - Page 2: Found 20 total job cards.
+
+2026-12-23 15:44:05 [+00:13:55] - INFO - ⚡ FORCE-APPLY QUEUE [6/30 in-portal done]: keeping 'Supply Chain Analyst' irrespective of suitability/match.
+
+2026-12-23 15:44:05 [+00:13:55] - INFO - ⚡ FORCE-APPLY QUEUE [6/30 in-portal done]: keeping 'Supply Chain Analyst' irrespective of suitability/match.
+
+2026-12-23 15:44:05 [+00:13:55] - INFO - ⚡ FORCE-APPLY QUEUE [6/30 in-portal done]: keeping 'Analyst Supply Chain (SQL, Excel)' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:44:05 [+00:13:55] - INFO - ⚡ FORCE-APPLY QUEUE [6/30 in-portal done]: keeping 'Supply Chain Analyst (Power Bi)' irrespective of suitability/match.
+
+2026-12-23 15:44:05 [+00:13:55] - INFO - ⚡ FORCE-APPLY QUEUE [6/30 in-portal done]: keeping 'Supply Chain SOX Compliance Analyst' irrespective of suitability/match.
+
+2026-12-23 15:44:05 [+00:13:55] - INFO - ⚡ FORCE-APPLY QUEUE [6/30 in-portal done]: keeping 'Supply Chain Operation Analyst AT Remote - US HRS Night shift in India' irrespective of suitability/match.
+
+2026-12-23 15:44:05 [+00:13:55] - INFO - ⚡ FORCE-APPLY QUEUE [6/30 in-portal done]: keeping 'Supply Chain Analyst' irrespective of suitability/match.
+
+2026-12-23 15:44:05 [+00:13:55] - INFO - ⚡ FORCE-APPLY QUEUE [6/30 in-portal done]: keeping 'Supply Chain Analyst I' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:44:05 [+00:13:55] - INFO - ⚡ FORCE-APPLY QUEUE [6/30 in-portal done]: keeping 'Analyst - Battery Manufacturing & Supply Chain' irrespective of suitability/match.
+
+2026-12-23 15:44:05 [+00:13:55] - INFO - ⚡ FORCE-APPLY QUEUE [6/30 in-portal done]: keeping 'Analyst - Supply Chain Compliance' irrespective of suitability/match.
+
+2026-12-23 15:44:05 [+00:13:55] - INFO - ⚡ FORCE-APPLY QUEUE [6/30 in-portal done]: keeping 'Analyst , Supply Chain Analytics & Reporting' irrespective of suitability/match.
+
+2026-12-23 15:44:05 [+00:13:55] - INFO - ⚡ FORCE-APPLY QUEUE [6/30 in-portal done]: keeping 'Lead Oracle ERP Supply chain Analyst' irrespective of suitability/match.
+
+2026-12-23 15:44:05 [+00:13:55] - INFO - ⚡ FORCE-APPLY QUEUE [6/30 in-portal done]: keeping 'Supply Chain Analyst' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:44:05 [+00:13:55] - INFO - ⚡ FORCE-APPLY QUEUE [6/30 in-portal done]: keeping 'Oracle Cloud Supply Chain Collaboration Planning Consultant' irrespective of suitability/match.
+
+2026-12-23 15:44:05 [+00:13:55] - INFO - ⚡ FORCE-APPLY QUEUE [6/30 in-portal done]: keeping 'Manager II, Supply Chain' irrespective of suitability/match.
+
+2026-12-23 15:44:05 [+00:13:55] - INFO - ⚡ FORCE-APPLY QUEUE [6/30 in-portal done]: keeping 'Manager-Supply Operations_Food' irrespective of suitability/match.
+
+2026-12-23 15:44:05 [+00:13:55] - INFO - ⚡ FORCE-APPLY QUEUE [6/30 in-portal done]: keeping 'Supply Chain Manager' irrespective of suitability/match.
+
+2026-12-23 15:44:05 [+00:13:55] - INFO - ⚡ FORCE-APPLY QUEUE [6/30 in-portal done]: keeping 'Supply Chain Manager' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:44:05 [+00:13:55] - INFO - ⚡ FORCE-APPLY QUEUE [6/30 in-portal done]: keeping 'Manager - Supply Chain S&A' irrespective of suitability/match.
+
+2026-12-23 15:44:05 [+00:13:55] - INFO - ⚡ FORCE-APPLY QUEUE [6/30 in-portal done]: keeping 'S&C Global Network - AI - Supply Chain -Analyst' irrespective of suitability/match.
+
+2026-12-23 15:44:05 [+00:13:55] - INFO - Combination 'supply chain analyst' - Page 2: Extracted 20 suitable job URLs to process.
+
+2026-12-23 15:44:06 [+00:13:56] - INFO - 💾 Naukri Pagination: Page 24 processed for 'supply-chain-analyst' -> Next run will start on Page 25
+
+2026-12-23 15:44:06 [+00:13:56] - INFO - 📄 PAGE ADVANCED EARLY: 'supply chain analyst' Page 2 -> next cycle Page 25
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:44:06 [+00:13:56] - INFO - Already applied to job ID 120526503230 / URL https://www.naukri.com/job-listings-supply-chain-analyst-cummins-india-ltd-pune-0-to-5-years-120526503230. Skipping.
+
+2026-12-23 15:44:06 [+00:13:56] - INFO - Already applied to job ID 031126502214 / URL https://www.naukri.com/job-listings-supply-chain-analyst-cummins-india-ltd-pune-8-to-13-years-031126502214. Skipping.
+
+2026-12-23 15:44:06 [+00:13:56] - INFO - Already applied to job ID 240926503159 / URL https://www.naukri.com/job-listings-analyst-supply-chain-sql-excel-lowes-services-india-private-limited-bengaluru-2-to-7-years-240926503159. Skipping.
+
+2026-12-23 15:44:06 [+00:13:56] - INFO - Already applied to job ID 271126015260 / URL https://www.naukri.com/job-listings-supply-chain-analyst-power-bi-indihire-consultants-hyderabad-2-to-7-years-271126015260. Skipping.
+
+2026-12-23 15:44:06 [+00:13:56] - INFO - Already applied to job ID 111126500808 / URL https://www.naukri.com/job-listings-supply-chain-sox-compliance-analyst-hp-bengaluru-7-to-10-years-111126500808. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:44:06 [+00:13:56] - INFO - Already applied to job ID 070726034353 / URL https://www.naukri.com/job-listings-supply-chain-operation-analyst-at-remote-us-hrs-night-shift-in-india-calance-software-gurugram-10-to-20-years-070726034353. Skipping.
+
+2026-12-23 15:44:06 [+00:13:56] - INFO - Already applied to job ID 021226053513 / URL https://www.naukri.com/job-listings-supply-chain-analyst-mccormick-india-gurugram-1-to-5-years-021226053513. Skipping.
+
+2026-12-23 15:44:06 [+00:13:56] - INFO - Already applied to job ID 140926501440 / URL https://www.naukri.com/job-listings-supply-chain-analyst-i-regal-rexnord-hyderabad-4-to-9-years-140926501440. Skipping.
+
+2026-12-23 15:44:06 [+00:13:56] - INFO - Already applied to job ID 250826500941 / URL https://www.naukri.com/job-listings-analyst-battery-manufacturing-supply-chain-customized-energy-solutions-pune-4-to-7-years-250826500941. Skipping.
+
+2026-12-23 15:44:06 [+00:13:56] - INFO - Already applied to job ID 021226502080 / URL https://www.naukri.com/job-listings-analyst-supply-chain-compliance-cummins-india-ltd-pune-3-to-5-years-021226502080. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:44:06 [+00:13:56] - INFO - [Page 2/150 - 1.3%] Navigating to job: https://www.naukri.com/job-listings-analyst-supply-chain-analytics-reporting-elanco-innovation-and-alliance-centre-bengaluru-2-to-5-years-221226017069
+
+2026-12-23 15:44:06 [+00:13:56] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-analyst-supply-chain-analytics-reporting-elanco-innovation-and-alliance-centre-bengaluru-2-to-5-years-221226017069
+
+2026-12-23 15:44:06 [+00:13:56] - INFO - Human pace: waiting 121s before the next job (after an application)
+
+[+00:16:08] JOB: 'Analyst , Supply Chain Analytics & Reporting' @ 'Elanco Innovation And Alliance Centre'
+2026-12-23 15:46:18 [+00:16:08] - INFO - ⚡ FORCE-APPLY [7/30]: bypassing suitability/match for 'Analyst , Supply Chain Analytics & Reporting' at 'Elanco Innovation And Alliance Centre'.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:16:08]   FORCE-APPLY [7/30]
+2026-12-23 15:46:18 [+00:16:08] - INFO - Found Apply Button: 'Apply'
+
+2026-12-23 15:46:18 [+00:16:08] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Analyst , Supply Chain Analytics & Reporting
+
+2026-12-23 15:46:21 [+00:16:11] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-23 15:46:21 [+00:16:11] - INFO - Processing chatbot step 1...
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:46:21 [+00:16:11] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Analyst , Supply Chain Analytics & Reporting
+
+1798020981241	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798020981244	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 15:46:35 [+00:16:25] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 15:46:36 [+00:16:26] - INFO - AI Answer for 'Which warehouse / inventory activities have you wo...': 5
+
+[+00:16:26] [92m[CHATBOT Q&A] Job: Analyst , Supply Chain Analytics & Reporting @ Elanco Innovation And Alliance Centre[0m
+2026-12-23 15:46:36 [+00:16:26] - INFO - [CHATBOT Q&A] Job: Analyst , Supply Chain Analytics & Reporting @ Elanco Innovation And Alliance Centre
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:16:26] [92m[CHATBOT Q&A] Q: Which warehouse / inventory activities have you worked upon?[0m
+2026-12-23 15:46:36 [+00:16:26] - INFO - [CHATBOT Q&A] Q: Which warehouse / inventory activities have you worked upon?
+
+[+00:16:26] [92m[CHATBOT Q&A] A: 5[0m
+2026-12-23 15:46:36 [+00:16:26] - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-23 15:46:36 [+00:16:26] - INFO - Selected on-screen radio/checkbox answer (highlighted).
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:46:40 [+00:16:30] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+2026-12-23 15:46:41 [+00:16:31] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 15:46:41 [+00:16:31] - INFO - Clicked chip/option: SAP
+
+[+00:16:31] [92m[CHATBOT Q&A] Job: Analyst , Supply Chain Analytics & Reporting @ Elanco Innovation And Alliance Centre[0m
+2026-12-23 15:46:41 [+00:16:31] - INFO - [CHATBOT Q&A] Job: Analyst , Supply Chain Analytics & Reporting @ Elanco Innovation And Alliance Centre
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:16:31] [92m[CHATBOT Q&A] Q: Which warehouse / inventory activities have you worked upon?[0m
+2026-12-23 15:46:41 [+00:16:31] - INFO - [CHATBOT Q&A] Q: Which warehouse / inventory activities have you worked upon?
+
+[+00:16:31] [92m[CHATBOT Q&A] A: SAP[0m
+2026-12-23 15:46:41 [+00:16:31] - INFO - [CHATBOT Q&A] A: SAP
+
+2026-12-23 15:46:44 [+00:16:34] - INFO - Resuming - clicking save/next button at step 1
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:46:44,715 - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-23 15:46:44 [+00:16:34] - WARNING - Save button disappeared before clicking at step 1.
+
+1798021004732	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021007759	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021007775	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021007788	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 15:46:47 [+00:16:37] - INFO - ⚡ FORCE-APPLY progress: 7/30 in-portal applications completed.
+
+2026-12-23 15:46:47 [+00:16:37] - INFO - ✅ Submission successful (applied-internal). [Page 2/150 - 1.3%]
+
+[+00:16:37]   APPLIED (applied-internal) #7: 'Analyst , Supply Chain Analytics & Reporting' @ 'Elanco Innovation And Alliance Centre'
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:46:47 [+00:16:37] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 2/150 - 1.3%]: Analyst , Supply Chain Analytics & Reporting
+
+2026-12-23 15:46:47 [+00:16:37] - INFO - [Page 2/150 - 1.3%] Navigating to job: https://www.naukri.com/job-listings-lead-oracle-erp-supply-chain-analyst-careernet-bengaluru-10-to-16-years-211226002276
+
+2026-12-23 15:46:47 [+00:16:37] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-lead-oracle-erp-supply-chain-analyst-careernet-bengaluru-10-to-16-years-211226002276
+
+2026-12-23 15:46:47 [+00:16:37] - INFO - Human pace: waiting 72s before the next job (after an application)
+
+[+00:18:05] JOB: 'Lead Oracle ERP Supply chain Analyst' @ 'Careernet'
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:48:15 [+00:18:05] - INFO - ⚡ FORCE-APPLY [8/30]: bypassing suitability/match for 'Lead Oracle ERP Supply chain Analyst' at 'Careernet'.
+
+[+00:18:05]   FORCE-APPLY [8/30]
+2026-12-23 15:48:15 [+00:18:05] - INFO - Found Apply Button: 'Apply'
+
+2026-12-23 15:48:15 [+00:18:05] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Lead Oracle ERP Supply chain Analyst
+
+2026-12-23 15:48:18 [+00:18:08] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:48:18 [+00:18:08] - INFO - Processing chatbot step 1...
+
+2026-12-23 15:48:18 [+00:18:08] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Lead Oracle ERP Supply chain Analyst
+
+1798021098779	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021098782	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021098834	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 15:48:19 [+00:18:08] - WARNING - Could not find a question label for input type None. Skipping.
+
+2026-12-23 15:48:22 [+00:18:12] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 15:48:22 [+00:18:12] - INFO - AI Answer for 'How many years of experience do you have in Techno...': 25
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:18:12] [92m[CHATBOT Q&A] Job: Lead Oracle ERP Supply chain Analyst @ Careernet[0m
+2026-12-23 15:48:22 [+00:18:12] - INFO - [CHATBOT Q&A] Job: Lead Oracle ERP Supply chain Analyst @ Careernet
+
+[+00:18:12] [92m[CHATBOT Q&A] Q: How many years of experience do you have in Techno Functional?[0m
+2026-12-23 15:48:22 [+00:18:12] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Techno Functional?
+
+[+00:18:12] [92m[CHATBOT Q&A] A: 25[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:48:22 [+00:18:12] - INFO - [CHATBOT Q&A] A: 25
+
+2026-12-23 15:48:23 [+00:18:13] - INFO - On-screen chatbot answer typed: '25'
+
+2026-12-23 15:48:23 [+00:18:13] - INFO - PAUSING 4s so answer is visible before Save/Next...
+
+2026-12-23 15:48:23 [+00:18:13] - INFO - 🔊 VERBAL AUDIO ALERT: Answer filled on screen: 25
+
+2026-12-23 15:48:27 [+00:18:17] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:48:27 [+00:18:17] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 15:48:28 [+00:18:18] - INFO - Clicked chip/option: Techno Functional
+
+[+00:18:18] [92m[CHATBOT Q&A] Job: Lead Oracle ERP Supply chain Analyst @ Careernet[0m
+2026-12-23 15:48:28 [+00:18:18] - INFO - [CHATBOT Q&A] Job: Lead Oracle ERP Supply chain Analyst @ Careernet
+
+[+00:18:18] [92m[CHATBOT Q&A] Q: How many years of experience do you have in Techno Functional?[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:48:28 [+00:18:18] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Techno Functional?
+
+[+00:18:18] [92m[CHATBOT Q&A] A: Techno Functional[0m
+2026-12-23 15:48:28 [+00:18:18] - INFO - [CHATBOT Q&A] A: Techno Functional
+
+2026-12-23 15:48:31 [+00:18:21] - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-23 15:48:31,059 - WARNING - Save button disappeared before clicking at step 1.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:48:31 [+00:18:21] - WARNING - Save button disappeared before clicking at step 1.
+
+1798021111076	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021114115	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021114130	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021114142	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 15:48:34 [+00:18:24] - INFO - ⚡ FORCE-APPLY progress: 8/30 in-portal applications completed.
+
+2026-12-23 15:48:34 [+00:18:24] - INFO - ✅ Submission successful (applied-internal). [Page 2/150 - 1.3%]
+
+[+00:18:24]   APPLIED (applied-internal) #8: 'Lead Oracle ERP Supply chain Analyst' @ 'Careernet'
+2026-12-23 15:48:34 [+00:18:24] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 2/150 - 1.3%]: Lead Oracle ERP Supply chain Analyst
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:48:34 [+00:18:24] - INFO - 
+
+2026-12-23 15:48:34 [+00:18:24] - INFO - Already applied to job ID 071026503834 / URL https://www.naukri.com/job-listings-supply-chain-analyst-aimler-solutions-ahmedabad-4-to-5-years-071026503834. Skipping.
+
+2026-12-23 15:48:34 [+00:18:24] - INFO - Already applied to job ID 120526502718 / URL https://www.naukri.com/job-listings-oracle-cloud-supply-chain-collaboration-planning-consultant-trinamix-inc-pune-4-to-8-years-120526502718. Skipping.
+
+2026-12-23 15:48:34 [+00:18:24] - INFO - Already applied to job ID 090126502204 / URL https://www.naukri.com/job-listings-manager-ii-supply-chain-regal-rexnord-hyderabad-18-to-22-years-090126502204. Skipping.
+
+2026-12-23 15:48:34 [+00:18:24] - INFO - Already applied to job ID 070926504762 / URL https://www.naukri.com/job-listings-manager-supply-operations-food-sodexo-food-solutions-india-pvt-ltd-ces-mumbai-8-to-10-years-070926504762. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:48:34 [+00:18:24] - INFO - [Page 2/150 - 1.3%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-manager-new-wave-computing-bengaluru-9-to-14-years-171226013667
+
+2026-12-23 15:48:34 [+00:18:24] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-manager-new-wave-computing-bengaluru-9-to-14-years-171226013667
+
+2026-12-23 15:48:34 [+00:18:24] - INFO - Human pace: waiting 123s before the next job (after an application)
+
+[+00:20:41] JOB: 'Supply Chain Manager' @ 'New Wave Computing'
+2026-12-23 15:50:51 [+00:20:41] - INFO - ⚡ FORCE-APPLY [9/30]: bypassing suitability/match for 'Supply Chain Manager' at 'New Wave Computing'.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:20:41]   FORCE-APPLY [9/30]
+2026-12-23 15:50:51 [+00:20:41] - INFO - Found Apply Button: 'Apply'
+
+2026-12-23 15:50:51 [+00:20:41] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Supply Chain Manager
+
+2026-12-23 15:50:54 [+00:20:44] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-23 15:50:54 [+00:20:44] - INFO - Processing chatbot step 1...
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:50:54 [+00:20:44] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Supply Chain Manager
+
+1798021254267	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021254269	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021254341	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021254348	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 15:50:55 [+00:20:45] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 15:50:55 [+00:20:45] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 15:51:01 [+00:20:51] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 15:51:01 [+00:20:51] - INFO - AI Answer for 'How many years of experience in Team Handling...': 5
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:20:51] [92m[CHATBOT Q&A] Job: Supply Chain Manager @ New Wave Computing[0m
+2026-12-23 15:51:01 [+00:20:51] - INFO - [CHATBOT Q&A] Job: Supply Chain Manager @ New Wave Computing
+
+[+00:20:51] [92m[CHATBOT Q&A] Q: How many years of experience in Team Handling[0m
+2026-12-23 15:51:01 [+00:20:51] - INFO - [CHATBOT Q&A] Q: How many years of experience in Team Handling
+
+[+00:20:51] [92m[CHATBOT Q&A] A: 5[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:51:01 [+00:20:51] - INFO - [CHATBOT Q&A] A: 5
+
+2026-12-23 15:51:01 [+00:20:51] - INFO - Selected on-screen radio/checkbox answer (highlighted).
+
+2026-12-23 15:51:05 [+00:20:55] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+2026-12-23 15:51:06 [+00:20:56] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 15:51:06 [+00:20:56] - INFO - Clicked chip/option: Order Fulfillment
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:20:56] [92m[CHATBOT Q&A] Job: Supply Chain Manager @ New Wave Computing[0m
+2026-12-23 15:51:06 [+00:20:56] - INFO - [CHATBOT Q&A] Job: Supply Chain Manager @ New Wave Computing
+
+[+00:20:56] [92m[CHATBOT Q&A] Q: How many years of experience in Team Handling[0m
+2026-12-23 15:51:06 [+00:20:56] - INFO - [CHATBOT Q&A] Q: How many years of experience in Team Handling
+
+[+00:20:56] [92m[CHATBOT Q&A] A: Order Fulfillment[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:51:06 [+00:20:56] - INFO - [CHATBOT Q&A] A: Order Fulfillment
+
+2026-12-23 15:51:09 [+00:20:59] - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-23 15:51:09,436 - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-23 15:51:09 [+00:20:59] - WARNING - Save button disappeared before clicking at step 1.
+
+1798021269452	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021272486	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021272501	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021272515	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 15:51:13 [+00:21:03] - INFO - ⚡ FORCE-APPLY progress: 9/30 in-portal applications completed.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:51:13 [+00:21:03] - INFO - ✅ Submission successful (applied-internal). [Page 2/150 - 1.3%]
+
+[+00:21:03]   APPLIED (applied-internal) #9: 'Supply Chain Manager' @ 'New Wave Computing'
+2026-12-23 15:51:13 [+00:21:03] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 2/150 - 1.3%]: Supply Chain Manager
+
+2026-12-23 15:51:13 [+00:21:03] - INFO - Already applied to job ID 090421006352 / URL https://www.naukri.com/job-listings-supply-chain-manager-vhr-professional-services-singapore-canada-united-states-usa-4-to-9-years-090421006352. Skipping.
+
+2026-12-23 15:51:13 [+00:21:03] - INFO - [Page 2/150 - 1.3%] Navigating to job: https://www.naukri.com/job-listings-manager-supply-chain-s-a-sun-pharmaceutical-industries-ltd-mumbai-16-to-25-years-171226019216
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:51:13 [+00:21:03] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-manager-supply-chain-s-a-sun-pharmaceutical-industries-ltd-mumbai-16-to-25-years-171226019216
+
+2026-12-23 15:51:13 [+00:21:03] - INFO - Human pace: waiting 119s before the next job (after an application)
+
+[+00:23:13] JOB: 'Manager - Supply Chain S&A' @ 'Sun Pharma'
+2026-12-23 15:53:23 [+00:23:13] - INFO - ⚡ FORCE-APPLY [10/30]: bypassing suitability/match for 'Manager - Supply Chain S&A' at 'Sun Pharma'.
+
+[+00:23:13]   FORCE-APPLY [10/30]
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:53:23 [+00:23:13] - INFO - Found Apply Button: 'Apply'
+
+2026-12-23 15:53:23 [+00:23:13] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Manager - Supply Chain S&A
+
+2026-12-23 15:53:26 [+00:23:16] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-23 15:53:26 [+00:23:16] - INFO - Processing chatbot step 1...
+
+2026-12-23 15:53:26 [+00:23:16] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Manager - Supply Chain S&A
+
+1798021406649	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021406652	RemoteAgent	WARN	PollPromise timed out after 0 ms
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:53:29 [+00:23:19] - INFO - AI Answer for 'Salutation...': S
+
+[+00:23:19] [92m[CHATBOT Q&A] Job: Manager - Supply Chain S&A @ Sun Pharma[0m
+2026-12-23 15:53:29 [+00:23:19] - INFO - [CHATBOT Q&A] Job: Manager - Supply Chain S&A @ Sun Pharma
+
+[+00:23:19] [92m[CHATBOT Q&A] Q: Salutation[0m
+2026-12-23 15:53:29 [+00:23:19] - INFO - [CHATBOT Q&A] Q: Salutation
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:23:19] [92m[CHATBOT Q&A] A: S[0m
+2026-12-23 15:53:29 [+00:23:19] - INFO - [CHATBOT Q&A] A: S
+
+2026-12-23 15:53:29 [+00:23:19] - INFO - Selected on-screen radio/checkbox answer (highlighted).
+
+2026-12-23 15:53:33 [+00:23:23] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+2026-12-23 15:53:34 [+00:23:24] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:53:34 [+00:23:24] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 15:53:35 [+00:23:25] - INFO - Clicked chip/option: Python
+
+[+00:23:25] [92m[CHATBOT Q&A] Job: Manager - Supply Chain S&A @ Sun Pharma[0m
+2026-12-23 15:53:35 [+00:23:25] - INFO - [CHATBOT Q&A] Job: Manager - Supply Chain S&A @ Sun Pharma
+
+[+00:23:25] [92m[CHATBOT Q&A] Q: Salutation[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:53:35 [+00:23:25] - INFO - [CHATBOT Q&A] Q: Salutation
+
+[+00:23:25] [92m[CHATBOT Q&A] A: Python[0m
+2026-12-23 15:53:35 [+00:23:25] - INFO - [CHATBOT Q&A] A: Python
+
+2026-12-23 15:53:38 [+00:23:28] - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-23 15:53:38,151 - WARNING - Save button disappeared before clicking at step 1.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:53:38 [+00:23:28] - WARNING - Save button disappeared before clicking at step 1.
+
+1798021418165	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021421197	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021421214	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021421228	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 15:53:41 [+00:23:31] - INFO - ⚡ FORCE-APPLY progress: 10/30 in-portal applications completed.
+
+2026-12-23 15:53:41 [+00:23:31] - INFO - ✅ Submission successful (applied-internal). [Page 2/150 - 1.3%]
+
+[+00:23:31]   APPLIED (applied-internal) #10: 'Manager - Supply Chain S&A' @ 'Sun Pharma'
+2026-12-23 15:53:41 [+00:23:31] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 2/150 - 1.3%]: Manager - Supply Chain S&A
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:53:41 [+00:23:31] - INFO - 
+
+2026-12-23 15:53:41 [+00:23:31] - INFO - [Page 2/150 - 1.3%] Navigating to job: https://www.naukri.com/job-listings-s-c-global-network-ai-supply-chain-analyst-accenture-solutions-pvt-ltd-bengaluru-2-to-5-years-091226918485
+
+2026-12-23 15:53:41 [+00:23:31] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-s-c-global-network-ai-supply-chain-analyst-accenture-solutions-pvt-ltd-bengaluru-2-to-5-years-091226918485
+
+2026-12-23 15:53:41 [+00:23:31] - INFO - Human pace: waiting 109s before the next job (after an application)
+
+[+00:25:27] JOB: 'S&C Global Network - AI - Supply Chain -Analyst' @ 'Accenture'
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:55:37 [+00:25:27] - INFO - ⚡ FORCE-APPLY [11/30]: bypassing suitability/match for 'S&C Global Network - AI - Supply Chain -Analyst' at 'Accenture'.
+
+[+00:25:27]   FORCE-APPLY [11/30]
+1798021537279	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 15:55:37 [+00:25:27] - INFO - 🔗 COMPANY-SITE ONLY [Page 2/150 - 1.3%]: No in-portal Apply for 'S&C Global Network - AI - Supply Chain -Analyst'. Skipping.
+
+[+00:25:27]   COMPANY-SITE ONLY — skipped
+2026-12-23 15:55:37 [+00:25:27] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: S&C Global Network - AI - Supply Chain -Analyst
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:55:37 [+00:25:27] - INFO - PAGE COMPLETED: 'supply chain analyst' Page 2 (Page 2 of 10) done -> next cycle starts Page 25
+
+2026-12-23 15:55:37 [+00:25:27] - INFO - 
+    ============================================================
+
+2026-12-23 15:55:37 [+00:25:27] - INFO - 🔍 SEARCH COMBINATION [6/15]: 'supply chain analyst'
+
+2026-12-23 15:55:37 [+00:25:27] - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 3
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:55:37 [+00:25:27] - INFO - ============================================================
+
+[+00:25:27] SEARCH [6/15]: 'supply chain analyst' (page 3)
+2026-12-23 15:55:37 [+00:25:27] - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 3 for supply chain analyst
+
+2026-12-23 15:55:37 [+00:25:27] - INFO - 🌐 Navigating to Target Page 3: https://www.naukri.com/supply-chain-analyst-jobs-3?k=supply%20chain%20analyst
+
+2026-12-23 15:55:48 [+00:25:38] - INFO - Confirmed UI Page: Page 3 (matches DB)
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:55:48 [+00:25:38] - INFO - Combination 'supply chain analyst' - Page 3: Found 20 total job cards.
+
+2026-12-23 15:55:48 [+00:25:38] - INFO - ⚡ FORCE-APPLY QUEUE [10/30 in-portal done]: keeping 'Lead Oracle ERP Supply Chain Analyst' irrespective of suitability/match.
+
+2026-12-23 15:55:48 [+00:25:38] - INFO - ⚡ FORCE-APPLY QUEUE [10/30 in-portal done]: keeping 'Supply Chain Analyst' irrespective of suitability/match.
+
+2026-12-23 15:55:48 [+00:25:38] - INFO - ⚡ FORCE-APPLY QUEUE [10/30 in-portal done]: keeping 'SC Bulk Marine Analyst' irrespective of suitability/match.
+
+2026-12-23 15:55:48 [+00:25:38] - INFO - ⚡ FORCE-APPLY QUEUE [10/30 in-portal done]: keeping 'Supply Chain Executive' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:55:48 [+00:25:38] - INFO - ⚡ FORCE-APPLY QUEUE [10/30 in-portal done]: keeping 'Supply Chain Consultant / Engineer' irrespective of suitability/match.
+
+2026-12-23 15:55:48 [+00:25:38] - INFO - ⚡ FORCE-APPLY QUEUE [10/30 in-portal done]: keeping 'Supply Chain Consultant / Engineer' irrespective of suitability/match.
+
+2026-12-23 15:55:48 [+00:25:38] - INFO - ⚡ FORCE-APPLY QUEUE [10/30 in-portal done]: keeping 'Senior Supply chain Analyst - Transportation' irrespective of suitability/match.
+
+2026-12-23 15:55:48 [+00:25:38] - INFO - ⚡ FORCE-APPLY QUEUE [10/30 in-portal done]: keeping 'Analyst' irrespective of suitability/match.
+
+2026-12-23 15:55:48 [+00:25:38] - INFO - ⚡ FORCE-APPLY QUEUE [10/30 in-portal done]: keeping 'Supply Chain Executive' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:55:48 [+00:25:38] - INFO - ⚡ FORCE-APPLY QUEUE [10/30 in-portal done]: keeping 'Supply Chain Manager' irrespective of suitability/match.
+
+2026-12-23 15:55:48 [+00:25:38] - INFO - ⚡ FORCE-APPLY QUEUE [10/30 in-portal done]: keeping 'Sr Supply Chain Analyst' irrespective of suitability/match.
+
+2026-12-23 15:55:48 [+00:25:38] - INFO - ⚡ FORCE-APPLY QUEUE [10/30 in-portal done]: keeping 'SC Digitalization Analyst' irrespective of suitability/match.
+
+2026-12-23 15:55:48 [+00:25:38] - INFO - ⚡ FORCE-APPLY QUEUE [10/30 in-portal done]: keeping 'Supply Chain Executive' irrespective of suitability/match.
+
+2026-12-23 15:55:48 [+00:25:38] - INFO - ⚡ FORCE-APPLY QUEUE [10/30 in-portal done]: keeping 'Supply Chain Manager' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:55:48 [+00:25:38] - INFO - ⚡ FORCE-APPLY QUEUE [10/30 in-portal done]: keeping 'Manager - Supply Chain S&A' irrespective of suitability/match.
+
+2026-12-23 15:55:48 [+00:25:38] - INFO - ⚡ FORCE-APPLY QUEUE [10/30 in-portal done]: keeping 'Supply Chain Manager' irrespective of suitability/match.
+
+2026-12-23 15:55:48 [+00:25:38] - INFO - ⚡ FORCE-APPLY QUEUE [10/30 in-portal done]: keeping 'Supply Chain Executive' irrespective of suitability/match.
+
+2026-12-23 15:55:48 [+00:25:38] - INFO - ⚡ FORCE-APPLY QUEUE [10/30 in-portal done]: keeping 'Supply Chain Analyst' irrespective of suitability/match.
+
+2026-12-23 15:55:48 [+00:25:38] - INFO - ⚡ FORCE-APPLY QUEUE [10/30 in-portal done]: keeping 'Recall Supply Chain Analyst' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:55:49 [+00:25:38] - INFO - ⚡ FORCE-APPLY QUEUE [10/30 in-portal done]: keeping 'Supply Chain Analyst' irrespective of suitability/match.
+
+2026-12-23 15:55:49 [+00:25:38] - INFO - Combination 'supply chain analyst' - Page 3: Extracted 20 suitable job URLs to process.
+
+2026-12-23 15:55:49 [+00:25:39] - INFO - 💾 Naukri Pagination: Page 25 processed for 'supply-chain-analyst' -> Next run will start on Page 26
+
+2026-12-23 15:55:49 [+00:25:39] - INFO - 📄 PAGE ADVANCED EARLY: 'supply chain analyst' Page 3 -> next cycle Page 26
+
+2026-12-23 15:55:49 [+00:25:39] - INFO - Already applied to job ID 110926503881 / URL https://www.naukri.com/job-listings-lead-oracle-erp-supply-chain-analyst-venture-measurement-bengaluru-10-to-15-years-110926503881. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:55:49 [+00:25:39] - INFO - [Page 3/150 - 2.0%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-analyst-ashapura-agrocomm-navi-mumbai-2-to-5-years-221226032398
+
+2026-12-23 15:55:49 [+00:25:39] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-analyst-ashapura-agrocomm-navi-mumbai-2-to-5-years-221226032398
+
+[+00:25:54] JOB: 'Supply Chain Analyst' @ 'Ashapura Agrocomm'
+2026-12-23 15:56:04 [+00:25:54] - INFO - ⚡ FORCE-APPLY [11/30]: bypassing suitability/match for 'Supply Chain Analyst' at 'Ashapura Agrocomm'.
+
+[+00:25:54]   FORCE-APPLY [11/30]
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:56:04 [+00:25:54] - INFO - Found Apply Button: 'Apply'
+
+2026-12-23 15:56:04 [+00:25:54] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Supply Chain Analyst
+
+2026-12-23 15:56:07 [+00:25:57] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-23 15:56:07 [+00:25:57] - INFO - Processing chatbot step 1...
+
+2026-12-23 15:56:07 [+00:25:57] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Supply Chain Analyst
+
+1798021567166	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021567169	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021567250	RemoteAgent	WARN	PollPromise timed out after 0 ms
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:56:07 [+00:25:57] - WARNING - Could not find a question label for input type None. Skipping.
+
+2026-12-23 15:56:10 [+00:26:00] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 15:56:11 [+00:26:01] - INFO - AI Answer for 'How many years of experience do you have in Data A...': 25
+
+[+00:26:01] [92m[CHATBOT Q&A] Job: Supply Chain Analyst @ Ashapura Agrocomm[0m
+2026-12-23 15:56:11 [+00:26:01] - INFO - [CHATBOT Q&A] Job: Supply Chain Analyst @ Ashapura Agrocomm
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:26:01] [92m[CHATBOT Q&A] Q: How many years of experience do you have in Data Analytics?[0m
+2026-12-23 15:56:11 [+00:26:01] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Data Analytics?
+
+[+00:26:01] [92m[CHATBOT Q&A] A: 25[0m
+2026-12-23 15:56:11 [+00:26:01] - INFO - [CHATBOT Q&A] A: 25
+
+2026-12-23 15:56:11 [+00:26:01] - INFO - On-screen chatbot answer typed: '25'
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:56:11 [+00:26:01] - INFO - PAUSING 4s so answer is visible before Save/Next...
+
+2026-12-23 15:56:11 [+00:26:01] - INFO - 🔊 VERBAL AUDIO ALERT: Answer filled on screen: 25
+
+2026-12-23 15:56:15 [+00:26:05] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+2026-12-23 15:56:15 [+00:26:05] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 15:56:16 [+00:26:06] - INFO - Clicked chip/option: Data Analytics
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:26:06] [92m[CHATBOT Q&A] Job: Supply Chain Analyst @ Ashapura Agrocomm[0m
+2026-12-23 15:56:16 [+00:26:06] - INFO - [CHATBOT Q&A] Job: Supply Chain Analyst @ Ashapura Agrocomm
+
+[+00:26:06] [92m[CHATBOT Q&A] Q: How many years of experience do you have in Data Analytics?[0m
+2026-12-23 15:56:16 [+00:26:06] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Data Analytics?
+
+[+00:26:06] [92m[CHATBOT Q&A] A: Data Analytics[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:56:16 [+00:26:06] - INFO - [CHATBOT Q&A] A: Data Analytics
+
+2026-12-23 15:56:19 [+00:26:09] - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-23 15:56:19,699 - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-23 15:56:19 [+00:26:09] - WARNING - Save button disappeared before clicking at step 1.
+
+1798021579710	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021582745	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021582757	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021582771	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 15:56:23 [+00:26:13] - INFO - ⚡ FORCE-APPLY progress: 11/30 in-portal applications completed.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:56:23 [+00:26:13] - INFO - ✅ Submission successful (applied-internal). [Page 3/150 - 2.0%]
+
+[+00:26:13]   APPLIED (applied-internal) #11: 'Supply Chain Analyst' @ 'Ashapura Agrocomm'
+2026-12-23 15:56:23 [+00:26:13] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 3/150 - 2.0%]: Supply Chain Analyst
+
+2026-12-23 15:56:23 [+00:26:13] - INFO - [Page 3/150 - 2.0%] Navigating to job: https://www.naukri.com/job-listings-sc-bulk-marine-analyst-exxon-mobil-corporation-bengaluru-2-to-5-years-151226500776
+
+2026-12-23 15:56:23 [+00:26:13] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-sc-bulk-marine-analyst-exxon-mobil-corporation-bengaluru-2-to-5-years-151226500776
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:56:23 [+00:26:13] - INFO - Human pace: waiting 67s before the next job (after an application)
+
+[+00:27:31] JOB: 'SC Bulk Marine Analyst' @ 'ExxonMobil'
+2026-12-23 15:57:41 [+00:27:31] - INFO - ⚡ FORCE-APPLY [12/30]: bypassing suitability/match for 'SC Bulk Marine Analyst' at 'ExxonMobil'.
+
+[+00:27:31]   FORCE-APPLY [12/30]
+1798021661474	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 15:57:41 [+00:27:31] - INFO - 🔗 COMPANY-SITE ONLY [Page 3/150 - 2.0%]: No in-portal Apply for 'SC Bulk Marine Analyst'. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:27:31]   COMPANY-SITE ONLY — skipped
+2026-12-23 15:57:41 [+00:27:31] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: SC Bulk Marine Analyst
+
+2026-12-23 15:57:41 [+00:27:31] - INFO - [Page 3/150 - 2.0%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-executive-renvion-solutions-private-limited-new-delhi-2-to-5-years-221226025776
+
+2026-12-23 15:57:41 [+00:27:31] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-executive-renvion-solutions-private-limited-new-delhi-2-to-5-years-221226025776
+
+[+00:27:41] JOB: 'Supply Chain Executive' @ 'Ramky Sustainability Solutions Hyderabad'
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:57:51 [+00:27:41] - INFO - ⚡ FORCE-APPLY [12/30]: bypassing suitability/match for 'Supply Chain Executive' at 'Ramky Sustainability Solutions Hyderabad'.
+
+[+00:27:41]   FORCE-APPLY [12/30]
+2026-12-23 15:57:51 [+00:27:41] - INFO - Found Apply Button: 'Apply'
+
+2026-12-23 15:57:51 [+00:27:41] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Supply Chain Executive
+
+2026-12-23 15:57:54 [+00:27:44] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:57:54 [+00:27:44] - INFO - Processing chatbot step 1...
+
+2026-12-23 15:57:54 [+00:27:44] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Supply Chain Executive
+
+1798021674382	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021674384	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 15:57:57 [+00:27:47] - INFO - AI Answer for 'What type of logistics operations have you handled...': Procurement
+
+[+00:27:47] [92m[CHATBOT Q&A] Job: Supply Chain Executive @ Ramky Sustainability Solutions Hyderabad[0m
+2026-12-23 15:57:57 [+00:27:47] - INFO - [CHATBOT Q&A] Job: Supply Chain Executive @ Ramky Sustainability Solutions Hyderabad
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:27:47] [92m[CHATBOT Q&A] Q: What type of logistics operations have you handled?[0m
+2026-12-23 15:57:57 [+00:27:47] - INFO - [CHATBOT Q&A] Q: What type of logistics operations have you handled?
+
+[+00:27:47] [92m[CHATBOT Q&A] A: Procurement[0m
+2026-12-23 15:57:57 [+00:27:47] - INFO - [CHATBOT Q&A] A: Procurement
+
+2026-12-23 15:57:57 [+00:27:47] - INFO - Selected on-screen radio/checkbox answer (highlighted).
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:58:01 [+00:27:51] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+2026-12-23 15:58:02 [+00:27:52] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 15:58:02 [+00:27:52] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 15:58:03 [+00:27:53] - INFO - Clicked chip/option: Supply Chain Management
+
+[+00:27:53] [92m[CHATBOT Q&A] Job: Supply Chain Executive @ Ramky Sustainability Solutions Hyderabad[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:58:03 [+00:27:53] - INFO - [CHATBOT Q&A] Job: Supply Chain Executive @ Ramky Sustainability Solutions Hyderabad
+
+[+00:27:53] [92m[CHATBOT Q&A] Q: What type of logistics operations have you handled?[0m
+2026-12-23 15:58:03 [+00:27:53] - INFO - [CHATBOT Q&A] Q: What type of logistics operations have you handled?
+
+[+00:27:53] [92m[CHATBOT Q&A] A: Supply Chain Management[0m
+2026-12-23 15:58:03 [+00:27:53] - INFO - [CHATBOT Q&A] A: Supply Chain Management
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:58:06 [+00:27:56] - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-23 15:58:06,141 - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-23 15:58:06 [+00:27:56] - WARNING - Save button disappeared before clicking at step 1.
+
+1798021686160	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021689203	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021689219	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021689232	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 15:58:09 [+00:27:59] - INFO - ⚡ FORCE-APPLY progress: 12/30 in-portal applications completed.
+
+2026-12-23 15:58:09 [+00:27:59] - INFO - ✅ Submission successful (applied-internal). [Page 3/150 - 2.0%]
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:27:59]   APPLIED (applied-internal) #12: 'Supply Chain Executive' @ 'Ramky Sustainability Solutions Hyderabad'
+2026-12-23 15:58:09 [+00:27:59] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 3/150 - 2.0%]: Supply Chain Executive
+
+2026-12-23 15:58:09 [+00:27:59] - INFO - 
+
+2026-12-23 15:58:09 [+00:27:59] - INFO - [Page 3/150 - 2.0%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-consultant-engineer-clifyx-technology-bengaluru-5-to-10-years-181226504752
+
+2026-12-23 15:58:09 [+00:27:59] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-consultant-engineer-clifyx-technology-bengaluru-5-to-10-years-181226504752
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:58:09 [+00:27:59] - INFO - Human pace: waiting 86s before the next job (after an application)
+
+[+00:29:38] JOB: 'Supply Chain Consultant / Engineer' @ 'Clifyx Technology'
+2026-12-23 15:59:48 [+00:29:38] - INFO - ⚡ FORCE-APPLY [13/30]: bypassing suitability/match for 'Supply Chain Consultant / Engineer' at 'Clifyx Technology'.
+
+[+00:29:38]   FORCE-APPLY [13/30]
+1798021788775	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 15:59:48 [+00:29:38] - INFO - 🔗 COMPANY-SITE ONLY [Page 3/150 - 2.0%]: No in-portal Apply for 'Supply Chain Consultant / Engineer'. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:29:38]   COMPANY-SITE ONLY — skipped
+2026-12-23 15:59:48 [+00:29:38] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Supply Chain Consultant / Engineer
+
+2026-12-23 15:59:48 [+00:29:38] - INFO - [Page 3/150 - 2.0%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-consultant-engineer-clifyx-technology-mumbai-4-to-9-years-181226502896
+
+2026-12-23 15:59:48 [+00:29:38] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-consultant-engineer-clifyx-technology-mumbai-4-to-9-years-181226502896
+
+[+00:29:49] JOB: 'Supply Chain Consultant / Engineer' @ 'Clifyx Technology'
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:59:59 [+00:29:49] - INFO - ⚡ FORCE-APPLY [13/30]: bypassing suitability/match for 'Supply Chain Consultant / Engineer' at 'Clifyx Technology'.
+
+[+00:29:49]   FORCE-APPLY [13/30]
+1798021799266	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 15:59:59 [+00:29:49] - INFO - 🔗 COMPANY-SITE ONLY [Page 3/150 - 2.0%]: No in-portal Apply for 'Supply Chain Consultant / Engineer'. Skipping.
+
+[+00:29:49]   COMPANY-SITE ONLY — skipped
+2026-12-23 15:59:59 [+00:29:49] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Supply Chain Consultant / Engineer
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 15:59:59 [+00:29:49] - INFO - [Page 3/150 - 2.0%] Navigating to job: https://www.naukri.com/job-listings-senior-supply-chain-analyst-transportation-infosun-technology-mumbai-5-to-8-years-151226024265
+
+2026-12-23 15:59:59 [+00:29:49] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-senior-supply-chain-analyst-transportation-infosun-technology-mumbai-5-to-8-years-151226024265
+
+[+00:29:57] JOB: 'Senior Supply chain Analyst - Transportation' @ 'Infosun Technology'
+2026-12-23 16:00:07 [+00:29:57] - INFO - ⚡ FORCE-APPLY [13/30]: bypassing suitability/match for 'Senior Supply chain Analyst - Transportation' at 'Infosun Technology'.
+
+[+00:29:57]   FORCE-APPLY [13/30]
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:00:07 [+00:29:57] - INFO - Found Apply Button: 'Apply'
+
+2026-12-23 16:00:07 [+00:29:57] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Senior Supply chain Analyst - Transportation
+
+2026-12-23 16:00:10 [+00:30:00] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-23 16:00:10 [+00:30:00] - INFO - Processing chatbot step 1...
+
+2026-12-23 16:00:10 [+00:30:00] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Senior Supply chain Analyst - Transportation
+
+1798021810663	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021810666	RemoteAgent	WARN	PollPromise timed out after 0 ms
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:00:14 [+00:30:04] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 16:00:14 [+00:30:04] - INFO - AI Answer for 'How many years of experience do you have in Supply...': 25
+
+[+00:30:04] [92m[CHATBOT Q&A] Job: Senior Supply chain Analyst - Transportation @ Infosun Technology[0m
+2026-12-23 16:00:14 [+00:30:04] - INFO - [CHATBOT Q&A] Job: Senior Supply chain Analyst - Transportation @ Infosun Technology
+
+[+00:30:04] [92m[CHATBOT Q&A] Q: How many years of experience do you have in Supply Chain Management?[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:00:14 [+00:30:04] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Supply Chain Management?
+
+[+00:30:04] [92m[CHATBOT Q&A] A: 25[0m
+2026-12-23 16:00:14 [+00:30:04] - INFO - [CHATBOT Q&A] A: 25
+
+2026-12-23 16:00:15 [+00:30:05] - INFO - On-screen chatbot answer typed: '25'
+
+2026-12-23 16:00:15 [+00:30:05] - INFO - PAUSING 4s so answer is visible before Save/Next...
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:00:15 [+00:30:05] - INFO - 🔊 VERBAL AUDIO ALERT: Answer filled on screen: 25
+
+2026-12-23 16:00:19 [+00:30:09] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+2026-12-23 16:00:19 [+00:30:09] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 16:00:20 [+00:30:10] - INFO - Clicked chip/option: Network Optimization
+
+[+00:30:10] [92m[CHATBOT Q&A] Job: Senior Supply chain Analyst - Transportation @ Infosun Technology[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:00:20 [+00:30:10] - INFO - [CHATBOT Q&A] Job: Senior Supply chain Analyst - Transportation @ Infosun Technology
+
+[+00:30:10] [92m[CHATBOT Q&A] Q: How many years of experience do you have in Supply Chain Management?[0m
+2026-12-23 16:00:20 [+00:30:10] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Supply Chain Management?
+
+[+00:30:10] [92m[CHATBOT Q&A] A: Network Optimization[0m
+2026-12-23 16:00:20 [+00:30:10] - INFO - [CHATBOT Q&A] A: Network Optimization
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:00:23 [+00:30:13] - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-23 16:00:23,359 - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-23 16:00:23 [+00:30:13] - WARNING - Save button disappeared before clicking at step 1.
+
+1798021823374	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021826425	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021826439	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021826452	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:00:26 [+00:30:16] - INFO - ⚡ FORCE-APPLY progress: 13/30 in-portal applications completed.
+
+2026-12-23 16:00:26 [+00:30:16] - INFO - ✅ Submission successful (applied-internal). [Page 3/150 - 2.0%]
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:30:16]   APPLIED (applied-internal) #13: 'Senior Supply chain Analyst - Transportation' @ 'Infosun Technology'
+2026-12-23 16:00:26 [+00:30:16] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 3/150 - 2.0%]: Senior Supply chain Analyst - Transportation
+
+2026-12-23 16:00:26 [+00:30:16] - INFO - Already applied to job ID 041226501245 / URL https://www.naukri.com/job-listings-analyst-iflowtech-solutions-private-limited-bengaluru-6-to-10-years-041226501245. Skipping.
+
+2026-12-23 16:00:26 [+00:30:16] - INFO - [Page 3/150 - 2.0%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-executive-super-scholar-mumbai-2-to-8-years-091226501537
+
+2026-12-23 16:00:26 [+00:30:16] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-executive-super-scholar-mumbai-2-to-8-years-091226501537
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:00:26 [+00:30:16] - INFO - Human pace: waiting 111s before the next job (after an application)
+
+[+00:32:22] JOB: 'Supply Chain Executive' @ 'Super Scholar'
+2026-12-23 16:02:32 [+00:32:22] - INFO - ⚡ FORCE-APPLY [14/30]: bypassing suitability/match for 'Supply Chain Executive' at 'Super Scholar'.
+
+[+00:32:22]   FORCE-APPLY [14/30]
+1798021952270	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:02:32 [+00:32:22] - INFO - 🔗 COMPANY-SITE ONLY [Page 3/150 - 2.0%]: No in-portal Apply for 'Supply Chain Executive'. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:32:22]   COMPANY-SITE ONLY — skipped
+2026-12-23 16:02:32 [+00:32:22] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Supply Chain Executive
+
+2026-12-23 16:02:32 [+00:32:22] - INFO - [Page 3/150 - 2.0%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-manager-genpact-bengaluru-10-to-20-years-221226016842
+
+2026-12-23 16:02:32 [+00:32:22] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-manager-genpact-bengaluru-10-to-20-years-221226016842
+
+[+00:32:37] JOB: 'Supply Chain Manager' @ 'Genpact'
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:02:47 [+00:32:37] - INFO - ⚡ FORCE-APPLY [14/30]: bypassing suitability/match for 'Supply Chain Manager' at 'Genpact'.
+
+[+00:32:37]   FORCE-APPLY [14/30]
+2026-12-23 16:02:47 [+00:32:37] - INFO - Found Apply Button: 'Apply'
+
+2026-12-23 16:02:47 [+00:32:37] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Supply Chain Manager
+
+2026-12-23 16:02:50 [+00:32:40] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:02:50 [+00:32:40] - INFO - Processing chatbot step 1...
+
+2026-12-23 16:02:50 [+00:32:40] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Supply Chain Manager
+
+1798021970235	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021970238	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:02:53 [+00:32:43] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 16:02:53 [+00:32:43] - INFO - AI Answer for 'How many years of experience do you have in Supply...': 25
+
+[+00:32:43] [92m[CHATBOT Q&A] Job: Supply Chain Manager @ Genpact[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:02:53 [+00:32:43] - INFO - [CHATBOT Q&A] Job: Supply Chain Manager @ Genpact
+
+[+00:32:43] [92m[CHATBOT Q&A] Q: How many years of experience do you have in Supply Chain Management?[0m
+2026-12-23 16:02:53 [+00:32:43] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Supply Chain Management?
+
+[+00:32:43] [92m[CHATBOT Q&A] A: 25[0m
+2026-12-23 16:02:53 [+00:32:43] - INFO - [CHATBOT Q&A] A: 25
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:02:54 [+00:32:44] - INFO - On-screen chatbot answer typed: '25'
+
+2026-12-23 16:02:54 [+00:32:44] - INFO - PAUSING 4s so answer is visible before Save/Next...
+
+2026-12-23 16:02:54 [+00:32:44] - INFO - 🔊 VERBAL AUDIO ALERT: Answer filled on screen: 25
+
+2026-12-23 16:02:58 [+00:32:48] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+2026-12-23 16:02:58 [+00:32:48] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:02:59 [+00:32:48] - INFO - Clicked chip/option: Supply Chain
+
+[+00:32:48] [92m[CHATBOT Q&A] Job: Supply Chain Manager @ Genpact[0m
+2026-12-23 16:02:59 [+00:32:48] - INFO - [CHATBOT Q&A] Job: Supply Chain Manager @ Genpact
+
+[+00:32:48] [92m[CHATBOT Q&A] Q: How many years of experience do you have in Supply Chain Management?[0m
+2026-12-23 16:02:59 [+00:32:48] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Supply Chain Management?
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:32:48] [92m[CHATBOT Q&A] A: Supply Chain[0m
+2026-12-23 16:02:59 [+00:32:48] - INFO - [CHATBOT Q&A] A: Supply Chain
+
+2026-12-23 16:03:02 [+00:32:52] - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-23 16:03:02,057 - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-23 16:03:02 [+00:32:52] - WARNING - Save button disappeared before clicking at step 1.
+
+1798021982072	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021985104	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021985117	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798021985131	RemoteAgent	WARN	PollPromise timed out after 0 ms
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:03:05 [+00:32:55] - INFO - ⚡ FORCE-APPLY progress: 14/30 in-portal applications completed.
+
+2026-12-23 16:03:05 [+00:32:55] - INFO - ✅ Submission successful (applied-internal). [Page 3/150 - 2.0%]
+
+[+00:32:55]   APPLIED (applied-internal) #14: 'Supply Chain Manager' @ 'Genpact'
+2026-12-23 16:03:05 [+00:32:55] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 3/150 - 2.0%]: Supply Chain Manager
+
+2026-12-23 16:03:05 [+00:32:55] - INFO - 
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:03:05 [+00:32:55] - INFO - Already applied to job ID 020426508467 / URL https://www.naukri.com/job-listings-sr-supply-chain-analyst-orbit-skyline-inc-mohali-1-to-4-years-020426508467. Skipping.
+
+2026-12-23 16:03:05 [+00:32:55] - INFO - Already applied to job ID 101226503963 / URL https://www.naukri.com/job-listings-sc-digitalization-analyst-mccormick-gurugram-7-to-12-years-101226503963. Skipping.
+
+2026-12-23 16:03:05 [+00:32:55] - INFO - [Page 3/150 - 2.0%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-executive-adjavis-venture-ahmedabad-3-to-8-years-101226017452
+
+2026-12-23 16:03:05 [+00:32:55] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-executive-adjavis-venture-ahmedabad-3-to-8-years-101226017452
+
+2026-12-23 16:03:05 [+00:32:55] - INFO - Human pace: waiting 84s before the next job (after an application)
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:34:34] JOB: 'Supply Chain Executive' @ 'Adjavis Venture'
+2026-12-23 16:04:44 [+00:34:34] - INFO - ⚡ FORCE-APPLY [15/30]: bypassing suitability/match for 'Supply Chain Executive' at 'Adjavis Venture'.
+
+[+00:34:34]   FORCE-APPLY [15/30]
+2026-12-23 16:04:44 [+00:34:34] - INFO - Found Apply Button: 'Apply'
+
+2026-12-23 16:04:44 [+00:34:34] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Supply Chain Executive
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:04:47 [+00:34:37] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-23 16:04:47 [+00:34:37] - INFO - Processing chatbot step 1...
+
+2026-12-23 16:04:47 [+00:34:37] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Supply Chain Executive
+
+1798022087770	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798022087773	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:04:51 [+00:34:41] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 16:04:51 [+00:34:41] - INFO - AI Answer for 'How many years of experience do you have in Supply...': 25
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:34:41] [92m[CHATBOT Q&A] Job: Supply Chain Executive @ Adjavis Venture[0m
+2026-12-23 16:04:51 [+00:34:41] - INFO - [CHATBOT Q&A] Job: Supply Chain Executive @ Adjavis Venture
+
+[+00:34:41] [92m[CHATBOT Q&A] Q: How many years of experience do you have in Supply Chain Management?[0m
+2026-12-23 16:04:51 [+00:34:41] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Supply Chain Management?
+
+[+00:34:41] [92m[CHATBOT Q&A] A: 25[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:04:51 [+00:34:41] - INFO - [CHATBOT Q&A] A: 25
+
+2026-12-23 16:04:51 [+00:34:41] - INFO - On-screen chatbot answer typed: '25'
+
+2026-12-23 16:04:51 [+00:34:41] - INFO - PAUSING 4s so answer is visible before Save/Next...
+
+2026-12-23 16:04:51 [+00:34:41] - INFO - 🔊 VERBAL AUDIO ALERT: Answer filled on screen: 25
+
+2026-12-23 16:04:55 [+00:34:45] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:04:56 [+00:34:46] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 16:04:56 [+00:34:46] - INFO - Clicked chip/option: Supply Chain Management
+
+[+00:34:46] [92m[CHATBOT Q&A] Job: Supply Chain Executive @ Adjavis Venture[0m
+2026-12-23 16:04:56 [+00:34:46] - INFO - [CHATBOT Q&A] Job: Supply Chain Executive @ Adjavis Venture
+
+[+00:34:46] [92m[CHATBOT Q&A] Q: How many years of experience do you have in Supply Chain Management?[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:04:56 [+00:34:46] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Supply Chain Management?
+
+[+00:34:46] [92m[CHATBOT Q&A] A: Supply Chain Management[0m
+2026-12-23 16:04:56 [+00:34:46] - INFO - [CHATBOT Q&A] A: Supply Chain Management
+
+2026-12-23 16:04:59 [+00:34:49] - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-23 16:04:59,353 - WARNING - Save button disappeared before clicking at step 1.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:04:59 [+00:34:49] - WARNING - Save button disappeared before clicking at step 1.
+
+1798022099371	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798022102414	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798022102429	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798022102442	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:05:02 [+00:34:52] - INFO - ⚡ FORCE-APPLY progress: 15/30 in-portal applications completed.
+
+2026-12-23 16:05:02 [+00:34:52] - INFO - ✅ Submission successful (applied-internal). [Page 3/150 - 2.0%]
+
+[+00:34:52]   APPLIED (applied-internal) #15: 'Supply Chain Executive' @ 'Adjavis Venture'
+2026-12-23 16:05:02 [+00:34:52] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 3/150 - 2.0%]: Supply Chain Executive
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:05:02 [+00:34:52] - INFO - [Page 3/150 - 2.0%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-manager-etg-world-zambia-7-to-12-years-081226028385
+
+2026-12-23 16:05:02 [+00:34:52] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-manager-etg-world-zambia-7-to-12-years-081226028385
+
+2026-12-23 16:05:02 [+00:34:52] - INFO - Human pace: waiting 103s before the next job (after an application)
+
+[+00:36:46] JOB: 'Supply Chain Manager' @ 'ETG World'
+2026-12-23 16:06:56 [+00:36:46] - INFO - ⚡ FORCE-APPLY [16/30]: bypassing suitability/match for 'Supply Chain Manager' at 'ETG World'.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:36:46]   FORCE-APPLY [16/30]
+2026-12-23 16:06:56 [+00:36:46] - INFO - Found Apply Button: 'Apply'
+
+2026-12-23 16:06:56 [+00:36:46] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Supply Chain Manager
+
+2026-12-23 16:06:59 [+00:36:49] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-23 16:06:59 [+00:36:49] - INFO - Processing chatbot step 1...
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:06:59 [+00:36:49] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Supply Chain Manager
+
+1798022219415	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798022219418	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:07:03 [+00:36:53] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 16:07:03 [+00:36:53] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 16:07:03 [+00:36:53] - INFO - AI Answer for 'This job location is for Zambia.Are you willing to...': Yes
+
+[+00:36:53] [92m[CHATBOT Q&A] Job: Supply Chain Manager @ ETG World[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:07:03 [+00:36:53] - INFO - [CHATBOT Q&A] Job: Supply Chain Manager @ ETG World
+
+[+00:36:53] [92m[CHATBOT Q&A] Q: This job location is for Zambia.Are you willing to relocate to Zambia[0m
+2026-12-23 16:07:03 [+00:36:53] - INFO - [CHATBOT Q&A] Q: This job location is for Zambia.Are you willing to relocate to Zambia
+
+[+00:36:53] [92m[CHATBOT Q&A] A: Yes[0m
+2026-12-23 16:07:03 [+00:36:53] - INFO - [CHATBOT Q&A] A: Yes
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:07:03 [+00:36:53] - INFO - Selected on-screen radio/checkbox answer (highlighted).
+
+2026-12-23 16:07:07 [+00:36:57] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+2026-12-23 16:07:08 [+00:36:58] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 16:07:08 [+00:36:58] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 16:07:09 [+00:36:59] - INFO - Clicked chip/option: supply Chain
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:36:59] [92m[CHATBOT Q&A] Job: Supply Chain Manager @ ETG World[0m
+2026-12-23 16:07:09 [+00:36:59] - INFO - [CHATBOT Q&A] Job: Supply Chain Manager @ ETG World
+
+[+00:36:59] [92m[CHATBOT Q&A] Q: This job location is for Zambia.Are you willing to relocate to Zambia[0m
+2026-12-23 16:07:09 [+00:36:59] - INFO - [CHATBOT Q&A] Q: This job location is for Zambia.Are you willing to relocate to Zambia
+
+[+00:36:59] [92m[CHATBOT Q&A] A: supply Chain[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:07:09 [+00:36:59] - INFO - [CHATBOT Q&A] A: supply Chain
+
+2026-12-23 16:07:12 [+00:37:02] - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-23 16:07:12,498 - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-23 16:07:12 [+00:37:02] - WARNING - Save button disappeared before clicking at step 1.
+
+1798022232507	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798022235536	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798022235555	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798022235578	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:07:15 [+00:37:05] - INFO - ⚡ FORCE-APPLY progress: 16/30 in-portal applications completed.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:07:15 [+00:37:05] - INFO - ✅ Submission successful (applied-internal). [Page 3/150 - 2.0%]
+
+[+00:37:05]   APPLIED (applied-internal) #16: 'Supply Chain Manager' @ 'ETG World'
+2026-12-23 16:07:15 [+00:37:05] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 3/150 - 2.0%]: Supply Chain Manager
+
+2026-12-23 16:07:15 [+00:37:05] - INFO - 
+
+2026-12-23 16:07:15 [+00:37:05] - INFO - Already applied to job ID 231126017989 / URL https://www.naukri.com/job-listings-manager-supply-chain-s-a-sun-pharmaceutical-industries-ltd-mumbai-10-to-15-years-231126017989. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:07:15 [+00:37:05] - INFO - Already applied to job ID 230726500934 / URL https://www.naukri.com/job-listings-supply-chain-manager-josmo-and-so-llp-panaji-5-to-10-years-230726500934. Skipping.
+
+2026-12-23 16:07:15 [+00:37:05] - INFO - Already applied to job ID 220626505574 / URL https://www.naukri.com/job-listings-supply-chain-executive-jbm-auto-limited-org-chengalpattu-3-to-6-years-220626505574. Skipping.
+
+2026-12-23 16:07:15 [+00:37:05] - INFO - [Page 3/150 - 2.0%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-analyst-indihire-consultants-hyderabad-2-to-7-years-071226031043
+
+2026-12-23 16:07:15 [+00:37:05] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-analyst-indihire-consultants-hyderabad-2-to-7-years-071226031043
+
+2026-12-23 16:07:15 [+00:37:05] - INFO - Human pace: waiting 69s before the next job (after an application)
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:38:21] JOB: 'Supply Chain Analyst' @ 'MNC Group'
+2026-12-23 16:08:31 [+00:38:21] - INFO - ⚡ FORCE-APPLY [17/30]: bypassing suitability/match for 'Supply Chain Analyst' at 'MNC Group'.
+
+[+00:38:21]   FORCE-APPLY [17/30]
+2026-12-23 16:08:31 [+00:38:21] - INFO - Found Apply Button: 'Apply'
+
+2026-12-23 16:08:31 [+00:38:21] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Supply Chain Analyst
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:08:36 [+00:38:26] - INFO - No chatbot questionnaire found - direct apply job.
+
+1798022316669	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798022319710	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798022319726	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798022319738	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:08:39 [+00:38:29] - INFO - ⚡ FORCE-APPLY progress: 17/30 in-portal applications completed.
+
+2026-12-23 16:08:39 [+00:38:29] - INFO - ✅ Submission successful (applied-internal). [Page 3/150 - 2.0%]
+
+[+00:38:29]   APPLIED (applied-internal) #17: 'Supply Chain Analyst' @ 'MNC Group'
+2026-12-23 16:08:39 [+00:38:29] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 3/150 - 2.0%]: Supply Chain Analyst
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:08:39 [+00:38:29] - INFO - Already applied to job ID 071226003640 / URL https://www.naukri.com/job-listings-recall-supply-chain-analyst-indihire-consultants-hyderabad-2-to-7-years-071226003640. Skipping.
+
+2026-12-23 16:08:39 [+00:38:29] - INFO - Already applied to job ID 150526501807 / URL https://www.naukri.com/job-listings-supply-chain-analyst-cummins-india-ltd-pune-5-to-8-years-150526501807. Skipping.
+
+2026-12-23 16:08:39 [+00:38:29] - INFO - PAGE COMPLETED: 'supply chain analyst' Page 3 (Page 3 of 10) done -> next cycle starts Page 26
+
+2026-12-23 16:08:39 [+00:38:29] - INFO - 
+    ============================================================
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:08:39 [+00:38:29] - INFO - 🔍 SEARCH COMBINATION [6/15]: 'supply chain analyst'
+
+2026-12-23 16:08:39 [+00:38:29] - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 4
+
+2026-12-23 16:08:39 [+00:38:29] - INFO - ============================================================
+
+[+00:38:29] SEARCH [6/15]: 'supply chain analyst' (page 4)
+2026-12-23 16:08:39 [+00:38:29] - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 4 for supply chain analyst
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:08:39 [+00:38:29] - INFO - 🌐 Navigating to Target Page 4: https://www.naukri.com/supply-chain-analyst-jobs-4?k=supply%20chain%20analyst
+
+2026-12-23 16:08:52 [+00:38:42] - INFO - Confirmed UI Page: Page 4 (matches DB)
+
+2026-12-23 16:08:52 [+00:38:42] - INFO - Combination 'supply chain analyst' - Page 4: Found 20 total job cards.
+
+2026-12-23 16:08:52 [+00:38:42] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'SUPPLY CHAIN MANAGER' irrespective of suitability/match.
+
+2026-12-23 16:08:52 [+00:38:42] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Supply Chain Manager' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:08:52 [+00:38:42] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Manager- Production and Supply Chain' irrespective of suitability/match.
+
+2026-12-23 16:08:52 [+00:38:42] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Logistic & Supply chain manager' irrespective of suitability/match.
+
+2026-12-23 16:08:52 [+00:38:42] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Supply Chain Executive (Sustainability)' irrespective of suitability/match.
+
+2026-12-23 16:08:52 [+00:38:42] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'SUPPLY CHAIN MANAGER' irrespective of suitability/match.
+
+2026-12-23 16:08:52 [+00:38:42] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Warehousing Analyst' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:08:52 [+00:38:42] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Supply Chain Manager' irrespective of suitability/match.
+
+2026-12-23 16:08:52 [+00:38:42] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Supply Chain Executive' irrespective of suitability/match.
+
+2026-12-23 16:08:52 [+00:38:42] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Supply Chain Manager - Data Center' irrespective of suitability/match.
+
+2026-12-23 16:08:52 [+00:38:42] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Supply Chain Executive' irrespective of suitability/match.
+
+2026-12-23 16:08:52 [+00:38:42] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Supply Chain Manager - Data Center' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:08:52 [+00:38:42] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Supply Chain Executive' irrespective of suitability/match.
+
+2026-12-23 16:08:52 [+00:38:42] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Supply Chain Executive' irrespective of suitability/match.
+
+2026-12-23 16:08:52 [+00:38:42] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Supply Chain Manager' irrespective of suitability/match.
+
+2026-12-23 16:08:52 [+00:38:42] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Manager II , Supply Chain' irrespective of suitability/match.
+
+2026-12-23 16:08:52 [+00:38:42] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Supply Chain Operations Senior Analyst' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:08:52 [+00:38:42] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'NPI Supply Manager' irrespective of suitability/match.
+
+2026-12-23 16:08:52 [+00:38:42] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Supply Chain Manager' irrespective of suitability/match.
+
+2026-12-23 16:08:52 [+00:38:42] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Supply Chain Executive' irrespective of suitability/match.
+
+2026-12-23 16:08:52 [+00:38:42] - INFO - Combination 'supply chain analyst' - Page 4: Extracted 20 suitable job URLs to process.
+
+2026-12-23 16:08:52 [+00:38:42] - INFO - 💾 Naukri Pagination: Page 26 processed for 'supply-chain-analyst' -> Next run will start on Page 27
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:08:52 [+00:38:42] - INFO - 📄 PAGE ADVANCED EARLY: 'supply chain analyst' Page 4 -> next cycle Page 27
+
+2026-12-23 16:08:52 [+00:38:42] - INFO - [Page 4/150 - 2.7%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-manager-woodfield-systems-international-pvt-ltd-thane-5-to-7-years-161226500543
+
+2026-12-23 16:08:52 [+00:38:42] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-manager-woodfield-systems-international-pvt-ltd-thane-5-to-7-years-161226500543
+
+2026-12-23 16:08:52 [+00:38:42] - INFO - Human pace: waiting 98s before the next job (after an application)
+
+[+00:40:29] JOB: 'SUPPLY CHAIN MANAGER' @ 'Woodfield Systems International'
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:10:39 [+00:40:29] - INFO - ⚡ FORCE-APPLY [18/30]: bypassing suitability/match for 'SUPPLY CHAIN MANAGER' at 'Woodfield Systems International'.
+
+[+00:40:29]   FORCE-APPLY [18/30]
+1798022440050	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:10:40 [+00:40:30] - INFO - 🔗 COMPANY-SITE ONLY [Page 4/150 - 2.7%]: No in-portal Apply for 'SUPPLY CHAIN MANAGER'. Skipping.
+
+[+00:40:30]   COMPANY-SITE ONLY — skipped
+2026-12-23 16:10:40 [+00:40:30] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: SUPPLY CHAIN MANAGER
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:10:40 [+00:40:30] - INFO - Already applied to job ID 290726501028 / URL https://www.naukri.com/job-listings-supply-chain-manager-johnson-matthey-india-pvt-ltd-bawal-5-to-10-years-290726501028. Skipping.
+
+2026-12-23 16:10:40 [+00:40:30] - INFO - Already applied to job ID 251126032958 / URL https://www.naukri.com/job-listings-manager-production-and-supply-chain-kores-pithampur-10-to-20-years-251126032958. Skipping.
+
+2026-12-23 16:10:40 [+00:40:30] - INFO - Already applied to job ID 241126027335 / URL https://www.naukri.com/job-listings-logistic-supply-chain-manager-greenwich-packaging-pvt-ltd-mumbai-5-to-10-years-241126027335. Skipping.
+
+2026-12-23 16:10:40 [+00:40:30] - INFO - Already applied to job ID 240726500334 / URL https://www.naukri.com/job-listings-supply-chain-executive-sustainability-baumer-technologies-india-private-limited-vapi-3-to-8-years-240726500334. Skipping.
+
+2026-12-23 16:10:40 [+00:40:30] - INFO - Already applied to job ID 230926503690 / URL https://www.naukri.com/job-listings-supply-chain-manager-ks-bakers-pvt-ltd-hyderabad-1-to-5-years-230926503690. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:10:40 [+00:40:30] - INFO - Already applied to job ID 211126503857 / URL https://www.naukri.com/job-listings-warehousing-analyst-vertiv-group-corp-pune-2-to-5-years-211126503857. Skipping.
+
+2026-12-23 16:10:40 [+00:40:30] - INFO - Already applied to job ID 110417501167 / URL https://www.naukri.com/job-listings-supply-chain-manager-right-step-consulting-private-limited-delhi-gurgaon-6-to-10-years-110417501167. Skipping.
+
+2026-12-23 16:10:40 [+00:40:30] - INFO - Already applied to job ID 041226502615 / URL https://www.naukri.com/job-listings-supply-chain-executive-safex-fire-services-ltd-mumbai-1-to-4-years-041226502615. Skipping.
+
+2026-12-23 16:10:40 [+00:40:30] - INFO - Already applied to job ID 310326501526 / URL https://www.naukri.com/job-listings-supply-chain-manager-data-center-neevcloud-indore-5-to-10-years-310326501526. Skipping.
+
+2026-12-23 16:10:40 [+00:40:30] - INFO - Already applied to job ID 220626505497 / URL https://www.naukri.com/job-listings-supply-chain-executive-delhivery-limited-new-delhi-1-to-4-years-220626505497. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:10:40 [+00:40:30] - INFO - Already applied to job ID 200826503571 / URL https://www.naukri.com/job-listings-supply-chain-manager-data-center-rackbank-datacenters-pvt-ltd-indore-6-to-11-years-200826503571. Skipping.
+
+2026-12-23 16:10:40 [+00:40:30] - INFO - Already applied to job ID 191026502552 / URL https://www.naukri.com/job-listings-supply-chain-executive-dss-imagetech-pvt-ltd-new-delhi-2-to-3-years-191026502552. Skipping.
+
+2026-12-23 16:10:40 [+00:40:30] - INFO - Already applied to job ID 141026506799 / URL https://www.naukri.com/job-listings-supply-chain-executive-solarium-green-energy-ahmedabad-1-to-6-years-141026506799. Skipping.
+
+2026-12-23 16:10:40 [+00:40:30] - INFO - Already applied to job ID 140926500296 / URL https://www.naukri.com/job-listings-supply-chain-manager-cummins-india-ltd-pune-5-to-7-years-140926500296. Skipping.
+
+2026-12-23 16:10:40 [+00:40:30] - INFO - Already applied to job ID 131026502074 / URL https://www.naukri.com/job-listings-manager-ii-supply-chain-regal-rexnord-hyderabad-3-to-5-years-131026502074. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:10:40 [+00:40:30] - INFO - [Page 4/150 - 2.7%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-operations-senior-analyst-accenture-solutions-pvt-ltd-bengaluru-5-to-8-years-221226915759
+
+2026-12-23 16:10:40 [+00:40:30] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-operations-senior-analyst-accenture-solutions-pvt-ltd-bengaluru-5-to-8-years-221226915759
+
+[+00:40:42] JOB: 'Supply Chain Operations Senior Analyst' @ 'Accenture'
+2026-12-23 16:10:52 [+00:40:42] - INFO - ⚡ FORCE-APPLY [18/30]: bypassing suitability/match for 'Supply Chain Operations Senior Analyst' at 'Accenture'.
+
+[+00:40:42]   FORCE-APPLY [18/30]
+1798022452122	RemoteAgent	WARN	PollPromise timed out after 0 ms
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:10:52 [+00:40:42] - INFO - 🔗 COMPANY-SITE ONLY [Page 4/150 - 2.7%]: No in-portal Apply for 'Supply Chain Operations Senior Analyst'. Skipping.
+
+[+00:40:42]   COMPANY-SITE ONLY — skipped
+2026-12-23 16:10:52 [+00:40:42] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Supply Chain Operations Senior Analyst
+
+2026-12-23 16:10:52 [+00:40:42] - INFO - [Page 4/150 - 2.7%] Navigating to job: https://www.naukri.com/job-listings-npi-supply-manager-applied-materials-india-private-limited-bengaluru-1-to-6-years-171226929062
+
+2026-12-23 16:10:52 [+00:40:42] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-npi-supply-manager-applied-materials-india-private-limited-bengaluru-1-to-6-years-171226929062
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:40:53] JOB: 'NPI Supply Manager' @ 'Applied Materials'
+2026-12-23 16:11:03 [+00:40:53] - INFO - ⚡ FORCE-APPLY [18/30]: bypassing suitability/match for 'NPI Supply Manager' at 'Applied Materials'.
+
+[+00:40:53]   FORCE-APPLY [18/30]
+1798022463124	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:11:03 [+00:40:53] - INFO - 🔗 COMPANY-SITE ONLY [Page 4/150 - 2.7%]: No in-portal Apply for 'NPI Supply Manager'. Skipping.
+
+[+00:40:53]   COMPANY-SITE ONLY — skipped
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:11:03 [+00:40:53] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: NPI Supply Manager
+
+2026-12-23 16:11:03 [+00:40:53] - INFO - Already applied to job ID 251126010264 / URL https://www.naukri.com/job-listings-supply-chain-manager-trigent-software-mumbai-all-areas-2-to-4-years-251126010264. Skipping.
+
+2026-12-23 16:11:03 [+00:40:53] - INFO - Already applied to job ID 171126506850 / URL https://www.naukri.com/job-listings-supply-chain-executive-kataria-automobiles-pvt-ltd-chandkheda-ahmedabad-1-to-5-years-171126506850. Skipping.
+
+2026-12-23 16:11:03 [+00:40:53] - INFO - PAGE COMPLETED: 'supply chain analyst' Page 4 (Page 4 of 10) done -> next cycle starts Page 27
+
+2026-12-23 16:11:03 [+00:40:53] - INFO - 
+###############  NAUKRI-GOMATHY-CHROME  ###############
+    ============================================================
+
+2026-12-23 16:11:03 [+00:40:53] - INFO - 🔍 SEARCH COMBINATION [6/15]: 'supply chain analyst'
+
+2026-12-23 16:11:03 [+00:40:53] - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 5
+
+2026-12-23 16:11:03 [+00:40:53] - INFO - ============================================================
+
+[+00:40:53] SEARCH [6/15]: 'supply chain analyst' (page 5)
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:11:03 [+00:40:53] - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 5 for supply chain analyst
+
+2026-12-23 16:11:03 [+00:40:53] - INFO - 🌐 Navigating to Target Page 5: https://www.naukri.com/supply-chain-analyst-jobs-5?k=supply%20chain%20analyst
+
+2026-12-23 16:11:12 [+00:41:02] - INFO - Confirmed UI Page: Page 5 (matches DB)
+
+2026-12-23 16:11:12 [+00:41:02] - INFO - Combination 'supply chain analyst' - Page 5: Found 20 total job cards.
+
+2026-12-23 16:11:12 [+00:41:02] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Supply Chain Manager' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:11:12 [+00:41:02] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Supply Chain Executive' irrespective of suitability/match.
+
+2026-12-23 16:11:12 [+00:41:02] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Supply Chain Executive' irrespective of suitability/match.
+
+2026-12-23 16:11:12 [+00:41:02] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Supply Chain Executive' irrespective of suitability/match.
+
+2026-12-23 16:11:12 [+00:41:02] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'MRP/Supply chain consultant' irrespective of suitability/match.
+
+2026-12-23 16:11:12 [+00:41:02] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Supply Chain Manager - Electronic Manufacturing Services / SMT' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:11:12 [+00:41:02] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Supply chain marketing manager' irrespective of suitability/match.
+
+2026-12-23 16:11:12 [+00:41:02] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Supply Chain Executive (Sustainability)' irrespective of suitability/match.
+
+2026-12-23 16:11:12 [+00:41:02] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Supply Chain Executive (Sustainability)' irrespective of suitability/match.
+
+2026-12-23 16:11:12 [+00:41:02] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Supply Chain Executive' irrespective of suitability/match.
+
+2026-12-23 16:11:12 [+00:41:02] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Manager (Supply Chain)' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:11:12 [+00:41:02] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Supply and chain manager' irrespective of suitability/match.
+
+2026-12-23 16:11:12 [+00:41:02] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Supply Chain Manager' irrespective of suitability/match.
+
+2026-12-23 16:11:12 [+00:41:02] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Supply chain Manager' irrespective of suitability/match.
+
+2026-12-23 16:11:12 [+00:41:02] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Analytics Engineer Supply Chain' irrespective of suitability/match.
+
+2026-12-23 16:11:12 [+00:41:02] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Supply Chain Manager' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:11:13 [+00:41:02] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Supply Chain Executive' irrespective of suitability/match.
+
+2026-12-23 16:11:13 [+00:41:03] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Supply Chain Operations Senior Analyst' irrespective of suitability/match.
+
+2026-12-23 16:11:13 [+00:41:03] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Supply Chain Operations Analyst' irrespective of suitability/match.
+
+2026-12-23 16:11:13 [+00:41:03] - INFO - ⚡ FORCE-APPLY QUEUE [17/30 in-portal done]: keeping 'Supply Chain Operations Analyst' irrespective of suitability/match.
+
+2026-12-23 16:11:13 [+00:41:03] - INFO - Combination 'supply chain analyst' - Page 5: Extracted 20 suitable job URLs to process.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:11:13 [+00:41:03] - INFO - 💾 Naukri Pagination: Page 27 processed for 'supply-chain-analyst' -> Next run will start on Page 28
+
+2026-12-23 16:11:13 [+00:41:03] - INFO - 📄 PAGE ADVANCED EARLY: 'supply chain analyst' Page 5 -> next cycle Page 28
+
+2026-12-23 16:11:13 [+00:41:03] - INFO - Already applied to job ID 251126010264 / URL https://www.naukri.com/job-listings-supply-chain-manager-trigent-software-mumbai-all-areas-2-to-4-years-251126010264. Skipping.
+
+2026-12-23 16:11:13 [+00:41:03] - INFO - Already applied to job ID 171126506850 / URL https://www.naukri.com/job-listings-supply-chain-executive-kataria-automobiles-pvt-ltd-chandkheda-ahmedabad-1-to-5-years-171126506850. Skipping.
+
+2026-12-23 16:11:13 [+00:41:03] - INFO - [Page 5/150 - 3.3%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-executive-vidya-consultant-career-counseling-raipur-5-to-6-years-151226027987
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:11:13 [+00:41:03] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-executive-vidya-consultant-career-counseling-raipur-5-to-6-years-151226027987
+
+[+00:41:14] JOB: 'Supply Chain Executive' @ 'Vidya Job Consultant & Career Counseling'
+2026-12-23 16:11:24 [+00:41:14] - INFO - ⚡ FORCE-APPLY [18/30]: bypassing suitability/match for 'Supply Chain Executive' at 'Vidya Job Consultant & Career Counseling'.
+
+[+00:41:14]   FORCE-APPLY [18/30]
+2026-12-23 16:11:24 [+00:41:14] - INFO - Found Apply Button: 'Apply'
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:11:24 [+00:41:14] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Supply Chain Executive
+
+2026-12-23 16:11:27 [+00:41:17] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-23 16:11:27 [+00:41:17] - INFO - Processing chatbot step 1...
+
+2026-12-23 16:11:27 [+00:41:17] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Supply Chain Executive
+
+1798022487990	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798022487992	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:11:31 [+00:41:21] - INFO - AI Answer for 'What type of logistics operations have you handled...': Supply Chain Management
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:41:21] [92m[CHATBOT Q&A] Job: Supply Chain Executive @ Vidya Job Consultant & Career Counseling[0m
+2026-12-23 16:11:31 [+00:41:21] - INFO - [CHATBOT Q&A] Job: Supply Chain Executive @ Vidya Job Consultant & Career Counseling
+
+[+00:41:21] [92m[CHATBOT Q&A] Q: What type of logistics operations have you handled?[0m
+2026-12-23 16:11:31 [+00:41:21] - INFO - [CHATBOT Q&A] Q: What type of logistics operations have you handled?
+
+[+00:41:21] [92m[CHATBOT Q&A] A: Supply Chain Management[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:11:31 [+00:41:21] - INFO - [CHATBOT Q&A] A: Supply Chain Management
+
+2026-12-23 16:11:31 [+00:41:21] - INFO - Selected on-screen radio/checkbox answer (highlighted).
+
+2026-12-23 16:11:35 [+00:41:25] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+2026-12-23 16:11:35 [+00:41:25] - INFO - Clicked chip/option: Supply Chain Management
+
+[+00:41:25] [92m[CHATBOT Q&A] Job: Supply Chain Executive @ Vidya Job Consultant & Career Counseling[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:11:35 [+00:41:25] - INFO - [CHATBOT Q&A] Job: Supply Chain Executive @ Vidya Job Consultant & Career Counseling
+
+[+00:41:25] [92m[CHATBOT Q&A] Q: What type of logistics operations have you handled?[0m
+2026-12-23 16:11:35 [+00:41:25] - INFO - [CHATBOT Q&A] Q: What type of logistics operations have you handled?
+
+[+00:41:25] [92m[CHATBOT Q&A] A: Supply Chain Management[0m
+2026-12-23 16:11:35 [+00:41:25] - INFO - [CHATBOT Q&A] A: Supply Chain Management
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:11:38 [+00:41:28] - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-23 16:11:38,277 - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-23 16:11:38 [+00:41:28] - WARNING - Save button disappeared before clicking at step 1.
+
+1798022498294	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798022501326	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798022501344	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798022501357	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:11:41 [+00:41:31] - INFO - ⚡ FORCE-APPLY progress: 18/30 in-portal applications completed.
+
+2026-12-23 16:11:41 [+00:41:31] - INFO - ✅ Submission successful (applied-internal). [Page 5/150 - 3.3%]
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:41:31]   APPLIED (applied-internal) #18: 'Supply Chain Executive' @ 'Vidya Job Consultant & Career Counseling'
+2026-12-23 16:11:41 [+00:41:31] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 5/150 - 3.3%]: Supply Chain Executive
+
+2026-12-23 16:11:41 [+00:41:31] - INFO - 
+
+2026-12-23 16:11:41 [+00:41:31] - INFO - Already applied to job ID 210926500966 / URL https://www.naukri.com/job-listings-supply-chain-executive-impact-hr-n-km-solutions-nashik-3-to-7-years-210926500966. Skipping.
+
+2026-12-23 16:11:41 [+00:41:31] - INFO - Already applied to job ID 250226503845 / URL https://www.naukri.com/job-listings-mrp-supply-chain-consultant-logicplanet-it-services-new-delhi-3-to-6-years-250226503845. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:11:41 [+00:41:31] - INFO - Already applied to job ID 230625501504 / URL https://www.naukri.com/job-listings-supply-chain-manager-electronic-manufacturing-services-smt-bpsp-hr-solutions-hyderabad-5-to-9-years-230625501504. Skipping.
+
+2026-12-23 16:11:41 [+00:41:31] - INFO - Already applied to job ID 200226500024 / URL https://www.naukri.com/job-listings-supply-chain-marketing-manager-precision-auto-fasteners-kanda-5-to-10-years-200226500024. Skipping.
+
+2026-12-23 16:11:41 [+00:41:31] - INFO - Already applied to job ID 150926505490 / URL https://www.naukri.com/job-listings-supply-chain-executive-sustainability-lmw-limited-foundry-division-coimbatore-5-to-10-years-150926505490. Skipping.
+
+2026-12-23 16:11:41 [+00:41:31] - INFO - Already applied to job ID 130726504766 / URL https://www.naukri.com/job-listings-supply-chain-executive-sustainability-identifyplus-delivery-services-gurugram-3-to-6-years-130726504766. Skipping.
+
+2026-12-23 16:11:41 [+00:41:31] - INFO - Already applied to job ID 130726504715 / URL https://www.naukri.com/job-listings-supply-chain-executive-ud-trucks-india-bengaluru-2-to-4-years-130726504715. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:11:41 [+00:41:31] - INFO - Already applied to job ID 130525501641 / URL https://www.naukri.com/job-listings-manager-supply-chain-pawan-precision-chhatrapati-sambhajinagar-3-to-8-years-130525501641. Skipping.
+
+2026-12-23 16:11:41 [+00:41:31] - INFO - Already applied to job ID 121125503627 / URL https://www.naukri.com/job-listings-supply-and-chain-manager-virtual-shipment-gurugram-3-to-7-years-121125503627. Skipping.
+
+2026-12-23 16:11:41 [+00:41:31] - INFO - Already applied to job ID 111023500014 / URL https://www.naukri.com/job-listings-supply-chain-manager-acme-services-bengaluru-4-to-9-years-111023500014. Skipping.
+
+2026-12-23 16:11:41 [+00:41:31] - INFO - Already applied to job ID 110722500838 / URL https://www.naukri.com/job-listings-supply-chain-manager-primohunt-corporate-noida-pune-15-to-20-years-110722500838. Skipping.
+
+2026-12-23 16:11:41 [+00:41:31] - INFO - Already applied to job ID 090726506226 / URL https://www.naukri.com/job-listings-analytics-engineer-supply-chain-apple-india-pvt-ltd-hyderabad-2-to-6-years-090726506226. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:11:41 [+00:41:31] - INFO - Already applied to job ID 090726503200 / URL https://www.naukri.com/job-listings-supply-chain-manager-achyutam-international-audit-amp-amp-amp-financial-services-hyderabad-2-to-4-years-090726503200. Skipping.
+
+2026-12-23 16:11:41 [+00:41:31] - INFO - Already applied to job ID 020426500903 / URL https://www.naukri.com/job-listings-supply-chain-executive-avinash-cargo-pvt-ltd-cuddalore-1-to-5-years-020426500903. Skipping.
+
+2026-12-23 16:11:41 [+00:41:31] - INFO - [Page 5/150 - 3.3%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-operations-senior-analyst-accenture-solutions-pvt-ltd-bengaluru-5-to-8-years-231226912336
+
+2026-12-23 16:11:41 [+00:41:31] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-operations-senior-analyst-accenture-solutions-pvt-ltd-bengaluru-5-to-8-years-231226912336
+
+2026-12-23 16:11:41 [+00:41:31] - INFO - Human pace: waiting 105s before the next job (after an application)
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:43:25] JOB: 'Supply Chain Operations Senior Analyst' @ 'Accenture'
+2026-12-23 16:13:35 [+00:43:25] - INFO - ⚡ FORCE-APPLY [19/30]: bypassing suitability/match for 'Supply Chain Operations Senior Analyst' at 'Accenture'.
+
+[+00:43:25]   FORCE-APPLY [19/30]
+1798022615304	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:13:35 [+00:43:25] - INFO - 🔗 COMPANY-SITE ONLY [Page 5/150 - 3.3%]: No in-portal Apply for 'Supply Chain Operations Senior Analyst'. Skipping.
+
+[+00:43:25]   COMPANY-SITE ONLY — skipped
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:13:35 [+00:43:25] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Supply Chain Operations Senior Analyst
+
+2026-12-23 16:13:35 [+00:43:25] - INFO - [Page 5/150 - 3.3%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-operations-analyst-accenture-solutions-pvt-ltd-bengaluru-3-to-5-years-231226912321
+
+2026-12-23 16:13:35 [+00:43:25] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-operations-analyst-accenture-solutions-pvt-ltd-bengaluru-3-to-5-years-231226912321
+
+[+00:43:40] JOB: 'Supply Chain Operations Analyst' @ 'Accenture'
+2026-12-23 16:13:50 [+00:43:40] - INFO - ⚡ FORCE-APPLY [19/30]: bypassing suitability/match for 'Supply Chain Operations Analyst' at 'Accenture'.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:43:40]   FORCE-APPLY [19/30]
+1798022630396	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:13:50 [+00:43:40] - INFO - 🔗 COMPANY-SITE ONLY [Page 5/150 - 3.3%]: No in-portal Apply for 'Supply Chain Operations Analyst'. Skipping.
+
+[+00:43:40]   COMPANY-SITE ONLY — skipped
+2026-12-23 16:13:50 [+00:43:40] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Supply Chain Operations Analyst
+
+2026-12-23 16:13:50 [+00:43:40] - INFO - [Page 5/150 - 3.3%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-operations-analyst-accenture-solutions-pvt-ltd-bengaluru-3-to-5-years-231226912312
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:13:50 [+00:43:40] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-operations-analyst-accenture-solutions-pvt-ltd-bengaluru-3-to-5-years-231226912312
+
+[+00:43:53] JOB: 'Supply Chain Operations Analyst' @ 'Accenture'
+2026-12-23 16:14:03 [+00:43:53] - INFO - ⚡ FORCE-APPLY [19/30]: bypassing suitability/match for 'Supply Chain Operations Analyst' at 'Accenture'.
+
+[+00:43:53]   FORCE-APPLY [19/30]
+1798022643439	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:14:03 [+00:43:53] - INFO - 🔗 COMPANY-SITE ONLY [Page 5/150 - 3.3%]: No in-portal Apply for 'Supply Chain Operations Analyst'. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:43:53]   COMPANY-SITE ONLY — skipped
+2026-12-23 16:14:03 [+00:43:53] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Supply Chain Operations Analyst
+
+2026-12-23 16:14:03 [+00:43:53] - INFO - PAGE COMPLETED: 'supply chain analyst' Page 5 (Page 5 of 10) done -> next cycle starts Page 28
+
+2026-12-23 16:14:03 [+00:43:53] - INFO - 
+    ============================================================
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:14:03 [+00:43:53] - INFO - 🔍 SEARCH COMBINATION [6/15]: 'supply chain analyst'
+
+2026-12-23 16:14:03 [+00:43:53] - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 6
+
+2026-12-23 16:14:03 [+00:43:53] - INFO - ============================================================
+
+[+00:43:53] SEARCH [6/15]: 'supply chain analyst' (page 6)
+2026-12-23 16:14:03 [+00:43:53] - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 6 for supply chain analyst
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:14:03 [+00:43:53] - INFO - 🌐 Navigating to Target Page 6: https://www.naukri.com/supply-chain-analyst-jobs-6?k=supply%20chain%20analyst
+
+2026-12-23 16:14:17 [+00:44:07] - INFO - Confirmed UI Page: Page 6 (matches DB)
+
+2026-12-23 16:14:17 [+00:44:07] - INFO - Combination 'supply chain analyst' - Page 6: Found 20 total job cards.
+
+2026-12-23 16:14:17 [+00:44:07] - INFO - ⚡ FORCE-APPLY QUEUE [18/30 in-portal done]: keeping 'Supply Chain Operations Senior Analyst' irrespective of suitability/match.
+
+2026-12-23 16:14:17 [+00:44:07] - INFO - ⚡ FORCE-APPLY QUEUE [18/30 in-portal done]: keeping 'Supply chain Engineer' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:14:17 [+00:44:07] - INFO - ⚡ FORCE-APPLY QUEUE [18/30 in-portal done]: keeping 'Supply Chain Planning Consultant' irrespective of suitability/match.
+
+2026-12-23 16:14:17 [+00:44:07] - INFO - ⚡ FORCE-APPLY QUEUE [18/30 in-portal done]: keeping 'Supply Chain Plan&Analyt Analyst' irrespective of suitability/match.
+
+2026-12-23 16:14:17 [+00:44:07] - INFO - ⚡ FORCE-APPLY QUEUE [18/30 in-portal done]: keeping 'Supply Chain Plan&Analyt Analyst' irrespective of suitability/match.
+
+2026-12-23 16:14:17 [+00:44:07] - INFO - ⚡ FORCE-APPLY QUEUE [18/30 in-portal done]: keeping 'Supply Chain Plan&Analyt Senior Analyst' irrespective of suitability/match.
+
+2026-12-23 16:14:17 [+00:44:07] - INFO - ⚡ FORCE-APPLY QUEUE [18/30 in-portal done]: keeping 'Supply Chain Plan&Analyt Senior Analyst' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:14:17 [+00:44:07] - INFO - ⚡ FORCE-APPLY QUEUE [18/30 in-portal done]: keeping 'Supply Chain Operations Senior Analyst' irrespective of suitability/match.
+
+2026-12-23 16:14:17 [+00:44:07] - INFO - ⚡ FORCE-APPLY QUEUE [18/30 in-portal done]: keeping 'Senior Business Analyst with Logistics and Supply Chain Exp.' irrespective of suitability/match.
+
+2026-12-23 16:14:17 [+00:44:07] - INFO - ⚡ FORCE-APPLY QUEUE [18/30 in-portal done]: keeping 'Supply Chain Plan&Analyt Analyst' irrespective of suitability/match.
+
+2026-12-23 16:14:17 [+00:44:07] - INFO - ⚡ FORCE-APPLY QUEUE [18/30 in-portal done]: keeping 'Supply Chain Plan&Analyt Analyst' irrespective of suitability/match.
+
+2026-12-23 16:14:17 [+00:44:07] - INFO - ⚡ FORCE-APPLY QUEUE [18/30 in-portal done]: keeping 'Supply Chain Plan&Analyt Analyst' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:14:17 [+00:44:07] - INFO - ⚡ FORCE-APPLY QUEUE [18/30 in-portal done]: keeping 'Supply Chain Plan&Analyt Senior Analyst' irrespective of suitability/match.
+
+2026-12-23 16:14:17 [+00:44:07] - INFO - ⚡ FORCE-APPLY QUEUE [18/30 in-portal done]: keeping 'Supply Chain Plan&Analyt Analyst' irrespective of suitability/match.
+
+2026-12-23 16:14:17 [+00:44:07] - INFO - ⚡ FORCE-APPLY QUEUE [18/30 in-portal done]: keeping 'Supply Chain Plan&Analyt Analyst' irrespective of suitability/match.
+
+2026-12-23 16:14:17 [+00:44:07] - INFO - ⚡ FORCE-APPLY QUEUE [18/30 in-portal done]: keeping 'Data Analytics Consultant - Supply Chain & Manufacturing' irrespective of suitability/match.
+
+2026-12-23 16:14:17 [+00:44:07] - INFO - ⚡ FORCE-APPLY QUEUE [18/30 in-portal done]: keeping 'Consultant, Business Transformation — Supply Chain Planning' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:14:17 [+00:44:07] - INFO - ⚡ FORCE-APPLY QUEUE [18/30 in-portal done]: keeping 'PDM Digital Supply Chain Solution Engineer' irrespective of suitability/match.
+
+2026-12-23 16:14:17 [+00:44:07] - INFO - ⚡ FORCE-APPLY QUEUE [18/30 in-portal done]: keeping 'Operations and Helpdesk Engineer Aruba Supply Chain Analytics' irrespective of suitability/match.
+
+2026-12-23 16:14:17 [+00:44:07] - INFO - ⚡ FORCE-APPLY QUEUE [18/30 in-portal done]: keeping 'Lead Data Engineer Aruba Supply Chain Analytics' irrespective of suitability/match.
+
+2026-12-23 16:14:17 [+00:44:07] - INFO - Combination 'supply chain analyst' - Page 6: Extracted 20 suitable job URLs to process.
+
+2026-12-23 16:14:18 [+00:44:07] - INFO - 💾 Naukri Pagination: Page 28 processed for 'supply-chain-analyst' -> Next run will start on Page 29
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:14:18 [+00:44:07] - INFO - 📄 PAGE ADVANCED EARLY: 'supply chain analyst' Page 6 -> next cycle Page 29
+
+2026-12-23 16:14:18 [+00:44:07] - INFO - [Page 6/150 - 4.0%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-operations-senior-analyst-accenture-solutions-pvt-ltd-bengaluru-5-to-8-years-221226915592
+
+2026-12-23 16:14:18 [+00:44:07] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-operations-senior-analyst-accenture-solutions-pvt-ltd-bengaluru-5-to-8-years-221226915592
+
+[+00:44:22] JOB: 'Supply Chain Operations Senior Analyst' @ 'Accenture'
+2026-12-23 16:14:32 [+00:44:22] - INFO - ⚡ FORCE-APPLY [19/30]: bypassing suitability/match for 'Supply Chain Operations Senior Analyst' at 'Accenture'.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:44:22]   FORCE-APPLY [19/30]
+1798022672779	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:14:32 [+00:44:22] - INFO - 🔗 COMPANY-SITE ONLY [Page 6/150 - 4.0%]: No in-portal Apply for 'Supply Chain Operations Senior Analyst'. Skipping.
+
+[+00:44:22]   COMPANY-SITE ONLY — skipped
+2026-12-23 16:14:32 [+00:44:22] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Supply Chain Operations Senior Analyst
+
+2026-12-23 16:14:32 [+00:44:22] - INFO - Already applied to job ID 081226505254 / URL https://www.naukri.com/job-listings-supply-chain-engineer-phoenix-robotix-pvt-ltd-bengaluru-3-to-5-years-081226505254. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:14:32 [+00:44:22] - INFO - [Page 6/150 - 4.0%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-planning-consultant-net-connect-bengaluru-3-to-6-years-081226054041
+
+2026-12-23 16:14:32 [+00:44:22] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-planning-consultant-net-connect-bengaluru-3-to-6-years-081226054041
+
+[+00:44:37] JOB: 'Supply Chain Planning Consultant' @ 'Net Connect'
+2026-12-23 16:14:47 [+00:44:37] - INFO - ⚡ FORCE-APPLY [19/30]: bypassing suitability/match for 'Supply Chain Planning Consultant' at 'Net Connect'.
+
+[+00:44:37]   FORCE-APPLY [19/30]
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:14:47 [+00:44:37] - INFO - Found Apply Button: 'Apply'
+
+2026-12-23 16:14:47 [+00:44:37] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Supply Chain Planning Consultant
+
+2026-12-23 16:14:50 [+00:44:40] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-23 16:14:50 [+00:44:40] - INFO - Processing chatbot step 1...
+
+2026-12-23 16:14:50 [+00:44:40] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Supply Chain Planning Consultant
+
+1798022690896	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798022690899	RemoteAgent	WARN	PollPromise timed out after 0 ms
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:14:54 [+00:44:44] - INFO - On-screen chatbot answer typed: '5'
+
+2026-12-23 16:14:54 [+00:44:44] - INFO - PAUSING 4s so answer is visible before Save/Next...
+
+2026-12-23 16:14:54 [+00:44:44] - INFO - 🔊 VERBAL AUDIO ALERT: Answer filled on screen: 5
+
+2026-12-23 16:14:58 [+00:44:48] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+2026-12-23 16:14:58 [+00:44:48] - INFO - Resuming - clicking save/next button at step 1
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:14:58,232 - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-23 16:14:58 [+00:44:48] - WARNING - Save button disappeared before clicking at step 1.
+
+1798022698245	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798022701293	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798022701309	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798022701322	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:15:01 [+00:44:51] - INFO - ⚡ FORCE-APPLY progress: 19/30 in-portal applications completed.
+
+2026-12-23 16:15:01 [+00:44:51] - INFO - ✅ Submission successful (applied-internal). [Page 6/150 - 4.0%]
+
+[+00:44:51]   APPLIED (applied-internal) #19: 'Supply Chain Planning Consultant' @ 'Net Connect'
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:15:01 [+00:44:51] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 6/150 - 4.0%]: Supply Chain Planning Consultant
+
+2026-12-23 16:15:01 [+00:44:51] - INFO - [Page 6/150 - 4.0%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-plan-analyt-analyst-accenture-solutions-pvt-ltd-bengaluru-3-to-5-years-231226912328
+
+2026-12-23 16:15:01 [+00:44:51] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-plan-analyt-analyst-accenture-solutions-pvt-ltd-bengaluru-3-to-5-years-231226912328
+
+2026-12-23 16:15:01 [+00:44:51] - INFO - Human pace: waiting 82s before the next job (after an application)
+
+[+00:46:27] JOB: 'Supply Chain Plan&Analyt Analyst' @ 'Accenture'
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:16:37 [+00:46:27] - INFO - ⚡ FORCE-APPLY [20/30]: bypassing suitability/match for 'Supply Chain Plan&Analyt Analyst' at 'Accenture'.
+
+[+00:46:27]   FORCE-APPLY [20/30]
+1798022797975	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:16:37 [+00:46:27] - INFO - 🔗 COMPANY-SITE ONLY [Page 6/150 - 4.0%]: No in-portal Apply for 'Supply Chain Plan&Analyt Analyst'. Skipping.
+
+[+00:46:27]   COMPANY-SITE ONLY — skipped
+2026-12-23 16:16:37 [+00:46:27] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Supply Chain Plan&Analyt Analyst
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:16:38 [+00:46:28] - INFO - [Page 6/150 - 4.0%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-plan-analyt-analyst-accenture-solutions-pvt-ltd-bengaluru-3-to-5-years-231226912325
+
+2026-12-23 16:16:38 [+00:46:28] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-plan-analyt-analyst-accenture-solutions-pvt-ltd-bengaluru-3-to-5-years-231226912325
+
+[+00:46:36] JOB: 'Supply Chain Plan&Analyt Analyst' @ 'Accenture'
+2026-12-23 16:16:46 [+00:46:36] - INFO - ⚡ FORCE-APPLY [20/30]: bypassing suitability/match for 'Supply Chain Plan&Analyt Analyst' at 'Accenture'.
+
+[+00:46:36]   FORCE-APPLY [20/30]
+1798022806200	RemoteAgent	WARN	PollPromise timed out after 0 ms
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:16:46 [+00:46:36] - INFO - 🔗 COMPANY-SITE ONLY [Page 6/150 - 4.0%]: No in-portal Apply for 'Supply Chain Plan&Analyt Analyst'. Skipping.
+
+[+00:46:36]   COMPANY-SITE ONLY — skipped
+2026-12-23 16:16:46 [+00:46:36] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Supply Chain Plan&Analyt Analyst
+
+2026-12-23 16:16:46 [+00:46:36] - INFO - [Page 6/150 - 4.0%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-plan-analyt-senior-analyst-accenture-solutions-pvt-ltd-bengaluru-5-to-8-years-231226912323
+
+2026-12-23 16:16:46 [+00:46:36] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-plan-analyt-senior-analyst-accenture-solutions-pvt-ltd-bengaluru-5-to-8-years-231226912323
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:46:51] JOB: 'Supply Chain Plan&Analyt Senior Analyst' @ 'Accenture'
+2026-12-23 16:17:01 [+00:46:51] - INFO - ⚡ FORCE-APPLY [20/30]: bypassing suitability/match for 'Supply Chain Plan&Analyt Senior Analyst' at 'Accenture'.
+
+[+00:46:51]   FORCE-APPLY [20/30]
+1798022821694	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:17:01 [+00:46:51] - INFO - 🔗 COMPANY-SITE ONLY [Page 6/150 - 4.0%]: No in-portal Apply for 'Supply Chain Plan&Analyt Senior Analyst'. Skipping.
+
+[+00:46:51]   COMPANY-SITE ONLY — skipped
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:17:01 [+00:46:51] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Supply Chain Plan&Analyt Senior Analyst
+
+2026-12-23 16:17:01 [+00:46:51] - INFO - [Page 6/150 - 4.0%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-plan-analyt-senior-analyst-accenture-solutions-pvt-ltd-bengaluru-5-to-8-years-231226912315
+
+2026-12-23 16:17:01 [+00:46:51] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-plan-analyt-senior-analyst-accenture-solutions-pvt-ltd-bengaluru-5-to-8-years-231226912315
+
+[+00:47:06] JOB: 'Supply Chain Plan&Analyt Senior Analyst' @ 'Accenture'
+2026-12-23 16:17:16 [+00:47:06] - INFO - ⚡ FORCE-APPLY [20/30]: bypassing suitability/match for 'Supply Chain Plan&Analyt Senior Analyst' at 'Accenture'.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:47:06]   FORCE-APPLY [20/30]
+1798022836652	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:17:16 [+00:47:06] - INFO - 🔗 COMPANY-SITE ONLY [Page 6/150 - 4.0%]: No in-portal Apply for 'Supply Chain Plan&Analyt Senior Analyst'. Skipping.
+
+[+00:47:06]   COMPANY-SITE ONLY — skipped
+2026-12-23 16:17:16 [+00:47:06] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Supply Chain Plan&Analyt Senior Analyst
+
+2026-12-23 16:17:16 [+00:47:06] - INFO - [Page 6/150 - 4.0%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-operations-senior-analyst-accenture-solutions-pvt-ltd-bengaluru-5-to-8-years-181226921426
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:17:16 [+00:47:06] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-operations-senior-analyst-accenture-solutions-pvt-ltd-bengaluru-5-to-8-years-181226921426
+
+[+00:47:21] JOB: 'Supply Chain Operations Senior Analyst' @ 'Accenture'
+2026-12-23 16:17:31 [+00:47:21] - INFO - ⚡ FORCE-APPLY [20/30]: bypassing suitability/match for 'Supply Chain Operations Senior Analyst' at 'Accenture'.
+
+[+00:47:21]   FORCE-APPLY [20/30]
+1798022851324	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:17:31 [+00:47:21] - INFO - 🔗 COMPANY-SITE ONLY [Page 6/150 - 4.0%]: No in-portal Apply for 'Supply Chain Operations Senior Analyst'. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:47:21]   COMPANY-SITE ONLY — skipped
+2026-12-23 16:17:31 [+00:47:21] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Supply Chain Operations Senior Analyst
+
+2026-12-23 16:17:31 [+00:47:21] - INFO - [Page 6/150 - 4.0%] Navigating to job: https://www.naukri.com/job-listings-senior-business-analyst-with-logistics-and-supply-chain-exp-lumbini-elite-solutions-services-bengaluru-8-to-10-years-211226010946
+
+2026-12-23 16:17:31 [+00:47:21] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-senior-business-analyst-with-logistics-and-supply-chain-exp-lumbini-elite-solutions-services-bengaluru-8-to-10-years-211226010946
+
+[+00:47:35] JOB: 'Senior Business Analyst with Logistics and Supply Chain Exp.' @ 'Lumbini Elite Solutions & Services'
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:17:45 [+00:47:35] - INFO - ⚡ FORCE-APPLY [20/30]: bypassing suitability/match for 'Senior Business Analyst with Logistics and Supply Chain Exp.' at 'Lumbini Elite Solutions & Services'.
+
+[+00:47:35]   FORCE-APPLY [20/30]
+2026-12-23 16:17:45 [+00:47:35] - INFO - Found Apply Button: 'Apply'
+
+2026-12-23 16:17:45 [+00:47:35] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Senior Business Analyst with Logistics and Supply Chain Exp.
+
+2026-12-23 16:17:48 [+00:47:38] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:17:48 [+00:47:38] - INFO - Processing chatbot step 1...
+
+2026-12-23 16:17:48 [+00:47:38] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Senior Business Analyst with Logistics and Supply Chain Exp.
+
+1798022868778	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798022868782	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:17:52 [+00:47:42] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 16:17:52 [+00:47:42] - INFO - AI Answer for 'How many years of experience do you have in Brd?...': 25
+
+[+00:47:42] [92m[CHATBOT Q&A] Job: Senior Business Analyst with Logistics and Supply Chain Exp. @ Lumbini Elite Solutions & Services[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:17:52 [+00:47:42] - INFO - [CHATBOT Q&A] Job: Senior Business Analyst with Logistics and Supply Chain Exp. @ Lumbini Elite Solutions & Services
+
+[+00:47:42] [92m[CHATBOT Q&A] Q: How many years of experience do you have in Brd?[0m
+2026-12-23 16:17:52 [+00:47:42] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Brd?
+
+[+00:47:42] [92m[CHATBOT Q&A] A: 25[0m
+2026-12-23 16:17:52 [+00:47:42] - INFO - [CHATBOT Q&A] A: 25
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:17:53 [+00:47:42] - INFO - On-screen chatbot answer typed: '25'
+
+2026-12-23 16:17:53 [+00:47:42] - INFO - PAUSING 4s so answer is visible before Save/Next...
+
+2026-12-23 16:17:53 [+00:47:42] - INFO - 🔊 VERBAL AUDIO ALERT: Answer filled on screen: 25
+
+2026-12-23 16:17:57 [+00:47:47] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+2026-12-23 16:17:57 [+00:47:47] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:17:58 [+00:47:48] - INFO - Clicked chip/option: Brd
+
+[+00:47:48] [92m[CHATBOT Q&A] Job: Senior Business Analyst with Logistics and Supply Chain Exp. @ Lumbini Elite Solutions & Services[0m
+2026-12-23 16:17:58 [+00:47:48] - INFO - [CHATBOT Q&A] Job: Senior Business Analyst with Logistics and Supply Chain Exp. @ Lumbini Elite Solutions & Services
+
+[+00:47:48] [92m[CHATBOT Q&A] Q: How many years of experience do you have in Brd?[0m
+2026-12-23 16:17:58 [+00:47:48] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in Brd?
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:47:48] [92m[CHATBOT Q&A] A: Brd[0m
+2026-12-23 16:17:58 [+00:47:48] - INFO - [CHATBOT Q&A] A: Brd
+
+2026-12-23 16:18:01 [+00:47:51] - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-23 16:18:01,091 - WARNING - Save button disappeared before clicking at step 1.
+
+2026-12-23 16:18:01 [+00:47:51] - WARNING - Save button disappeared before clicking at step 1.
+
+1798022881099	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798022884149	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798022884164	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798022884177	RemoteAgent	WARN	PollPromise timed out after 0 ms
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:18:04 [+00:47:54] - INFO - ⚡ FORCE-APPLY progress: 20/30 in-portal applications completed.
+
+2026-12-23 16:18:04 [+00:47:54] - INFO - ✅ Submission successful (applied-internal). [Page 6/150 - 4.0%]
+
+[+00:47:54]   APPLIED (applied-internal) #20: 'Senior Business Analyst with Logistics and Supply Chain Exp.' @ 'Lumbini Elite Solutions & Services'
+2026-12-23 16:18:04 [+00:47:54] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 6/150 - 4.0%]: Senior Business Analyst with Logistics and Supply Chain Exp.
+
+2026-12-23 16:18:04 [+00:47:54] - INFO - 
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:18:04 [+00:47:54] - INFO - [Page 6/150 - 4.0%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-plan-analyt-analyst-accenture-solutions-pvt-ltd-bengaluru-3-to-5-years-111226920933
+
+2026-12-23 16:18:04 [+00:47:54] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-plan-analyt-analyst-accenture-solutions-pvt-ltd-bengaluru-3-to-5-years-111226920933
+
+2026-12-23 16:18:04 [+00:47:54] - INFO - Human pace: waiting 143s before the next job (after an application)
+
+[+00:50:32] JOB: 'Supply Chain Plan&Analyt Analyst' @ 'Accenture'
+2026-12-23 16:20:42 [+00:50:32] - INFO - ⚡ FORCE-APPLY [21/30]: bypassing suitability/match for 'Supply Chain Plan&Analyt Analyst' at 'Accenture'.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:50:32]   FORCE-APPLY [21/30]
+1798023042816	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:20:42 [+00:50:32] - INFO - 🔗 COMPANY-SITE ONLY [Page 6/150 - 4.0%]: No in-portal Apply for 'Supply Chain Plan&Analyt Analyst'. Skipping.
+
+[+00:50:32]   COMPANY-SITE ONLY — skipped
+2026-12-23 16:20:42 [+00:50:32] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Supply Chain Plan&Analyt Analyst
+
+2026-12-23 16:20:42 [+00:50:32] - INFO - [Page 6/150 - 4.0%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-plan-analyt-analyst-accenture-solutions-pvt-ltd-bengaluru-3-to-5-years-111226920836
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:20:42 [+00:50:32] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-plan-analyt-analyst-accenture-solutions-pvt-ltd-bengaluru-3-to-5-years-111226920836
+
+[+00:50:39] JOB: 'Supply Chain Plan&Analyt Analyst' @ 'Accenture'
+2026-12-23 16:20:49 [+00:50:39] - INFO - ⚡ FORCE-APPLY [21/30]: bypassing suitability/match for 'Supply Chain Plan&Analyt Analyst' at 'Accenture'.
+
+[+00:50:39]   FORCE-APPLY [21/30]
+1798023049645	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:20:49 [+00:50:39] - INFO - 🔗 COMPANY-SITE ONLY [Page 6/150 - 4.0%]: No in-portal Apply for 'Supply Chain Plan&Analyt Analyst'. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:50:39]   COMPANY-SITE ONLY — skipped
+2026-12-23 16:20:49 [+00:50:39] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Supply Chain Plan&Analyt Analyst
+
+2026-12-23 16:20:49 [+00:50:39] - INFO - [Page 6/150 - 4.0%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-plan-analyt-analyst-accenture-solutions-pvt-ltd-bengaluru-3-to-5-years-091226921272
+
+2026-12-23 16:20:49 [+00:50:39] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-plan-analyt-analyst-accenture-solutions-pvt-ltd-bengaluru-3-to-5-years-091226921272
+
+[+00:50:53] JOB: 'Supply Chain Plan&Analyt Analyst' @ 'Accenture'
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:21:03 [+00:50:53] - INFO - ⚡ FORCE-APPLY [21/30]: bypassing suitability/match for 'Supply Chain Plan&Analyt Analyst' at 'Accenture'.
+
+[+00:50:53]   FORCE-APPLY [21/30]
+1798023063500	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:21:03 [+00:50:53] - INFO - 🔗 COMPANY-SITE ONLY [Page 6/150 - 4.0%]: No in-portal Apply for 'Supply Chain Plan&Analyt Analyst'. Skipping.
+
+[+00:50:53]   COMPANY-SITE ONLY — skipped
+2026-12-23 16:21:03 [+00:50:53] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Supply Chain Plan&Analyt Analyst
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:21:03 [+00:50:53] - INFO - [Page 6/150 - 4.0%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-plan-analyt-senior-analyst-accenture-solutions-pvt-ltd-bengaluru-5-to-8-years-091226920710
+
+2026-12-23 16:21:03 [+00:50:53] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-plan-analyt-senior-analyst-accenture-solutions-pvt-ltd-bengaluru-5-to-8-years-091226920710
+
+[+00:51:02] JOB: 'Supply Chain Plan&Analyt Senior Analyst' @ 'Accenture'
+2026-12-23 16:21:12 [+00:51:02] - INFO - ⚡ FORCE-APPLY [21/30]: bypassing suitability/match for 'Supply Chain Plan&Analyt Senior Analyst' at 'Accenture'.
+
+[+00:51:02]   FORCE-APPLY [21/30]
+1798023072182	RemoteAgent	WARN	PollPromise timed out after 0 ms
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:21:12 [+00:51:02] - INFO - 🔗 COMPANY-SITE ONLY [Page 6/150 - 4.0%]: No in-portal Apply for 'Supply Chain Plan&Analyt Senior Analyst'. Skipping.
+
+[+00:51:02]   COMPANY-SITE ONLY — skipped
+2026-12-23 16:21:12 [+00:51:02] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Supply Chain Plan&Analyt Senior Analyst
+
+2026-12-23 16:21:12 [+00:51:02] - INFO - [Page 6/150 - 4.0%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-plan-analyt-analyst-accenture-solutions-pvt-ltd-bengaluru-3-to-5-years-091226920321
+
+2026-12-23 16:21:12 [+00:51:02] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-plan-analyt-analyst-accenture-solutions-pvt-ltd-bengaluru-3-to-5-years-091226920321
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:51:08] JOB: 'Supply Chain Plan&Analyt Analyst' @ 'Accenture'
+2026-12-23 16:21:18 [+00:51:08] - INFO - ⚡ FORCE-APPLY [21/30]: bypassing suitability/match for 'Supply Chain Plan&Analyt Analyst' at 'Accenture'.
+
+[+00:51:08]   FORCE-APPLY [21/30]
+1798023078779	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:21:18 [+00:51:08] - INFO - 🔗 COMPANY-SITE ONLY [Page 6/150 - 4.0%]: No in-portal Apply for 'Supply Chain Plan&Analyt Analyst'. Skipping.
+
+[+00:51:08]   COMPANY-SITE ONLY — skipped
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:21:18 [+00:51:08] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Supply Chain Plan&Analyt Analyst
+
+2026-12-23 16:21:18 [+00:51:08] - INFO - [Page 6/150 - 4.0%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-plan-analyt-analyst-accenture-solutions-pvt-ltd-bengaluru-3-to-5-years-091226920304
+
+2026-12-23 16:21:18 [+00:51:08] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-plan-analyt-analyst-accenture-solutions-pvt-ltd-bengaluru-3-to-5-years-091226920304
+
+[+00:51:21] JOB: 'Supply Chain Plan&Analyt Analyst' @ 'Accenture'
+2026-12-23 16:21:31 [+00:51:21] - INFO - ⚡ FORCE-APPLY [21/30]: bypassing suitability/match for 'Supply Chain Plan&Analyt Analyst' at 'Accenture'.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:51:21]   FORCE-APPLY [21/30]
+1798023091873	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:21:31 [+00:51:21] - INFO - 🔗 COMPANY-SITE ONLY [Page 6/150 - 4.0%]: No in-portal Apply for 'Supply Chain Plan&Analyt Analyst'. Skipping.
+
+[+00:51:21]   COMPANY-SITE ONLY — skipped
+2026-12-23 16:21:31 [+00:51:21] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Supply Chain Plan&Analyt Analyst
+
+2026-12-23 16:21:31 [+00:51:21] - INFO - Already applied to job ID 201126504861 / URL https://www.naukri.com/job-listings-data-analytics-consultant-supply-chain-manufacturing-zorba-ai-remote-4-to-9-years-201126504861. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:21:31 [+00:51:21] - INFO - [Page 6/150 - 4.0%] Navigating to job: https://www.naukri.com/job-listings-consultant-business-transformation-supply-chain-planning-net-connect-bengaluru-3-to-6-years-021226043347
+
+2026-12-23 16:21:31 [+00:51:21] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-consultant-business-transformation-supply-chain-planning-net-connect-bengaluru-3-to-6-years-021226043347
+
+[+00:51:33] JOB: 'Consultant, Business Transformation — Supply Chain Planning' @ 'Net Connect'
+2026-12-23 16:21:43 [+00:51:33] - INFO - ⚡ FORCE-APPLY [21/30]: bypassing suitability/match for 'Consultant, Business Transformation — Supply Chain Planning' at 'Net Connect'.
+
+[+00:51:33]   FORCE-APPLY [21/30]
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:21:43 [+00:51:33] - INFO - Found Apply Button: 'Apply'
+
+2026-12-23 16:21:43 [+00:51:33] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Consultant, Business Transformation — Supply Chain Planning
+
+2026-12-23 16:21:49 [+00:51:39] - INFO - No chatbot questionnaire found - direct apply job.
+
+1798023109050	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798023112083	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798023112103	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798023112116	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:21:52 [+00:51:42] - INFO - ⚡ FORCE-APPLY progress: 21/30 in-portal applications completed.
+
+2026-12-23 16:21:52 [+00:51:42] - INFO - ✅ Submission successful (applied-internal). [Page 6/150 - 4.0%]
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:51:42]   APPLIED (applied-internal) #21: 'Consultant, Business Transformation — Supply Chain Planning' @ 'Net Connect'
+2026-12-23 16:21:52 [+00:51:42] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 6/150 - 4.0%]: Consultant, Business Transformation — Supply Chain Planning
+
+2026-12-23 16:21:52 [+00:51:42] - INFO - Already applied to job ID 301026502962 / URL https://www.naukri.com/job-listings-pdm-digital-supply-chain-solution-engineer-astellas-pharma-bengaluru-2-to-6-years-301026502962. Skipping.
+
+2026-12-23 16:21:52 [+00:51:42] - INFO - Already applied to job ID 291225503826 / URL https://www.naukri.com/job-listings-operations-and-helpdesk-engineer-aruba-supply-chain-analytics-hewlett-packard-enterprise-bengaluru-4-to-6-years-291225503826. Skipping.
+
+2026-12-23 16:21:52 [+00:51:42] - INFO - Already applied to job ID 291225503823 / URL https://www.naukri.com/job-listings-lead-data-engineer-aruba-supply-chain-analytics-hewlett-packard-enterprise-bengaluru-6-to-10-years-291225503823. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:21:52 [+00:51:42] - INFO - PAGE COMPLETED: 'supply chain analyst' Page 6 (Page 6 of 10) done -> next cycle starts Page 29
+
+2026-12-23 16:21:52 [+00:51:42] - INFO - 
+    ============================================================
+
+2026-12-23 16:21:52 [+00:51:42] - INFO - 🔍 SEARCH COMBINATION [6/15]: 'supply chain analyst'
+
+2026-12-23 16:21:52 [+00:51:42] - INFO - 📑 PERSISTENT PAGINATION: Target Page from DB = Page 7
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:21:52 [+00:51:42] - INFO - ============================================================
+
+[+00:51:42] SEARCH [6/15]: 'supply chain analyst' (page 7)
+2026-12-23 16:21:52 [+00:51:42] - INFO - 🔊 VERBAL AUDIO ALERT: Naukri Search: Page 7 for supply chain analyst
+
+2026-12-23 16:21:52 [+00:51:42] - INFO - 🌐 Navigating to Target Page 7: https://www.naukri.com/supply-chain-analyst-jobs-7?k=supply%20chain%20analyst
+
+1798023119807	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798023120317	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798023120832	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:22:01 [+00:51:51] - INFO - Confirmed UI Page: Page 7 (matches DB)
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:22:01 [+00:51:51] - INFO - Combination 'supply chain analyst' - Page 7: Found 20 total job cards.
+
+2026-12-23 16:22:01 [+00:51:51] - INFO - ⚡ FORCE-APPLY QUEUE [21/30 in-portal done]: keeping 'Renewals Analyst' irrespective of suitability/match.
+
+2026-12-23 16:22:01 [+00:51:51] - INFO - ⚡ FORCE-APPLY QUEUE [21/30 in-portal done]: keeping 'Analyst, Central FP&A, India' irrespective of suitability/match.
+
+2026-12-23 16:22:01 [+00:51:51] - INFO - ⚡ FORCE-APPLY QUEUE [21/30 in-portal done]: keeping 'Telecom Supply Chain Manager' irrespective of suitability/match.
+
+2026-12-23 16:22:01 [+00:51:51] - INFO - ⚡ FORCE-APPLY QUEUE [21/30 in-portal done]: keeping 'Channel Enablement Analyst' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:22:01 [+00:51:51] - INFO - ⚡ FORCE-APPLY QUEUE [21/30 in-portal done]: keeping 'Buying Analyst' irrespective of suitability/match.
+
+2026-12-23 16:22:01 [+00:51:51] - INFO - ⚡ FORCE-APPLY QUEUE [21/30 in-portal done]: keeping 'Analyst' irrespective of suitability/match.
+
+2026-12-23 16:22:01 [+00:51:51] - INFO - ⚡ FORCE-APPLY QUEUE [21/30 in-portal done]: keeping 'Immediate hiring For Freelancing- Supply Chain Business Analyst- SAP' irrespective of suitability/match.
+
+2026-12-23 16:22:01 [+00:51:51] - INFO - ⚡ FORCE-APPLY QUEUE [21/30 in-portal done]: keeping 'Supply Chain Operations Analyst' irrespective of suitability/match.
+
+2026-12-23 16:22:01 [+00:51:51] - INFO - ⚡ FORCE-APPLY QUEUE [21/30 in-portal done]: keeping 'IND_Senior Analyst FDS&A' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:22:01 [+00:51:51] - INFO - ⚡ FORCE-APPLY QUEUE [21/30 in-portal done]: keeping 'DATA ENGINEER SUPPLY CHAIN SAP MM & PP' irrespective of suitability/match.
+
+2026-12-23 16:22:01 [+00:51:51] - INFO - ⚡ FORCE-APPLY QUEUE [21/30 in-portal done]: keeping 'Supply Chain Operations Senior Analyst' irrespective of suitability/match.
+
+2026-12-23 16:22:01 [+00:51:51] - INFO - ⚡ FORCE-APPLY QUEUE [21/30 in-portal done]: keeping 'Analyst - Ariba Guided Buying' irrespective of suitability/match.
+
+2026-12-23 16:22:01 [+00:51:51] - INFO - ⚡ FORCE-APPLY QUEUE [21/30 in-portal done]: keeping 'Walkin - 28th,29th De - Supply Chain Order Manager - Pune - US Shift' irrespective of suitability/match.
+
+2026-12-23 16:22:01 [+00:51:51] - INFO - ⚡ FORCE-APPLY QUEUE [21/30 in-portal done]: keeping 'Supply Chain Executive' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:22:01 [+00:51:51] - INFO - ⚡ FORCE-APPLY QUEUE [21/30 in-portal done]: keeping 'Manager Supply Chain Design' irrespective of suitability/match.
+
+2026-12-23 16:22:01 [+00:51:51] - INFO - ⚡ FORCE-APPLY QUEUE [21/30 in-portal done]: keeping 'Supply Chain Manager' irrespective of suitability/match.
+
+2026-12-23 16:22:01 [+00:51:51] - INFO - ⚡ FORCE-APPLY QUEUE [21/30 in-portal done]: keeping 'Supply Chain Executive' irrespective of suitability/match.
+
+2026-12-23 16:22:01 [+00:51:51] - INFO - ⚡ FORCE-APPLY QUEUE [21/30 in-portal done]: keeping 'Supply Chain Executive' irrespective of suitability/match.
+
+2026-12-23 16:22:01 [+00:51:51] - INFO - ⚡ FORCE-APPLY QUEUE [21/30 in-portal done]: keeping 'Supply Chain Plan&Analyt Senior Analyst' irrespective of suitability/match.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:22:01 [+00:51:51] - INFO - ⚡ FORCE-APPLY QUEUE [21/30 in-portal done]: keeping 'Lead - Business Analytics/ Inventory Analyst (Supply Chain)' irrespective of suitability/match.
+
+2026-12-23 16:22:01 [+00:51:51] - INFO - Combination 'supply chain analyst' - Page 7: Extracted 20 suitable job URLs to process.
+
+2026-12-23 16:22:01 [+00:51:51] - INFO - 💾 Naukri Pagination: Page 29 processed for 'supply-chain-analyst' -> Next run will start on Page 30
+
+2026-12-23 16:22:01 [+00:51:51] - INFO - 📄 PAGE ADVANCED EARLY: 'supply chain analyst' Page 7 -> next cycle Page 30
+
+2026-12-23 16:22:01 [+00:51:51] - INFO - Already applied to job ID 270326504062 / URL https://www.naukri.com/job-listings-renewals-analyst-blue-yonder-bengaluru-1-to-6-years-270326504062. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:22:01 [+00:51:51] - INFO - [Page 7/150 - 4.7%] Navigating to job: https://www.naukri.com/job-listings-analyst-central-fp-a-india-mondelez-international-mumbai-1-to-10-years-211226504823
+
+2026-12-23 16:22:01 [+00:51:51] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-analyst-central-fp-a-india-mondelez-international-mumbai-1-to-10-years-211226504823
+
+2026-12-23 16:22:01 [+00:51:51] - INFO - Human pace: waiting 121s before the next job (after an application)
+
+[+00:54:05] JOB: 'Analyst, Central FP&A, India' @ 'Mondelez'
+2026-12-23 16:24:15 [+00:54:05] - INFO - ⚡ FORCE-APPLY [22/30]: bypassing suitability/match for 'Analyst, Central FP&A, India' at 'Mondelez'.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:54:05]   FORCE-APPLY [22/30]
+1798023255963	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:24:15 [+00:54:05] - INFO - 🔗 COMPANY-SITE ONLY [Page 7/150 - 4.7%]: No in-portal Apply for 'Analyst, Central FP&A, India'. Skipping.
+
+[+00:54:05]   COMPANY-SITE ONLY — skipped
+2026-12-23 16:24:15 [+00:54:05] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Analyst, Central FP&A, India
+
+2026-12-23 16:24:16 [+00:54:05] - INFO - Already applied to job ID 210824501984 / URL https://www.naukri.com/job-listings-telecom-supply-chain-manager-mibura-inc-remote-4-to-8-years-210824501984. Skipping.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:24:16 [+00:54:05] - INFO - Already applied to job ID 110926502251 / URL https://www.naukri.com/job-listings-channel-enablement-analyst-rolls-royce-india-private-ltd-bengaluru-3-to-8-years-110926502251. Skipping.
+
+2026-12-23 16:24:16 [+00:54:05] - INFO - Already applied to job ID 080120501312 / URL https://www.naukri.com/job-listings-buying-analyst-dragon-sourcing-india-mumbai-chennai-1-to-2-years-080120501312. Skipping.
+
+2026-12-23 16:24:16 [+00:54:05] - INFO - Already applied to job ID 041226501200 / URL https://www.naukri.com/job-listings-analyst-iflowtech-solutions-private-limited-bengaluru-5-to-10-years-041226501200. Skipping.
+
+2026-12-23 16:24:16 [+00:54:05] - INFO - [Page 7/150 - 4.7%] Navigating to job: https://www.naukri.com/job-listings-immediate-hiring-for-freelancing-supply-chain-business-analyst-sap-sunrise-biztech-systems-bengaluru-10-to-20-years-181226030559
+
+2026-12-23 16:24:16 [+00:54:05] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-immediate-hiring-for-freelancing-supply-chain-business-analyst-sap-sunrise-biztech-systems-bengaluru-10-to-20-years-181226030559
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:54:19] JOB: 'Immediate hiring For Freelancing- Supply Chain Business Analyst- SAP' @ 'Sunrise Biztech Systems'
+2026-12-23 16:24:29 [+00:54:19] - INFO - ⚡ FORCE-APPLY [22/30]: bypassing suitability/match for 'Immediate hiring For Freelancing- Supply Chain Business Analyst- SAP' at 'Sunrise Biztech Systems'.
+
+[+00:54:19]   FORCE-APPLY [22/30]
+2026-12-23 16:24:29 [+00:54:19] - INFO - Found Apply Button: 'Apply'
+
+2026-12-23 16:24:29 [+00:54:19] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Immediate hiring For Freelancing- Supply Chain Business Analyst- SAP
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:24:32 [+00:54:22] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-23 16:24:32 [+00:54:22] - INFO - Processing chatbot step 1...
+
+2026-12-23 16:24:32 [+00:54:22] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Immediate hiring For Freelancing- Supply Chain Business Analyst- SAP
+
+1798023272340	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798023272342	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:24:35 [+00:54:25] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 16:24:36 [+00:54:26] - INFO - AI Answer for 'How many years of experience do you have in SAP Su...': 25
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:54:26] [92m[CHATBOT Q&A] Job: Immediate hiring For Freelancing- Supply Chain Business Analyst- SAP @ Sunrise Biztech Systems[0m
+2026-12-23 16:24:36 [+00:54:26] - INFO - [CHATBOT Q&A] Job: Immediate hiring For Freelancing- Supply Chain Business Analyst- SAP @ Sunrise Biztech Systems
+
+[+00:54:26] [92m[CHATBOT Q&A] Q: How many years of experience do you have in SAP Supply Chain?[0m
+2026-12-23 16:24:36 [+00:54:26] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in SAP Supply Chain?
+
+[+00:54:26] [92m[CHATBOT Q&A] A: 25[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:24:36 [+00:54:26] - INFO - [CHATBOT Q&A] A: 25
+
+2026-12-23 16:24:36 [+00:54:26] - INFO - On-screen chatbot answer typed: '25'
+
+2026-12-23 16:24:36 [+00:54:26] - INFO - PAUSING 4s so answer is visible before Save/Next...
+
+2026-12-23 16:24:36 [+00:54:26] - INFO - 🔊 VERBAL AUDIO ALERT: Answer filled on screen: 25
+
+2026-12-23 16:24:40 [+00:54:30] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:24:41 [+00:54:31] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 16:24:41 [+00:54:31] - INFO - Clicked chip/option: SAP EWM / WM Functional Consultants
+
+[+00:54:31] [92m[CHATBOT Q&A] Job: Immediate hiring For Freelancing- Supply Chain Business Analyst- SAP @ Sunrise Biztech Systems[0m
+2026-12-23 16:24:41 [+00:54:31] - INFO - [CHATBOT Q&A] Job: Immediate hiring For Freelancing- Supply Chain Business Analyst- SAP @ Sunrise Biztech Systems
+
+[+00:54:31] [92m[CHATBOT Q&A] Q: How many years of experience do you have in SAP Supply Chain?[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:24:41 [+00:54:31] - INFO - [CHATBOT Q&A] Q: How many years of experience do you have in SAP Supply Chain?
+
+[+00:54:31] [92m[CHATBOT Q&A] A: SAP EWM / WM Functional Consultants[0m
+2026-12-23 16:24:41 [+00:54:31] - INFO - [CHATBOT Q&A] A: SAP EWM / WM Functional Consultants
+
+2026-12-23 16:24:44 [+00:54:34] - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-23 16:24:44,285 - WARNING - Save button disappeared before clicking at step 1.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:24:44 [+00:54:34] - WARNING - Save button disappeared before clicking at step 1.
+
+1798023284301	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798023287346	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798023287363	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798023287376	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:24:47 [+00:54:37] - INFO - ⚡ FORCE-APPLY progress: 22/30 in-portal applications completed.
+
+2026-12-23 16:24:47 [+00:54:37] - INFO - ✅ Submission successful (applied-internal). [Page 7/150 - 4.7%]
+
+[+00:54:37]   APPLIED (applied-internal) #22: 'Immediate hiring For Freelancing- Supply Chain Business Analyst- SAP' @ 'Sunrise Biztech Systems'
+2026-12-23 16:24:47 [+00:54:37] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 7/150 - 4.7%]: Immediate hiring For Freelancing- Supply Chain Business Analyst- SAP
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:24:47 [+00:54:37] - INFO - 
+
+2026-12-23 16:24:47 [+00:54:37] - INFO - [Page 7/150 - 4.7%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-operations-analyst-accenture-solutions-pvt-ltd-bengaluru-3-to-5-years-111226920930
+
+2026-12-23 16:24:47 [+00:54:37] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-operations-analyst-accenture-solutions-pvt-ltd-bengaluru-3-to-5-years-111226920930
+
+2026-12-23 16:24:47 [+00:54:37] - INFO - Human pace: waiting 86s before the next job (after an application)
+
+[+00:56:15] JOB: 'Supply Chain Operations Analyst' @ 'Accenture'
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:26:25 [+00:56:15] - INFO - ⚡ FORCE-APPLY [23/30]: bypassing suitability/match for 'Supply Chain Operations Analyst' at 'Accenture'.
+
+[+00:56:15]   FORCE-APPLY [23/30]
+1798023386009	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:26:26 [+00:56:15] - INFO - 🔗 COMPANY-SITE ONLY [Page 7/150 - 4.7%]: No in-portal Apply for 'Supply Chain Operations Analyst'. Skipping.
+
+[+00:56:15]   COMPANY-SITE ONLY — skipped
+2026-12-23 16:26:26 [+00:56:15] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Supply Chain Operations Analyst
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:26:26 [+00:56:16] - INFO - Already applied to job ID 261126504825 / URL https://www.naukri.com/job-listings-ind-senior-analyst-fds-a-lowes-services-india-private-limited-bengaluru-4-to-6-years-261126504825. Skipping.
+
+2026-12-23 16:26:26 [+00:56:16] - INFO - Already applied to job ID 010726503873 / URL https://www.naukri.com/job-listings-data-engineer-supply-chain-sap-mm-pp-salespoint-pvt-ltd-remote-1-to-4-years-010726503873. Skipping.
+
+2026-12-23 16:26:26 [+00:56:16] - INFO - [Page 7/150 - 4.7%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-operations-senior-analyst-accenture-solutions-pvt-ltd-mumbai-5-to-8-years-211226915522
+
+2026-12-23 16:26:26 [+00:56:16] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-operations-senior-analyst-accenture-solutions-pvt-ltd-mumbai-5-to-8-years-211226915522
+
+[+00:56:29] JOB: 'Supply Chain Operations Senior Analyst' @ 'Accenture'
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:26:39 [+00:56:29] - INFO - ⚡ FORCE-APPLY [23/30]: bypassing suitability/match for 'Supply Chain Operations Senior Analyst' at 'Accenture'.
+
+[+00:56:29]   FORCE-APPLY [23/30]
+1798023399141	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:26:39 [+00:56:29] - INFO - 🔗 COMPANY-SITE ONLY [Page 7/150 - 4.7%]: No in-portal Apply for 'Supply Chain Operations Senior Analyst'. Skipping.
+
+[+00:56:29]   COMPANY-SITE ONLY — skipped
+2026-12-23 16:26:39 [+00:56:29] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Supply Chain Operations Senior Analyst
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:26:39 [+00:56:29] - INFO - [Page 7/150 - 4.7%] Navigating to job: https://www.naukri.com/job-listings-analyst-ariba-guided-buying-eaton-technologies-pvt-ltd-pune-6-to-7-years-181226502592
+
+2026-12-23 16:26:39 [+00:56:29] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-analyst-ariba-guided-buying-eaton-technologies-pvt-ltd-pune-6-to-7-years-181226502592
+
+[+00:56:38] JOB: 'Analyst - Ariba Guided Buying' @ 'Eaton Technologies'
+2026-12-23 16:26:48 [+00:56:38] - INFO - ⚡ FORCE-APPLY [23/30]: bypassing suitability/match for 'Analyst - Ariba Guided Buying' at 'Eaton Technologies'.
+
+[+00:56:38]   FORCE-APPLY [23/30]
+1798023408784	RemoteAgent	WARN	PollPromise timed out after 0 ms
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:26:48 [+00:56:38] - INFO - 🔗 COMPANY-SITE ONLY [Page 7/150 - 4.7%]: No in-portal Apply for 'Analyst - Ariba Guided Buying'. Skipping.
+
+[+00:56:38]   COMPANY-SITE ONLY — skipped
+2026-12-23 16:26:48 [+00:56:38] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Analyst - Ariba Guided Buying
+
+2026-12-23 16:26:48 [+00:56:38] - INFO - [Page 7/150 - 4.7%] Navigating to job: https://www.naukri.com/job-listings-walkin-28th-29th-de-supply-chain-order-manager-pune-us-shift-clarity-consulting-pune-10-to-20-years-181226030543
+
+2026-12-23 16:26:48 [+00:56:38] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-walkin-28th-29th-de-supply-chain-order-manager-pune-us-shift-clarity-consulting-pune-10-to-20-years-181226030543
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:56:50] JOB: 'Walkin - 28th,29th De - Supply Chain Order Manager - Pune - US Shift' @ 'Clarity Consulting'
+2026-12-23 16:27:00 [+00:56:50] - INFO - ⚡ FORCE-APPLY [23/30]: bypassing suitability/match for 'Walkin - 28th,29th De - Supply Chain Order Manager - Pune - US Shift' at 'Clarity Consulting'.
+
+[+00:56:50]   FORCE-APPLY [23/30]
+2026-12-23 16:27:00 [+00:56:50] - INFO - Found Apply Button: 'Apply'
+
+2026-12-23 16:27:00 [+00:56:50] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Walkin - 28th,29th De - Supply Chain Order Manager - Pune - US Shift
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:27:03 [+00:56:53] - INFO - Chatbot UI present without Save/Next at step 1 — answering radios/inputs first.
+
+2026-12-23 16:27:03 [+00:56:53] - INFO - Processing chatbot step 1...
+
+2026-12-23 16:27:03 [+00:56:53] - INFO - 🔊 VERBAL AUDIO ALERT: Answering Chatbot Step 1 for Walkin - 28th,29th De - Supply Chain Order Manager - Pune - US Shift
+
+1798023424009	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798023424012	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:27:07 [+00:56:57] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 16:27:08 [+00:56:58] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:27:08 [+00:56:58] - INFO - AI Answer for 'Could you please confirm which date you can attend...': Any weekday at the earliest available date
+
+[+00:56:58] [92m[CHATBOT Q&A] Job: Walkin - 28th,29th De - Supply Chain Order Manager - Pune - US Shift @ Clarity Consulting[0m
+2026-12-23 16:27:08 [+00:56:58] - INFO - [CHATBOT Q&A] Job: Walkin - 28th,29th De - Supply Chain Order Manager - Pune - US Shift @ Clarity Consulting
+
+[+00:56:58] [92m[CHATBOT Q&A] Q: Could you please confirm which date you can attend walkin interview in Pune Hinjawadi ?[0m
+2026-12-23 16:27:08 [+00:56:58] - INFO - [CHATBOT Q&A] Q: Could you please confirm which date you can attend walkin interview in Pune Hinjawadi ?
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:56:58] [92m[CHATBOT Q&A] A: Any weekday at the earliest available date[0m
+2026-12-23 16:27:08 [+00:56:58] - INFO - [CHATBOT Q&A] A: Any weekday at the earliest available date
+
+2026-12-23 16:27:08 [+00:56:58] - INFO - Selected on-screen radio/checkbox answer (highlighted).
+
+2026-12-23 16:27:12 [+00:57:02] - INFO - Filled 1 chatbot control(s) on screen at step 1.
+
+2026-12-23 16:27:13 [+00:57:03] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:27:14 [+00:57:03] - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+
+2026-12-23 16:27:14 [+00:57:04] - INFO - Clicked chip/option: Fulfillment
+
+[+00:57:04] [92m[CHATBOT Q&A] Job: Walkin - 28th,29th De - Supply Chain Order Manager - Pune - US Shift @ Clarity Consulting[0m
+2026-12-23 16:27:14 [+00:57:04] - INFO - [CHATBOT Q&A] Job: Walkin - 28th,29th De - Supply Chain Order Manager - Pune - US Shift @ Clarity Consulting
+
+[+00:57:04] [92m[CHATBOT Q&A] Q: Could you please confirm which date you can attend walkin interview in Pune Hinjawadi ?[0m
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:27:14 [+00:57:04] - INFO - [CHATBOT Q&A] Q: Could you please confirm which date you can attend walkin interview in Pune Hinjawadi ?
+
+[+00:57:04] [92m[CHATBOT Q&A] A: Fulfillment[0m
+2026-12-23 16:27:14 [+00:57:04] - INFO - [CHATBOT Q&A] A: Fulfillment
+
+2026-12-23 16:27:17 [+00:57:07] - INFO - Resuming - clicking save/next button at step 1
+
+2026-12-23 16:27:17,826 - WARNING - Save button disappeared before clicking at step 1.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:27:17 [+00:57:07] - WARNING - Save button disappeared before clicking at step 1.
+
+1798023437845	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798023440886	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798023440902	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798023440915	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:27:20 [+00:57:10] - INFO - ⚡ FORCE-APPLY progress: 23/30 in-portal applications completed.
+
+2026-12-23 16:27:20 [+00:57:10] - INFO - ✅ Submission successful (applied-internal). [Page 7/150 - 4.7%]
+
+[+00:57:10]   APPLIED (applied-internal) #23: 'Walkin - 28th,29th De - Supply Chain Order Manager - Pune - US Shift' @ 'Clarity Consulting'
+2026-12-23 16:27:20 [+00:57:10] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 7/150 - 4.7%]: Walkin - 28th,29th De - Supply Chain Order Manager - Pune - US Shift
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:27:20 [+00:57:10] - INFO - [Page 7/150 - 4.7%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-executive-hrl-cargo-bhopal-1-to-4-years-231226500241
+
+2026-12-23 16:27:20 [+00:57:10] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-executive-hrl-cargo-bhopal-1-to-4-years-231226500241
+
+2026-12-23 16:27:20 [+00:57:10] - INFO - Human pace: waiting 69s before the next job (after an application)
+
+[+00:58:26] JOB: 'Supply Chain Executive' @ 'HRL Cargo'
+2026-12-23 16:28:36 [+00:58:26] - INFO - ⚡ FORCE-APPLY [24/30]: bypassing suitability/match for 'Supply Chain Executive' at 'HRL Cargo'.
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:58:26]   FORCE-APPLY [24/30]
+1798023516944	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:28:36 [+00:58:26] - INFO - 🔗 COMPANY-SITE ONLY [Page 7/150 - 4.7%]: No in-portal Apply for 'Supply Chain Executive'. Skipping.
+
+[+00:58:26]   COMPANY-SITE ONLY — skipped
+2026-12-23 16:28:36 [+00:58:26] - INFO - 🔊 VERBAL AUDIO ALERT: Company site only / Skipped: Supply Chain Executive
+
+2026-12-23 16:28:37 [+00:58:27] - INFO - [Page 7/150 - 4.7%] Navigating to job: https://www.naukri.com/job-listings-manager-supply-chain-design-flipkart-bengaluru-4-to-9-years-231226017381
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:28:37 [+00:58:27] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-manager-supply-chain-design-flipkart-bengaluru-4-to-9-years-231226017381
+
+[+00:58:35] JOB: 'Manager Supply Chain Design' @ 'Flipkart'
+2026-12-23 16:28:45 [+00:58:35] - INFO - ⚡ FORCE-APPLY [24/30]: bypassing suitability/match for 'Manager Supply Chain Design' at 'Flipkart'.
+
+[+00:58:35]   FORCE-APPLY [24/30]
+2026-12-23 16:28:45 [+00:58:35] - INFO - Found Apply Button: 'Apply'
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:28:45 [+00:58:35] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Manager Supply Chain Design
+
+2026-12-23 16:28:50 [+00:58:40] - INFO - No chatbot questionnaire found - direct apply job.
+
+1798023530906	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798023533954	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798023533970	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798023533984	RemoteAgent	WARN	PollPromise timed out after 0 ms
+2026-12-23 16:28:54 [+00:58:44] - INFO - ⚡ FORCE-APPLY progress: 24/30 in-portal applications completed.
+
+2026-12-23 16:28:54 [+00:58:44] - INFO - ✅ Submission successful (applied-internal). [Page 7/150 - 4.7%]
+
+[+00:58:44]   APPLIED (applied-internal) #24: 'Manager Supply Chain Design' @ 'Flipkart'
+###############  NAUKRI-GOMATHY-CHROME  ###############
+2026-12-23 16:28:54 [+00:58:44] - INFO - 🔊 VERBAL AUDIO ALERT: COMPLETED External Application [Page 7/150 - 4.7%]: Manager Supply Chain Design
+
+2026-12-23 16:28:54 [+00:58:44] - INFO - 
+
+2026-12-23 16:28:54 [+00:58:44] - INFO - [Page 7/150 - 4.7%] Navigating to job: https://www.naukri.com/job-listings-supply-chain-manager-infinite-nxt-and-technologies-australia-canada-germany-6-to-11-years-231226011676
+
+2026-12-23 16:28:54 [+00:58:44] - INFO - 🔊 VERBAL AUDIO ALERT: Opening Job Page: https://www.naukri.com/job-listings-supply-chain-manager-infinite-nxt-and-technologies-australia-canada-germany-6-to-11-years-231226011676
+
+2026-12-23 16:28:54 [+00:58:44] - INFO - Human pace: waiting 65s before the next job (after an application)
+
+###############  NAUKRI-GOMATHY-CHROME  ###############
+[+00:59:58] JOB: 'Supply Chain Manager' @ 'Infinite Nxt And Technologies'
+2026-12-23 16:30:08 [+00:59:58] - INFO - ⚡ FORCE-APPLY [25/30]: bypassing suitability/match for 'Supply Chain Manager' at 'Infinite Nxt And Technologies'.
+
+[+00:59:58]   FORCE-APPLY [25/30]
+2026-12-23 16:30:08 [+00:59:58] - INFO - Found Apply Button: 'Apply'
+
+2026-12-23 16:30:08 [+00:59:58] - INFO - 🔊 VERBAL AUDIO ALERT: Found Apply Button for Supply Chain Manager
+
