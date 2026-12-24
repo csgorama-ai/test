@@ -817,10 +817,26 @@ def ig_comment_on_college_post(driver, conn, college: dict, post_url: str, post_
 
     commented = False
     pace_action("comment")   # 60-150 s since the previous follow / like / comment
+    second = str((_cc.CAMPAIGN or {}).get("second_comment") or "").strip()
+    second_first = bool((_cc.CAMPAIGN or {}).get("second_comment_first"))
     try:
+        if second and second_first:
+            # 2026-12-23 (user): Instagram shows the newest comment on top - post the extra text first, so the main
+            # campaign comment (posted 60-150 s later) is the one people see first
+            if ig_post_comment(driver, second, handle, post_n):
+                logger.info(f"  Extra comment posted first on @{handle} post #{post_n}")
+                pace_action("comment")
+            else:
+                logger.warning(f"  Extra comment NOT posted on @{handle} post #{post_n} - posting the main comment anyway")
         commented = ig_post_comment(driver, comment_text, handle, post_n)
         if commented:
             ig_post_poster_comment(driver, handle, post_n)   # campaign poster as a second comment (if configured)
+            if second and not second_first:   # campaign.json "second_comment" after the main comment
+                pace_action("comment")
+                if ig_post_comment(driver, second, handle, post_n):
+                    logger.info(f"  Second comment posted on @{handle} post #{post_n}")
+                else:
+                    logger.warning(f"  Second comment NOT posted on @{handle} post #{post_n} (first comment stays)")
     except Exception as e:
         logger.warning(f"  ⚠️  Comment failed (non-fatal): {e}")
 
