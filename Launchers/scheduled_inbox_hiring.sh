@@ -10,6 +10,9 @@ export PATH="/Library/Frameworks/Python.framework/Versions/3.13/bin:/usr/local/b
 LOG_DIR="/Volumes/Seagate/Launchers/logs"
 mkdir -p "$LOG_DIR"
 exec >> "$LOG_DIR/scheduled_inbox_hiring.log" 2>&1
+# 2026-12-23 (user): wait for the internet; skip this run if its browser profile is already in use
+source /Volumes/Seagate/Launchers/preflight.sh
+preflight "Inbox Hiring emailer" "$PROJECT/public_linkedin_edge_user_data" || exit 0
 echo "================ $(date '+%Y-%m-%d %H:%M:%S') inbox hiring emailer"
 MAX_WAIT_MIN=180
 HARD_STOP_MIN=60

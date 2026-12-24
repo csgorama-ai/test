@@ -1,0 +1,120 @@
+Scheduled-job failures, last 24 h (23 Dec 09:00 - 24 Dec 09:00)
+
+## MAJOR failures (whole run failed)
+
+### Workday job applications (13:30)
+23 Dec 13:30 run - scheduled ATS run (max 200, 10 per company):
+- 2026-12-23 14:00:09 ATS run finished, exit code 143, applied this run: 4 (total 1091)
+
+### campus.hiring.daily1635
+23 Dec 16:35 run - campus hiring drive (end by 17:20):
+- 17:13:33 Days NOT recorded as covered: Google blocked this run, so the next run searches them again.
+Last line: 2026-12-23 17:13:47 campus hiring drive finished, exit 0
+
+### instagram.college.daily1915
+23 Dec 19:15 scheduled run did not start (nothing in scheduled_instagram.log - Mac asleep, Seagate not connected, or schedule off).
+
+### Job portals: NaukriGulf, Bayt, Hiredly (12:30)
+23 Dec 12:30 run - job portals (30 min hard stop): naukrigulf:10 bayt:8 hiredly:8:
+- 12:50:22 [bayt] SUMMARY: Bayt (Middle East): 0 applied in 8 min. external 4, failed 5
+- 12:59:11 [hiredly] SUMMARY: Hiredly (Malaysia): 0 applied in 8 min. failed 16
+Last line: 2026-12-23 12:59:53 job portals finished: 3 applied this run (total 27)
+
+### Naukri apply, Gomathy (15:30, alternate days)
+23 Dec 15:30 run - scheduled gomathy run:
+- 2026-12-23 16:30:19 gomathy run finished, exit code 143
+Last line: [16:30:23] Email sent to sandeepjain200019@gmail.com: Naukri Gomathy run finished 23 Dec 16:30 - applied: 24
+
+### telegram.cleanup.long.once
+23 Dec 13:00 scheduled run did not start (nothing in scheduled_telegram_cleanup.log - Mac asleep, Seagate not connected, or schedule off).
+
+### twitter.mpreplies.daily0600
+24 Dec 06:00 run - MP replies run 06:00 (5):
+- 2026-12-24 06:02:03 MP replies run finished, exit 1
+
+## Minor failures (single items)
+
+### ADP follow-up + applications (17:35)
+23 Dec 17:35 run - ADP apply (max 15):
+- 17:51:24 dropdown 'County' failed: Locator.click: Element is not visible
+
+### Breezy job applications (18:00)
+23 Dec 18:00 run - Breezy HR apply (max 60):
+- 18:44:30 SUMMARY: [('', '', 'failed'), ('seventy', 'Project manager/ Integrated producer', 'applied'), ('solen-software-group', 'Portfolio Leader', 'applied'), ('solen-software-group', 'Director of FP&A', 'applied'), ('orange-talent-group', 'Director de Operaciones Manufactura', 'skipped'), ('shipsc
+
+### Company career sites applications: Phenom, Teamtailor, Manatal, Zoho (19:45)
+23 Dec 18:40 run - guest ATS apply (30 min): phenom teamtailor manatal zoho:
+- 18:46:26 could not select 'No' for a job  (x2)
+- 19:04:06 SUMMARY: [('tlcworldwide', 'Account Director', 'skipped')]
+
+### Workday job pull (04:30)
+24 Dec 04:30 run - scheduled ATS pull (hard stop 45 min):
+- Traceback (most recent call last):
+
+### campus.hiring.daily1635
+23 Dec 16:35 run - campus hiring drive (end by 17:20):
+- [59398:6455669:1223/163527.487957:VERBOSE1:chrome/updater/event_history.cc:183] Failed to set permissions on /Library/Application Support/Microsoft/EdgeUpdater/updater_history.jsonl: Operation not permitted (1)  (x8)
+- [59398:6455669:1223/163527.491107:VERBOSE1:chrome/updater/event_history.cc:246] Failed to write history event: logging not initialized  (x14)
+- [59398:6455669:1223/163527.501035:VERBOSE1:chrome/updater/crash_reporter.cc:137] Failed to start handler.  (x4)
+- Posts: 66 (+0) | {'scraped': 63, 'failed': 3}
+- (telegram document failed: URLError)
+- 17:13:47 [Script 9] Telegram: FAILED to send campus_contacts_clean.csv (172 contacts, 0 new)
+
+### gmail.archive.daily2130
+23 Dec 21:30 run - Gmail: archive job-application mails:
+- 2026-12-23 21:30:21 [archive] NVIDIA key7.json failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b  (x6)
+- 2026-12-23 21:30:29 [archive] NVIDIA key33.json failed: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authorization failed'}  (x3)
+
+### Job portals: NaukriGulf, Bayt, Hiredly (12:30)
+23 Dec 12:30 run - job portals (30 min hard stop): naukrigulf:10 bayt:8 hiredly:8:
+- 12:41:30 [naukrigulf] SUMMARY: NaukriGulf (Gulf): 3 applied in 11 min. failed 2, external 2, skipped 4, applied 3
+
+### LinkedIn Easy Apply, Sandeep (07:00)
+24 Dec 08:10 run (started 08:26):
+- 2026-12-24 08:29:07 [ERROR]: DeepSeek fallback also failed for a job: cannot access local variable 'os' where it is not associated with a value
+- 2026-12-24 08:29:07 [+00:02:55] - ERROR - DeepSeek fallback also failed for a job: cannot access local variable 'os' where it is not associated with a value
+
+### Naukri jobs on company sites (00:15)
+24 Dec 00:15 run - Naukri external links (max 40):
+- isSearchCTAEligible://global/content/net-error-card.mjs:356:8
+- shouldShowSearchCTA://global/content/net-error-card.mjs:365:17
+- recordExitReason://global/content/net-error-card.mjs:458:36
+- NetErrorCard/this.onPageHide://global/content/net-error-card.mjs:164:34
+- 00:24:38 [naukri_ext] darwinbox Therapy Lead - Gynaecology / Hormone / Contra | https://hetero.darwinbox.in/ms/candidatev2/main/error-page/not-allowed
+
+### Naukri apply, Sandeep - jain35 (08:30)
+24 Dec 08:10 run - scheduled sandeep run:
+- 2026-12-24 08:47:05,509 - ERROR - Failed during execution: Message: Tried to run command without establishing a connection; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception  (x2)
+- [+00:20:50] Traceback (most recent call last):  (x2)
+- [+00:20:50] selenium.common.exceptions.InvalidSessionIdException: Message: Tried to run command without establishing a connection; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception  (x2)
+
+### pumble.digest.daily0545
+24 Dec 05:45 run - Pumble team digest (last 14 days, hard stop 90 min):
+- skipped #general (no messages since the start date)
+- skipped #random (no messages since the start date)
+- skipped #uiuxbp (no messages since the start date)
+- skipped #credentials (excluded in team.json)
+- skipped #newfeatures (no messages since the start date)
+- skipped #aws (no messages since the start date)
+
+### Twitter/X InternSafar campaign (06:00)
+24 Dec 06:00 run - scheduled Twitter run 06:00 (10 tweets, internsafar_cascade_to_colleges):
+- [06:00:29] FAILED: Could not attach Selenium to the existing Firefox.
+- [06:31:49] Cycle finished | campaign: internsafar_cascade_to_colleges | posted: 8 | failed: 2
+- [06:31:49] failed: @, @
+- 2026-12-24 06:31:51 Twitter run finished, exit code 0 | posted 16/10 | failed attempts 4 | pending handles 2537
+
+### Twitter/X InternSafar campaign (12:30)
+23 Dec 12:30 run - scheduled Twitter run 12:30 (10 tweets, internsafar_cascade_to_colleges):
+- 2026-12-23 13:04:31 Twitter run finished, exit code 0 | posted 20/10 | failed attempts 0 | pending handles 2553
+
+### twitter.mpreplies.daily0600
+24 Dec 06:00 run - MP replies run 06:00 (5):
+- Traceback (most recent call last):  (x3)
+- The above exception was the direct cause of the following exception:  (x2)
+- self, f"Failed to establish a new connection: {e}"
+- response = self._conn.request(method, url, body=body, headers=headers, timeout=self._client_config.timeout)
+
+### whatsapp.posters.daily1800
+23 Dec 18:00 run - WhatsApp posters (3 recipients, end by 19:10):
+- 18:08:54 FAILED: text only; text: the typed text does not match the message (0/1171 chars) - not sent (20261223_180853_text_mismatch.png)

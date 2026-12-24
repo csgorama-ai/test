@@ -211,3 +211,159 @@ Traceback (most recent call last):
     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 urllib3.exceptions.MaxRetryError: HTTPConnectionPool(host='localhost', port=57944): Max retries exceeded with url: /session/05018b28-bab2-4b7a-8913-6d179dde2760/elements (Caused by NewConnectionError("HTTPConnection(host='localhost', port=57944): Failed to establish a new connection: [Errno 61] Connection refused"))
 2026-12-23 06:02:03 MP replies run finished, exit 1
+12:30:05 [preflight] OK: internet up, 1 browser profile(s) free
+================ 2026-12-23 12:30:05 MP replies run 12:30 (5)
+12:30:05 another job uses the campaign Firefox - not run
+2026-12-23 12:30:06 MP replies run finished, exit 0
+06:00:06 [preflight] OK: internet up, 1 browser profile(s) free
+================ 2026-12-24 06:00:06 MP replies run 06:00 (5)
+2026-12-24 00:30:11.811 Firefox GPU Helper[80889:8912075] Failure on line 687 in function id scheduleApplicationNotification(LSNotificationCode, NSWorkspaceNotificationCenter *): noErr == _LSModifyNotification(notificationID, 1, &code, 0, NULL, NULL, NULL)
+2026-12-24 00:30:11.835 Firefox GPU Helper[80889:8912075] Unable to find feedback application.
+2026-12-24 00:30:11.929 Firefox GPU Helper[80889:8912075] Error received in message reply handler: Connection invalid
+2026-12-24 00:30:11.929 Firefox GPU Helper[80889:8912089] Connection Invalid error for service com.apple.hiservices-xpcservice.
+1798072213241	Marionette	INFO	Listening on port 2830
+UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable
+1798072215456	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+1798072217761	Marionette	WARN	Connection attempt denied because an active session has been found
+1798072219853	Marionette	WARN	Connection attempt denied because an active session has been found
+1798072221867	Marionette	WARN	Connection attempt denied because an active session has been found
+1798072223912	Marionette	WARN	Connection attempt denied because an active session has been found
+1798072225971	Marionette	WARN	Connection attempt denied because an active session has been found
+1798072228018	Marionette	WARN	Connection attempt denied because an active session has been found
+06:00:28 LIVE: up to 5 replies
+1798072240866	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798072245074	RemoteAgent	WARN	PollPromise timed out after 0 ms
+06:00:50   @deveshMLCbihar: no suitable tweet in the last 2 days
+1798072260116	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1798072263910	RemoteAgent	WARN	PollPromise timed out after 0 ms
+06:01:07   @officeofnitinga: no suitable tweet in the last 2 days
+06:01:29   @Jayanta: no suitable tweet in the last 2 days
+06:01:48   @RajaBrar_INC: draft rejected: too long (322)
+1798072312430	Marionette	WARN	Connection attempt denied because an active session has been found
+sysctlbyname for kern.hv_vmm_present failed with status -11798072319540	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+Traceback (most recent call last):
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/connection.py", line 239, in _new_conn
+    sock = connection.create_connection(
+        (self._dns_host, self.port),
+    ...<2 lines>...
+        socket_options=self.socket_options,
+    )
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 61] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/connectionpool.py", line 499, in _make_request
+    conn.request(
+    ~~~~~~~~~~~~^
+        method,
+        ^^^^^^^
+    ...<6 lines>...
+        enforce_content_length=enforce_content_length,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/connection.py", line 567, in request
+    self.endheaders()
+    ~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1333, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1093, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1037, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/connection.py", line 398, in connect
+    self.sock = self._new_conn()
+                ~~~~~~~~~~~~~~^^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/connection.py", line 254, in _new_conn
+    raise NewConnectionError(
+        self, f"Failed to establish a new connection: {e}"
+    ) from e
+urllib3.exceptions.NewConnectionError: HTTPConnection(host='localhost', port=55572): Failed to establish a new connection: [Errno 61] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/reply_to_mps.py", line 365, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/reply_to_mps.py", line 315, in main
+    tweet = recent_tweet(driver, handle)
+  File "/Volumes/Seagate/Claudes/Twitter_Campaigns/Python_Scripts/reply_to_mps.py", line 151, in recent_tweet
+    for art in driver.find_elements(By.CSS_SELECTOR, "article"):
+               ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/remote/webdriver.py", line 1036, in find_elements
+    return self.execute(Command.FIND_ELEMENTS, {"using": by, "value": value})["value"] or []
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/remote/webdriver.py", line 566, in execute
+    response = cast(RemoteConnection, self.command_executor).execute(driver_command, params)
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/remote/remote_connection.py", line 435, in execute
+    return self._request(command_info[0], url, body=data)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/remote/remote_connection.py", line 459, in _request
+    response = self._conn.request(method, url, body=body, headers=headers, timeout=self._client_config.timeout)
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/_request_methods.py", line 143, in request
+    return self.request_encode_body(
+           ~~~~~~~~~~~~~~~~~~~~~~~~^
+        method, url, fields=fields, headers=headers, **urlopen_kw
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/_request_methods.py", line 278, in request_encode_body
+    return self.urlopen(method, url, **extra_kw)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/poolmanager.py", line 459, in urlopen
+    response = conn.urlopen(method, u.request_uri, **kw)
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/connectionpool.py", line 886, in urlopen
+    return self.urlopen(
+           ~~~~~~~~~~~~^
+        method,
+        ^^^^^^^
+    ...<13 lines>...
+        **response_kw,
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/connectionpool.py", line 886, in urlopen
+    return self.urlopen(
+           ~~~~~~~~~~~~^
+        method,
+        ^^^^^^^
+    ...<13 lines>...
+        **response_kw,
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/connectionpool.py", line 886, in urlopen
+    return self.urlopen(
+           ~~~~~~~~~~~~^
+        method,
+        ^^^^^^^
+    ...<13 lines>...
+        **response_kw,
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPConnectionPool(host='localhost', port=55572): Max retries exceeded with url: /session/560661e3-4bb3-474a-9865-6ab533835648/elements (Caused by NewConnectionError("HTTPConnection(host='localhost', port=55572): Failed to establish a new connection: [Errno 61] Connection refused"))
+2026-12-24 06:02:03 MP replies run finished, exit 1

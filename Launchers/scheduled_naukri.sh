@@ -13,6 +13,9 @@ esac
 LOG_DIR="/Volumes/Seagate/Launchers/logs"
 mkdir -p "$LOG_DIR"
 exec >> "$LOG_DIR/scheduled_${WHO}.log" 2>&1
+# 2026-12-23 (user): wait for the internet; skip this run if its browser profile is already in use
+source /Volumes/Seagate/Launchers/preflight.sh
+preflight "Naukri $WHO" "$(dirname "$(dirname "$LAUNCHER")")/firefox_profile" || exit 0
 echo "================ $(date '+%Y-%m-%d %H:%M:%S') scheduled $WHO run"
 # 2026-12-17 user: Milind and Gomathy share ONE slot (15:30) and never run on the same day: Gomathy on the days with
 # the parity of 17 Dec 2026, Milind on the days with the parity of 18 Dec 2026 (17 Gomathy, 18 Milind, 19 Gomathy ...).
@@ -34,8 +37,8 @@ fi
 
 MAX_WAIT_MIN=180   # give up for the day after 3 hours of waiting
 busy() {
-  pgrep -f 'run_easy_apply_firefox.py' >/dev/null && { echo "LinkedIn daily job"; return 0; }
-  pgrep -f 'run_double_prove_cycles.sh' >/dev/null && { echo "LinkedIn daily job"; return 0; }
+  # 2026-12-23 (user): Naukri and LinkedIn run at the same time (own Firefox profiles; LinkedIn on Marionette 2830,
+  # Naukri on 2828) - no wait for LinkedIn any more
   pgrep -f 'src/naukri_apply_jobs.py' >/dev/null && { echo "another Naukri run"; return 0; }
   # One automation at a time (same list as the job-portal run).
   pgrep -f 'scheduled_instagram.sh|college_suite' >/dev/null && { echo "the Instagram run"; return 0; }
@@ -63,7 +66,7 @@ done
 
 # 2026-12-17 user: hard stop - Milind and Gomathy 60 min, Sandeep / jain35 75 min (Milind took ~3 h 10 min and pushed
 # the 17:35 ADP run out).
-case "$WHO" in milind|gomathy) HARD_STOP_MIN=60 ;; sandeep) HARD_STOP_MIN=75 ;; *) HARD_STOP_MIN=0 ;; esac   # user 2026-12-17
+case "$WHO" in milind|gomathy) HARD_STOP_MIN=60 ;; sandeep) HARD_STOP_MIN=60 ;; *) HARD_STOP_MIN=0 ;; esac   # user 2026-12-17; jain35 75 -> 60 min user 2026-12-23
 kill_tree() {  # $1 = pid: the process and everything it started
   local c
   for c in $(pgrep -P "$1" 2>/dev/null); do kill_tree "$c"; done

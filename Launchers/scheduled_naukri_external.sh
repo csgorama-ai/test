@@ -12,6 +12,9 @@ export PATH="/Library/Frameworks/Python.framework/Versions/3.13/bin:/usr/local/b
 LOG_DIR="/Volumes/Seagate/Launchers/logs"
 mkdir -p "$LOG_DIR"
 exec >> "$LOG_DIR/scheduled_naukri_external.log" 2>&1
+# 2026-12-23 (user): wait for the internet; skip this run if its browser profile is already in use
+source /Volumes/Seagate/Launchers/preflight.sh
+preflight "Naukri external links" "/Volumes/Seagate/Claudes/Naukri_Automation_37/firefox_profile" || exit 0
 echo "================ $(date '+%Y-%m-%d %H:%M:%S') Naukri external links (max $MAX)"
 busy() {
   pgrep -f 'scheduled_instagram.sh|college_suite' >/dev/null && { echo "the Instagram run"; return 0; }

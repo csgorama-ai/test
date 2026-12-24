@@ -10,6 +10,9 @@ export PATH="/Library/Frameworks/Python.framework/Versions/3.13/bin:/usr/local/b
 LOG_DIR="/Volumes/Seagate/Launchers/logs"
 mkdir -p "$LOG_DIR"
 exec >> "$LOG_DIR/scheduled_pumble_digest.log" 2>&1
+# 2026-12-23 (user): wait for the internet; skip this run if its browser profile is already in use
+source /Volumes/Seagate/Launchers/preflight.sh
+preflight "Pumble digest" || exit 0
 echo "================ $(date '+%Y-%m-%d %H:%M:%S') Pumble team digest (last $DAYS days, hard stop $HARD_STOP_MIN min)"
 fail_tg() {
   python3 - "$1" <<'PY' || echo "Telegram not sent"

@@ -5,15 +5,18 @@
 #   Database data/sent.db: nobody gets the message twice. 4-6 min between messages (human speed).
 # Runs next to ADP / Breezy (other sites). Waits only for the Campus run (it writes the CSV) and for a manual
 # WhatsApp send. Hard stop 19:10 (Instagram at 19:15).
-RECIPIENTS=5        # messages per scheduled run - change it HERE, never in the script
+RECIPIENTS=3        # messages per SESSION (2 sessions a day: 11:30 + 18:00 = 6; user 2026-12-23) - change it HERE, never in the script
 DAY_LIMIT=10        # safety cap of real messages per day (manual runs included)
-END_HHMM="19:10"
-LATEST_START_HHMM="18:30"
+END_HHMM="${1:-19:10}"       # hard stop; session 2 (11:30) passes 12:25
+LATEST_START_HHMM="${2:-18:30}"   # session 2 passes 11:55
 PROJECT="/Volumes/Seagate/Claudes/WhatsApp_Posters"
 export PATH="/Library/Frameworks/Python.framework/Versions/3.13/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin${PATH:+:$PATH}"
 LOG_DIR="/Volumes/Seagate/Launchers/logs"
 mkdir -p "$LOG_DIR"
 exec >> "$LOG_DIR/scheduled_whatsapp_posters.log" 2>&1
+# 2026-12-23 (user): wait for the internet; skip this run if its browser profile is already in use
+source /Volumes/Seagate/Launchers/preflight.sh
+preflight "WhatsApp posters" "$HOME/Downloads/Claudes/WhatsApp_Posters/edge_profile" || exit 0
 echo "================ $(date '+%Y-%m-%d %H:%M:%S') WhatsApp posters ($RECIPIENTS recipients, end by $END_HHMM)"
 to_epoch() { date -j -f "%Y-%m-%d %H:%M" "$(date '+%Y-%m-%d') $1" +%s; }
 end_at=$(to_epoch "$END_HHMM"); latest=$(to_epoch "$LATEST_START_HHMM")

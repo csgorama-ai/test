@@ -19265,3 +19265,135 @@ LIVE: 1 job(s)
   (human pace: waiting 143s)
 14:00:09 HARD STOP: 30 min reached - stopping this job (user 2026-12-17)
 2026-12-22 14:00:09 ATS run finished, exit code 143, applied this run: 0 (total 1087)
+13:30:06 [preflight] OK: internet up, 0 browser profile(s) free
+================ 2026-12-23 13:30:06 scheduled ATS run (max 200, 10 per company)
+Saved result pages found: 5
+   Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Pune_ - brave p1 (11_12_2026 04_31_59).html
+   Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Bengaluru_ - brave p1 (11_12_2026 04_33_48).html
+   Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Mumbai_ - brave p1 (11_12_2026 04_37_12).html
+   Workday-Search - site_myworkdayjobs.com _Head of Delivery_ _Hyderabad_ - brave p1 (12_12_2026 04_34_46).html
+   Workday-Search - site_myworkdayjobs.com _Head of Delivery_ _Mumbai_ - brave p1 (12_12_2026 04_35_59).html
+
+$ import_workday_sites.py --expand
+Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Pune_ - brave p1 (11_12_2026 04_31_59).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Bengaluru_ - brave p1 (11_12_2026 04_33_48).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Mumbai_ - brave p1 (11_12_2026 04_37_12).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+Workday-Search - site_myworkdayjobs.com _Head of Delivery_ _Hyderabad_ - brave p1 (12_12_2026 04_34_46).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+Workday-Search - site_myworkdayjobs.com _Head of Delivery_ _Mumbai_ - brave p1 (12_12_2026 04_35_59).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+   ! zelis.wd1.myworkdayjobs.com/ZelisCareers: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded zelis.wd1.myworkdayjobs.com/ZelisCareers: +0 jobs
+   ! outsystems.wd5.myworkdayjobs.com/OutSystems: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded outsystems.wd5.myworkdayjobs.com/OutSystems: +0 jobs
+   ! otis.wd5.myworkdayjobs.com/REC_Ext_Gateway: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded otis.wd5.myworkdayjobs.com/REC_Ext_Gateway: +0 jobs
+   ! cotality.wd5.myworkdayjobs.com/ACQ: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded cotality.wd5.myworkdayjobs.com/ACQ: +0 jobs
+   ! takeda.wd3.myworkdayjobs.com/External: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded takeda.wd3.myworkdayjobs.com/External: +0 jobs
+   ! walmart.wd5.myworkdayjobs.com/WalmartExternal: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded walmart.wd5.myworkdayjobs.com/WalmartExternal: +0 jobs
+DB: 288 sites, 20179 jobs (18605 pending)
+
+$ apply_workday_jobs.py --max 200 --per-site 10 --browser chrome --live
+selection: 13191 pending, 1609 filtered out by title/location, 200 picked
+LIVE: 200 job(s)
+LIVE: 1 job(s)
+
+>> Project Manager | https://cdw.wd5.myworkdayjobs.com/en-US/Careers/job/Toronto-Downtown---ON-17/Project-Manager_R26_00003582-1
+   registration outcome: signed_in 
+   step 1: info
+   page did not finish loading in 40s - reloading once
+   step 2: info
+   step 3: experience
+   expanded 'Work Experience' section
+   expanded 'Education' section
+   step 4: experience
+   step 5: questions
+   step 6: terms
+   step 7: questions
+   guessed: Are you a member of a visible minority?* -> Yes, I identify as a visible minority (Canada)
+   guessed: Do you identify as an Indigenous or Aboriginal person?* -> Yes
+   -> failed TimeoutError: Locator.click: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator("[data-automation-id='pageFooterNextButton']")
+
+  (human pace: waiting 109s)
+LIVE: 1 job(s)
+
+>> Product Manager | https://cdw.wd5.myworkdayjobs.com/en-US/Careers/job/London----GBR/Product-Manager_R26_00003579-1
+   diag: no Apply button at https://cdw.wd5.myworkdayjobs.com/en-US/Careers/job/London----GBR/Product-Manager_R26_00003579-1; buttons: ['utilityMenuButton:English', 'utilityButtonSignIn:Sign In', 'navigationItem-Careers Hub:Careers Hub', 'navigationItem-Search for Jobs:Search for Jobs', 'hammyMenuIcon:', 'searchForJobsButton:Search for Jobs']
+   -> skipped no Apply button (posting closed?)
+  (human pace: waiting 103s)
+LIVE: 1 job(s)
+
+>> Program Manager | https://flextronics.wd1.myworkdayjobs.com/en-US/Careers/job/USA-TX-Austin/Program-Manager_WD235810
+   step 1: info
+   step 2: experience
+   expanded 'Work Experience' section
+   expanded 'Education' section
+   note: click on formField-gradeAverage failed (Locator.click: Timeout 5000ms exceeded.); focusing instead
+   step 3: questions
+   step 4: terms
+   step 5: questions
+   step 6: review
+   guessed: What is your date of availability?* -> +60 days
+   guessed: Are you at least age 18? (Proof of age and work permits may be required prior to hiring)* -> Yes
+   -> applied 
+  (human pace: waiting 140s)
+LIVE: 1 job(s)
+
+>> Program Manager | https://flextronics.wd1.myworkdayjobs.com/en-US/Careers/job/Mexico-Guadalajara/Program-Manager_WD236231
+   step 1: info
+   step 2: experience
+   expanded 'Work Experience' section
+   expanded 'Education' section
+   note: click on formField-gradeAverage failed (Locator.click: Timeout 5000ms exceeded.); focusing instead
+   step 3: terms
+   step 4: review
+   -> applied 
+  (human pace: waiting 66s)
+LIVE: 1 job(s)
+
+>> IT Project Manager | https://flextronics.wd1.myworkdayjobs.com/en-US/Careers/job/USA-TX-Austin/IT-Project-Manager_WD236487
+   diag: no Apply button at https://flextronics.wd1.myworkdayjobs.com/en-US/Careers/job/USA-TX-Austin/IT-Project-Manager_WD236487; buttons: ['utilityMenuButton:English', 'utilityButtonSignIn:Sign In', 'navigationItem-Search for All Opportunities:Search for All Opportunities', 'hammyMenuIcon:']
+   -> skipped no Apply button (posting closed?)
+  (human pace: waiting 80s)
+LIVE: 1 job(s)
+
+>> Senior Operations Engineering Manager | https://flextronics.wd1.myworkdayjobs.com/en-US/Careers/job/Singapore-Changi/Director--Operations---Engineering_WD235391
+   step 1: info
+   step 2: experience
+   expanded 'Work Experience' section
+   expanded 'Education' section
+   note: click on formField-gradeAverage failed (Locator.click: Timeout 5000ms exceeded.); focusing instead
+   step 3: terms
+   step 4: review
+   -> applied 
+  (human pace: waiting 68s)
+LIVE: 1 job(s)
+
+>> Operations Engineering Manager | https://flextronics.wd1.myworkdayjobs.com/en-US/Careers/job/USA-IL-Buffalo-Grove/Operations-Engineering-Manager_WD223930
+   step 1: info
+   step 2: experience
+   expanded 'Work Experience' section
+   expanded 'Education' section
+   note: click on formField-gradeAverage failed (Locator.click: Timeout 5000ms exceeded.); focusing instead
+   step 3: questions
+   step 4: terms
+   step 5: questions
+   step 6: review
+   guessed: What is your date of availability?* -> +60 days
+   guessed: Are you at least age 18? (Proof of age and work permits may be required prior to hiring)* -> Yes
+   -> applied 
+  (human pace: waiting 72s)
+LIVE: 1 job(s)
+
+>> Service Delivery Manager - Cyber Defence | https://rackspace.wd1.myworkdayjobs.com/en-US/External/job/IND-Gurgaon/Service-Delivery-Manager_R-23956
+   step 1: info
+14:00:09 HARD STOP: 30 min reached - stopping this job (user 2026-12-17)
+2026-12-23 14:00:09 ATS run finished, exit code 143, applied this run: 4 (total 1091)

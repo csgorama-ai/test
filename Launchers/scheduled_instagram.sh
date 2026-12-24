@@ -24,6 +24,9 @@ export PATH="/Library/Frameworks/Python.framework/Versions/3.13/bin:/usr/local/b
 LOG_DIR="/Volumes/Seagate/Launchers/logs"
 mkdir -p "$LOG_DIR"
 exec >> "$LOG_DIR/scheduled_instagram.log" 2>&1
+# 2026-12-23 (user): wait for the internet; skip this run if its browser profile is already in use
+source /Volumes/Seagate/Launchers/preflight.sh
+preflight "Instagram college comments" "/Volumes/Seagate/Claudes/shared/firefox_profile_jain35" "$HOME/Downloads/Claudes/Instagram_Internsafar/brave_profile" || exit 0
 echo "================ $(date '+%Y-%m-%d %H:%M:%S') Instagram campaign: $COMMENTS_EACH comments per account, $DMS DMs"
 FIRST_DAY="${4:-}"   # optional YYYYMMDD: the run does nothing before that day (2026-12-16: evening run from 17 Dec)
 [ -n "$FIRST_DAY" ] && [ "$(date +%Y%m%d)" -lt "$FIRST_DAY" ] && { echo "$(date '+%H:%M') not run: this schedule starts $FIRST_DAY"; exit 0; }

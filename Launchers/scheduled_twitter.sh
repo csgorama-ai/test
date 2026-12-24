@@ -13,6 +13,9 @@ export PATH="/Library/Frameworks/Python.framework/Versions/3.13/bin:/usr/local/b
 LOG_DIR="/Volumes/Seagate/Launchers/logs"
 mkdir -p "$LOG_DIR"
 exec >> "$LOG_DIR/scheduled_twitter.log" 2>&1
+# 2026-12-23 (user): wait for the internet; skip this run if its browser profile is already in use
+source /Volumes/Seagate/Launchers/preflight.sh
+preflight "Twitter campaign" "/Volumes/Seagate/Claudes/Twitter_Campaigns/firefox_profile" || exit 0
 echo "================ $(date '+%Y-%m-%d %H:%M:%S') scheduled Twitter run $RUN_LABEL ($MAX_TWEETS tweets, $CAMPAIGN)"
 
 MAX_WAIT_MIN=120   # give up for the day after 2 hours of waiting
