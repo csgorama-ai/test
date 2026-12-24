@@ -47,7 +47,8 @@ def zip_and_send(folder: Path, title: str, since: float | None = None) -> bool:
     # user 2026-12-22: the zip holds ONLY the result of this run = one actions CSV per developer
     # (<Name>_actions_<from>_to_<to>.csv in the top of the folder) - no digests, transcripts or older files.
     pattern = "*_actions_*.csv" if (folder / "chats").exists() or folder.name.startswith("team_") else "action_items_*.csv"
-    files = sorted(p for p in folder.glob(pattern) if p.is_file() and p.stat().st_mtime >= since - 1)
+    files = sorted(p for p in folder.glob(pattern)            # '._*' = macOS side files on the exFAT disk
+                   if p.is_file() and not p.name.startswith("._") and p.stat().st_mtime >= since - 1)
     print(f"Telegram zip: {len(files)} file(s): {', '.join(p.name for p in files)}")
     if not files:
         print("Telegram: no report files to send")

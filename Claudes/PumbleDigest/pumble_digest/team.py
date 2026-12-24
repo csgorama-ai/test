@@ -18,7 +18,7 @@ from pathlib import Path
 from . import llm
 from .cli import _client, _day, _fetch
 from .loader import build_user_map, filter_range, normalise_messages
-from .models import IST, Digest, Message
+from .models import ACTIVE, IST, Digest, Message
 from .pumble_client import PumbleError
 from .report import write_all
 
@@ -155,6 +155,11 @@ def run_team(team_file: Path, channels_file: Path, date_from: str, date_to: str,
             if mine:
                 sources.append(f"{label} ({len(mine)})")
                 items += mine
+        # user 2026-12-22: developer sheets list ONLY incomplete actions (open, in progress, blocked, unclear);
+        # anything confirmed done (or cancelled) is left out
+        done_items = [a for a in items if a.status not in ACTIVE]
+        closed = len(done_items)
+        items = [a for a in items if a.status in ACTIVE]
         dm, dm_msgs = digests.get(own), loaded.get(own, ([], []))[0]
         rep = Digest(
             title=f"Developer report: {name} ({date_from} to {date_to})",
@@ -177,5 +182,11 @@ def run_team(team_file: Path, channels_file: Path, date_from: str, date_to: str,
         csv_copy = out_root / f"{name}_actions_{stem_tail}.csv"  # all developer CSVs side by side at the top level
         shutil.copyfile(next(p for p in dev_paths if p.name.startswith("action_items")), csv_copy)
         paths += dev_paths + [csv_copy]
-        print(f"  {name}: {len(items)} action(s) -> {csv_copy.name}")
+        # user 2026-12-22: the done / cancelled actions as a separate set in done/ (kept locally, not sent on Telegram)
+        done_rep = replace(rep, title=f"Done actions: {name} ({date_from} to {date_to})", action_items=done_items)
+        done_dir = out_root / "done"
+        done_paths = write_all(done_rep, dm_msgs, done_dir / name, f"{name}_done_{stem_tail}")
+        shutil.copyfile(next(p for p in done_paths if p.name.startswith("action_items")),
+                        done_dir / f"{name}_done_{stem_tail}.csv")
+        print(f"  {name}: {len(items)} open action(s) ({closed} done/cancelled left out) -> {csv_copy.name}")
     return paths
