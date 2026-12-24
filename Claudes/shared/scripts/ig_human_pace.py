@@ -168,6 +168,15 @@ def type_human(element, text: str, refind=None) -> None:
     Chromium (Edge/Chrome/Brave): ChromeDriver send_keys rejects emoji outside the BMP, so those single
     characters go in via CDP Input.insertText - still one character at a time, at the same pace."""
     from selenium.webdriver.common.keys import Keys
+    # 2026-12-23: a word with "@" (e-mail, @handle) opens Instagram's mention list; the line break typed next went to
+    # that list and was lost ("...placementhub.online WhatsApp: ..." on one line). A space first closes the list.
+    out, line = [], ""
+    for ch in text:
+        if ch == "\n" and "@" in line.split(" ")[-1]:
+            out.append(" ")
+        out.append(ch)
+        line = "" if ch == "\n" else line + ch
+    text = "".join(out)
     for ch in text:
         for attempt in range(2):
             try:
