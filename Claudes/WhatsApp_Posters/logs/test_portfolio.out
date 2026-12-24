@@ -1,0 +1,44 @@
+18:51:15 starting the WhatsApp Edge
+18:51:29 [1/1] TEST | TEST | 98*****620
+Traceback (most recent call last):
+  File "/Volumes/Seagate/Claudes/WhatsApp_Posters/send_posters.py", line 969, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/Volumes/Seagate/Claudes/WhatsApp_Posters/send_posters.py", line 934, in main
+    browse_chat_list(d)
+    ~~~~~~~~~~~~~~~~^^^
+  File "/Volumes/Seagate/Claudes/WhatsApp_Posters/send_posters.py", line 226, in browse_chat_list
+    d.execute_script("const p=document.querySelector('#pane-side, [aria-label=\"Chat list\"]');"
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                     "if(p) p.scrollTo({top: 0, behavior: 'smooth'});")
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/remote/webdriver.py", line 680, in execute_script
+    return self.execute(command, {"script": script, "args": converted_args})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/remote/webdriver.py", line 569, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/remote/errorhandler.py", line 234, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: MicrosoftEdge=159.0.4402.72); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+0   msedgedriver                        0x000000010100ad84 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4822160
+1   msedgedriver                        0x00000001008f4040 msedgedriver + 278592
+2   msedgedriver                        0x00000001008e3cb8 msedgedriver + 212152
+3   msedgedriver                        0x00000001009007fc msedgedriver + 329724
+4   msedgedriver                        0x0000000100960d3c msedgedriver + 724284
+5   msedgedriver                        0x00000001009780e0 msedgedriver + 819424
+6   msedgedriver                        0x00000001009331c4 msedgedriver + 537028
+7   msedgedriver                        0x0000000100a10004 msedgedriver + 1441796
+8   msedgedriver                        0x0000000100a1bde0 msedgedriver + 1490400
+9   msedgedriver                        0x0000000100fde9a0 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4640940
+10  msedgedriver                        0x0000000100fea2b0 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4688316
+11  msedgedriver                        0x0000000100fd7e28 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4613428
+12  msedgedriver                        0x000000010100004c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4777816
+13  msedgedriver                        0x0000000101000158 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4778084
+14  msedgedriver                        0x000000010100a9b4 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4821184
+15  libsystem_pthread.dylib             0x0000000187ab7bc4 _pthread_start + 132
+16  libsystem_pthread.dylib             0x0000000187ab2b7c thread_start + 4
+

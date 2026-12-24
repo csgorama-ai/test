@@ -23,6 +23,9 @@ PORT = 9244
 EDGE = "/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge"
 POSTER = HERE / "posters" / "GPT_Guru_light_v5_prizelabel2_hires_08-43_portrait.png"   # 2026-12-22: hi-res source (script uploads get compressed)
 MESSAGE = HERE / "posters" / "GPT_Guru_message.txt"
+# 2026-12-23 (user): the portfolio link goes as its OWN message after the main text, so WhatsApp shows its link preview
+# (inside the long text only the LinkedIn preview shows). Empty / missing file = no follow-up message.
+FOLLOWUP = HERE / "posters" / "GPT_Guru_followup.txt"
 DB = HERE / "data" / "sent.db"
 SHOTS = HERE / "logs" / "shots"
 LOG = HERE / "logs" / f"send_{time.strftime('%Y%m%d_%H%M%S')}.log"
@@ -451,7 +454,52 @@ def press_send(d, before: int) -> tuple[str, str]:
     return "failed", f"pressed Send, but no sent/delivered mark within 2 min (last mark '{st['last']}') - check the chat"
 
 
-def send_text(d, text: str) -> tuple[str, str]:
+
+# 2026-12-23: WhatsApp's message box is now a Lexical editor; Selenium send_keys characters are dropped there (probe:
+# 'probe test' never arrived; 22-23 Dec runs typed 0-1008 of 1171 chars, and Cmd+A/Backspace did not clear drafts).
+# Browser-level key events (CDP Input.dispatchKeyEvent) reach it - still one key at a time, 60-140 ms per key.
+def cdp_key(d, key: str, code: str, vk: int, modifiers: int = 0, commands=None):
+    base = {"key": key, "code": code, "windowsVirtualKeyCode": vk, "nativeVirtualKeyCode": vk, "modifiers": modifiers}
+    down = dict(base, type="rawKeyDown")
+    if commands:
+        down["commands"] = commands
+    d.execute_cdp_cmd("Input.dispatchKeyEvent", down)
+    d.execute_cdp_cmd("Input.dispatchKeyEvent", dict(base, type="keyUp"))
+
+
+def edge_to_front(d):
+    """Key events (clear / send) reach WhatsApp only when Edge is the active app (23 Dec probe)."""
+    subprocess.run(["osascript", "-e", 'tell application "Microsoft Edge" to activate'], capture_output=True)
+    try:
+        d.execute_cdp_cmd("Page.bringToFront", {})
+    except Exception:
+        pass
+    time.sleep(0.8)
+
+
+def cdp_type_char(d, ch: str):
+    """One character via the browser's text input (works even when Edge is not the front app; probe 23 Dec)."""
+    d.execute_cdp_cmd("Input.insertText", {"text": ch})
+
+
+def cdp_newline(d):                     # a line break inside the message (does NOT send; probe 23 Dec)
+    d.execute_cdp_cmd("Input.insertText", {"text": "\n"})
+
+
+def cdp_clear(d, box):
+    """Select all + Backspace with browser key events; returns True when the box is empty."""
+    for _ in range(3):
+        edge_to_front(d)
+        safe_click(d, box); time.sleep(0.5)
+        cdp_key(d, "a", "KeyA", 65, modifiers=4, commands=["selectAll"])      # Cmd+A
+        time.sleep(0.3)
+        cdp_key(d, "Backspace", "Backspace", 8)
+        time.sleep(0.8)
+        if not norm(box.get_attribute("innerText") or ""):
+            return True
+    return False
+
+def send_text(d, text: str, preview: bool = False) -> tuple[str, str]:
     """Type the message key by key into the chat's message box (Shift+Enter between lines), check it, press Enter."""
     from selenium.webdriver.common.keys import Keys
     box = find(d, ['footer div[contenteditable="true"][data-testid="conversation-compose-box-input"]',
@@ -459,29 +507,55 @@ def send_text(d, text: str) -> tuple[str, str]:
     if not box:
         return "failed", "no message box for the text"
     pause(0.6, 1.8); safe_click(d, box); pause(0.6, 1.2)
-    if norm(box.get_attribute("innerText") or ""):
-        box.send_keys(Keys.COMMAND, "a"); box.send_keys(Keys.BACKSPACE); pause(0.6, 1.2)
+    if norm(box.get_attribute("innerText") or "") and not cdp_clear(d, box):
+        shot(d, "draft_not_cleared")
+        return "failed", "an old draft in the message box could not be cleared - not sent"
+    # 2026-12-23: at 18:00 other jobs open Chrome windows; keys sent to an Edge tab that is not in front are dropped
+    # (22 Dec: 9 of 12 failed with 0-1008 of 1171 chars). Tab to the front + focus before every line, one retry.
+    def front():
+        try:
+            d.execute_cdp_cmd("Page.bringToFront", {})
+            d.execute_script("arguments[0].focus();", box)
+        except Exception:
+            pass
+    squash = lambda x: re.sub(r"[\s\u200b\u200c\u200d\ufeff\u00a0]+", "", x or "")
     lines = text.split("\n")
-    for i, line in enumerate(lines):
-        for ch in line:
-            box.send_keys(ch)
-            time.sleep(random.uniform(0.06, 0.14))
-        if i < len(lines) - 1:
-            box.send_keys(Keys.SHIFT, Keys.ENTER)
-            time.sleep(random.uniform(0.15, 0.35))
-    pause(3, 6)
-    typed = norm(box.get_attribute("innerText") or box.text)
-    squash = lambda x: re.sub(r"[\s\u200b\u200c\u200d\ufeff\u00a0]+", "", x or "")   # auto-linked URLs add invisible spacing
+    for attempt in (1, 2):
+        for i, line in enumerate(lines):
+            front()
+            for ch in line:
+                cdp_type_char(d, ch)
+                time.sleep(random.uniform(0.06, 0.14))
+            if i < len(lines) - 1:
+                cdp_newline(d)
+                time.sleep(random.uniform(0.15, 0.35))
+        pause(3, 6)
+        typed = norm(box.get_attribute("innerText") or box.text)
+        if squash(text) == squash(typed) or attempt == 2:
+            break
+        log(f"   typed text incomplete ({len(typed)}/{len(norm(text))} chars) - clearing and typing it once more")
+        front()
+        cdp_clear(d, box); pause(1, 2)
     if squash(text) != squash(typed):
         s = shot(d, "text_mismatch")
         # clear it so nothing half-typed is left
-        box.send_keys(Keys.COMMAND, "a"); box.send_keys(Keys.BACKSPACE)
+        cdp_clear(d, box)
         return "failed", f"the typed text does not match the message ({len(typed)}/{len(norm(text))} chars) - not sent ({s.name})"
+    if preview:              # give WhatsApp time to build the link preview card (an image appears above the box)
+        for i in range(15):
+            if i >= 8 and d.execute_script("const f = document.querySelector('#main footer'); return !!(f && f.querySelector('img'));"):
+                break
+            time.sleep(1)
     shot(d, "text_before_send")
     before = out_count(d)
     pause(0.6, 1.8)
     COMMIT["text"] = True
-    box.send_keys(Keys.ENTER)
+    edge_to_front(d)
+    d.execute_script("arguments[0].focus();", box)
+    d.execute_cdp_cmd("Input.dispatchKeyEvent", {"type": "keyDown", "key": "Enter", "code": "Enter",
+                                                 "windowsVirtualKeyCode": 13, "text": "\r"})
+    d.execute_cdp_cmd("Input.dispatchKeyEvent", {"type": "keyUp", "key": "Enter", "code": "Enter",
+                                                 "windowsVirtualKeyCode": 13})
     for _ in range(45):
         time.sleep(2)
         st = d.execute_script(OUT_JS)
@@ -710,6 +784,15 @@ def deliver(d, t: dict, text: str, a) -> tuple[str, str, object]:
             COMMIT["text"] = False
             t_status, t_detail = send_text(d, text)
             st["text"] = True
+            follow = FOLLOWUP.read_text(encoding="utf-8").strip() if FOLLOWUP.exists() else ""
+            if t_status == "sent" and follow:
+                try:
+                    pause(20, 45)                     # a short human gap, then the link on its own
+                    COMMIT["text"] = False
+                    f_status, f_detail = send_text(d, follow, preview=True)
+                    t_detail += f"; portfolio link: {f_detail if f_status == 'sent' else 'NOT sent - ' + f_detail}"
+                except Exception as e:                # the main message is out; never resend it because of this
+                    t_detail += f"; portfolio link: NOT sent - {str(e).splitlines()[0][:80]}"
             if a.text_only:
                 return ("sent" if t_status == "sent" else "failed"), f"text only; text: {t_detail}", d
             return ("sent" if t_status == "sent" else "poster_only"), f"poster sent; text: {t_detail}", d
