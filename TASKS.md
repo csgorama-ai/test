@@ -918,3 +918,129 @@ Last updated: 2026-12-16 18:05 IST.
   -> campaigns/gpt_guru_2027 (backups *.bak_20261223_gptguru). First live run: tonight 22:30.
 - Found: the one-shot reload of the 19:15 Instagram job failed (exit 127, launchd job reading ~/Downloads) -> 19:15
   loaded again by hand, one-shot moved to LaunchAgents/_disabled.
+
+### 73. Telegram: delete everything in Archived Chats (user 2026-12-23/24) - DONE (finished by Sandeep by hand)
+- New Telegram_Joined_Cleanup/delete_archived_edge.py (Edge profile, port 9241; works only inside #chats-archived-container;
+  --dry-run lists). Dry run: 33 chats. Live: 11 deleted, then looped on the group "Interns" (DELETE GROUP clicked, group
+  stayed) -> stopped; now checks each chat is gone and skips the ones that stay. Sandeep deleted the rest by hand.
+- 24 Dec 14:17-14:29 (user: delete the rest): 21 left -> all deleted in several passes (groups vanish slowly and Telegram
+  closes the Archived panel after each; script now waits up to 10 s per chat and re-checks an empty list). Archived is
+  empty: Telegram no longer shows "Archived Chats" (row and menu item gone).
+
+### 74. College email campaign 9: inter-college event with PlacementHub sponsorship (user 2026-12-24) - TEST SENT
+- Draft "Untitled document.docx" (Telegram) -> elasticmail/India/colleges/templates/campaign_9/email_draft.html (docx kept
+  next to it). mail_config.json campaign_9 (backup *.bak_20261224_c9): subject = the draft title, "Dear Sir/Madam,"
+  (no per-person names in the DB), BIZATHON + GPT Guru names linked as in the draft, own table email_sent_campaign_9,
+  no exclude_tables = from the first college, 10,000 per run, reply-to support@placementhub.online, first live mail BCC csgorama.
+- 24 Dec: test mail to csgorama@gmail.com (sample SIDDARTHA COLLEGE OF EDUCATION, JAMKHANDI, id a41dc16a...).
+- Launcher: Run_Colleges_Campaign9_EventSponsorship_10000.command (Sandeep runs it after checking the test).
+
+### 75. Campus run: every Google page seen as a "block" - Google changed its result links (2026-12-24) - FIXED
+- The Edge window Sandeep saw at 16:52 = Campus_Hiring_Drive_LinkedIn 16:35 run (control search). Google now links each
+  result as /goto?url=<opaque token>; the LinkedIn address is nowhere on the page, so 0 posts were counted -> false
+  "block" -> queries dropped (22 + 24 Dec). One request to the /goto link returns 302 Location = the LinkedIn post.
+- Fix (backups *.bak_20261224_goto): 07 PAGE_JS counts a /goto link with an h3 whose result box shows "LinkedIn ·" as
+  a result; 09 RESULTS_JS returns those links and Searcher.resolve_goto turns each into the LinkedIn post address
+  from the 302 (redirect not followed, LinkedIn not loaded, 2-5 s apart). Offline test: 2 of 3 counted, classify=results.
+  Takes effect from the next run (25 Dec 16:35); the running 16:35 run still uses the old code.
+- 24 Dec 17:35 rerun (user wants to verify): wrapper SKIPPED (waited for ADP past 17:30). Direct run 17:37 found the old
+  progress file (all 8 marked dropped) -> cleared; 17:40 run: query 1 empty, then the CONTROL search returned Google's
+  real "did not match any documents" (soft block after ~20 searches today; same control showed results at 16:52) -> stopped.
+  The bare "hiring" query is the control (block check), not one of the 8 campus searches (all 8 contain campus / TPO terms).
+  Real test of the /goto fix: 25 Dec 16:35 run.
+- 24 Dec (user): every campus Telegram starts with "❗ IMPORTANT" (CSV caption, FAILED from run_full_automation.py
+  and scheduled_campus_hiring.sh, Google "NOT handled" from search_unattended.py; backups *.bak_20261224_important).
+
+### 76. Daily appreciation comment on @soul__n__souk (user 2026-12-24) - SCHEDULED
+- Instagram_Designer_Comments/comment_designer.py: jain35 (Firefox lane), newest post/reel not yet commented, Kimi on
+  DeepInfra (vision: picture + caption) writes 12-30 words appreciating the item; posted with the suite code; data/designer.db;
+  one comment a day max; Telegram with the comment. Stories cannot take comments (reply = private message) -> not used.
+- Dry run 17:52: reel DhR63d7Nihb -> "Those earrings are beautiful! I love the blue-green centres and delicate gold-tone
+  detailing..." (not posted). Schedule daily 12:00: com.sandeep.instagram.designer.daily1200 -> helper
+  designer_comment_daily1200.command -> Launchers/scheduled_designer_comment.sh (preflight, hard stop 20 min).
+- 24 Dec 17:59 (user: one comment today): POSTED on https://www.instagram.com/soul__n__souk/reel/DhR63d7Nihb/ - "These earrings
+  are gorgeous—the blue-green centres and delicate gold-toned details really stand out, even in their clear little packet! 😍".
+  Daily 12:00 from 25 Dec.
+
+### 77. Weekly Instagram comments, 13 accounts, one per account (user 2026-12-24) - SCHEDULED
+- Instagram_Designer_Comments/comment_weekly.py + weekly_accounts.txt (the Instagram_Automation list from Telegram):
+  jain35, newest post/reel not yet commented, Kimi (vision) comment about what is shown, max 1 per account per ISO week
+  (data/weekly.db), 60-150 s between comments, Telegram summary. Stories not used (a reply is a DM).
+- Dry runs: bakingbros.co OK ("This looks like Christmas in a tin..."); sparklebysalika: no posts visible (private?) -> skipped.
+- Schedule Sunday 12:20: com.sandeep.instagram.weekly.sun1220 -> weekly_instagram_comments_sun1220.command ->
+  Launchers/scheduled_weekly_instagram_comments.sh (preflight, hard stop 90). First run Sun 27 Dec. The old
+  Instagram_Automation (likes + NVIDIA comments, by hand) is unchanged and not scheduled.
+- 24 Dec (user): sparklebysalika removed (= @soul__n__souk under its old name, already done daily by comment_designer.py) -> 12 accounts.
+
+### 78. Google-search projects only on demand on MOBILE DATA, 19:00-24:00 kept free (user 2026-12-24)
+- Campus 16:35 schedule unloaded (plist -> LaunchAgents/_disabled). On demand: Campus_Hiring_Drive_LinkedIn/
+  Run_Campus_Script_OnDemand.command (shows network + public IP, 10 s to cancel, runs scheduled_campus_hiring.sh with
+  hard stop now+75 min). Central README section 2a: "Campus Script" + "LinkedIn Job Search" (Windows PC, not on the Mac).
+  README backup *.bak_20261224_ondemand. OPEN: moving the heavy jobs now in 19:00-24:00 (proposal sent to Sandeep).
+- 24 Dec (user: ~0.5 Mbps mobile data, nothing may share it): preflight.sh skips EVERY job while
+  Launchers/MOBILE_DATA_RUN.flag (PID + name) is set; Run_Campus_Script_OnDemand.command writes it and removes it on exit;
+  the 3 light helpers (status, Telegram retry queue, WhatsApp check) skip too and close their window. Tested (skip / run).
+- Moved out of 19:00-24:00 (plist backups LaunchAgents/_disabled/*.bak_20261224_move; labels keep old names): Instagram
+  19:15 -> 16:35 (stop 17:30), Instagram 22:30 -> 00:50 (stop 01:55), Inbox Hiring 21:15 -> 10:30, X engagement 22:15 ->
+  11:00, Telegram cleanup 22:00 -> 07:30, WhatsApp session 18:00 -> 17:00 (stop 18:05). Light checks stay (they skip).
+  Central README section 4 rows + "Evening window" note updated.
+- 24 Dec (user): Pumble Telegram (team zip caption + FAILED) starts with "❗ IMPORTANT" (run_digest.py, scheduled_pumble_digest.sh; backups *.bak_20261224_important).
+
+### 79. Move ONLY the ATS jobs to the Windows 10 laptop (8 GB) (user 2026-12-24) - WAITING for laptop details
+- Moves: Workday, ADP, Breezy, guest ATS (pull + apply), job portals; hard stops can be relaxed there (night run).
+  Stays on the Mac (Gmail access): ADP follow-up, Breezy verify, Response Handler, email checks; laptop results copied back.
+  Laptop gets the DeepSeek key (user accepts the risk) and its OWN Telegram bot (status only).
+- Bot chat: 3 recent incoming messages deleted by the bot; older ones (incl. the DeepInfra key, 22 Dec) are past the
+  48-h bot limit -> Sandeep deletes them by hand. Suggested: replace the DeepInfra key.
+- Needed from Sandeep: python --version on the laptop, Windows 11 possible?, how the files get there.
+- 24 Dec (user): NO preparatory work on the Mac. Sandeep first sets up the laptop (unused for a year), installs Python,
+  checks it. Transfer: Seagate disk to the laptop for ~15 min inside 19:00-24:00. The migration to Windows / PowerShell is done
+  by the AI agent ON THE LAPTOP. Windows 10 stays (no upgrade). Mac side later: switch off the moved ATS schedules after
+  good laptop runs; copy-back of results for ADP follow-up / Breezy verify.
+- 24 Dec: WhatsApp 11:30 session NEVER ran since 23 Dec: plist pointed to whatsapp.posters.daily1130.command (my sed
+  replaced "_" with "."). Fixed to whatsapp_posters_daily1130.command, reloaded; all other plists checked (no missing files).
+  18:00 run: 1 sent (Pankaj Kumar), then the Edge connection dropped in browse_chat_list BETWEEN messages -> crash.
+  send_posters.py now re-attaches there (backup *.bak_20261224_between). Both sessions stay daytime: 11:30 and 17:00.
+- 24 Dec (user): WhatsApp_Posters/README.md written. PLANNED (after the Campus Script is stable on mobile data):
+  2 templates - reliable name + college -> "Dear Professor <Name>," + college name (always Professor: no gender guess);
+  otherwise the generic "Dear Sir/Ma'am,". Then raise the messages per session.
+- 24 Dec (user: WhatsApp sensitive): ONE message per run, 6 separate runs 09:00 / 10:45 / 12:30 / 14:15 / 16:00 / 17:45
+  (com.sandeep.whatsapp.posters.6xdaily, helper whatsapp_posters_6xdaily.command); wrapper RECIPIENTS=1, DAY_LIMIT=6,
+  stop = start + 40 min, skip if not started within 20 min (backup *.bak_20261224_6runs). Old 11:30 + 17:00 plists -> _disabled.
+
+### 80. A README in every project folder (user 2026-12-24) - DONE
+- 30 folders had none (incl. VITInternships, written last): 5 browser-profile holders + Instagram_Hackathon_Search, Instagram_Designer_Comments,
+  Twitter_AppKiAawaz_Engage (written by the agent); 21 older folders (3 helper agents, read-only, no secrets; Seagate
+  Brevo / Job_Application_FAQs are symlinks -> README in their real folders). Secret scan of the READMEs: clean.
+- Found: RCS plists still in LaunchAgents (not loaded); central README still lists RCS rows; empty skeleton folders in
+  ~/Downloads (CollegeFacebookPages, CollegeXHandles, GovtEduSkillHandles, Script_to_run_all..., Whatsapp) - code on Seagate.
+### 81. ATS Windows zip + Windows README (user 2026-12-25, Google Drive to the Windows 10 laptop) - DONE
+- /Volumes/Seagate/ATS_Windows.zip (11.4 MB, 2616 files, 46 MB unpacked) + README_WINDOWS.md (also inside the zip, ATS/README_WINDOWS.md).
+- Contents: ATS without logs, browser profiles, backups, screenshots, __pycache__, ._ files, locks, and without email_config729.json (Gmail)
+  and the Mac Telegram token. Included (user OK): AI keys (shared/nvidia_keys, shared/keysai), data/ats_credentials.json, all databases + results.
+- ATS/shared_from_outside/: Claudes_shared (ntfy_gate.py + READMEs), Launchers (10 ATS wrappers + preflight/hard_stop/job_counts), the 10 ATS plists.
+- Open for the user: Gmail option A (separate revocable app password for the laptop -> Workday + ADP apply can move) or B
+  (Workday + ADP apply stay on the Mac). ADP follow-up, Breezy verify, ResponseHandler, EmailActions stay on the Mac in both cases.
+- Disable each Mac plist only after that job's first good laptop run (avoid double applies).
+- 25 Dec update (user): same Gmail app password on both machines -> email_config729.json added to the zip (2617 files);
+  Workday + ADP apply can move. README section 5 rewritten. /ATS_Windows.zip added to /Volumes/Seagate/.gitignore
+  (public GitHub backup). User deletes the zip after the transfer.
+- 25 Dec (user: "disable the schedule on the Mac, it will not run on the Mac now"): all 10 ATS plists unloaded and moved to
+  ~/Library/LaunchAgents/_disabled (ADP pull/apply, Breezy pull/apply, guest pull/apply, Workday pull 04:30 + apply 13:30,
+  job portals 12:30, Naukri external 00:15). No ATS job was running. ADP follow-up + Breezy verify ran inside these
+  wrappers, so they stop too. ATS now runs only on the Windows laptop. Re-enable: move back + launchctl bootstrap.
+### 82. Christmas + New Year 2027 poster, Kimi website cost estimate (user 2026-12-25) - DONE
+- New KimiStudio/make_svg_poster.py: Kimi on DeepInfra writes the full SVG, headless Chrome renders it (README_MAC.md section).
+  Brief prompts/xmas_newyear_2027.txt (graduation-cap tree, gold star, comet "2027", "May every dream of 2027 find its offer letter.").
+- Output: KimiStudio/output/posters/xmas_newyear_2027_10-18.png (1080x1350). Cost $0.174 (DeepInfra estimated_cost). First try cut
+  off at 24k max_tokens, raised to 60k + compact-SVG rule.
+### 83. ATS zip redo (Windows said "corrupted") + Soul n Souk poster (user 2026-12-25) - DONE
+- Cause: paths up to 365 chars (saved Google pages' *_files folders in Survey/saved_searches/done) > Windows 260 limit, plus
+  full-width quote characters in 7 saved search-page names. Fix: *_files folders dropped, names made ASCII, zip built with
+  Python zipfile (forward slashes, no Mac extras). New file /Volumes/Seagate/ATS_Win10_2026-12-25.zip: 2494 files,
+  11,085,626 bytes, longest path 150, SHA-256 339aaa1b...51965. Gitignored (/ATS_Win10_*.zip). Old ATS_Windows.zip left for the user to delete.
+- Soul n Souk poster: KimiStudio/output/posters/soul_n_souk_festive_2027_10-25.png (gold chain garland with teal charms,
+  open gift box, "Gift a little sparkle"), brief prompts/soul_n_souk_festive_2027.txt, cost $0.218.
+- 25 Dec (user: Christmas too subdued): v2 KimiStudio/output/posters/soul_n_souk_christmas_2027_10-49.png - red/wine background,
+  snow, pine + holly corners with red/gold baubles, jewellery Christmas tree (gold chain garland, teal earrings, pearls, gold star),
+  gift boxes with open earring box, "Merry Christmas & Happy New Year 2027". Brief prompts/soul_n_souk_festive_2027_v2.txt, $0.183.
