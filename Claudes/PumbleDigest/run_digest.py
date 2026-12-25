@@ -66,9 +66,9 @@ def zip_and_send(folder: Path, title: str, since: float | None = None) -> bool:
         print(f"Telegram not available: {e}")
         return False
     if mb > 49:
-        _telegram(title + ": FAILED", f"The zip is {mb:.0f} MB (Telegram limit 50 MB). ACTION - see {z}")
+        _telegram("❗ IMPORTANT\n" + title + ": FAILED", f"The zip is {mb:.0f} MB (Telegram limit 50 MB). ACTION - see {z}")
         return False
-    ok = telegram_document(str(z), f"{title}: {len(files)} files ({mb:.1f} MB)", "application/zip")
+    ok = telegram_document(str(z), f"❗ IMPORTANT\n{title}: {len(files)} files ({mb:.1f} MB)", "application/zip")   # user 2026-12-24
     print(f"Telegram: {'sent' if ok else 'FAILED to send'} {z.name} ({len(files)} files, {mb:.1f} MB)")
     return ok
 
