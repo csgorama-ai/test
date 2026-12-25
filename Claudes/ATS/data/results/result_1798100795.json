@@ -1,0 +1,35 @@
+{
+  "result": "applied",
+  "url": "https://fortrea.wd1.myworkdayjobs.com/en-US/Fortrea/jobTasks/completed/application",
+  "job_url": "https://fortrea.wd1.myworkdayjobs.com/en-US/Fortrea/job/Tokyo/Senior-Project-Manager_263317",
+  "title": "Senior Project Manager",
+  "live": true,
+  "at": "2026-12-24T13:56:35",
+  "screenshots": "/Volumes/Seagate/Claudes/ATS/Workday/logs/jobs/20261224_135424_fortrea",
+  "fallbacks": [
+    "Do you currently have the legal authorization to work in the country you are applying?* -> Yes"
+  ],
+  "step": "review",
+  "qa": [
+    {
+      "question": "Resume/CV upload",
+      "answer": "Sandeep_CV.docx",
+      "source": "rule (file uploaded)"
+    },
+    {
+      "question": "Do you currently have the legal authorization to work in the country you are applying?*",
+      "answer": "Yes",
+      "source": "GUESS (no rule)"
+    },
+    {
+      "question": "Do you now, or will you at any point in the future require sponsorship or financial assistance, or renewal of any sort to maintain your legal authorization to work in the country you are applying?*",
+      "answer": "Yes",
+      "source": "rule"
+    },
+    {
+      "question": "Terms and conditions / certification",
+      "answer": "accepted (checked)",
+      "source": "rule"
+    }
+  ]
+}
