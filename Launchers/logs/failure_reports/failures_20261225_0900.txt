@@ -1,0 +1,92 @@
+Scheduled-job failures, last 24 h (24 Dec 09:00 - 25 Dec 09:00)
+
+## MAJOR failures (whole run failed)
+
+### Workday job applications (13:30)
+24 Dec 13:30 run - scheduled ATS run (max 200, 10 per company):
+- 2026-12-24 14:00:10 ATS run finished, exit code 143, applied this run: 4 (total 1095)
+
+### Job portals: NaukriGulf, Bayt, Hiredly (12:30)
+24 Dec 12:30 run - job portals (30 min hard stop): naukrigulf:10 bayt:8 hiredly:8:
+- 12:49:06 [bayt] SUMMARY: Bayt (Middle East): 0 applied in 8 min. external 7, failed 4
+- 12:57:47 [hiredly] SUMMARY: Hiredly (Malaysia): 0 applied in 8 min. failed 15
+Last line: 2026-12-24 12:58:26 job portals finished: 2 applied this run (total 29)
+
+### Naukri apply, Milind (15:30, alternate days)
+24 Dec 15:30 run - scheduled milind run:
+- 2026-12-24 16:30:20 milind run finished, exit code 143
+Last line: [16:30:25] Email sent to sandeepjain200019@gmail.com: Naukri Milind run finished 24 Dec 16:30 - applied: 27
+
+### Telegram joined-chat cleanup (22:00)
+25 Dec 07:30 scheduled run did not start (nothing in scheduled_telegram_cleanup.log - Mac asleep, Seagate not connected, or schedule off).
+
+### telegram.cleanup.long.once
+24 Dec 13:00 scheduled run did not start (nothing in scheduled_telegram_cleanup.log - Mac asleep, Seagate not connected, or schedule off).
+
+## Minor failures (single items)
+
+### ADP follow-up + applications (17:35)
+24 Dec 17:35 run - ADP apply (max 15):
+- 17:44:27 dropdown 'County' failed: Locator.click: Element is not visible
+
+### Breezy job applications (18:00)
+24 Dec 18:00 run - Breezy HR apply (max 60):
+- 18:36:37 SUMMARY: [('sponsorunited', 'Senior Director Growth', 'applied'), ('surge', 'Head of Maintenance – Plastic Manufactur', 'applied'), ('stake', 'PRODUCT MANAGER', 'applied'), ('', '', 'failed'), ('stake', 'OPERATIONS MANAGER, FINANCE & CUSTODY', 'applied'), ('surge', 'Project Manager', 'appli
+- Traceback (most recent call last):
+- IMAP4.__init__(self, host, port, timeout)
+- self.open(host, port, timeout)
+- IMAP4.open(self, host, port, timeout)
+- self.sock = self._create_socket(timeout)
+- sock = IMAP4._create_socket(self, timeout)
+- (telegram send failed: URLError)
+- (ntfy digest email failed: gaierror: [Errno 8] nodename nor servname provided, or not known)
+
+### Company career sites applications: Phenom, Teamtailor, Manatal, Zoho (19:45)
+24 Dec 18:40 run - guest ATS apply (30 min): phenom teamtailor manatal zoho:
+- 18:41:18 could not select 'No' for a job
+- 18:41:57 ERROR: Page.goto: net::ERR_NETWORK_CHANGED at https://careers.mastercard.com/us/en/apply?jobSeqNo=MASRUSR296398EXTERNALENUS&step=1&stepname=personalInformation
+- 18:58:20 SUMMARY: [('tlcworldwide', 'Director of Partnerships', 'skipped'), ('tlcworldwide', 'Director of Partnerships', 'skipped')]
+
+### gmail.archive.daily2130
+24 Dec 21:30 run - Gmail: archive job-application mails:
+- 2026-12-24 21:30:20 [archive] NVIDIA key34.json failed: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authorization failed'}  (x4)
+- 2026-12-24 21:30:29 [archive] NVIDIA key23.json failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b  (x5)
+
+### Instagram college comments, evening, @jain35 + @internsafar2026 (22:30)
+25 Dec 00:50 run - Instagram campaign: 6 comments per account, 0 DMs:
+- 01:56 not enough time left for comments internsafar - skipped
+
+### Job portals: NaukriGulf, Bayt, Hiredly (12:30)
+24 Dec 12:30 run - job portals (30 min hard stop): naukrigulf:10 bayt:8 hiredly:8:
+- 12:40:16 [naukrigulf] SUMMARY: NaukriGulf (Gulf): 2 applied in 10 min. failed 3, external 4, applied 2
+
+### LinkedIn Easy Apply, Sandeep (07:00)
+25 Dec 08:10 run (started 08:26):
+- 2026-12-25 08:31:35 [INFO] Zlinkedin_config: Entered 'Yes, available on request' for input in: Photo (Error Context: )  (x2)
+
+### Naukri apply, Sandeep - jain35 (08:30)
+25 Dec 08:10 run - scheduled sandeep run:
+- 2026-12-25 08:44:39,483 - ERROR - Failed during execution: Message: Tried to run command without establishing a connection; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception  (x2)
+- [+00:18:26] Traceback (most recent call last):  (x2)
+- [+00:18:26] selenium.common.exceptions.InvalidSessionIdException: Message: Tried to run command without establishing a connection; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception  (x2)
+
+### Naukri apply, Milind (15:30, alternate days)
+24 Dec 15:30 run - scheduled milind run:
+- 2026-12-24 15:30:38 [+00:00:26] - ERROR - Gatekeeper AI evaluation error for a job: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': "The model 'meta/llama-3.3-70b-instruct' has reached its end of life on 2026-08-26T09:00:00Z and is no longer available."}
+- 2026-12-24 15:41:32,433 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Head of HR' @ 'Leading Client' (same title+company already queued/handled this run).  (x20)
+- 2026-12-24 15:48:27,634 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'Manager' @ 'DP World' (same title+company already queued/handled this run).  (x2)
+- 2026-12-24 16:12:13,562 - INFO - ⏭️ SKIPPED duplicate posting on search results: 'HR Manager' @ 'Cyberpoint' (same title+company already queued/handled this run).  (x4)
+
+### pumble.digest.daily0545
+25 Dec 05:45 run - Pumble team digest (last 14 days, hard stop 90 min):
+- skipped #general (no messages since the start date)
+- skipped #random (no messages since the start date)
+- skipped #uiuxbp (no messages since the start date)
+- skipped #credentials (excluded in team.json)
+- skipped #newfeatures (no messages since the start date)
+- skipped #aws (no messages since the start date)
+- skipped #calling-college (no messages since the start date)
+
+### Twitter/X InternSafar campaign (12:30)
+24 Dec 12:30 run - scheduled Twitter run 12:30 (10 tweets, internsafar_cascade_to_colleges):
+- 2026-12-24 13:06:31 Twitter run finished, exit code 0 | posted 20/10 | failed attempts 0 | pending handles 2517

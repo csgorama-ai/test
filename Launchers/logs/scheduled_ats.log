@@ -19397,3 +19397,135 @@ LIVE: 1 job(s)
    step 1: info
 14:00:09 HARD STOP: 30 min reached - stopping this job (user 2026-12-17)
 2026-12-23 14:00:09 ATS run finished, exit code 143, applied this run: 4 (total 1091)
+13:30:07 [preflight] OK: internet up, 0 browser profile(s) free
+================ 2026-12-24 13:30:07 scheduled ATS run (max 200, 10 per company)
+Saved result pages found: 5
+   Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Pune_ - brave p1 (11_12_2026 04_31_59).html
+   Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Bengaluru_ - brave p1 (11_12_2026 04_33_48).html
+   Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Mumbai_ - brave p1 (11_12_2026 04_37_12).html
+   Workday-Search - site_myworkdayjobs.com _Head of Delivery_ _Hyderabad_ - brave p1 (12_12_2026 04_34_46).html
+   Workday-Search - site_myworkdayjobs.com _Head of Delivery_ _Mumbai_ - brave p1 (12_12_2026 04_35_59).html
+
+$ import_workday_sites.py --expand
+Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Pune_ - brave p1 (11_12_2026 04_31_59).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Bengaluru_ - brave p1 (11_12_2026 04_33_48).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+Workday-Search - site_myworkdayjobs.com _Technology Manager_ _Mumbai_ - brave p1 (11_12_2026 04_37_12).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+Workday-Search - site_myworkdayjobs.com _Head of Delivery_ _Hyderabad_ - brave p1 (12_12_2026 04_34_46).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+Workday-Search - site_myworkdayjobs.com _Head of Delivery_ _Mumbai_ - brave p1 (12_12_2026 04_35_59).html: 0 urls, 0 sites (0 new), 0 new jobs
+   ! no Workday links found - left in place (not marked processed) so you can check it
+   ! zelis.wd1.myworkdayjobs.com/ZelisCareers: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded zelis.wd1.myworkdayjobs.com/ZelisCareers: +0 jobs
+   ! outsystems.wd5.myworkdayjobs.com/OutSystems: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded outsystems.wd5.myworkdayjobs.com/OutSystems: +0 jobs
+   ! otis.wd5.myworkdayjobs.com/REC_Ext_Gateway: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded otis.wd5.myworkdayjobs.com/REC_Ext_Gateway: +0 jobs
+   ! cotality.wd5.myworkdayjobs.com/ACQ: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded cotality.wd5.myworkdayjobs.com/ACQ: +0 jobs
+   ! takeda.wd3.myworkdayjobs.com/External: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded takeda.wd3.myworkdayjobs.com/External: +0 jobs
+   ! walmart.wd5.myworkdayjobs.com/WalmartExternal: HTTPError HTTP Error 422: Unprocessable Entity
+ expanded walmart.wd5.myworkdayjobs.com/WalmartExternal: +0 jobs
+DB: 294 sites, 21105 jobs (19524 pending)
+
+$ apply_workday_jobs.py --max 200 --per-site 10 --browser chrome --live
+selection: 14042 pending, 1580 filtered out by title/location, 200 picked
+LIVE: 200 job(s)
+LIVE: 1 job(s)
+
+>> Service Delivery Manager - Cyber Defence | https://rackspace.wd1.myworkdayjobs.com/en-US/External/job/IND-Gurgaon/Service-Delivery-Manager_R-23956
+   step 1: info
+   step 2: experience
+   step 3: questions
+   step 4: terms
+   step 5: review
+   guessed: Are you currently eligible to work in the country for which you are applying?* -> Yes
+   guessed: Please provide their name and relationship to you. If this doesn't apply to you please enter N/A.* -> Not applicable
+   guessed: Please indicate the highest level degree you have achieved.* -> No degree
+   guessed: We may use AI to review resumes; AI does not make hiring decisions. You may opt out with no impact on consideration; rec -> Yes
+   -> applied 
+  (human pace: waiting 72s)
+LIVE: 1 job(s)
+
+>> Director, Digital Engineering and Enablement | https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers/job/Bangalore/Director--Digital-Engineering-and-Enablement_R48379
+   diag: no Apply button at https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers/job/Bangalore/Director--Digital-Engineering-and-Enablement_R48379; buttons: ['utilityMenuButton:English', 'utilityButtonSignIn:Sign In', 'navigationItem-Explore Xylem Careers:Explore Xylem Careers', 'navigationItem-Search for Jobs:Search for Jobs', 'navigationItem-Join our Talent Community!:Join our Talent Community!', 'hammyMenuIcon:', 'searchForJobsButton:Search for Jobs']
+   -> skipped no Apply button (posting closed?)
+  (human pace: waiting 148s)
+LIVE: 1 job(s)
+
+>> Sr. Mgr Self Care Ops Portfolio Mgmt | https://kenvue.wd5.myworkdayjobs.com/en-US/kenvue/job/North-America-United-States-New-Jersey-Summit/Sr-Mgr-Self-Care-Ops-Portfolio-Mgmt_2607050405W
+   diag: no Apply button at https://kenvue.wd5.myworkdayjobs.com/en-US/kenvue/job/North-America-United-States-New-Jersey-Summit/Sr-Mgr-Self-Care-Ops-Portfolio-Mgmt_2607050405W; buttons: ['utilityMenuButton:English', 'utilityButtonSignIn:Sign In', 'navigationItem-Home:Home', 'hammyMenuIcon:']
+   -> skipped no Apply button (posting closed?)
+  (human pace: waiting 148s)
+LIVE: 1 job(s)
+
+>> Head of Demand Planning, Operations | https://kenvue.wd5.myworkdayjobs.com/en-US/kenvue/job/Asia-Pacific-Japan-Tokyo-To-Chiyoda/Demand-Planning-Senior-Manager_2507034541W
+   registration outcome: signed_in 
+   step 1: info
+   step 2: experience
+   expanded 'Work Experience' section
+   expanded 'Education' section
+   step 3: questions
+   step 4: terms
+   step 5: review
+   guessed: Do you agree to the use of machine learning tools (also referred to as Artificial Intelligence or AI) to analyze the dat -> Yes; I agree
+   guessed: Would you like Kenvue to use your application data to contact you about future job opportunities, send you career tips o -> Yes; I agree
+   guessed: Do you consent to Kenvue sending you job-related updates via SMS, WhatsApp, or similar messaging services?  Message and  -> Yes
+   guessed: What is your level of proficiency in the English language?* -> None
+   -> applied 
+  (human pace: waiting 95s)
+LIVE: 1 job(s)
+
+>> Director, Packaging EMEA | https://kenvue.wd5.myworkdayjobs.com/en-US/kenvue/job/EuropeMiddle-EastAfrica-Switzerland-Zug-Rotkreuz/Director--Packaging-EMEA_2607050512W
+   known account (registered) - signing in with email
+   step 1: info
+   step 2: experience
+   expanded 'Work Experience' section
+   expanded 'Education' section
+   step 3: questions
+   step 4: terms
+   step 5: review
+   guessed: Do you agree to the use of machine learning tools (also referred to as Artificial Intelligence or AI) to analyze the dat -> Yes; I agree
+   guessed: Would you like Kenvue to use your application data to contact you about future job opportunities, send you career tips o -> Yes; I agree
+   guessed: Do you consent to Kenvue sending you job-related updates via SMS, WhatsApp, or similar messaging services?  Message and  -> Yes
+   -> applied 
+  (human pace: waiting 148s)
+LIVE: 1 job(s)
+
+>> Head of Trade & Customer Marketing | https://kenvue.wd5.myworkdayjobs.com/en-US/kenvue/job/Asia-Pacific-Thailand-Bangkok-Bangkok/Head-of-Trade---Customer-Marketing_2607050201W
+   diag: no Apply button at https://kenvue.wd5.myworkdayjobs.com/en-US/kenvue/job/Asia-Pacific-Thailand-Bangkok-Bangkok/Head-of-Trade---Customer-Marketing_2607050201W; buttons: ['utilityMenuButton:English', 'utilityButtonSignIn:Sign In', 'navigationItem-Home:Home', 'hammyMenuIcon:']
+   -> skipped no Apply button (posting closed?)
+  (human pace: waiting 86s)
+LIVE: 1 job(s)
+
+>> Head of Tax, India | https://kenvue.wd5.myworkdayjobs.com/en-US/kenvue/job/Asia-Pacific-India-Maharashtra-Greater-Mumbai/Head-of-Tax--India_2607050508W
+   diag: no Apply button at https://kenvue.wd5.myworkdayjobs.com/en-US/kenvue/job/Asia-Pacific-India-Maharashtra-Greater-Mumbai/Head-of-Tax--India_2607050508W; buttons: ['utilityMenuButton:English', 'utilityButtonSignIn:Sign In', 'navigationItem-Home:Home', 'hammyMenuIcon:']
+   -> skipped no Apply button (posting closed?)
+  (human pace: waiting 133s)
+LIVE: 1 job(s)
+
+>> Senior Project Manager | https://fortrea.wd1.myworkdayjobs.com/en-US/Fortrea/job/Tokyo/Senior-Project-Manager_263317
+   registration outcome: signed_in 
+   step 1: info
+   step 2: experience
+   step 3: questions
+   step 4: terms
+   step 5: review
+   guessed: Do you currently have the legal authorization to work in the country you are applying?* -> Yes
+   -> applied 
+  (human pace: waiting 60s)
+LIVE: 1 job(s)
+
+>> FSP - Project Manager II / Sr. Project Manager - Oncology & Ophthalmology | https://fortrea.wd1.myworkdayjobs.com/en-US/Fortrea/job/Durham/FSP---Project-Manager-II---Sr-Project-Manager---Oncology---Ophthalmology_266053
+   known account (registered) - signing in with email
+   step 1: info
+   step 2: experience
+   page reported errors, re-filling once: Errors Found | Error-To (Actual or Expected) | Error: Must end after start date
+   step 3: experience
+   -> needs_review stuck on 'experience' page: Errors Found | Error-To (Actual or Expected) | Error: Must end after start date
+  (human pace: waiting 140s)
+14:00:10 HARD STOP: 30 min reached - stopping this job (user 2026-12-17)
+2026-12-24 14:00:10 ATS run finished, exit code 143, applied this run: 4 (total 1095)

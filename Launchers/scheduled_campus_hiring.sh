@@ -22,7 +22,7 @@ fail_tg() {   # user 2026-12-22: failure notification when the run is aborted (p
   python3 - "$1" <<'PY' || echo "Telegram not sent"
 import sys; sys.path.insert(0, "/Volumes/Seagate/Claudes/shared")
 from ntfy_gate import _telegram
-_telegram("Campus hiring drive: FAILED", sys.argv[1] + "\nACTION - see /Volumes/Seagate/Launchers/logs/scheduled_campus_hiring.log")
+_telegram("❗ IMPORTANT\nCampus hiring drive: FAILED", sys.argv[1] + "\nACTION - see /Volumes/Seagate/Launchers/logs/scheduled_campus_hiring.log")
 PY
 }
 busy() {   # one automation at a time

@@ -13,6 +13,16 @@
 
 _pf_now() { date '+%H:%M:%S'; }
 
+# 2026-12-24 (user): while a Google-search project runs on MOBILE DATA (Campus Script / LinkedIn Job Search, on demand,
+# ~0.5 Mbps), no other job may use the connection. The on-demand launcher writes its PID into this flag file.
+MOBILE_FLAG="/Volumes/Seagate/Launchers/MOBILE_DATA_RUN.flag"
+pf_mobile_run_active() {   # prints what is running and returns 0 while a mobile-data run is going
+  [ -f "$MOBILE_FLAG" ] || return 1
+  local pid="$(head -1 "$MOBILE_FLAG" 2>/dev/null)"
+  if [ -n "$pid" ] && kill -0 "$pid" 2>/dev/null; then sed -n 2p "$MOBILE_FLAG"; return 0; fi
+  rm -f "$MOBILE_FLAG"; return 1               # stale flag (the run ended without cleaning up)
+}
+
 pf_tg() {   # short status line on Telegram (shared helper, no token here); never fails the wrapper
   /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 - "$1" "$2" <<'PY' >/dev/null 2>&1 || true
 import sys; sys.path.insert(0, "/Volumes/Seagate/Claudes/shared")
@@ -72,6 +82,11 @@ pf_profile_user() {   # $1 = profile dir. Prints "pid command" of the process us
 
 preflight() {   # $1 = label, $2... = browser profile dirs this job uses (none = API-only job)
   local label="$1" p who; shift
+  local mobile
+  if mobile="$(pf_mobile_run_active)"; then
+    echo "$(_pf_now) [preflight] SKIPPED $label: ${mobile:-a Google-search run} is running on mobile data (no other job then)"
+    return 1
+  fi
   pf_wait_internet "$label" || return 1
   for p in "$@"; do
     [ -z "$p" ] && continue

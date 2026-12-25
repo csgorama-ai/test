@@ -673,3 +673,19 @@ New companies: 0 (now 294)
 New jobs listed: 917 (now 21105)
 New jobs you can apply to: 175 (queue now 1629; run 00_Run_Full_Pipeline to apply)
 2026-12-24 05:06:19 pull finished: New companies: 0 | new jobs: 917 | companies refreshed: 29 of 289 | pending jobs: 19524
+04:30:05 [preflight] OK: internet up, 1 browser profile(s) free
+================ 2026-12-25 04:30:05 scheduled ATS pull (hard stop 45 min)
+Before: 295 companies, 21108 jobs, 19518 pending, 1621 you can apply to
+
+--- run_searches_in_brave.py 
+5 queries on brave, up to 1 page(s) each
+
+>> site:myworkdayjobs.com "Program Manager"
+   CAPTCHA / bot check - stopping the whole run (not solved by policy)
+
+Saved 0 result page(s) to downloaded\. STOPPED at a captcha.
+Next: run the pipeline (RUN_00 ... LIVE or DRY_RUN) to import and apply.
+
+--- import_workday_sites.py --expand-all
+05:15:10 HARD STOP after 45 min - stopping the pull (progress is saved).
+2026-12-25 05:15:16 pull finished: New companies: 0 | new jobs: 716 | companies refreshed: 36 of 290 (hard stop at 45 min) | pending jobs: 20234

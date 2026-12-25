@@ -18,7 +18,7 @@ fail_tg() {
   python3 - "$1" <<'PY' || echo "Telegram not sent"
 import sys; sys.path.insert(0, "/Volumes/Seagate/Claudes/shared")
 from ntfy_gate import _telegram
-_telegram("Pumble digest: FAILED", sys.argv[1] + "\nACTION - see /Volumes/Seagate/Launchers/logs/scheduled_pumble_digest.log")
+_telegram("❗ IMPORTANT\nPumble digest: FAILED", sys.argv[1] + "\nACTION - see /Volumes/Seagate/Launchers/logs/scheduled_pumble_digest.log")
 PY
 }
 if pgrep -f "run_digest.py" >/dev/null; then echo "SKIPPED: a Pumble digest is already running"; exit 1; fi

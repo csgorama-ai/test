@@ -1,0 +1,120 @@
++/Volumes/Seagate/Launchers/scheduled_designer_comment.sh:8> source /Volumes/Seagate/Launchers/preflight.sh
++/Volumes/Seagate/Launchers/scheduled_designer_comment.sh:9> preflight 'Designer comment (@soul__n__souk)' /Volumes/Seagate/Claudes/shared/firefox_profile_jain35
++preflight:1> local label='Designer comment (@soul__n__souk)' p who
++preflight:1> shift
++preflight:2> pf_wait_internet 'Designer comment (@soul__n__souk)'
++pf_wait_internet:1> date +%s
++pf_wait_internet:1> local max_min=60 start=1798115217 said=0
++pf_wait_internet:2> pf_internet_ok
++pf_internet_ok:1> local h
++pf_internet_ok:2> h=https://www.google.com
++pf_internet_ok:3> /usr/bin/curl -s -o /dev/null -m 8 -I https://www.google.com
++pf_internet_ok:3> return 0
++pf_wait_internet:11> [ 0 -eq 1 ']'
++pf_wait_internet:12> return 0
++preflight:3> p=/Volumes/Seagate/Claudes/shared/firefox_profile_jain35
++preflight:4> [ -z /Volumes/Seagate/Claudes/shared/firefox_profile_jain35 ']'
++preflight:5> who=+preflight:5> pf_profile_user /Volumes/Seagate/Claudes/shared/firefox_profile_jain35
++pf_profile_user:1> local dir=/Volumes/Seagate/Claudes/shared/firefox_profile_jain35 pid cmd lockf
++pf_profile_user:2> [ -d /Volumes/Seagate/Claudes/shared/firefox_profile_jain35 ']'
++pf_profile_user:4> pgrep -f -- /Volumes/Seagate/Claudes/shared/firefox_profile_jain35
++pf_profile_user:11> lockf=/Volumes/Seagate/Claudes/shared/firefox_profile_jain35/.parentlock
++pf_profile_user:12> [ -e /Volumes/Seagate/Claudes/shared/firefox_profile_jain35/.parentlock ']'
++pf_profile_user:13> pid=+pf_profile_user:13> /usr/sbin/lsof -t -- /Volumes/Seagate/Claudes/shared/firefox_profile_jain35/.parentlock
++pf_profile_user:13> pid=+pf_profile_user:13> head -1
++pf_profile_user:13> pid='' 
++pf_profile_user:14> [ -n '' ']'
++pf_profile_user:11> lockf=/Volumes/Seagate/Claudes/shared/firefox_profile_jain35/parent.lock
++pf_profile_user:12> [ -e /Volumes/Seagate/Claudes/shared/firefox_profile_jain35/parent.lock ']'
++pf_profile_user:12> continue
++pf_profile_user:17> [ -L /Volumes/Seagate/Claudes/shared/firefox_profile_jain35/SingletonLock ']'
++pf_profile_user:23> return 1
++preflight:5> who='' 
++preflight:11> _pf_now
++_pf_now:0> date +%H:%M:%S
++preflight:11> echo '17:56:57 [preflight] OK: internet up, 1 browser profile(s) free'
+17:56:57 [preflight] OK: internet up, 1 browser profile(s) free
++preflight:12> return 0
++/Volumes/Seagate/Launchers/scheduled_designer_comment.sh:10> date '+%Y-%m-%d %H:%M:%S'
++/Volumes/Seagate/Launchers/scheduled_designer_comment.sh:10> echo '================ 2026-12-24 17:56:57 designer comment'
+================ 2026-12-24 17:56:57 designer comment
++/Volumes/Seagate/Launchers/scheduled_designer_comment.sh:11> cd /Volumes/Seagate/Claudes/Instagram_Designer_Comments
++/Volumes/Seagate/Launchers/scheduled_designer_comment.sh:12> source /Volumes/Seagate/Launchers/hard_stop.sh
++/Volumes/Seagate/Launchers/scheduled_designer_comment.sh:12> hard_stop_watchdog 20
++hard_stop_watchdog:4> local minutes=20 wrapper=2734
++hard_stop_watchdog:5> HARD_STOP_DEADLINE=+hard_stop_watchdog:5> date +%s
++hard_stop_watchdog:5> HARD_STOP_DEADLINE=1798116417 
++hard_stop_watchdog:6> export HARD_STOP_DEADLINE
++hard_stop_watchdog:18> HARD_STOP_WATCHDOG_PID=2749 
++hard_stop_watchdog:8> zmodload zsh/system
++/Volumes/Seagate/Launchers/scheduled_designer_comment.sh:13> caffeinate -i python3 -u -X utf8 comment_designer.py
++hard_stop_watchdog:9> local me=2749
++hard_stop_watchdog:10> kill -0 2734
++hard_stop_watchdog:10> date +%s
++hard_stop_watchdog:10> [ 1798115217 -lt 1798116417 ']'
++hard_stop_watchdog:10> sleep 20
+2026-12-24 17:56:58 - INFO -   🚀 Launching Firefox (profile /Volumes/Seagate/Claudes/shared/firefox_profile_jain35, Marionette 2831)...
+
+2026-12-24 17:57:01 - INFO -   ✅ Marionette port 2831 is up
+
++hard_stop_watchdog:10> kill -0 2734
++hard_stop_watchdog:10> date +%s
++hard_stop_watchdog:10> [ 1798115237 -lt 1798116417 ']'
++hard_stop_watchdog:10> sleep 20
++hard_stop_watchdog:10> kill -0 2734
++hard_stop_watchdog:10> date +%s
++hard_stop_watchdog:10> [ 1798115257 -lt 1798116417 ']'
++hard_stop_watchdog:10> sleep 20
++hard_stop_watchdog:10> kill -0 2734
++hard_stop_watchdog:10> date +%s
++hard_stop_watchdog:10> [ 1798115277 -lt 1798116417 ']'
++hard_stop_watchdog:10> sleep 20
++hard_stop_watchdog:10> kill -0 2734
++hard_stop_watchdog:10> date +%s
++hard_stop_watchdog:10> [ 1798115297 -lt 1798116417 ']'
++hard_stop_watchdog:10> sleep 20
+2026-12-24 17:58:30 - INFO -   ✓ Attached to existing Firefox (port 2831)
+
+2026-12-24 17:58:30 - INFO - 
+🔐 Verifying Instagram session...
+
+2026-12-24 17:58:35 - INFO -   ✓ Session OK — current page: https://www.instagram.com/
+
+17:58:35 logged in as jain35
++hard_stop_watchdog:10> kill -0 2734
++hard_stop_watchdog:10> date +%s
++hard_stop_watchdog:10> [ 1798115318 -lt 1798116417 ']'
++hard_stop_watchdog:10> sleep 20
+17:58:45 11 post(s) on the profile, 11 not commented yet
++hard_stop_watchdog:10> kill -0 2734
++hard_stop_watchdog:10> date +%s
++hard_stop_watchdog:10> [ 1798115338 -lt 1798116417 ']'
++hard_stop_watchdog:10> sleep 20
+17:59:06 post https://www.instagram.com/soul__n__souk/reel/DhR63d7Nihb/
+   caption: 'THIS ONE ? Or THAT ONE ? \nSo much to choose from @soul__n__souk \nCome meet us tommorow @trppune 8pm@onwards 💟😍\n.\n.\n#love'
+   comment: These earrings are gorgeous—the blue-green centres and delicate gold-toned details really stand out, even in their clear little packet! 😍
+2026-12-24 17:59:06 - INFO -   💬 Posting comment 'These earrings are gorgeous—the blue-green centres and delicate gold-toned detai...' on @soul__n__souk post #1
+
++hard_stop_watchdog:10> kill -0 2734
++hard_stop_watchdog:10> date +%s
++hard_stop_watchdog:10> [ 1798115358 -lt 1798116417 ']'
++hard_stop_watchdog:10> sleep 20
+2026-12-24 17:59:34 - INFO -   ✓ Clicked Post button
+
+2026-12-24 17:59:34 - INFO -   ✅ Comment posted on @soul__n__souk post #1
+
+2026-12-24 17:59:34 - INFO -   ⏳ Staying on this screen for 5s
+
++hard_stop_watchdog:10> kill -0 2734
++hard_stop_watchdog:10> date +%s
++hard_stop_watchdog:10> [ 1798115378 -lt 1798116417 ']'
++hard_stop_watchdog:10> sleep 20
+17:59:39 POSTED
++/Volumes/Seagate/Launchers/scheduled_designer_comment.sh:14> rc=0 
++/Volumes/Seagate/Launchers/scheduled_designer_comment.sh:15> date '+%Y-%m-%d %H:%M:%S'
++/Volumes/Seagate/Launchers/scheduled_designer_comment.sh:15> echo '2026-12-24 17:59:40 designer comment finished, exit 0'
+2026-12-24 17:59:40 designer comment finished, exit 0
++/Volumes/Seagate/Launchers/scheduled_designer_comment.sh:16> exit 0
++hard_stop_watchdog:10> kill -0 2734
++hard_stop_watchdog:11> kill -0 2734
++hard_stop_watchdog:11> exit 0

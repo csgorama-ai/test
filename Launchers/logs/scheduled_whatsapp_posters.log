@@ -53,3 +53,184 @@ input: /Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn/csv/campus_contacts
 18:05:24    typed text incomplete (0/1171 chars) - clearing and typing it once more
 18:08:54    FAILED: text only; text: the typed text does not match the message (0/1171 chars) - not sent (20261223_180853_text_mismatch.png)
 18:08:54    waiting 40 s
+18:00:07 [preflight] OK: internet up, 1 browser profile(s) free
+================ 2026-12-24 18:00:07 WhatsApp posters (3 recipients, end by 19:10)
+input: /Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn/csv/campus_contacts_clean.csv (Dec 24 17:37:50 2026)
+18:00 running with a hard stop in 70 min (19:10)
+18:00:07 sending to 3 real recipient(s) (launcher: 3; already today: 0; day limit 10)
+18:00:07 starting the WhatsApp Edge
+18:00:19 [1/12] Pankaj Kumar | DR C.V.RAMAN UNIVERSITY, VAISHALI (CVRU-Vaishali), BIHAR | 79*****069
+18:04:44    SENT: text only; text: text shows as 'sent'; portfolio link: text shows as 'delivered'
+18:04:44    waiting 253 s
+18:08:57 [2/12] Gurmeet Singh Bedi | Galgotias University | 99*****259
+Traceback (most recent call last):
+  File "/Volumes/Seagate/Claudes/WhatsApp_Posters/send_posters.py", line 986, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/Volumes/Seagate/Claudes/WhatsApp_Posters/send_posters.py", line 951, in main
+    browse_chat_list(d)
+    ~~~~~~~~~~~~~~~~^^^
+  File "/Volumes/Seagate/Claudes/WhatsApp_Posters/send_posters.py", line 226, in browse_chat_list
+    d.execute_script("const p=document.querySelector('#pane-side, [aria-label=\"Chat list\"]');"
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                     "if(p) p.scrollBy({top: arguments[0], behavior: 'smooth'});", random.randint(200, 500))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/remote/webdriver.py", line 680, in execute_script
+    return self.execute(command, {"script": script, "args": converted_args})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/remote/webdriver.py", line 569, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/remote/errorhandler.py", line 234, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: MicrosoftEdge=159.0.4402.72); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+0   msedgedriver                        0x0000000100e26d84 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4822160
+1   msedgedriver                        0x0000000100710040 msedgedriver + 278592
+2   msedgedriver                        0x00000001006ffcb8 msedgedriver + 212152
+3   msedgedriver                        0x000000010071c7fc msedgedriver + 329724
+4   msedgedriver                        0x000000010077cd3c msedgedriver + 724284
+5   msedgedriver                        0x00000001007940e0 msedgedriver + 819424
+6   msedgedriver                        0x000000010074f1c4 msedgedriver + 537028
+7   msedgedriver                        0x000000010082c004 msedgedriver + 1441796
+8   msedgedriver                        0x0000000100837de0 msedgedriver + 1490400
+9   msedgedriver                        0x0000000100dfa9a0 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4640940
+10  msedgedriver                        0x0000000100e062b0 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4688316
+11  msedgedriver                        0x0000000100df3e28 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4613428
+12  msedgedriver                        0x0000000100e1c04c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4777816
+13  msedgedriver                        0x0000000100e1c158 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4778084
+14  msedgedriver                        0x0000000100e269b4 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4821184
+15  libsystem_pthread.dylib             0x0000000187ab7bc4 _pthread_start + 132
+16  libsystem_pthread.dylib             0x0000000187ab2b7c thread_start + 4
+
+17 real attempts, 8 sent:
+  2026-12-22T11:43  94*****997  sent             Rajesh Chopra            Govt. Polytechnic Shergarh, Kaithal
+  2026-12-22T18:04  98*****028  failed           Harsh .                  and Internship Cell, Shivaji College
+2026-12-24 18:09:44 WhatsApp posters finished, exit 1
+09:00:06 [preflight] OK: internet up, 1 browser profile(s) free
+================ 2026-12-25 09:00:06 WhatsApp posters (1 recipients, end by 09:40)
+input: /Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn/csv/campus_contacts_clean.csv (Dec 24 17:37:50 2026)
+09:00 running with a hard stop in 40 min (09:40)
+09:00:06 sending to 1 real recipient(s) (launcher: 1; already today: 0; day limit 6)
+09:00:06 starting the WhatsApp Edge
+09:00:35 [1/4] Gurmeet Singh Bedi | Galgotias University | 99*****259
+09:06:37    SENT: text only; text: text shows as 'sent'; portfolio link: text shows as 'sent'
+09:07:21 DONE: 1 sent, 0 failed
+18 real attempts, 9 sent:
+  2026-12-22T11:43  94*****997  sent             Rajesh Chopra            Govt. Polytechnic Shergarh, Kaithal
+  2026-12-22T18:04  98*****028  failed           Harsh .                  and Internship Cell, Shivaji College
+2026-12-25 09:07:21 WhatsApp posters finished, exit 0
+10:45:06 [preflight] OK: internet up, 1 browser profile(s) free
+================ 2026-12-25 10:45:06 WhatsApp posters (1 recipients, end by 11:25)
+input: /Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn/csv/campus_contacts_clean.csv (Dec 24 17:37:50 2026)
+10:45 running with a hard stop in 40 min (11:25)
+10:45:06 sending to 1 real recipient(s) (launcher: 1; already today: 1; day limit 6)
+10:45:06 starting the WhatsApp Edge
+10:45:28 [1/4] Shreya Kumari | ICFAI University, Ranchi, Jharkhand | 79*****541
+10:48:34    connection to Edge lost (Message: no such window: target window already closed) - attaching again (try 2 of 3)
+10:49:44    FAILED: could not attach again: Message: session not created: cannot connect to microsoft edge at 127.0.0.1:9244
+10:49:44    waiting 54 s
+10:50:38 [2/4] Aditya Kumar | IIIT Una | 98*****376
+10:50:39    connection to Edge lost before this message (Message: no such window: target window already closed) - attaching again
+Traceback (most recent call last):
+  File "/Volumes/Seagate/Claudes/WhatsApp_Posters/send_posters.py", line 952, in main
+    browse_chat_list(d)
+    ~~~~~~~~~~~~~~~~^^^
+  File "/Volumes/Seagate/Claudes/WhatsApp_Posters/send_posters.py", line 226, in browse_chat_list
+    d.execute_script("const p=document.querySelector('#pane-side, [aria-label=\"Chat list\"]');"
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                     "if(p) p.scrollBy({top: arguments[0], behavior: 'smooth'});", random.randint(200, 500))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/remote/webdriver.py", line 680, in execute_script
+    return self.execute(command, {"script": script, "args": converted_args})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/remote/webdriver.py", line 569, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/remote/errorhandler.py", line 234, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchWindowException: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: MicrosoftEdge=159.0.4402.72)
+Stacktrace:
+0   msedgedriver                        0x0000000105696d84 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4822160
+1   msedgedriver                        0x0000000104f80040 msedgedriver + 278592
+2   msedgedriver                        0x0000000104f6043c msedgedriver + 148540
+3   msedgedriver                        0x0000000104fecb64 msedgedriver + 723812
+4   msedgedriver                        0x00000001050040e0 msedgedriver + 819424
+5   msedgedriver                        0x0000000104fbf1c4 msedgedriver + 537028
+6   msedgedriver                        0x000000010509c004 msedgedriver + 1441796
+7   msedgedriver                        0x00000001050a7de0 msedgedriver + 1490400
+8   msedgedriver                        0x000000010566a9a0 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4640940
+9   msedgedriver                        0x00000001056762b0 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4688316
+10  msedgedriver                        0x0000000105663e28 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4613428
+11  msedgedriver                        0x000000010568c04c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4777816
+12  msedgedriver                        0x000000010568c158 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4778084
+13  msedgedriver                        0x00000001056969b4 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4821184
+14  libsystem_pthread.dylib             0x0000000187ab7bc4 _pthread_start + 132
+15  libsystem_pthread.dylib             0x0000000187ab2b7c thread_start + 4
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Volumes/Seagate/Claudes/WhatsApp_Posters/send_posters.py", line 993, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/Volumes/Seagate/Claudes/WhatsApp_Posters/send_posters.py", line 958, in main
+    d = open_edge()
+  File "/Volumes/Seagate/Claudes/WhatsApp_Posters/send_posters.py", line 121, in open_edge
+    d = webdriver.Edge(options=o)
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/edge/webdriver.py", line 45, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        browser_name=DesiredCapabilities.EDGE["browserName"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        keep_alive=keep_alive,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/chromium/webdriver.py", line 66, in __init__
+    super().__init__(command_executor=executor, options=self.options)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/common/webdriver.py", line 25, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/remote/webdriver.py", line 358, in __init__
+    self.start_session(capabilities)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/remote/webdriver.py", line 464, in start_session
+    response = self.execute(Command.NEW_SESSION, caps)["value"]
+               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/remote/webdriver.py", line 569, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/selenium/webdriver/remote/errorhandler.py", line 234, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.SessionNotCreatedException: Message: session not created: cannot connect to microsoft edge at 127.0.0.1:9244
+from unknown error: unable to discover open pages; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+0   msedgedriver                        0x0000000105202d84 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4822160
+1   msedgedriver                        0x0000000104aec040 msedgedriver + 278592
+2   msedgedriver                        0x0000000104b27938 msedgedriver + 522552
+3   msedgedriver                        0x0000000104b1ddfc msedgedriver + 482812
+4   msedgedriver                        0x0000000104b5e6c8 msedgedriver + 747208
+5   msedgedriver                        0x0000000104b2b1c4 msedgedriver + 537028
+6   msedgedriver                        0x0000000104c08004 msedgedriver + 1441796
+7   msedgedriver                        0x0000000104c13de0 msedgedriver + 1490400
+8   msedgedriver                        0x00000001051d69a0 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4640940
+9   msedgedriver                        0x00000001051e22b0 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4688316
+10  msedgedriver                        0x00000001051cfe28 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4613428
+11  msedgedriver                        0x00000001051f804c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4777816
+12  msedgedriver                        0x00000001051f8158 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4778084
+13  msedgedriver                        0x00000001052029b4 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 4821184
+14  libsystem_pthread.dylib             0x0000000187ab7bc4 _pthread_start + 132
+15  libsystem_pthread.dylib             0x0000000187ab2b7c thread_start + 4
+
+19 real attempts, 9 sent:
+  2026-12-22T11:43  94*****997  sent             Rajesh Chopra            Govt. Polytechnic Shergarh, Kaithal
+  2026-12-22T18:04  98*****028  failed           Harsh .                  and Internship Cell, Shivaji College
+2026-12-25 10:52:36 WhatsApp posters finished, exit 1
