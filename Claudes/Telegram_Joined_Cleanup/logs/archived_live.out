@@ -1,0 +1,78 @@
+(node:93623) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+13:54:42 LIVE: Archived Chats holds 33 chat(s): Suraj Laundry Ghansoli 12 Rs Pair; Prerna Chandaniya Paytm; Deleted Account; Jessi Intern; Jahanvi Intern; Maria Intern; Vartikaa Garg Intern; Abinaya nandhini suresh 2145; Jani Mol Intern; Deleted Account; Deleted Account; Interns; Deleted Account; Deleted Account; Deleted Account; Deleted Account; Deleted Account; Ashay; Deleted Account; Deleted Account; Deleted Account; Deleted Account; Deleted Account; Mahak; Deleted Account; Deleted Account; BPO; MCQ PGDM Project Management; MCQs DBI; PPT Project Management; PPT- MBA 109 - Entrepreneurship Development; Deleted Account; Exampeth issues
+13:54:54   [deleted #1] Suraj Laundry Ghansoli 12 Rs Pair
+13:55:16   [deleted #2] Prerna Chandaniya Paytm
+13:55:36   [deleted #3] Deleted Account
+13:55:52   [deleted #4] Jessi Intern
+13:56:11   [deleted #5] Jahanvi Intern
+13:56:27   [deleted #6] Maria Intern
+13:56:45   [deleted #7] Vartikaa Garg Intern
+13:57:05   [deleted #8] Abinaya nandhini suresh 2145
+13:57:25   [deleted #9] Jani Mol Intern
+13:57:46   [deleted #10] Deleted Account
+13:58:03   [deleted #11] Deleted Account
+13:58:22   [deleted #12] Interns
+13:58:42   [deleted #13] Interns
+13:59:00   [deleted #14] Interns
+13:59:19   [deleted #15] Interns
+13:59:39   [deleted #16] Interns
+13:59:57   [deleted #17] Interns
+14:00:15   [deleted #18] Interns
+14:00:33   [deleted #19] Interns
+14:00:50   [deleted #20] Interns
+14:01:10   [deleted #21] Interns
+14:01:30   [deleted #22] Interns
+14:01:48   [deleted #23] Interns
+14:02:08   [deleted #24] Interns
+14:02:24   [deleted #25] Interns
+14:02:41   [deleted #26] Interns
+14:03:00   [deleted #27] Interns
+14:03:21   [deleted #28] Interns
+14:03:37   [deleted #29] Interns
+14:03:55   [deleted #30] Interns
+14:04:10   [deleted #31] Interns
+14:04:27   [deleted #32] Interns
+14:04:48   [deleted #33] Interns
+14:05:07   [deleted #34] Interns
+14:05:22   [deleted #35] Interns
+14:05:43   [deleted #36] Interns
+14:06:00   [deleted #37] Interns
+14:06:20   [deleted #38] Interns
+14:06:40   [deleted #39] Interns
+14:07:00   [deleted #40] Interns
+14:07:16   [deleted #41] Interns
+14:07:33   [deleted #42] Interns
+14:07:52   [deleted #43] Interns
+14:08:13   [deleted #44] Interns
+14:08:32   [deleted #45] Interns
+14:08:49   [deleted #46] Interns
+14:09:05   [deleted #47] Interns
+14:09:24   [deleted #48] Interns
+14:09:45   [deleted #49] Interns
+14:10:01   [deleted #50] Interns
+14:10:18   [deleted #51] Interns
+14:10:33   [deleted #52] Interns
+14:10:46   [deleted #53] Interns
+14:11:01   [deleted #54] Interns
+14:11:18   [deleted #55] Interns
+14:11:34   [deleted #56] Interns
+14:11:51   [deleted #57] Interns
+14:12:12   [deleted #58] Interns
+14:12:28   [deleted #59] Interns
+14:12:47   [deleted #60] Interns
+14:13:07   [deleted #61] Interns
+14:13:26   [deleted #62] Interns
+14:13:47   [deleted #63] Interns
+14:14:04   [deleted #64] Interns
+Traceback (most recent call last):
+  File "/Volumes/Seagate/Claudes/Telegram_Joined_Cleanup/delete_archived_edge.py", line 156, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/Volumes/Seagate/Claudes/Telegram_Joined_Cleanup/delete_archived_edge.py", line 135, in main
+    row.scroll_into_view_if_needed(timeout=5000); pause(0.6, 1.8)
+                                                  ~~~~~^^^^^^^^^^
+  File "/Volumes/Seagate/Claudes/Telegram_Joined_Cleanup/delete_archived_edge.py", line 54, in pause
+    time.sleep(random.uniform(a, b))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
