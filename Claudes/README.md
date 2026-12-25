@@ -52,6 +52,17 @@ Last updated: 2026-12-14.
 | Back up the whole Seagate disk to GitHub (csgorama-ai/test, public; no keys / passwords) | `/Volumes/Seagate/Launchers/github_backup` (README there); by hand: `Backup_Seagate_to_GitHub.command` | daily 11:00 |
 | Find lawyers' contact details (Pune etc.) | `Lawyer_Contacts_India` | by hand (parked) |
 
+## 2a. On demand on MOBILE DATA (Google searches for LinkedIn posts) - ask the agent by these names
+Rule (user 2026-12-24): Google blocks the home Wi-Fi IP, so the projects that search Google for LinkedIn posts run ONLY
+on demand, after Sandeep switches the computer to MOBILE DATA (phone hotspot; its IP changes often, fewer blocks).
+Never scheduled. Best time 19:00-24:00 - this window is kept free of other heavy jobs. Everything else stays on the
+home Wi-Fi. Switch back to Wi-Fi when the run is done.
+
+| Name (say this to the agent) | Project | Where | How to run |
+|---|---|---|---|
+| **Campus Script** | `Campus_Hiring_Drive_LinkedIn` - 8 Google searches for campus / TPO LinkedIn posts -> posts -> college / TPO contacts -> clean CSV on Telegram (also the input of the WhatsApp sender) | this Mac | double-click `/Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn/Run_Campus_Script_OnDemand.command` (shows network + public IP, 10 s to cancel, hard stop 75 min, start before 22:45); log `/Volumes/Seagate/Launchers/logs/scheduled_campus_hiring.log` |
+| **LinkedIn Job Search** | Google searches for LinkedIn job / hiring posts (also hit by Google blocks) | **not set up on this Mac yet** - the project is still on the Windows PC; Sandeep will share it | placeholder: folder, launcher and log are added here once the project is on this Mac (same rules: on demand, mobile data, 19:00-24:00) |
+
 ## 3. Project directory
 
 ### Job applications
@@ -92,7 +103,7 @@ Last updated: 2026-12-14.
 | `Instagram_College_Comments` | PlacementHub competition comments on college posts (jain35 Firefox + internsafar2026 Brave); event campaigns per city; DM campaign stopped 2026-12-12 | comments 05:20; events on request | to write |
 | `Instagram_Certificates` | Posts competition certificates from `input/` on @internsafar2026 (Brave 9227), fresh browser per post, max 10 per run; posted -> `processed/`, unclear -> `needs_check/`; captions set per event in the script | on demand (since 2026-12-20) | yes |
 | `KimiStudio` | Kimi / DeepSeek design studio from the Windows PC: posters, certificates, standees, decks, documents; `retry_kimi.py` keeps asking Kimi for the CadraThon poster designs. Keys in `keys/`, fonts in `shared/fonts/` - both kept out of GitHub | set up 21 Dec 2026; by hand | `README_MAC.md` |
-| `Campus_Hiring_Drive_LinkedIn` | 8 Google searches for LinkedIn "campus hiring drive" posts -> opens the posts -> college / TPO contacts CSV -> CSV on Telegram (Edge, own profile, port 9333) | live: daily 16:35 (since 22 Dec 2026), clean CSV on Telegram | `README_MAC.md` |
+| `Campus_Hiring_Drive_LinkedIn` | 8 Google searches for LinkedIn "campus hiring drive" posts -> opens the posts -> college / TPO contacts CSV -> CSV on Telegram (Edge, own profile, port 9333) | ON DEMAND only, on mobile data ("Campus Script", section 2a; daily 16:35 schedule removed 24 Dec 2026) | `README_MAC.md` |
 | `Instagram_Automation` | Like and comment on Instagram from jain35 (Firefox 2831) | by hand | yes |
 | `Excis` | Instagram comments from jain35 for Excis (Firefox 2831) | by hand | yes |
 | `Twitter_Campaigns` | InternSafar tweets to college / state handles (Firefox); daily complaints from @AppKiAawaz (Brave, since 2026-12-16): MSEDCL power rates, PMC Hadapsar station roads | 06:00, 12:30; 22:15 | `README_MAC.md` |
@@ -136,9 +147,15 @@ Rule (user 2026-12-15): this table is the list of scheduled jobs. Whenever a sch
 removed, this table is updated in the same step, so the list is read here (no `launchctl` needed). Checked against
 launchd: 2026-12-15 16:05 (29 loaded jobs); since then added: MSEDCL tweet 22:15, cache cleanup 04:00, Instagram evening 22:30, RCS phone 2 08:15 / 13:15 / 18:15, Gmail archive 21:30.
 
+Evening window (user 2026-12-24): 19:00-24:00 is kept for the on-demand Google-search projects on mobile data
+(section 2a). Heavy jobs were moved out of it; the small checks still scheduled there (email check 20:30, reply needed
+21:05, Gmail archive 21:30, responses / WhatsApp check every 2 h, hourly status / Telegram retry) and every other job
+SKIP their run while `/Volumes/Seagate/Launchers/MOBILE_DATA_RUN.flag` is set by a running on-demand launcher.
+
 | Time (IST) | Job | Project / script | launchd label (`com.sandeep.` + ...) |
 |---|---|---|---|
 | 00:15 | Naukri jobs that link to company sites | `ATS/JobPortals` (`naukri_external_links.py`) | `naukri.external.daily0015` |
+| 00:50 | Instagram college comments, night run: 6 per account, stop 01:55 (was 22:30 until 24 Dec) | `Instagram_College_Comments` (`scheduled_instagram.sh 6 0 01:55`) | `instagram.college.daily2230` (runs 00:50) |
 | 01:00 | Guest ATS pull (Teamtailor, Zoho, Manatal, Phenom) | `ATS/shared/pull_guest_jobs.py` | `ats.guest.pull.daily0100` |
 | 02:00 | ADP job pull | `ATS/ADP/01_Pull_Jobs` | `ats.adp.pull.daily0200` |
 | 03:00 | Breezy job pull | `ATS/BreezyHR/01_Pull_Jobs` | `ats.breezy.pull.daily0300` |
@@ -148,19 +165,22 @@ launchd: 2026-12-15 16:05 (29 loaded jobs); since then added: MSEDCL tweet 22:15
 | 06:00 | Twitter InternSafar campaign (10 tweets) | `Twitter_Campaigns` | `twitter.internsafar.daily0600` |
 | 06:30 | RCS cleanup (only after a campaign day) | `Mumbai_Colleges_RCS` | `rcs.cleanup.daily0630` |
 | 07:00 | LinkedIn Easy Apply | `LinkedIn_JobsAutomation` | `linkedin.easyapply.daily0700` |
+| 07:30 | Telegram joined-chat cleanup (10 min; was 22:00 until 24 Dec) | `Telegram_Joined_Cleanup` | `telegram.cleanup.daily2200` (runs 07:30) |
 | 08:00 | Email check + questions for Sandeep | `ATS/EmailActions`, `ATS/shared/ask_user.py` | `email.actions.twicedaily` |
 | 08:00 | RCS Bizathon campaign (1 of 3) | `Mumbai_Colleges_RCS` | `rcs.bizathon.4xdaily` |
 | 08:15 | RCS GPT GURU text + image campaign from phone 8275472153 (Edge), 1 of 3, up to 100, hard stop 195 min - TRIAL, runs together with phone 1 (15 min later) | `Mumbai_Colleges_RCS` (`scheduled_rcs_phone2.sh`) | `rcs.gptguru.phone2.3xdaily` |
 | 08:30 | Naukri apply, Sandeep (jain35), hard stop 75 min | `Naukri_Automation_37` | `naukri.jain35.daily0830` |
 | 09:00 | Failure report: MAJOR + Minor Telegrams | `/Volumes/Seagate/Launchers/daily_failure_report.py` | `failure.report.daily0900` |
+| 10:30 | Inbox Hiring Emailer (was 21:15 until 24 Dec) | `LinkedIn_Inbox_Hiring_Emailer_PublicLI_68` | `inbox.hiring.daily1630` (runs 10:30) |
 | 11:00 | GitHub backup of the whole Seagate disk to csgorama-ai/test (only changes; keys / passwords left out; Telegram only on failure) | `Launchers/github_backup` | `github.backup.daily1100` |
+| 11:00 | X engagement @AppKiAawaz: 3 cycles x (3 likes + 1 follow), hard stop 60 min (was 22:15 until 24 Dec) | `Twitter_AppKiAawaz_Engage` | `twitter.appkiaawaz.engage.daily2215` (runs 11:00) |
 | 12:30 | Job portals (NaukriGulf, Bayt, Hiredly; 30 min) | `ATS/JobPortals` | `jobportals.daily1230` |
 | 12:30 | Twitter InternSafar campaign (10 tweets) | `Twitter_Campaigns` | `twitter.internsafar.daily1230` |
 | 13:00 | RCS Bizathon campaign (2 of 3) | `Mumbai_Colleges_RCS` | `rcs.bizathon.4xdaily` |
 | 13:15 | RCS GPT GURU text + image campaign from phone 8275472153 (Edge), 2 of 3, up to 100, hard stop 195 min - TRIAL, runs together with phone 1 (15 min later) | `Mumbai_Colleges_RCS` (`scheduled_rcs_phone2.sh`) | `rcs.gptguru.phone2.3xdaily` |
 | 13:30 | Workday apply | `ATS/Workday` | `ats.workday.daily1330` |
 | 15:30 | Naukri apply, Gomathy OR Milind - they ALTERNATE (Gomathy 17, 19, 21 Dec ...; Milind 18, 20, 22 Dec ...); never both on one day; hard stop 60 min for both | `Chrome Gomathy_72`, `Milind_62` | `naukri.gomathy.daily1030` (runs 15:30), `naukri.milind.daily1530` |
-| 16:35 | Campus hiring drive: Google searches -> LinkedIn posts -> contacts -> Script 10 cleanup -> clean CSV on Telegram; latest start 16:55, hard stop 17:20 | `Campus_Hiring_Drive_LinkedIn` | `campus.hiring.daily1635` |
+| 16:35 | Instagram college comments (GPT Guru, 2 comments per college), 7 per account, stop 17:30 (was 19:15 until 24 Dec) | `Instagram_College_Comments` (`scheduled_instagram.sh 7 0 17:30`) | `instagram.college.daily1915` (runs 16:35) |
 | 17:35 | ADP follow-up of incomplete applications, then ADP apply (80 min) | `ATS/ADP` | `ats.adp.apply.daily1735` |
 | 18:00 | Breezy apply | `ATS/BreezyHR` | `ats.breezy.apply.daily1800` |
 | 18:00 | RCS Bizathon campaign (3 of 3) | `Mumbai_Colleges_RCS` | `rcs.bizathon.4xdaily` |
@@ -168,11 +188,8 @@ launchd: 2026-12-15 16:05 (29 loaded jobs); since then added: MSEDCL tweet 22:15
 | 19:45 | Guest ATS apply (Phenom, Teamtailor, Manatal, Zoho) | `ATS` (`scheduled_guest_ats.sh`) | `ats.guest.apply.daily1945` |
 | 20:30 | Email check + questions for Sandeep | `ATS/EmailActions`, `ATS/shared/ask_user.py` | `email.actions.twicedaily` |
 | 21:05 | "Email reply needed" Telegram | `ATS/ResponseHandler/email_reply_needed.py` | `responses.emailreply.daily2105` |
-| 21:15 | Inbox Hiring Emailer (label says 1630, runs 21:15) | `LinkedIn_Inbox_Hiring_Emailer_PublicLI_68` | `inbox.hiring.daily1630` |
 | 21:30 | Gmail clean-up: job mails that need nothing ("application received", "not considering you") -> label `ApplicationReceived` + archived; AI decides per mail (3 random NVIDIA keys, then DeepSeek) | `ATS/ResponseHandler/archive_confirmations.py` (`scheduled_archive_job_mails.sh`) | `gmail.archive.daily2130` |
-| 22:00 | Telegram joined-chat cleanup (10 min) | `Telegram_Joined_Cleanup` | `telegram.cleanup.daily2200` |
 | 22:15 (PAUSED 21 Dec: engagement first, Sandeep decides) | ALL complaint tweets from @AppKiAawaz (Brave), one after the other, 60-150 s apart, new wording daily: MSEDCL power rates, PMC Hadapsar station roads (@PMCPune @CPPuneCity), MyGate feature request (@MyGate_com); new complaints are added to this same run (`TOPICS`); first run 16 Dec 2026 | `Twitter_Campaigns/Python_Scripts/post_msedcl_complaint.py` | `twitter.msedcl.daily2215` |
-| 22:30 | Instagram college comments, evening run: 6 per account (@jain35 Firefox, then @internsafar2026 Brave), hard stop 00:10; first run 17 Dec 2026 | `Instagram_College_Comments` (`scheduled_instagram.sh 6 0 00:10`) | `instagram.college.daily2230` |
 
 Repeating jobs:
 
@@ -180,6 +197,7 @@ Repeating jobs:
 |---|---|---|---|
 | Every 2 h at :05 (00:05 ... 22:05) | WhatsApp new-message check | `WhatsApp_New_Message_Alerts` | `whatsapp.alerts.hourly` |
 | Every 2 h at :10 (00:10 ... 22:10; summary at 20:10) | Job-application responses | `ATS/ResponseHandler` | `responses.every2h` |
+| 09:00, 10:45, 12:30, 14:15, 16:00, 17:45 | WhatsApp GPT Guru message to ONE college contact per run (text + portfolio link), daily cap 6 (user 2026-12-24) | `WhatsApp_Posters` (`scheduled_whatsapp_posters.sh`) | `whatsapp.posters.6xdaily` |
 | Every hour at :40 | Alert queue flush (retries undelivered Telegrams) | `shared/ntfy_gate.py` | `ntfy.queue.hourly` |
 | Every hour at :00 | Status script | `/Volumes/Seagate/Launchers/half_hourly_status.py` | `status.halfhourly` |
 | Always (on AC power) | Keep the Mac awake | - | `keepawake.onac` |
@@ -190,7 +208,7 @@ One-time jobs (remove themselves after running; delete the row once done). None 
 | When | Job | Script | launchd label |
 |---|---|---|---|
 
-Stopped (plist in `~/Library/LaunchAgents/_disabled/`): Instagram DMs 21:00 (`instagram.dm.daily2100`, since 2026-12-12).
+Stopped (plist in `~/Library/LaunchAgents/_disabled/`): Instagram DMs 21:00 (`instagram.dm.daily2100`, since 2026-12-12); Campus hiring drive 16:35 (`campus.hiring.daily1635`, since 2026-12-24: on demand on mobile data, section 2a).
 Run scripts, waits and logs per job: `/Volumes/Seagate/Launchers/README.md`.
 
 ## 5. Rules every project follows
