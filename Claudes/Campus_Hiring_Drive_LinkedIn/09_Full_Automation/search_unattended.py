@@ -24,6 +24,7 @@ import importlib.util
 import json
 import os
 import random
+import re
 import socket
 import subprocess
 import sys
@@ -75,7 +76,17 @@ function liPost(a) {   // 2026-12-22: Google may wrap result links (/url?q=..., 
   }
   return null;
 }
+const liGoto = a => /\/goto\?url=/.test(a.getAttribute('href') || '') && a.querySelector('h3') &&
+  /^\s*LinkedIn\s*·/m.test(((a.closest('div.MjjYud, div.g, div[data-hveid], div[data-rpos]') || a.parentElement || {}).innerText) || '');
 for (const a of document.querySelectorAll('a[href]')) {
+  if (!liPost(a) && liGoto(a)) {          // 2026-12-24: resolved to the LinkedIn address in Python (one 302 each)
+    if (seen.has(a.href)) continue;
+    seen.add(a.href);
+    const box = a.closest('div.MjjYud, div.g, div[data-hveid], div[data-rpos]');
+    const sn = box ? box.querySelector('.VwiC3b') : null;
+    out.push({href: a.href, goto: true, title: (a.querySelector('h3').innerText || '').trim(), snippet: sn ? sn.innerText.trim() : ''});
+    continue;
+  }
   const u = liPost(a);
   if (!u) continue;
   const href = 'https://www.linkedin.com' + u.pathname;
@@ -243,9 +254,44 @@ class Searcher:
             time.sleep(2)
         return False
 
+    def resolve_goto(self, results: list) -> list:
+        """2026-12-24: Google's /goto?url=<token> links -> the LinkedIn post address, from the 302 'Location' of ONE
+        request each (the redirect is not followed, LinkedIn is not loaded). 2-5 s apart (human pace)."""
+        import urllib.error, urllib.request
+        if not any(r.get("goto") for r in results):
+            return results
+        class _NoRedirect(urllib.request.HTTPRedirectHandler):
+            def redirect_request(self, *a, **k):
+                return None
+        opener = urllib.request.build_opener(_NoRedirect)
+        ua = self.driver.execute_script("return navigator.userAgent")
+        cookies = "; ".join(f"{c['name']}={c['value']}" for c in self.driver.get_cookies())
+        ref = self.driver.current_url
+        out, n = [], 0
+        for r in results:
+            if not r.get("goto"):
+                out.append(r); continue
+            if n:
+                time.sleep(random.uniform(2, 5))
+            n += 1
+            loc = ""
+            try:
+                req = urllib.request.Request(r["href"], headers={"User-Agent": ua, "Cookie": cookies, "Referer": ref})
+                opener.open(req, timeout=20)
+            except urllib.error.HTTPError as e:
+                loc = e.headers.get("Location") or ""
+            except Exception as e:  # noqa: BLE001
+                log(f"   could not resolve a Google link ({str(e)[:60]})")
+            m = re.match(r"https?://([a-z]+\.)?linkedin\.com(/posts/[^?#\s]+)", loc)
+            if m:
+                out.append({"href": "https://www.linkedin.com" + m.group(2), "title": r["title"], "snippet": r["snippet"]})
+        log(f"   {len(out)} LinkedIn post link(s) resolved from {n} Google link(s)")
+        return out
+
     def save_page_myself(self, item) -> bool:
         """SingleFile did not save the page: write the results in the form Script 08 reads."""
         results = self.driver.execute_script(RESULTS_JS) or []
+        results = self.resolve_goto(results)
         if not results:
             return False
         rows = "\n".join(
@@ -427,7 +473,7 @@ def main() -> int:
     if dropped and not saved and not empty:
         # Not handled: every search was blocked even with close / 5-min wait / reopen (user: Telegram only then)
         kinds = ", ".join(sorted(set(searcher.block_kinds))) or "block"
-        notify("Campus hiring drive: Google CAPTCHA / block NOT handled",
+        notify("❗ IMPORTANT\nCampus hiring drive: Google CAPTCHA / block NOT handled",
                f"All {len(dropped)} searches were blocked ({kinds}), even after closing the browser, waiting "
                f"{BLOCK_REOPEN_WAIT // 60} min and reopening each time. The run goes on with pages already saved; "
                "the next run searches these days again.", next((x for x in reversed(searcher.block_shots) if x), ""))

@@ -143,7 +143,7 @@ def send_csv_on_telegram(r: "Runner", started: float, results: list) -> None:
         cc.write(cc.OUT_UNCLEAR, fields, unclear)
     except Exception as e:  # noqa: BLE001
         r.say(f"cleanup step failed: {e}")
-        _telegram("Campus hiring drive: FAILED", f"The cleanup step (Script 10) failed ({e}).\n"
+        _telegram("❗ IMPORTANT\nCampus hiring drive: FAILED", f"The cleanup step (Script 10) failed ({e}).\n"
                   "ACTION - see 09_Full_Automation/logs")
         return
     col = sum(x["Record Type"] == "College" for x in main_rows)
@@ -153,7 +153,7 @@ def send_csv_on_telegram(r: "Runner", started: float, results: list) -> None:
     caption = (f"Campus hiring drive {date.today():%d %b}: {len(main_rows)} contacts ({new} new) - College {col}, "
                f"Corporate {len(main_rows) - col}; {phones} with a phone. {len(unclear)} Unclear kept separately."
                + (f" Problems: {', '.join(skipped)} (see the log)." if skipped else ""))
-    ok = telegram_document(str(cc.OUT), caption, "text/csv")
+    ok = telegram_document(str(cc.OUT), "❗ IMPORTANT\n" + caption, "text/csv")   # user 2026-12-24
     r.say(f"Telegram: {'sent' if ok else 'FAILED to send'} {cc.OUT.name} ({len(main_rows)} contacts, {new} new)")
 
 
@@ -162,7 +162,7 @@ def notify_failure(body: str) -> None:
     try:
         sys.path.insert(0, "/Volumes/Seagate/Claudes/shared")
         from ntfy_gate import _telegram
-        _telegram("Campus hiring drive: FAILED", body + "\nACTION - see Campus_Hiring_Drive_LinkedIn/09_Full_Automation/logs")
+        _telegram("❗ IMPORTANT\nCampus hiring drive: FAILED", body + "\nACTION - see Campus_Hiring_Drive_LinkedIn/09_Full_Automation/logs")
     except Exception as e:  # noqa: BLE001
         print(f"Telegram not sent: {e}")
 

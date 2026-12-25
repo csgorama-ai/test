@@ -410,7 +410,11 @@ function liPost(a) {   // 2026-12-22: Google may wrap result links (/url?q=..., 
   return null;
 }
 let posts = 0;
-for (const a of document.querySelectorAll('a[href]')) { if (liPost(a)) posts++; }
+// 2026-12-24: Google now links results through an opaque /goto?url=<token>; a LinkedIn result is then a link with
+// a title (h3) whose result box shows the source "LinkedIn · <name>".
+const liGoto = a => /\\/goto\\?url=/.test(a.getAttribute('href') || '') && a.querySelector('h3') &&
+  /^\\s*LinkedIn\\s*·/m.test(((a.closest('div.MjjYud, div.g, div[data-hveid], div[data-rpos]') || a.parentElement || {}).innerText) || '');
+for (const a of document.querySelectorAll('a[href]')) { if (liPost(a) || liGoto(a)) posts++; }
 return {url: location.href, ready: document.readyState, text: t,
         posts: posts,
         next: !!document.querySelector('#pnnext, a[aria-label="Next page"], a[aria-label="Next"]'),
