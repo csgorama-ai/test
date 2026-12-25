@@ -948,7 +948,14 @@ def main() -> int:
                 break
             mask = f"{t['phone'][:2]}*****{t['phone'][-3:]}"
             log(f"[{n}/{len(targets)}] {t['name'] or '-'} | {t['college'] or '-'} | {mask}")
-            browse_chat_list(d)
+            try:
+                browse_chat_list(d)
+            except Exception as e:                   # 2026-12-24: connection to Edge lost BETWEEN messages ended the run
+                if not CONN_ERR.search(str(e)):
+                    raise
+                log(f"   connection to Edge lost before this message ({str(e).splitlines()[0][:80]}) - attaching again")
+                time.sleep(random.uniform(8, 15))
+                d = open_edge()
             COMMIT["poster"] = COMMIT["text"] = False
             try:
                 status, detail, d = deliver(d, t, text, a)
