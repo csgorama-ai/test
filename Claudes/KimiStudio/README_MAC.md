@@ -157,3 +157,12 @@ KimiStudio/
 - Text looks wrong on a poster: a font is missing from `shared/fonts/`.
 - A worker stopped with "gave up: time limit reached": start again, optionally with `--max-hours 24`.
 - Every attempt shows `read timed out` for hours while the model check says `listed`: NVIDIA's free queue is full. Keep it running; running only `--only A` lowers the load.
+
+## Free-form SVG poster (make_svg_poster.py, added 25 Dec 2026)
+Kimi (DeepInfra key `keys/deepinfra.json`) draws the whole poster as SVG, so it is not limited to the 3 template themes.
+Headless Chrome renders it to PNG locally. The logo goes where Kimi wrote `href="LOGO"`.
+```
+.venv/bin/python make_svg_poster.py --brief prompts/xmas_newyear_2027.txt --out output/posters/xmas_newyear_2027
+.venv/bin/python make_svg_poster.py --brief x.txt --out output/posters/x --from-svg output/posters/x_10-18_raw.svg   (re-render, free)
+```
+Cost: about $0.17 per poster (Christmas 2027: 757 tokens in, 18,203 out, 13,175 of them reasoning; 224 s). Each reply is saved in `logs/svg_reply_*.txt`.

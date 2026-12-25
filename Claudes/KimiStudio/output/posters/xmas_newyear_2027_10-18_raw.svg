@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#0E0020"/>
+      <stop offset="0.34" stop-color="#24003F"/>
+      <stop offset="0.66" stop-color="#3D0066"/>
+      <stop offset="1" stop-color="#15072F"/>
+    </linearGradient>
+    <radialGradient id="purpleAura">
+      <stop offset="0" stop-color="#7A00C2" stop-opacity="0.68"/>
+      <stop offset="0.55" stop-color="#7A00C2" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#7A00C2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="warmAura">
+      <stop offset="0" stop-color="#FFD600" stop-opacity="0.19"/>
+      <stop offset="0.48" stop-color="#FFC84A" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#FFD600" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette">
+      <stop offset="0.58" stop-color="#080012" stop-opacity="0"/>
+      <stop offset="1" stop-color="#080012" stop-opacity="0.62"/>
+    </radialGradient>
+    <linearGradient id="capTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#A553ED"/>
+      <stop offset="0.42" stop-color="#6713A0"/>
+      <stop offset="1" stop-color="#2B004D"/>
+    </linearGradient>
+    <linearGradient id="capBase" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0" stop-color="#7118AA"/>
+      <stop offset="1" stop-color="#280047"/>
+    </linearGradient>
+    <linearGradient id="yearGold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0" stop-color="#FFF8CF"/>
+      <stop offset="0.35" stop-color="#FFD600"/>
+      <stop offset="0.72" stop-color="#EBA91B"/>
+      <stop offset="1" stop-color="#FFF0A0"/>
+    </linearGradient>
+    <linearGradient id="cometInk" gradientUnits="userSpaceOnUse" x1="560" y1="300" x2="850" y2="1010">
+      <stop offset="0" stop-color="#FFFCE8"/>
+      <stop offset="0.45" stop-color="#FFD600" stop-opacity="0.88"/>
+      <stop offset="0.82" stop-color="#FFE374" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFD600" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="pill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F4EDFF"/>
+    </linearGradient>
+    <filter id="goldGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="lightGlow" x="-150%" y="-150%" width="400%" height="400%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="capShadow" x="-25%" y="-20%" width="150%" height="155%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#080012" flood-opacity="0.58"/>
+    </filter>
+    <filter id="pillShadow" x="-30%" y="-60%" width="160%" height="220%">
+      <feDropShadow dx="0" dy="10" stdDeviation="18" flood-color="#090014" flood-opacity="0.45"/>
+    </filter>
+    <pattern id="snow" width="170" height="230" patternUnits="userSpaceOnUse" patternTransform="rotate(7)">
+      <circle cx="18" cy="30" r="2.2" fill="#FFFFFF" opacity="0.42"/>
+      <circle cx="78" cy="13" r="1.2" fill="#FFF6D6" opacity="0.54"/>
+      <circle cx="143" cy="51" r="2.8" fill="#FFFFFF" opacity="0.2"/>
+      <circle cx="45" cy="94" r="1.5" fill="#FFFFFF" opacity="0.32"/>
+      <circle cx="113" cy="119" r="2" fill="#F4E6FF" opacity="0.42"/>
+      <circle cx="157" cy="160" r="1.1" fill="#FFFFFF" opacity="0.6"/>
+      <circle cx="27" cy="183" r="2.6" fill="#FFFFFF" opacity="0.18"/>
+      <circle cx="88" cy="211" r="1.6" fill="#FFF4C2" opacity="0.38"/>
+      <circle cx="137" cy="222" r="0.9" fill="#FFFFFF" opacity="0.56"/>
+    </pattern>
+    <pattern id="starfield" width="290" height="310" patternUnits="userSpaceOnUse">
+      <circle cx="35" cy="72" r="1.3" fill="#FFF5C4" opacity="0.65"/>
+      <circle cx="238" cy="45" r="1" fill="#FFFFFF" opacity="0.52"/>
+      <circle cx="160" cy="254" r="1.4" fill="#E9D2FF" opacity="0.55"/>
+      <path d="M112 142l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z" fill="#FFD600" opacity="0.35"/>
+      <path d="M260 202l1.5 4.5 4.5 1.5-4.5 1.5-1.5 4.5-1.5-4.5-4.5-1.5 4.5-1.5Z" fill="#FFFFFF" opacity="0.4"/>
+      <path d="M54 282l1.5 4.5 4.5 1.5-4.5 1.5-1.5 4.5-1.5-4.5-4.5-1.5 4.5-1.5Z" fill="#D9B5FF" opacity="0.42"/>
+    </pattern>
+    <pattern id="glitter" width="46" height="46" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="9" r="2.4" fill="#FFFDF0"/>
+      <circle cx="35" cy="31" r="1.6" fill="#FFF4A8"/>
+      <circle cx="12" cy="38" r="1" fill="#FFFFFF"/>
+      <path d="M24 13l1.8 5.2L31 20l-5.2 1.8L24 27l-1.8-5.2L17 20l5.2-1.8Z" fill="#FFFFFF" opacity="0.92"/>
+    </pattern>
+    <symbol id="sparkle" viewBox="-10 -10 20 20">
+      <path d="M0 -9 C1 -2 2 -1 9 0 C2 1 1 2 0 9 C-1 2 -2 1 -9 0 C-2 -1 -1 -2 0 -9 Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="flake" viewBox="-12 -12 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round">
+        <path d="M0-10V10M-8.66-5L8.66 5M-8.66 5L8.66-5"/>
+        <path d="M0-10l-2.5 2.5M0-10l2.5 2.5M0 10l-2.5-2.5M0 10l2.5-2.5"/>
+      </g>
+      <circle r="1.8" fill="currentColor"/>
+    </symbol>
+    <symbol id="star" viewBox="-40 -40 80 80">
+      <path d="M0-32L7.6-10.4L30.4-9.9L12.2 4L18.8 25.9L0 13L-18.8 25.9L-12.2 4L-30.4-9.9L-7.6-10.4Z" fill="url(#yearGold)" stroke="#FFF7CF" stroke-width="1.4"/>
+      <path d="M0-25L5-7L23-7L8 3L13 19L0 9Z" fill="#FFFFFF" opacity="0.2"/>
+    </symbol>
+    <symbol id="mortarboard" viewBox="-165 -45 330 130">
+      <path d="M-80 10V52Q0 82 80 52V10L0 40Z" fill="url(#capBase)" stroke="#A96BDB" stroke-opacity="0.48" stroke-width="1.6"/>
+      <path d="M-72 50Q0 73 72 50" fill="none" stroke="#D9A8FF" stroke-opacity="0.24" stroke-width="1.6"/>
+      <path d="M0-40L158 0L0 40L-158 0Z" fill="url(#capTop)" stroke="#D6A3FA" stroke-opacity="0.65" stroke-width="1.8"/>
+      <path d="M-145 0L0 37L145 0" fill="none" stroke="#F0DAFF" stroke-opacity="0.18" stroke-width="1.3"/>
+      <path d="M0-38L145 0L0 38" fill="none" stroke="#FFD600" stroke-opacity="0.54" stroke-width="1.5"/>
+      <path d="M0 0C58 2 108 1 131 14Q143 23 139 54" fill="none" stroke="#FFD600" stroke-width="2.8" stroke-linecap="round"/>
+      <ellipse rx="7.5" ry="4.2" fill="#FFE36A" stroke="#FFF3B0" stroke-width="1"/>
+      <circle cx="139" cy="57" r="4.6" fill="#FFF0A0"/>
+      <path d="M139 61L131 79M139 61V82M139 61L147 79" fill="none" stroke="#FFD600" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M131 79Q139 85 147 79" fill="none" stroke="#FFF0A0" stroke-width="1.7"/>
+    </symbol>
+  </defs>
+
+  <rect width="1080" height="1350" fill="url(#sky)"/>
+  <ellipse cx="540" cy="590" rx="510" ry="570" fill="url(#purpleAura)"/>
+  <ellipse cx="540" cy="610" rx="390" ry="405" fill="url(#warmAura)"/>
+  <ellipse cx="540" cy="905" rx="400" ry="170" fill="url(#warmAura)" opacity="0.65"/>
+  <rect width="1080" height="1350" fill="url(#starfield)"/>
+  <rect width="1080" height="1350" fill="url(#snow)"/>
+  <rect width="1080" height="1350" fill="url(#vignette)"/>
+
+  <g fill="none" stroke="url(#cometInk)" stroke-linecap="round">
+    <path d="M548 310C700 332 850 385 876 500C908 635 778 677 808 770C834 850 941 875 907 949C883 1000 799 1021 716 1008" stroke-width="15" opacity="0.13" filter="url(#goldGlow)"/>
+    <path d="M548 310C700 332 850 385 876 500C908 635 778 677 808 770C834 850 941 875 907 949C883 1000 799 1021 716 1008" stroke-width="2.8" opacity="0.75"/>
+    <path d="M548 310C700 332 850 385 876 500C908 635 778 677 808 770C834 850 941 875 907 949C883 1000 799 1021 716 1008" stroke-width="5" stroke-dasharray="0.1 17" opacity="0.9"/>
+  </g>
+  <g color="#FFD600" filter="url(#lightGlow)">
+    <use href="#sparkle" x="814" y="380" width="18" height="18"/>
+    <use href="#sparkle" x="876" y="535" width="22" height="22"/>
+    <use href="#sparkle" x="808" y="735" width="16" height="16"/>
+    <use href="#sparkle" x="897" y="884" width="22" height="22"/>
+  </g>
+
+  <path d="M116 68H205M875 68H964" fill="none" stroke="#FFD600" stroke-width="1.4" opacity="0.62"/>
+  <circle cx="216" cy="68" r="2.8" fill="#FFD600"/>
+  <circle cx="864" cy="68" r="2.8" fill="#FFD600"/>
+  <text x="540" y="74" text-anchor="middle" font-family="Avenir Next, Helvetica, sans-serif" font-size="22" letter-spacing="3.2" fill="#E7D0F7">SEASON'S GREETINGS FROM PLACEMENTHUB</text>
+  <text x="540" y="172" text-anchor="middle" font-family="Snell Roundhand, cursive" font-size="96" fill="#FFF9F0">Merry Christmas</text>
+  <text x="540" y="238" text-anchor="middle" font-family="Didot, Georgia, serif" font-size="34" letter-spacing="1.2" fill="#EBDDF7">&amp; a Happy New Year</text>
+
+  <circle cx="540" cy="310" r="82" fill="url(#warmAura)"/>
+  <path d="M540 264V254M540 356V366M494 310H484M586 310H596M507 277L499 269M573 277L581 269M507 343L499 351M573 343L581 351" fill="none" stroke="#FFE676" stroke-width="2.4" stroke-linecap="round" opacity="0.72" filter="url(#lightGlow)"/>
+  <use href="#star" x="500" y="270" width="80" height="80" filter="url(#goldGlow)"/>
+
+  <ellipse cx="540" cy="837" rx="305" ry="48" fill="url(#warmAura)" opacity="0.9"/>
+  <g filter="url(#capShadow)">
+    <use href="#mortarboard" x="255" y="630" width="570" height="224.55"/>
+    <use href="#mortarboard" x="300" y="555" width="480" height="189.09"/>
+    <use href="#mortarboard" x="345" y="490" width="390" height="153.64"/>
+    <use href="#mortarboard" x="390" y="420" width="300" height="118.18"/>
+    <use href="#mortarboard" x="435" y="350" width="210" height="82.73"/>
+  </g>
+
+  <g fill="none" stroke="#FFE78A" stroke-width="1.5" stroke-opacity="0.52">
+    <path d="M440 440Q540 482 640 440"/>
+    <path d="M385 525Q540 582 695 525"/>
+    <path d="M325 610Q540 674 755 610"/>
+    <path d="M280 710Q540 785 800 710"/>
+  </g>
+  <g filter="url(#lightGlow)">
+    <g fill="#FFF9DF">
+      <circle cx="462" cy="449" r="4"/>
+      <circle cx="540" cy="466" r="4.5"/>
+      <circle cx="618" cy="449" r="4"/>
+      <circle cx="410" cy="538" r="4.2"/>
+      <circle cx="482" cy="561" r="4"/>
+      <circle cx="557" cy="570" r="4.6"/>
+      <circle cx="632" cy="558" r="4"/>
+      <circle cx="676" cy="537" r="4.2"/>
+      <circle cx="352" cy="624" r="4.2"/>
+      <circle cx="438" cy="650" r="4"/>
+      <circle cx="540" cy="662" r="4.7"/>
+      <circle cx="642" cy="650" r="4"/>
+      <circle cx="728" cy="624" r="4.2"/>
+      <circle cx="310" cy="724" r="4.4"/>
+      <circle cx="405" cy="753" r="4"/>
+      <circle cx="510" cy="770" r="4.5"/>
+      <circle cx="615" cy="765" r="4"/>
+      <circle cx="710" cy="746" r="4.4"/>
+      <circle cx="778" cy="721" r="4"/>
+    </g>
+    <g fill="#FFD600">
+      <circle cx="500" cy="461" r="3.5"/>
+      <circle cx="580" cy="460" r="3.5"/>
+      <circle cx="447" cy="552" r="3.5"/>
+      <circle cx="596" cy="566" r="3.5"/>
+      <circle cx="395" cy="640" r="3.5"/>
+      <circle cx="590" cy="658" r="3.5"/>
+      <circle cx="685" cy="640" r="3.5"/>
+      <circle cx="359" cy="741" r="3.5"/>
+      <circle cx="562" cy="770" r="3.5"/>
+      <circle cx="664" cy="758" r="3.5"/>
+    </g>
+  </g>
+
+  <g color="#E9D7FF" opacity="0.62">
+    <use href="#flake" x="246" y="874" width="32" height="32"/>
+    <use href="#flake" x="790" y="850" width="28" height="28"/>
+    <use href="#flake" x="824" y="974" width="34" height="34"/>
+    <use href="#flake" x="230" y="1000" width="24" height="24"/>
+  </g>
+  <g color="#FFD600" filter="url(#lightGlow)">
+    <use href="#sparkle" x="296" y="916" width="24" height="24"/>
+    <use href="#sparkle" x="764" y="918" width="20" height="20"/>
+    <use href="#sparkle" x="340" y="850" width="17" height="17"/>
+    <use href="#sparkle" x="704" y="1000" width="25" height="25"/>
+  </g>
+
+  <text x="540" y="1005" text-anchor="middle" font-family="Didot, Georgia, serif" font-size="168" letter-spacing="8" fill="url(#yearGold)" stroke="#FFF0A6" stroke-width="0.8" filter="url(#goldGlow)">2027</text>
+  <text x="540" y="1005" text-anchor="middle" font-family="Didot, Georgia, serif" font-size="168" letter-spacing="8" fill="url(#glitter)">2027</text>
+  <text x="540" y="1070" text-anchor="middle" font-family="Didot, Georgia, serif" font-size="29" letter-spacing="0.25" fill="#F7EDFF">May every dream of 2027 find its offer letter.</text>
+
+  <rect x="370" y="1130" width="340" height="110" rx="55" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.72" stroke-width="1.5" filter="url(#pillShadow)"/>
+  <image href="LOGO" x="430" y="1145" width="220" height="80" preserveAspectRatio="xMidYMid meet"/>
+  <path d="M302 1281H370M710 1281H778" fill="none" stroke="#C99BE9" stroke-width="1" opacity="0.5"/>
+  <text x="540" y="1290" text-anchor="middle" font-family="Avenir Next, Helvetica, sans-serif" font-size="26" letter-spacing="2.1" fill="#F0E3FA">placementhub.online</text>
+</svg>
