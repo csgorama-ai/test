@@ -22,7 +22,142 @@ PROFILE = Path.home() / "Downloads" / "Claudes" / "WhatsApp_Posters" / "edge_pro
 PORT = 9244
 EDGE = "/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge"
 POSTER = HERE / "posters" / "GPT_Guru_light_v5_prizelabel2_hires_08-43_portrait.png"   # 2026-12-22: hi-res source (script uploads get compressed)
-MESSAGE = HERE / "posters" / "GPT_Guru_message.txt"
+MESSAGE = HERE / "posters" / "GPT_Guru_message.txt"              # generic: "Dear Sir/Ma'am,"
+MESSAGE_NAMED = HERE / "posters" / "GPT_Guru_message_named.txt"  # 2026-12-25 user: "Dear Professor {name}," when the name is a person's
+
+
+ORG_WORDS = re.compile(r"\b(training|placement|placements|cell|office|campus|drive|college|university|institute|school|"
+                       r"academy|prospects|team|department|dept|admin|hr|tpo|recruit\w*|career\w*|official|group|club|"
+                       r"b\.?tech|mba|info|contact|support|students?|i+t|nit|bits|vit|srm|mit|iim|aiims|amity|lpu|govt|pvt|ltd|una)\b", re.I)
+
+
+def person_name(raw: str) -> str:
+    """The contact's name if it is clearly a person's name, else ''. Titles are dropped ("Professor" is added)."""
+    n = re.sub(r"\(.*?\)", " ", raw or "")
+    n = re.sub(r"^\s*(dr|prof|professor|mr|mrs|ms|miss|er|sir)\b\.?\s*", "", n, flags=re.I)
+    n = re.sub(r"\s+", " ", n).strip(" .,-")
+    if not n or ORG_WORDS.search(n) or re.search(r"[\d@/&|…]|\.\.\.", n):
+        return ""
+    words = n.split(" ")
+    if not 1 <= len(words) <= 4:
+        return ""
+    if n.isupper() and all(len(w.strip(".")) >= 3 for w in words if "." not in w):   # "RAJESH CHOPRA" -> "Rajesh Chopra"
+        words = [w if "." in w or len(w) <= 2 else w.capitalize() for w in words]
+    for w in words:
+        if not re.fullmatch(r"[A-Za-z](?:[A-Za-z'.-]*[A-Za-z.])?", w):
+            return ""
+        if len(w) >= 3 and w.isupper() and "." not in w:   # an acronym (SBS, IIT ...) - not a person
+            return ""
+    if not any(len(w.strip(".")) >= 3 for w in words):
+        return ""
+    return " ".join(words)
+
+
+VIS_BTN_JS = """const re = new RegExp(arguments[0], 'i');
+  return [...document.querySelectorAll('button,[role=button],div[tabindex]')].filter(e => (e.offsetWidth || e.offsetHeight))
+    .find(e => re.test(((e.innerText || '').trim().split('\\n')[0] || e.getAttribute('aria-label') || e.getAttribute('title') || '').trim())) || null;"""
+
+
+def contact_name(t: dict) -> tuple[str, str]:
+    """(first name, last name) for the saved contact: the college first, then the person's name in brackets."""
+    college = re.sub(r"\s+", " ", (t.get("college") or "")).strip(" ,.-")
+    college = re.sub(r"^(and|&|of|the)\s+", "", college, flags=re.I).strip(" ,.-")   # "and Internship Cell, ..." fragment
+    if not college or college.lower() in ("not clear", "unknown", "-"):
+        return "", ""
+    person = person_name(t.get("name", ""))
+    return college[:60], (f"({person})" if person else "")
+
+
+SYNC_JS = """const c = document.querySelector('input[type=checkbox][aria-label="Sync contact to phone"]');
+  if (!c) return 'missing';
+  if (arguments[0] && !c.checked) { (c.closest('label,[role=switch],div[tabindex]') || c).click(); }
+  return c.checked ? 'on' : 'off';"""
+
+
+def sync_to_phone(d) -> bool:
+    """Turn the form's 'Sync contact to phone' switch on (contact also goes to the phone's address book)."""
+    if d.execute_script(SYNC_JS, False) == "on":
+        return True
+    for _ in range(2):
+        d.execute_script(SYNC_JS, True); time.sleep(1.2)
+        st = d.execute_script(SYNC_JS, False)
+        if st == "on":
+            return True
+        box = find(d, ['input[type=checkbox][aria-label="Sync contact to phone"]'], 3)
+        if box:
+            d.execute_script("arguments[0].click();", box); time.sleep(1.2)
+            if d.execute_script(SYNC_JS, False) == "on":
+                return True
+    return False
+
+
+def save_contact(d, t: dict) -> str:
+    """After a sent message: chat header -> Contact info -> Add -> First name = college, Last name = (person).
+    'Sync contact to phone' is left as WhatsApp shows it (off = saved in WhatsApp only). Returns what happened.
+    Probe 25 Dec (_probe/_probe_add_contact.py): the form has First name / Last name (contenteditable), the number
+    already filled in, the sync switch, and a Save contact button."""
+    first, last = contact_name(t)
+    if not first:
+        return "not saved (no college name)"
+    pause(3, 7)
+    hdr = find(d, ['#main header [title]', '#main header span[dir=auto]', '#main header'], 10)
+    if not hdr:
+        return "not saved (no chat header)"
+    safe_click(d, hdr); pause(6, 10)
+    add = d.execute_script(VIS_BTN_JS, r"^add$")
+    if not add:
+        d.execute_script("document.dispatchEvent(new KeyboardEvent('keydown', {key: 'Escape', bubbles: true}))")
+        return "not saved (already a contact - no Add button)"
+    pause(0.6, 1.8); safe_click(d, add); pause(3, 7)
+
+    def fill(label: str, value: str) -> bool:
+        box = find(d, [f'div[contenteditable="true"][aria-label="{label}"]', f'[aria-label="{label}"]'], 10)
+        if not box:
+            return False
+        safe_click(d, box); pause(0.6, 1.2)
+        if norm(box.get_attribute("innerText") or "") and not cdp_clear(d, box):
+            return False
+        for ch in value:                                  # key by key, human speed
+            cdp_type_char(d, ch); time.sleep(random.uniform(0.06, 0.14))
+        pause(0.8, 1.5)
+        return norm(box.get_attribute("innerText") or "") == norm(value)
+
+    if not fill("First name", first):
+        shot(d, "contact_first_name")
+        return "not saved (first name could not be typed)"
+    if last and not fill("Last name", last):
+        shot(d, "contact_last_name")
+        return "not saved (last name could not be typed)"
+    pause(3, 7)
+    if not sync_to_phone(d):                              # 2026-12-25 user: also in the phone's address book
+        shot(d, "contact_sync_off")
+        return "not saved (the 'Sync contact to phone' switch could not be turned on)"
+    pause(0.6, 1.8)
+    save = d.execute_script(VIS_BTN_JS, r"^save contact$|^save$")
+    if not save:
+        shot(d, "contact_no_save_button")
+        return "not saved (no Save button)"
+    pause(0.6, 1.8); safe_click(d, save)
+    ok = False
+    for _ in range(12):                                   # WhatsApp shows "<name> was added to your contacts"
+        time.sleep(1)
+        if "added to your contacts" in (d.execute_script("return document.body.innerText") or ""):
+            ok = True; break
+    shot(d, "contact_saved" if ok else "contact_unconfirmed")
+    pause(3, 6)
+    close = d.execute_script(VIS_BTN_JS, r"^close$")      # close the Contact info panel
+    if close:
+        safe_click(d, close)
+    full = f"{first} {last}".strip()
+    return f"saved as '{full}'" if ok else f"Save pressed for '{full}', but no confirmation seen - check"
+
+
+def message_for(t: dict) -> tuple[str, str]:
+    """(text, template file name) for this recipient: named template when the name is reliable."""
+    name = person_name(t.get("name", ""))
+    if name and MESSAGE_NAMED.exists():
+        return MESSAGE_NAMED.read_text(encoding="utf-8").strip().replace("{name}", name), MESSAGE_NAMED.name
+    return MESSAGE.read_text(encoding="utf-8").strip(), MESSAGE.name
 # 2026-12-23 (user): the portfolio link goes as its OWN message after the main text, so WhatsApp shows its link preview
 # (inside the long text only the LinkedIn preview shows). Empty / missing file = no follow-up message.
 FOLLOWUP = HERE / "posters" / "GPT_Guru_followup.txt"
@@ -103,11 +238,23 @@ def wait_edge_gone(limit=40):
     time.sleep(3)
 
 
+
+def edge_diag() -> str:
+    """2026-12-25: what is left when the connection drops - is this Edge still running, which tabs does it have?"""
+    alive = edge_running()
+    try:
+        tabs = json.loads(urllib.request.urlopen(f"http://127.0.0.1:{PORT}/json", timeout=3).read())
+        t = "; ".join(f"{x.get('type')}:{(x.get('url') or '')[:40]}" for x in tabs)[:300]
+    except Exception as e:
+        t = f"no answer on port {PORT} ({str(e)[:60]})"
+    return f"Edge running: {alive}; tabs: {t or 'none'}"
+
 def open_edge():
     if not cdp_up():
         wait_edge_gone()
         log("starting the WhatsApp Edge")
         subprocess.Popen([EDGE, f"--remote-debugging-port={PORT}", f"--user-data-dir={PROFILE}", "--no-first-run",
+                          "--disk-cache-size=52428800", "--media-cache-size=10485760",   # 2026-12-25: fewer disk writes
                           "--no-default-browser-check", "--hide-crash-restore-bubble", "https://web.whatsapp.com/"],
                          stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         for _ in range(40):
@@ -493,10 +640,35 @@ def cdp_clear(d, box):
         safe_click(d, box); time.sleep(0.5)
         cdp_key(d, "a", "KeyA", 65, modifiers=4, commands=["selectAll"])      # Cmd+A
         time.sleep(0.3)
-        cdp_key(d, "Backspace", "Backspace", 8)
+        cdp_key(d, "Backspace", "Backspace", 8, commands=["deleteBackward"])   # 2026-12-25: the edit command is needed
         time.sleep(0.8)
         if not norm(box.get_attribute("innerText") or ""):
             return True
+        # 2026-12-25: a long multi-line draft (left by an interrupted run) stayed after Cmd+A - select the whole box
+        # with the page's own selection, then delete through the editor.
+        # Probe 25 Dec (_probe_focus.py): caret to the end + one typed character first (the editor then follows the
+        # page selection), then select the whole box and Backspace -> 798 chars to 0.
+        try:
+            d.execute_script("""const b = arguments[0]; b.focus();
+                const r = document.createRange(); r.selectNodeContents(b); r.collapse(false);
+                const s = window.getSelection(); s.removeAllRanges(); s.addRange(r);""", box)
+            time.sleep(0.4)
+            d.execute_cdp_cmd("Input.insertText", {"text": " "})
+            time.sleep(0.4)
+            d.execute_script("""const b = arguments[0]; b.focus();
+                const r = document.createRange(); r.selectNodeContents(b);
+                const s = window.getSelection(); s.removeAllRanges(); s.addRange(r);""", box)
+            time.sleep(0.4)
+            cdp_key(d, "Backspace", "Backspace", 8, commands=["deleteBackward"])
+            time.sleep(0.8)
+            if not norm(box.get_attribute("innerText") or ""):
+                return True
+            d.execute_script("document.execCommand('selectAll'); document.execCommand('delete');")
+            time.sleep(0.8)
+            if not norm(box.get_attribute("innerText") or ""):
+                return True
+        except Exception:
+            pass
     return False
 
 def send_text(d, text: str, preview: bool = False) -> tuple[str, str]:
@@ -538,8 +710,7 @@ def send_text(d, text: str, preview: bool = False) -> tuple[str, str]:
         cdp_clear(d, box); pause(1, 2)
     if squash(text) != squash(typed):
         s = shot(d, "text_mismatch")
-        # clear it so nothing half-typed is left
-        cdp_clear(d, box)
+        # 2026-12-25 user: do NOT delete the draft - Sandeep sends it by hand later (status becomes 'draft_left')
         return "failed", f"the typed text does not match the message ({len(typed)}/{len(norm(text))} chars) - not sent ({s.name})"
     if preview:              # give WhatsApp time to build the link preview card (an image appears above the box)
         for i in range(15):
@@ -804,6 +975,7 @@ def deliver(d, t: dict, text: str, a) -> tuple[str, str, object]:
                     f"connection lost right after Send for {what} ({msg}) - check the chat before sending again", d
             if CONN_ERR.search(str(e)) and attempt < 3:
                 log(f"   connection to Edge lost ({msg}) - attaching again (try {attempt + 1} of 3)")
+                log("   diag: " + edge_diag())
                 time.sleep(random.uniform(8, 15))
                 try:
                     d = open_edge()
@@ -839,7 +1011,7 @@ def real_candidates(con) -> list[dict]:
     if not CLEAN_CSV.exists():
         return []
     blocked = {r[0] for r in con.execute(
-        "select phone from sent where test=0 and status in ('sent','poster_only','unsure','not_on_whatsapp')")}
+        "select phone from sent where test=0 and status in ('sent','poster_only','unsure','not_on_whatsapp','draft_left')")}
     tried = {r[0]: r[1] for r in con.execute("select phone, count(*) from sent where test=0 and status='failed' group by phone")}
     out, seen = [], set()
     with CLEAN_CSV.open(encoding="utf-8-sig", newline="") as fh:
@@ -957,10 +1129,23 @@ def main() -> int:
                 time.sleep(random.uniform(8, 15))
                 d = open_edge()
             COMMIT["poster"] = COMMIT["text"] = False
+            if a.real:                                    # 2026-12-25: two templates (with / without the name)
+                text, tpl = message_for(t)
+                msg_file = f"{tpl} ({len(text)} chars)"
+                log("   greeting: " + next((ln for ln in text.splitlines() if ln.startswith("Dear")), "-"))
             try:
                 status, detail, d = deliver(d, t, text, a)
             except Exception as e:                   # never crash with a half-made message on screen
                 status, detail = "failed", f"script error: {str(e).splitlines()[0][:160]}"
+            if status == "failed":                       # 2026-12-25 user: a typed draft stays for a manual send
+                try:
+                    left = d.execute_script("const b = document.querySelector('footer div[contenteditable=\"true\"]');"
+                                            " return b ? (b.innerText || '').trim().length : 0;") or 0
+                except Exception:
+                    left = 0
+                if left:
+                    status = "draft_left"
+                    detail += f" - draft of {left} chars LEFT in the chat for a manual send (not retried)"
             s = shot(d, f"after_{status}")
             con.execute("insert into sent (at, phone, name, college, poster, status, detail, test, email, profile_url, message_file)"
                         " values (?,?,?,?,?,?,?,?,?,?,?)",
@@ -972,8 +1157,17 @@ def main() -> int:
             lines.append(f"{status}: {t['name'] or '-'} ({t['college'] or '-'}) {mask}")
             if status in ("sent", "poster_only"):
                 sent += 1
+                if a.real:                                # 2026-12-25 user: save the number under the college name
+                    try:
+                        log("   contact: " + save_contact(d, t))
+                    except Exception as e:
+                        log(f"   contact: NOT saved (script error: {str(e).splitlines()[0][:120]})")
             else:
                 failed += 1
+                if status == "draft_left":
+                    telegram("WhatsApp: message not sent - draft left",
+                             "ACTION - open the WhatsApp Edge on the Mac (drafts are not on the phone): the chat shows 'Draft:'. Check the text and send it by hand "
+                             "(the script will not retry this number).", s)
                 if status in ("logged_out", "unknown_popup", "unsure"):
                     telegram(f"WhatsApp: {status}", f"{detail}\nACTION - see the screenshot.", s)
                     break
