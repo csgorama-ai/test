@@ -119,6 +119,18 @@ class Runner:
             time.sleep(RESTART_WAIT)
 
 
+def public_ip() -> str:
+    """The public IP this run used (user 2026-12-25): from the on-demand launcher (CAMPUS_PUBLIC_IP), else asked now."""
+    import os, urllib.request
+    ip = os.environ.get("CAMPUS_PUBLIC_IP", "").strip()
+    if ip and ip != "?":
+        return ip
+    try:
+        return urllib.request.urlopen("https://api.ipify.org", timeout=8).read().decode().strip() or "unknown"
+    except Exception:  # noqa: BLE001
+        return "unknown"
+
+
 def send_csv_on_telegram(r: "Runner", started: float, results: list) -> None:
     """Mac (README_MAC 3a/3b, user 2026-12-21): after extraction run the cleanup step (Script 10,
     10_Clean_Contacts_CSV/clean_contacts.py: all runs merged, Record Type, Email 1-2, Phone 1-3, Phone Status,
@@ -153,6 +165,7 @@ def send_csv_on_telegram(r: "Runner", started: float, results: list) -> None:
     caption = (f"Campus hiring drive {date.today():%d %b}: {len(main_rows)} contacts ({new} new) - College {col}, "
                f"Corporate {len(main_rows) - col}; {phones} with a phone. {len(unclear)} Unclear kept separately."
                + (f" Problems: {', '.join(skipped)} (see the log)." if skipped else ""))
+    caption += f" Public IP of this run: {public_ip()}."              # user 2026-12-25
     ok = telegram_document(str(cc.OUT), "❗ IMPORTANT\n" + caption, "text/csv")   # user 2026-12-24
     r.say(f"Telegram: {'sent' if ok else 'FAILED to send'} {cc.OUT.name} ({len(main_rows)} contacts, {new} new)")
 
@@ -162,7 +175,8 @@ def notify_failure(body: str) -> None:
     try:
         sys.path.insert(0, "/Volumes/Seagate/Claudes/shared")
         from ntfy_gate import _telegram
-        _telegram("❗ IMPORTANT\nCampus hiring drive: FAILED", body + "\nACTION - see Campus_Hiring_Drive_LinkedIn/09_Full_Automation/logs")
+        _telegram("❗ IMPORTANT\nCampus hiring drive: FAILED", body + f"\nPublic IP of this run: {public_ip()}."
+                  "\nACTION - see Campus_Hiring_Drive_LinkedIn/09_Full_Automation/logs")
     except Exception as e:  # noqa: BLE001
         print(f"Telegram not sent: {e}")
 

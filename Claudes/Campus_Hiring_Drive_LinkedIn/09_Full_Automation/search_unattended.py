@@ -172,7 +172,7 @@ def google_bounds(dates: list[date]) -> tuple[date, date]:
 
 def control_url(after: date, before: date) -> str:
     return "https://www.google.com/search?q=" + quote_plus(
-        f"site:linkedin.com/posts/ hiring after:{after.isoformat()} before:{before.isoformat()}")
+        f"site:linkedin.com/posts/ \"campus placement\" after:{after.isoformat()} before:{before.isoformat()}")   # 2026-12-25 user: campus word (was plain hiring)
 
 
 class Searcher:

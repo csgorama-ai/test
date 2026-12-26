@@ -23,6 +23,7 @@ import argparse
 import csv
 import json
 import random
+import os
 import re
 import shutil
 import sys
@@ -165,6 +166,11 @@ def collect_downloads_into_inbox() -> int:
         sources.extend(SINGLEFILE_DOWNLOADS.glob("*.html"))
     if LINKEDIN_ROOT_HTML.is_dir():
         sources.extend(LINKEDIN_ROOT_HTML.glob("LinkedIn-Post*.html"))
+    # 2026-12-25 (user): SingleFile on the Mac saves into ~/Downloads - campus pages there are moved in too
+    # (looks_campus() below leaves every other download alone)
+    mac_dl = Path.home() / "Downloads"
+    if mac_dl.is_dir():
+        sources.extend(mac_dl.glob("*.html"))
     moved = 0
     for src in sources:
         if not src.is_file():
@@ -1331,6 +1337,12 @@ def save_missing_profiles(db: Database, driver=None) -> int:
             _mark_profile_saved(db, url, path)
     if not missing:
         print(f"Profiles: {len(needed)} known, all already saved under {SAVED_PROFILES.name}\\")
+        return 0
+    # 2026-12-25 (user): LinkedIn profiles are of no use - emails / phones come from the post and its comments only.
+    # Profiles are no longer opened (LinkedIn answered most of them with its sign-up page anyway).
+    # Set CAMPUS_OPEN_PROFILES=1 to open them again.
+    if os.environ.get("CAMPUS_OPEN_PROFILES") != "1":
+        print(f"Profiles: {len(missing)} not opened (switched off - only posts and their comments are read)")
         return 0
 
     own_driver = False

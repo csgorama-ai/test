@@ -284,6 +284,25 @@ def scan_staging(staging: Path, by_match: dict, state: State, dest_root: Path, q
     Matching files are left in place for Script 8 to move; non-campus files are left alone
     (so LinkedIn job-search downloads are not stolen)."""
     saved: list[str] = []
+    # 2026-12-25 (user): on the Mac, SingleFile saves into ~/Downloads (no folder choice there). Move the pages of
+    # THIS run's campus searches from ~/Downloads into the project folder; every other download is left alone.
+    mac_dl = Path.home() / "Downloads"
+    if mac_dl.is_dir() and mac_dl.resolve() != staging.resolve():
+        staging.mkdir(parents=True, exist_ok=True)
+        for f in sorted(mac_dl.glob("*.html")):
+            try:
+                if time.time() - f.stat().st_mtime < 2 or f.stat().st_size < 1000:
+                    continue
+            except OSError:
+                continue
+            u = read_header_url(f)
+            if u and by_match.get(make_match_key(u)) is not None:
+                dest = staging / f.name
+                if dest.exists():
+                    dest = staging / f"{f.stem}__{datetime.now():%H%M%S}{f.suffix}"
+                shutil.move(str(f), str(dest))
+                if not quiet:
+                    log(f"moved from ~/Downloads into the project: {f.name}")
     if not staging.is_dir():
         return saved
     for f in sorted(staging.glob("*.html")):

@@ -14,14 +14,14 @@ Copied from the LinkedIn recruitment tooling, but only:
 Scripts 01–03 (dashboard, send mail, scrape-and-send) are **not** included — this project does not send email.
 
 ## SingleFile download path
-
-Unchanged on purpose. SingleFile still saves into:
-
-`C:\Users\sandeep\Downloads\Claudes\Linkedin_List_i_n_Google_Search\07_Automated_Search_Launcher\downloads`
-
-Script 07 reuses that Edge profile and folder. Script 08 moves campus pages from there into this project’s `inbox\`.
-
-Do not run LinkedIn Script 07 and Campus Script 07 at the same time (same Edge profile / port). Campus Script 9 waits by itself for LinkedIn Scripts 7 / 9 / 10 and Campus Script 07; the LinkedIn scripts do not wait for Campus Script 9, so do not start one of them while Campus Script 9 is searching (about 10–15 minutes).
+SingleFile (installed 25 Dec 2026 in the Campus Edge, profile `~/Downloads/Claudes/Campus_Hiring_Drive/edge_profile`)
+saves into **`/Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn/07_Automated_Search_Launcher/downloads`** - the
+Campus Edge's download folder is set to it (Script 07 setup), with SingleFile's "save to the downloads folder" option.
+Checked by Sandeep on 25 Dec. Fallback (2026-12-25): if a page ever lands in `~/Downloads` instead, Script 07 / 9 move
+the pages of the run's campus searches from there into this folder, and Script 08 takes campus pages from there into
+`inbox/`; other downloads are left alone.
+SingleFile settings: file format HTML; default file name template `{page-title} ({date-locale} {time-locale}).html`
+(the name does not matter - pages are recognised by their address); keep the page-info comment with the `url:` line.
 
 ## Search cards
 
@@ -86,3 +86,47 @@ To reopen posts and rewrite the HTML snapshots: add `--rescrape`.
 - `saved_linkedin_profiles\` — one SingleFile-style HTML per poster/commenter LinkedIn profile  
 - `scraped_text\` — plain-text dump of opened posts  
 - `data\campus_hiring.db` — which search days Script 07 already covered  
+
+## Rule: every run adds to the existing data (user 2026-12-25)
+
+Every execution of the Campus project (the Campus Script, scheduled or on demand) generates a **fresh file**, and that
+file **carries all the existing data forward**. Nothing found in an earlier run is lost. Each contact found in the new
+run is either an **update** of a row that is already there or an **insert** of a new row. Keep it this way in any change.
+
+How it works today:
+1. **Fresh file per run** (Script 08, `assign_csv_paths()`): the run writes `csv/campus_contacts_HHMM.csv` and
+   `csv/campus_posts_HHMM.csv`. Before anything is extracted, the newest earlier file is copied in, so the new file
+   starts with all existing rows. If a file with the same HHMM already exists (same time on an earlier day), the run
+   continues in that file, which already holds everything.
+2. **Update or insert** (Script 08, `Database.add_block()`): a contact is matched to an existing row by email, then
+   phone (same person), then LinkedIn profile, then name + college.
+   - Match found: **update**. A missing college or name is filled in, and a Google headline is replaced by the real
+     author's name. Values already there are not wiped.
+   - No match: **insert** a new row.
+   Posts are matched by Post ID the same way.
+3. **Clean file** (Script 10, `clean_contacts.py`): reads every `campus_contacts_HHMM.csv`, merges them into one row
+   per person (the newer "Last seen on" wins for each field, and emails and phones from all files are kept), and
+   writes `csv/campus_contacts_clean.csv`, the cumulative file. The WhatsApp project reads this file
+   (`Claudes/WhatsApp_Posters`). It never re-messages a number that is already in its `data/sent.db`.
+
+The raw `campus_contacts_HHMM.csv` files are never edited by hand and never deleted. Hand fixes go in `overrides.csv`.
+
+## Email campaign is paused during the on-demand run (user 2026-12-25)
+`Run_Campus_Script_OnDemand.command` pauses any running email campaign (`elasticmail ... send_emails.py`, e.g.
+campaign 9) when it starts (`kill -STOP`) and resumes it when it ends, also after Ctrl+C or a closed window
+(`kill -CONT`). Each email is recorded as sent, so nothing is lost or sent twice. If the window is force-quit and the
+emails stay paused: `pkill -CONT -f send_emails.py`.
+
+## Search queries (8) and the control search (2026-12-25)
+The 8 phrases are in `07_Automated_Search_Launcher/campus_queries.py` (one phrase each, plus `after:` / `before:` for the
+days not covered yet, at most the last 5). When a search comes back empty, Script 9 runs ONE control search to tell a
+real empty page from a Google block: now `site:linkedin.com/posts/ "campus placement"` (was plain `hiring`, user: not
+campus related). Nothing from the control search is saved.
+
+## LinkedIn profiles are not opened; public IP on Telegram (user 2026-12-25)
+- Only the LinkedIn **posts and their comments** are read (that is where the emails and phones are). Profiles are no
+  longer opened (`save_missing_profiles()` returns early; on 25 Dec 51 of 56 profiles were LinkedIn's sign-up page).
+  `CAMPUS_OPEN_PROFILES=1` turns it back on. Posts open in Edge InPrivate; LinkedIn's login pop-up is on top, the
+  post text and comments behind it are read (25 Dec: 20 of 20 posts had their content).
+- The Telegram message (CSV caption and the FAILED message) ends with "Public IP of this run: <ip>". The on-demand
+  launcher passes the IP it saw at the start (`CAMPUS_PUBLIC_IP`); otherwise it is looked up at the end.
