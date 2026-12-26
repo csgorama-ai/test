@@ -41,6 +41,7 @@ deadline=$(date -j -f "%Y-%m-%d %H:%M" "$(date '+%Y-%m-%d') $DEADLINE_HHMM" +%s)
 
 # --- one automation at a time: wait for the night jobs (ATS / ADP / Breezy pulls etc.) ---
 busy() {
+  pgrep -f 'send_posters.py' >/dev/null && { echo "a WhatsApp send"; return 0; }   # 2026-12-25 user: WhatsApp never in conflict
   pgrep -f 'college_suite_karwaan.py|college_suite_event.py' >/dev/null && { echo "an Instagram event campaign"; return 0; }
   pgrep -f 'pull_new_jobs.py|scheduled_ats_pull.sh' >/dev/null && { echo "the ATS job pull"; return 0; }
   pgrep -f 'pull_adp_jobs.py|apply_adp_job.py|followup_incomplete.py' >/dev/null && { echo "an ADP run"; return 0; }

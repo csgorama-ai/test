@@ -1,0 +1,98 @@
+Scheduled-job failures, last 24 h (25 Dec 09:00 - 26 Dec 09:00)
+
+## MAJOR failures (whole run failed)
+
+### Instagram college comments, @jain35 + @internsafar2026 (05:20)
+26 Dec 05:20 run - Instagram campaign: 10 comments per account, 0 DMs:
+- 2026-12-26 05:20:39 - ERROR - ❌ Fatal: Could not launch or connect Firefox (PlacementHub / jain35) for Instagram.
+- Python exit code: 1 (0 ok, 1 error, 2 stopped by an Instagram block, 3 block cool-down still active)
+- 05:20:49 END comments jain35 exit 1
+Last line: @internsafar2026: 0 comments - STOPPED (hard stop 08:25 reached)
+
+### instagram.college.daily1915
+26 Dec 04:15 run - Instagram campaign: 7 comments per account, 0 DMs:
+- 2026-12-26 04:15:35 - ERROR - ❌ Fatal: Could not launch or connect Firefox (PlacementHub / jain35) for Instagram.
+- Python exit code: 1 (0 ok, 1 error, 2 stopped by an Instagram block, 3 block cool-down still active)
+- 04:15:46 END comments jain35 exit 1
+Last line: 05:20:09 [preflight] OK: internet up, 2 browser profile(s) free
+
+### instagram.weekly.sun1220
+25 Dec 12:20 scheduled run did not start (nothing in scheduled_weekly_instagram_comments.log - Mac asleep, Seagate not connected, or schedule off).
+
+### Job-application responses (every 2 hours)
+25 Dec 20:10 scheduled run did not start (nothing in scheduled_responses.log - Mac asleep, Seagate not connected, or schedule off).
+
+### Telegram joined-chat cleanup (22:00)
+26 Dec 07:30 run - Telegram joined-chat cleanup:
+- 2026-12-26 07:30:33 finished, exit 2:
+
+### telegram.cleanup.long.once
+25 Dec 13:00 scheduled run did not start (nothing in scheduled_telegram_cleanup.log - Mac asleep, Seagate not connected, or schedule off).
+
+### WhatsApp new-message check (every 2 hours)
+25 Dec 20:05 scheduled run did not start (nothing in scheduled_whatsapp_alerts.log - Mac asleep, Seagate not connected, or schedule off).
+
+## Minor failures (single items)
+
+### gmail.archive.daily2130
+25 Dec 21:30 run - Gmail: archive job-application mails:
+- 2026-12-25 21:30:20 [archive] NVIDIA key40.json failed: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authorization failed'}  (x2)
+- 2026-12-25 21:30:39 [archive] NVIDIA key1.json failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b  (x7)
+
+### Instagram college comments, @jain35 + @internsafar2026 (05:20)
+26 Dec 05:20 run - Instagram campaign: 10 comments per account, 0 DMs:
+- 2026-12-26 08:25:30 DONE.: 0 comments - FAILED (error)
+
+### instagram.college.daily1405
+26 Dec 02:05 run - Instagram campaign: 6 comments per account, 0 DMs:
+- 03:01 not enough time left for comments internsafar - skipped
+
+### instagram.college.daily1915
+26 Dec 04:15 run - Instagram campaign: 7 comments per account, 0 DMs:
+- 2026-12-26 05:10:28 DONE.: 0 comments - FAILED (error)
+
+### Instagram college comments, evening, @jain35 + @internsafar2026 (22:30)
+26 Dec 00:50 run - Instagram campaign: 6 comments per account, 0 DMs:
+- 01:56 not enough time left for comments internsafar - skipped
+
+### LinkedIn Easy Apply, Sandeep (07:00)
+26 Dec 08:10 run (started 08:26):
+- [+00:00:12] Traceback (most recent call last):  (x3)
+- f"Firefox stayed open but automation could not attach. Details: {log_path}"  (x3)
+- [+00:00:12] RuntimeError: Firefox stayed open but automation could not attach. Details: /Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/logs/firefox_launch.log  (x3)
+- 2026-12-26 08:26:23 [ERROR]: Failed to start/attach Firefox
+- 2026-12-26 08:26:23 [+00:00:12] - ERROR - Failed to start/attach Firefox
+- [+00:00:12] Wave 1/4 failed (code=1) — aborting schedule. Fix bugs, wait 15-15 min, then restart a full prove cycle.
+- 2026-12-26 08:26:23 [ERROR]: Wave schedule aborted after failed wave 1/4 (code=1) — no further waves
+- 2026-12-26 08:26:23 [+00:00:12] - ERROR - Wave schedule aborted after failed wave 1/4 (code=1) — no further waves
+
+### Naukri apply, Sandeep - jain35 (08:30)
+26 Dec 08:10 run - scheduled sandeep run:
+- 2026-12-26 08:26:19,216 - ERROR - Could not attach Selenium to Firefox: Message: Service /Users/sandeepjain/.wdm/drivers/geckodriver/mac-arm64/v0.37.1/geckodriver unexpectedly exited. Status code was: -9  (x2)
+
+### Naukri apply, Milind (15:30, alternate days)
+26 Dec 03:10 run - scheduled milind run:
+- 2026-12-26 03:11:20,621 - ERROR - Could not attach Selenium to Firefox: Message: Service /Users/sandeepjain/.wdm/drivers/geckodriver/mac-arm64/v0.37.1/geckodriver unexpectedly exited. Status code was: -9  (x2)
+
+### pumble.digest.daily0545
+26 Dec 05:45 run - Pumble team digest (last 14 days, hard stop 90 min):
+- skipped #general (no messages since the start date)
+- skipped #random (no messages since the start date)
+- skipped #uiuxbp (no messages since the start date)
+- skipped #credentials (excluded in team.json)
+- skipped #newfeatures (no messages since the start date)
+- skipped #aws (no messages since the start date)
+- skipped #calling-college (no messages since the start date)
+- Krushna DM: analysis failed (Expecting ',' delimiter: line 1 column 722 (char 721)) - trying once more in 15 s
+
+### Job-application responses (every 2 hours)
+25 Dec 18:10 run - job responses:
+- 20:10:05 [preflight] SKIPPED Response handler: Campus Script is running on mobile data (no other job then)
+
+### Telegram joined-chat cleanup (22:00)
+26 Dec 07:30 run - Telegram joined-chat cleanup:
+- 07:30:32 could not attach to Firefox
+
+### whatsapp.posters.6xdaily
+26 Dec 08:30 run - WhatsApp posters (1 recipients, end by 09:10):
+- 2026-12-22T18:04 98*****028 failed Harsh . and Internship Cell, Shivaji College

@@ -83,11 +83,21 @@ pf_profile_user() {   # $1 = profile dir. Prints "pid command" of the process us
 preflight() {   # $1 = label, $2... = browser profile dirs this job uses (none = API-only job)
   local label="$1" p who; shift
   local mobile
-  if mobile="$(pf_mobile_run_active)"; then
+  if [ "${MOBILE_RUN_SELF:-0}" != 1 ] && mobile="$(pf_mobile_run_active)"; then   # the on-demand run itself does not skip
     echo "$(_pf_now) [preflight] SKIPPED $label: ${mobile:-a Google-search run} is running on mobile data (no other job then)"
     return 1
   fi
   pf_wait_internet "$label" || return 1
+  # 2026-12-25 (user): WhatsApp must have no conflict. A browser job does not start while a WhatsApp message is being
+  # sent (a new browser window takes the focus and WhatsApp drops typed keys / loses its Edge). Wait up to 45 min
+  # (a WhatsApp run stops itself after 40 min), then go ahead.
+  if [ "$#" -gt 0 ] && [[ "$label" != WhatsApp* ]] && pgrep -f 'send_posters.py' >/dev/null; then
+    local wa_t0=$(date +%s)
+    echo "$(_pf_now) [preflight] $label: a WhatsApp send is running - waiting until it is done (up to 45 min)"
+    while pgrep -f 'send_posters.py' >/dev/null && [ $(( $(date +%s) - wa_t0 )) -lt 2700 ]; do sleep 30; done
+    sleep 60   # let WhatsApp's Edge close first
+    echo "$(_pf_now) [preflight] WhatsApp wait over after $(( ($(date +%s) - wa_t0) / 60 )) min - starting $label"
+  fi
   for p in "$@"; do
     [ -z "$p" ] && continue
     if who="$(pf_profile_user "$p")"; then

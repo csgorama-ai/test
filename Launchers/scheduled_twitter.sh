@@ -20,6 +20,7 @@ echo "================ $(date '+%Y-%m-%d %H:%M:%S') scheduled Twitter run $RUN_L
 
 MAX_WAIT_MIN=120   # give up for the day after 2 hours of waiting
 busy() {
+  pgrep -f 'send_posters.py' >/dev/null && { echo "a WhatsApp send"; return 0; }   # 2026-12-25 user: WhatsApp never in conflict
   pgrep -f 'college_suite_karwaan.py|college_suite_event.py' >/dev/null && { echo "an Instagram event campaign"; return 0; }
   pgrep -f 'run_easy_apply_firefox.py' >/dev/null && { echo "LinkedIn daily job"; return 0; }
   pgrep -f 'run_double_prove_cycles.sh' >/dev/null && { echo "LinkedIn daily job"; return 0; }

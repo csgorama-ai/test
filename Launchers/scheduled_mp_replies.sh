@@ -12,8 +12,9 @@ exec >> "$LOG_DIR/scheduled_mp_replies.log" 2>&1
 # 2026-12-23 (user): wait for the internet; skip this run if its browser profile is already in use
 source /Volumes/Seagate/Launchers/preflight.sh
 preflight "Twitter MP replies" "/Volumes/Seagate/Claudes/Twitter_Campaigns/firefox_profile" || exit 0
-echo "================ $(date '+%Y-%m-%d %H:%M:%S') MP replies run $RUN_LABEL (5)"
+echo "================ $(date '+%Y-%m-%d %H:%M:%S') MP replies run $RUN_LABEL (1)"
 busy() {
+  pgrep -f 'send_posters.py' >/dev/null && { echo "a WhatsApp send"; return 0; }   # 2026-12-25 user: WhatsApp never in conflict
   pgrep -f 'college_suite_karwaan.py|college_suite_event.py' >/dev/null && { echo "an Instagram event campaign"; return 0; }
   pgrep -f 'run_easy_apply_firefox.py|run_double_prove_cycles.sh' >/dev/null && { echo "LinkedIn daily job"; return 0; }
   pgrep -f 'src/naukri_apply_jobs.py' >/dev/null && { echo "a Naukri run"; return 0; }
@@ -31,7 +32,7 @@ while what="$(busy)"; do
   sleep 60; waited=$((waited + 1))
 done
 cd "$PROJECT/Python_Scripts" || { echo "ERROR: $PROJECT not found (Seagate connected?)"; exit 1; }
-caffeinate -dims python3 -u reply_to_mps.py --max 5
+caffeinate -dims python3 -u reply_to_mps.py --max 1   # 2026-12-25 user: ONE reply per run after the X suspension (was 5)
 rc=$?
 pkill -f -- "-profile $PROJECT/firefox_profile" 2>/dev/null          # browser closed when the job is over
 pkill -f "geckodriver.*--marionette-port 2830" 2>/dev/null

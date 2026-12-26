@@ -6,7 +6,7 @@
 # Runs next to ADP / Breezy (other sites). Waits only for the Campus run (it writes the CSV) and for a manual
 # WhatsApp send. Hard stop 19:10 (Instagram at 19:15).
 RECIPIENTS=1        # ONE message per run (user 2026-12-24: WhatsApp is sensitive; 6 separate runs 09:00-17:45) - change it HERE, never in the script
-DAY_LIMIT=6         # safety cap per day (manual runs included) = the 6 scheduled runs (user 2026-12-24)
+DAY_LIMIT=7         # safety cap per day (manual runs included) = the 7 scheduled runs (user 2026-12-25; was 6)
 END_HHMM="${1:-$(date -v+40M +%H:%M)}"        # hard stop: 40 min after the start (or passed as $1)
 LATEST_START_HHMM="${2:-$(date -v+20M +%H:%M)}"   # skip the run if it cannot start within 20 min
 PROJECT="/Volumes/Seagate/Claudes/WhatsApp_Posters"

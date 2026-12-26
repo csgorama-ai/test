@@ -4,7 +4,7 @@
 CYCLES=3            # cycles per run - change HERE
 LIKES=3             # likes per cycle
 FOLLOWS=1           # follows per cycle
-HARD_STOP_MIN=60
+HARD_STOP_MIN=45   # 2026-12-25 user: fits between two WhatsApp cycles (was 60)
 PROJECT="/Volumes/Seagate/Claudes/Twitter_AppKiAawaz_Engage"
 export PATH="/Library/Frameworks/Python.framework/Versions/3.13/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin${PATH:+:$PATH}"
 LOG_DIR="/Volumes/Seagate/Launchers/logs"

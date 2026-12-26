@@ -1,0 +1,39 @@
+#!/bin/zsh
+# InternSafar replies under MPs' recent tweets (user 2026-12-18, task 39) - in the paused InternSafar tweet slots
+# 06:00 and 12:30 (launchd com.sandeep.twitter.mpreplies.daily0600 / .daily1230), 5 replies each = 10 a day.
+# @bangles65 in the campaign Firefox (port 2830). No Telegram unless the run FAILS (reply_to_mps.py sends it).
+# Waits for the same jobs as scheduled_twitter.sh (one automation on that Firefox at a time), max 120 min.
+PROJECT="/Volumes/Seagate/Claudes/Twitter_Campaigns"
+RUN_LABEL="${1:-12:30}"
+export PATH="/Library/Frameworks/Python.framework/Versions/3.13/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin${PATH:+:$PATH}"
+LOG_DIR="/Volumes/Seagate/Launchers/logs"
+mkdir -p "$LOG_DIR"
+exec >> "$LOG_DIR/scheduled_mp_replies.log" 2>&1
+# 2026-12-23 (user): wait for the internet; skip this run if its browser profile is already in use
+source /Volumes/Seagate/Launchers/preflight.sh
+preflight "Twitter MP replies" "/Volumes/Seagate/Claudes/Twitter_Campaigns/firefox_profile" || exit 0
+echo "================ $(date '+%Y-%m-%d %H:%M:%S') MP replies run $RUN_LABEL (5)"
+busy() {
+  pgrep -f 'college_suite_karwaan.py|college_suite_event.py' >/dev/null && { echo "an Instagram event campaign"; return 0; }
+  pgrep -f 'run_easy_apply_firefox.py|run_double_prove_cycles.sh' >/dev/null && { echo "LinkedIn daily job"; return 0; }
+  pgrep -f 'src/naukri_apply_jobs.py' >/dev/null && { echo "a Naukri run"; return 0; }
+  pgrep -f 'run_other_states_campaign.py|reply_to_mps.py|delete_tweets_once.py' >/dev/null && { echo "another Twitter run"; return 0; }
+  return 1
+}
+waited=0
+while what="$(busy)"; do
+  if [ "$waited" -ge 120 ]; then
+    echo "SKIPPED: $what still running after 120 min."
+    python3 -c "import sys; sys.path.insert(0, '/Volumes/Seagate/Claudes/shared'); from ntfy_gate import _telegram; _telegram('MP replies (@bangles65): FAILED', 'The $RUN_LABEL run did not start: $what was still running after 2 hours.')"
+    exit 1
+  fi
+  [ $((waited % 15)) -eq 0 ] && echo "$(date '+%H:%M') waiting: $what is running..."
+  sleep 60; waited=$((waited + 1))
+done
+cd "$PROJECT/Python_Scripts" || { echo "ERROR: $PROJECT not found (Seagate connected?)"; exit 1; }
+caffeinate -dims python3 -u reply_to_mps.py --max 5
+rc=$?
+pkill -f -- "-profile $PROJECT/firefox_profile" 2>/dev/null          # browser closed when the job is over
+pkill -f "geckodriver.*--marionette-port 2830" 2>/dev/null
+echo "$(date '+%Y-%m-%d %H:%M:%S') MP replies run finished, exit $rc"
+exit $rc

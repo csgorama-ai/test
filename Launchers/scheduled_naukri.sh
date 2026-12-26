@@ -37,6 +37,7 @@ fi
 
 MAX_WAIT_MIN=180   # give up for the day after 3 hours of waiting
 busy() {
+  pgrep -f 'send_posters.py' >/dev/null && { echo "a WhatsApp send"; return 0; }   # 2026-12-25 user: WhatsApp never in conflict
   # 2026-12-23 (user): Naukri and LinkedIn run at the same time (own Firefox profiles; LinkedIn on Marionette 2830,
   # Naukri on 2828) - no wait for LinkedIn any more
   pgrep -f 'src/naukri_apply_jobs.py' >/dev/null && { echo "another Naukri run"; return 0; }
