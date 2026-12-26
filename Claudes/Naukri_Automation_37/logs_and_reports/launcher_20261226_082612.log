@@ -1,0 +1,49 @@
+Starting Naukri Automation (Sandeep / Firefox)...
+PROJECT_ROOT=/Volumes/Seagate/Claudes/Naukri_Automation_37
+LAUNCH_LOG=/Volumes/Seagate/Claudes/Naukri_Automation_37/logs_and_reports/launcher_20261226_082612.log
+Started at 2026-12-26 08:26:12
+Closing any leftover Firefox using this Naukri profile...
+Running Python script (it opens Firefox and attaches via Marionette)...
+2026-12-26 08:26:15,497 - INFO - Starting Naukri Jobs Automation...
+
+2026-12-26 08:26:15,497 - INFO - 🔊 VERBAL AUDIO ALERT: Starting Automation Run
+
+2026-12-26 08:26:15,597 - INFO - Loaded Naukri config from /Volumes/Seagate/Claudes/CRM/Configs/naukri_config.json
+
+/Users/sandeepjain/Library/Python/3.13/lib/python/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+###############  NAUKRI  ###############
+2026-12-26 08:26:16,432 - INFO - Successfully loaded CV text for AI form filling.
+
+2026-12-26 08:26:16 [+00:00:00] - INFO - Successfully loaded CV text for AI form filling.
+
+2026-12-26 08:26:16,434 - INFO - Launching Firefox with Marionette (profile: /Volumes/Seagate/Claudes/Naukri_Automation_37/firefox_profile)...
+
+2026-12-26 08:26:16 [+00:00:00] - INFO - Launching Firefox with Marionette (profile: /Volumes/Seagate/Claudes/Naukri_Automation_37/firefox_profile)...
+
+2026-12-26 02:56:16.847 Firefox GPU Helper[70095:18844532] Failure on line 687 in function id scheduleApplicationNotification(LSNotificationCode, NSWorkspaceNotificationCenter *): noErr == _LSModifyNotification(notificationID, 1, &code, 0, NULL, NULL, NULL)
+2026-12-26 02:56:16.850 Firefox GPU Helper[70095:18844532] Unable to find feedback application.
+2026-12-26 02:56:16.903 Firefox GPU Helper[70095:18844542] Connection Invalid error for service com.apple.hiservices-xpcservice.
+2026-12-26 02:56:16.903 Firefox GPU Helper[70095:18844532] Error received in message reply handler: Connection invalid
+1798253777277	Marionette	INFO	Listening on port 2828
+UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable
+2026-12-26 08:26:18,448 - INFO - Marionette port 2828 is up.
+
+###############  NAUKRI  ###############
+2026-12-26 08:26:18 [+00:00:02] - INFO - Marionette port 2828 is up.
+
+2026-12-26 08:26:18 [+00:00:02] - INFO - ====== WebDriver manager ======
+
+2026-12-26 08:26:19 [+00:00:02] - INFO - Driver [/Users/sandeepjain/.wdm/drivers/geckodriver/mac-arm64/v0.37.1/geckodriver] found in cache by browser version
+
+2026-12-26 08:26:19,216 - ERROR - Could not attach Selenium to Firefox: Message: Service /Users/sandeepjain/.wdm/drivers/geckodriver/mac-arm64/v0.37.1/geckodriver unexpectedly exited. Status code was: -9
+
+
+2026-12-26 08:26:19 [+00:00:02] - ERROR - Could not attach Selenium to Firefox: Message: Service /Users/sandeepjain/.wdm/drivers/geckodriver/mac-arm64/v0.37.1/geckodriver unexpectedly exited. Status code was: -9
+
+
+Closing the Naukri Firefox window...
+
+Python exit code: 0
+Finished at 2026-12-26 08:26:19
+Full log: /Volumes/Seagate/Claudes/Naukri_Automation_37/logs_and_reports/launcher_20261226_082612.log
