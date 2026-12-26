@@ -54,6 +54,8 @@ def main():
     ap.add_argument("--size", default="1080x1350")
     ap.add_argument("--logo", default="shared/logos/placementhub_logo_clear.png")
     ap.add_argument("--from-svg", help="re-render a saved SVG, no API call")
+    ap.add_argument("--drop-group-variant", metavar="ID", help="also render a variant without <g id=ID> (e.g. signature)")
+    ap.add_argument("--png-only", action="store_true", help="delete the SVG files after rendering (keep the reply in logs/)")
     a = ap.parse_args()
     w, h = map(int, a.size.split("x"))
     out = HERE / f"{a.out}_{time.strftime('%H-%M')}"
@@ -69,9 +71,21 @@ def main():
     (out.parent / f"{out.name}_raw.svg").write_text(svg)
     logo = base64.b64encode((HERE / a.logo).read_bytes()).decode()
     svg = re.sub(r'(href|xlink:href)="LOGO"', f'href="data:image/png;base64,{logo}"', svg)
-    svg_path = out.with_suffix(".svg"); svg_path.write_text(svg)
-    render(svg_path, out.with_suffix(".png"), w, h)
-    print("poster:", out.with_suffix(".png"))
+    variants = [(out, svg)]
+    if a.drop_group_variant:
+        g = re.compile(r'<g\b[^>]*\bid="%s"[^>]*>.*?</g>' % re.escape(a.drop_group_variant), re.S)
+        if not g.search(svg):
+            raise SystemExit(f'no <g id="{a.drop_group_variant}"> in the SVG - variant not made')
+        variants = [(out.with_name(out.name + "_with_names"), svg),
+                    (out.with_name(out.name + "_without_names"), g.sub("", svg))]
+    for base, text in variants:
+        svg_path = base.with_suffix(".svg"); svg_path.write_text(text)
+        render(svg_path, base.with_suffix(".png"), w, h)
+        if a.png_only:
+            svg_path.unlink()
+        print("poster:", base.with_suffix(".png"))
+    if a.png_only:
+        (out.parent / f"{out.name}_raw.svg").unlink(missing_ok=True)
 
 
 if __name__ == "__main__":

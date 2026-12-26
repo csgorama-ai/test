@@ -1,0 +1,326 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FBF7EF"/>
+      <stop offset="1" stop-color="#F4ECDD"/>
+    </linearGradient>
+    <radialGradient id="whiteGlow">
+      <stop stop-color="#FFFFFF" stop-opacity=".92"/>
+      <stop offset=".58" stop-color="#FFFFFF" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="goldGlow">
+      <stop stop-color="#FFF9D9" stop-opacity=".95"/>
+      <stop offset=".45" stop-color="#E8C766" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#E8C766" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#9E7122"/>
+      <stop offset=".25" stop-color="#E8C766"/>
+      <stop offset=".48" stop-color="#FFF0A6"/>
+      <stop offset=".72" stop-color="#C9A24A"/>
+      <stop offset="1" stop-color="#95691D"/>
+    </linearGradient>
+    <linearGradient id="pineGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#1F5131"/>
+      <stop offset=".48" stop-color="#3E7C4B"/>
+      <stop offset="1" stop-color="#214E32"/>
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#428454"/>
+      <stop offset=".5" stop-color="#2E6B3F"/>
+      <stop offset="1" stop-color="#17472C"/>
+    </linearGradient>
+    <radialGradient id="redBall" cx=".32" cy=".25" r=".8">
+      <stop stop-color="#F58B80"/>
+      <stop offset=".35" stop-color="#D94142"/>
+      <stop offset=".72" stop-color="#C1272D"/>
+      <stop offset="1" stop-color="#801923"/>
+    </radialGradient>
+    <radialGradient id="goldBall" cx=".3" cy=".25" r=".82">
+      <stop stop-color="#FFF4B5"/>
+      <stop offset=".38" stop-color="#E8C766"/>
+      <stop offset=".78" stop-color="#C9A24A"/>
+      <stop offset="1" stop-color="#927022"/>
+    </radialGradient>
+    <linearGradient id="satin" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#8F1722"/>
+      <stop offset=".24" stop-color="#E34B4B"/>
+      <stop offset=".48" stop-color="#C1272D"/>
+      <stop offset=".72" stop-color="#A31D28"/>
+      <stop offset="1" stop-color="#74141E"/>
+    </linearGradient>
+    <linearGradient id="satinLight" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#F0645E"/>
+      <stop offset=".42" stop-color="#C1272D"/>
+      <stop offset="1" stop-color="#8D1823"/>
+    </linearGradient>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#62451F" flood-opacity=".2"/>
+    </filter>
+
+    <g id="sparkle">
+      <path d="M0-18C2-4 4-2 18 0C4 2 2 4 0 18C-2 4-4 2-18 0C-4-2-2-4 0-18Z" fill="currentColor"/>
+      <circle r="2.4" fill="#FFF8D8"/>
+    </g>
+    <g id="snowflake" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <path d="M0-28V28M-24-14L24 14M-24 14L24-14M0-28L-6-20M0-28L6-20M0 28L-6 20M0 28L6 20M-24-14L-15-14M-24-14L-20-6M24 14L15 14M24 14L20 6M-24 14L-15 14M-24 14L-20 6M24-14L15-14M24-14L20-6"/>
+      <circle r="3" fill="currentColor" stroke="none"/>
+    </g>
+    <g id="pine" fill="none" stroke-linecap="round">
+      <path d="M0 0Q62-7 128 0" stroke="#857043" stroke-width="3"/>
+      <path d="M10-1L0-22M19-2L5-31M29-3L15-36M40-4L29-37M51-5L42-36M63-5L57-35M75-5L72-31M88-4L89-29M101-3L106-24M113-2L121-19M10 1L0 21M19 2L5 30M29 3L15 35M40 4L29 36M51 5L42 35M63 5L57 34M75 5L72 30M88 4L89 28M101 3L106 23M113 2L121 18" stroke="#245A36" stroke-width="5"/>
+      <path d="M20-2L16-22M34-3L28-28M47-4L43-28M60-5L58-28M73-5L74-25M87-4L92-23M100-3L108-19M20 2L16 21M34 3L28 27M47 4L43 27M60 5L58 27M73 5L74 24M87 4L92 22M100 3L108 18" stroke="#4B8654" stroke-width="3"/>
+      <path d="M47-5L41-24M83-5L84-22M28 3L20 20M70 5L68 22M105-3L112-15" stroke="#FFFDF7" stroke-width="2.5" opacity=".72"/>
+    </g>
+    <g id="leaf">
+      <path d="M0 0C15-4 13-14 29-12L36-28L48-14L64-24L65-7L88-9L74 4L91 14L68 16L66 32L49 20L37 32L30 15C14 18 16 6 0 0Z" fill="url(#leafGrad)" stroke="#205535" stroke-width="1.2"/>
+      <path d="M4 1Q43 1 82 7M35 1L36-17M51 4L61-13M31 3L27 16M58 6L65 21" fill="none" stroke="#80A66F" stroke-width="1.5" opacity=".75"/>
+    </g>
+    <g id="berries">
+      <path d="M-12-13Q0-22 13-12M0-17V-4" fill="none" stroke="#76502F" stroke-width="2"/>
+      <circle cx="-10" cy="2" r="10" fill="url(#redBall)"/>
+      <circle cx="9" cy="-3" r="11" fill="url(#redBall)"/>
+      <circle cx="6" cy="15" r="9" fill="url(#redBall)"/>
+      <g fill="#FFD4C8" opacity=".75">
+        <circle cx="-13" cy="-1" r="2.2"/>
+        <circle cx="6" cy="-7" r="2.5"/>
+        <circle cx="3" cy="12" r="2"/>
+      </g>
+    </g>
+    <g id="holly">
+      <use href="#leaf" transform="rotate(-32) scale(.76)"/>
+      <use href="#leaf" transform="rotate(154) scale(.7)"/>
+      <use href="#berries" transform="translate(1 3) scale(.9)"/>
+    </g>
+    <g id="cone">
+      <path d="M0-34C23-30 29-3 20 20C14 37 4 44-7 38C-25 28-31 2-22-19C-18-29-10-34 0-34Z" fill="#86562F" stroke="#674123" stroke-width="1.5"/>
+      <path d="M-17-18Q0-30 17-18M-22-6Q0-21 22-6M-23 7Q0-8 23 7M-18 20Q0 7 18 20M-10 31Q0 23 10 31" fill="none" stroke="#C28C54" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-15-20Q0-30 15-20M-19-8Q0-19 19-8M-18 5Q0-6 18 5M-13 18Q0 10 13 18" fill="none" stroke="#E0AE71" stroke-width="1.5"/>
+      <path d="M-18-23Q-3-39 14-27" fill="none" stroke="#FFFDF7" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+    </g>
+    <g id="redBauble">
+      <path d="M-5-34Q0-41 5-34" fill="none" stroke="#A77B27" stroke-width="2"/>
+      <rect x="-8" y="-32" width="16" height="10" rx="2" fill="url(#gold)"/>
+      <circle r="25" fill="url(#redBall)" stroke="#9C2028" stroke-width="1"/>
+      <path d="M-18-7Q0 5 18-7M-15 13Q0 3 15 13" fill="none" stroke="#E8C766" stroke-width="2" opacity=".8"/>
+      <ellipse cx="-8" cy="-10" rx="5" ry="8" fill="#FFFFFF" opacity=".42" transform="rotate(35 -8 -10)"/>
+    </g>
+    <g id="goldBauble">
+      <path d="M-5-34Q0-41 5-34" fill="none" stroke="#A77B27" stroke-width="2"/>
+      <rect x="-8" y="-32" width="16" height="10" rx="2" fill="#B4862D"/>
+      <circle r="25" fill="url(#goldBall)" stroke="#A37B28" stroke-width="1"/>
+      <path d="M-22 0Q0-13 22 0Q0 13-22 0Z" fill="none" stroke="#FFF1B0" stroke-width="1.8" opacity=".8"/>
+      <ellipse cx="-8" cy="-10" rx="5" ry="8" fill="#FFFFFF" opacity=".55" transform="rotate(35 -8 -10)"/>
+    </g>
+    <g id="goldStar">
+      <path d="M0-32L8-10L31-10L13 4L20 28L0 14L-20 28L-13 4L-31-10L-8-10Z" fill="url(#gold)" stroke="#A77B27" stroke-width="1.2"/>
+      <path d="M0-25L5-7L23-7M0-25V9" fill="none" stroke="#FFF3B7" stroke-width="2" opacity=".75"/>
+    </g>
+    <g id="bell">
+      <path d="M-5-32Q0-43 5-32" fill="none" stroke="#A77B27" stroke-width="3"/>
+      <path d="M-25 20Q-14 8-14-8Q-14-30 0-33Q14-30 14-8Q14 8 25 20Z" fill="url(#gold)" stroke="#A77B27" stroke-width="1.4"/>
+      <path d="M-29 20Q0 30 29 20L25 27Q0 35-25 27Z" fill="#C99B38" stroke="#9C7225" stroke-width="1"/>
+      <circle cy="32" r="6" fill="#A87924"/>
+      <path d="M-7-23Q-13-5-8 8" fill="none" stroke="#FFF1AC" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+    </g>
+  </defs>
+
+  <rect width="1080" height="1350" fill="url(#bg)"/>
+  <ellipse cx="540" cy="570" rx="540" ry="670" fill="url(#whiteGlow)"/>
+  <ellipse cx="540" cy="1150" rx="340" ry="180" fill="url(#goldGlow)" opacity=".45"/>
+  <rect x="34" y="34" width="1012" height="1282" rx="24" fill="none" stroke="#C9A24A" stroke-width="1.5" opacity=".34"/>
+  <rect x="45" y="45" width="990" height="1260" rx="19" fill="none" stroke="#FFFFFF" stroke-width="1" opacity=".7"/>
+
+  <g color="#9EB3C0" opacity=".27">
+    <use href="#snowflake" transform="translate(91 390) scale(1.15)"/>
+    <use href="#snowflake" transform="translate(981 403) scale(.9) rotate(15)"/>
+    <use href="#snowflake" transform="translate(159 1000) scale(.78) rotate(12)"/>
+    <use href="#snowflake" transform="translate(927 1018) scale(1.08)"/>
+    <use href="#snowflake" transform="translate(238 1190) scale(.55)"/>
+    <use href="#snowflake" transform="translate(849 1230) scale(.55) rotate(20)"/>
+    <use href="#snowflake" transform="translate(916 572) scale(.48)"/>
+    <use href="#snowflake" transform="translate(169 617) scale(.5) rotate(20)"/>
+  </g>
+  <g fill="#FFFFFF" opacity=".82">
+    <circle cx="134" cy="475" r="4"/><circle cx="949" cy="493" r="3.5"/>
+    <circle cx="215" cy="836" r="4"/><circle cx="891" cy="807" r="4"/>
+    <circle cx="116" cy="1117" r="3"/><circle cx="965" cy="1145" r="4"/>
+    <circle cx="278" cy="373" r="3"/><circle cx="808" cy="385" r="3.5"/>
+  </g>
+  <g color="#C9A24A" opacity=".68">
+    <use href="#sparkle" transform="translate(246 376) scale(.48)"/>
+    <use href="#sparkle" transform="translate(835 370) scale(.55)"/>
+    <use href="#sparkle" transform="translate(219 927) scale(.42)"/>
+    <use href="#sparkle" transform="translate(867 936) scale(.5)"/>
+    <use href="#sparkle" transform="translate(143 755) scale(.32)"/>
+    <use href="#sparkle" transform="translate(945 732) scale(.35)"/>
+  </g>
+
+  <g fill="none" stroke="#C9A24A" stroke-width="1.7" opacity=".82">
+    <path d="M75 0V130"/>
+    <path d="M175 0V181"/>
+    <path d="M905 0V119"/>
+    <path d="M1000 0V211"/>
+  </g>
+  <use href="#redBauble" transform="translate(75 160) scale(1.08)"/>
+  <use href="#goldStar" transform="translate(175 214) scale(1.02)"/>
+  <use href="#bell" transform="translate(905 151) scale(.88)"/>
+  <use href="#snowflake" transform="translate(1000 242) scale(1.05)" color="#879FAC"/>
+  <g fill="#C9A24A">
+    <circle cx="75" cy="130" r="3"/><circle cx="175" cy="181" r="3"/>
+    <circle cx="905" cy="119" r="3"/><circle cx="1000" cy="211" r="3"/>
+  </g>
+
+  <text x="540" y="84" text-anchor="middle" fill="#1B2A4A" font-family="Didot, Georgia, serif" font-size="30" letter-spacing="4.5">LAWCARE LEGAL CONSULTANTS LLP</text>
+  <path d="M270 113H810" stroke="#C9A24A" stroke-width="1.6"/>
+  <path d="M535 113L540 108L545 113L540 118Z" fill="#C9A24A"/>
+  <text x="540" y="204" text-anchor="middle" fill="#C1272D" font-family="Snell Roundhand, cursive" font-size="94">Merry Christmas</text>
+  <text x="540" y="268" text-anchor="middle" fill="#1B2A4A" font-family="Didot, Georgia, serif" font-size="46">&amp; a Happy New Year</text>
+  <text x="540" y="317" text-anchor="middle" fill="#1B2A4A" font-family="Avenir Next, Helvetica, sans-serif" font-size="28" letter-spacing=".3">Wishing you peace, joy and justice in 2027</text>
+
+  <circle cx="540" cy="701" r="204" fill="none" stroke="#5C4B2F" stroke-width="100" opacity=".08" filter="url(#blur)"/>
+  <circle cx="540" cy="690" r="205" fill="none" stroke="url(#pineGrad)" stroke-width="88" opacity=".34"/>
+  <circle cx="540" cy="690" r="169" fill="none" stroke="#FFFFFF" stroke-width="5" opacity=".25"/>
+
+  <g>
+    <use href="#pine" transform="translate(540 690) rotate(0) translate(202 0) rotate(90) scale(1.05)"/>
+    <use href="#pine" transform="translate(540 690) rotate(20) translate(202 0) rotate(90) scale(1.05)"/>
+    <use href="#pine" transform="translate(540 690) rotate(40) translate(202 0) rotate(90) scale(1.05)"/>
+    <use href="#pine" transform="translate(540 690) rotate(60) translate(202 0) rotate(90) scale(1.05)"/>
+    <use href="#pine" transform="translate(540 690) rotate(80) translate(202 0) rotate(90) scale(1.05)"/>
+    <use href="#pine" transform="translate(540 690) rotate(100) translate(202 0) rotate(90) scale(1.05)"/>
+    <use href="#pine" transform="translate(540 690) rotate(120) translate(202 0) rotate(90) scale(1.05)"/>
+    <use href="#pine" transform="translate(540 690) rotate(140) translate(202 0) rotate(90) scale(1.05)"/>
+    <use href="#pine" transform="translate(540 690) rotate(160) translate(202 0) rotate(90) scale(1.05)"/>
+    <use href="#pine" transform="translate(540 690) rotate(180) translate(202 0) rotate(90) scale(1.05)"/>
+    <use href="#pine" transform="translate(540 690) rotate(200) translate(202 0) rotate(90) scale(1.05)"/>
+    <use href="#pine" transform="translate(540 690) rotate(220) translate(202 0) rotate(90) scale(1.05)"/>
+    <use href="#pine" transform="translate(540 690) rotate(240) translate(202 0) rotate(90) scale(1.05)"/>
+    <use href="#pine" transform="translate(540 690) rotate(260) translate(202 0) rotate(90) scale(1.05)"/>
+    <use href="#pine" transform="translate(540 690) rotate(280) translate(202 0) rotate(90) scale(1.05)"/>
+    <use href="#pine" transform="translate(540 690) rotate(300) translate(202 0) rotate(90) scale(1.05)"/>
+    <use href="#pine" transform="translate(540 690) rotate(320) translate(202 0) rotate(90) scale(1.05)"/>
+    <use href="#pine" transform="translate(540 690) rotate(340) translate(202 0) rotate(90) scale(1.05)"/>
+  </g>
+  <g opacity=".92">
+    <use href="#pine" transform="translate(540 690) rotate(10) translate(169 0) rotate(96) scale(.82)"/>
+    <use href="#pine" transform="translate(540 690) rotate(40) translate(169 0) rotate(96) scale(.82)"/>
+    <use href="#pine" transform="translate(540 690) rotate(70) translate(169 0) rotate(96) scale(.82)"/>
+    <use href="#pine" transform="translate(540 690) rotate(100) translate(169 0) rotate(96) scale(.82)"/>
+    <use href="#pine" transform="translate(540 690) rotate(130) translate(169 0) rotate(96) scale(.82)"/>
+    <use href="#pine" transform="translate(540 690) rotate(160) translate(169 0) rotate(96) scale(.82)"/>
+    <use href="#pine" transform="translate(540 690) rotate(190) translate(169 0) rotate(96) scale(.82)"/>
+    <use href="#pine" transform="translate(540 690) rotate(220) translate(169 0) rotate(96) scale(.82)"/>
+    <use href="#pine" transform="translate(540 690) rotate(250) translate(169 0) rotate(96) scale(.82)"/>
+    <use href="#pine" transform="translate(540 690) rotate(280) translate(169 0) rotate(96) scale(.82)"/>
+    <use href="#pine" transform="translate(540 690) rotate(310) translate(169 0) rotate(96) scale(.82)"/>
+    <use href="#pine" transform="translate(540 690) rotate(340) translate(169 0) rotate(96) scale(.82)"/>
+  </g>
+
+  <use href="#holly" transform="translate(393 518) rotate(-30) scale(.88)"/>
+  <use href="#holly" transform="translate(680 510) rotate(29) scale(.86)"/>
+  <use href="#holly" transform="translate(321 685) rotate(-78) scale(.88)"/>
+  <use href="#holly" transform="translate(758 680) rotate(82) scale(.9)"/>
+  <use href="#holly" transform="translate(385 855) rotate(-135) scale(.86)"/>
+  <use href="#holly" transform="translate(691 859) rotate(135) scale(.88)"/>
+  <use href="#berries" transform="translate(490 463) scale(.85)"/>
+  <use href="#berries" transform="translate(600 905) scale(.8)"/>
+
+  <use href="#cone" transform="translate(541 475) rotate(-8) scale(.78)"/>
+  <use href="#cone" transform="translate(325 790) rotate(30) scale(.82)"/>
+  <use href="#cone" transform="translate(743 807) rotate(-31) scale(.82)"/>
+
+  <use href="#goldBauble" transform="translate(611 468) scale(.78)"/>
+  <use href="#redBauble" transform="translate(405 563) scale(.82)"/>
+  <use href="#goldBauble" transform="translate(691 555) scale(.83)"/>
+  <use href="#goldBauble" transform="translate(315 731) scale(.72)"/>
+  <use href="#redBauble" transform="translate(763 738) scale(.88)"/>
+  <use href="#goldBauble" transform="translate(432 890) scale(.75)"/>
+  <use href="#redBauble" transform="translate(659 890) scale(.74)"/>
+
+  <g fill="#FFFDF8" opacity=".85">
+    <circle cx="361" cy="579" r="4"/><circle cx="458" cy="474" r="3.5"/>
+    <circle cx="724" cy="588" r="4"/><circle cx="767" cy="643" r="3"/>
+    <circle cx="350" cy="832" r="4"/><circle cx="711" cy="886" r="3.5"/>
+    <circle cx="292" cy="702" r="3"/><circle cx="563" cy="922" r="4"/>
+  </g>
+
+  <ellipse cx="540" cy="687" rx="164" ry="183" fill="url(#goldGlow)"/>
+  <g filter="url(#shadow)" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#sparkle" transform="translate(540 551) scale(.8)" color="#C9A24A"/>
+    <path d="M540 575V782" stroke="url(#gold)" stroke-width="9"/>
+    <path d="M537 589V769" stroke="#FFF0A6" stroke-width="2" opacity=".8"/>
+    <path d="M531 582Q540 560 549 582Z" fill="url(#gold)" stroke="#A77B27" stroke-width="1"/>
+    <circle cx="540" cy="585" r="8" fill="url(#gold)" stroke="#A77B27"/>
+    <path d="M440 624H640" stroke="url(#gold)" stroke-width="8"/>
+    <path d="M447 621H633" stroke="#FFF0A6" stroke-width="2" opacity=".85"/>
+    <path d="M540 607L553 624L540 641L527 624Z" fill="url(#gold)" stroke="#A77B27" stroke-width="1.2"/>
+    <circle cx="450" cy="625" r="5" fill="#C9A24A"/>
+    <circle cx="630" cy="625" r="5" fill="#C9A24A"/>
+    <path d="M450 628L420 689M450 628L480 689M630 628L600 689M630 628L660 689" fill="none" stroke="#B68A32" stroke-width="2.5"/>
+    <path d="M411 689Q450 738 489 689Q450 706 411 689Z" fill="url(#gold)" stroke="#A77B27" stroke-width="1.5"/>
+    <path d="M591 689Q630 738 669 689Q630 706 591 689Z" fill="url(#gold)" stroke="#A77B27" stroke-width="1.5"/>
+    <path d="M419 690Q450 699 481 690M599 690Q630 699 661 690" fill="none" stroke="#FFF0A6" stroke-width="2" opacity=".85"/>
+    <path d="M514 776H566L576 793H504Z" fill="url(#gold)" stroke="#A77B27" stroke-width="1.4"/>
+    <rect x="486" y="792" width="108" height="15" rx="7.5" fill="url(#gold)" stroke="#A77B27" stroke-width="1.4"/>
+    <path d="M499 796H581" stroke="#FFF0A6" stroke-width="2" opacity=".7"/>
+  </g>
+
+  <ellipse cx="540" cy="1000" rx="157" ry="28" fill="#6B3B28" opacity=".1" filter="url(#blur)"/>
+  <g filter="url(#shadow)">
+    <path d="M522 970C502 1008 468 1044 446 1084L495 1069L515 1093C535 1050 548 1010 548 977Z" fill="url(#satin)" stroke="#921B25" stroke-width="1.5"/>
+    <path d="M558 970C578 1008 612 1044 634 1084L585 1069L565 1093C545 1050 532 1010 532 977Z" fill="url(#satin)" stroke="#921B25" stroke-width="1.5"/>
+    <path d="M528 950C482 901 401 892 382 936C360 987 448 1020 528 974Z" fill="url(#satinLight)" stroke="#921B25" stroke-width="1.7"/>
+    <path d="M552 950C598 901 679 892 698 936C720 987 632 1020 552 974Z" fill="url(#satinLight)" stroke="#921B25" stroke-width="1.7"/>
+    <path d="M512 951C459 923 415 922 398 944C435 938 475 957 515 974Z" fill="#8E1823" opacity=".78"/>
+    <path d="M568 951C621 923 665 922 682 944C645 938 605 957 565 974Z" fill="#8E1823" opacity=".78"/>
+    <path d="M403 934C435 910 479 928 510 948M677 934C645 910 601 928 570 948" fill="none" stroke="#F58B82" stroke-width="6" stroke-linecap="round" opacity=".58"/>
+    <path d="M469 1024L491 1068M611 1024L589 1068" fill="none" stroke="#ED625C" stroke-width="4" opacity=".48"/>
+    <rect x="505" y="933" width="70" height="70" rx="22" fill="url(#satin)" stroke="#8E1823" stroke-width="1.7"/>
+    <path d="M521 945Q511 966 522 987" fill="none" stroke="#F58B82" stroke-width="6" stroke-linecap="round" opacity=".55"/>
+    <path d="M556 943Q568 968 554 991" fill="none" stroke="#74141E" stroke-width="4" opacity=".5"/>
+  </g>
+
+  <g stroke-linecap="round">
+    <path d="M327 1122L310 1104M346 1095L341 1073M751 1120L770 1101M735 1092L741 1071" stroke="#C9A24A" stroke-width="4"/>
+    <path d="M303 1164L282 1160M777 1163L799 1157" stroke="#C1272D" stroke-width="5"/>
+    <path d="M364 1145L351 1132M717 1144L730 1130" stroke="#2E6B3F" stroke-width="5"/>
+    <path d="M315 1199L299 1210M765 1198L781 1210" stroke="#E8C766" stroke-width="4"/>
+  </g>
+  <g fill="#C9A24A">
+    <circle cx="294" cy="1132" r="4"/><circle cx="366" cy="1110" r="4"/>
+    <circle cx="786" cy="1132" r="4"/><circle cx="714" cy="1110" r="4"/>
+    <circle cx="339" cy="1180" r="3.5"/><circle cx="742" cy="1180" r="3.5"/>
+  </g>
+  <g fill="#C1272D">
+    <circle cx="329" cy="1151" r="4"/><circle cx="752" cy="1150" r="4"/>
+  </g>
+  <g color="#C9A24A">
+    <use href="#sparkle" transform="translate(386 1098) scale(.6)"/>
+    <use href="#sparkle" transform="translate(694 1098) scale(.6)"/>
+    <use href="#sparkle" transform="translate(309 1085) scale(.42)"/>
+    <use href="#sparkle" transform="translate(771 1085) scale(.42)"/>
+    <use href="#sparkle" transform="translate(347 1220) scale(.36)"/>
+    <use href="#sparkle" transform="translate(733 1220) scale(.36)"/>
+  </g>
+  <text x="540" y="1210" text-anchor="middle" fill="url(#gold)" stroke="#A77922" stroke-width=".7" font-family="Didot, Georgia, serif" font-size="128" letter-spacing="10">2027</text>
+
+  <g>
+    <path d="M45 1292Q120 1250 206 1289" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" opacity=".78"/>
+    <use href="#pine" transform="translate(50 1280) rotate(-20) scale(1.12)"/>
+    <use href="#pine" transform="translate(74 1296) rotate(-42) scale(.75)"/>
+    <use href="#holly" transform="translate(137 1262) rotate(-12) scale(.7)"/>
+    <path d="M1035 1292Q960 1250 874 1289" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" opacity=".78"/>
+    <use href="#pine" transform="translate(1030 1280) scale(-1 1) rotate(-20) scale(1.12)"/>
+    <use href="#pine" transform="translate(1006 1296) scale(-1 1) rotate(-42) scale(.75)"/>
+    <use href="#holly" transform="translate(943 1262) scale(-.7 .7) rotate(-12)"/>
+  </g>
+  <g fill="#FFFFFF" opacity=".9">
+    <circle cx="70" cy="1260" r="5"/><circle cx="185" cy="1284" r="4"/>
+    <circle cx="1010" cy="1260" r="5"/><circle cx="895" cy="1284" r="4"/>
+  </g>
+</svg>
