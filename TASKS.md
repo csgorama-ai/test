@@ -1044,3 +1044,134 @@ Last updated: 2026-12-16 18:05 IST.
 - 25 Dec (user: Christmas too subdued): v2 KimiStudio/output/posters/soul_n_souk_christmas_2027_10-49.png - red/wine background,
   snow, pine + holly corners with red/gold baubles, jewellery Christmas tree (gold chain garland, teal earrings, pearls, gold star),
   gift boxes with open earring box, "Merry Christmas & Happy New Year 2027". Brief prompts/soul_n_souk_festive_2027_v2.txt, $0.183.
+### 84. WhatsApp rerun after the user interrupted the 10:45 run (2026-12-25) - DONE
+- 10:45 run: Shreya Kumari interrupted mid-send -> marked 'unsure' (not retried; user checks the chat). sent.db backup *.bak_20261225_1105.
+- 11:04 manual run: Aditya Kumar FAILED (Edge connection lost 11:07:59, the moment the 11:00 X engage job opened its own Edge;
+  a partly typed draft may be left in his chat, not sent; he stays in the queue). Dr. V.K. Susil Kumar SENT 11:15. Today: 2 sent.
+- Open: WhatsApp 10:45 window (to 11:25) overlaps X engage 11:00 (both Edge) - proposed: X waits while send_posters runs.
+### 85. WhatsApp: Shreya retry, schedule realignment (ATS moved), two templates (user 2026-12-25) - DONE
+- Shreya Kumari: retries failed on an old unsent draft (from the interrupted 10:45 run) that Cmd+A + Backspace could not
+  clear. Probe found the fix (caret to end + one character, page-select all, Backspace) -> cdp_clear(). SENT 12:10.
+  Aditya Kumar also has an old draft; he is first in the queue (12:30 run = live test of the fix).
+- Schedule (Mac, WhatsApp windows 09:00/10:45/12:30/14:15/16:00/17:45, 40 min each): Twitter InternSafar 12:30 -> 11:27,
+  MP replies 12:30 -> 12:12, Instagram 14:05 -> 13:12 (stop 15:25 -> 14:10), X engage 11:00 -> 14:57, Naukri gomathy/milind
+  15:30 -> 14:57 (still alternate days), Instagram 16:35 -> 16:42 (stop 17:30 -> 17:40). Plist labels keep the old
+  names. Backups: ~/Library/LaunchAgents/_backup_20261225, helper *.bak_20261225.
+- preflight.sh: a browser job waits (up to 45 min) while send_posters.py runs; the same check in the busy() lists of
+  scheduled_naukri/twitter/mp_replies/instagram.sh (backups *.bak_20261225_wa / preflight.sh.bak_20261225_wa_guard).
+- Still alongside a WhatsApp window: LinkedIn (~08:25-10:25) and Naukri jain35 (08:10, 60 min) over the 09:00 run
+  (Firefox; the 09:00 run sent fine today). Today's 11:27 Twitter slot was already past when it was moved (skipped today).
+- Two templates: posters/GPT_Guru_message_named.txt ("Dear Professor {name},") + GPT_Guru_message.txt ("Dear Sir/Ma'am,");
+  person_name() decides. Queue now: 20 recipients left (15 named, 5 generic).
+- 25 Dec (user): rule written in Campus_Hiring_Drive_LinkedIn/README.md "Rule: every run adds to the existing data" - each run
+  a fresh campus_contacts_HHMM.csv seeded from the previous one, contacts updated (email > phone > profile > name+college)
+  or inserted; clean_contacts.py merges all into campus_contacts_clean.csv. Already how the code works (checked). Also
+  noted in WhatsApp_Posters/README.md (input).
+### 86. Delete all messages in the Telegram bot chat (user 2026-12-25) - PARTLY (Telegram limit)
+- New Claudes/Telegram_Bot_Cleanup/clear_bot_chat.py + README. 25 Dec ~12:30: ids 490-589 (the last 48 h) deleted
+  for both sides, 6-15 s per call. Ids <= 489 are older than 48 h: a bot cannot delete them -> ACTION Sandeep: bot chat
+  -> menu -> Clear history in the Telegram app.
+### 87. X suspension 25 Dec 13:05 (MP replies run) - schedules off, MP replies 1 per run, central README table rebuilt
+- Suspended account: @bangles65 (X user id 192845550) = the Twitter_Campaigns Firefox profile, used by the InternSafar
+  campaign tweets AND the MP replies (found from the twid cookie and 466 x.com/bangles65/status links in the logs; the
+  Oct/Dec tweet-delete runs cleaned this account's old tweets). Not @AppKiAawaz (Edge, X engage 14:57 - still scheduled).
+- Off the schedule (-> _disabled): twitter.internsafar.daily0600/.daily1230, twitter.mpreplies.daily0600/.daily1230.
+  scheduled_mp_replies.sh now --max 1 (was 5; backup *.bak_20261225_suspended). Put back only when Sandeep says (24-48 h).
+- Central README: section 4 daily table rebuilt from launchd (29 loaded); ATS/RCS/MSEDCL/X rows in "Stopped";
+  Telegram_Bot_Cleanup row in section 2. Backup README.md.bak_20261225.
+- 25 Dec (user: account opens on the phone, but better safe; little impact anyway): X engagement @AppKiAawaz 14:57 also
+  -> _disabled. No X job is scheduled on the Mac now. Restart any X job only when Sandeep asks (MP replies then --max 1).
+- 25 Dec correction (user: "I didn't ask you to pause the other x.com", it only likes + follows): @AppKiAawaz engagement
+  restored and reloaded at 14:57. Only the @bangles65 jobs (InternSafar tweets, MP replies) stay off.
+### 88. WhatsApp: save the contact under the college name after each sent message (user 2026-12-25) - DONE
+- send_posters.py save_contact(): Contact info -> Add -> First name = college, Last name = "(person)" (person_name()),
+  Save contact; sync to phone left OFF (WhatsApp default). Skipped when the college is "not clear" or already a contact.
+- Tested 13:40 on Shreya Kumari -> "ICFAI University, Ranchi, Jharkhand (Shreya Kumari) was added to your contacts".
+  First live use: the 14:15 run. Earlier recipients today (Gurmeet Bedi, Dr. V.K. Susil Kumar, 78930 50101) not saved yet.
+### 89. Lawcare Legal Consultants LLP Christmas + New Year 2027 poster (user 2026-12-25) - DONE
+- Kimi K3.1 Pro on DeepInfra, ONE design, two PNGs (no SVG kept): KimiStudio/output/posters/lawcare_xmas_2027_14-02_with_names.png
+  ("With warm wishes, Yuvraj & Neha Samant") and ..._without_names.png. Law-book Christmas tree, gold scales of justice as
+  the star, gavel + holly, gift, gold 2027, navy. Brief prompts/lawcare_xmas_newyear_2027.txt, $0.178.
+- make_svg_poster.py: new --drop-group-variant ID (variant without <g id=ID>) and --png-only (backup *.bak_20261225).
+- 25 Dec (user: light festive theme, only the version without names): KimiStudio/output/posters/lawcare_xmas_2027_light_14-13.png -
+  ivory background, pine wreath with berries/baubles/pine cones and red bow, gold scales of justice inside, hanging
+  ornaments, gold 2027 with confetti. No names. Brief prompts/lawcare_xmas_newyear_2027_light.txt, $0.185, PNG only.
+### 90. WhatsApp: keep the draft when a send fails (user 2026-12-25) - DONE
+- send_text no longer clears a mismatched text; after any failure with text left in the box the status is 'draft_left'
+  (blocked from retries, so no double message after Sandeep's manual send) + Telegram ACTION. Backup *.bak_20261225_keepdraft.
+- Aditya Kumar (row 60) -> draft_left: ACTION Sandeep - send his draft by hand.
+- 25 Dec 14:40: Neha Kangotra (LPU) - full draft put in the Mac WhatsApp Edge; drafts do NOT show on the phone, so Sandeep
+  sent it from the Mac; he stopped put_draft.py while it was still typing. Row 62 -> 'sent' (by hand). Aditya Kumar's
+  draft not found on the phone (it can only be in the Mac Edge). Telegram ACTION text now says "WhatsApp Edge on the Mac".
+- Found: the WhatsApp Edge connection drops ~3 min after the run starts on the FIRST recipient (10:48, 11:07, 14:17) - to investigate.
+### 91. WhatsApp: why the Edge connection drops on the first message (user 2026-12-25) - INVESTIGATED
+- 10:48: the run Sandeep interrupted. 11:07:59: the X engagement job opened its own Selenium-driven Edge at that moment
+  (clash fixed by the schedule change + preflight guard). 14:17:50: the WhatsApp Edge (pid 42943, started 14:15:07) was
+  flagged by macOS for too many disk writes (8.6 GB, limit 8 GB/day) and spindump sampled it at 14:17:36; 14 s later the
+  automation link dropped while Edge itself kept running (still logging at 14:18:03).
+- The damage comes after the drop: the half-typed text stays in the box and the reconnect cannot clear it.
+- Added: edge_diag() line in the log on every drop (Edge alive? tabs on port 9244). Backup *.bak_20261225_diag.
+- Proposed (waiting for OK): small disk cache for the WhatsApp Edge (--disk-cache-size=50 MB --media-cache-size=10 MB,
+  as the X Edge already uses) to stay under the macOS disk-write limit.
+- 25 Dec 14:58 (user YES): WhatsApp Edge launch now --disk-cache-size=52428800 --media-cache-size=10485760 (backup
+  *.bak_20261225_cache). First run with it: 16:00. Watch the logs for 'diag:' lines on any drop.
+### 92. Pause the email campaign during the Campus mobile-data run (user 2026-12-25) - DONE
+- Run_Campus_Script_OnDemand.command: pauses send_emails.py (campaign 9, 3866/10000 at 17:00) at start, resumes on exit
+  (EXIT trap + INT/TERM/HUP). Tested 5 s STOP/CONT on the live job - it carried on. Backup *.bak_20261225. Campus README updated.
+- 25 Dec 18:3x: on-demand Campus run at 18:28 (public IP 106.195.11.135) closed at once: its own preflight saw the
+  MOBILE_DATA_RUN.flag the launcher had just written and skipped ("Campus Script is running on mobile data"). Fix:
+  launcher exports MOBILE_RUN_SELF=1, preflight.sh ignores the flag for that run only. Network check + 10 s question
+  removed (user: mobile data is checked by hand; the "AirPort" line was networksetup). Backup *.bak_20261225b.
+### 93. Campus Script: SingleFile saves to ~/Downloads on the Mac; control search (user 2026-12-25) - DONE
+- Script 07 scan_staging(): moves this run's campus search pages from ~/Downloads into 07_.../downloads (Seagate) before
+  scanning; Script 08 collect_downloads_into_inbox() also reads ~/Downloads (looks_campus filter). Offline test: campus
+  page moved, other page left. Control search "hiring" -> "campus placement". Backups *.bak_20261225_dl / _control.
+- The 8 queries listed to Sandeep (3 and 8 overlap; 1/4/5 all "Campus Hiring Drive") - waiting for his choice.
+- SingleFile installed by Sandeep in the Campus Edge profile.
+- Correction (user 18:5x): SingleFile in the Campus Edge saves into 07_Automated_Search_Launcher/downloads (Seagate), not
+  ~/Downloads. The ~/Downloads move stays only as a fallback. README corrected. In the folder now: Sandeep's 2 test pages
+  ("hiring" searches, ignored by the scripts - not campus queries) and singlefile-settings-...json.
+- 25 Dec (user): the 8 campus search phrases stay as they are for now.
+- 25 Dec Campus on-demand attempts: 18:28 self-skip (fixed); 18:31 mobile IP 106.195.11.135: query 1 saved (4 results),
+  query 2 Google soft block, then Sandeep stopped it (SingleFile not installed); 18:52 mobile IP: SKIPPED - the Campus
+  Edge opened for the SingleFile install was still open; 18:56 started BY THE AGENT after closing that Edge, but the Mac
+  was back on the HOME Wi-Fi (103.133.159.156) -> first query blocked; agent stopped it 18:58. Agent error: never start
+  the on-demand run itself - Sandeep starts it after switching to mobile data. Emails resumed. 2 of 8 queries done for 21-24 Dec.
+- 25 Dec 19:05 (user saw an ATS notification saying "MacBook"): no ATS job has run on the Mac since the plists were
+  disabled (last Mac runs: 00:15 Naukri external, 01:00 guest pull, 02:00 ADP pull, 03:00 Breezy pull, 04:30 Workday pull,
+  all before the move). So it came from the Windows laptop: the zip carried config/settings.json
+  "ntfy_title_prefix": "[MacBook] " and the "[MacBook]" text hard-coded in ntfy_gate.py (lines 104, 353),
+  ResponseHandler/handle_responses.py:252 and shared/ask_user.py:186. Fix belongs on the laptop: prefix "[Windows] ".
+- 25 Dec 19:16 (user): current Campus run killed (it was in Step 2, post 11/14; Step 1 had failed from 19:05 because
+  Edge was open by hand for the Google login). 09_Full_Automation/run_state.json reset (backup *.bak_20261225_1916) ->
+  next run does all 8 searches. covered_search_dates had nothing for 21-24 Dec (last covered 20 Dec) - unchanged.
+  Emails running. Sandeep has signed in to Google in the Campus Edge; he starts the next run himself.
+### 94. NaukriGulf login for the Windows laptop, sent on Telegram (user 2026-12-25) - DONE
+- Not in the zip: portal_common.credentials() reads CLAUDES/CRM/Configs/naukri_config.json (real file in
+  ~/Downloads/Claudes/CRM/Configs, Seagate path is a link) + naukri_credentials.json (the password); NaukriGulf has no own
+  entry in ATS/data/ats_credentials.json. Email + password + both file names sent to the bot chat (not logged).
+  ACTION Sandeep: delete that Telegram message after use.
+- Pending: Campus Telegram to show the public IP of the run (started, not finished).
+- 25 Dec (user): Bayt password sent to the bot chat, password only (title "Bayt"). Same Naukri password (no own bayt.com
+  entry in ats_credentials.json). ACTION Sandeep: delete the message after use.
+### 95. Campus: no LinkedIn profiles, public IP on Telegram (user 2026-12-25) - DONE
+- 25 Dec 19:33 run (mobile 106.195.11.135): finished 20:18, all 3 steps OK, CSV received on Telegram. Searches: 1 saved,
+  2 genuinely empty, 3-6 CAPTCHA; 20 posts read (all with content), 56 profiles (51 = sign-up page).
+- move_and_extract.py: profiles no longer opened (user: of no relevance; CAMPUS_OPEN_PROFILES=1 to re-enable).
+  run_full_automation.py: public_ip() added to the CSV caption and the FAILED message; launcher exports CAMPUS_PUBLIC_IP.
+  Backups *.bak_20261225_noprof / _ip / launcher *.bak_20261225c. Email campaign running (4215/10000), Mac on home Wi-Fi.
+- 25 Dec (user: same bot on another Windows PC): telegram_token.txt + telegram_chat_id.txt (~/Downloads/Claudes) sent as
+  2 files to the bot chat. ACTION Sandeep: delete both messages after use. Both PCs now share the Mac's bot.
+### 96. WhatsApp 7 cycles 09:00-17:45, other jobs moved (user 2026-12-25) - DONE
+- WhatsApp (whatsapp.posters.6xdaily, label unchanged): 09:00, 10:28, 11:55, 13:23, 14:50, 16:18, 17:45; DAY_LIMIT 7.
+- Moved to the night (ATS slots free): Instagram 13:12 -> 02:05 (stop 03:00), Naukri gomathy/milind 14:57 -> 03:10
+  (60 min, still alternate days), Instagram 16:42 -> 04:15 (stop 05:10). X engage 14:57 -> 15:31, hard stop 60 -> 45.
+- Night order: 00:50-01:55 Instagram, 02:05-03:00 Instagram, 03:10-04:10 Naukri, 04:15-05:10 Instagram, 05:20-08:25
+  Instagram, 08:10 LinkedIn + Naukri jain35. Backups ~/Library/LaunchAgents/_backup_20261225b, helpers *.bak_20261225b,
+  wrappers *.bak_20261225_7runs / _45. Central README table + WhatsApp README updated.
+- 25 Dec (user: start WhatsApp at 08:30): 7 runs 08:30, 10:03, 11:35, 13:08, 14:40, 16:13, 17:45 (92.5 min apart).
+  X engage 15:31 -> 15:22 (45 min, ends by 16:07, before the 16:13 run). LinkedIn + Naukri jain35 (08:10) run alongside
+  the 08:30 run (Firefox, as before at 09:00); Inbox Hiring 10:30 and designer comment 12:00 wait while a send runs.
+- 25 Dec: READMEs checked against launchd - all 25 loaded schedules are in the central table with the right times.
+  Fixed stale rows in the project directory (JobPortals -> Windows, Twitter_Campaigns OFF, Naukri 08:10 / 03:10,
+  Instagram 00:50/02:05/04:15/05:20) and the WhatsApp README schedule line (7 runs, cap 7).
