@@ -39,6 +39,7 @@ while what="$(busy)"; do
   waited=$((waited + 1))
 done
 cd "$PROJECT/ResponseHandler" || { echo "ERROR: $PROJECT/ResponseHandler not found (Seagate connected?)"; exit 1; }
+source /Volumes/Seagate/Launchers/hard_stop.sh; hard_stop_watchdog 15   # 2026-12-26 user: every process has a hard stop
 caffeinate -i python3 -u archive_confirmations.py --days 3
 rc=$?
 echo "$(date '+%Y-%m-%d %H:%M:%S') archive run finished, exit $rc"

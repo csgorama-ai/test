@@ -1,6 +1,6 @@
 #!/bin/zsh
 # InternSafar replies under MPs' recent tweets (user 2026-12-18, task 39) - in the paused InternSafar tweet slots
-# 06:00 and 12:30 (launchd com.sandeep.twitter.mpreplies.daily0600 / .daily1230), 5 replies each = 10 a day.
+# 06:00 and 13:50 (launchd com.sandeep.twitter.mpreplies.daily0600 / .daily1230), 1 reply each, ALTERNATE days (2026-12-26).
 # @bangles65 in the campaign Firefox (port 2830). No Telegram unless the run FAILS (reply_to_mps.py sends it).
 # Waits for the same jobs as scheduled_twitter.sh (one automation on that Firefox at a time), max 120 min.
 PROJECT="/Volumes/Seagate/Claudes/Twitter_Campaigns"
@@ -9,6 +9,13 @@ export PATH="/Library/Frameworks/Python.framework/Versions/3.13/bin:/usr/local/b
 LOG_DIR="/Volumes/Seagate/Launchers/logs"
 mkdir -p "$LOG_DIR"
 exec >> "$LOG_DIR/scheduled_mp_replies.log" 2>&1
+# 2026-12-26 (user): MP replies on ALTERNATE days only (1 reply per run). Runs on the days with the parity of
+# 27 Dec 2026 (27, 29, 31 Dec ...); on the other days both runs (06:00, 13:50) exit here at once.
+day_no=$(( $(date -j -f "%Y-%m-%d %H:%M:%S" "$(date '+%Y-%m-%d') 12:00:00" +%s) / 86400 ))
+ref_no=$(( $(date -j -f "%Y-%m-%d %H:%M:%S" "2026-12-27 12:00:00" +%s) / 86400 ))
+if [ $(( (day_no - ref_no) % 2 )) -ne 0 ]; then
+  echo "$(date '+%Y-%m-%d %H:%M') MP replies $RUN_LABEL: not run - alternate days only (next run tomorrow)"; exit 0
+fi
 # 2026-12-23 (user): wait for the internet; skip this run if its browser profile is already in use
 source /Volumes/Seagate/Launchers/preflight.sh
 preflight "Twitter MP replies" "/Volumes/Seagate/Claudes/Twitter_Campaigns/firefox_profile" || exit 0
@@ -18,7 +25,7 @@ busy() {
   pgrep -f 'college_suite_karwaan.py|college_suite_event.py' >/dev/null && { echo "an Instagram event campaign"; return 0; }
   pgrep -f 'run_easy_apply_firefox.py|run_double_prove_cycles.sh' >/dev/null && { echo "LinkedIn daily job"; return 0; }
   pgrep -f 'src/naukri_apply_jobs.py' >/dev/null && { echo "a Naukri run"; return 0; }
-  pgrep -f 'run_other_states_campaign.py|reply_to_mps.py|delete_tweets_once.py' >/dev/null && { echo "another Twitter run"; return 0; }
+  pgrep -f 'run_other_states_campaign.py|reply_to_mps.py|delete_tweets_once.py|like_founders.py' >/dev/null && { echo "another Twitter run"; return 0; }
   return 1
 }
 waited=0
@@ -32,6 +39,7 @@ while what="$(busy)"; do
   sleep 60; waited=$((waited + 1))
 done
 cd "$PROJECT/Python_Scripts" || { echo "ERROR: $PROJECT not found (Seagate connected?)"; exit 1; }
+source /Volumes/Seagate/Launchers/hard_stop.sh; hard_stop_watchdog 20   # 2026-12-26 user: every process has a hard stop
 caffeinate -dims python3 -u reply_to_mps.py --max 1   # 2026-12-25 user: ONE reply per run after the X suspension (was 5)
 rc=$?
 pkill -f -- "-profile $PROJECT/firefox_profile" 2>/dev/null          # browser closed when the job is over

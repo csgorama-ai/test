@@ -19,6 +19,7 @@ pgrep -f 'college_suite_karwaan.py|run_event_campaign.py|college_suite_event.py'
 pgrep -f 'cleanup_joined.py|cleanup_until_done.sh' >/dev/null && { echo "$(date '+%H:%M') SKIPPED: another cleanup is running"; exit 0; }
 cd "$PROJECT" || { echo "ERROR: $PROJECT not found (Seagate connected?)"; exit 1; }
 # 2026-12-17: optional time limit: scheduled_telegram_cleanup.sh [minutes]  (daily 22:00 run = 10; one-time long run 180)
+source /Volumes/Seagate/Launchers/hard_stop.sh; hard_stop_watchdog 15   # 2026-12-26 user: every process has a hard stop
 caffeinate -i python3 -u cleanup_joined.py --hard-stop-minutes "${1:-10}" < /dev/null
 rc=$?
 summary="$(grep -E 'DONE:|not visible' "$(ls -t logs/cleanup_*.log | head -1)" | tail -1 | cut -c10-)"

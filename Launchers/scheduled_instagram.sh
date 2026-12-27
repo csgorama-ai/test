@@ -27,7 +27,7 @@ exec >> "$LOG_DIR/scheduled_instagram.log" 2>&1
 # 2026-12-23 (user): wait for the internet; skip this run if its browser profile is already in use
 source /Volumes/Seagate/Launchers/preflight.sh
 preflight "Instagram college comments" "/Volumes/Seagate/Claudes/shared/firefox_profile_jain35" "$HOME/Downloads/Claudes/Instagram_Internsafar/brave_profile" || exit 0
-echo "================ $(date '+%Y-%m-%d %H:%M:%S') Instagram campaign: $COMMENTS_EACH comments per account, $DMS DMs"
+echo "================ $(date '+%Y-%m-%d %H:%M:%S') Instagram campaign ${IG_CAMPAIGN:-gpt_guru}: $COMMENTS_EACH comments per account, $DMS DMs"
 FIRST_DAY="${4:-}"   # optional YYYYMMDD: the run does nothing before that day (2026-12-16: evening run from 17 Dec)
 [ -n "$FIRST_DAY" ] && [ "$(date +%Y%m%d)" -lt "$FIRST_DAY" ] && { echo "$(date '+%H:%M') not run: this schedule starts $FIRST_DAY"; exit 0; }
 
@@ -72,17 +72,41 @@ while what="$(busy)"; do
   sleep 60; waited=$((waited + 1))
 done
 
-DB="$IG/campaigns/placementhub_bcc_2026/data/college_comments.db"
+# 2026-12-26: which campaign this run is for (IG_CAMPAIGN, set by the launchd helper). gpt_guru = both accounts
+# (default); suneel = Suneel Agarwal communication-skills campaign, @jain35 only, ONE comment per post.
+# (The counts used to read the old placementhub_bcc_2026 database, so the summaries showed 0 for GPT Guru.)
+IG_CAMPAIGN="${IG_CAMPAIGN:-gpt_guru}"
+RUN_START_TS="$(date '+%Y-%m-%d %H:%M:%S')"     # 2026-12-26: to list this run's posts (Suneel campaign)
+case "$IG_CAMPAIGN" in
+  suneel) DB="$IG/campaigns/suneel_agarwal_2027/data/college_comments.db"; TITLE="Instagram Suneel Agarwal comments"
+          ACCOUNTS="@jain35 (Firefox)" ;;
+  *)      DB="$IG/campaigns/gpt_guru_2027/data/college_comments.db"; TITLE="Instagram college comments"
+          ACCOUNTS="@jain35 (Firefox), then @internsafar2026 (Brave)" ;;
+esac
 c_before=$(sqlite3 "$DB" "select count(*) from college_comments" 2>/dev/null || echo 0)
 m_before=$(sqlite3 "$DB" "select count(*) from college_messages where messaging_went_through=1" 2>/dev/null || echo 0)
 ap_before=$(sqlite3 "$DB" "select count(*) from college_dm_steps" 2>/dev/null || echo 0)
 co_before=$(sqlite3 "$DB" "select count(*) from college_dm_steps where competition_status='sent'" 2>/dev/null || echo 0)
-ntfy "Instagram college comments started (@jain35, @internsafar2026)" "Accounts: @jain35 (Firefox), then @internsafar2026 (Brave). $COMMENTS_EACH comments each. Hard stop $DEADLINE_HHMM." camera
+ntfy "$TITLE started" "Accounts: $ACCOUNTS. $COMMENTS_EACH comments each. Hard stop $DEADLINE_HHMM." camera
+
+# 2026-12-26 (user): stop the browser drivers (geckodriver for jain35 / Firefox, chromedriver for internsafar2026 /
+# Brave) that THIS step started - they stayed running after every run (4 geckodrivers and 2 chromedrivers on 26 Dec).
+# Drivers that were already running before the step (other projects) are left alone.
+stop_new_drivers() {
+  local p n=0
+  for p in $(pgrep -f 'geckodriver|chromedriver'); do
+    [[ "$DRIVERS_BEFORE" == *" $p "* ]] && continue
+    kill -TERM "$p" 2>/dev/null && n=$((n + 1))
+  done
+  [ "$n" -gt 0 ] && echo "$(date '+%H:%M:%S') stopped $n browser driver(s) left by this step"
+  return 0
+}
 
 step() {  # $1 = launcher, $2 = max, $3 = label. Runs it with a time limit (the deadline).
   local left=$(( deadline - $(date +%s) ))
   if [ "$left" -lt 600 ]; then echo "$(date '+%H:%M') not enough time left for $3 - skipped"; return 9; fi
   echo "$(date '+%H:%M:%S') START $3 (max $2, ${left}s left)"
+  DRIVERS_BEFORE=" $(pgrep -f 'geckodriver|chromedriver' | tr '\n' ' ') "     # 2026-12-26: drivers already running
   zsh "$L/$1" --max "$2" < /dev/null &
   local pid=$!
   while kill -0 $pid 2>/dev/null; do
@@ -92,17 +116,23 @@ step() {  # $1 = launcher, $2 = max, $3 = label. Runs it with a time limit (the 
       pkill -f -- "-profile /Volumes/Seagate/Claudes/shared/firefox_profile_jain35" 2>/dev/null
       pkill -f -- "--user-data-dir=$HOME/Downloads/Claudes/Instagram_Internsafar/brave_profile" 2>/dev/null
       rm -f /Volumes/Seagate/Claudes/shared/ig_run.lock
+      stop_new_drivers
       return 8
     fi
     sleep 20
   done
   wait $pid; local rc=$?
+  stop_new_drivers
   echo "$(date '+%H:%M:%S') END $3 exit $rc"
   return $rc
 }
 
 rc1=0; rc2=0
-if [ "$COMMENTS_EACH" -gt 0 ]; then
+if [ "$IG_CAMPAIGN" = "suneel" ]; then
+  [ "$COMMENTS_EACH" -gt 0 ] && { step 05_College_Comments_Suneel_jain35.command "$COMMENTS_EACH" "Suneel comments jain35"; rc1=$?; }
+  c_mid=$(sqlite3 "$DB" "select count(*) from college_comments" 2>/dev/null || echo 0)
+  DMS=0
+elif [ "$COMMENTS_EACH" -gt 0 ]; then
   step 01_College_Comments_PlacementHub.command "$COMMENTS_EACH" "comments jain35"; rc1=$?
   c_mid=$(sqlite3 "$DB" "select count(*) from college_comments" 2>/dev/null || echo 0)
   [ "$rc1" -eq 2 ] && echo "Instagram block on jain35 - remaining steps skipped (45 min cool-down)"
@@ -130,10 +160,19 @@ status() {  # $1 = exit code -> words
 n_jain=$(( ${c_mid:-$c_before} - c_before )); n_isf=$(( ${c_mid2:-${c_mid:-$c_before}} - ${c_mid:-$c_before} ))
 total=$((c_after - c_before))
 # 2026-12-16 user: Telegram = status only (and actions). One line per account.
-msg="@jain35: $n_jain comments - $(status $rc1)
+msg="@jain35: $n_jain comments - $(status $rc1)"
+[ "$IG_CAMPAIGN" = "suneel" ] || msg="$msg
 @internsafar2026: $n_isf comments - $( [ "$rc1" -eq 2 ] && echo "not run (block on @jain35)" || status $rc2 )"
-echo "$(date '+%Y-%m-%d %H:%M:%S') DONE. $msg"
-ntfy "Instagram college comments finished: $total posted" "$msg" white_check_mark
+# 2026-12-26 (user): for the Suneel campaign only, the Telegram also lists the posts commented in this run
+# (an exception to the "no post links on Telegram" rule, asked for by Sandeep).
+if [ "$IG_CAMPAIGN" = "suneel" ]; then
+  links="$(sqlite3 "$DB" "select '- ' || college_name || ': ' || coalesce(comment_url, post_url) from college_comments where commented_at >= '$RUN_START_TS' order by id" 2>/dev/null)"
+  [ -n "$links" ] && msg="$msg
+Posts commented:
+$links"
+fi
+echo "$(date '+%Y-%m-%d %H:%M:%S') DONE ($IG_CAMPAIGN). $msg"
+ntfy "$TITLE finished: $total posted" "$msg" white_check_mark
 exit 0
 
 # 2026-12-12 user: Instagram DM project STOPPED (messages reach only recipients who approve message requests; most college

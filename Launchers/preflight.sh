@@ -80,8 +80,22 @@ pf_profile_user() {   # $1 = profile dir. Prints "pid command" of the process us
   return 1
 }
 
+# 2026-12-26 (user): browser drivers (geckodriver / chromedriver / msedgedriver) left behind by finished scripts are
+# stopped at the start of every scheduled job. A leftover has launchd (pid 1) as its parent: the script that started it
+# has ended. A driver of a running script has that script as its parent and is never touched.
+pf_reap_orphan_drivers() {
+  local pid n=0
+  for pid in $(pgrep -f '(geckodriver|chromedriver|msedgedriver)( |$)'); do
+    [ "$(ps -o ppid= -p "$pid" 2>/dev/null | tr -d ' ')" = "1" ] || continue
+    kill -TERM "$pid" 2>/dev/null && n=$((n + 1))
+  done
+  [ "$n" -gt 0 ] && echo "$(_pf_now) [preflight] stopped $n leftover browser driver(s) of finished runs"
+  return 0
+}
+
 preflight() {   # $1 = label, $2... = browser profile dirs this job uses (none = API-only job)
   local label="$1" p who; shift
+  pf_reap_orphan_drivers
   local mobile
   if [ "${MOBILE_RUN_SELF:-0}" != 1 ] && mobile="$(pf_mobile_run_active)"; then   # the on-demand run itself does not skip
     echo "$(_pf_now) [preflight] SKIPPED $label: ${mobile:-a Google-search run} is running on mobile data (no other job then)"

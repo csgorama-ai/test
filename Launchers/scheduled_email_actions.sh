@@ -42,6 +42,7 @@ while what="$(busy)"; do
 done
 [ "$waited" -gt 0 ] && echo "$(date '+%H:%M') other job finished after ${waited} min; starting."
 cd "$PROJECT/EmailActions" || { echo "ERROR: $PROJECT/EmailActions not found (Seagate connected?)"; exit 1; }
+source /Volumes/Seagate/Launchers/hard_stop.sh; hard_stop_watchdog 15   # 2026-12-26 user: every process has a hard stop
 caffeinate -i python3 -u check_email_actions.py
 rc=$?
 echo "$(date '+%Y-%m-%d %H:%M:%S') email check finished, exit $rc"

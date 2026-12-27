@@ -113,3 +113,8 @@ A hand run touches the real sites at human speed. Prefer reading `logs/` first.
 - 2026-12-17: Gomathy gets the same 75-min hard stop as Milind (`HARD_STOP_MIN`, milind|gomathy).
 - 2026-12-17: the Sandeep / jain35 run (08:30) gets the 75-min hard stop too (was ~2 h 10 min, 08:30-10:41).
 - 2026-12-17 (later): hard stops now Milind 60 min, Gomathy 60 min, Sandeep / jain35 75 min.
+
+## Leftover browser drivers (2026-12-26)
+`preflight.sh` stops every geckodriver / chromedriver / msedgedriver whose parent is launchd (pid 1) at the start of
+each scheduled job (`pf_reap_orphan_drivers`): the script that started it has ended. A running script's driver has that
+script as its parent and is not touched. First run 26 Dec 12:50: 9 leftovers from 22-25 Dec stopped.

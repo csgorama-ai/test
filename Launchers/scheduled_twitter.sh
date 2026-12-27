@@ -56,6 +56,7 @@ PY
 cd "$PROJECT/Python_Scripts" || { echo "ERROR: $PROJECT not found (Seagate connected?)"; exit 1; }
 DB="$PROJECT/Database/campaigns.db"
 posted_before="$(sqlite3 "$DB" "select count(*) from post_history where success=1" 2>/dev/null || echo 0)"
+source /Volumes/Seagate/Launchers/hard_stop.sh; hard_stop_watchdog 50   # 2026-12-26 user: every process has a hard stop
 caffeinate -dims python3 -u run_other_states_campaign.py --campaign "$CAMPAIGN" --max "$MAX_TWEETS"
 rc_run=$?
 # 2026-12-16 user: the browser is closed when the job is over (backup if the runner was killed)
