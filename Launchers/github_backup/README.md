@@ -37,3 +37,10 @@ GitHub allows 100 MB per file and 2 GB per push. The script commits per project 
 ## History
 - 2026-12-20: first backup, 16,308 files (about 3.1 GB) in 275 commits and 4 pushes. Naukri passwords moved
   out of `naukri_config.json` and one test script.
+
+## MacBook disk is backed up too (user 2026-12-26)
+Before each backup, `mirror_macbook.sh` copies `~/Downloads/Claudes` -> `/Volumes/Seagate/MacBook_disk/Downloads_Claudes`
+and `~/Library/LaunchAgents` -> `/Volumes/Seagate/MacBook_disk/LaunchAgents` (rsync, one-way, deletions mirrored).
+Left out already at the copy: browser profiles / sessions, key / token / chat-id / password / credential files, .env,
+key4.db / cookies, venvs, caches, `._` files, files over 95 MB, names exFAT cannot store. `.gitignore` and the
+gitleaks scan then apply as for every other folder. Called by `helper_scripts/github_backup_daily1100.command`.
