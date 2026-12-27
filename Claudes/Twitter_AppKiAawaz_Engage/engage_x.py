@@ -23,7 +23,7 @@ LOGS = HERE / "logs"
 BLOCK_FILE = LOGS / "block_until.txt"
 LOG = LOGS / f"engage_{time.strftime('%Y%m%d_%H%M%S')}.log"
 BLOCK_RE = re.compile(r"unusual activity|rate limit|try again later|temporarily (locked|restricted)|"
-                      r"you are unable to|automated|suspended|something went wrong\. try reloading", re.I)
+                      r"you are unable to|automated (behavior|activity)|your account (is|has been) (locked|suspended)|something went wrong\. try reloading", re.I)   # 2026-12-26: narrowed (other accounts' text matched)
 SKIP_HANDLES = {"home", "explore", "notifications", "messages", "i", "settings", "search", "compose", ACCOUNT.lower()}
 
 
