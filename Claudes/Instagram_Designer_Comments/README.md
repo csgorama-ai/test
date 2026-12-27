@@ -17,3 +17,13 @@ comment, posts nothing). Python: `/Library/Frameworks/Python.framework/Versions/
 
 History: 24 Dec 2026 built; first designer comment on reel DhR63d7Nihb (earrings); weekly list 13 -> 12
 (sparklebysalika = @soul__n__souk).
+
+## @suneelcoach - one comment a day (user 2026-12-26)
+Same script and pattern as @soul__n__souk: `python3 comment_designer.py --target suneelcoach [--dry-run]`.
+Own database `data/suneelcoach.db` (never two comments on one post, at most one a day), own log `logs/suneelcoach_*.log`.
+Kimi (DeepInfra, sees the picture + caption) replies to the idea / tip of the post (communication, executive presence,
+listening, leadership), 12-30 words, no links / hashtags / @mentions / promotion. Telegram "Daily comment (@suneelcoach)"
+with the comment text and the link to the comment (the post link if Instagram does not show it).
+Schedule: daily **22:40** (moved from 10:50 on 26 Dec, user: at night; after the 21:30-22:30 Suneel campaign) (`com.sandeep.instagram.suneelcoach.daily1050` -> `helper_scripts/suneelcoach_comment_daily1050.command`
+-> `Launchers/scheduled_suneelcoach_comment.sh`, hard stop 20 min). @soul__n__souk is unchanged (default target, 12:00).
+Dry run 26 Dec 15:54 on the "Merry Christmas!" reel: "A lovely reminder that leadership also means sharing joy ..." (not posted).

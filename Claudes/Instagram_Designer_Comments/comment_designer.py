@@ -14,14 +14,30 @@ import datetime as dt, json, os, random, re, sqlite3, sys, time, urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-TARGET = "soul__n__souk"
+# 2026-12-26 (user): same daily pattern for @suneelcoach (Suneel Agarwal, communication-skills coach): --target suneelcoach
+TARGETS = {
+    "soul__n__souk": {"db": "designer.db", "title": "Designer comment (@soul__n__souk)",
+        "about": "a small designer brand that makes handmade jewellery, handmade articles and corporate gifts",
+        "focus": "sincerely appreciate the item that is shown or highlighted (name what it is and one specific detail: "
+                 "colour, material, craft, finish, design, packaging...). Warm, natural, like a real customer or admirer",
+        "extra": "no questions about price"},
+    "suneelcoach": {"db": "suneelcoach.db", "title": "Daily comment (@suneelcoach)",
+        "about": "Suneel Agarwal, a coach for communication skills, executive presence, listening and leadership",
+        "focus": "respond to the idea, tip or message of THIS post: name the point it makes and why it is useful "
+                 "(for students, professionals or leaders). Warm, thoughtful, like a reader who learned something",
+        "extra": "no flattery-only comments, no questions asking for his services"},
+}
+_t = sys.argv[sys.argv.index("--target") + 1] if "--target" in sys.argv else "soul__n__souk"
+if _t not in TARGETS:
+    raise SystemExit(f"unknown --target {_t}; known: {', '.join(TARGETS)}")
+TARGET, CFG = _t, TARGETS[_t]
 DRY = "--dry-run" in sys.argv
-DB = HERE / "data" / "designer.db"
+DB = HERE / "data" / CFG["db"]
 LOGS = HERE / "logs"
 LOCK = Path("/Volumes/Seagate/Claudes/shared/ig_run.lock")
 KEY_FILE = Path("/Volumes/Seagate/Claudes/KimiStudio/keys/deepinfra.json")
 SUITE = Path("/Volumes/Seagate/Claudes/Instagram_College_Comments/src")
-LOG = LOGS / f"designer_{time.strftime('%Y%m%d_%H%M%S')}.log"
+LOG = LOGS / f"{'designer' if TARGET == 'soul__n__souk' else TARGET}_{time.strftime('%Y%m%d_%H%M%S')}.log"
 
 os.environ["COLLEGE_BROWSER"] = "brave"                 # jain35 lane (Mac Firefox), same as college_suite.py
 os.environ["COLLEGE_RUN_SETTINGS"] = "run_settings.json"
@@ -56,11 +72,9 @@ def db():
 def ask_kimi(caption: str, image_url: str) -> str:
     k = json.load(open(KEY_FILE))
     prompt = (
-        "You write ONE short Instagram comment under a post of a small designer brand that makes handmade jewellery, "
-        "handmade articles and corporate gifts. Look at the picture and the caption and sincerely appreciate the item "
-        "that is shown or highlighted (name what it is and one specific detail: colour, material, craft, finish, "
-        "design, packaging...). Warm, natural, like a real customer or admirer; 12-30 words; at most one emoji; "
-        "English; no hashtags, no @mentions, no links, no promotion of anything, no questions about price, do not "
+        f"You write ONE short Instagram comment under a post of {CFG['about']}. Look at the picture and the caption and "
+        f"{CFG['focus']}; 12-30 words; at most one emoji; "
+        f"English; no hashtags, no @mentions, no links, no promotion of anything, {CFG['extra']}, do not "
         "invent details you cannot see. Output ONLY the comment text.\n\n"
         f"Caption: {caption[:800] or '(no caption)'}")
     content = [{"type": "text", "text": prompt}]
@@ -94,7 +108,7 @@ def main() -> int:
         from ig_human_pace import pace_action
         driver = cs.get_browser_for_task()
         if not driver:
-            telegram("Designer comment: NOT run", "jain35 Firefox / Instagram session not ready.\n"
+            telegram(f"{CFG['title']}: NOT run", "jain35 Firefox / Instagram session not ready.\n"
                      "ACTION - check the jain35 Instagram login"); return 1
         me = cs.get_logged_in_username(driver)
         log("logged in as", me)
@@ -127,7 +141,13 @@ def main() -> int:
                         (dt.datetime.now().isoformat(timespec="seconds"), today, post, text, "posted" if ok else "failed"))
             con.commit()
             log("POSTED" if ok else "comment NOT posted")
-            telegram("Designer comment (@soul__n__souk)", ("Posted: " if ok else "FAILED: ") + f"{text}\n{post}")
+            link = post
+            if ok:                                  # 2026-12-26: direct link to our comment when Instagram shows it
+                try:
+                    link = cs.find_my_comment_url(driver, me, text) or post
+                except Exception:
+                    pass
+            telegram(CFG["title"], ("Posted: " if ok else "FAILED: ") + f"{text}\n{link}")
             return 0 if ok else 1
         log("no post in the newest 3 takes comments today"); return 0
     finally:
