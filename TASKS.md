@@ -11,6 +11,30 @@ listed under "Waiting for Sandeep"; work continues with the next task.
 
 Last updated: 2026-12-16 18:05 IST.
 
+## PENDING TASKS (current list - read this when Sandeep asks for "pending tasks")
+Rule (user 2026-12-26): every task that is parked or waiting is listed HERE, newest last. When it is done, it moves
+out of this list (and gets "DONE" in its numbered entry below). Older "Pending" sections further down are history.
+
+- [PENDING] P1. Google Drive backup of the DATA, straight from the Seagate with **rclone** (user 2026-12-26: "not an
+  immediate priority - first let all scripts run smoothly"). Why rclone: Drive for desktop cannot move its cache off
+  the MacBook SSD on current macOS (File Provider), and Sandeep wants nothing on the SSD. Plan when asked: install
+  rclone once (Homebrew), one Google sign-in by Sandeep (jainsandeep729@gmail.com), a private Drive folder
+  (e.g. My Drive/Seagate_data_backup), weekly job on a free weekday (Tue / Thu / Fri / Sat) with a hard stop, copying
+  only data the GitHub backup leaves out (databases, CSV / Excel, the LinkedIn scraper's data/); no keys, passwords,
+  tokens or browser profiles; no logs. Ask Sandeep the Drive's free space first (15 GB free plan, shared with Gmail).
+- [WAITING FOR SANDEEP] P2. Disable the 2 old one-off launchd jobs `resume.other.once` (18 Dec) and `resume.jobs.once`
+  (20 Dec): done long ago, but still loaded - they would run again next December. (telegram.cleanup.long.once was
+  moved to _disabled on 26 Dec, user.)
+- [WAITING FOR SANDEEP] P3. Campus Telegram: also say whether the public IP is NEW or the same as an earlier day
+  (offered 26 Dec, user testing whether mobile data gives a new IP each day).
+- [WAITING FOR SANDEEP] P4. Move the 4 nightly GPT Guru Instagram runs (~6 h a day) to the Windows laptop - suggested
+  26 Dec as the most time-consuming Mac job; would free the Mac's night (then all 4 LinkedIn waves could go to the night).
+- [WAITING FOR SANDEEP] P5. GitHub repository size: the MacBook-disk copy adds ~2.8 GB (repo ~6 GB; GitHub recommends
+  < 5 GB). Option: leave out more data folders (elasticmail, CRM data ...). First push 27 Dec 11:00.
+- [CHECK] P8. First runs to check (27 Dec): 00:50-05:20 Instagram with the new geckodriver; 22:40 @suneelcoach comment;
+  21:30 Suneel campaign comment links; 23:10 X likes + replies; 23:50 / 03:10 Easy Apply single waves; 05:12 LinkedIn
+  likes; 11:00 GitHub push incl. MacBook_disk; Wed 30 Dec 04:00 first weekly log cleanup (~2.2 GB).
+
 ## In progress
 
 ### 11. Close the browser when a job ends (user 2026-12-16)
@@ -487,7 +511,7 @@ Last updated: 2026-12-16 18:05 IST.
 - Phone 2 (8275472153) delivers properly. Alternative to try later: while phone 2 sends GPT GURU, it also sends
   Bizathon (to the same colleges / in the same run). Design after the phone 1 long run is checked.
 
-## Pending (in order)
+## Pending (in order) - HISTORY (current list: "PENDING TASKS" at the top; RCS items cancelled 26 Dec, user: RCS not used)
 ### 27. RCS: on-demand RERUN script for the last 20 numbers (user 2026-12-17) - BUILT, first run pending
 - Separate script, run BY HAND for now (no schedule). Per phone + campaign, the last 20 numbers attempted today:
   open the chat; if the message text is missing or the image is missing (incl. numbers skipped as "no RCS" - the
@@ -1175,3 +1199,157 @@ Last updated: 2026-12-16 18:05 IST.
 - 25 Dec: READMEs checked against launchd - all 25 loaded schedules are in the central table with the right times.
   Fixed stale rows in the project directory (JobPortals -> Windows, Twitter_Campaigns OFF, Naukri 08:10 / 03:10,
   Instagram 00:50/02:05/04:15/05:20) and the WhatsApp README schedule line (7 runs, cap 7).
+### 97. Instagram jain35 failing since 26 Dec 04:15 (user 2026-12-26 12:28) - CAUSE FOUND, fix pending
+- Not the account: jain35 posted at 02:13 and was logged in at 12:03 (designer comment). The 04:15 and 05:20 runs
+  failed "Could not launch or connect Firefox": geckodriver (~/.wdm/drivers/geckodriver/mac-arm64/v0.37.1, Mozilla
+  signed, dated 17 Jul) is killed at start (status -9). Kernel: "AppleSystemPolicy: Security policy would not allow
+  process ... geckodriver", "load code signature error 2". Also kills `geckodriver --version` by hand.
+- Opened Instagram @jain35 in Firefox (profile shared/firefox_profile_jain35) for Sandeep, 12:3x. Close it before
+  the next Instagram run (designer 12:00 tomorrow, night runs from 00:50).
+- 26 Dec 12:4x FIX: Sandeep downloaded geckodriver-v0.37.1-macos.tar.gz; sha256 d02b3f70...fba4f5 = Mozilla's GitHub
+  release asset. Same bytes as the blocked copy, but the fresh file runs. Installed into ~/.wdm/drivers/geckodriver/
+  mac-arm64/v0.37.1/geckodriver (old one kept as ~/.wdm/geckodriver.blocked_20261226); --version OK. Stopped 4 leftover
+  geckodriver processes from the Instagram runs of 25 Dec 13:12 / 16:42 and 26 Dec 00:50 / 02:05 (+ the blocked test).
+  Note: the Instagram wrapper does not stop its geckodriver at the end - leftovers pile up (to fix if Sandeep agrees).
+- 26 Dec 12:4x (user YES): scheduled_instagram.sh stop_new_drivers() - after each step / at the hard stop, stops the
+  geckodriver / chromedriver processes started during that step (snapshot before the step; others left alone). Tested
+  with a dummy process. Backup *.bak_20261226_drivers. Stopped the 2 Instagram chromedrivers from 04:17 / 05:22.
+  Still running, NOT Instagram (left alone): 5 chromedrivers + 4 msedgedrivers from 22-25 Dec (other projects).
+### 98. Follow-ups (user 2026-12-26 12:4x)
+- 5 Aditya Kumar: "IIIT Una" is complete (Indian Institute of Information Technology Una, Himachal Pradesh; his post
+  "Career Development Cell, IIIT Una", email @iiitu.ac.in). Draft decision: later.
+- 6 preflight.sh pf_reap_orphan_drivers(): stops orphaned (ppid 1) geckodriver/chromedriver/msedgedriver at every job
+  start - 9 stopped now. Backup *.bak_20261226_reap. Launchers README updated.
+- 7 Campus search_unattended.py: QUERY_GAP 60-120 s; no reload / no second load; control search after 6-15 s.
+  Backup *.bak_20261226_gap.
+- 8 @bangles65 was NOT suspended (works on laptop + phone): reply_to_mps.py stopped on the words "Account suspended"
+  on the page (another account's label). BLOCK_RE narrowed to notices about OUR account (also in engage_x.py:
+  "automated" / "suspended" were too broad). Tested on 6 sample texts. Backups *.bak_20261226_blockre.
+  Schedules still OFF - waiting for Sandeep (proposed: InternSafar tweets 06:00 + 12:16, MP replies 06:00 + 13:50, 1 reply).
+- 10 contact sync to the phone confirmed by Sandeep.
+- 26 Dec (user: restore bangles65): 4 plists back from _disabled and loaded - InternSafar tweets 06:00 + 12:16
+  (was 12:30 / 11:27), MP replies 06:00 + 13:50 (was 12:30 / 12:12), --max 1. Clear of the WhatsApp windows
+  (11:35-12:15, 13:08-13:48). Central README table + "Stopped" note updated; backup README.md.bak_20261226.
+### 99. WhatsApp: trivial wording changes per message with DeepSeek (user 2026-12-26) - DONE
+- New WhatsApp_Posters/vary_message.py (3-5 trivial edits, checked: title/greeting/links/numbers/bold/length/similarity
+  0.90-0.995, else the original). Hooked into send_posters.py after message_for() (backup *.bak_20261226_vary).
+  Samples: similarity 0.973-0.992 (take part<->participate, develop->build, reach->arrive at). First live use: next run.
+### 100. Instagram: Suneel Agarwal campaign (user 2026-12-26) - DONE, first run today 20:30
+- From the bot: LinkedIn https://www.linkedin.com/in/suneelagarwal, 6 key points, draft text, WhatsApp +91 98210 37546.
+- User: @jain35 only; ONE comment per post; overlap with GPT Guru colleges OK; after 20:00.
+- New: campaigns/suneel_agarwal_2027/campaign.json (event mode, own DB), config/run_settings_suneel.json,
+  src/college_suite_suneel.py, launchers/05_College_Comments_Suneel_jain35.command, src/_preview_suneel.py,
+  helper instagram_suneel_daily2030.command, plist com.sandeep.instagram.suneel.daily2030 (20:30, 8 comments, stop 21:30).
+- scheduled_instagram.sh: IG_CAMPAIGN switch (suneel = jain35 step only, own DB, own Telegram title); DB path fixed
+  to gpt_guru_2027 (GPT Guru summaries showed 0 before). Backup *.bak_20261226_suneel.
+- Preview OK (DeepSeek opening approved, 1044 chars). PENDING: Sandeep sends Suneel's Instagram handle -> add
+  "Instagram: @<handle>" to the footer.
+- 26 Dec 13:36-13:40 test run (user): ONE Suneel comment posted by @jain35 on @karunya_centre (Karunya College of
+  Education) https://www.instagram.com/karunya_centre/p/DaHsWSYzZh9/ - its bridge line wrongly said "this upcoming event".
+  Fix: college_prompts.py event opening takes optional event_prompt.bridge + extra_rules (GPT Guru unchanged; backup
+  *.bak_20261226_bridge); Suneel campaign: visitor voice, no event/hosting, more forbidden words. 3 previews OK
+  ("One skill area deserves special attention for students' careers:"). Open: delete/keep the test comment (Sandeep).
+- 26 Dec (user): test comment on Karunya stays. Suneel Telegram now lists "Posts commented: - <college>: <post link>"
+  for that run (wrapper, suneel only; backup *.bak_20261226_links). Central README Telegram rule notes the exception.
+- 26 Dec 13:47 (user, via the bot): Instagram handle https://www.instagram.com/suneelcoach/ -> "Instagram: @suneelcoach"
+  added under the WhatsApp line in the Suneel footer. 13:49 test run stopped by Sandeep before posting (GATES Institute
+  of Technology, Gooty: caption-less reel, "irrelevant video") -> college_skips entry (7-day skip). 13:53 re-run (no
+  WhatsApp within 15 min; next 14:40): comment posted 13:59 on Haindavi PG College, Dharmavaram (Ugadi reel)
+  https://www.instagram.com/haindavi_degree_pg_college/reel/DWBEmGNkeQb/ ; Telegram with the post link sent.
+- 26 Dec 14:0x (user: link to the COMMENT in the bot): college_suite.py find_my_comment_url() after each posted
+  comment (our comment's /c/<id>/ timestamp link, matched by username + first 40 chars), college_db.record_comment_url()
+  (new column comment_url), wrapper Telegram uses coalesce(comment_url, post_url). Backups *.bak_20261226_clink.
+  First real test: tonight 20:30. The 2 comments of today have the post link only.
+- 26 Dec (user): Haindavi comment approved - the scheduled Suneel run (daily 20:30, 8 comments, stop 21:30) posts the same way.
+- 26 Dec (user): Suneel cycle moved 20:30 -> 21:30, stop 21:30 -> 22:30 (plist label unchanged: instagram.suneel.daily2030).
+  Central + Instagram READMEs updated.
+### 101. Daily 19:00 Telegram reminder to start the Campus Script on mobile data (user 2026-12-26) - DONE
+- Helper campus_reminder_daily1900.command + plist com.sandeep.campus.reminder.daily1900 (19:00 daily, loaded).
+  Message: ACTION title, 3 steps, cd + ./Run_Campus_Script_OnDemand.command. Skipped while MOBILE_DATA_RUN.flag is live.
+  Central + Campus READMEs updated. First reminder: today 19:00.
+### 102. Daily comment on @suneelcoach, same pattern as @soul__n__souk (user 2026-12-26) - DONE
+- comment_designer.py: --target switch (soul__n__souk default unchanged; suneelcoach = coach prompt, own DB
+  suneelcoach.db, own Telegram title) + comment link on Telegram. Backup *.bak_20261226_target.
+- New Launchers/scheduled_suneelcoach_comment.sh, helper suneelcoach_comment_daily1050.command, plist
+  com.sandeep.instagram.suneelcoach.daily1050 (10:50, between the 10:03 and 11:35 WhatsApp cycles). Dry run OK.
+  First real comment: tomorrow 10:50. Central + project READMEs updated.
+- 26 Dec (user: at night): @suneelcoach daily comment 10:50 -> 22:40 (after the 21:30-22:30 Suneel campaign; it skips
+  if another Instagram run holds the lock). READMEs updated. First comment: tonight 22:40.
+### 103. @bangles65: tweets weekly, MP replies alternate days (user 2026-12-26) - DONE
+- InternSafar campaign tweets: twitter.internsafar.daily0600 -> _disabled; .daily1230 now Mondays 12:16 only (weekly).
+- MP replies (06:00 + 13:50, 1 reply each): scheduled_mp_replies.sh runs only on the days with the parity of 27 Dec
+  (27, 29, 31 Dec ...); other days exit at once. Backup *.bak_20261226_altday. Central README updated.
+- Next: Sandeep wants a NEW campaign for @bangles65 (details asked).
+### 104. X likes, LinkedIn waves spread out, LinkedIn likes (user 2026-12-26) - DONE (first runs tonight / tomorrow)
+- X @bangles65 likes: Twitter_Campaigns/Python_Scripts/like_founders.py, daily 23:10 (wrapper scheduled_bangles_likes.sh,
+  plist twitter.bangleslikes.daily2310), max 3, Telegram FAILED on any error (user: no test). MP replies busy list +
+  like_founders.py.
+- LinkedIn Easy Apply: 4 waves -> 4 separate runs (user: >= 1 h apart, use the night): 08:10 (wave 1), 10:45, 18:30,
+  23:50. run_easy_apply_firefox.py LINKEDIN_SINGLE_WAVE mode (backup *.bak_20261226_singlewave), src/run_single_wave.sh,
+  helpers linkedin_wave2/3/4.command (+ daily0700 helper -> wave 1; backup *.bak_20261226_waves), plists .wave2/3/4.
+- LinkedIn likes: src/like_founder_posts.py (2 likes, random words, 5-min hard stop), Launchers/scheduled_linkedin_likes.sh,
+  plist linkedin.likes.daily0315. Untested on LinkedIn (selectors: button aria-label "React Like", aria-pressed).
+- Found 26 Dec: today's 08:26 Easy Apply wave 1 failed "automation could not attach" (the geckodriver block, fixed 12:37).
+- Git: daily 11:00 backup covers the whole Seagate disk (97 changed files wait for tomorrow - user: no run now). NOT in
+  Git: ~/Library/LaunchAgents, ~/Downloads/Claudes (helper_scripts, LinkedIn project, ...) - asked Sandeep.
+### 105. Conflict check of the whole schedule + Naukri jain35 30 min (user 2026-12-26) - DONE
+- Naukri jain35 hard stop 60 -> 30 min (scheduled_naukri.sh; backup *.bak_20261226_30min).
+- Clashes found and moved (plists backed up in ~/Library/LaunchAgents/_backup_20261226c):
+  MP replies 06:00 (inside the 05:20-08:25 Instagram run) -> 22:50; Telegram cleanup 07:30 (same) -> 04:11;
+  Easy Apply wave 1 + Naukri jain35 08:10 (waited for Instagram, then ran into the 08:30 WhatsApp) -> wave 1 09:12,
+  Naukri jain35 00:15; Sunday weekly Instagram 12:20 (90 min, into the 13:08 WhatsApp) -> Sun 22:50;
+  LinkedIn likes 03:15 (with Naukri Gomathy/Milind) -> 05:12. Helper label mp_replies 06:00 -> 22:50.
+- Checked, no conflict: WhatsApp new-message check (seconds), cache cleanup 04:00/15:00 (skips open browsers),
+  GitHub 11:00 (no browser). Port 2830 (X Firefox + LinkedIn Firefox) never overlaps: 22:50 MP, 23:10 X likes, 23:50 W4.
+- Leftover one-time plists still loaded but dated in the past (resume.other.once 18 Dec, resume.jobs.once 20 Dec,
+  telegram.cleanup.long.once 18 Dec) - fire again only next year; proposed: move to _disabled.
+### 106. Hard stop on every process; weekly jobs on different days (user 2026-12-26) - DONE
+- Watchdogs added (backups *.bak_20261226_hardstop): email check 15, Gmail archive 15, responses 15, reply-needed 10,
+  Telegram cleanup 15, InternSafar tweets 50, MP replies 20, cache cleanup 20, GitHub backup 60, failure report 10,
+  hourly status 10, alert flush 10, WhatsApp new-message check 10, 19:00 reminder 5, Easy Apply wave (outer) 30.
+  Already had one: Instagram (deadline), WhatsApp (40), Naukri (30/60), X engage (45), X likes (25), LinkedIn likes
+  (5+6), designer / suneelcoach (20), weekly (90), Pumble, Inbox Hiring, Campus (75). No stop: keepawake (by design).
+- Weekly jobs: Mon InternSafar tweets, Sun weekly Instagram comments - different days already. Rule in central README.
+### 107. Follow-ups (user 2026-12-26 ~17:00)
+- GitHub: everything on GitHub -> new Launchers/github_backup/mirror_macbook.sh (MacBook ~/Downloads/Claudes + LaunchAgents
+  -> /Volumes/Seagate/MacBook_disk, secrets/profiles left out), run before each 11:00 backup (helper backup
+  *.bak_20261226_mirror). First copy started 17:0x in the background; first push tomorrow 11:00.
+- One-off jobs explained (still loaded, dated 18 / 20 Dec): resume.other.once, resume.jobs.once, telegram.cleanup.long.once.
+- Aditya Kumar: row 60 -> failed_draft, back in the WhatsApp queue (first in line); next cycle clears the old draft and
+  types it fresh.
+- Easy Apply wave 1 09:12 -> 03:10 (night, with Naukri Gomathy/Milind). Waves now 03:10 / 10:45 / 18:30 / 23:50, likes 05:12.
+- Mirror v2 (content-based profile detection: 21 browser profile folders left out, e.g. ATS_JobApply_Sandeep/.chrome_jainsandeep729
+  that v1 had copied - removed again by --delete-excluded; rm -rf is blocked by Sandeep's permission rule). Mirror 3.7 GB,
+  0 cookie / key / token / credential files inside; 54 LaunchAgents plists. Pushed tomorrow 11:00 (gitleaks scan first).
+### 108. Log / screenshot cleanup (user 2026-12-26) - DONE, first real run tomorrow 04:00
+- Found: ~4,700 log files (605 MB) + 12,503 screenshots in log folders (3.6 GB); nothing removed old logs before.
+- New Launchers/cleanup_logs.py, run by cleanup_caches_daily.sh at 04:00 only (hard stop 20 -> 30 min; backup
+  *.bak_20261226_logs): logs not changed for 14 days deleted, growing logs > 5 MB cut to the last 2 MB, screenshots in
+  log / shots folders > 14 days deleted. Never: DBs, CSV/Excel, data, code, profiles, MacBook_disk mirror, files < 10 min old.
+  Dry run 17:12: 3,017 old logs (438 MB) + 4 trims (52 MB) + 7,551 screenshots (1,764 MB) = about 2.2 GB.
+- Google Drive: Drive for desktop is installed (jainsandeep729); Sandeep does not want a local copy - options given.
+- 26 Dec (user: weekly): cache + log cleanup now WEEKLY, Wednesday 04:00 (plist cleanup.caches.daily0400, was daily 04:00 + 15:00);
+  log cleanup runs every time with it. Weekly days now: Mon tweets, Wed cleanup, Sun Instagram weekly comments.
+- Google Drive on the Seagate: feasibility answered (Drive for desktop: cache location cannot be moved on recent macOS /
+  File Provider; rclone straight from the Seagate is the way). Sandeep decides later.
+### 109. X @bangles65: a short DeepSeek reply under each liked post (user 2026-12-26) - DONE, first run tonight 23:10
+- like_founders.py: after the likes (max 3), ONE appreciative reply per liked post (write_comment(): 6-22 words, no link /
+  hashtag / mention / non-BMP emoji, SKIP on sensitive, < 0.7 similar to the last 10), posted with reply_to_mps.post_reply
+  (key-by-key typing), 60-150 s apart; DB columns comment / comment_result; no replies after an X notice.
+  Samples: "Love that 18 months of grinding before the numbers caught up." Wrapper hard stop 25 -> 40 min.
+  Backup *.bak_20261226_comment.
+- On the task list, not now (user): Google Drive upload of data straight from the Seagate (rclone).
+- 26 Dec (user): P6 DONE by Sandeep - the Windows laptop says "[Windows]" instead of "[MacBook]" (settings.json ntfy_title_prefix + the 4 hard-coded places). Removed from PENDING TASKS.
+- 26 Dec (user): X @bangles65 likes - more keywords: pre-seed / preseed / pre seed / seed round / seed funding / seed stage, angel investor / investing / round / check, business angel, VC / VCs / VC funding / VC-backed / venture capital / venture fund. 3 new search groups (10 groups, one per day) + KEYWORD_RE extended. Backup like_founders.py.bak_20261226_kw.
+### 110. Daily Telegram bot cleanup: messages older than 24 h (user 2026-12-26) - DONE, first effective run 28 Dec 09:30
+- ntfy_gate.py notes id + time of every sent message (telegram_sent_ids.jsonl; backup *.bak_20261226_ids).
+- Telegram_Bot_Cleanup/clear_old_messages.py + Launchers/scheduled_bot_cleanup.sh (hard stop 15) + plist
+  telegram.botcleanup.daily0930. Dry run OK (nothing older than 24 h logged yet). READMEs + central table updated.
+- 26 Dec (user): P7 closed - Sandeep deletes the old untracked bot messages himself; the daily 09:30 cleanup handles everything from 26 Dec 17:20 on.
+### 111. Central command list (user 2026-12-26) - DONE
+- /Volumes/Seagate/Claudes/COMMANDS.md: on-demand commands (Campus Script first, posters, WhatsApp tools, previews,
+  dry runs, one Easy Apply wave, cleanup, GitHub, email pause) + the command of every scheduled job (from the launchd
+  helpers). Linked at the top of the central README; rule: update it with the README.
+### 112. Campus: email the clean CSV to placementhub.support@gmail.com (user 2026-12-26) - DONE, first use next run
+- run_full_automation.py email_csv() after the Telegram (from jainsandeep729 via its app password, ATS/email_config729.json;
+  user: use it until another Google app password exists). Telegram if the email fails. Backup *.bak_20261226_email.
