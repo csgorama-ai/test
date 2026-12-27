@@ -1,0 +1,35 @@
+2026-11-29 00:13:05 [+00:00:00] - INFO - Shared Easy Apply cursor: page 1, the first keyword in the cycle, set by sandeepjain200019.
+
+2026-11-29 00:13:05 [+00:00:00] - INFO - Application email override: jainsandeep729@gmail.com
+
+2026-11-29 00:13:05 [+00:00:00] - INFO - Jobs search URL: https://www.linkedin.com/jobs/search/?f_LF=f_AL&geoId=102713980&sortBy=DD
+
+2026-11-29 00:13:15 [+00:00:09] - INFO - ====== WebDriver manager ======
+
+2026-11-29 00:13:16 [+00:00:11] - INFO - Driver [/Users/sandeepjain/.wdm/drivers/geckodriver/mac-arm64/v0.37.1/geckodriver] found in cache by browser version
+
+2026-11-29 00:13:16 [+00:00:11] - INFO - LinkedIn URL after attach: https://www.linkedin.com/jobs/search-results/?currentJobId=4494225859&keywords=jobs&geoId=102713980
+
+2026-11-29 00:13:16 [+00:00:11] - INFO - LinkedIn session cookie present — starting Easy Apply on Firefox
+
+2026-11-29 00:13:16 [+00:00:11] - INFO - Reduced scope active (Firefox): fraction=20% max_jobs=4 min_jobs=1 max_cards=12 post_apply=20-40s
+
+2026-11-29 00:13:23 [+00:00:18] - INFO - Starting run_task_jobs_apply on Firefox (attempt 1/3, need ≥1 applies)
+
+2026-11-29 00:13:23 [+00:00:18] - INFO - Starting Job Application Task (success needs ≥1 applies this cycle)
+
+2026-11-29 00:13:23 [+00:00:18] - INFO - 🔊 VERBAL AUDIO ALERT: Starting LinkedIn Jobs Apply
+
+2026-11-29 00:13:23 [+00:00:18] - WARNING - LinkedIn search reduced (half-list then 20%): 5 of 46 keywords this cycle: ['VP Operations', 'Head of Operations', 'Director of Delivery', 'Service Delivery Director', 'Director Program Management']
+
+2026-11-29 00:13:23 [+00:00:18] - WARNING - Could not load category_limits from config: [Errno 2] No such file or directory: 'e:\\Claudes\\LinkedIn_JobsAutomation\\config\\category_limits.json'
+
+2026-11-29 00:13:23 [+00:00:18] - ERROR - Easy Apply stopped with exception on attempt 1
+[+00:00:18] Traceback (most recent call last):
+[+00:00:18]   File "/Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/src/run_easy_apply_firefox.py", line 406, in main
+    jobs_apply.run_task_jobs_apply(driver)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+[+00:00:18]   File "/Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/shared/LinkedIn_JobsAutomation/src/Zlinkedin_jobs_apply.py", line 641, in run_task_jobs_apply
+    if category_limits:
+       ^^^^^^^^^^^^^^^
+[+00:00:18] UnboundLocalError: cannot access local variable 'category_limits' where it is not associated with a value

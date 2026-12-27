@@ -1,0 +1,23 @@
+2026-12-26 08:26:11 [+00:00:00] - INFO - Shared Easy Apply cursor: page 1, Vice President Operations, set by sandeepjain200019.
+
+2026-12-26 08:26:11 [+00:00:00] - INFO - Application email override: jainsandeep729@gmail.com
+
+2026-12-26 08:26:11 [+00:00:00] - INFO - Jobs search URL: https://www.linkedin.com/jobs/search/?f_LF=f_AL&geoId=102713980&sortBy=DD
+
+2026-12-26 08:26:22 [+00:00:11] - INFO - ====== WebDriver manager ======
+
+2026-12-26 08:26:23 [+00:00:12] - INFO - Driver [/Users/sandeepjain/.wdm/drivers/geckodriver/mac-arm64/v0.37.1/geckodriver] found in cache by browser version
+
+2026-12-26 08:26:23 [+00:00:12] - ERROR - Failed to start/attach Firefox
+[+00:00:12] Traceback (most recent call last):
+[+00:00:12]   File "/Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/src/run_easy_apply_firefox.py", line 349, in main
+    driver = start_firefox(account, jobs_url)
+[+00:00:12]   File "/Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/src/firefox_session.py", line 404, in start_firefox
+    raise RuntimeError(
+        f"Firefox stayed open but automation could not attach. Details: {log_path}"
+    )
+[+00:00:12] RuntimeError: Firefox stayed open but automation could not attach. Details: /Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/logs/firefox_launch.log
+2026-12-26 08:26:23 [+00:00:12] - ERROR - Wave schedule aborted after failed wave 1/4 (code=1) — no further waves
+
+2026-12-26 08:26:23 [+00:00:12] - INFO - Cycle 1 cumulative: Cycle 1: 0/4 waves clean — W1/4 FAIL=0. Total Easy Applies: 0. Outcome: aborted — wave 1/4 failed (code=1).
+
