@@ -116,3 +116,32 @@ While an event campaign runs, the scheduled job exits with "not run today: Insta
 - The `00_FIRST_TIME_LOGIN_PlacementHub` and `05_TEST_Login_PlacementHub` launchers use `firefox_profile_placementhub`
   (port 2832), but the runs use `shared/firefox_profile_jain35` (port 2831). The login is not shared between them.
 - `college_suite_dm.py` still sets browser `avast` (Windows name); DMs are stopped, so not fixed.
+
+## Browser drivers are stopped after each step (2026-12-26)
+`Launchers/scheduled_instagram.sh` now stops the browser drivers each step started (geckodriver for @jain35 / Firefox,
+chromedriver for @internsafar2026 / Brave) when the step ends or hits its hard stop (`stop_new_drivers`). Before this,
+every run left its drivers running (26 Dec: 4 geckodrivers + 2 chromedrivers). Drivers of other projects are left alone.
+Also 26 Dec: macOS refused to start the installed geckodriver ("Security policy would not allow process"); a fresh
+copy of the same Mozilla release (v0.37.1) fixed it - old file kept as `~/.wdm/geckodriver.blocked_20261226`.
+
+## Suneel Agarwal campaign (user 2026-12-26)
+Promotes Suneel Agarwal's communication-skills work instead of PlacementHub / InternSafar. **@jain35 only, ONE comment per
+post**, daily **21:30**, 8 comments, stop 22:30 (moved from 20:30 on 26 Dec).
+- Campaign: `campaigns/suneel_agarwal_2027/campaign.json` (own database `data/college_comments.db`: every college gets it
+  once; colleges already commented for GPT Guru may get it too - user OK). Mode `event`: DeepSeek writes 1-2 sentences
+  about the post + a bridge line (it may not name the skill, Suneel or LinkedIn), then the fixed text = Sandeep's draft +
+  "Suneel Agarwal on LinkedIn - linkedin.com/in/suneelagarwal" + "WhatsApp: +91 98210 37546".
+- Instagram handle: to be added later by Sandeep (line "Instagram: @<handle>" under the WhatsApp line).
+- Run chain: launchd `com.sandeep.instagram.suneel.daily2030` -> `helper_scripts/instagram_suneel_daily2030.command`
+  -> `IG_CAMPAIGN=suneel Launchers/scheduled_instagram.sh 8 0 22:30` -> `launchers/05_College_Comments_Suneel_jain35.command`
+  -> `src/college_suite_suneel.py` (settings `config/run_settings_suneel.json`).
+- Preview one comment without posting: `cd src && python3 _preview_suneel.py`.
+- 2026-12-26 also fixed: the wrapper counted comments in the old placementhub_bcc_2026 database, so the GPT Guru
+  Telegram summaries showed 0; it now reads campaigns/gpt_guru_2027.
+- 2026-12-26: `event_prompt` may set `bridge` (own bridge-sentence instruction) and `extra_rules` (added to the AI rules).
+  Used by the Suneel campaign (visitor voice, nothing is "hosted", no event). Campaigns without them work as before.
+- 2026-12-26 (user): the Suneel campaign's Telegram message also lists the posts commented in that run
+  ("Posts commented: - <college>: <post link>"). Only this campaign; GPT Guru messages stay status-only.
+- 2026-12-26 (user): after posting, `find_my_comment_url()` reads the direct link of OUR comment (its timestamp link,
+  `.../p|reel/<code>/c/<id>/`) and stores it in `college_comments.comment_url` (`record_comment_url()`, column added
+  automatically). The Suneel Telegram lists that comment link (the post link only if Instagram did not show it).
