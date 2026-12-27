@@ -1,5 +1,7 @@
 # Claudes: central directory (start here)
 
+**Commands to run any project by hand: [`COMMANDS.md`](COMMANDS.md)** (user 2026-12-26) - update it in the same step as this file.
+
 Sandeep's MacBook automations: job applications (LinkedIn, Naukri, job portals, company career sites), Instagram and
 Twitter college campaigns, email campaigns, scrapers, alerts. This file says **which project does what and where it is**.
 Each project folder has its own README with full details (all written by 2026-12-14).
@@ -23,8 +25,8 @@ Last updated: 2026-12-14.
 
 | I want to ... | Project | How |
 |---|---|---|
-| Apply to LinkedIn Easy Apply jobs | `LinkedIn_JobsAutomation` | scheduled 08:10 |
-| Apply on Naukri (Sandeep / Gomathy / Milind) | `Naukri_Automation_37`, `Chrome Gomathy_72`, `Milind_62` | scheduled 08:10 daily; Gomathy / Milind alternate at 03:10 |
+| Apply to LinkedIn Easy Apply jobs | `LinkedIn_JobsAutomation` | 4 waves: 03:10, 10:45, 18:30, 23:50 (+ 2 likes at 05:12) |
+| Apply on Naukri (Sandeep / Gomathy / Milind) | `Naukri_Automation_37`, `Chrome Gomathy_72`, `Milind_62` | jain35 00:15 daily (30 min); Gomathy / Milind alternate at 03:10 |
 | Apply on company career sites (ATS) | `ATS/` (see `ATS/ATS_RESEARCH_README.md`) | moved to the Windows 10 laptop 2026-12-25 (not scheduled on the Mac); setup: `/Volumes/Seagate/README_WINDOWS.md` |
 | Apply on job portals (NaukriGulf, Hiredly, Bayt) | `ATS/JobPortals` | Windows laptop (not on the Mac) |
 | Apply to Naukri jobs that link to a company site | `ATS/JobPortals` (`naukri_external_links.py`) | Windows laptop (not on the Mac) |
@@ -32,13 +34,13 @@ Last updated: 2026-12-14.
 | See which emails need my reply | `ATS/EmailActions` | scheduled 08:00 / 20:30 |
 | Handle replies to my job applications (interview / recruiter drafts in Gmail, questionnaires, rejections) | `ATS/ResponseHandler` (README there) | every 2 hours at :10, summary 20:10 |
 | Get questions only I can answer (Telegram + email) | `ATS/shared/ask_user.py` | runs after the email check |
-| Comment on college Instagram posts (competition campaign) | `Instagram_College_Comments` | scheduled 00:50, 02:05, 04:15, 05:20 |
+| Comment on college Instagram posts (competition campaign) | `Instagram_College_Comments` | scheduled 00:50, 02:05, 04:15, 05:20 (GPT Guru); 21:30 Suneel Agarwal campaign (@jain35) |
 | Run an Instagram event campaign for one city | `Instagram_College_Comments` -> `launchers/Run_Event_Campaign.command` | on request only (ask the agent) |
 | Delete one of our Instagram comments | `Instagram_College_Comments/src/delete_my_comment.py` | by hand |
 | Post certificates (one image per post) on Instagram @internsafar2026 | `Instagram_Certificates`: put images in `input/`, double-click `Post_Certificates.command` (README there) | on demand only |
 | Make posters / certificates / decks / documents with Kimi (NVIDIA) or DeepSeek; CadraThon poster designs | `KimiStudio` (README_MAC.md there; `source .venv/bin/activate` first) | by hand |
 | Like / comment on Instagram (jain35) | `Instagram_Automation`, `Excis` | by hand (launchers) |
-| Tweet college campaigns (InternSafar) | `Twitter_Campaigns` | OFF since 25 Dec (X account suspended) |
+| Tweet college campaigns (InternSafar) | `Twitter_Campaigns` | weekly, Mondays 12:16 (+ MP replies 06:00 / 13:50, 1 reply, alternate days) |
 | Email employers / colleges (InternSafari, GCC) | `~/Downloads/Claudes/elasticmail` (see its `README_FOLDERS.txt`) | by hand, batch launchers |
 | Partnership / investor outreach pipeline | `~/Downloads/Claudes/investment` (README there) | by hand |
 | Find investors for my startup (VCs, angels, seed funds, accelerators, 46 countries) | `~/Downloads/Claudes/elasticmail/investor_scrape` (README there); list: `investors_outreach.csv` | by hand, long run |
@@ -48,7 +50,7 @@ Last updated: 2026-12-14.
 | `Telegram_Joined_Cleanup` | Deletes chats that only say "<name> joined Telegram" (Telegram Web, own Firefox 2834) | live: daily 22:00 (since 2026-12-14) | yes |
 | `WhatsApp_New_Message_Alerts` | every 2 hours |
 | Get alerts (Telegram only; ntfy stopped 2026-12-13) | `shared/ntfy_gate.py` | used by every script |
-| Delete the messages in the Telegram status-bot chat (@SandeepMacbot) | `Telegram_Bot_Cleanup` (`python3 clear_bot_chat.py`, README there). A bot can delete only messages < 48 h old; older: bot chat -> menu -> Clear history in the app | by hand, when asked |
+| Delete the messages in the Telegram status-bot chat (@SandeepMacbot) | `Telegram_Bot_Cleanup` (README there): daily 09:30 deletes messages older than 24 h (`clear_old_messages.py`); by hand `python3 clear_bot_chat.py` (everything < 48 h). Older than 48 h: bot chat -> menu -> Clear history | daily 09:30 + by hand |
 | See what failed in scheduled runs | `/Volumes/Seagate/Launchers/daily_failure_report.py` | 09:00 daily |
 | Back up the whole Seagate disk to GitHub (csgorama-ai/test, public; no keys / passwords) | `/Volumes/Seagate/Launchers/github_backup` (README there); by hand: `Backup_Seagate_to_GitHub.command` | daily 11:00 |
 | Find lawyers' contact details (Pune etc.) | `Lawyer_Contacts_India` | by hand (parked) |
@@ -70,7 +72,7 @@ home Wi-Fi. Switch back to Wi-Fi when the run is done.
 | Project | What it does | Status | README |
 |---|---|---|---|
 | `LinkedIn_JobsAutomation` | LinkedIn Easy Apply for Sandeep (Firefox, Marionette 2828); 18-minute waves | live, 07:00 | yes |
-| `Naukri_Automation_37` | Naukri auto-apply for Sandeep (jain35), Firefox 2828, AI chatbot answers | live, 08:10 | yes |
+| `Naukri_Automation_37` | Naukri auto-apply for Sandeep (jain35), Firefox 2828, AI chatbot answers | live, 00:15 (30 min) | yes |
 | `Chrome Gomathy_72` | Naukri auto-apply for Gomathy, Firefox 2829 (Chrome fallback) | live, 03:10 (alternate days with Milind) | yes |
 | `Chrome Amatullah_73` | Naukri auto-apply for Amatullah | not scheduled on the Mac | yes |
 | `Milind_62` | Naukri auto-apply for Milind Bhore (HR leadership), Firefox 2832; report email to Milind | live, 03:10 (alternate days with Gomathy; ported 2026-12-12) | yes (Windows text, to update) |
@@ -107,7 +109,7 @@ home Wi-Fi. Switch back to Wi-Fi when the run is done.
 | `Campus_Hiring_Drive_LinkedIn` | 8 Google searches for LinkedIn "campus hiring drive" posts -> opens the posts -> college / TPO contacts CSV -> CSV on Telegram (Edge, own profile, port 9333) | ON DEMAND only, on mobile data ("Campus Script", section 2a; daily 16:35 schedule removed 24 Dec 2026) | `README_MAC.md` |
 | `Instagram_Automation` | Like and comment on Instagram from jain35 (Firefox 2831) | by hand | yes |
 | `Excis` | Instagram comments from jain35 for Excis (Firefox 2831) | by hand | yes |
-| `Twitter_Campaigns` | InternSafar tweets to college / state handles (Firefox); daily complaints from @AppKiAawaz (Brave, since 2026-12-16): MSEDCL power rates, PMC Hadapsar station roads | OFF: InternSafar tweets + MP replies stopped 25 Dec (@bangles65 suspended); complaints paused since 21 Dec | `README_MAC.md` |
+| `Twitter_Campaigns` | InternSafar tweets to college / state handles (Firefox); daily complaints from @AppKiAawaz (Brave, since 2026-12-16): MSEDCL power rates, PMC Hadapsar station roads | InternSafar tweets weekly Mon 12:16, MP replies 06:00 / 13:50 on alternate days (@bangles65); complaints paused since 21 Dec | `README_MAC.md` |
 | `CollegeXHandles`, `GovtEduSkillHandles` | Scraped X (Twitter) handles of colleges / govt education bodies | data | yes |
 | `CollegeFacebookPages`, `FacebookComment` | College Facebook pages and Facebook commenting | data / older | yes |
 | `Script_to_run_all_LinkedIn_Instagram_scripts` | Older LinkedIn/Instagram suite (comment rules, Zlinkedin modules used by Naukri gatekeeper) | support / older | readme.txt |
@@ -146,7 +148,7 @@ home Wi-Fi. Switch back to Wi-Fi when the run is done.
 ## 4. Scheduled jobs (daily, IST) - the master list
 Rule (user 2026-12-15): this table is the list of scheduled jobs. Whenever a schedule is added, changed, stopped or
 removed, this table is updated in the same step, so the list is read here (no `launchctl` needed). Checked against
-launchd: 2026-12-25 13:20 (29 loaded jobs, table rebuilt after the ATS move). Before that (2026-12-15) added: MSEDCL tweet 22:15, cache cleanup 04:00, Instagram evening 22:30, RCS phone 2 08:15 / 13:15 / 18:15, Gmail archive 21:30.
+launchd: 2026-12-26 16:55 (37 loaded jobs, conflict check done, table rebuilt after the ATS move). Before that (2026-12-15) added: MSEDCL tweet 22:15, cache cleanup 04:00, Instagram evening 22:30, RCS phone 2 08:15 / 13:15 / 18:15, Gmail archive 21:30.
 
 Evening window (user 2026-12-24): 19:00-24:00 is kept for the on-demand Google-search projects on mobile data
 (section 2a). Heavy jobs were moved out of it; the small checks still scheduled there (email check 20:30, reply needed
@@ -155,30 +157,42 @@ SKIP their run while `/Volumes/Seagate/Launchers/MOBILE_DATA_RUN.flag` is set by
 
 | Time (IST) | Job | Project / script | launchd label (`com.sandeep.` + ...) |
 |---|---|---|---|
+| 00:15 | Naukri apply, Sandeep (jain35), hard stop 30 min (user 26 Dec; was 08:10 / 60 min) | `Naukri_Automation_37` | `naukri.jain35.daily0830` (runs 00:15) |
 | 00:50 | Instagram college comments, night run: 6 per account, stop 01:55 | `Instagram_College_Comments` (`scheduled_instagram.sh 6 0 01:55`) | `instagram.college.daily2230` (runs 00:50) |
 | 02:05 | Instagram college comments, 6 per account, stop 03:00 (was 13:12 until 25 Dec) | `Instagram_College_Comments` (`scheduled_instagram.sh 6 0 03:00`) | `instagram.college.daily1405` (runs 02:05) |
 | 03:10 | Naukri apply, Gomathy OR Milind - they ALTERNATE (Gomathy 17, 19, 21 Dec ...; Milind 18, 20, 22 Dec ...); hard stop 60 min (was 14:57 until 25 Dec) | `Chrome Gomathy_72`, `Milind_62` | `naukri.gomathy.daily1030`, `naukri.milind.daily1530` (both run 03:10) |
-| 04:00 + 15:00 | Cache / temporary-file cleanup, every project folder on BOTH disks (browser caches, `__pycache__`, `._*`, old `*.tmp`; never logins, databases, logs, code) | `/Volumes/Seagate/Launchers/cleanup_caches.py` (each folder: `Cleanup_Cache_Temp.command`) | `cleanup.caches.daily0400` |
+| 03:10 | LinkedIn Easy Apply WAVE 1 of 4 (~20 min, force-apply; with Naukri Gomathy / Milind, own Firefox; was 08:10, then 09:12 until 26 Dec) | `LinkedIn_JobsAutomation` (`src/run_single_wave.sh 1`) | `linkedin.easyapply.daily0700` (runs 03:10) |
+| 04:00 (Wednesdays) | WEEKLY cache / temporary-file cleanup (was daily 04:00 + 15:00 until 26 Dec), every project folder on BOTH disks (browser caches, `__pycache__`, `._*`, old `*.tmp`; never logins, databases, code). Also LOG cleanup (`cleanup_logs.py`, user 26 Dec): log files and log-folder screenshots older than 14 days deleted, growing logs over 5 MB cut to their last 2 MB | `/Volumes/Seagate/Launchers/cleanup_caches.py` (each folder: `Cleanup_Cache_Temp.command`) | `cleanup.caches.daily0400` (runs Wed 04:00) |
+| 04:11 | Telegram joined-chat cleanup (~2 min; was 07:30 until 26 Dec) | `Telegram_Joined_Cleanup` | `telegram.cleanup.daily2200` (runs 04:11) |
 | 04:15 | Instagram college comments (GPT Guru, 2 comments per college), 7 per account, stop 05:10 (was 16:42 until 25 Dec) | `Instagram_College_Comments` (`scheduled_instagram.sh 7 0 05:10`) | `instagram.college.daily1915` (runs 04:15) |
+| 05:12 | LinkedIn likes: at most 2 posts about investment / founders / builders / grants / startups / incubation / accelerators (random 1-2 search words; Easy Apply account), HARD STOP 5 min (was 03:15) | `LinkedIn_JobsAutomation` (`src/like_founder_posts.py`, `Launchers/scheduled_linkedin_likes.sh`) | `linkedin.likes.daily0315` (runs 05:12) |
 | 05:20 | Instagram college comments (jain35 Firefox, then internsafar2026 Brave, 10 each), stop 08:25 | `Instagram_College_Comments` | `instagram.college.daily0520` |
 | 05:45 | Pumble team digest (5 open-action CSVs) | `PumbleDigest` | `pumble.digest.daily0545` |
-| 07:30 | Telegram joined-chat cleanup (10 min) | `Telegram_Joined_Cleanup` | `telegram.cleanup.daily2200` (runs 07:30) |
 | 08:00 | Email check + questions for Sandeep | `ATS/EmailActions`, `ATS/shared/ask_user.py` | `email.actions.twicedaily` |
-| 08:10 | LinkedIn Easy Apply: one cycle of 4 waves (~2 h; waits for the Instagram run, so usually ~08:25-10:25) | `LinkedIn_JobsAutomation` | `linkedin.easyapply.daily0700` (runs 08:10) |
-| 08:10 | Naukri apply, Sandeep (jain35), hard stop 60 min, together with LinkedIn (own Firefox) | `Naukri_Automation_37` | `naukri.jain35.daily0830` (runs 08:10) |
 | 09:00 | Failure report: MAJOR + Minor Telegrams | `/Volumes/Seagate/Launchers/daily_failure_report.py` | `failure.report.daily0900` |
+| 09:30 | Telegram bot chat: delete messages older than 24 h (bot + Sandeep + Windows PC; a bot can only delete < 48 h), hard stop 15 min, no Telegram unless FAILED | `Telegram_Bot_Cleanup` (`clear_old_messages.py`, `Launchers/scheduled_bot_cleanup.sh`) | `telegram.botcleanup.daily0930` |
 | 10:30 | Inbox Hiring Emailer | `LinkedIn_Inbox_Hiring_Emailer_PublicLI_68` | `inbox.hiring.daily1630` (runs 10:30) |
+| 10:45 | LinkedIn Easy Apply WAVE 2 of 4 (~20 min) | `LinkedIn_JobsAutomation` (`src/run_single_wave.sh 2`) | `linkedin.easyapply.wave2` |
 | 11:00 | GitHub backup of the whole Seagate disk to csgorama-ai/test (only changes; keys / passwords left out; Telegram only on failure) | `Launchers/github_backup` | `github.backup.daily1100` |
 | 12:00 | Designer comment: ONE comment on the newest post of @soul__n__souk (jain35) | `Instagram_Designer_Comments` | `instagram.designer.daily1200` |
-| 12:20 (Sundays) | Weekly comments: one per account on the 12 accounts in `weekly_accounts.txt` | `Instagram_Designer_Comments` (`comment_weekly.py`) | `instagram.weekly.sun1220` |
+| 12:16 (Mondays) | X @bangles65: InternSafar campaign (10 tweets), WEEKLY since 26 Dec (was twice a day) | `Twitter_Campaigns` (`scheduled_twitter.sh 12:16`) | `twitter.internsafar.daily1230` (runs Mon 12:16) |
+| 13:50 | X @bangles65: MP replies, ONE reply - ALTERNATE days only (27, 29, 31 Dec ...) | `Twitter_Campaigns` (`scheduled_mp_replies.sh 13:50`) | `twitter.mpreplies.daily1230` (runs 13:50) |
 | 15:22 | X engagement @AppKiAawaz: 3 cycles x (3 likes + 1 follow), hard stop 45 min (was 14:57 / 60 min until 25 Dec) | `Twitter_AppKiAawaz_Engage` | `twitter.appkiaawaz.engage.daily2215` (runs 15:22) |
+| 18:30 | LinkedIn Easy Apply WAVE 3 of 4 (~20 min) | `LinkedIn_JobsAutomation` (`src/run_single_wave.sh 3`) | `linkedin.easyapply.wave3` |
+| 19:00 | Telegram reminder: ACTION - start the Campus Script on mobile data by hand (steps + Terminal command; not sent while a mobile-data run is already going) | `helper_scripts/campus_reminder_daily1900.command` | `campus.reminder.daily1900` |
 | 20:30 | Email check + questions for Sandeep | `ATS/EmailActions`, `ATS/shared/ask_user.py` | `email.actions.twicedaily` |
 | 21:05 | "Email reply needed" Telegram | `ATS/ResponseHandler/email_reply_needed.py` | `responses.emailreply.daily2105` |
+| 21:30 | Instagram Suneel Agarwal campaign (communication skills; @jain35 only, ONE comment per post, 8 comments, stop 22:30; skips while a mobile-data run is on; Telegram lists the comment links) | `Instagram_College_Comments` (`IG_CAMPAIGN=suneel scheduled_instagram.sh 8 0 22:30`) | `instagram.suneel.daily2030` (runs 21:30) |
 | 21:30 | Gmail clean-up: job mails that need nothing -> label `ApplicationReceived` + archived; AI decides per mail | `ATS/ResponseHandler/archive_confirmations.py` (`scheduled_archive_job_mails.sh`) | `gmail.archive.daily2130` |
+| 22:40 | Daily comment: ONE comment on the newest post of @suneelcoach (Suneel Agarwal, communication coach; jain35; Kimi writes a reply to the post's idea) | `Instagram_Designer_Comments` (`comment_designer.py --target suneelcoach`) | `instagram.suneelcoach.daily1050` (runs 22:40) |
+| 22:50 | X @bangles65: MP replies, ONE reply - ALTERNATE days only (was 06:00 until 26 Dec) | `Twitter_Campaigns` (`scheduled_mp_replies.sh 22:50`) | `twitter.mpreplies.daily0600` (runs 22:50) |
+| 22:50 (Sundays) | Weekly comments: one per account on the 12 accounts in `weekly_accounts.txt` (was Sun 12:20 until 26 Dec) | `Instagram_Designer_Comments` (`comment_weekly.py`) | `instagram.weekly.sun1220` (runs Sun 22:50) |
+| 23:10 | X @bangles65 likes: at most 3 posts about builders / founders / investors / funding / grants (keyword group rotates daily, spam filtered) + ONE short appreciative DeepSeek reply under each liked post (60-150 s apart), hard stop 40 min; Telegram status, FAILED on any error | `Twitter_Campaigns` (`Python_Scripts/like_founders.py`, `Launchers/scheduled_bangles_likes.sh`) | `twitter.bangleslikes.daily2310` |
+| 23:50 | LinkedIn Easy Apply WAVE 4 of 4 (~20 min) | `LinkedIn_JobsAutomation` (`src/run_single_wave.sh 4`) | `linkedin.easyapply.wave4` |
 
 WhatsApp has no conflict (user 2026-12-25): the 7 WhatsApp runs (08:30, 10:03, 11:35, 13:08, 14:40, 16:13, 17:45; each at
-most 40 min) have their windows free of other browser jobs, except LinkedIn + Naukri jain35 in the morning (Firefox,
-alongside the 08:30 run). In addition, no browser job starts while a WhatsApp message is being sent
+most 40 min) have their windows free of other browser jobs, with no exception since 26 Dec (Easy Apply wave 1 03:10,
+Naukri jain35 00:15). In addition, no browser job starts while a WhatsApp message is being sent
 (`Launchers/preflight.sh`, and the busy() lists of the Naukri / Instagram / Twitter wrappers).
 
 Repeating jobs:
@@ -198,7 +212,7 @@ One-time jobs (remove themselves after running; delete the row once done). None 
 | When | Job | Script | launchd label |
 |---|---|---|---|
 
-Stopped (plist in `~/Library/LaunchAgents/_disabled/`): Instagram DMs 21:00 (`instagram.dm.daily2100`, since 2026-12-12); Campus hiring drive 16:35 (`campus.hiring.daily1635`, since 2026-12-24: on demand on mobile data, section 2a); RCS campaigns (`rcs.bizathon.4xdaily`, `rcs.gptguru.phone2.3xdaily`, `rcs.cleanup.daily0630`); MSEDCL complaint tweets 22:15 (`twitter.msedcl.daily2215`, paused 21 Dec); **all ATS jobs** (Workday, ADP, Breezy, guest ATS, job portals, Naukri external links: the 10 `ats.*`, `jobportals.daily1230`, `naukri.external.daily0015` plists, since 2026-12-25: ATS now runs on the Windows 10 laptop, `/Volumes/Seagate/README_WINDOWS.md`; ADP follow-up and Breezy verify stopped with them); **X account @bangles65 (used for the InternSafar tweets and MP replies) suspended 25 Dec 13:05** -> Twitter InternSafar campaign 06:00 / 11:27 (`twitter.internsafar.daily0600`, `.daily1230`) and MP replies 06:00 / 12:12 (`twitter.mpreplies.daily0600`, `.daily1230`) off the schedule. Put back only when Sandeep says so (suspension expected 24-48 h); MP replies is then ONE reply per run (`scheduled_mp_replies.sh --max 1`).
+Stopped (plist in `~/Library/LaunchAgents/_disabled/`): Instagram DMs 21:00 (`instagram.dm.daily2100`, since 2026-12-12); Campus hiring drive 16:35 (`campus.hiring.daily1635`, since 2026-12-24: on demand on mobile data, section 2a); InternSafar tweets 06:00 (`twitter.internsafar.daily0600`, since 26 Dec: the tweets are weekly, Mon 12:16); RCS campaigns (`rcs.bizathon.4xdaily`, `rcs.gptguru.phone2.3xdaily`, `rcs.cleanup.daily0630`); MSEDCL complaint tweets 22:15 (`twitter.msedcl.daily2215`, paused 21 Dec); **all ATS jobs** (Workday, ADP, Breezy, guest ATS, job portals, Naukri external links: the 10 `ats.*`, `jobportals.daily1230`, `naukri.external.daily0015` plists, since 2026-12-25: ATS now runs on the Windows 10 laptop, `/Volumes/Seagate/README_WINDOWS.md`; ADP follow-up and Breezy verify stopped with them); 
 Run scripts, waits and logs per job: `/Volumes/Seagate/Launchers/README.md`.
 
 ## 5. Rules every project follows
@@ -206,6 +220,8 @@ Run scripts, waits and logs per job: `/Volumes/Seagate/Launchers/README.md`.
 - **Human speed** on every website and online service: 60-150 s between applications/posts/messages, 6-15 s between
   page loads, 3-7 s per form step, typing key by key; at most 4 sign-ins per site per hour; on "too many attempts",
   HTTP 429 or a block page: stop that site for 45 minutes. Captchas are never solved.
+- **Hard stop on every job** (user 2026-12-26): every scheduled job stops itself after a fixed time (`Launchers/hard_stop.sh` watchdog, started when the real work begins, or the job's own deadline). Only `keepawake.onac` runs without one (it is meant to run all the time). The Campus Script stops after 75 min.
+- **Weekly jobs on different days** (user 2026-12-26): never two weekly jobs on the same weekday. Now: Monday = InternSafar tweets (12:16), Wednesday = cache + log cleanup (04:00), Sunday = weekly Instagram comments (22:50). Free: Tue, Thu, Fri, Sat.
 - **One automation at a time**: every scheduled script waits for the others (the rule is there to stop two jobs clashing on the
   same browser, profile or phone). Exception, user 2026-12-16, TRIAL: the two RCS phones run together, phone 2
   15 min after phone 1 - separate browsers (Chrome / Edge), profiles and phones; risk accepted because RCS is the
@@ -217,6 +233,7 @@ Run scripts, waits and logs per job: `/Volumes/Seagate/Launchers/README.md`.
   status of a run with its count (e.g. "@jain35: 10 comments - OK", "RCS Bizathon: 95 sent. OK."). No transactional
   detail: no recipients, handles, college names, tweet / comment text, post links or per-item lists. The 09:00
   failure report groups each cause once with a count, recipients removed (`redact()` in daily_failure_report.py).
+  Exception (user 2026-12-26): the Instagram Suneel Agarwal campaign message lists the commented post links.
 - **Alert wording** (user 2026-12-15): no short forms (Instagram not IG, Workday / company career sites not ATS,
   messages not DMs); every alert names the account it is about (e.g. @jain35, @internsafar2026, @AppKiAawaz);
   the failure report uses plain job names (`FRIENDLY` in `daily_failure_report.py`).
@@ -224,9 +241,9 @@ Run scripts, waits and logs per job: `/Volumes/Seagate/Launchers/README.md`.
 - **Code style**: follow the existing project patterns (`AGENTS.md`); back up a file as `<name>.bak_YYYYMMDD` before
   changing it; delete macOS `._*` files after writing on the Seagate (exFAT) disk.
 - **Cache and temporary files** (user 2026-12-16): every project folder has `Cleanup_Cache_Temp.command`; the 04:00
-  job cleans all folders on both disks. New project = copy that file into it. New browser profile = nothing to do
+  job (now weekly, Wednesday 04:00) cleans all folders on both disks. New project = copy that file into it. New browser profile = nothing to do
   (found automatically). Bot browser profiles live on the internal disk; their cache is emptied daily.
-- **Documentation**: every project has a README; when a project is created or changed, its README and this file are
+- **Documentation**: every project has a README; every run command is in `COMMANDS.md`; when a project is created or changed, its README and this file are
   updated in the same step. When a schedule is added, changed, stopped or removed, the table in section 4 is updated
   in the same step (user 2026-12-15).
 
