@@ -45,6 +45,16 @@ cleared and the message typed fresh.
 - 25 Dec: Aditya Kumar (IIIT Una) marked `draft_left` (draft not found by Sandeep on the phone - see above).
   Neha Kangotra (Lovely Professional University): full draft put by `_probe/put_draft.py`, sent by hand from the Mac.
 
+## Trivial wording changes per message (user 2026-12-26)
+Each real message gets 3-5 TRIVIAL edits by DeepSeek (`vary_message.py`: a synonym, a small reorder, punctuation),
+so no two messages are byte-identical. Example: "take part" <-> "participate", "develop" -> "build", "reach" -> "arrive at".
+The edit is checked; if anything important changed, the ORIGINAL text is sent instead:
+title line and "Dear ..." greeting unchanged; every link, email, number and amount unchanged; same *bold* markers;
+no characters the browser cannot type; length within 6 %; similarity 0.90-0.995.
+The log shows `wording: varied by DeepSeek (similarity 0.98) - <old> -> <new>` or `wording: original text (<reason>)`;
+`sent.message_file` ends in "varied". The portfolio-link message is not changed.
+Try it without sending: `python3 vary_message.py` (3 samples, 10 s apart). Key: Twitter_Campaigns/shared/keysai/deepseek_key.json.
+
 ## Saving the contact after a sent message (built 2026-12-25, user)
 After every SENT message (real runs only), `save_contact()` saves the number in WhatsApp: chat header -> Contact info ->
 **Add** -> First name = **the college name**, Last name = **(the person's name)** when `person_name()` finds a reliable one,
@@ -63,6 +73,7 @@ An interrupted run can leave the typed message as an unsent draft. Cmd+A + Backs
 presses Backspace (probe `_probe/_probe_focus.py`: 798 chars -> 0).
 
 ## History
+- 26 Dec: trivial DeepSeek wording changes for every message (vary_message.py).
 - 25 Dec: 7 runs a day, spread evenly 08:30-17:45: 08:30, 10:03, 11:35, 13:08, 14:40, 16:13, 17:45 (DAY_LIMIT 7). Each run still sends ONE message, max 40 min.
 - 25 Dec: the WhatsApp Edge starts with a small cache (50 MB disk, 10 MB media) after macOS flagged it for disk writes at 14:17 and the automation link dropped; every drop now logs a `diag:` line.
 - 25 Dec: contact saved after each sent message (college name + person); Shreya Kumari saved as the first test.

@@ -1131,6 +1131,15 @@ def main() -> int:
             COMMIT["poster"] = COMMIT["text"] = False
             if a.real:                                    # 2026-12-25: two templates (with / without the name)
                 text, tpl = message_for(t)
+                try:                                      # 2026-12-26 user: trivial wording changes per message (DeepSeek)
+                    import vary_message as VM
+                    base = text
+                    text, how = VM.vary(base)
+                    log(f"   wording: {how}" + (f" - {'; '.join(VM.changes(base, text))[:200]}" if text != base else ""))
+                    if text != base:
+                        tpl += " varied"
+                except Exception as e:                   # never stop a send because of the variation step
+                    log(f"   wording: original text (variation step failed: {str(e)[:80]})")
                 msg_file = f"{tpl} ({len(text)} chars)"
                 log("   greeting: " + next((ln for ln in text.splitlines() if ln.startswith("Dear")), "-"))
             try:
