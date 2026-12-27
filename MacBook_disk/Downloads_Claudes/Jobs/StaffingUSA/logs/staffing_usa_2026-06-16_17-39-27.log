@@ -1,0 +1,96 @@
+2026-06-16 17:39:27 [INFO   ] Log file: /Users/sandeepjain/Downloads/Claudes/StaffingUSA/logs/staffing_usa_2026-06-16_17-39-27.log
+2026-06-16 17:39:39 [INFO   ] Scrape targets: up to 40 companies, stop early after 2 company(ies) with email
+2026-06-16 17:39:40 [INFO   ] Using browser: chrome
+2026-06-16 17:39:40 [INFO   ] Industry: us_it_staffing | Query: "staffing and recruiting" "United States" contact
+2026-06-16 17:39:40 [INFO   ] Google search: "staffing and recruiting" "United States" contact
+2026-06-16 17:39:45 [INFO   ]   Found 11 unique result(s).
+2026-06-16 17:39:45 [INFO   ] Scraping Contact Qualified Staffing (https://www.q-staffing.com/contact/)
+2026-06-16 17:39:56 [INFO   ]   Email found: info@q-staffing.com
+2026-06-16 17:39:57 [INFO   ] Scraping Top Staffing and recruiting companies in United states (https://www.lusha.com/company-search/staffing-and-recruiting/49/united-states/11/)
+2026-06-16 17:40:06 [INFO   ]   No email found (at_symbol_but_no_valid_email).
+2026-06-16 17:40:06 [INFO   ] Scraping Top 100 Staffing Companies in USA (https://www.tekinspirations.com/top-100-staffing-companies-in-usa/)
+2026-06-16 17:40:09 [INFO   ]   Email found: info@tekinspirations.com
+2026-06-16 17:40:09 [INFO   ] Scraping Willhire (https://americanstaffing.net/asa-staffing-tech-center/staffing-technology-ecosystem/company/willhire/)
+2026-06-16 17:40:20 [INFO   ]   Email found: ppatlola@willhire.co
+2026-06-16 17:40:21 [INFO   ] Skip duplicate domain: selectsoftwarereviews.com
+2026-06-16 17:40:21 [INFO   ] Scraping Staffing agency (https://www.kellyocg.com/solutions/recruitment-process-outsourcing/)
+2026-06-16 17:40:27 [INFO   ]   No email found (at_symbol_but_no_valid_email).
+2026-06-16 17:40:27 [INFO   ] Scraping HR Staffing & Recruiting (https://hrpersonnelservices.com/hr-staffing-recruiting/)
+2026-06-16 17:40:31 [INFO   ]   Email found: info@hrpersonnelservices.com
+2026-06-16 17:40:31 [INFO   ] Scraping Top 11 Recruitment Agencies in the US (https://www.alliancerecruitmentagency.com/top-11-recruitment-agencies-in-the-us/)
+2026-06-16 17:41:00 [INFO   ]   Email found: sales@alliancerecruitmentagency.com
+2026-06-16 17:41:00 [INFO   ]   Email found: sales@aistalent.com
+2026-06-16 17:41:01 [INFO   ] Scraping National Search (https://www.greenlionsearch.com/national-search/)
+2026-06-16 17:41:14 [INFO   ]   Email found: mmoran@greenlionsearch.com
+2026-06-16 17:41:15 [INFO   ] Scraping Recruiting and Staffing Solutions Marketing (https://www.usstaffing.org/recruiting-and-staffing-solutions-marketing/)
+2026-06-16 17:41:23 [INFO   ]   Email found: wilson@rssmmarketing.com
+2026-06-16 17:41:23 [INFO   ]   Email found: info@usstaffing.org
+2026-06-16 17:41:23 [INFO   ]   Email found: members@usstaffing.org
+2026-06-16 17:41:23 [INFO   ] Scraping List of Staffing Companies in USA (https://www.easyleadz.com/lists/List-of-Staffing-Companies-in-USA)
+2026-06-16 17:41:27 [INFO   ]   Email found: support@easyleadz.com
+2026-06-16 17:41:27 [INFO   ] Email target reached (8 companies with email, goal 2) — stopping scrape.
+2026-06-16 17:41:27 [INFO   ] Scrape complete: {'queries_run': 1, 'companies_scraped': 10, 'companies_with_email': 8, 'emails_found': 11, 'email_target': 2, 'max_companies': 40, 'browser_used': 'chrome', 'industry_filter': 'us_it_staffing', 'ensure_industry_scrape': '', 'ensure_industry_scrape_target': 0, 'ensure_industry_with_email': 0, 'ca_connect': {}}
+2026-06-16 17:41:32 [INFO   ] Send transport: Brevo API (config: /Users/sandeepjain/Downloads/Claudes/StaffingUSA/mail_config.json, template: /Users/sandeepjain/Downloads/Claudes/StaffingUSA/staffing_cv.html)
+2026-06-16 17:41:32 [INFO   ] Sending up to 2 email(s) this run (emails_per_run).
+2026-06-16 17:41:38 [INFO   ] SENT (Brevo) -> info@acadiatechnologies.com (IT Staffing Services) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202606161211.12698416445@smtp-relay.mailin.fr>
+2026-06-16 17:41:44 [INFO   ] SENT (Brevo) -> info@lorienglobal.com (Technology Staffing & IT Workforce Solutions) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202606161211.37440339612@smtp-relay.mailin.fr>
+2026-06-16 17:41:55 [INFO   ] Send complete: {'sent': 2, 'failed': 0, 'skipped': 0, 'queue_size': 2, 'ensure_industry': '', 'ensure_min_slots': 0, 'ensure_reserved_in_queue': 0, 'ensure_ca_connect_min': 0, 'ensure_ca_connect_reserved': 0, 'sent_ca_connect': 0, 'reserved_by_industry': {}, 'reserved_in_queue_by_industry': {}, 'sent_by_industry': {'us_it_staffing': 2}, 'send_limit': 2}
+2026-06-16 17:41:55 [INFO   ] 
+2026-06-16 17:41:55 [INFO   ] ======================================================================
+2026-06-16 17:41:55 [INFO   ]   RUN SUMMARY
+2026-06-16 17:41:55 [INFO   ] ======================================================================
+2026-06-16 17:41:55 [INFO   ]   SCRAPE — this run
+2026-06-16 17:41:55 [INFO   ]     Run limits (config):             max 40 sites, stop at 2 with email, max 12 Google queries
+2026-06-16 17:41:55 [INFO   ]       Caps from sender_config.json; scrape stops early when email target is met.
+2026-06-16 17:41:55 [INFO   ]     Industry filter:                 US IT Staffing & Recruiting
+2026-06-16 17:41:55 [INFO   ]       Only this vertical was scraped (not the full rotation).
+2026-06-16 17:41:55 [INFO   ] 
+2026-06-16 17:41:55 [INFO   ]   Google website scrape — this run
+2026-06-16 17:41:55 [INFO   ]     Websites visited:                10
+2026-06-16 17:41:55 [INFO   ]       Company sites opened from Google search results (excludes CA Connect).
+2026-06-16 17:41:55 [INFO   ]     Sites where email was found:     8
+2026-06-16 17:41:55 [INFO   ]       Distinct companies with at least one new email this run (Google only).
+2026-06-16 17:41:55 [INFO   ]     Email addresses discovered:      11
+2026-06-16 17:41:55 [INFO   ]       New email rows saved to the database from Google scraping.
+2026-06-16 17:41:55 [INFO   ]     Google queries executed:         1
+2026-06-16 17:41:55 [INFO   ]       Search queries consumed from the pending queue this run.
+2026-06-16 17:41:55 [INFO   ]     Browser:                         chrome
+2026-06-16 17:41:55 [INFO   ]       Engine used for Google website scraping.
+2026-06-16 17:41:55 [INFO   ] 
+2026-06-16 17:41:55 [INFO   ]   REPLIES — this run
+2026-06-16 17:41:55 [INFO   ]     Inbox check:                     skipped
+2026-06-16 17:41:55 [INFO   ]       Reply forwarding is off (check_replies_before_send: false in sender_config.json).
+2026-06-16 17:41:55 [INFO   ] 
+2026-06-16 17:41:55 [INFO   ]   SEND — this run
+2026-06-16 17:41:55 [INFO   ]     Recipients queued:               2
+2026-06-16 17:41:55 [INFO   ]       Unsent contacts considered this run (send cap: 2 per run).
+2026-06-16 17:41:55 [INFO   ]     Emails sent successfully:        2
+2026-06-16 17:41:55 [INFO   ]       CV outreach emails delivered via Brevo this run.
+2026-06-16 17:41:55 [INFO   ]     Send failures:                   0
+2026-06-16 17:41:55 [INFO   ]       Brevo API or transport errors (not counted as sent).
+2026-06-16 17:41:55 [INFO   ]     Skipped:                         0
+2026-06-16 17:41:55 [INFO   ]       Dry-run previews or recipients already marked sent in the database.
+2026-06-16 17:41:55 [INFO   ]     Sent by industry:
+2026-06-16 17:41:55 [INFO   ]       US IT Staffing & Recruiting    2
+2026-06-16 17:41:55 [INFO   ] 
+2026-06-16 17:41:55 [INFO   ]   DATABASE — cumulative (all runs)
+2026-06-16 17:41:55 [INFO   ]     Companies stored:                35
+2026-06-16 17:41:55 [INFO   ]       All scraped organisations across every industry vertical.
+2026-06-16 17:41:55 [INFO   ]     Companies with email:            26
+2026-06-16 17:41:55 [INFO   ]       Records with email_status = found (ready or already used for outreach).
+2026-06-16 17:41:55 [INFO   ]     Email addresses on file:         46
+2026-06-16 17:41:55 [INFO   ]       Total rows in company_emails (one company may have several).
+2026-06-16 17:41:55 [INFO   ]     Emails sent (lifetime):          6
+2026-06-16 17:41:55 [INFO   ]       Unique recipients successfully emailed at least once.
+2026-06-16 17:41:55 [INFO   ]     Send failures (lifetime):        0
+2026-06-16 17:41:55 [INFO   ]       Recipients with a failed status in email_sent.
+2026-06-16 17:41:55 [INFO   ]     Replies forwarded (lifetime):    0
+2026-06-16 17:41:55 [INFO   ]       Human replies forwarded to your Gmail.
+2026-06-16 17:41:55 [INFO   ]     Ready to send (now):             21
+2026-06-16 17:41:55 [INFO   ]       Unsent contacts still in the outbound queue for future runs.
+2026-06-16 17:41:55 [INFO   ]     Google queries pending:          14
+2026-06-16 17:41:55 [INFO   ]       Unused search queries waiting for future scrape runs.
+2026-06-16 17:41:55 [INFO   ]     Companies by industry (with email / total):
+2026-06-16 17:41:55 [INFO   ]       US IT Staffing & Recruiting      26 / 35
+2026-06-16 17:41:55 [INFO   ] ======================================================================
+2026-06-16 17:41:55 [INFO   ] 

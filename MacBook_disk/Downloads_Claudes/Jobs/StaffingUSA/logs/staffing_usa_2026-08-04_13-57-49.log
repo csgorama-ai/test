@@ -1,0 +1,588 @@
+2026-08-04 13:57:49 [INFO   ] Log file: /Users/sandeepjain/Downloads/Claudes/StaffingUSA/logs/staffing_usa_2026-08-04_13-57-49.log
+2026-08-04 13:57:58 [INFO   ] === Dice employer scrape ===
+2026-08-04 13:58:04 [INFO   ] Logging in to Dice (https://www.dice.com/dashboard/login)...
+2026-08-04 13:58:33 [WARNING] Dice login may have failed (still on login page).
+2026-08-04 13:58:33 [INFO   ] Selected random Dice search: 'business analyst' in 'New York' (starting page: 1)
+2026-08-04 13:58:33 [INFO   ] Dice jobs page 1 — https://www.dice.com/jobs?q=business+analyst&location=New+York&countryCode=US&radius=30&radiusUnit=mi&pageSize=20&page=1
+2026-08-04 13:59:05 [INFO   ] Dice employer (listing): Randstad Digital
+2026-08-04 13:59:05 [INFO   ] Dice employer (listing): Smartwork IT Services
+2026-08-04 13:59:05 [INFO   ] Dice employer (listing): MDMS Recruiting
+2026-08-04 13:59:05 [INFO   ] Dice employer (listing): ION Group
+2026-08-04 13:59:05 [INFO   ] Dice employer (listing): Russell, Tobin & Associates
+2026-08-04 13:59:05 [INFO   ] Skip already processed Dice employer: Prutech Solutions
+2026-08-04 13:59:05 [INFO   ] Skip already processed Dice employer: Judge Group, Inc.
+2026-08-04 13:59:05 [INFO   ] Skip already processed Dice employer: AaraTechnologies Inc
+2026-08-04 13:59:05 [INFO   ] Dice employer (listing): AS TRADE LLC
+2026-08-04 13:59:05 [INFO   ] Dice employer (listing): Aventine software
+2026-08-04 13:59:05 [INFO   ] Skip already processed Dice employer: Siri Infosolutions Inc
+2026-08-04 13:59:05 [INFO   ] Dice employer (listing): RAKS Group LLC
+2026-08-04 13:59:05 [INFO   ] Dice employer (listing): Scalable Systems
+2026-08-04 13:59:05 [INFO   ] Dice employer (listing): Neotecra, Inc
+2026-08-04 13:59:05 [INFO   ] Dice employer (listing): Code Beacons Inc
+2026-08-04 13:59:05 [INFO   ] Skip already processed Dice employer: VDart, Inc.
+2026-08-04 13:59:05 [INFO   ] Skip already processed Dice employer: Infinite Computer Solutions (ICS)
+2026-08-04 13:59:05 [INFO   ] Skip already processed Dice employer: NTT DATA Americas, Inc
+2026-08-04 13:59:05 [INFO   ] Skip already processed Dice employer: Seneca Resources, LLC
+2026-08-04 13:59:05 [INFO   ] Dice employer (listing): Zen & Art
+2026-08-04 13:59:05 [INFO   ] Skip already processed Dice employer: NMK Global Inc.
+2026-08-04 13:59:05 [INFO   ] Dice employer (listing): Techaffinity Consulting
+2026-08-04 13:59:05 [INFO   ] Skip already processed Dice employer: LTIMindtree
+2026-08-04 13:59:05 [INFO   ] Skip already processed Dice employer: Next Gen Software Solutions LLC
+2026-08-04 13:59:05 [INFO   ] Dice employer (listing): Ekman Associates, Inc.
+2026-08-04 13:59:05 [INFO   ] Dice employer (listing): Inherent Technologies
+2026-08-04 13:59:06 [INFO   ]   Opening 30 job detail page(s) for employer names...
+2026-08-04 14:00:28 [INFO   ] Skip already processed Dice employer: Prutech Solutions
+2026-08-04 14:00:35 [INFO   ] Skip already processed Dice employer: Judge Group, Inc.
+2026-08-04 14:01:01 [INFO   ] Skip already processed Dice employer: AaraTechnologies Inc
+2026-08-04 14:02:02 [DEBUG  ] Job detail scrape failed https://www.dice.com/job-detail/93365922-1d05-4468-ab05-d3d495b068a5: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "https://www.dice.com/job-detail/93365922-1d05-4468-ab05-d3d495b068a5", waiting until "domcontentloaded"
+
+2026-08-04 14:02:44 [INFO   ] Skip already processed Dice employer: Siri Infosolutions Inc
+2026-08-04 14:03:52 [INFO   ] Skip already processed Dice employer: VDart, Inc.
+2026-08-04 14:04:00 [INFO   ] Skip already processed Dice employer: Infinite Computer Solutions (ICS)
+2026-08-04 14:04:45 [DEBUG  ] Job detail scrape failed https://www.dice.com/job-detail/df33e7ab-c19a-42dc-998e-661564589077: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "https://www.dice.com/job-detail/df33e7ab-c19a-42dc-998e-661564589077", waiting until "domcontentloaded"
+
+2026-08-04 14:05:30 [DEBUG  ] Job detail scrape failed https://www.dice.com/job-detail/f6752029-9931-4081-ad44-f0d192ac9c9e: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "https://www.dice.com/job-detail/f6752029-9931-4081-ad44-f0d192ac9c9e", waiting until "domcontentloaded"
+
+2026-08-04 14:06:04 [INFO   ] Skip already processed Dice employer: NMK Global Inc.
+2026-08-04 14:07:00 [DEBUG  ] Job detail scrape failed https://www.dice.com/job-detail/cd18e4bc-fb7b-4566-a47d-5319e5028cc7: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "https://www.dice.com/job-detail/cd18e4bc-fb7b-4566-a47d-5319e5028cc7", waiting until "domcontentloaded"
+
+2026-08-04 14:07:16 [INFO   ] Skip already processed Dice employer: LTIMindtree
+2026-08-04 14:08:01 [INFO   ] Skip already processed Dice employer: Next Gen Software Solutions LLC
+2026-08-04 14:08:46 [DEBUG  ] Job detail scrape failed https://www.dice.com/job-detail/80c30180-c68a-4bea-afce-df317c006fcd: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "https://www.dice.com/job-detail/80c30180-c68a-4bea-afce-df317c006fcd", waiting until "domcontentloaded"
+
+2026-08-04 14:09:15 [INFO   ] Dice jobs page 2 — https://www.dice.com/jobs?q=business+analyst&location=New+York&countryCode=US&radius=30&radiusUnit=mi&pageSize=20&page=2
+2026-08-04 14:09:52 [INFO   ] Dice employer (listing): Randstad Digital
+2026-08-04 14:09:52 [INFO   ] Dice employer (listing): Inherent Technologies
+2026-08-04 14:09:52 [INFO   ] Skip already processed Dice employer: Dexian DISYS
+2026-08-04 14:09:52 [INFO   ] Skip already processed Dice employer: Spruce Technology Inc.
+2026-08-04 14:09:52 [INFO   ] Dice employer (listing): Talent Software Services, Inc
+2026-08-04 14:09:52 [INFO   ] Skip already processed Dice employer: Stefanini
+2026-08-04 14:09:52 [INFO   ] Dice employer (listing): Aventine software
+2026-08-04 14:09:52 [INFO   ] Dice employer (listing): Wise Equation Solutions Inc.
+2026-08-04 14:09:52 [INFO   ] Skip already processed Dice employer: AaraTechnologies Inc
+2026-08-04 14:09:52 [INFO   ] Skip already processed Dice employer: Skillify Solutions
+2026-08-04 14:09:52 [INFO   ] Skip already processed Dice employer: Georgia IT
+2026-08-04 14:09:52 [INFO   ] Dice employer (listing): TechWish
+2026-08-04 14:09:52 [INFO   ] Dice employer (listing): Prabhav Services Inc
+2026-08-04 14:09:52 [INFO   ] Skip already processed Dice employer: NTT DATA Americas, Inc
+2026-08-04 14:09:52 [INFO   ] Skip already processed Dice employer: V-Soft Consulting Group, Inc
+2026-08-04 14:09:52 [INFO   ] Skip already processed Dice employer: DKMRBH Inc.
+2026-08-04 14:09:52 [INFO   ] Skip already processed Dice employer: Innovise IT LLC
+2026-08-04 14:09:52 [INFO   ] Skip already processed Dice employer: Merlin Solutions LLC
+2026-08-04 14:09:52 [INFO   ] Dice employer (listing): VISEO
+2026-08-04 14:09:52 [INFO   ] Dice employer (listing): Princeton IT Services
+2026-08-04 14:09:52 [INFO   ] Skip already processed Dice employer: NMK Global Inc.
+2026-08-04 14:09:52 [INFO   ] Dice employer (listing): Smartwork IT Services
+2026-08-04 14:09:52 [INFO   ] Dice employer (listing): Cantor Fitzgerald Securities
+2026-08-04 14:09:52 [INFO   ] Skip already processed Dice employer: ICF International, Inc.
+2026-08-04 14:09:52 [INFO   ] Skip already processed Dice employer: Software Guidance & Assistance
+2026-08-04 14:09:52 [INFO   ] Dice employer (listing): Ace Technologies, Inc.
+2026-08-04 14:09:52 [INFO   ]   Opening 30 job detail page(s) for employer names...
+2026-08-04 14:10:47 [INFO   ] Skip already processed Dice employer: Dexian DISYS
+2026-08-04 14:10:52 [INFO   ] Skip already processed Dice employer: Spruce Technology Inc.
+2026-08-04 14:11:19 [INFO   ] Skip already processed Dice employer: Stefanini
+2026-08-04 14:12:19 [INFO   ] Skip already processed Dice employer: AaraTechnologies Inc
+2026-08-04 14:12:33 [INFO   ] Skip already processed Dice employer: AaraTechnologies Inc
+2026-08-04 14:12:39 [INFO   ] Skip already processed Dice employer: Skillify Solutions
+2026-08-04 14:13:04 [INFO   ] Skip already processed Dice employer: Georgia IT
+2026-08-04 14:13:49 [DEBUG  ] Job detail scrape failed https://www.dice.com/job-detail/3626957e-104c-4500-b812-881d930d4384: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "https://www.dice.com/job-detail/3626957e-104c-4500-b812-881d930d4384", waiting until "domcontentloaded"
+
+2026-08-04 14:14:20 [INFO   ] Skip already processed Dice employer: NTT DATA Americas, Inc
+2026-08-04 14:15:05 [DEBUG  ] Job detail scrape failed https://www.dice.com/job-detail/369ad45b-0efd-4fce-bc87-35d57b9b7de4: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "https://www.dice.com/job-detail/369ad45b-0efd-4fce-bc87-35d57b9b7de4", waiting until "domcontentloaded"
+
+2026-08-04 14:15:22 [INFO   ] Skip already processed Dice employer: AaraTechnologies Inc
+2026-08-04 14:15:46 [INFO   ] Skip already processed Dice employer: AaraTechnologies Inc
+2026-08-04 14:16:09 [INFO   ] Skip already processed Dice employer: V-Soft Consulting Group, Inc
+2026-08-04 14:16:21 [INFO   ] Skip already processed Dice employer: DKMRBH Inc.
+2026-08-04 14:16:28 [INFO   ] Skip already processed Dice employer: Innovise IT LLC
+2026-08-04 14:16:38 [INFO   ] Skip already processed Dice employer: Merlin Solutions LLC
+2026-08-04 14:17:17 [INFO   ] Skip already processed Dice employer: NMK Global Inc.
+2026-08-04 14:18:14 [INFO   ] Skip already processed Dice employer: ICF International, Inc.
+2026-08-04 14:18:14 [INFO   ] Dice jobs page 3 — https://www.dice.com/jobs?q=business+analyst&location=New+York&countryCode=US&radius=30&radiusUnit=mi&pageSize=20&page=3
+2026-08-04 14:18:39 [INFO   ] Dice employer (listing): Apex 2000
+2026-08-04 14:18:39 [INFO   ] Skip already processed Dice employer: Application Management Services LLC
+2026-08-04 14:18:39 [INFO   ] Dice employer (listing): Cantor Fitzgerald Securities
+2026-08-04 14:18:39 [INFO   ] Dice employer (listing): GreyCell Labs, Inc
+2026-08-04 14:18:39 [INFO   ] Dice employer (listing): Michael Page
+2026-08-04 14:18:39 [INFO   ] Dice employer (listing): Tek Inspirations LLC
+2026-08-04 14:18:39 [INFO   ] Dice employer (listing): Yale University
+2026-08-04 14:18:39 [INFO   ] Skip already processed Dice employer: Software Guidance & Assistance
+2026-08-04 14:18:39 [INFO   ] Skip already processed Dice employer: Apex Systems
+2026-08-04 14:18:39 [INFO   ] Dice employer (listing): Epic Systems, Inc,
+2026-08-04 14:18:39 [INFO   ] Dice employer (listing): Brookfield Asset Management, Inc.
+2026-08-04 14:18:39 [INFO   ] Dice employer (listing): Trigyn Technologies, Inc.
+2026-08-04 14:18:39 [INFO   ] Skip already processed Dice employer: Virtual Networx
+2026-08-04 14:18:39 [INFO   ] Dice employer (listing): Dow Jones & Company
+2026-08-04 14:18:39 [INFO   ] Dice employer (listing): Jefferies
+2026-08-04 14:18:39 [INFO   ] Dice employer (listing): CRISIL
+2026-08-04 14:18:39 [INFO   ] Skip already processed Dice employer: CogniSoft Technologies
+2026-08-04 14:18:39 [INFO   ] Skip already processed Dice employer: Reliable Software Resources
+2026-08-04 14:18:39 [INFO   ] Dice employer (listing): Neuberger Berman Group LLC
+2026-08-04 14:18:39 [INFO   ] Skip already processed Dice employer: Yoh - A Day & Zimmerman Company
+2026-08-04 14:18:39 [INFO   ] Skip already processed Dice employer: Zuplon
+2026-08-04 14:18:39 [INFO   ] Skip already processed Dice employer: StackNexus Inc.
+2026-08-04 14:18:39 [INFO   ] Dice employer (listing): Silverlink Technologies LLC
+2026-08-04 14:18:39 [INFO   ] Skip already processed Dice employer: TekLeaders, Inc
+2026-08-04 14:18:39 [INFO   ] Dice employer (listing): Tri-Force Consulting Services Inc
+2026-08-04 14:18:39 [INFO   ] Dice employer (listing): NuWare Tech Corp
+2026-08-04 14:18:39 [INFO   ] Dice employer (listing): Hire Tech Services
+2026-08-04 14:18:39 [INFO   ] Skip already processed Dice employer: Infinite Computer Solutions (ICS)
+2026-08-04 14:18:39 [INFO   ] Dice employer (listing): McGraw Hill
+2026-08-04 14:18:39 [INFO   ]   Opening 30 job detail page(s) for employer names...
+2026-08-04 14:18:59 [INFO   ] Skip already processed Dice employer: Application Management Services LLC
+2026-08-04 14:20:00 [DEBUG  ] Job detail scrape failed https://www.dice.com/job-detail/71eacbc6-01cb-48b7-8548-8dc7d62571cc: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "https://www.dice.com/job-detail/71eacbc6-01cb-48b7-8548-8dc7d62571cc", waiting until "domcontentloaded"
+
+2026-08-04 14:20:32 [INFO   ] Skip already processed Dice employer: Software Guidance & Assistance
+2026-08-04 14:20:39 [INFO   ] Skip already processed Dice employer: Apex Systems
+2026-08-04 14:22:05 [DEBUG  ] Job detail scrape failed https://www.dice.com/job-detail/bb665829-9d65-4083-a467-cb81ddd08115: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "https://www.dice.com/job-detail/bb665829-9d65-4083-a467-cb81ddd08115", waiting until "domcontentloaded"
+
+2026-08-04 14:22:26 [INFO   ] Skip already processed Dice employer: Virtual Networx
+2026-08-04 14:23:11 [DEBUG  ] Job detail scrape failed https://www.dice.com/job-detail/76fc98eb-0ffd-4726-bf1d-68b795453fa0: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "https://www.dice.com/job-detail/76fc98eb-0ffd-4726-bf1d-68b795453fa0", waiting until "domcontentloaded"
+
+2026-08-04 14:23:47 [INFO   ] Skip already processed Dice employer: Apex Systems
+2026-08-04 14:24:14 [INFO   ] Skip already processed Dice employer: Application Management Services LLC
+2026-08-04 14:24:18 [INFO   ] Skip already processed Dice employer: CogniSoft Technologies
+2026-08-04 14:24:27 [INFO   ] Skip already processed Dice employer: Application Management Services LLC
+2026-08-04 14:24:36 [INFO   ] Skip already processed Dice employer: Application Management Services LLC
+2026-08-04 14:24:50 [INFO   ] Skip already processed Dice employer: Reliable Software Resources
+2026-08-04 14:25:16 [INFO   ] Skip already processed Dice employer: Yoh - A Day & Zimmerman Company
+2026-08-04 14:25:41 [INFO   ] Skip already processed Dice employer: Zuplon
+2026-08-04 14:26:26 [DEBUG  ] Job detail scrape failed https://www.dice.com/job-detail/8ffbbefa-ba62-4679-a861-aa30171e097a: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "https://www.dice.com/job-detail/8ffbbefa-ba62-4679-a861-aa30171e097a", waiting until "domcontentloaded"
+
+2026-08-04 14:26:46 [INFO   ] Skip already processed Dice employer: StackNexus Inc.
+2026-08-04 14:27:24 [INFO   ] Skip already processed Dice employer: TekLeaders, Inc
+2026-08-04 14:27:56 [INFO   ] Dice jobs page 4 — https://www.dice.com/jobs?q=business+analyst&location=New+York&countryCode=US&radius=30&radiusUnit=mi&pageSize=20&page=4
+2026-08-04 14:28:42 [INFO   ] Dice employer (listing): GreyCell Labs, Inc
+2026-08-04 14:28:42 [INFO   ] Dice employer (listing): Tri-Force Consulting Services Inc
+2026-08-04 14:28:42 [INFO   ] Dice employer (listing): Spectra Group
+2026-08-04 14:28:42 [INFO   ] === Employer: Randstad Digital ===
+2026-08-04 14:28:42 [INFO   ] Google search: Randstad Digital USA staffing
+2026-08-04 14:28:43 [WARNING] Google search page has encountered a CAPTCHA. Skipping search query.
+2026-08-04 14:28:43 [INFO   ]   No website found via Google.
+2026-08-04 14:28:44 [INFO   ] === Employer: Smartwork IT Services ===
+2026-08-04 14:28:44 [INFO   ] Google search: Smartwork IT Services USA staffing
+2026-08-04 14:28:48 [INFO   ]   Found 6 unique result(s).
+2026-08-04 14:28:48 [INFO   ]   Website: SWITS Digital (https://www.smartworkitservices.com/)
+2026-08-04 14:28:50 [INFO   ]   Email found: sales@smartworkitservices.com
+2026-08-04 14:28:50 [INFO   ] === Employer: MDMS Recruiting ===
+2026-08-04 14:28:50 [INFO   ] Google search: MDMS Recruiting USA staffing
+2026-08-04 14:28:54 [INFO   ]   Found 6 unique result(s).
+2026-08-04 14:28:54 [INFO   ]   Website: MDMS Recruiting: Staffing Firm (https://mdmsrecruiting.com/)
+2026-08-04 14:29:11 [INFO   ]   Email found: info@mdmsrecruiting.com
+2026-08-04 14:29:12 [INFO   ] === Employer: ION Group ===
+2026-08-04 14:29:12 [INFO   ] Google search: ION Group USA staffing
+2026-08-04 14:29:15 [INFO   ]   Found 5 unique result(s).
+2026-08-04 14:29:15 [INFO   ]   Website: Career (https://iongroup.com/careers/)
+2026-08-04 14:29:17 [WARNING] CAPTCHA page detected on company homepage: https://iongroup.com/careers/
+2026-08-04 14:29:17 [INFO   ]   No email found (captcha_detected).
+2026-08-04 14:29:17 [INFO   ] === Employer: Russell, Tobin & Associates ===
+2026-08-04 14:29:17 [INFO   ] Google search: Russell, Tobin & Associates USA staffing
+2026-08-04 14:29:21 [INFO   ]   Found 4 unique result(s).
+2026-08-04 14:29:21 [INFO   ]   Website: Russell Tobin (https://russelltobin.com/)
+2026-08-04 14:30:37 [INFO   ]   No email found (at_symbol_but_no_valid_email).
+2026-08-04 14:30:38 [INFO   ] === Employer: AS TRADE LLC ===
+2026-08-04 14:30:38 [INFO   ] Google search: AS TRADE LLC USA staffing
+2026-08-04 14:30:41 [INFO   ]   Found 6 unique result(s).
+2026-08-04 14:30:41 [INFO   ]   Website: USA Staffing Services: Nationwide Staffing & Workforce ... (https://www.usastaffingservices.com/)
+2026-08-04 14:30:53 [INFO   ]   Email found: sales@usastaffingservices.com
+2026-08-04 14:30:53 [INFO   ] === Employer: Aventine software ===
+2026-08-04 14:30:53 [INFO   ] Google search: Aventine software USA staffing
+2026-08-04 14:30:57 [INFO   ]   Found 5 unique result(s).
+2026-08-04 14:30:57 [INFO   ]   Website: AVENTINE SOFTWARES (https://aventinesoftware.com/)
+2026-08-04 14:31:49 [INFO   ]   Email found: contact@aventinesoftware.com
+2026-08-04 14:31:49 [INFO   ] === Employer: RAKS Group LLC ===
+2026-08-04 14:31:49 [INFO   ] Google search: RAKS Group LLC USA staffing
+2026-08-04 14:31:53 [INFO   ]   Found 5 unique result(s).
+2026-08-04 14:31:53 [INFO   ]   Website: Raks Group (https://www.raksgroup.net/)
+2026-08-04 14:31:56 [WARNING] CAPTCHA page detected on company homepage: https://www.raksgroup.net/
+2026-08-04 14:31:56 [INFO   ]   No email found (captcha_detected).
+2026-08-04 14:31:56 [INFO   ] === Employer: Scalable Systems ===
+2026-08-04 14:31:56 [INFO   ] Google search: Scalable Systems USA staffing
+2026-08-04 14:32:01 [INFO   ]   Found 5 unique result(s).
+2026-08-04 14:32:01 [INFO   ]   Website: Scalable Systems (https://scalable-systems.com/)
+2026-08-04 14:32:05 [WARNING] CAPTCHA page detected on company homepage: https://scalable-systems.com/
+2026-08-04 14:32:05 [INFO   ]   No email found (captcha_detected).
+2026-08-04 14:32:05 [INFO   ] === Employer: Neotecra, Inc ===
+2026-08-04 14:32:05 [INFO   ] Google search: Neotecra, Inc USA staffing
+2026-08-04 14:32:09 [INFO   ]   Found 3 unique result(s).
+2026-08-04 14:32:09 [INFO   ]   Website: Neotecra (https://neotecra.com/)
+2026-08-04 14:32:24 [INFO   ]   Email found: info@neotecra.com
+2026-08-04 14:32:24 [INFO   ] === Employer: Code Beacons Inc ===
+2026-08-04 14:32:24 [INFO   ] Google search: Code Beacons Inc USA staffing
+2026-08-04 14:32:28 [INFO   ]   Found 5 unique result(s).
+2026-08-04 14:32:28 [INFO   ]   Website: Code Beacons (https://www.codebeacons.com/)
+2026-08-04 14:32:36 [INFO   ]   Email found: hr@codebeacons.com
+2026-08-04 14:32:36 [INFO   ] === Employer: Zen & Art ===
+2026-08-04 14:32:36 [INFO   ] Google search: Zen & Art USA staffing
+2026-08-04 14:32:40 [INFO   ]   Found 7 unique result(s).
+2026-08-04 14:32:40 [INFO   ]   Website: Zen And Art (https://zenart.com/)
+2026-08-04 14:32:51 [INFO   ]   No email found (at_symbol_but_no_valid_email).
+2026-08-04 14:32:51 [INFO   ] === Employer: Techaffinity Consulting ===
+2026-08-04 14:32:51 [INFO   ] Google search: Techaffinity Consulting USA staffing
+2026-08-04 14:32:55 [INFO   ]   Found 5 unique result(s).
+2026-08-04 14:32:55 [INFO   ]   Website: Tech & IT Staffing Solutions (https://www.taffinc.com/it-staffing.html)
+2026-08-04 14:33:20 [INFO   ]   Email found: info@taffinc.com
+2026-08-04 14:33:20 [INFO   ] === Employer: Ekman Associates, Inc. ===
+2026-08-04 14:33:20 [INFO   ] Google search: Ekman Associates, Inc. USA staffing
+2026-08-04 14:33:24 [INFO   ]   Found 6 unique result(s).
+2026-08-04 14:33:24 [INFO   ]   Website: Home (https://www.ekmanassociates.com/)
+2026-08-04 14:33:36 [INFO   ]   Email found: info@ekmaninc.com
+2026-08-04 14:33:37 [INFO   ] === Employer: Inherent Technologies ===
+2026-08-04 14:33:37 [INFO   ] Google search: Inherent Technologies USA staffing
+2026-08-04 14:33:40 [INFO   ]   Found 7 unique result(s).
+2026-08-04 14:33:41 [INFO   ]   Website: Inherent Technologies Careers and Employment (https://www.indeed.com/cmp/Inherent-Technologies)
+2026-08-04 14:33:41 [WARNING] CAPTCHA page detected on company homepage: https://www.indeed.com/cmp/Inherent-Technologies
+2026-08-04 14:33:41 [INFO   ]   No email found (captcha_detected).
+2026-08-04 14:33:41 [INFO   ] === Employer: Randstad Digital ===
+2026-08-04 14:33:41 [INFO   ] Google search: Randstad Digital USA staffing
+2026-08-04 14:33:45 [INFO   ]   Found 4 unique result(s).
+2026-08-04 14:33:45 [INFO   ]   Website domain already in database: randstadusa.com
+2026-08-04 14:33:45 [INFO   ]   Website: Randstad USA: Temp & Staffing Agency for Job Seekers ... (https://www.randstadusa.com/)
+2026-08-04 14:33:56 [WARNING] CAPTCHA page detected on company contact page: https://www.randstadusa.com/get-in-touch/
+2026-08-04 14:33:56 [INFO   ]   No email found (captcha_detected).
+2026-08-04 14:33:56 [INFO   ] === Employer: Inherent Technologies ===
+2026-08-04 14:33:56 [INFO   ] Google search: Inherent Technologies USA staffing
+2026-08-04 14:34:00 [INFO   ]   Found 7 unique result(s).
+2026-08-04 14:34:00 [INFO   ]   Website domain already in database: indeed.com
+2026-08-04 14:34:00 [INFO   ]   Website: Inherent Technologies Careers and Employment (https://www.indeed.com/cmp/Inherent-Technologies)
+2026-08-04 14:34:00 [WARNING] CAPTCHA page detected on company homepage: https://www.indeed.com/cmp/Inherent-Technologies
+2026-08-04 14:34:00 [INFO   ]   No email found (captcha_detected).
+2026-08-04 14:34:00 [INFO   ] === Employer: Talent Software Services, Inc ===
+2026-08-04 14:34:00 [INFO   ] Google search: Talent Software Services, Inc USA staffing
+2026-08-04 14:34:05 [INFO   ]   Found 4 unique result(s).
+2026-08-04 14:34:05 [INFO   ]   Website: Talent Staffing Services Talent Staffing Services (https://talentstaffingservices.com/)
+2026-08-04 14:34:10 [INFO   ]   No email found (no_at_symbol_on_page).
+2026-08-04 14:34:10 [INFO   ] === Employer: Aventine software ===
+2026-08-04 14:34:10 [INFO   ] Google search: Aventine software USA staffing
+2026-08-04 14:34:14 [INFO   ]   Found 5 unique result(s).
+2026-08-04 14:34:14 [INFO   ]   Website domain already in database: aventinesoftware.com
+2026-08-04 14:34:14 [INFO   ]   Email already on file for this domain — skipping scrape.
+2026-08-04 14:34:14 [INFO   ] === Employer: Wise Equation Solutions Inc. ===
+2026-08-04 14:34:14 [INFO   ] Google search: Wise Equation Solutions Inc. USA staffing
+2026-08-04 14:34:18 [INFO   ]   Found 4 unique result(s).
+2026-08-04 14:34:19 [INFO   ]   Website: Wise Equation Solutions (https://wiseq.net/)
+2026-08-04 14:34:27 [INFO   ]   Email found: info@wiseq.net
+2026-08-04 14:34:27 [INFO   ] === Employer: TechWish ===
+2026-08-04 14:34:27 [INFO   ] Google search: TechWish USA staffing
+2026-08-04 14:34:31 [INFO   ]   Found 4 unique result(s).
+2026-08-04 14:34:32 [INFO   ]   Website: TechWish: Enterprise AI & Digital Transformation Consulting (https://www.techwish.com/)
+2026-08-04 14:34:46 [INFO   ]   Email found: info@techwish.com
+2026-08-04 14:34:46 [INFO   ] === Employer: Prabhav Services Inc ===
+2026-08-04 14:34:46 [INFO   ] Google search: Prabhav Services Inc USA staffing
+2026-08-04 14:34:50 [INFO   ]   Found 2 unique result(s).
+2026-08-04 14:34:50 [INFO   ]   Website: Prabhav Online (https://prabhavonline.com/)
+2026-08-04 14:34:54 [WARNING] CAPTCHA page detected on company homepage: https://prabhavonline.com/
+2026-08-04 14:34:54 [INFO   ]   No email found (captcha_detected).
+2026-08-04 14:34:54 [INFO   ] === Employer: VISEO ===
+2026-08-04 14:34:54 [INFO   ] Google search: VISEO USA staffing
+2026-08-04 14:34:58 [INFO   ]   Found 5 unique result(s).
+2026-08-04 14:34:58 [INFO   ]   Website: VISEO: Digital transformation services and support (https://www.viseo.com/)
+2026-08-04 14:35:34 [WARNING] CAPTCHA page detected on company contact page: https://asia.viseo.com/contact/
+2026-08-04 14:35:34 [INFO   ]   No email found (captcha_detected).
+2026-08-04 14:35:34 [INFO   ] === Employer: Princeton IT Services ===
+2026-08-04 14:35:34 [INFO   ] Google search: Princeton IT Services USA staffing
+2026-08-04 14:35:39 [INFO   ]   Found 4 unique result(s).
+2026-08-04 14:35:39 [INFO   ]   Website: IT Services & Software Company in NYC (https://princetonits.com/)
+2026-08-04 14:35:43 [INFO   ]   No email found (no_at_symbol_on_page).
+2026-08-04 14:35:43 [INFO   ] === Employer: Smartwork IT Services ===
+2026-08-04 14:35:43 [INFO   ] Google search: Smartwork IT Services USA staffing
+2026-08-04 14:35:47 [INFO   ]   Found 6 unique result(s).
+2026-08-04 14:35:47 [INFO   ]   Website domain already in database: smartworkitservices.com
+2026-08-04 14:35:47 [INFO   ]   Email already on file for this domain — skipping scrape.
+2026-08-04 14:35:47 [INFO   ] === Employer: Cantor Fitzgerald Securities ===
+2026-08-04 14:35:47 [INFO   ] Google search: Cantor Fitzgerald Securities USA staffing
+2026-08-04 14:35:51 [INFO   ]   Found 3 unique result(s).
+2026-08-04 14:35:51 [INFO   ]   Website: Careers (https://www.cantor.com/careers/)
+2026-08-04 14:35:53 [WARNING] CAPTCHA page detected on company homepage: https://www.cantor.com/careers/
+2026-08-04 14:35:53 [INFO   ]   No email found (captcha_detected).
+2026-08-04 14:35:54 [INFO   ] === Employer: Ace Technologies, Inc. ===
+2026-08-04 14:35:54 [INFO   ] Google search: Ace Technologies, Inc. USA staffing
+2026-08-04 14:35:58 [INFO   ]   Found 5 unique result(s).
+2026-08-04 14:35:58 [INFO   ]   Website: Ace Technologies: Top IT Staffing Company near San Jose (https://acetechnologies.com/)
+2026-08-04 14:36:01 [WARNING] CAPTCHA page detected on company homepage: https://acetechnologies.com/
+2026-08-04 14:36:01 [INFO   ]   No email found (captcha_detected).
+2026-08-04 14:36:01 [INFO   ] === Employer: Apex 2000 ===
+2026-08-04 14:36:01 [INFO   ] Google search: Apex 2000 USA staffing
+2026-08-04 14:36:05 [INFO   ]   Found 4 unique result(s).
+2026-08-04 14:36:05 [INFO   ]   Website: APEX 2000 Inc (https://www.apex-2000.com/)
+2026-08-04 14:36:13 [WARNING] CAPTCHA page detected on company contact page: https://www.apex-2000.com/contact/
+2026-08-04 14:36:13 [INFO   ]   No email found (captcha_detected).
+2026-08-04 14:36:13 [INFO   ] === Employer: Cantor Fitzgerald Securities ===
+2026-08-04 14:36:13 [INFO   ] Google search: Cantor Fitzgerald Securities USA staffing
+2026-08-04 14:36:16 [INFO   ]   Found 3 unique result(s).
+2026-08-04 14:36:16 [INFO   ]   Website domain already in database: cantor.com
+2026-08-04 14:36:16 [INFO   ]   Website: Careers (https://www.cantor.com/careers/)
+2026-08-04 14:36:17 [WARNING] CAPTCHA page detected on company homepage: https://www.cantor.com/careers/
+2026-08-04 14:36:17 [INFO   ]   No email found (captcha_detected).
+2026-08-04 14:36:17 [INFO   ] === Employer: GreyCell Labs, Inc ===
+2026-08-04 14:36:17 [INFO   ] Google search: GreyCell Labs, Inc USA staffing
+2026-08-04 14:36:21 [INFO   ]   Found 5 unique result(s).
+2026-08-04 14:36:21 [INFO   ]   Website: Career (https://greylabs.com/career/)
+2026-08-04 14:36:22 [WARNING] CAPTCHA page detected on company homepage: https://greylabs.com/career/
+2026-08-04 14:36:22 [INFO   ]   No email found (captcha_detected).
+2026-08-04 14:36:22 [INFO   ] === Employer: Michael Page ===
+2026-08-04 14:36:22 [INFO   ] Google search: Michael Page USA staffing
+2026-08-04 14:36:26 [INFO   ]   Found 2 unique result(s).
+2026-08-04 14:36:26 [INFO   ]   Website: Michael Page: Employment Agency (https://www.michaelpage.com/)
+2026-08-04 14:36:52 [INFO   ]   No email found (at_symbol_but_no_valid_email).
+2026-08-04 14:36:53 [INFO   ] === Employer: Tek Inspirations LLC ===
+2026-08-04 14:36:53 [INFO   ] Google search: Tek Inspirations LLC USA staffing
+2026-08-04 14:36:57 [INFO   ]   Found 3 unique result(s).
+2026-08-04 14:36:57 [INFO   ]   Website domain already in database: tekinspirations.com
+2026-08-04 14:36:57 [INFO   ]   Email already on file for this domain — skipping scrape.
+2026-08-04 14:36:57 [INFO   ] === Employer: Yale University ===
+2026-08-04 14:36:57 [INFO   ] Google search: Yale University USA staffing
+2026-08-04 14:37:01 [INFO   ]   Found 6 unique result(s).
+2026-08-04 14:37:01 [INFO   ]   Website: Yale Temporary Staffing Services (YTSS) (https://your.yale.edu/working-at-yale/manager-toolkit/recruit-and-hire/temporary-staffing/yale-temporary-staffing)
+2026-08-04 14:37:05 [INFO   ]   Email found: kristen.maloney@yale.edu
+2026-08-04 14:37:05 [INFO   ] === Employer: Epic Systems, Inc, ===
+2026-08-04 14:37:05 [INFO   ] Google search: Epic Systems, Inc, USA staffing
+2026-08-04 14:37:09 [INFO   ]   Found 5 unique result(s).
+2026-08-04 14:37:09 [INFO   ]   Website: Epic Careers (https://careers.epic.com/)
+2026-08-04 14:37:23 [INFO   ]   Email found: careers@epic.com
+2026-08-04 14:37:23 [INFO   ] === Employer: Brookfield Asset Management, Inc. ===
+2026-08-04 14:37:23 [INFO   ] Google search: Brookfield Asset Management, Inc. USA staffing
+2026-08-04 14:37:27 [INFO   ]   Found 6 unique result(s).
+2026-08-04 14:37:27 [INFO   ]   Website: Career Opportunities (https://www.brookfield.com/careers/career-opportunities)
+2026-08-04 14:38:20 [INFO   ]   No email found (at_symbol_but_no_valid_email).
+2026-08-04 14:38:20 [INFO   ] === Employer: Trigyn Technologies, Inc. ===
+2026-08-04 14:38:20 [INFO   ] Google search: Trigyn Technologies, Inc. USA staffing
+2026-08-04 14:38:24 [INFO   ]   Found 6 unique result(s).
+2026-08-04 14:38:24 [INFO   ]   Website: Staffing & Consulting Services (https://www.trigyn.com/services/staffing-and-consulting-services)
+2026-08-04 14:39:03 [INFO   ]   No email found (at_symbol_but_no_valid_email).
+2026-08-04 14:39:03 [INFO   ] === Employer: Dow Jones & Company ===
+2026-08-04 14:39:03 [INFO   ] Google search: Dow Jones & Company USA staffing
+2026-08-04 14:39:07 [INFO   ]   Found 5 unique result(s).
+2026-08-04 14:39:07 [INFO   ]   Website: Careers (https://www.dowjones.com/company/careers/)
+2026-08-04 14:39:25 [INFO   ]   Email found: service@dowjones.com
+2026-08-04 14:39:25 [INFO   ]   Email found: support@wsj.com
+2026-08-04 14:39:25 [INFO   ]   Email found: support@barrons.com
+2026-08-04 14:39:25 [INFO   ]   Email found: support@marketwatch.com
+2026-08-04 14:39:26 [INFO   ]   Email found: customerservices@fnlondon.com
+2026-08-04 14:39:26 [INFO   ]   Email found: customerservices@penews.com
+2026-08-04 14:39:26 [INFO   ]   Email found: t.sanfilippo@dowjones.com
+2026-08-04 14:39:26 [INFO   ]   Email found: conferencesales@dowjones.com
+2026-08-04 14:39:26 [INFO   ] === Employer: Jefferies ===
+2026-08-04 14:39:26 [INFO   ] Google search: Jefferies USA staffing
+2026-08-04 14:39:30 [INFO   ]   Found 3 unique result(s).
+2026-08-04 14:39:30 [INFO   ]   Website: Careers at Jefferies (https://www.jefferies.com/careers/)
+2026-08-04 14:39:40 [INFO   ]   Email found: jdoe@jefferies.com
+2026-08-04 14:39:40 [INFO   ] === Employer: CRISIL ===
+2026-08-04 14:39:40 [INFO   ] Google search: CRISIL USA staffing
+2026-08-04 14:39:44 [INFO   ]   Found 4 unique result(s).
+2026-08-04 14:39:44 [INFO   ]   Website: Careers (https://www.crisil.com/en/home/careers.html)
+2026-08-04 14:39:47 [WARNING] CAPTCHA page detected on company homepage: https://www.crisil.com/en/home/careers.html
+2026-08-04 14:39:47 [INFO   ]   No email found (captcha_detected).
+2026-08-04 14:39:47 [INFO   ] === Employer: Neuberger Berman Group LLC ===
+2026-08-04 14:39:47 [INFO   ] Google search: Neuberger Berman Group LLC USA staffing
+2026-08-04 14:39:51 [INFO   ]   Found 4 unique result(s).
+2026-08-04 14:39:51 [INFO   ]   Website: Neuberger Berman (https://www.nb.com/)
+2026-08-04 14:39:54 [WARNING] CAPTCHA page detected on company homepage: https://www.nb.com/
+2026-08-04 14:39:54 [INFO   ]   No email found (captcha_detected).
+2026-08-04 14:39:54 [INFO   ] === Employer: Silverlink Technologies LLC ===
+2026-08-04 14:39:54 [INFO   ] Google search: Silverlink Technologies LLC USA staffing
+2026-08-04 14:39:58 [INFO   ]   Found 5 unique result(s).
+2026-08-04 14:39:58 [INFO   ]   Website: About Us (https://silverlinktechnologies.com/about/)
+2026-08-04 14:40:01 [WARNING] CAPTCHA page detected on company homepage: https://silverlinktechnologies.com/about/
+2026-08-04 14:40:01 [INFO   ]   No email found (captcha_detected).
+2026-08-04 14:40:01 [INFO   ] === Employer: Tri-Force Consulting Services Inc ===
+2026-08-04 14:40:01 [INFO   ] Google search: Tri-Force Consulting Services Inc USA staffing
+2026-08-04 14:40:05 [INFO   ]   Found 5 unique result(s).
+2026-08-04 14:40:05 [INFO   ]   Website: Tri-Force Consulting Service Inc. (https://triforce-inc.com/)
+2026-08-04 14:40:15 [WARNING] CAPTCHA page detected on company homepage: https://triforce-inc.com/
+2026-08-04 14:40:15 [INFO   ]   No email found (captcha_detected).
+2026-08-04 14:40:15 [INFO   ] === Employer: NuWare Tech Corp ===
+2026-08-04 14:40:15 [INFO   ] Google search: NuWare Tech Corp USA staffing
+2026-08-04 14:40:19 [INFO   ]   Found 5 unique result(s).
+2026-08-04 14:40:19 [INFO   ]   Website: NuWare (https://www.nuware.com/)
+2026-08-04 14:40:20 [WARNING] CAPTCHA page detected on company homepage: https://www.nuware.com/
+2026-08-04 14:40:20 [INFO   ]   No email found (captcha_detected).
+2026-08-04 14:40:21 [INFO   ] === Employer: Hire Tech Services ===
+2026-08-04 14:40:21 [INFO   ] Google search: Hire Tech Services USA staffing
+2026-08-04 14:40:24 [INFO   ]   Found 6 unique result(s).
+2026-08-04 14:40:24 [INFO   ]   Website: HTS (https://hiretechservices.com/)
+2026-08-04 14:40:32 [INFO   ]   Email found: hr@hiretechservices.com
+2026-08-04 14:40:32 [INFO   ] === Employer: McGraw Hill ===
+2026-08-04 14:40:32 [INFO   ] Google search: McGraw Hill USA staffing
+2026-08-04 14:40:36 [INFO   ]   Found 6 unique result(s).
+2026-08-04 14:40:36 [INFO   ]   Website: McGraw Hill Careers (https://careers.mheducation.com/)
+2026-08-04 14:40:40 [WARNING] CAPTCHA page detected on company homepage: https://careers.mheducation.com/
+2026-08-04 14:40:40 [INFO   ]   No email found (captcha_detected).
+2026-08-04 14:40:41 [INFO   ] === Employer: GreyCell Labs, Inc ===
+2026-08-04 14:40:41 [INFO   ] Google search: GreyCell Labs, Inc USA staffing
+2026-08-04 14:40:44 [INFO   ]   Found 5 unique result(s).
+2026-08-04 14:40:44 [INFO   ]   Website domain already in database: greylabs.com
+2026-08-04 14:40:45 [INFO   ]   Website: Career (https://greylabs.com/career/)
+2026-08-04 14:40:46 [WARNING] CAPTCHA page detected on company homepage: https://greylabs.com/career/
+2026-08-04 14:40:46 [INFO   ]   No email found (captcha_detected).
+2026-08-04 14:40:46 [INFO   ] === Employer: Tri-Force Consulting Services Inc ===
+2026-08-04 14:40:46 [INFO   ] Google search: Tri-Force Consulting Services Inc USA staffing
+2026-08-04 14:40:49 [INFO   ]   Found 5 unique result(s).
+2026-08-04 14:40:49 [INFO   ]   Website domain already in database: triforce-inc.com
+2026-08-04 14:40:50 [INFO   ]   Website: Tri-Force Consulting Service Inc. (https://triforce-inc.com/)
+2026-08-04 14:40:55 [WARNING] CAPTCHA page detected on company homepage: https://triforce-inc.com/
+2026-08-04 14:40:55 [INFO   ]   No email found (captcha_detected).
+2026-08-04 14:40:55 [INFO   ] === Employer: Spectra Group ===
+2026-08-04 14:40:55 [INFO   ] Google search: Spectra Group USA staffing
+2026-08-04 14:40:59 [INFO   ]   Found 6 unique result(s).
+2026-08-04 14:40:59 [INFO   ]   Website: Welcome to Spectra Group (https://www.spectragrp.com/)
+2026-08-04 14:41:28 [INFO   ]   Email found: info@spectragrp.com
+2026-08-04 14:41:29 [INFO   ] Dice scrape complete: 48 processed, 16 with email, 28 no email, 1 no website.
+2026-08-04 14:41:29 [INFO   ] Dice scrape complete: {'employers_target': 48, 'employers_collected': 48, 'processed': 48, 'found_email': 16, 'no_email': 28, 'no_website': 1, 'browser_used': 'chrome', 'outcomes': [{'employer': 'Randstad Digital', 'status': 'no_website', 'website': '', 'domain': '', 'emails': []}, {'employer': 'Smartwork IT Services', 'status': 'found', 'website': 'https://www.smartworkitservices.com/', 'domain': 'smartworkitservices.com', 'emails': ['sales@smartworkitservices.com']}, {'employer': 'MDMS Recruiting', 'status': 'found', 'website': 'https://mdmsrecruiting.com/', 'domain': 'mdmsrecruiting.com', 'emails': ['info@mdmsrecruiting.com']}, {'employer': 'ION Group', 'status': 'no_email', 'website': 'https://iongroup.com/careers/', 'domain': 'iongroup.com', 'emails': []}, {'employer': 'Russell, Tobin & Associates', 'status': 'no_email', 'website': 'https://russelltobin.com/', 'domain': 'russelltobin.com', 'emails': []}, {'employer': 'AS TRADE LLC', 'status': 'found', 'website': 'https://www.usastaffingservices.com/', 'domain': 'usastaffingservices.com', 'emails': ['sales@usastaffingservices.com']}, {'employer': 'Aventine software', 'status': 'found', 'website': 'https://aventinesoftware.com/', 'domain': 'aventinesoftware.com', 'emails': ['contact@aventinesoftware.com']}, {'employer': 'RAKS Group LLC', 'status': 'no_email', 'website': 'https://www.raksgroup.net/', 'domain': 'raksgroup.net', 'emails': []}, {'employer': 'Scalable Systems', 'status': 'no_email', 'website': 'https://scalable-systems.com/', 'domain': 'scalable-systems.com', 'emails': []}, {'employer': 'Neotecra, Inc', 'status': 'found', 'website': 'https://neotecra.com/', 'domain': 'neotecra.com', 'emails': ['info@neotecra.com']}, {'employer': 'Code Beacons Inc', 'status': 'found', 'website': 'https://www.codebeacons.com/', 'domain': 'codebeacons.com', 'emails': ['hr@codebeacons.com']}, {'employer': 'Zen & Art', 'status': 'no_email', 'website': 'https://zenart.com/', 'domain': 'zenart.com', 'emails': []}, {'employer': 'Techaffinity Consulting', 'status': 'found', 'website': 'https://www.taffinc.com/it-staffing.html', 'domain': 'taffinc.com', 'emails': ['info@taffinc.com']}, {'employer': 'Ekman Associates, Inc.', 'status': 'found', 'website': 'https://www.ekmanassociates.com/', 'domain': 'ekmanassociates.com', 'emails': ['info@ekmaninc.com']}, {'employer': 'Inherent Technologies', 'status': 'no_email', 'website': 'https://www.indeed.com/cmp/Inherent-Technologies', 'domain': 'indeed.com', 'emails': []}, {'employer': 'Randstad Digital', 'status': 'no_email', 'website': 'https://www.randstadusa.com/', 'domain': 'randstadusa.com', 'emails': []}, {'employer': 'Inherent Technologies', 'status': 'no_email', 'website': 'https://www.indeed.com/cmp/Inherent-Technologies', 'domain': 'indeed.com', 'emails': []}, {'employer': 'Talent Software Services, Inc', 'status': 'no_email', 'website': 'https://talentstaffingservices.com/', 'domain': 'talentstaffingservices.com', 'emails': []}, {'employer': 'Aventine software', 'status': 'already_known', 'website': 'https://aventinesoftware.com/', 'domain': 'aventinesoftware.com', 'emails': []}, {'employer': 'Wise Equation Solutions Inc.', 'status': 'found', 'website': 'https://wiseq.net/', 'domain': 'wiseq.net', 'emails': ['info@wiseq.net']}, {'employer': 'TechWish', 'status': 'found', 'website': 'https://www.techwish.com/', 'domain': 'techwish.com', 'emails': ['info@techwish.com']}, {'employer': 'Prabhav Services Inc', 'status': 'no_email', 'website': 'https://prabhavonline.com/', 'domain': 'prabhavonline.com', 'emails': []}, {'employer': 'VISEO', 'status': 'no_email', 'website': 'https://www.viseo.com/', 'domain': 'viseo.com', 'emails': []}, {'employer': 'Princeton IT Services', 'status': 'no_email', 'website': 'https://princetonits.com/', 'domain': 'princetonits.com', 'emails': []}, {'employer': 'Smartwork IT Services', 'status': 'already_known', 'website': 'https://www.smartworkitservices.com/', 'domain': 'smartworkitservices.com', 'emails': []}, {'employer': 'Cantor Fitzgerald Securities', 'status': 'no_email', 'website': 'https://www.cantor.com/careers/', 'domain': 'cantor.com', 'emails': []}, {'employer': 'Ace Technologies, Inc.', 'status': 'no_email', 'website': 'https://acetechnologies.com/', 'domain': 'acetechnologies.com', 'emails': []}, {'employer': 'Apex 2000', 'status': 'no_email', 'website': 'https://www.apex-2000.com/', 'domain': 'apex-2000.com', 'emails': []}, {'employer': 'Cantor Fitzgerald Securities', 'status': 'no_email', 'website': 'https://www.cantor.com/careers/', 'domain': 'cantor.com', 'emails': []}, {'employer': 'GreyCell Labs, Inc', 'status': 'no_email', 'website': 'https://greylabs.com/career/', 'domain': 'greylabs.com', 'emails': []}, {'employer': 'Michael Page', 'status': 'no_email', 'website': 'https://www.michaelpage.com/', 'domain': 'michaelpage.com', 'emails': []}, {'employer': 'Tek Inspirations LLC', 'status': 'already_known', 'website': 'https://www.tekinspirations.com/', 'domain': 'tekinspirations.com', 'emails': []}, {'employer': 'Yale University', 'status': 'found', 'website': 'https://your.yale.edu/working-at-yale/manager-toolkit/recruit-and-hire/temporary-staffing/yale-temporary-staffing', 'domain': 'your.yale.edu', 'emails': ['kristen.maloney@yale.edu']}, {'employer': 'Epic Systems, Inc,', 'status': 'found', 'website': 'https://careers.epic.com/', 'domain': 'careers.epic.com', 'emails': ['careers@epic.com']}, {'employer': 'Brookfield Asset Management, Inc.', 'status': 'no_email', 'website': 'https://www.brookfield.com/careers/career-opportunities', 'domain': 'brookfield.com', 'emails': []}, {'employer': 'Trigyn Technologies, Inc.', 'status': 'no_email', 'website': 'https://www.trigyn.com/services/staffing-and-consulting-services', 'domain': 'trigyn.com', 'emails': []}, {'employer': 'Dow Jones & Company', 'status': 'found', 'website': 'https://www.dowjones.com/company/careers/', 'domain': 'dowjones.com', 'emails': ['service@dowjones.com', 'support@wsj.com', 'support@barrons.com', 'support@marketwatch.com', 'customerservices@fnlondon.com', 'customerservices@penews.com', 't.sanfilippo@dowjones.com', 'conferencesales@dowjones.com']}, {'employer': 'Jefferies', 'status': 'found', 'website': 'https://www.jefferies.com/careers/', 'domain': 'jefferies.com', 'emails': ['jdoe@jefferies.com']}, {'employer': 'CRISIL', 'status': 'no_email', 'website': 'https://www.crisil.com/en/home/careers.html', 'domain': 'crisil.com', 'emails': []}, {'employer': 'Neuberger Berman Group LLC', 'status': 'no_email', 'website': 'https://www.nb.com/', 'domain': 'nb.com', 'emails': []}, {'employer': 'Silverlink Technologies LLC', 'status': 'no_email', 'website': 'https://silverlinktechnologies.com/about/', 'domain': 'silverlinktechnologies.com', 'emails': []}, {'employer': 'Tri-Force Consulting Services Inc', 'status': 'no_email', 'website': 'https://triforce-inc.com/', 'domain': 'triforce-inc.com', 'emails': []}, {'employer': 'NuWare Tech Corp', 'status': 'no_email', 'website': 'https://www.nuware.com/', 'domain': 'nuware.com', 'emails': []}, {'employer': 'Hire Tech Services', 'status': 'found', 'website': 'https://hiretechservices.com/', 'domain': 'hiretechservices.com', 'emails': ['hr@hiretechservices.com']}, {'employer': 'McGraw Hill', 'status': 'no_email', 'website': 'https://careers.mheducation.com/', 'domain': 'careers.mheducation.com', 'emails': []}, {'employer': 'GreyCell Labs, Inc', 'status': 'no_email', 'website': 'https://greylabs.com/career/', 'domain': 'greylabs.com', 'emails': []}, {'employer': 'Tri-Force Consulting Services Inc', 'status': 'no_email', 'website': 'https://triforce-inc.com/', 'domain': 'triforce-inc.com', 'emails': []}, {'employer': 'Spectra Group', 'status': 'found', 'website': 'https://www.spectragrp.com/', 'domain': 'spectragrp.com', 'emails': ['info@spectragrp.com']}]}
+2026-08-04 14:41:42 [INFO   ] Scrape targets: up to 80 companies, stop early after 72 company(ies) with email
+2026-08-04 14:41:42 [INFO   ] Industry selection: random order on each query pick (distributes across verticals)
+2026-08-04 14:41:43 [INFO   ] Seeded 0 search query(ies) across industry scope.
+2026-08-04 14:41:45 [INFO   ] Using browser: chrome
+2026-08-04 14:41:46 [INFO   ] No more search queries available.
+2026-08-04 14:41:46 [INFO   ] Scrape complete: {'queries_run': 0, 'companies_scraped': 0, 'companies_with_email': 0, 'emails_found': 0, 'email_target': 72, 'max_companies': 80, 'browser_used': 'chrome', 'industry_filter': 'all', 'ensure_industry_scrape': '', 'ensure_industry_scrape_target': 0, 'ensure_industry_with_email': 0, 'dice': {'employers_target': 48, 'employers_collected': 48, 'processed': 48, 'found_email': 16, 'no_email': 28, 'no_website': 1, 'browser_used': 'chrome', 'outcomes': [{'employer': 'Randstad Digital', 'status': 'no_website', 'website': '', 'domain': '', 'emails': []}, {'employer': 'Smartwork IT Services', 'status': 'found', 'website': 'https://www.smartworkitservices.com/', 'domain': 'smartworkitservices.com', 'emails': ['sales@smartworkitservices.com']}, {'employer': 'MDMS Recruiting', 'status': 'found', 'website': 'https://mdmsrecruiting.com/', 'domain': 'mdmsrecruiting.com', 'emails': ['info@mdmsrecruiting.com']}, {'employer': 'ION Group', 'status': 'no_email', 'website': 'https://iongroup.com/careers/', 'domain': 'iongroup.com', 'emails': []}, {'employer': 'Russell, Tobin & Associates', 'status': 'no_email', 'website': 'https://russelltobin.com/', 'domain': 'russelltobin.com', 'emails': []}, {'employer': 'AS TRADE LLC', 'status': 'found', 'website': 'https://www.usastaffingservices.com/', 'domain': 'usastaffingservices.com', 'emails': ['sales@usastaffingservices.com']}, {'employer': 'Aventine software', 'status': 'found', 'website': 'https://aventinesoftware.com/', 'domain': 'aventinesoftware.com', 'emails': ['contact@aventinesoftware.com']}, {'employer': 'RAKS Group LLC', 'status': 'no_email', 'website': 'https://www.raksgroup.net/', 'domain': 'raksgroup.net', 'emails': []}, {'employer': 'Scalable Systems', 'status': 'no_email', 'website': 'https://scalable-systems.com/', 'domain': 'scalable-systems.com', 'emails': []}, {'employer': 'Neotecra, Inc', 'status': 'found', 'website': 'https://neotecra.com/', 'domain': 'neotecra.com', 'emails': ['info@neotecra.com']}, {'employer': 'Code Beacons Inc', 'status': 'found', 'website': 'https://www.codebeacons.com/', 'domain': 'codebeacons.com', 'emails': ['hr@codebeacons.com']}, {'employer': 'Zen & Art', 'status': 'no_email', 'website': 'https://zenart.com/', 'domain': 'zenart.com', 'emails': []}, {'employer': 'Techaffinity Consulting', 'status': 'found', 'website': 'https://www.taffinc.com/it-staffing.html', 'domain': 'taffinc.com', 'emails': ['info@taffinc.com']}, {'employer': 'Ekman Associates, Inc.', 'status': 'found', 'website': 'https://www.ekmanassociates.com/', 'domain': 'ekmanassociates.com', 'emails': ['info@ekmaninc.com']}, {'employer': 'Inherent Technologies', 'status': 'no_email', 'website': 'https://www.indeed.com/cmp/Inherent-Technologies', 'domain': 'indeed.com', 'emails': []}, {'employer': 'Randstad Digital', 'status': 'no_email', 'website': 'https://www.randstadusa.com/', 'domain': 'randstadusa.com', 'emails': []}, {'employer': 'Inherent Technologies', 'status': 'no_email', 'website': 'https://www.indeed.com/cmp/Inherent-Technologies', 'domain': 'indeed.com', 'emails': []}, {'employer': 'Talent Software Services, Inc', 'status': 'no_email', 'website': 'https://talentstaffingservices.com/', 'domain': 'talentstaffingservices.com', 'emails': []}, {'employer': 'Aventine software', 'status': 'already_known', 'website': 'https://aventinesoftware.com/', 'domain': 'aventinesoftware.com', 'emails': []}, {'employer': 'Wise Equation Solutions Inc.', 'status': 'found', 'website': 'https://wiseq.net/', 'domain': 'wiseq.net', 'emails': ['info@wiseq.net']}, {'employer': 'TechWish', 'status': 'found', 'website': 'https://www.techwish.com/', 'domain': 'techwish.com', 'emails': ['info@techwish.com']}, {'employer': 'Prabhav Services Inc', 'status': 'no_email', 'website': 'https://prabhavonline.com/', 'domain': 'prabhavonline.com', 'emails': []}, {'employer': 'VISEO', 'status': 'no_email', 'website': 'https://www.viseo.com/', 'domain': 'viseo.com', 'emails': []}, {'employer': 'Princeton IT Services', 'status': 'no_email', 'website': 'https://princetonits.com/', 'domain': 'princetonits.com', 'emails': []}, {'employer': 'Smartwork IT Services', 'status': 'already_known', 'website': 'https://www.smartworkitservices.com/', 'domain': 'smartworkitservices.com', 'emails': []}, {'employer': 'Cantor Fitzgerald Securities', 'status': 'no_email', 'website': 'https://www.cantor.com/careers/', 'domain': 'cantor.com', 'emails': []}, {'employer': 'Ace Technologies, Inc.', 'status': 'no_email', 'website': 'https://acetechnologies.com/', 'domain': 'acetechnologies.com', 'emails': []}, {'employer': 'Apex 2000', 'status': 'no_email', 'website': 'https://www.apex-2000.com/', 'domain': 'apex-2000.com', 'emails': []}, {'employer': 'Cantor Fitzgerald Securities', 'status': 'no_email', 'website': 'https://www.cantor.com/careers/', 'domain': 'cantor.com', 'emails': []}, {'employer': 'GreyCell Labs, Inc', 'status': 'no_email', 'website': 'https://greylabs.com/career/', 'domain': 'greylabs.com', 'emails': []}, {'employer': 'Michael Page', 'status': 'no_email', 'website': 'https://www.michaelpage.com/', 'domain': 'michaelpage.com', 'emails': []}, {'employer': 'Tek Inspirations LLC', 'status': 'already_known', 'website': 'https://www.tekinspirations.com/', 'domain': 'tekinspirations.com', 'emails': []}, {'employer': 'Yale University', 'status': 'found', 'website': 'https://your.yale.edu/working-at-yale/manager-toolkit/recruit-and-hire/temporary-staffing/yale-temporary-staffing', 'domain': 'your.yale.edu', 'emails': ['kristen.maloney@yale.edu']}, {'employer': 'Epic Systems, Inc,', 'status': 'found', 'website': 'https://careers.epic.com/', 'domain': 'careers.epic.com', 'emails': ['careers@epic.com']}, {'employer': 'Brookfield Asset Management, Inc.', 'status': 'no_email', 'website': 'https://www.brookfield.com/careers/career-opportunities', 'domain': 'brookfield.com', 'emails': []}, {'employer': 'Trigyn Technologies, Inc.', 'status': 'no_email', 'website': 'https://www.trigyn.com/services/staffing-and-consulting-services', 'domain': 'trigyn.com', 'emails': []}, {'employer': 'Dow Jones & Company', 'status': 'found', 'website': 'https://www.dowjones.com/company/careers/', 'domain': 'dowjones.com', 'emails': ['service@dowjones.com', 'support@wsj.com', 'support@barrons.com', 'support@marketwatch.com', 'customerservices@fnlondon.com', 'customerservices@penews.com', 't.sanfilippo@dowjones.com', 'conferencesales@dowjones.com']}, {'employer': 'Jefferies', 'status': 'found', 'website': 'https://www.jefferies.com/careers/', 'domain': 'jefferies.com', 'emails': ['jdoe@jefferies.com']}, {'employer': 'CRISIL', 'status': 'no_email', 'website': 'https://www.crisil.com/en/home/careers.html', 'domain': 'crisil.com', 'emails': []}, {'employer': 'Neuberger Berman Group LLC', 'status': 'no_email', 'website': 'https://www.nb.com/', 'domain': 'nb.com', 'emails': []}, {'employer': 'Silverlink Technologies LLC', 'status': 'no_email', 'website': 'https://silverlinktechnologies.com/about/', 'domain': 'silverlinktechnologies.com', 'emails': []}, {'employer': 'Tri-Force Consulting Services Inc', 'status': 'no_email', 'website': 'https://triforce-inc.com/', 'domain': 'triforce-inc.com', 'emails': []}, {'employer': 'NuWare Tech Corp', 'status': 'no_email', 'website': 'https://www.nuware.com/', 'domain': 'nuware.com', 'emails': []}, {'employer': 'Hire Tech Services', 'status': 'found', 'website': 'https://hiretechservices.com/', 'domain': 'hiretechservices.com', 'emails': ['hr@hiretechservices.com']}, {'employer': 'McGraw Hill', 'status': 'no_email', 'website': 'https://careers.mheducation.com/', 'domain': 'careers.mheducation.com', 'emails': []}, {'employer': 'GreyCell Labs, Inc', 'status': 'no_email', 'website': 'https://greylabs.com/career/', 'domain': 'greylabs.com', 'emails': []}, {'employer': 'Tri-Force Consulting Services Inc', 'status': 'no_email', 'website': 'https://triforce-inc.com/', 'domain': 'triforce-inc.com', 'emails': []}, {'employer': 'Spectra Group', 'status': 'found', 'website': 'https://www.spectragrp.com/', 'domain': 'spectragrp.com', 'emails': ['info@spectragrp.com']}]}}
+2026-08-04 14:41:51 [INFO   ] Send transport: Brevo API (config: /Users/sandeepjain/Downloads/Claudes/StaffingUSA/config/mail_config.json, template: /Users/sandeepjain/Downloads/Claudes/StaffingUSA/templates/staffing_cv.html)
+2026-08-04 14:41:51 [INFO   ] Sending up to 72 email(s) this run (emails_per_run).
+2026-08-04 14:41:52 [INFO   ] Send queue reserves 24/24 slot(s) for Dice-scraped employers.
+2026-08-04 14:41:52 [INFO   ] Send queue reserves 26/24 slot(s) for industry us_it_staffing.
+2026-08-04 14:41:52 [WARNING] Only 0/4 pending german_it_staffing contact(s) in queue.
+2026-08-04 14:41:52 [WARNING] Only 0/4 pending austria_it_staffing contact(s) in queue.
+2026-08-04 14:41:52 [WARNING] Only 0/4 pending poland_it_staffing contact(s) in queue.
+2026-08-04 14:41:52 [WARNING] Only 0/4 pending netherlands_it_staffing contact(s) in queue.
+2026-08-04 14:41:52 [WARNING] Only 0/4 pending united_kingdom_it_staffing contact(s) in queue.
+2026-08-04 14:41:52 [WARNING] Only 0/4 pending sweden_it_staffing contact(s) in queue.
+2026-08-04 14:41:59 [INFO   ] SENT (Brevo) -> info@igeo.com.bo (Vantor) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202608040911.32992372750@smtp-relay.mailin.fr>
+2026-08-04 14:42:06 [INFO   ] SENT (Brevo) -> info@mdmsrecruiting.com (MDMS Recruiting) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202608040912.73481081336@smtp-relay.mailin.fr>
+2026-08-04 14:42:12 [INFO   ] SENT (Brevo) -> info@neotecra.com (Neotecra, Inc) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202608040912.68853778224@smtp-relay.mailin.fr>
+2026-08-04 14:42:18 [INFO   ] SENT (Brevo) -> info@taffinc.com (Techaffinity Consulting) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202608040912.32562418977@smtp-relay.mailin.fr>
+2026-08-04 14:42:24 [INFO   ] SENT (Brevo) -> info@ekmaninc.com (Ekman Associates, Inc.) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202608040912.31381073162@smtp-relay.mailin.fr>
+2026-08-04 14:42:31 [INFO   ] SENT (Brevo) -> info@wiseq.net (Wise Equation Solutions Inc.) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202608040912.88987491285@smtp-relay.mailin.fr>
+2026-08-04 14:42:37 [INFO   ] SENT (Brevo) -> info@techwish.com (TechWish) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202608040912.76119147598@smtp-relay.mailin.fr>
+2026-08-04 14:42:44 [INFO   ] SENT (Brevo) -> info@spectragrp.com (Spectra Group) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202608040912.85582461228@smtp-relay.mailin.fr>
+2026-08-04 14:42:50 [INFO   ] SENT (Brevo) -> contact@aventinesoftware.com (Aventine software) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202608040912.48841286220@smtp-relay.mailin.fr>
+2026-08-04 14:42:57 [INFO   ] SENT (Brevo) -> support@wsj.com (Dow Jones & Company) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202608040912.62189629650@smtp-relay.mailin.fr>
+2026-08-04 14:43:03 [INFO   ] SENT (Brevo) -> sales@fynbosys.com (Fynbosys Inc) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202608040913.32914123154@smtp-relay.mailin.fr>
+2026-08-04 14:43:10 [INFO   ] SENT (Brevo) -> sales@smartworkitservices.com (Smartwork IT Services) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202608040913.18173747796@smtp-relay.mailin.fr>
+2026-08-04 14:43:16 [INFO   ] SENT (Brevo) -> sales@usastaffingservices.com (AS TRADE LLC) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202608040913.58237189926@smtp-relay.mailin.fr>
+2026-08-04 14:43:22 [INFO   ] SENT (Brevo) -> tevans@stokesauto.com (Honda Cars of Aiken) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202608040913.59389193620@smtp-relay.mailin.fr>
+2026-08-04 14:43:29 [INFO   ] SENT (Brevo) -> interestrates@cmegroup.com (CME Group) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202608040913.45802734903@smtp-relay.mailin.fr>
+2026-08-04 14:43:35 [INFO   ] SENT (Brevo) -> maria.martinez@jpmorgan.com (JPMorgan Chase & Co.) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202608040913.28904400650@smtp-relay.mailin.fr>
+2026-08-04 14:43:42 [INFO   ] SENT (Brevo) -> campusrecruitment@aexp.com (American Express) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202608040913.12856187945@smtp-relay.mailin.fr>
+2026-08-04 14:43:48 [INFO   ] SENT (Brevo) -> slrminfo@tsl.texas.gov (Texas State Library and Archives Commision) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202608040913.30312365640@smtp-relay.mailin.fr>
+2026-08-04 14:43:54 [INFO   ] SENT (Brevo) -> 54b4aac306184111a223c0f4aea635c3@sentry.wixpress.com (Enterprise Solution Partners LLC) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202608040913.43230126830@smtp-relay.mailin.fr>
+2026-08-04 14:44:01 [INFO   ] SENT (Brevo) -> hr@codebeacons.com (Code Beacons Inc) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202608040914.80136104643@smtp-relay.mailin.fr>
+2026-08-04 14:44:07 [INFO   ] SENT (Brevo) -> kristen.maloney@yale.edu (Yale University) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202608040914.82645120241@smtp-relay.mailin.fr>
+2026-08-04 14:44:14 [INFO   ] SENT (Brevo) -> careers@epic.com (Epic Systems, Inc,) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202608040914.56973122889@smtp-relay.mailin.fr>
+2026-08-04 14:44:21 [INFO   ] SENT (Brevo) -> jdoe@jefferies.com (Jefferies) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202608040914.16562233147@smtp-relay.mailin.fr>
+2026-08-04 14:44:27 [INFO   ] SENT (Brevo) -> hr@hiretechservices.com (Hire Tech Services) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202608040914.94433364922@smtp-relay.mailin.fr>
+2026-08-04 14:44:33 [INFO   ] SENT (Brevo) -> bwilliams@ettaingroup.com (Vendor Contact List for Staffing Agencies) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202608040914.22733223540@smtp-relay.mailin.fr>
+2026-08-04 14:44:39 [INFO   ] SENT (Brevo) -> joepaterek@rightech.net (2026 Vendor Email List for Recruiters & Bench Sales) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202608040914.56814913972@smtp-relay.mailin.fr>
+2026-08-04 14:44:51 [INFO   ] Send complete: {'sent': 26, 'failed': 0, 'skipped': 0, 'queue_size': 26, 'ensure_industry': '', 'ensure_min_slots': 0, 'ensure_reserved_in_queue': 0, 'ensure_dice_min': 24, 'ensure_dice_reserved': 24, 'sent_dice': 24, 'reserved_by_industry': {'us_it_staffing': 24, 'german_it_staffing': 4, 'austria_it_staffing': 4, 'poland_it_staffing': 4, 'netherlands_it_staffing': 4, 'united_kingdom_it_staffing': 4, 'sweden_it_staffing': 4}, 'reserved_in_queue_by_industry': {'us_it_staffing': 26, 'german_it_staffing': 0, 'austria_it_staffing': 0, 'poland_it_staffing': 0, 'netherlands_it_staffing': 0, 'united_kingdom_it_staffing': 0, 'sweden_it_staffing': 0}, 'sent_by_industry': {'us_it_staffing': 26}, 'send_limit': 72}
+2026-08-04 14:44:51 [INFO   ] 
+2026-08-04 14:44:51 [INFO   ] ======================================================================
+2026-08-04 14:44:51 [INFO   ]   RUN SUMMARY
+2026-08-04 14:44:51 [INFO   ] ======================================================================
+2026-08-04 14:44:51 [INFO   ]   SCRAPE — this run
+2026-08-04 14:44:51 [INFO   ]     Run limits (config):             max 80 sites, stop at 72 with email, max 24 Google queries
+2026-08-04 14:44:51 [INFO   ]       Caps from sender_config.json; scrape stops early when email target is met.
+2026-08-04 14:44:51 [INFO   ] 
+2026-08-04 14:44:51 [INFO   ]   Dice — https://www.dice.com/
+2026-08-04 14:44:51 [INFO   ]     Employers processed:             48
+2026-08-04 14:44:51 [INFO   ]       Target per run: 48.
+2026-08-04 14:44:51 [INFO   ]     Dice employers with email:       16
+2026-08-04 14:44:51 [INFO   ]       Google + website email lookup for Dice employer names.
+2026-08-04 14:44:51 [INFO   ]     Dice no email:                   28
+2026-08-04 14:44:51 [INFO   ]       Website found but no valid contact email on page.
+2026-08-04 14:44:51 [INFO   ]     Dice no website:                 1
+2026-08-04 14:44:51 [INFO   ]       No website found via Google for this employer name.
+2026-08-04 14:44:51 [INFO   ] 
+2026-08-04 14:44:51 [INFO   ]   Google website scrape — this run
+2026-08-04 14:44:51 [INFO   ]     Websites visited:                0
+2026-08-04 14:44:51 [INFO   ]       Company sites opened from Google search results (excludes CA Connect).
+2026-08-04 14:44:51 [INFO   ]     Sites where email was found:     0
+2026-08-04 14:44:51 [INFO   ]       Distinct companies with at least one new email this run (Google only).
+2026-08-04 14:44:51 [INFO   ]     Email addresses discovered:      0
+2026-08-04 14:44:51 [INFO   ]       New email rows saved to the database from Google scraping.
+2026-08-04 14:44:51 [INFO   ]     Google queries executed:         0
+2026-08-04 14:44:51 [INFO   ]       Search queries consumed from the pending queue this run.
+2026-08-04 14:44:51 [INFO   ]     Browser:                         chrome
+2026-08-04 14:44:51 [INFO   ]       Engine used for Google website scraping.
+2026-08-04 14:44:51 [INFO   ] 
+2026-08-04 14:44:51 [INFO   ]   REPLIES — this run
+2026-08-04 14:44:51 [INFO   ]     Inbox check:                     skipped
+2026-08-04 14:44:51 [INFO   ]       Reply forwarding is off (check_replies_before_send: false in sender_config.json).
+2026-08-04 14:44:51 [INFO   ] 
+2026-08-04 14:44:51 [INFO   ]   SEND — this run
+2026-08-04 14:44:51 [INFO   ]     Recipients queued:               26
+2026-08-04 14:44:51 [INFO   ]       Unsent contacts considered this run (send cap: 72 per run).
+2026-08-04 14:44:51 [INFO   ]     Queue slots for Dice employers:  24 / 24 reserved
+2026-08-04 14:44:51 [INFO   ]       Employers scraped from Dice job listings.
+2026-08-04 14:44:51 [INFO   ]     Sent to Dice employers:          24
+2026-08-04 14:44:51 [INFO   ]       CV outreach emails to Dice-scraped staffing firms this run.
+2026-08-04 14:44:51 [INFO   ]     Queue slots for us_it_staffing:  26 / 24 reserved
+2026-08-04 14:44:51 [INFO   ]       US IT Staffing & Recruiting — minimum send slots per run when contacts are available.
+2026-08-04 14:44:51 [INFO   ]     Queue slots for german_it_staffing: 0 / 4 reserved
+2026-08-04 14:44:51 [INFO   ]       German IT Staffing & Recruiting — minimum send slots per run when contacts are available.
+2026-08-04 14:44:51 [INFO   ]     Queue slots for austria_it_staffing: 0 / 4 reserved
+2026-08-04 14:44:51 [INFO   ]       Austria IT Staffing & Recruiting — minimum send slots per run when contacts are available.
+2026-08-04 14:44:51 [INFO   ]     Queue slots for poland_it_staffing: 0 / 4 reserved
+2026-08-04 14:44:51 [INFO   ]       Poland IT Staffing & Recruiting — minimum send slots per run when contacts are available.
+2026-08-04 14:44:51 [INFO   ]     Queue slots for netherlands_it_staffing: 0 / 4 reserved
+2026-08-04 14:44:51 [INFO   ]       Netherlands IT Staffing & Recruiting — minimum send slots per run when contacts are available.
+2026-08-04 14:44:51 [INFO   ]     Queue slots for united_kingdom_it_staffing: 0 / 4 reserved
+2026-08-04 14:44:51 [INFO   ]       United Kingdom IT Staffing & Recruiting — minimum send slots per run when contacts are available.
+2026-08-04 14:44:51 [INFO   ]     Queue slots for sweden_it_staffing: 0 / 4 reserved
+2026-08-04 14:44:51 [INFO   ]       Sweden IT Staffing & Recruiting — minimum send slots per run when contacts are available.
+2026-08-04 14:44:51 [INFO   ]     Emails sent successfully:        26
+2026-08-04 14:44:51 [INFO   ]       CV outreach emails delivered via Brevo this run.
+2026-08-04 14:44:51 [INFO   ]     Send failures:                   0
+2026-08-04 14:44:51 [INFO   ]       Brevo API or transport errors (not counted as sent).
+2026-08-04 14:44:51 [INFO   ]     Skipped:                         0
+2026-08-04 14:44:51 [INFO   ]       Dry-run previews or recipients already marked sent in the database.
+2026-08-04 14:44:51 [INFO   ]     Sent by industry:
+2026-08-04 14:44:51 [INFO   ]       US IT Staffing & Recruiting    26
+2026-08-04 14:44:51 [INFO   ] 
+2026-08-04 14:44:51 [INFO   ]   DATABASE — cumulative (all runs)
+2026-08-04 14:44:51 [INFO   ]     Companies stored:                914
+2026-08-04 14:44:51 [INFO   ]       All scraped organisations across every industry vertical.
+2026-08-04 14:44:51 [INFO   ]     Companies with email:            439
+2026-08-04 14:44:51 [INFO   ]       Records with email_status = found (ready or already used for outreach).
+2026-08-04 14:44:51 [INFO   ]     Email addresses on file:         1012
+2026-08-04 14:44:51 [INFO   ]       Total rows in company_emails (one company may have several).
+2026-08-04 14:44:51 [INFO   ]     Emails sent (lifetime):          748
+2026-08-04 14:44:51 [INFO   ]       Unique recipients successfully emailed at least once.
+2026-08-04 14:44:51 [INFO   ]     Send failures (lifetime):        8
+2026-08-04 14:44:51 [INFO   ]       Recipients with a failed status in email_sent.
+2026-08-04 14:44:51 [INFO   ]     Replies forwarded (lifetime):    0
+2026-08-04 14:44:51 [INFO   ]       Human replies forwarded to your Gmail.
+2026-08-04 14:44:51 [INFO   ]     Ready to send (now):             11
+2026-08-04 14:44:51 [INFO   ]       Unsent contacts still in the outbound queue for future runs.
+2026-08-04 14:44:51 [INFO   ]     Google queries pending:          0
+2026-08-04 14:44:51 [INFO   ]       Unused search queries waiting for future scrape runs.
+2026-08-04 14:44:51 [INFO   ]     Companies by industry (with email / total):
+2026-08-04 14:44:51 [INFO   ]       Austria IT Staffing & Recruiting 9 / 18
+2026-08-04 14:44:51 [INFO   ]       German IT Staffing & Recruiting  10 / 20
+2026-08-04 14:44:51 [INFO   ]       Netherlands IT Staffing & Recruiting 11 / 28
+2026-08-04 14:44:51 [INFO   ]       Poland IT Staffing & Recruiting  2 / 12
+2026-08-04 14:44:51 [INFO   ]       Sweden IT Staffing & Recruiting  10 / 29
+2026-08-04 14:44:51 [INFO   ]       United Kingdom IT Staffing & Recruiting 6 / 16
+2026-08-04 14:44:51 [INFO   ]       US IT Staffing & Recruiting      391 / 791
+2026-08-04 14:44:51 [INFO   ] ======================================================================
+2026-08-04 14:44:51 [INFO   ] 
+2026-08-04 14:44:58 [INFO   ] Sent summary report email to sandeepjain200019@gmail.com via Brevo API.

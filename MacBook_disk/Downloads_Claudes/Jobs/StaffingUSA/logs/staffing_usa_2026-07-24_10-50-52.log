@@ -1,0 +1,124 @@
+2026-07-24 10:50:52 [INFO   ] Log file: /Users/sandeepjain/Downloads/Claudes/StaffingUSA/logs/staffing_usa_2026-07-24_10-50-52.log
+2026-07-24 10:50:59 [INFO   ] === Dice employer scrape ===
+2026-07-24 10:51:00 [INFO   ] Logging in to Dice (https://www.dice.com/dashboard/login)...
+2026-07-24 10:51:13 [INFO   ] Dice login successful.
+2026-07-24 10:51:13 [INFO   ] Selected random Dice search: 'frontend' in 'Massachusetts' (starting page: 1)
+2026-07-24 10:51:13 [INFO   ] Dice jobs page 1 — https://www.dice.com/jobs?q=frontend&location=Massachusetts&countryCode=US&radius=30&radiusUnit=mi&pageSize=20&page=1
+2026-07-24 10:51:16 [WARNING] CAPTCHA detected on Dice jobs list page. Skipping page.
+2026-07-24 10:51:16 [WARNING] No new Dice employers found this run.
+2026-07-24 10:51:16 [INFO   ] Dice scrape complete: {'employers_target': 24, 'employers_collected': 0, 'processed': 0, 'found_email': 0, 'no_email': 0, 'no_website': 0, 'browser_used': 'chrome', 'outcomes': []}
+2026-07-24 10:51:29 [INFO   ] Scrape targets: up to 40 companies, stop early after 36 company(ies) with email
+2026-07-24 10:51:29 [INFO   ] Industry selection: random order on each query pick (distributes across verticals)
+2026-07-24 10:51:29 [INFO   ] Seeded 0 search query(ies) across industry scope.
+2026-07-24 10:51:30 [INFO   ] Using browser: chrome
+2026-07-24 10:51:31 [INFO   ] No more search queries available.
+2026-07-24 10:51:31 [INFO   ] Scrape complete: {'queries_run': 0, 'companies_scraped': 0, 'companies_with_email': 0, 'emails_found': 0, 'email_target': 36, 'max_companies': 40, 'browser_used': 'chrome', 'industry_filter': 'all', 'ensure_industry_scrape': '', 'ensure_industry_scrape_target': 0, 'ensure_industry_with_email': 0, 'dice': {'employers_target': 24, 'employers_collected': 0, 'processed': 0, 'found_email': 0, 'no_email': 0, 'no_website': 0, 'browser_used': 'chrome', 'outcomes': []}}
+2026-07-24 10:51:36 [INFO   ] Send transport: Brevo API (config: /Users/sandeepjain/Downloads/Claudes/StaffingUSA/config/mail_config.json, template: /Users/sandeepjain/Downloads/Claudes/StaffingUSA/templates/staffing_cv.html)
+2026-07-24 10:51:36 [INFO   ] Sending up to 36 email(s) this run (emails_per_run).
+2026-07-24 10:51:37 [WARNING] Only 4/12 Dice employer contact(s) in queue — run dice_scraper.py first.
+2026-07-24 10:51:37 [WARNING] Only 6/12 pending us_it_staffing contact(s) in queue.
+2026-07-24 10:51:37 [WARNING] Only 0/2 pending german_it_staffing contact(s) in queue.
+2026-07-24 10:51:37 [WARNING] Only 0/2 pending austria_it_staffing contact(s) in queue.
+2026-07-24 10:51:37 [WARNING] Only 0/2 pending poland_it_staffing contact(s) in queue.
+2026-07-24 10:51:37 [WARNING] Only 0/2 pending netherlands_it_staffing contact(s) in queue.
+2026-07-24 10:51:37 [WARNING] Only 0/2 pending united_kingdom_it_staffing contact(s) in queue.
+2026-07-24 10:51:37 [WARNING] Only 0/2 pending sweden_it_staffing contact(s) in queue.
+2026-07-24 10:51:43 [INFO   ] SENT (Brevo) -> dwalters@stokesauto.com (Honda Cars of Aiken) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202607240521.89574483833@smtp-relay.mailin.fr>
+2026-07-24 10:51:50 [INFO   ] SENT (Brevo) -> repositorysupport@cmegroup.com (CME Group) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202607240521.21484790463@smtp-relay.mailin.fr>
+2026-07-24 10:51:56 [INFO   ] SENT (Brevo) -> chris.cockerill@jpmorgan.com (JPMorgan Chase & Co.) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202607240521.49852579559@smtp-relay.mailin.fr>
+2026-07-24 10:52:02 [INFO   ] SENT (Brevo) -> accommodations@adobe.com (Adobe Systems) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202607240522.76163017489@smtp-relay.mailin.fr>
+2026-07-24 10:52:09 [INFO   ] SENT (Brevo) -> dhavelock@genesis10.com (Vendor Contact List for Staffing Agencies) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202607240522.87231888653@smtp-relay.mailin.fr>
+2026-07-24 10:52:15 [INFO   ] SENT (Brevo) -> dhanjeet.k@e-solutionsinc.com (2026 Vendor Email List for Recruiters & Bench Sales) | 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery | messageId=<202607240522.90638880002@smtp-relay.mailin.fr>
+2026-07-24 10:52:26 [INFO   ] Send complete: {'sent': 6, 'failed': 0, 'skipped': 0, 'queue_size': 6, 'ensure_industry': '', 'ensure_min_slots': 0, 'ensure_reserved_in_queue': 0, 'ensure_dice_min': 12, 'ensure_dice_reserved': 4, 'sent_dice': 4, 'reserved_by_industry': {'us_it_staffing': 12, 'german_it_staffing': 2, 'austria_it_staffing': 2, 'poland_it_staffing': 2, 'netherlands_it_staffing': 2, 'united_kingdom_it_staffing': 2, 'sweden_it_staffing': 2}, 'reserved_in_queue_by_industry': {'us_it_staffing': 6, 'german_it_staffing': 0, 'austria_it_staffing': 0, 'poland_it_staffing': 0, 'netherlands_it_staffing': 0, 'united_kingdom_it_staffing': 0, 'sweden_it_staffing': 0}, 'sent_by_industry': {'us_it_staffing': 6}, 'send_limit': 36}
+2026-07-24 10:52:26 [INFO   ] 
+2026-07-24 10:52:26 [INFO   ] ======================================================================
+2026-07-24 10:52:26 [INFO   ]   RUN SUMMARY
+2026-07-24 10:52:26 [INFO   ] ======================================================================
+2026-07-24 10:52:26 [INFO   ]   SCRAPE — this run
+2026-07-24 10:52:26 [INFO   ]     Run limits (config):             max 40 sites, stop at 36 with email, max 12 Google queries
+2026-07-24 10:52:26 [INFO   ]       Caps from sender_config.json; scrape stops early when email target is met.
+2026-07-24 10:52:26 [INFO   ] 
+2026-07-24 10:52:26 [INFO   ]   Dice — https://www.dice.com/
+2026-07-24 10:52:26 [INFO   ]     Employers processed:             0
+2026-07-24 10:52:26 [INFO   ]       Target per run: 24.
+2026-07-24 10:52:26 [INFO   ]     Dice employers with email:       0
+2026-07-24 10:52:26 [INFO   ]       Google + website email lookup for Dice employer names.
+2026-07-24 10:52:26 [INFO   ]     Dice no email:                   0
+2026-07-24 10:52:26 [INFO   ]       Website found but no valid contact email on page.
+2026-07-24 10:52:26 [INFO   ]     Dice no website:                 0
+2026-07-24 10:52:26 [INFO   ]       No website found via Google for this employer name.
+2026-07-24 10:52:26 [INFO   ] 
+2026-07-24 10:52:26 [INFO   ]   Google website scrape — this run
+2026-07-24 10:52:26 [INFO   ]     Websites visited:                0
+2026-07-24 10:52:26 [INFO   ]       Company sites opened from Google search results (excludes CA Connect).
+2026-07-24 10:52:26 [INFO   ]     Sites where email was found:     0
+2026-07-24 10:52:26 [INFO   ]       Distinct companies with at least one new email this run (Google only).
+2026-07-24 10:52:26 [INFO   ]     Email addresses discovered:      0
+2026-07-24 10:52:26 [INFO   ]       New email rows saved to the database from Google scraping.
+2026-07-24 10:52:26 [INFO   ]     Google queries executed:         0
+2026-07-24 10:52:26 [INFO   ]       Search queries consumed from the pending queue this run.
+2026-07-24 10:52:26 [INFO   ]     Browser:                         chrome
+2026-07-24 10:52:26 [INFO   ]       Engine used for Google website scraping.
+2026-07-24 10:52:26 [INFO   ] 
+2026-07-24 10:52:26 [INFO   ]   REPLIES — this run
+2026-07-24 10:52:26 [INFO   ]     Inbox check:                     skipped
+2026-07-24 10:52:26 [INFO   ]       Reply forwarding is off (check_replies_before_send: false in sender_config.json).
+2026-07-24 10:52:26 [INFO   ] 
+2026-07-24 10:52:26 [INFO   ]   SEND — this run
+2026-07-24 10:52:26 [INFO   ]     Recipients queued:               6
+2026-07-24 10:52:26 [INFO   ]       Unsent contacts considered this run (send cap: 36 per run).
+2026-07-24 10:52:26 [INFO   ]     Queue slots for Dice employers:  4 / 12 reserved
+2026-07-24 10:52:26 [INFO   ]       Employers scraped from Dice job listings.
+2026-07-24 10:52:26 [INFO   ]     Sent to Dice employers:          4
+2026-07-24 10:52:26 [INFO   ]       CV outreach emails to Dice-scraped staffing firms this run.
+2026-07-24 10:52:26 [INFO   ]     Queue slots for us_it_staffing:  6 / 12 reserved
+2026-07-24 10:52:26 [INFO   ]       US IT Staffing & Recruiting — minimum send slots per run when contacts are available.
+2026-07-24 10:52:26 [INFO   ]     Queue slots for german_it_staffing: 0 / 2 reserved
+2026-07-24 10:52:26 [INFO   ]       German IT Staffing & Recruiting — minimum send slots per run when contacts are available.
+2026-07-24 10:52:26 [INFO   ]     Queue slots for austria_it_staffing: 0 / 2 reserved
+2026-07-24 10:52:26 [INFO   ]       Austria IT Staffing & Recruiting — minimum send slots per run when contacts are available.
+2026-07-24 10:52:26 [INFO   ]     Queue slots for poland_it_staffing: 0 / 2 reserved
+2026-07-24 10:52:26 [INFO   ]       Poland IT Staffing & Recruiting — minimum send slots per run when contacts are available.
+2026-07-24 10:52:26 [INFO   ]     Queue slots for netherlands_it_staffing: 0 / 2 reserved
+2026-07-24 10:52:26 [INFO   ]       Netherlands IT Staffing & Recruiting — minimum send slots per run when contacts are available.
+2026-07-24 10:52:26 [INFO   ]     Queue slots for united_kingdom_it_staffing: 0 / 2 reserved
+2026-07-24 10:52:26 [INFO   ]       United Kingdom IT Staffing & Recruiting — minimum send slots per run when contacts are available.
+2026-07-24 10:52:26 [INFO   ]     Queue slots for sweden_it_staffing: 0 / 2 reserved
+2026-07-24 10:52:26 [INFO   ]       Sweden IT Staffing & Recruiting — minimum send slots per run when contacts are available.
+2026-07-24 10:52:26 [INFO   ]     Emails sent successfully:        6
+2026-07-24 10:52:26 [INFO   ]       CV outreach emails delivered via Brevo this run.
+2026-07-24 10:52:26 [INFO   ]     Send failures:                   0
+2026-07-24 10:52:26 [INFO   ]       Brevo API or transport errors (not counted as sent).
+2026-07-24 10:52:26 [INFO   ]     Skipped:                         0
+2026-07-24 10:52:26 [INFO   ]       Dry-run previews or recipients already marked sent in the database.
+2026-07-24 10:52:26 [INFO   ]     Sent by industry:
+2026-07-24 10:52:26 [INFO   ]       US IT Staffing & Recruiting    6
+2026-07-24 10:52:26 [INFO   ] 
+2026-07-24 10:52:26 [INFO   ]   DATABASE — cumulative (all runs)
+2026-07-24 10:52:26 [INFO   ]     Companies stored:                666
+2026-07-24 10:52:26 [INFO   ]       All scraped organisations across every industry vertical.
+2026-07-24 10:52:26 [INFO   ]     Companies with email:            337
+2026-07-24 10:52:26 [INFO   ]       Records with email_status = found (ready or already used for outreach).
+2026-07-24 10:52:26 [INFO   ]     Email addresses on file:         761
+2026-07-24 10:52:26 [INFO   ]       Total rows in company_emails (one company may have several).
+2026-07-24 10:52:26 [INFO   ]     Emails sent (lifetime):          584
+2026-07-24 10:52:26 [INFO   ]       Unique recipients successfully emailed at least once.
+2026-07-24 10:52:26 [INFO   ]     Send failures (lifetime):        8
+2026-07-24 10:52:26 [INFO   ]       Recipients with a failed status in email_sent.
+2026-07-24 10:52:26 [INFO   ]     Replies forwarded (lifetime):    0
+2026-07-24 10:52:26 [INFO   ]       Human replies forwarded to your Gmail.
+2026-07-24 10:52:26 [INFO   ]     Ready to send (now):             5
+2026-07-24 10:52:26 [INFO   ]       Unsent contacts still in the outbound queue for future runs.
+2026-07-24 10:52:26 [INFO   ]     Google queries pending:          0
+2026-07-24 10:52:26 [INFO   ]       Unused search queries waiting for future scrape runs.
+2026-07-24 10:52:26 [INFO   ]     Companies by industry (with email / total):
+2026-07-24 10:52:26 [INFO   ]       Austria IT Staffing & Recruiting 9 / 18
+2026-07-24 10:52:26 [INFO   ]       German IT Staffing & Recruiting  10 / 20
+2026-07-24 10:52:26 [INFO   ]       Netherlands IT Staffing & Recruiting 11 / 28
+2026-07-24 10:52:26 [INFO   ]       Poland IT Staffing & Recruiting  2 / 12
+2026-07-24 10:52:26 [INFO   ]       Sweden IT Staffing & Recruiting  10 / 29
+2026-07-24 10:52:26 [INFO   ]       United Kingdom IT Staffing & Recruiting 6 / 16
+2026-07-24 10:52:26 [INFO   ]       US IT Staffing & Recruiting      289 / 543
+2026-07-24 10:52:26 [INFO   ] ======================================================================
+2026-07-24 10:52:26 [INFO   ] 
+2026-07-24 10:52:33 [INFO   ] Sent summary report email to sandeepjain200019@gmail.com via Brevo API.

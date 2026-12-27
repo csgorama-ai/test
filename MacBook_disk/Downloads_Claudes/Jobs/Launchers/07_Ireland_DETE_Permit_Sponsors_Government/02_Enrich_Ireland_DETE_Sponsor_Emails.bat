@@ -1,0 +1,2 @@
+@echo off
+call "/Users/sandeepjain/Downloads/Claudes/Jobs/Launchers/07_Ireland_DETE_Permit_Sponsors_Government/02_ENRICH_Ireland_DETE_Sponsor_Emails_WEBSITES_AND_CONTACT_EMAILS.bat" %*

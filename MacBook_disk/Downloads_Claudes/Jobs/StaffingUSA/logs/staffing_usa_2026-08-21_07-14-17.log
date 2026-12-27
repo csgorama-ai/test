@@ -1,0 +1,84 @@
+2026-08-21 07:14:17 [INFO   ] Log file: /Users/sandeepjain/Downloads/Claudes/StaffingUSA/logs/staffing_usa_2026-08-21_07-14-17.log
+2026-08-21 07:14:17 [INFO   ] Loaded 4 Brevo account(s). Total available daily email limit: 1000
+2026-08-21 07:14:17 [INFO   ] Sending up to 1000 email(s) this run (emails_per_run).
+2026-08-21 07:14:18 [WARNING] Only 6/72 Dice employer contact(s) in queue — run dice_scraper.py first.
+2026-08-21 07:14:18 [WARNING] Only 8/72 pending us_it_staffing contact(s) in queue.
+2026-08-21 07:14:18 [WARNING] Only 0/12 pending german_it_staffing contact(s) in queue.
+2026-08-21 07:14:18 [WARNING] Only 0/12 pending austria_it_staffing contact(s) in queue.
+2026-08-21 07:14:18 [WARNING] Only 0/12 pending poland_it_staffing contact(s) in queue.
+2026-08-21 07:14:18 [WARNING] Only 0/12 pending netherlands_it_staffing contact(s) in queue.
+2026-08-21 07:14:18 [WARNING] Only 0/12 pending united_kingdom_it_staffing contact(s) in queue.
+2026-08-21 07:14:18 [WARNING] Only 0/12 pending sweden_it_staffing contact(s) in queue.
+2026-08-21 07:14:18 [INFO   ] DRY-RUN would send to info@satpalda.com (Vantor) via brevo_api from sandeep.jain@appsflow.cloud | template: staffing_cv.html | subject: 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery
+2026-08-21 07:14:18 [INFO   ] DRY-RUN would send to support@prodwaresol.com (Prodware Solutions) via brevo_api from sandeep.jain@appsflow.cloud | template: staffing_cv.html | subject: 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery
+2026-08-21 07:14:18 [INFO   ] DRY-RUN would send to hello-canada@artefact.com (Artefact) via brevo_api from sandeep.jain@appsflow.cloud | template: staffing_cv.html | subject: 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery
+2026-08-21 07:14:18 [INFO   ] DRY-RUN would send to procurementservices@cbo.gov (Congressional Budget Office) via brevo_api from sandeep.jain@appsflow.cloud | template: staffing_cv.html | subject: 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery
+2026-08-21 07:14:18 [INFO   ] DRY-RUN would send to sangeetha@sgsconsulting.com (SGS Consulting) via brevo_api from sandeep.jain@appsflow.cloud | template: staffing_cv.html | subject: 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery
+2026-08-21 07:14:18 [INFO   ] DRY-RUN would send to hr@teqdata.com (Teqdata) via brevo_api from sandeep.jain@appsflow.cloud | template: staffing_cv.html | subject: 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery
+2026-08-21 07:14:18 [INFO   ] DRY-RUN would send to aaron.shoop@insourcenow.com (Vendor Contact List for Staffing Agencies) via brevo_api from sandeep.jain@appsflow.cloud | template: staffing_cv.html | subject: 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery
+2026-08-21 07:14:18 [INFO   ] DRY-RUN would send to anushikha@centraprise.com (2026 Vendor Email List for Recruiters & Bench Sales) via brevo_api from sandeep.jain@appsflow.cloud | template: staffing_cv.html | subject: 30 Years of Technology Experience – Exploring Opportunities to Support Project Delivery
+2026-08-21 07:14:18 [INFO   ] Send complete: {'sent': 0, 'failed': 0, 'skipped': 8, 'queue_size': 8, 'ensure_industry': '', 'ensure_min_slots': 0, 'ensure_reserved_in_queue': 0, 'ensure_dice_min': 72, 'ensure_dice_reserved': 6, 'sent_dice': 0, 'reserved_by_industry': {'us_it_staffing': 72, 'german_it_staffing': 12, 'austria_it_staffing': 12, 'poland_it_staffing': 12, 'netherlands_it_staffing': 12, 'united_kingdom_it_staffing': 12, 'sweden_it_staffing': 12}, 'reserved_in_queue_by_industry': {'us_it_staffing': 8, 'german_it_staffing': 0, 'austria_it_staffing': 0, 'poland_it_staffing': 0, 'netherlands_it_staffing': 0, 'united_kingdom_it_staffing': 0, 'sweden_it_staffing': 0}, 'sent_by_industry': {}, 'send_limit': 1000}
+2026-08-21 07:14:18 [INFO   ] 
+2026-08-21 07:14:18 [INFO   ] ======================================================================
+2026-08-21 07:14:18 [INFO   ]   RUN SUMMARY
+2026-08-21 07:14:18 [INFO   ] ======================================================================
+2026-08-21 07:14:18 [INFO   ] 
+2026-08-21 07:14:18 [INFO   ]   REPLIES — this run
+2026-08-21 07:14:18 [INFO   ]     Inbox check:                     skipped
+2026-08-21 07:14:18 [INFO   ]       Reply forwarding is off (check_replies_before_send: false in sender_config.json).
+2026-08-21 07:14:18 [INFO   ] 
+2026-08-21 07:14:18 [INFO   ]   SEND — this run
+2026-08-21 07:14:18 [INFO   ]     Recipients queued:               8
+2026-08-21 07:14:18 [INFO   ]       Unsent contacts considered this run (send cap: 1000 per run).
+2026-08-21 07:14:18 [INFO   ]     Queue slots for Dice employers:  6 / 72 reserved
+2026-08-21 07:14:18 [INFO   ]       Employers scraped from Dice job listings.
+2026-08-21 07:14:18 [INFO   ]     Sent to Dice employers:          0
+2026-08-21 07:14:18 [INFO   ]       CV outreach emails to Dice-scraped staffing firms this run.
+2026-08-21 07:14:18 [INFO   ]     Queue slots for us_it_staffing:  8 / 72 reserved
+2026-08-21 07:14:18 [INFO   ]       US IT Staffing & Recruiting — minimum send slots per run when contacts are available.
+2026-08-21 07:14:18 [INFO   ]     Queue slots for german_it_staffing: 0 / 12 reserved
+2026-08-21 07:14:18 [INFO   ]       German IT Staffing & Recruiting — minimum send slots per run when contacts are available.
+2026-08-21 07:14:18 [INFO   ]     Queue slots for austria_it_staffing: 0 / 12 reserved
+2026-08-21 07:14:18 [INFO   ]       Austria IT Staffing & Recruiting — minimum send slots per run when contacts are available.
+2026-08-21 07:14:18 [INFO   ]     Queue slots for poland_it_staffing: 0 / 12 reserved
+2026-08-21 07:14:18 [INFO   ]       Poland IT Staffing & Recruiting — minimum send slots per run when contacts are available.
+2026-08-21 07:14:18 [INFO   ]     Queue slots for netherlands_it_staffing: 0 / 12 reserved
+2026-08-21 07:14:18 [INFO   ]       Netherlands IT Staffing & Recruiting — minimum send slots per run when contacts are available.
+2026-08-21 07:14:18 [INFO   ]     Queue slots for united_kingdom_it_staffing: 0 / 12 reserved
+2026-08-21 07:14:18 [INFO   ]       United Kingdom IT Staffing & Recruiting — minimum send slots per run when contacts are available.
+2026-08-21 07:14:18 [INFO   ]     Queue slots for sweden_it_staffing: 0 / 12 reserved
+2026-08-21 07:14:18 [INFO   ]       Sweden IT Staffing & Recruiting — minimum send slots per run when contacts are available.
+2026-08-21 07:14:18 [INFO   ]     Emails sent successfully:        0
+2026-08-21 07:14:18 [INFO   ]       CV outreach emails delivered via Brevo this run.
+2026-08-21 07:14:18 [INFO   ]     Send failures:                   0
+2026-08-21 07:14:18 [INFO   ]       Brevo API or transport errors (not counted as sent).
+2026-08-21 07:14:18 [INFO   ]     Skipped:                         8
+2026-08-21 07:14:18 [INFO   ]       Dry-run previews or recipients already marked sent in the database.
+2026-08-21 07:14:19 [INFO   ] 
+2026-08-21 07:14:19 [INFO   ]   DATABASE — cumulative (all runs)
+2026-08-21 07:14:19 [INFO   ]     Companies stored:                1656
+2026-08-21 07:14:19 [INFO   ]       All scraped organisations across every industry vertical.
+2026-08-21 07:14:19 [INFO   ]     Companies with email:            764
+2026-08-21 07:14:19 [INFO   ]       Records with email_status = found (ready or already used for outreach).
+2026-08-21 07:14:19 [INFO   ]     Email addresses on file:         1500
+2026-08-21 07:14:19 [INFO   ]       Total rows in company_emails (one company may have several).
+2026-08-21 07:14:19 [INFO   ]     Emails sent (lifetime):          1361
+2026-08-21 07:14:19 [INFO   ]       Unique recipients successfully emailed at least once.
+2026-08-21 07:14:19 [INFO   ]     Send failures (lifetime):        9
+2026-08-21 07:14:19 [INFO   ]       Recipients with a failed status in email_sent.
+2026-08-21 07:14:19 [INFO   ]     Replies forwarded (lifetime):    0
+2026-08-21 07:14:19 [INFO   ]       Human replies forwarded to your Gmail.
+2026-08-21 07:14:19 [INFO   ]     Ready to send (now):             8
+2026-08-21 07:14:19 [INFO   ]       Unsent contacts still in the outbound queue for future runs.
+2026-08-21 07:14:19 [INFO   ]     Google queries pending:          0
+2026-08-21 07:14:19 [INFO   ]       Unused search queries waiting for future scrape runs.
+2026-08-21 07:14:19 [INFO   ]     Companies by industry (with email / total):
+2026-08-21 07:14:19 [INFO   ]       Austria IT Staffing & Recruiting 9 / 18
+2026-08-21 07:14:19 [INFO   ]       German IT Staffing & Recruiting  10 / 20
+2026-08-21 07:14:19 [INFO   ]       Netherlands IT Staffing & Recruiting 11 / 28
+2026-08-21 07:14:19 [INFO   ]       Poland IT Staffing & Recruiting  2 / 12
+2026-08-21 07:14:19 [INFO   ]       Sweden IT Staffing & Recruiting  10 / 29
+2026-08-21 07:14:19 [INFO   ]       United Kingdom IT Staffing & Recruiting 6 / 16
+2026-08-21 07:14:19 [INFO   ]       US IT Staffing & Recruiting      716 / 1533
+2026-08-21 07:14:19 [INFO   ] ======================================================================
+2026-08-21 07:14:19 [INFO   ] 

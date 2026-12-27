@@ -1,0 +1,60 @@
+{
+  "sender_name": "Sandeep Jain",
+  "company_name": "",
+  "phone": "+91-9860090620",
+  "email": "sandeep.jain@appsflow.cloud",
+  "linkedin_url": "https://jainsandeep729.wixsite.com/website",
+  "cv_link": "https://drive.google.com/file/d/14iDdh0eY3UuC2xjfwf0kRYEVt5kZNr3F/view?usp=sharing",
+  "profile_link": "https://jainsandeep729.wixsite.com/website",
+  "signature_links": [
+    {
+      "label": "Detailed Profile",
+      "url": "https://jainsandeep729.wixsite.com/website"
+    },
+    {
+      "label": "CV (PDF)",
+      "url": "https://drive.google.com/file/d/14iDdh0eY3UuC2xjfwf0kRYEVt5kZNr3F/view?usp=sharing"
+    }
+  ],
+  "email_subject": "IT Program Management Leader – Exploring International Scaling Opportunities",
+  "campaign_subjects": [
+    "IT Program Management Leader – Exploring International Scaling Opportunities"
+  ],
+  "forward_to": "sandeepjain200019@gmail.com",
+  "check_replies_before_send": false,
+  "check_replies_lookback_days": 30,
+  "emails_per_run": 500,
+  "max_companies_per_run": 10000,
+  "max_queries_per_run": 5000,
+  "send_method": "brevo_api",
+  "template_file": "staffing_cv.html",
+  "mail_config_file": "mail_config.json",
+  "ensure_industry_per_run": "",
+  "min_ensure_industry_per_run": 0,
+  "min_ensure_industry_scrape_per_run": 0,
+  "min_ensure_dice_per_run": 0,
+  "dice_scrape_enabled": false,
+  "dice_employers_per_run": 0,
+  "reserved_send_by_industry": {
+    "us_it_staffing": 72,
+    "german_it_staffing": 12,
+    "austria_it_staffing": 12,
+    "poland_it_staffing": 12,
+    "netherlands_it_staffing": 12,
+    "united_kingdom_it_staffing": 12,
+    "sweden_it_staffing": 12
+  },
+  "pipeline_complete_voice": true,
+  "pipeline_stage_voice": true,
+  "pipeline_complete_voice_message": "Staffing USA outreach run complete.",
+  "pipeline_stage_messages": {
+    "run_start": "Starting Staffing USA CV outreach.",
+    "dice_scrape_start": "Starting Dice employer scrape.",
+    "dice_scrape_complete": "Dice scrape complete. {with_email} employers with email.",
+    "scrape_start": "Starting company search and scrape.",
+    "google_scrape_start": "Searching Google for US staffing companies.",
+    "scrape_complete": "Scrape complete. {with_email} companies with email.",
+    "send_start": "Starting send phase. {count} emails queued.",
+    "send_complete": "Send phase complete. {sent} sent, {failed} failed."
+  }
+}

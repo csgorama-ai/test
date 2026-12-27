@@ -1,0 +1,2 @@
+@echo off
+call "/Users/sandeepjain/Downloads/Claudes/Jobs/Launchers/06_Netherlands_IND_Recognised_Sponsors_Government/02_ENRICH_Netherlands_IND_Sponsor_Emails_WEBSITES_AND_CONTACT_EMAILS.bat" %*
