@@ -1,0 +1,3298 @@
+{
+  "generated_at": "2026-09-20T23:21:37",
+  "root": "/Users/sandeepjain/Downloads/Claudes",
+  "notes": [
+    "Chromium/browser profile SQLite caches excluded.",
+    "role=campaign_source means referenced by elasticmail GCC or InternSafari mail_config.",
+    "International GCC auto-discovers GovData_* DBs; tracking is primarily in international_sent.db (not always mirrored into each country DB email_sent).",
+    "Do not store API keys in this inventory."
+  ],
+  "campaigns": {
+    "GCC": [
+      {
+        "name": "US H1B Sponsors",
+        "folder": "elasticmail/employers_sponsors",
+        "sources": [
+          "Jobs/GovData_US_H1B/data/us_h1b_employers.db"
+        ],
+        "tracking": "Jobs/GovData_US_H1B/data/us_h1b_employers.db#email_sent"
+      },
+      {
+        "name": "UK Licensed Sponsors",
+        "folder": "elasticmail/employers_sponsors",
+        "sources": [
+          "Jobs/GovData_UK_Sponsors/data/uk_sponsored_employers.db"
+        ],
+        "tracking": "Jobs/GovData_UK_Sponsors/data/uk_sponsored_employers.db#email_sent"
+      },
+      {
+        "name": "International employers (auto GovData excl. US/UK/regional Asia)",
+        "folder": "elasticmail/employers_international",
+        "sources": "Jobs/GovData_*/data/*.db excluding US_H1B, UK_Sponsors, Indonesia, Nepal, Pakistan, Bangladesh, Sri Lanka",
+        "tracking": "elasticmail/employers_international/international_sent.db"
+      }
+    ],
+    "InternSafari": [
+      {
+        "name": "India Hire Interns",
+        "folder": "elasticmail/India/employers",
+        "sources": [
+          "CRM/Companies/India/companies_india.db",
+          "CRM/databases/companies/india/companies_india.db",
+          "CRM/databases/companies/india/nasscom_companies.db"
+        ],
+        "tracking": "elasticmail/India/employers/hire_interns_sent.db"
+      },
+      {
+        "name": "India Colleges (faculty)",
+        "folder": "elasticmail/India/colleges",
+        "sources": [
+          "CRM/databases/colleges/india/faculty_emails.db"
+        ],
+        "tracking": "CRM/databases/colleges/india/faculty_emails.db#email_sent"
+      },
+      {
+        "name": "Pakistan Hire Interns",
+        "folder": "elasticmail/Pakistan/employers",
+        "sources": [
+          "CRM/databases/companies/pakistan/companies_pakistan.db",
+          "CRM/databases/companies/pakistan/startups_pakistan.db"
+        ],
+        "tracking": "elasticmail/Pakistan/employers/hire_interns_pk_sent.db"
+      },
+      {
+        "name": "Pakistan Colleges",
+        "folder": "elasticmail/Pakistan/colleges",
+        "sources": [
+          "CRM/databases/colleges/pakistan/colleges_pakistan.db"
+        ],
+        "tracking": "same source DB #email_sent"
+      },
+      {
+        "name": "Bangladesh Hire Interns",
+        "folder": "elasticmail/Bangladesh/employers",
+        "sources": [
+          "CRM/databases/companies/bangladesh/companies_bangladesh.db",
+          "CRM/databases/companies/bangladesh/startups_bangladesh.db"
+        ],
+        "tracking": "elasticmail/Bangladesh/employers/hire_interns_bangladesh_sent.db"
+      },
+      {
+        "name": "Bangladesh Colleges",
+        "folder": "elasticmail/Bangladesh/colleges",
+        "sources": [
+          "CRM/databases/colleges/bangladesh/colleges_bangladesh.db"
+        ],
+        "tracking": "same source DB #email_sent"
+      },
+      {
+        "name": "Indonesia Hire Interns",
+        "folder": "elasticmail/Indonesia/employers",
+        "sources": [
+          "CRM/databases/companies/indonesia/companies_indonesia.db",
+          "CRM/Companies/Indonesia/companies_indonesia.db"
+        ],
+        "tracking": "elasticmail/Indonesia/employers/hire_interns_id_sent.db"
+      },
+      {
+        "name": "Indonesia Colleges",
+        "folder": "elasticmail/Indonesia/colleges",
+        "sources": [
+          "CRM/databases/colleges/indonesia/colleges_indonesia.db"
+        ],
+        "tracking": "same source DB #email_sent"
+      },
+      {
+        "name": "Sri Lanka Colleges",
+        "folder": "elasticmail/Sri_Lanka/colleges",
+        "sources": [
+          "CRM/databases/colleges/sri_lanka/colleges_srilanka.db"
+        ],
+        "tracking": "same source DB #email_sent"
+      }
+    ]
+  },
+  "tracking": {
+    "india_hire_interns": {
+      "path": "elasticmail/India/employers/hire_interns_sent.db",
+      "exists": true,
+      "sent": 21041,
+      "invalid": 27,
+      "by_source": [
+        [
+          "India (Companies)",
+          15463
+        ],
+        [
+          "India (Naukri)",
+          3842
+        ],
+        [
+          "India (Startups)",
+          1736
+        ]
+      ],
+      "by_country": null
+    },
+    "pakistan_hire_interns": {
+      "path": "elasticmail/Pakistan/employers/hire_interns_pk_sent.db",
+      "exists": true,
+      "sent": 0,
+      "invalid": 0,
+      "by_source": [],
+      "by_country": null
+    },
+    "bangladesh_hire_interns": {
+      "path": "elasticmail/Bangladesh/employers/hire_interns_bangladesh_sent.db",
+      "exists": true,
+      "sent": 0,
+      "invalid": 0,
+      "by_source": [],
+      "by_country": null
+    },
+    "indonesia_hire_interns": {
+      "path": "elasticmail/Indonesia/employers/hire_interns_id_sent.db",
+      "exists": true,
+      "sent": 0,
+      "invalid": 0,
+      "by_source": [],
+      "by_country": null
+    },
+    "international_gcc": {
+      "path": "elasticmail/employers_international/international_sent.db",
+      "exists": true,
+      "sent": 5496,
+      "invalid": 365,
+      "by_source": [
+        [
+          "Netherlands",
+          3034
+        ],
+        [
+          "Norway",
+          2167
+        ],
+        [
+          "Sweden",
+          108
+        ],
+        [
+          "Germany",
+          59
+        ],
+        [
+          "Switzerland",
+          31
+        ],
+        [
+          "Spain",
+          30
+        ],
+        [
+          "Poland",
+          18
+        ],
+        [
+          "Canada",
+          13
+        ],
+        [
+          "Singapore",
+          11
+        ],
+        [
+          "Austria",
+          6
+        ],
+        [
+          "Ireland",
+          5
+        ],
+        [
+          "Finland",
+          5
+        ],
+        [
+          "Romania",
+          2
+        ],
+        [
+          "Italy",
+          2
+        ],
+        [
+          "France",
+          2
+        ],
+        [
+          "Czechia",
+          1
+        ],
+        [
+          "Belgium",
+          1
+        ],
+        [
+          "Australia",
+          1
+        ]
+      ],
+      "by_country": [
+        [
+          "Netherlands",
+          3034
+        ],
+        [
+          "Norway",
+          2167
+        ],
+        [
+          "Sweden",
+          108
+        ],
+        [
+          "Germany",
+          59
+        ],
+        [
+          "Switzerland",
+          31
+        ],
+        [
+          "Spain",
+          30
+        ],
+        [
+          "Poland",
+          18
+        ],
+        [
+          "Canada",
+          13
+        ],
+        [
+          "Singapore",
+          11
+        ],
+        [
+          "Austria",
+          6
+        ],
+        [
+          "Ireland",
+          5
+        ],
+        [
+          "Finland",
+          5
+        ],
+        [
+          "Romania",
+          2
+        ],
+        [
+          "Italy",
+          2
+        ],
+        [
+          "France",
+          2
+        ],
+        [
+          "Czechia",
+          1
+        ],
+        [
+          "Belgium",
+          1
+        ],
+        [
+          "Australia",
+          1
+        ]
+      ]
+    },
+    "shared_do_not_email": {
+      "path": "elasticmail/shared_do_not_email.db",
+      "exists": true,
+      "sent": 0,
+      "invalid": null,
+      "by_source": null,
+      "by_country": null
+    },
+    "india_colleges_in_source": {
+      "path": "CRM/databases/colleges/india/faculty_emails.db",
+      "exists": true,
+      "sent": 5068,
+      "invalid": 22648,
+      "by_source": null,
+      "by_country": null
+    },
+    "us_h1b": {
+      "path": "Jobs/GovData_US_H1B/data/us_h1b_employers.db",
+      "exists": true,
+      "sent": 26469,
+      "invalid": 1224,
+      "by_source": null,
+      "by_country": null
+    },
+    "uk_sponsors": {
+      "path": "Jobs/GovData_UK_Sponsors/data/uk_sponsored_employers.db",
+      "exists": true,
+      "sent": 29978,
+      "invalid": 2195,
+      "by_source": null,
+      "by_country": null
+    }
+  },
+  "counts_by_category": {
+    "other_apps": 7,
+    "crm_colleges": 16,
+    "crm_companies": 12,
+    "elasticmail_tracking": 6,
+    "social_ops": 16,
+    "govt_contacts": 1,
+    "outreach_other": 3,
+    "jobs_other": 4,
+    "govdata_sponsors": 23,
+    "naukri_jobs": 1
+  },
+  "counts_by_role": {
+    "other": 31,
+    "data_not_wired_to_elasticmail_gcc_or_internsafari": 16,
+    "campaign_source": 36,
+    "tracking": 6
+  },
+  "databases": [
+    {
+      "id": "Brevo__brevo_tracker_db",
+      "path": "Brevo/brevo_tracker.db",
+      "size_bytes": 12288,
+      "size": "12.0 KB",
+      "mtime": "2026-09-01",
+      "tables": {
+        "brevo_usage": 11
+      },
+      "metrics": {},
+      "error": null,
+      "category": "other_apps",
+      "campaigns": [],
+      "role": "other"
+    },
+    {
+      "id": "CRM__Colleges__India__colleges_instagram_backup_db",
+      "path": "CRM/Colleges/India/colleges_instagram_backup.db",
+      "size_bytes": 48365568,
+      "size": "46.1 MB",
+      "mtime": "2026-08-25",
+      "tables": {
+        "campaign_deliveries": 5656,
+        "campaigns": 1,
+        "colleges": 45126,
+        "faculty_emails": 31156,
+        "ignore_list": 10,
+        "instagram_tracking": 45126,
+        "scrape_meta": 0,
+        "scrape_queue": 45126,
+        "visited_pages": 136850
+      },
+      "metrics": {
+        "colleges": 45126,
+        "faculty_emails": 31156,
+        "campaign_deliveries": 5656,
+        "campaign_deliveries_by_status": [
+          [
+            "failed_email",
+            2
+          ],
+          [
+            "sent_email",
+            5654
+          ]
+        ]
+      },
+      "error": null,
+      "category": "crm_colleges",
+      "campaigns": [],
+      "role": "data_not_wired_to_elasticmail_gcc_or_internsafari"
+    },
+    {
+      "id": "CRM__Colleges__India__colleges_instagram_backup_20260815_db",
+      "path": "CRM/Colleges/India/colleges_instagram_backup_20260815.db",
+      "size_bytes": 48365568,
+      "size": "46.1 MB",
+      "mtime": "2026-08-25",
+      "tables": {
+        "campaign_deliveries": 5656,
+        "campaigns": 1,
+        "colleges": 45126,
+        "faculty_emails": 31156,
+        "ignore_list": 10,
+        "instagram_tracking": 45126,
+        "scrape_meta": 0,
+        "scrape_queue": 45126,
+        "visited_pages": 136850
+      },
+      "metrics": {
+        "colleges": 45126,
+        "faculty_emails": 31156,
+        "campaign_deliveries": 5656,
+        "campaign_deliveries_by_status": [
+          [
+            "failed_email",
+            2
+          ],
+          [
+            "sent_email",
+            5654
+          ]
+        ]
+      },
+      "error": null,
+      "category": "crm_colleges",
+      "campaigns": [],
+      "role": "data_not_wired_to_elasticmail_gcc_or_internsafari"
+    },
+    {
+      "id": "CRM__Colleges__India__faculty_emails_db",
+      "path": "CRM/Colleges/India/faculty_emails.db",
+      "size_bytes": 61440,
+      "size": "60.0 KB",
+      "mtime": "2026-08-18",
+      "tables": {
+        "colleges": 0,
+        "faculty_emails": 0,
+        "scrape_meta": 0,
+        "scrape_queue": 0,
+        "visited_pages": 0
+      },
+      "metrics": {
+        "colleges": 0,
+        "faculty_emails": 0
+      },
+      "error": null,
+      "category": "crm_colleges",
+      "campaigns": [],
+      "role": "data_not_wired_to_elasticmail_gcc_or_internsafari"
+    },
+    {
+      "id": "CRM__Colleges__India__FacultyScraper__college_faculty_db",
+      "path": "CRM/Colleges/India/FacultyScraper/college_faculty.db",
+      "size_bytes": 0,
+      "size": "0 B",
+      "mtime": "2026-07-28",
+      "tables": {},
+      "metrics": {},
+      "error": "empty",
+      "category": "crm_colleges",
+      "campaigns": [],
+      "role": "data_not_wired_to_elasticmail_gcc_or_internsafari"
+    },
+    {
+      "id": "CRM__Colleges__India__FacultyScraper__data__colleges_db",
+      "path": "CRM/Colleges/India/FacultyScraper/data/colleges.db",
+      "size_bytes": 0,
+      "size": "0 B",
+      "mtime": "2026-08-13",
+      "tables": {},
+      "metrics": {},
+      "error": "empty",
+      "category": "crm_colleges",
+      "campaigns": [],
+      "role": "data_not_wired_to_elasticmail_gcc_or_internsafari"
+    },
+    {
+      "id": "CRM__Colleges__India__FacultyScraper__data__faculty_database_db",
+      "path": "CRM/Colleges/India/FacultyScraper/data/faculty_database.db",
+      "size_bytes": 0,
+      "size": "0 B",
+      "mtime": "2026-08-31",
+      "tables": {},
+      "metrics": {},
+      "error": "empty",
+      "category": "crm_colleges",
+      "campaigns": [],
+      "role": "data_not_wired_to_elasticmail_gcc_or_internsafari"
+    },
+    {
+      "id": "CRM__Colleges__India__FacultyScraper__data__faculty_emails_db",
+      "path": "CRM/Colleges/India/FacultyScraper/data/faculty_emails.db",
+      "size_bytes": 77824,
+      "size": "76.0 KB",
+      "mtime": "2026-08-15",
+      "tables": {
+        "campaign_deliveries": 0,
+        "campaigns": 1,
+        "colleges": 0,
+        "faculty_emails": 0,
+        "ignore_list": 0,
+        "scrape_meta": 0,
+        "scrape_queue": 0,
+        "visited_pages": 0
+      },
+      "metrics": {
+        "colleges": 0,
+        "faculty_emails": 0,
+        "campaign_deliveries": 0,
+        "campaign_deliveries_by_status": []
+      },
+      "error": null,
+      "category": "crm_colleges",
+      "campaigns": [],
+      "role": "data_not_wired_to_elasticmail_gcc_or_internsafari"
+    },
+    {
+      "id": "CRM__Colleges__Pakistan__colleges_db",
+      "path": "CRM/Colleges/Pakistan/colleges.db",
+      "size_bytes": 0,
+      "size": "0 B",
+      "mtime": "2026-08-13",
+      "tables": {},
+      "metrics": {},
+      "error": "empty",
+      "category": "crm_colleges",
+      "campaigns": [],
+      "role": "data_not_wired_to_elasticmail_gcc_or_internsafari"
+    },
+    {
+      "id": "CRM__Colleges__Pakistan__Companies__companies_Pakistan_db",
+      "path": "CRM/Colleges/Pakistan/Companies/companies_Pakistan.db",
+      "size_bytes": 0,
+      "size": "0 B",
+      "mtime": "2026-08-16",
+      "tables": {},
+      "metrics": {},
+      "error": "empty",
+      "category": "crm_colleges",
+      "campaigns": [],
+      "role": "data_not_wired_to_elasticmail_gcc_or_internsafari"
+    },
+    {
+      "id": "CRM__Companies__Gulf__companies_gulf_db",
+      "path": "CRM/Companies/Gulf/companies_gulf.db",
+      "size_bytes": 659456,
+      "size": "644.0 KB",
+      "mtime": "2026-09-06",
+      "tables": {
+        "companies": 1836,
+        "emails": 2715,
+        "search_queries": 1406
+      },
+      "metrics": {
+        "companies": 1836,
+        "emails": 2715
+      },
+      "error": null,
+      "category": "crm_companies",
+      "campaigns": [],
+      "role": "data_not_wired_to_elasticmail_gcc_or_internsafari"
+    },
+    {
+      "id": "CRM__Companies__India__companies_india_db",
+      "path": "CRM/Companies/India/companies_india.db",
+      "size_bytes": 2371584,
+      "size": "2.3 MB",
+      "mtime": "2026-08-26",
+      "tables": {
+        "companies": 7813,
+        "emails": 12344,
+        "search_queries": 1582
+      },
+      "metrics": {
+        "companies": 7813,
+        "emails": 12344
+      },
+      "error": null,
+      "category": "crm_companies",
+      "campaigns": [
+        {
+          "product": "InternSafari",
+          "campaign": "India Hire Interns"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "CRM__Companies__Indonesia__companies_indonesia_db",
+      "path": "CRM/Companies/Indonesia/companies_indonesia.db",
+      "size_bytes": 5832704,
+      "size": "5.6 MB",
+      "mtime": "2026-08-25",
+      "tables": {
+        "companies": 19362,
+        "completed_queries": 500,
+        "emails": 27918
+      },
+      "metrics": {
+        "companies": 19362,
+        "emails": 27918
+      },
+      "error": null,
+      "category": "crm_companies",
+      "campaigns": [
+        {
+          "product": "InternSafari",
+          "campaign": "Indonesia Hire Interns"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "CRM__Companies__Pakistan__companies_Pakistan_db",
+      "path": "CRM/Companies/Pakistan/companies_Pakistan.db",
+      "size_bytes": 0,
+      "size": "0 B",
+      "mtime": "2026-08-16",
+      "tables": {},
+      "metrics": {},
+      "error": "empty",
+      "category": "crm_companies",
+      "campaigns": [],
+      "role": "data_not_wired_to_elasticmail_gcc_or_internsafari"
+    },
+    {
+      "id": "CRM__databases__colleges__bangladesh__colleges_bangladesh_db",
+      "path": "CRM/databases/colleges/bangladesh/colleges_bangladesh.db",
+      "size_bytes": 630784,
+      "size": "616.0 KB",
+      "mtime": "2026-09-19",
+      "tables": {
+        "colleges_bangladesh": 1734,
+        "email_sent": 0
+      },
+      "metrics": {
+        "colleges_bangladesh": 1734,
+        "email_sent_rows": 0,
+        "email_sent_status_sent": 0,
+        "email_sent_status_invalid": 0
+      },
+      "error": null,
+      "category": "crm_colleges",
+      "campaigns": [
+        {
+          "product": "InternSafari",
+          "campaign": "Bangladesh Colleges"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "CRM__databases__colleges__india__colleges_instagram_db",
+      "path": "CRM/databases/colleges/india/colleges_instagram.db",
+      "size_bytes": 48369664,
+      "size": "46.1 MB",
+      "mtime": "2026-08-25",
+      "tables": {
+        "campaign_deliveries": 5656,
+        "campaigns": 1,
+        "colleges": 45128,
+        "faculty_emails": 31156,
+        "ignore_list": 10,
+        "instagram_tracking": 45128,
+        "scrape_meta": 0,
+        "scrape_queue": 45126,
+        "visited_pages": 136850
+      },
+      "metrics": {
+        "colleges": 45128,
+        "faculty_emails": 31156,
+        "campaign_deliveries": 5656,
+        "campaign_deliveries_by_status": [
+          [
+            "failed_email",
+            2
+          ],
+          [
+            "sent_email",
+            5654
+          ]
+        ]
+      },
+      "error": null,
+      "category": "crm_colleges",
+      "campaigns": [],
+      "role": "data_not_wired_to_elasticmail_gcc_or_internsafari"
+    },
+    {
+      "id": "CRM__databases__colleges__india__faculty_emails_db",
+      "path": "CRM/databases/colleges/india/faculty_emails.db",
+      "size_bytes": 135254016,
+      "size": "129.0 MB",
+      "mtime": "2026-09-19",
+      "tables": {
+        "campaign_deliveries": 11471,
+        "campaigns": 1,
+        "colleges": 45149,
+        "email_sent": 27716,
+        "faculty_emails": 93319,
+        "ignore_list": 10,
+        "scrape_meta": 0,
+        "scrape_queue": 45126,
+        "visited_pages": 552882
+      },
+      "metrics": {
+        "colleges": 45149,
+        "faculty_emails": 93319,
+        "email_sent_rows": 27716,
+        "email_sent_status_sent": 5068,
+        "email_sent_status_invalid": 22648,
+        "campaign_deliveries": 11471,
+        "campaign_deliveries_by_status": [
+          [
+            "failed_email",
+            1
+          ],
+          [
+            "sent_email",
+            11470
+          ]
+        ]
+      },
+      "error": null,
+      "category": "crm_colleges",
+      "campaigns": [
+        {
+          "product": "InternSafari",
+          "campaign": "India Colleges (faculty)"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "CRM__databases__colleges__indonesia__colleges_indonesia_db",
+      "path": "CRM/databases/colleges/indonesia/colleges_indonesia.db",
+      "size_bytes": 1359872,
+      "size": "1.3 MB",
+      "mtime": "2026-09-19",
+      "tables": {
+        "colleges_indonesia": 3252,
+        "email_sent": 0
+      },
+      "metrics": {
+        "colleges_indonesia": 3252,
+        "email_sent_rows": 0,
+        "email_sent_status_sent": 0,
+        "email_sent_status_invalid": 0
+      },
+      "error": null,
+      "category": "crm_colleges",
+      "campaigns": [
+        {
+          "product": "InternSafari",
+          "campaign": "Indonesia Colleges"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "CRM__databases__colleges__nepal__colleges_nepal_db",
+      "path": "CRM/databases/colleges/nepal/colleges_nepal.db",
+      "size_bytes": 20480,
+      "size": "20.0 KB",
+      "mtime": "2026-09-06",
+      "tables": {
+        "colleges": 14
+      },
+      "metrics": {
+        "colleges": 14
+      },
+      "error": null,
+      "category": "crm_colleges",
+      "campaigns": [],
+      "role": "data_not_wired_to_elasticmail_gcc_or_internsafari"
+    },
+    {
+      "id": "CRM__databases__colleges__pakistan__colleges_pakistan_db",
+      "path": "CRM/databases/colleges/pakistan/colleges_pakistan.db",
+      "size_bytes": 1343488,
+      "size": "1.3 MB",
+      "mtime": "2026-09-19",
+      "tables": {
+        "colleges_pakistan": 3787,
+        "colleges_sri_lanka": 17,
+        "email_sent": 0
+      },
+      "metrics": {
+        "colleges_pakistan": 3787,
+        "colleges_sri_lanka": 17,
+        "email_sent_rows": 0,
+        "email_sent_status_sent": 0,
+        "email_sent_status_invalid": 0
+      },
+      "error": null,
+      "category": "crm_colleges",
+      "campaigns": [
+        {
+          "product": "InternSafari",
+          "campaign": "Pakistan Colleges"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "CRM__databases__colleges__sri_lanka__colleges_srilanka_db",
+      "path": "CRM/databases/colleges/sri_lanka/colleges_srilanka.db",
+      "size_bytes": 24576,
+      "size": "24.0 KB",
+      "mtime": "2026-09-19",
+      "tables": {
+        "colleges": 13,
+        "email_sent": 0
+      },
+      "metrics": {
+        "colleges": 13,
+        "email_sent_rows": 0,
+        "email_sent_status_sent": 0,
+        "email_sent_status_invalid": 0
+      },
+      "error": null,
+      "category": "crm_colleges",
+      "campaigns": [
+        {
+          "product": "InternSafari",
+          "campaign": "Sri Lanka Colleges"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "CRM__databases__companies__bangladesh__companies_bangladesh_db",
+      "path": "CRM/databases/companies/bangladesh/companies_bangladesh.db",
+      "size_bytes": 4571136,
+      "size": "4.4 MB",
+      "mtime": "2026-09-06",
+      "tables": {
+        "companies": 14043,
+        "completed_queries": 397,
+        "emails": 22160
+      },
+      "metrics": {
+        "companies": 14043,
+        "emails": 22160
+      },
+      "error": null,
+      "category": "crm_companies",
+      "campaigns": [
+        {
+          "product": "InternSafari",
+          "campaign": "Bangladesh Hire Interns"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "CRM__databases__companies__bangladesh__startups_bangladesh_db",
+      "path": "CRM/databases/companies/bangladesh/startups_bangladesh.db",
+      "size_bytes": 16384,
+      "size": "16.0 KB",
+      "mtime": "2026-08-25",
+      "tables": {
+        "startups": 6
+      },
+      "metrics": {
+        "startups": 6
+      },
+      "error": null,
+      "category": "crm_companies",
+      "campaigns": [
+        {
+          "product": "InternSafari",
+          "campaign": "Bangladesh Hire Interns"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "CRM__databases__companies__india__companies_india_db",
+      "path": "CRM/databases/companies/india/companies_india.db",
+      "size_bytes": 7876608,
+      "size": "7.5 MB",
+      "mtime": "2026-09-06",
+      "tables": {
+        "companies": 28988,
+        "completed_queries": 500,
+        "emails": 46042
+      },
+      "metrics": {
+        "companies": 28988,
+        "emails": 46042
+      },
+      "error": null,
+      "category": "crm_companies",
+      "campaigns": [
+        {
+          "product": "InternSafari",
+          "campaign": "India Hire Interns"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "CRM__databases__companies__india__nasscom_companies_db",
+      "path": "CRM/databases/companies/india/nasscom_companies.db",
+      "size_bytes": 6180864,
+      "size": "5.9 MB",
+      "mtime": "2026-08-25",
+      "tables": {
+        "campaign_deliveries": 4,
+        "companies": 3337,
+        "company_emails": 2744,
+        "scrape_queue": 3337,
+        "visited_pages": 33909
+      },
+      "metrics": {
+        "companies": 3337,
+        "company_emails": 2744,
+        "campaign_deliveries": 4,
+        "campaign_deliveries_by_status": [
+          [
+            "sent",
+            4
+          ]
+        ]
+      },
+      "error": null,
+      "category": "crm_companies",
+      "campaigns": [
+        {
+          "product": "InternSafari",
+          "campaign": "India Hire Interns"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "CRM__databases__companies__india__wellfound_db",
+      "path": "CRM/databases/companies/india/wellfound.db",
+      "size_bytes": 24576,
+      "size": "24.0 KB",
+      "mtime": "2026-08-25",
+      "tables": {
+        "companies": 60,
+        "emails": 20
+      },
+      "metrics": {
+        "companies": 60,
+        "emails": 20
+      },
+      "error": null,
+      "category": "crm_companies",
+      "campaigns": [],
+      "role": "data_not_wired_to_elasticmail_gcc_or_internsafari"
+    },
+    {
+      "id": "CRM__databases__companies__indonesia__companies_indonesia_db",
+      "path": "CRM/databases/companies/indonesia/companies_indonesia.db",
+      "size_bytes": 2994176,
+      "size": "2.9 MB",
+      "mtime": "2026-09-06",
+      "tables": {
+        "companies": 11557,
+        "completed_queries": 316,
+        "emails": 15781
+      },
+      "metrics": {
+        "companies": 11557,
+        "emails": 15781
+      },
+      "error": null,
+      "category": "crm_companies",
+      "campaigns": [
+        {
+          "product": "InternSafari",
+          "campaign": "Indonesia Hire Interns"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "CRM__databases__companies__pakistan__companies_pakistan_db",
+      "path": "CRM/databases/companies/pakistan/companies_pakistan.db",
+      "size_bytes": 4435968,
+      "size": "4.2 MB",
+      "mtime": "2026-09-06",
+      "tables": {
+        "companies": 12965,
+        "completed_queries": 425,
+        "emails": 22783
+      },
+      "metrics": {
+        "companies": 12965,
+        "emails": 22783
+      },
+      "error": null,
+      "category": "crm_companies",
+      "campaigns": [
+        {
+          "product": "InternSafari",
+          "campaign": "Pakistan Hire Interns"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "CRM__databases__companies__pakistan__startups_pakistan_db",
+      "path": "CRM/databases/companies/pakistan/startups_pakistan.db",
+      "size_bytes": 16384,
+      "size": "16.0 KB",
+      "mtime": "2026-08-25",
+      "tables": {
+        "startups": 7
+      },
+      "metrics": {
+        "startups": 7
+      },
+      "error": null,
+      "category": "crm_companies",
+      "campaigns": [
+        {
+          "product": "InternSafari",
+          "campaign": "Pakistan Hire Interns"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "Deploy__Deploy__data__attendance_db",
+      "path": "Deploy/Deploy/data/attendance.db",
+      "size_bytes": 20480,
+      "size": "20.0 KB",
+      "mtime": "2026-07-31",
+      "tables": {
+        "attendance": 2,
+        "email_queue": 2
+      },
+      "metrics": {},
+      "error": null,
+      "category": "other_apps",
+      "campaigns": [],
+      "role": "other"
+    },
+    {
+      "id": "elasticmail__Bangladesh__employers__hire_interns_bangladesh_sent_db",
+      "path": "elasticmail/Bangladesh/employers/hire_interns_bangladesh_sent.db",
+      "size_bytes": 20480,
+      "size": "20.0 KB",
+      "mtime": "2026-09-19",
+      "tables": {
+        "email_sent": 0
+      },
+      "metrics": {
+        "email_sent_rows": 0,
+        "email_sent_status_sent": 0,
+        "email_sent_status_invalid": 0,
+        "sent_by_source_db": []
+      },
+      "error": null,
+      "category": "elasticmail_tracking",
+      "campaigns": [],
+      "role": "tracking"
+    },
+    {
+      "id": "elasticmail__employers_international__international_sent_db",
+      "path": "elasticmail/employers_international/international_sent.db",
+      "size_bytes": 1896448,
+      "size": "1.8 MB",
+      "mtime": "2026-09-20",
+      "tables": {
+        "email_sent": 5861
+      },
+      "metrics": {
+        "email_sent_rows": 5861,
+        "email_sent_status_sent": 5496,
+        "email_sent_status_invalid": 365,
+        "sent_by_source_db": [
+          [
+            "Netherlands",
+            3034
+          ],
+          [
+            "Norway",
+            2167
+          ],
+          [
+            "Sweden",
+            108
+          ],
+          [
+            "Germany",
+            59
+          ],
+          [
+            "Switzerland",
+            31
+          ],
+          [
+            "Spain",
+            30
+          ],
+          [
+            "Poland",
+            18
+          ],
+          [
+            "Canada",
+            13
+          ],
+          [
+            "Singapore",
+            11
+          ],
+          [
+            "Austria",
+            6
+          ],
+          [
+            "Ireland",
+            5
+          ],
+          [
+            "Finland",
+            5
+          ],
+          [
+            "Romania",
+            2
+          ],
+          [
+            "Italy",
+            2
+          ],
+          [
+            "France",
+            2
+          ],
+          [
+            "Czechia",
+            1
+          ],
+          [
+            "Belgium",
+            1
+          ],
+          [
+            "Australia",
+            1
+          ]
+        ],
+        "sent_by_hq_country": [
+          [
+            "Netherlands",
+            3034
+          ],
+          [
+            "Norway",
+            2167
+          ],
+          [
+            "Sweden",
+            108
+          ],
+          [
+            "Germany",
+            59
+          ],
+          [
+            "Switzerland",
+            31
+          ],
+          [
+            "Spain",
+            30
+          ],
+          [
+            "Poland",
+            18
+          ],
+          [
+            "Canada",
+            13
+          ],
+          [
+            "Singapore",
+            11
+          ],
+          [
+            "Austria",
+            6
+          ],
+          [
+            "Ireland",
+            5
+          ],
+          [
+            "Finland",
+            5
+          ],
+          [
+            "Romania",
+            2
+          ],
+          [
+            "Italy",
+            2
+          ],
+          [
+            "France",
+            2
+          ],
+          [
+            "Czechia",
+            1
+          ],
+          [
+            "Belgium",
+            1
+          ],
+          [
+            "Australia",
+            1
+          ]
+        ]
+      },
+      "error": null,
+      "category": "elasticmail_tracking",
+      "campaigns": [],
+      "role": "tracking"
+    },
+    {
+      "id": "elasticmail__India__employers__hire_interns_sent_db",
+      "path": "elasticmail/India/employers/hire_interns_sent.db",
+      "size_bytes": 7172096,
+      "size": "6.8 MB",
+      "mtime": "2026-09-19",
+      "tables": {
+        "email_sent": 21084
+      },
+      "metrics": {
+        "email_sent_rows": 21084,
+        "email_sent_status_sent": 21041,
+        "email_sent_status_invalid": 27,
+        "sent_by_source_db": [
+          [
+            "India (Companies)",
+            15463
+          ],
+          [
+            "India (Naukri)",
+            3842
+          ],
+          [
+            "India (Startups)",
+            1736
+          ]
+        ]
+      },
+      "error": null,
+      "category": "elasticmail_tracking",
+      "campaigns": [],
+      "role": "tracking"
+    },
+    {
+      "id": "elasticmail__Indonesia__employers__hire_interns_id_sent_db",
+      "path": "elasticmail/Indonesia/employers/hire_interns_id_sent.db",
+      "size_bytes": 20480,
+      "size": "20.0 KB",
+      "mtime": "2026-09-19",
+      "tables": {
+        "email_sent": 0
+      },
+      "metrics": {
+        "email_sent_rows": 0,
+        "email_sent_status_sent": 0,
+        "email_sent_status_invalid": 0,
+        "sent_by_source_db": []
+      },
+      "error": null,
+      "category": "elasticmail_tracking",
+      "campaigns": [],
+      "role": "tracking"
+    },
+    {
+      "id": "elasticmail__Pakistan__employers__hire_interns_pk_sent_db",
+      "path": "elasticmail/Pakistan/employers/hire_interns_pk_sent.db",
+      "size_bytes": 20480,
+      "size": "20.0 KB",
+      "mtime": "2026-09-19",
+      "tables": {
+        "email_sent": 0
+      },
+      "metrics": {
+        "email_sent_rows": 0,
+        "email_sent_status_sent": 0,
+        "email_sent_status_invalid": 0,
+        "sent_by_source_db": []
+      },
+      "error": null,
+      "category": "elasticmail_tracking",
+      "campaigns": [],
+      "role": "tracking"
+    },
+    {
+      "id": "elasticmail__shared_do_not_email_db",
+      "path": "elasticmail/shared_do_not_email.db",
+      "size_bytes": 28672,
+      "size": "28.0 KB",
+      "mtime": "2026-09-20",
+      "tables": {
+        "do_not_email": 63
+      },
+      "metrics": {},
+      "error": null,
+      "category": "elasticmail_tracking",
+      "campaigns": [],
+      "role": "tracking"
+    },
+    {
+      "id": "FacebookComment__fb_history_db",
+      "path": "FacebookComment/fb_history.db",
+      "size_bytes": 20480,
+      "size": "20.0 KB",
+      "mtime": "2026-07-08",
+      "tables": {
+        "bot_state": 1,
+        "commented_posts": 34
+      },
+      "metrics": {},
+      "error": null,
+      "category": "social_ops",
+      "campaigns": [],
+      "role": "other"
+    },
+    {
+      "id": "IASGovt__data__india_govt_contacts_db",
+      "path": "IASGovt/data/india_govt_contacts.db",
+      "size_bytes": 413696,
+      "size": "404.0 KB",
+      "mtime": "2026-08-25",
+      "tables": {
+        "email_sent": 221,
+        "officers": 294,
+        "organizations": 412,
+        "scrape_meta": 2
+      },
+      "metrics": {
+        "officers": 294,
+        "organizations": 412,
+        "email_sent_rows": 221
+      },
+      "error": null,
+      "category": "govt_contacts",
+      "campaigns": [],
+      "role": "data_not_wired_to_elasticmail_gcc_or_internsafari"
+    },
+    {
+      "id": "InternComm__intern_emails_db",
+      "path": "InternComm/intern_emails.db",
+      "size_bytes": 86016,
+      "size": "84.0 KB",
+      "mtime": "2026-08-25",
+      "tables": {
+        "sent_emails": 431
+      },
+      "metrics": {},
+      "error": null,
+      "category": "outreach_other",
+      "campaigns": [],
+      "role": "other"
+    },
+    {
+      "id": "investment__data__db__ca_bulk_db",
+      "path": "investment/data/db/ca_bulk.db",
+      "size_bytes": 872448,
+      "size": "852.0 KB",
+      "mtime": "2026-08-25",
+      "tables": {
+        "bulk_state": 2,
+        "ca_listings": 2003,
+        "ca_searches": 20
+      },
+      "metrics": {},
+      "error": null,
+      "category": "other_apps",
+      "campaigns": [],
+      "role": "other"
+    },
+    {
+      "id": "investment__data__db__immigration_db",
+      "path": "investment/data/db/immigration.db",
+      "size_bytes": 2453504,
+      "size": "2.3 MB",
+      "mtime": "2026-08-25",
+      "tables": {
+        "campaign_subjects": 1449,
+        "companies": 1259,
+        "company_emails": 7984,
+        "email_sent": 997,
+        "reply_forwards": 0,
+        "search_queries": 305
+      },
+      "metrics": {
+        "companies": 1259,
+        "company_emails": 7984,
+        "email_sent_rows": 997,
+        "email_sent_status_sent": 995,
+        "email_sent_status_invalid": 0
+      },
+      "error": null,
+      "category": "other_apps",
+      "campaigns": [],
+      "role": "other"
+    },
+    {
+      "id": "investment__internship_runner__data__db__internships_db",
+      "path": "investment/internship_runner/data/db/internships.db",
+      "size_bytes": 24576,
+      "size": "24.0 KB",
+      "mtime": "2026-06-16",
+      "tables": {
+        "applications": 1,
+        "internships": 1
+      },
+      "metrics": {},
+      "error": null,
+      "category": "other_apps",
+      "campaigns": [],
+      "role": "other"
+    },
+    {
+      "id": "Jobs__CVL-ScraperLinkedIn_SendMails__archive__linkedin_data_db",
+      "path": "Jobs/CVL-ScraperLinkedIn_SendMails/archive/linkedin_data.db",
+      "size_bytes": 8126464,
+      "size": "7.8 MB",
+      "mtime": "2026-08-25",
+      "tables": {
+        "companies": 480,
+        "criteria_countries": 47,
+        "criteria_industries": 168,
+        "criteria_sizes": 8,
+        "email_attempts": 4899,
+        "employees": 3011,
+        "processed_emails": 505,
+        "search_combinations": 27412,
+        "search_filters": 5,
+        "send_runs": 75
+      },
+      "metrics": {
+        "companies": 480
+      },
+      "error": null,
+      "category": "jobs_other",
+      "campaigns": [],
+      "role": "other"
+    },
+    {
+      "id": "Jobs__CVL-ScraperLinkedIn_SendMails__data__db__linkedin_data_db",
+      "path": "Jobs/CVL-ScraperLinkedIn_SendMails/data/db/linkedin_data.db",
+      "size_bytes": 28803072,
+      "size": "27.5 MB",
+      "mtime": "2026-08-25",
+      "tables": {
+        "companies": 3541,
+        "criteria_countries": 47,
+        "criteria_industries": 168,
+        "criteria_sizes": 8,
+        "email_attempts": 8294,
+        "employee_email_state": 7894,
+        "employees": 22595,
+        "exclusion_log": 57,
+        "pipeline_batch_runs": 41,
+        "pipeline_batch_steps": 185,
+        "pipeline_summary_results": 1,
+        "processed_emails": 744,
+        "scraper_runs": 93,
+        "search_combinations": 27412,
+        "search_filters": 5,
+        "send_runs": 129,
+        "zerobounce_validation": 16038
+      },
+      "metrics": {
+        "companies": 3541
+      },
+      "error": null,
+      "category": "jobs_other",
+      "campaigns": [],
+      "role": "other"
+    },
+    {
+      "id": "Jobs__GovData_Australia_Sponsors__data__australia_sponsored_employers_db",
+      "path": "Jobs/GovData_Australia_Sponsors/data/australia_sponsored_employers.db",
+      "size_bytes": 32768,
+      "size": "32.0 KB",
+      "mtime": "2026-09-05",
+      "tables": {
+        "australia_sponsors": 40,
+        "company_emails": 4,
+        "email_sent": 0
+      },
+      "metrics": {
+        "company_emails": 4,
+        "orgs": 40,
+        "email_sent_rows": 0,
+        "email_sent_status_sent": 0,
+        "email_sent_status_invalid": 0
+      },
+      "error": null,
+      "category": "govdata_sponsors",
+      "intl_gcc": "included",
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "Jobs__GovData_Austria_Sponsors__data__austria_sponsored_employers_db",
+      "path": "Jobs/GovData_Austria_Sponsors/data/austria_sponsored_employers.db",
+      "size_bytes": 32768,
+      "size": "32.0 KB",
+      "mtime": "2026-09-05",
+      "tables": {
+        "austria_sponsors": 30,
+        "company_emails": 18,
+        "email_sent": 0
+      },
+      "metrics": {
+        "company_emails": 18,
+        "orgs": 30,
+        "email_sent_rows": 0,
+        "email_sent_status_sent": 0,
+        "email_sent_status_invalid": 0
+      },
+      "error": null,
+      "category": "govdata_sponsors",
+      "intl_gcc": "included",
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "Jobs__GovData_Belgium_Sponsors__data__belgium_sponsored_employers_db",
+      "path": "Jobs/GovData_Belgium_Sponsors/data/belgium_sponsored_employers.db",
+      "size_bytes": 24576,
+      "size": "24.0 KB",
+      "mtime": "2026-09-05",
+      "tables": {
+        "belgium_sponsors": 28,
+        "company_emails": 2,
+        "email_sent": 0
+      },
+      "metrics": {
+        "company_emails": 2,
+        "orgs": 28,
+        "email_sent_rows": 0,
+        "email_sent_status_sent": 0,
+        "email_sent_status_invalid": 0
+      },
+      "error": null,
+      "category": "govdata_sponsors",
+      "intl_gcc": "included",
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "Jobs__GovData_Canada_LMIA__canada_lmia_employers_db",
+      "path": "Jobs/GovData_Canada_LMIA/canada_lmia_employers.db",
+      "size_bytes": 0,
+      "size": "0 B",
+      "mtime": "2026-08-28",
+      "tables": {},
+      "metrics": {},
+      "error": "empty",
+      "category": "govdata_sponsors",
+      "campaigns": [],
+      "role": "data_not_wired_to_elasticmail_gcc_or_internsafari"
+    },
+    {
+      "id": "Jobs__GovData_Canada_LMIA__data__canada_lmia_employers_db",
+      "path": "Jobs/GovData_Canada_LMIA/data/canada_lmia_employers.db",
+      "size_bytes": 32768,
+      "size": "32.0 KB",
+      "mtime": "2026-09-05",
+      "tables": {
+        "canada_sponsors": 49,
+        "company_emails": 17
+      },
+      "metrics": {
+        "company_emails": 17,
+        "orgs": 49
+      },
+      "error": null,
+      "category": "govdata_sponsors",
+      "intl_gcc": "included",
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "Jobs__GovData_Czechia_Sponsors__data__czechia_sponsored_employers_db",
+      "path": "Jobs/GovData_Czechia_Sponsors/data/czechia_sponsored_employers.db",
+      "size_bytes": 24576,
+      "size": "24.0 KB",
+      "mtime": "2026-09-05",
+      "tables": {
+        "company_emails": 2,
+        "czechia_sponsors": 28,
+        "email_sent": 0
+      },
+      "metrics": {
+        "company_emails": 2,
+        "orgs": 28,
+        "email_sent_rows": 0,
+        "email_sent_status_sent": 0,
+        "email_sent_status_invalid": 0
+      },
+      "error": null,
+      "category": "govdata_sponsors",
+      "intl_gcc": "included",
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "Jobs__GovData_Finland_Sponsors__data__finland_sponsored_employers_db",
+      "path": "Jobs/GovData_Finland_Sponsors/data/finland_sponsored_employers.db",
+      "size_bytes": 24576,
+      "size": "24.0 KB",
+      "mtime": "2026-09-05",
+      "tables": {
+        "company_emails": 6,
+        "email_sent": 0,
+        "finland_sponsors": 28
+      },
+      "metrics": {
+        "company_emails": 6,
+        "orgs": 28,
+        "email_sent_rows": 0,
+        "email_sent_status_sent": 0,
+        "email_sent_status_invalid": 0
+      },
+      "error": null,
+      "category": "govdata_sponsors",
+      "intl_gcc": "included",
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "Jobs__GovData_France_Sponsors__data__france_sponsored_employers_db",
+      "path": "Jobs/GovData_France_Sponsors/data/france_sponsored_employers.db",
+      "size_bytes": 32768,
+      "size": "32.0 KB",
+      "mtime": "2026-09-05",
+      "tables": {
+        "company_emails": 5,
+        "email_sent": 0,
+        "france_sponsors": 50
+      },
+      "metrics": {
+        "company_emails": 5,
+        "orgs": 50,
+        "email_sent_rows": 0,
+        "email_sent_status_sent": 0,
+        "email_sent_status_invalid": 0
+      },
+      "error": null,
+      "category": "govdata_sponsors",
+      "intl_gcc": "included",
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "Jobs__GovData_Germany_Sponsors__data__germany_sponsored_employers_db",
+      "path": "Jobs/GovData_Germany_Sponsors/data/germany_sponsored_employers.db",
+      "size_bytes": 77824,
+      "size": "76.0 KB",
+      "mtime": "2026-09-05",
+      "tables": {
+        "company_emails": 78,
+        "email_sent": 0,
+        "germany_sponsors": 194
+      },
+      "metrics": {
+        "company_emails": 78,
+        "orgs": 194,
+        "email_sent_rows": 0,
+        "email_sent_status_sent": 0,
+        "email_sent_status_invalid": 0
+      },
+      "error": null,
+      "category": "govdata_sponsors",
+      "intl_gcc": "included",
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "Jobs__GovData_Ireland_DETE__data__ireland_dete_sponsors_db",
+      "path": "Jobs/GovData_Ireland_DETE/data/ireland_dete_sponsors.db",
+      "size_bytes": 32768,
+      "size": "32.0 KB",
+      "mtime": "2026-09-05",
+      "tables": {
+        "company_emails": 5,
+        "ireland_sponsors": 42
+      },
+      "metrics": {
+        "company_emails": 5,
+        "orgs": 42
+      },
+      "error": null,
+      "category": "govdata_sponsors",
+      "intl_gcc": "included",
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "Jobs__GovData_Italy_Sponsors__data__italy_sponsored_employers_db",
+      "path": "Jobs/GovData_Italy_Sponsors/data/italy_sponsored_employers.db",
+      "size_bytes": 32768,
+      "size": "32.0 KB",
+      "mtime": "2026-09-05",
+      "tables": {
+        "company_emails": 3,
+        "email_sent": 0,
+        "italy_sponsors": 39
+      },
+      "metrics": {
+        "company_emails": 3,
+        "orgs": 39,
+        "email_sent_rows": 0,
+        "email_sent_status_sent": 0,
+        "email_sent_status_invalid": 0
+      },
+      "error": null,
+      "category": "govdata_sponsors",
+      "intl_gcc": "included",
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "Jobs__GovData_Netherlands_IND__data__netherlands_ind_sponsors_db",
+      "path": "Jobs/GovData_Netherlands_IND/data/netherlands_ind_sponsors.db",
+      "size_bytes": 5140480,
+      "size": "4.9 MB",
+      "mtime": "2026-09-20",
+      "tables": {
+        "company_emails": 5689,
+        "email_sent": 2727,
+        "email_sent_reset_backup": 873,
+        "netherlands_sponsors": 12927
+      },
+      "metrics": {
+        "company_emails": 5689,
+        "orgs": 12927,
+        "email_sent_rows": 2727,
+        "email_sent_status_sent": 2727,
+        "email_sent_status_invalid": 0
+      },
+      "error": null,
+      "category": "govdata_sponsors",
+      "intl_gcc": "included",
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "Jobs__GovData_NewZealand_Sponsors__data__newzealand_sponsored_employers_db",
+      "path": "Jobs/GovData_NewZealand_Sponsors/data/newzealand_sponsored_employers.db",
+      "size_bytes": 24576,
+      "size": "24.0 KB",
+      "mtime": "2026-09-05",
+      "tables": {
+        "company_emails": 0,
+        "email_sent": 0,
+        "newzealand_sponsors": 26
+      },
+      "metrics": {
+        "company_emails": 0,
+        "orgs": 26,
+        "email_sent_rows": 0,
+        "email_sent_status_sent": 0,
+        "email_sent_status_invalid": 0
+      },
+      "error": null,
+      "category": "govdata_sponsors",
+      "intl_gcc": "included",
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "Jobs__GovData_Norway_Sponsors__data__norway_sponsored_employers_db",
+      "path": "Jobs/GovData_Norway_Sponsors/data/norway_sponsored_employers.db",
+      "size_bytes": 2416640,
+      "size": "2.3 MB",
+      "mtime": "2026-09-05",
+      "tables": {
+        "company_emails": 4498,
+        "email_sent": 0,
+        "norway_sponsors": 9705
+      },
+      "metrics": {
+        "company_emails": 4498,
+        "orgs": 9705,
+        "email_sent_rows": 0,
+        "email_sent_status_sent": 0,
+        "email_sent_status_invalid": 0
+      },
+      "error": null,
+      "category": "govdata_sponsors",
+      "intl_gcc": "included",
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "Jobs__GovData_Poland_WorkPermits__data__poland_work_permit_employers_db",
+      "path": "Jobs/GovData_Poland_WorkPermits/data/poland_work_permit_employers.db",
+      "size_bytes": 32768,
+      "size": "32.0 KB",
+      "mtime": "2026-09-05",
+      "tables": {
+        "company_emails": 30,
+        "email_sent": 0,
+        "poland_sponsors": 26
+      },
+      "metrics": {
+        "company_emails": 30,
+        "orgs": 26,
+        "email_sent_rows": 0,
+        "email_sent_status_sent": 0,
+        "email_sent_status_invalid": 0
+      },
+      "error": null,
+      "category": "govdata_sponsors",
+      "intl_gcc": "included",
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "Jobs__GovData_Portugal_Sponsors__data__portugal_sponsored_employers_db",
+      "path": "Jobs/GovData_Portugal_Sponsors/data/portugal_sponsored_employers.db",
+      "size_bytes": 24576,
+      "size": "24.0 KB",
+      "mtime": "2026-09-05",
+      "tables": {
+        "company_emails": 0,
+        "email_sent": 0,
+        "portugal_sponsors": 23
+      },
+      "metrics": {
+        "company_emails": 0,
+        "orgs": 23,
+        "email_sent_rows": 0,
+        "email_sent_status_sent": 0,
+        "email_sent_status_invalid": 0
+      },
+      "error": null,
+      "category": "govdata_sponsors",
+      "intl_gcc": "included",
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "Jobs__GovData_Romania_Sponsors__data__romania_sponsored_employers_db",
+      "path": "Jobs/GovData_Romania_Sponsors/data/romania_sponsored_employers.db",
+      "size_bytes": 24576,
+      "size": "24.0 KB",
+      "mtime": "2026-09-05",
+      "tables": {
+        "company_emails": 6,
+        "email_sent": 0,
+        "romania_sponsors": 24
+      },
+      "metrics": {
+        "company_emails": 6,
+        "orgs": 24,
+        "email_sent_rows": 0,
+        "email_sent_status_sent": 0,
+        "email_sent_status_invalid": 0
+      },
+      "error": null,
+      "category": "govdata_sponsors",
+      "intl_gcc": "included",
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "Jobs__GovData_Singapore_MOM__data__singapore_mom_sponsors_db",
+      "path": "Jobs/GovData_Singapore_MOM/data/singapore_mom_sponsors.db",
+      "size_bytes": 32768,
+      "size": "32.0 KB",
+      "mtime": "2026-09-05",
+      "tables": {
+        "company_emails": 15,
+        "singapore_sponsors": 44
+      },
+      "metrics": {
+        "company_emails": 15,
+        "orgs": 44
+      },
+      "error": null,
+      "category": "govdata_sponsors",
+      "intl_gcc": "included",
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "Jobs__GovData_Spain_Sponsors__data__spain_sponsored_employers_db",
+      "path": "Jobs/GovData_Spain_Sponsors/data/spain_sponsored_employers.db",
+      "size_bytes": 40960,
+      "size": "40.0 KB",
+      "mtime": "2026-09-05",
+      "tables": {
+        "company_emails": 48,
+        "email_sent": 0,
+        "spain_sponsors": 41
+      },
+      "metrics": {
+        "company_emails": 48,
+        "orgs": 41,
+        "email_sent_rows": 0,
+        "email_sent_status_sent": 0,
+        "email_sent_status_invalid": 0
+      },
+      "error": null,
+      "category": "govdata_sponsors",
+      "intl_gcc": "included",
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "Jobs__GovData_Sweden_Sponsors__data__sweden_sponsored_employers_db",
+      "path": "Jobs/GovData_Sweden_Sponsors/data/sweden_sponsored_employers.db",
+      "size_bytes": 196608,
+      "size": "192.0 KB",
+      "mtime": "2026-09-05",
+      "tables": {
+        "company_emails": 153,
+        "email_sent": 0,
+        "sweden_sponsors": 792
+      },
+      "metrics": {
+        "company_emails": 153,
+        "orgs": 792,
+        "email_sent_rows": 0,
+        "email_sent_status_sent": 0,
+        "email_sent_status_invalid": 0
+      },
+      "error": null,
+      "category": "govdata_sponsors",
+      "intl_gcc": "included",
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "Jobs__GovData_Switzerland_Sponsors__data__switzerland_sponsored_employers_db",
+      "path": "Jobs/GovData_Switzerland_Sponsors/data/switzerland_sponsored_employers.db",
+      "size_bytes": 32768,
+      "size": "32.0 KB",
+      "mtime": "2026-09-05",
+      "tables": {
+        "company_emails": 33,
+        "email_sent": 0,
+        "switzerland_sponsors": 29
+      },
+      "metrics": {
+        "company_emails": 33,
+        "orgs": 29,
+        "email_sent_rows": 0,
+        "email_sent_status_sent": 0,
+        "email_sent_status_invalid": 0
+      },
+      "error": null,
+      "category": "govdata_sponsors",
+      "intl_gcc": "included",
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "Jobs__GovData_UK_Sponsors__data__uk_sponsored_employers_db",
+      "path": "Jobs/GovData_UK_Sponsors/data/uk_sponsored_employers.db",
+      "size_bytes": 39464960,
+      "size": "37.6 MB",
+      "mtime": "2026-09-20",
+      "tables": {
+        "company_emails": 38063,
+        "email_sent": 32176,
+        "email_sent_reset_backup": 3802,
+        "uk_sponsors": 125798
+      },
+      "metrics": {
+        "company_emails": 38063,
+        "orgs": 125798,
+        "email_sent_rows": 32176,
+        "email_sent_status_sent": 29978,
+        "email_sent_status_invalid": 2195
+      },
+      "error": null,
+      "category": "govdata_sponsors",
+      "intl_gcc": "excluded: has dedicated US/UK GCC campaign",
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "UK Licensed Sponsors"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "Jobs__GovData_US_H1B__data__us_h1b_employers_db",
+      "path": "Jobs/GovData_US_H1B/data/us_h1b_employers.db",
+      "size_bytes": 26587136,
+      "size": "25.4 MB",
+      "mtime": "2026-09-20",
+      "tables": {
+        "company_emails": 31700,
+        "email_sent": 27697,
+        "email_sent_reset_backup": 3946,
+        "h1b_employers": 60045
+      },
+      "metrics": {
+        "company_emails": 31700,
+        "orgs": 60045,
+        "email_sent_rows": 27697,
+        "email_sent_status_sent": 26469,
+        "email_sent_status_invalid": 1224
+      },
+      "error": null,
+      "category": "govdata_sponsors",
+      "intl_gcc": "excluded: has dedicated US/UK GCC campaign",
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "US H1B Sponsors"
+        }
+      ],
+      "role": "campaign_source"
+    },
+    {
+      "id": "Jobs__StaffingUSA__data__db__immigration_db",
+      "path": "Jobs/StaffingUSA/data/db/immigration.db",
+      "size_bytes": 868352,
+      "size": "848.0 KB",
+      "mtime": "2026-08-25",
+      "tables": {
+        "campaign_subjects": 192,
+        "companies": 551,
+        "company_emails": 2656,
+        "email_sent": 51,
+        "reply_forwards": 0,
+        "search_queries": 121
+      },
+      "metrics": {
+        "companies": 551,
+        "company_emails": 2656,
+        "email_sent_rows": 51,
+        "email_sent_status_sent": 51,
+        "email_sent_status_invalid": 0
+      },
+      "error": null,
+      "category": "jobs_other",
+      "campaigns": [],
+      "role": "other"
+    },
+    {
+      "id": "Jobs__StaffingUSA__data__db__staffing_usa_db",
+      "path": "Jobs/StaffingUSA/data/db/staffing_usa.db",
+      "size_bytes": 3268608,
+      "size": "3.1 MB",
+      "mtime": "2026-08-25",
+      "tables": {
+        "campaign_subjects": 1,
+        "companies": 4874,
+        "company_emails": 2188,
+        "email_sent": 1485,
+        "ignore_list": 2,
+        "reply_forwards": 0,
+        "search_queries": 1366
+      },
+      "metrics": {
+        "companies": 4874,
+        "company_emails": 2188,
+        "email_sent_rows": 1485,
+        "email_sent_status_sent": 1480,
+        "email_sent_status_invalid": 0
+      },
+      "error": null,
+      "category": "jobs_other",
+      "campaigns": [],
+      "role": "other"
+    },
+    {
+      "id": "Naukri_Automation__data__naukri_jobs_db",
+      "path": "Naukri_Automation/data/naukri_jobs.db",
+      "size_bytes": 45056,
+      "size": "44.0 KB",
+      "mtime": "2026-08-31",
+      "tables": {
+        "applied_jobs": 83
+      },
+      "metrics": {},
+      "error": null,
+      "category": "naukri_jobs",
+      "campaigns": [],
+      "role": "other"
+    },
+    {
+      "id": "Script_to_run_all_LinkedIn_Instagram_scripts__Databases__linkedin_ai_comments_db",
+      "path": "Script_to_run_all_LinkedIn_Instagram_scripts/Databases/linkedin_ai_comments.db",
+      "size_bytes": 16384,
+      "size": "16.0 KB",
+      "mtime": "2026-06-23",
+      "tables": {
+        "ai_commented_posts": 4
+      },
+      "metrics": {},
+      "error": null,
+      "category": "social_ops",
+      "campaigns": [],
+      "role": "other"
+    },
+    {
+      "id": "Script_to_run_all_LinkedIn_Instagram_scripts__Databases__linkedin_likes_db",
+      "path": "Script_to_run_all_LinkedIn_Instagram_scripts/Databases/linkedin_likes.db",
+      "size_bytes": 81920,
+      "size": "80.0 KB",
+      "mtime": "2026-04-17",
+      "tables": {
+        "liked_posts": 83
+      },
+      "metrics": {},
+      "error": null,
+      "category": "social_ops",
+      "campaigns": [],
+      "role": "other"
+    },
+    {
+      "id": "Script_to_run_all_LinkedIn_Instagram_scripts__Databases__linkedin_posts_db",
+      "path": "Script_to_run_all_LinkedIn_Instagram_scripts/Databases/linkedin_posts.db",
+      "size_bytes": 40960,
+      "size": "40.0 KB",
+      "mtime": "2026-04-12",
+      "tables": {
+        "posts": 31
+      },
+      "metrics": {},
+      "error": null,
+      "category": "social_ops",
+      "campaigns": [],
+      "role": "other"
+    },
+    {
+      "id": "SmallNotFrequent__LinkedIn_Like__Working__congratulations_db",
+      "path": "SmallNotFrequent/LinkedIn_Like/Working/congratulations.db",
+      "size_bytes": 16384,
+      "size": "16.0 KB",
+      "mtime": "2026-07-11",
+      "tables": {
+        "congratulated_posts": 0
+      },
+      "metrics": {},
+      "error": null,
+      "category": "social_ops",
+      "campaigns": [],
+      "role": "other"
+    },
+    {
+      "id": "SmallNotFrequent__LinkedIn_Like__Working__linkedin_ai_comments_db",
+      "path": "SmallNotFrequent/LinkedIn_Like/Working/linkedin_ai_comments.db",
+      "size_bytes": 2703360,
+      "size": "2.6 MB",
+      "mtime": "2026-08-08",
+      "tables": {
+        "ai_commented_posts": 2037,
+        "sent_emails": 1
+      },
+      "metrics": {},
+      "error": null,
+      "category": "social_ops",
+      "campaigns": [],
+      "role": "other"
+    },
+    {
+      "id": "SmallNotFrequent__LinkedIn_Like__Working__linkedin_colleges_db",
+      "path": "SmallNotFrequent/LinkedIn_Like/Working/linkedin_colleges.db",
+      "size_bytes": 360448,
+      "size": "352.0 KB",
+      "mtime": "2026-06-30",
+      "tables": {
+        "colleges": 2000
+      },
+      "metrics": {
+        "colleges": 2000
+      },
+      "error": null,
+      "category": "social_ops",
+      "campaigns": [],
+      "role": "other"
+    },
+    {
+      "id": "SmallNotFrequent__LinkedIn_Like__Working__linkedin_connections_db",
+      "path": "SmallNotFrequent/LinkedIn_Like/Working/linkedin_connections.db",
+      "size_bytes": 274432,
+      "size": "268.0 KB",
+      "mtime": "2026-07-23",
+      "tables": {
+        "sent_connections": 523,
+        "sent_invite_comment_replies": 29
+      },
+      "metrics": {},
+      "error": null,
+      "category": "social_ops",
+      "campaigns": [],
+      "role": "other"
+    },
+    {
+      "id": "SmallNotFrequent__LinkedIn_Like__Working__linkedin_jobs_db",
+      "path": "SmallNotFrequent/LinkedIn_Like/Working/linkedin_jobs.db",
+      "size_bytes": 53248,
+      "size": "52.0 KB",
+      "mtime": "2026-09-01",
+      "tables": {
+        "job_applications": 134
+      },
+      "metrics": {},
+      "error": null,
+      "category": "social_ops",
+      "campaigns": [],
+      "role": "other"
+    },
+    {
+      "id": "SmallNotFrequent__LinkedIn_Like__Working__linkedin_likes_db",
+      "path": "SmallNotFrequent/LinkedIn_Like/Working/linkedin_likes.db",
+      "size_bytes": 90112,
+      "size": "88.0 KB",
+      "mtime": "2026-06-16",
+      "tables": {
+        "liked_posts": 96
+      },
+      "metrics": {},
+      "error": null,
+      "category": "social_ops",
+      "campaigns": [],
+      "role": "other"
+    },
+    {
+      "id": "SmallNotFrequent__LinkedIn_post__Working__linkedin_posts_db",
+      "path": "SmallNotFrequent/LinkedIn_post/Working/linkedin_posts.db",
+      "size_bytes": 61440,
+      "size": "60.0 KB",
+      "mtime": "2026-07-11",
+      "tables": {
+        "ai_posts_log": 2,
+        "posts": 31,
+        "published_posts_history": 24
+      },
+      "metrics": {},
+      "error": null,
+      "category": "social_ops",
+      "campaigns": [],
+      "role": "other"
+    },
+    {
+      "id": "SmallNotFrequent__Scrape_aishe__aishe_colleges_db",
+      "path": "SmallNotFrequent/Scrape_aishe/aishe_colleges.db",
+      "size_bytes": 14409728,
+      "size": "13.7 MB",
+      "mtime": "2026-07-25",
+      "tables": {
+        "college_generic_emails": 0,
+        "colleges": 49318,
+        "scrape_meta": 1
+      },
+      "metrics": {
+        "colleges": 49318
+      },
+      "error": null,
+      "category": "other_apps",
+      "campaigns": [],
+      "role": "other"
+    },
+    {
+      "id": "SmallNotFrequent__tweetsALL - Copy__tweets_db",
+      "path": "SmallNotFrequent/tweetsALL - Copy/tweets.db",
+      "size_bytes": 32768,
+      "size": "32.0 KB",
+      "mtime": "2026-06-07",
+      "tables": {
+        "retweet_handles": 16,
+        "tweets": 16
+      },
+      "metrics": {},
+      "error": null,
+      "category": "social_ops",
+      "campaigns": [],
+      "role": "other"
+    },
+    {
+      "id": "SmallNotFrequent__tweetsALL__tweets_db",
+      "path": "SmallNotFrequent/tweetsALL/tweets.db",
+      "size_bytes": 57344,
+      "size": "56.0 KB",
+      "mtime": "2026-08-30",
+      "tables": {
+        "retweet_handles": 83,
+        "tweet_lists": 1,
+        "tweets": 26
+      },
+      "metrics": {},
+      "error": null,
+      "category": "social_ops",
+      "campaigns": [],
+      "role": "other"
+    },
+    {
+      "id": "TPO__tpo_results_db",
+      "path": "TPO/tpo_results.db",
+      "size_bytes": 49152,
+      "size": "48.0 KB",
+      "mtime": "2026-08-25",
+      "tables": {
+        "keywords": 56,
+        "results": 48,
+        "state": 3
+      },
+      "metrics": {},
+      "error": null,
+      "category": "outreach_other",
+      "campaigns": [],
+      "role": "other"
+    },
+    {
+      "id": "VITInternships__Students__vit_students_outreach_db",
+      "path": "VITInternships/Students/vit_students_outreach.db",
+      "size_bytes": 114688,
+      "size": "112.0 KB",
+      "mtime": "2026-08-31",
+      "tables": {
+        "email_deliveries": 100,
+        "info_notice_deliveries": 100,
+        "saas_notice_deliveries": 100,
+        "students": 100
+      },
+      "metrics": {},
+      "error": null,
+      "category": "outreach_other",
+      "campaigns": [],
+      "role": "other"
+    },
+    {
+      "id": "Whatsapp__iic_whatsapp_tracker_db",
+      "path": "Whatsapp/iic_whatsapp_tracker.db",
+      "size_bytes": 86016,
+      "size": "84.0 KB",
+      "mtime": "2026-07-26",
+      "tables": {
+        "campaign_deliveries": 253,
+        "campaigns": 1,
+        "candidates": 309,
+        "ignore_list": 0
+      },
+      "metrics": {
+        "campaign_deliveries": 253,
+        "campaign_deliveries_by_status": [
+          [
+            "failed_sms",
+            44
+          ],
+          [
+            "sent_sms",
+            209
+          ]
+        ]
+      },
+      "error": null,
+      "category": "social_ops",
+      "campaigns": [],
+      "role": "other"
+    },
+    {
+      "id": "Whatsapp__karunya_tracker_db",
+      "path": "Whatsapp/karunya_tracker.db",
+      "size_bytes": 32768,
+      "size": "32.0 KB",
+      "mtime": "2026-07-25",
+      "tables": {
+        "campaign_deliveries": 16,
+        "campaigns": 1,
+        "candidates": 16,
+        "ignore_list": 0
+      },
+      "metrics": {
+        "campaign_deliveries": 16,
+        "campaign_deliveries_by_status": [
+          [
+            "sent_sms",
+            16
+          ]
+        ]
+      },
+      "error": null,
+      "category": "social_ops",
+      "campaigns": [],
+      "role": "other"
+    },
+    {
+      "id": "Whatsapp__whatsapp_tracker_db",
+      "path": "Whatsapp/whatsapp_tracker.db",
+      "size_bytes": 405504,
+      "size": "396.0 KB",
+      "mtime": "2026-08-25",
+      "tables": {
+        "campaign_deliveries": 3065,
+        "campaigns": 4,
+        "candidates": 479,
+        "ignore_list": 3
+      },
+      "metrics": {
+        "campaign_deliveries": 3065,
+        "campaign_deliveries_by_status": [
+          [
+            "sent_email",
+            1417
+          ],
+          [
+            "sent_sms",
+            1648
+          ]
+        ]
+      },
+      "error": null,
+      "category": "social_ops",
+      "campaigns": [],
+      "role": "other"
+    },
+    {
+      "id": "zeroclone__cycles__state__pipeline_registry_db",
+      "path": "zeroclone/cycles/state/pipeline_registry.db",
+      "size_bytes": 53248,
+      "size": "52.0 KB",
+      "mtime": "2026-06-30",
+      "tables": {
+        "processed_files": 56,
+        "validation_unprocessed": 0
+      },
+      "metrics": {},
+      "error": null,
+      "category": "other_apps",
+      "campaigns": [],
+      "role": "other"
+    }
+  ],
+  "contact_db_campaign_snapshot": [
+    {
+      "path": "CRM/Colleges/India/colleges_instagram_backup.db",
+      "category": "crm_colleges",
+      "wired": false,
+      "campaigns": [],
+      "local_email_sent": 0,
+      "metrics": {
+        "colleges": 45126,
+        "faculty_emails": 31156,
+        "campaign_deliveries": 5656
+      }
+    },
+    {
+      "path": "CRM/Colleges/India/colleges_instagram_backup_20260815.db",
+      "category": "crm_colleges",
+      "wired": false,
+      "campaigns": [],
+      "local_email_sent": 0,
+      "metrics": {
+        "colleges": 45126,
+        "faculty_emails": 31156,
+        "campaign_deliveries": 5656
+      }
+    },
+    {
+      "path": "CRM/Colleges/India/faculty_emails.db",
+      "category": "crm_colleges",
+      "wired": false,
+      "campaigns": [],
+      "local_email_sent": 0,
+      "metrics": {
+        "colleges": 0,
+        "faculty_emails": 0
+      }
+    },
+    {
+      "path": "CRM/Colleges/India/FacultyScraper/college_faculty.db",
+      "category": "crm_colleges",
+      "wired": false,
+      "campaigns": [],
+      "local_email_sent": 0,
+      "metrics": {}
+    },
+    {
+      "path": "CRM/Colleges/India/FacultyScraper/data/colleges.db",
+      "category": "crm_colleges",
+      "wired": false,
+      "campaigns": [],
+      "local_email_sent": 0,
+      "metrics": {}
+    },
+    {
+      "path": "CRM/Colleges/India/FacultyScraper/data/faculty_database.db",
+      "category": "crm_colleges",
+      "wired": false,
+      "campaigns": [],
+      "local_email_sent": 0,
+      "metrics": {}
+    },
+    {
+      "path": "CRM/Colleges/India/FacultyScraper/data/faculty_emails.db",
+      "category": "crm_colleges",
+      "wired": false,
+      "campaigns": [],
+      "local_email_sent": 0,
+      "metrics": {
+        "colleges": 0,
+        "faculty_emails": 0,
+        "campaign_deliveries": 0
+      }
+    },
+    {
+      "path": "CRM/Colleges/Pakistan/colleges.db",
+      "category": "crm_colleges",
+      "wired": false,
+      "campaigns": [],
+      "local_email_sent": 0,
+      "metrics": {}
+    },
+    {
+      "path": "CRM/Colleges/Pakistan/Companies/companies_Pakistan.db",
+      "category": "crm_colleges",
+      "wired": false,
+      "campaigns": [],
+      "local_email_sent": 0,
+      "metrics": {}
+    },
+    {
+      "path": "CRM/Companies/Gulf/companies_gulf.db",
+      "category": "crm_companies",
+      "wired": false,
+      "campaigns": [],
+      "local_email_sent": 0,
+      "metrics": {
+        "companies": 1836,
+        "emails": 2715
+      }
+    },
+    {
+      "path": "CRM/Companies/India/companies_india.db",
+      "category": "crm_companies",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "InternSafari",
+          "campaign": "India Hire Interns"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {
+        "companies": 7813,
+        "emails": 12344
+      }
+    },
+    {
+      "path": "CRM/Companies/Indonesia/companies_indonesia.db",
+      "category": "crm_companies",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "InternSafari",
+          "campaign": "Indonesia Hire Interns"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {
+        "companies": 19362,
+        "emails": 27918
+      }
+    },
+    {
+      "path": "CRM/Companies/Pakistan/companies_Pakistan.db",
+      "category": "crm_companies",
+      "wired": false,
+      "campaigns": [],
+      "local_email_sent": 0,
+      "metrics": {}
+    },
+    {
+      "path": "CRM/databases/colleges/bangladesh/colleges_bangladesh.db",
+      "category": "crm_colleges",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "InternSafari",
+          "campaign": "Bangladesh Colleges"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {
+        "colleges_bangladesh": 1734
+      }
+    },
+    {
+      "path": "CRM/databases/colleges/india/colleges_instagram.db",
+      "category": "crm_colleges",
+      "wired": false,
+      "campaigns": [],
+      "local_email_sent": 0,
+      "metrics": {
+        "colleges": 45128,
+        "faculty_emails": 31156,
+        "campaign_deliveries": 5656
+      }
+    },
+    {
+      "path": "CRM/databases/colleges/india/faculty_emails.db",
+      "category": "crm_colleges",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "InternSafari",
+          "campaign": "India Colleges (faculty)"
+        }
+      ],
+      "local_email_sent": 5068,
+      "metrics": {
+        "colleges": 45149,
+        "faculty_emails": 93319,
+        "campaign_deliveries": 11471
+      }
+    },
+    {
+      "path": "CRM/databases/colleges/indonesia/colleges_indonesia.db",
+      "category": "crm_colleges",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "InternSafari",
+          "campaign": "Indonesia Colleges"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {
+        "colleges_indonesia": 3252
+      }
+    },
+    {
+      "path": "CRM/databases/colleges/nepal/colleges_nepal.db",
+      "category": "crm_colleges",
+      "wired": false,
+      "campaigns": [],
+      "local_email_sent": 0,
+      "metrics": {
+        "colleges": 14
+      }
+    },
+    {
+      "path": "CRM/databases/colleges/pakistan/colleges_pakistan.db",
+      "category": "crm_colleges",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "InternSafari",
+          "campaign": "Pakistan Colleges"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {
+        "colleges_pakistan": 3787
+      }
+    },
+    {
+      "path": "CRM/databases/colleges/sri_lanka/colleges_srilanka.db",
+      "category": "crm_colleges",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "InternSafari",
+          "campaign": "Sri Lanka Colleges"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {
+        "colleges": 13
+      }
+    },
+    {
+      "path": "CRM/databases/companies/bangladesh/companies_bangladesh.db",
+      "category": "crm_companies",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "InternSafari",
+          "campaign": "Bangladesh Hire Interns"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {
+        "companies": 14043,
+        "emails": 22160
+      }
+    },
+    {
+      "path": "CRM/databases/companies/bangladesh/startups_bangladesh.db",
+      "category": "crm_companies",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "InternSafari",
+          "campaign": "Bangladesh Hire Interns"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {}
+    },
+    {
+      "path": "CRM/databases/companies/india/companies_india.db",
+      "category": "crm_companies",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "InternSafari",
+          "campaign": "India Hire Interns"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {
+        "companies": 28988,
+        "emails": 46042
+      }
+    },
+    {
+      "path": "CRM/databases/companies/india/nasscom_companies.db",
+      "category": "crm_companies",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "InternSafari",
+          "campaign": "India Hire Interns"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {
+        "companies": 3337,
+        "company_emails": 2744,
+        "campaign_deliveries": 4
+      }
+    },
+    {
+      "path": "CRM/databases/companies/india/wellfound.db",
+      "category": "crm_companies",
+      "wired": false,
+      "campaigns": [],
+      "local_email_sent": 0,
+      "metrics": {
+        "companies": 60,
+        "emails": 20
+      }
+    },
+    {
+      "path": "CRM/databases/companies/indonesia/companies_indonesia.db",
+      "category": "crm_companies",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "InternSafari",
+          "campaign": "Indonesia Hire Interns"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {
+        "companies": 11557,
+        "emails": 15781
+      }
+    },
+    {
+      "path": "CRM/databases/companies/pakistan/companies_pakistan.db",
+      "category": "crm_companies",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "InternSafari",
+          "campaign": "Pakistan Hire Interns"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {
+        "companies": 12965,
+        "emails": 22783
+      }
+    },
+    {
+      "path": "CRM/databases/companies/pakistan/startups_pakistan.db",
+      "category": "crm_companies",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "InternSafari",
+          "campaign": "Pakistan Hire Interns"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {}
+    },
+    {
+      "path": "IASGovt/data/india_govt_contacts.db",
+      "category": "govt_contacts",
+      "wired": false,
+      "campaigns": [],
+      "local_email_sent": 0,
+      "metrics": {}
+    },
+    {
+      "path": "Jobs/GovData_Australia_Sponsors/data/australia_sponsored_employers.db",
+      "category": "govdata_sponsors",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {
+        "company_emails": 4,
+        "orgs": 40
+      }
+    },
+    {
+      "path": "Jobs/GovData_Austria_Sponsors/data/austria_sponsored_employers.db",
+      "category": "govdata_sponsors",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {
+        "company_emails": 18,
+        "orgs": 30
+      }
+    },
+    {
+      "path": "Jobs/GovData_Belgium_Sponsors/data/belgium_sponsored_employers.db",
+      "category": "govdata_sponsors",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {
+        "company_emails": 2,
+        "orgs": 28
+      }
+    },
+    {
+      "path": "Jobs/GovData_Canada_LMIA/canada_lmia_employers.db",
+      "category": "govdata_sponsors",
+      "wired": false,
+      "campaigns": [],
+      "local_email_sent": 0,
+      "metrics": {}
+    },
+    {
+      "path": "Jobs/GovData_Canada_LMIA/data/canada_lmia_employers.db",
+      "category": "govdata_sponsors",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {
+        "company_emails": 17,
+        "orgs": 49
+      }
+    },
+    {
+      "path": "Jobs/GovData_Czechia_Sponsors/data/czechia_sponsored_employers.db",
+      "category": "govdata_sponsors",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {
+        "company_emails": 2,
+        "orgs": 28
+      }
+    },
+    {
+      "path": "Jobs/GovData_Finland_Sponsors/data/finland_sponsored_employers.db",
+      "category": "govdata_sponsors",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {
+        "company_emails": 6,
+        "orgs": 28
+      }
+    },
+    {
+      "path": "Jobs/GovData_France_Sponsors/data/france_sponsored_employers.db",
+      "category": "govdata_sponsors",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {
+        "company_emails": 5,
+        "orgs": 50
+      }
+    },
+    {
+      "path": "Jobs/GovData_Germany_Sponsors/data/germany_sponsored_employers.db",
+      "category": "govdata_sponsors",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {
+        "company_emails": 78,
+        "orgs": 194
+      }
+    },
+    {
+      "path": "Jobs/GovData_Ireland_DETE/data/ireland_dete_sponsors.db",
+      "category": "govdata_sponsors",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {
+        "company_emails": 5,
+        "orgs": 42
+      }
+    },
+    {
+      "path": "Jobs/GovData_Italy_Sponsors/data/italy_sponsored_employers.db",
+      "category": "govdata_sponsors",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {
+        "company_emails": 3,
+        "orgs": 39
+      }
+    },
+    {
+      "path": "Jobs/GovData_Netherlands_IND/data/netherlands_ind_sponsors.db",
+      "category": "govdata_sponsors",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "local_email_sent": 2727,
+      "metrics": {
+        "company_emails": 5689,
+        "orgs": 12927
+      }
+    },
+    {
+      "path": "Jobs/GovData_NewZealand_Sponsors/data/newzealand_sponsored_employers.db",
+      "category": "govdata_sponsors",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {
+        "company_emails": 0,
+        "orgs": 26
+      }
+    },
+    {
+      "path": "Jobs/GovData_Norway_Sponsors/data/norway_sponsored_employers.db",
+      "category": "govdata_sponsors",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {
+        "company_emails": 4498,
+        "orgs": 9705
+      }
+    },
+    {
+      "path": "Jobs/GovData_Poland_WorkPermits/data/poland_work_permit_employers.db",
+      "category": "govdata_sponsors",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {
+        "company_emails": 30,
+        "orgs": 26
+      }
+    },
+    {
+      "path": "Jobs/GovData_Portugal_Sponsors/data/portugal_sponsored_employers.db",
+      "category": "govdata_sponsors",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {
+        "company_emails": 0,
+        "orgs": 23
+      }
+    },
+    {
+      "path": "Jobs/GovData_Romania_Sponsors/data/romania_sponsored_employers.db",
+      "category": "govdata_sponsors",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {
+        "company_emails": 6,
+        "orgs": 24
+      }
+    },
+    {
+      "path": "Jobs/GovData_Singapore_MOM/data/singapore_mom_sponsors.db",
+      "category": "govdata_sponsors",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {
+        "company_emails": 15,
+        "orgs": 44
+      }
+    },
+    {
+      "path": "Jobs/GovData_Spain_Sponsors/data/spain_sponsored_employers.db",
+      "category": "govdata_sponsors",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {
+        "company_emails": 48,
+        "orgs": 41
+      }
+    },
+    {
+      "path": "Jobs/GovData_Sweden_Sponsors/data/sweden_sponsored_employers.db",
+      "category": "govdata_sponsors",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {
+        "company_emails": 153,
+        "orgs": 792
+      }
+    },
+    {
+      "path": "Jobs/GovData_Switzerland_Sponsors/data/switzerland_sponsored_employers.db",
+      "category": "govdata_sponsors",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "International employers (auto)"
+        }
+      ],
+      "local_email_sent": 0,
+      "metrics": {
+        "company_emails": 33,
+        "orgs": 29
+      }
+    },
+    {
+      "path": "Jobs/GovData_UK_Sponsors/data/uk_sponsored_employers.db",
+      "category": "govdata_sponsors",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "UK Licensed Sponsors"
+        }
+      ],
+      "local_email_sent": 29978,
+      "metrics": {
+        "company_emails": 38063,
+        "orgs": 125798
+      }
+    },
+    {
+      "path": "Jobs/GovData_US_H1B/data/us_h1b_employers.db",
+      "category": "govdata_sponsors",
+      "wired": true,
+      "campaigns": [
+        {
+          "product": "GCC",
+          "campaign": "US H1B Sponsors"
+        }
+      ],
+      "local_email_sent": 26469,
+      "metrics": {
+        "company_emails": 31700,
+        "orgs": 60045
+      }
+    }
+  ]
+}
