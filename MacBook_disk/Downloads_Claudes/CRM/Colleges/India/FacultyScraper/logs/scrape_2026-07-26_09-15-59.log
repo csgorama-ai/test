@@ -1,0 +1,340 @@
+2026-07-26 09:15:59,076 | INFO | Log file: /Users/sandeepjain/Downloads/Claudes/CollegeFaculty/CollegeFaculty/logs/scrape_2026-07-26_09-15-59.log
+2026-07-26 09:15:59,076 | INFO | 
+2026-07-26 09:15:59,076 | INFO | ==============================================================
+2026-07-26 09:15:59,077 | INFO | SUMMARY | overall database status (start)
+2026-07-26 09:15:59,077 | INFO | ==============================================================
+2026-07-26 09:15:59,077 | INFO | Cumulative (database)
+2026-07-26 09:15:59,077 | INFO |   Colleges:              45126
+2026-07-26 09:15:59,077 | INFO |   Emails:                674
+2026-07-26 09:15:59,078 | INFO |   Queue pending:         44800
+2026-07-26 09:15:59,078 | INFO |   Queue done:            250
+2026-07-26 09:15:59,078 | INFO |   Queue failed:          76
+2026-07-26 09:15:59,079 | INFO |   Queue skipped:         0
+2026-07-26 09:15:59,079 | INFO | --------------------------------------------------------------
+2026-07-26 09:15:59,079 | INFO | DB: /Users/sandeepjain/Downloads/Claudes/CollegeFaculty/CollegeFaculty/data/faculty_emails.db
+2026-07-26 09:15:59,079 | INFO | ==============================================================
+2026-07-26 09:15:59,079 | INFO | 
+2026-07-26 09:15:59,079 | INFO | Starting scrape | pending=44800 emails=674 limit=100 max_pages=80 delay=1.0s max_emails=none state=ALL
+2026-07-26 09:15:59,543 | INFO | [1/100] C-10528 | S.S.M. College of Education
+2026-07-26 09:15:59,543 | INFO |   URL: http://www.ssmcollegeofeducation.in/
+2026-07-26 09:16:30,161 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-07-26 09:17:20,164 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-07-26 09:18:00,037 | INFO |   ... tried 15 links (successfully loaded 13 pages) ...
+2026-07-26 09:18:31,117 | INFO |   -> pages=16 emails=0
+2026-07-26 09:18:31,201 | INFO | [2/100] C-10529 | Seth Navrang Rai Lohia Jai Ram Girls College, Lohar -Majra
+2026-07-26 09:18:31,201 | INFO |   URL: http://www.jrgcollegekkr.ac.in/
+2026-07-26 09:18:42,320 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:42,426 | INFO | [3/100] C-1053 | SOMNATH ARTS  & PHYS. EDUCATION COLLEGE-KODINAR
+2026-07-26 09:18:42,427 | INFO |   URL: http://www.somnathacademy/
+2026-07-26 09:18:53,533 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:53,638 | INFO | [4/100] C-10531 | Oxford Girls College of Education
+2026-07-26 09:18:53,638 | INFO |   URL: http://www.oxforduklana.org/
+2026-07-26 09:18:53,655 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:53,716 | INFO | [5/100] C-10533 | I.B. College, Panipat
+2026-07-26 09:18:53,716 | INFO |   URL: http://ibpgcollegepanipat.ac.in/
+2026-07-26 09:18:53,733 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:53,793 | INFO | [6/100] C-10534 | Rajiv Gandhi Mahavidyalaya, Uchana Kalan
+2026-07-26 09:18:53,794 | INFO |   URL: http://www.rgmuchana.com/
+2026-07-26 09:18:53,810 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:53,904 | INFO | [7/100] C-10535 | Technology Education & Research Institute
+2026-07-26 09:18:53,905 | INFO |   URL: http://www.terii.in/
+2026-07-26 09:18:53,932 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:54,031 | INFO | [8/100] C-10537 | S.D. Mahila Mahavidyalaya
+2026-07-26 09:18:54,032 | INFO |   URL: http://sdgirlscollege.in/
+2026-07-26 09:18:54,054 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:54,120 | INFO | [9/100] C-10538 | L.N.T. College of Education
+2026-07-26 09:18:54,120 | INFO |   URL: http://www.lntcoe.org/
+2026-07-26 09:18:54,142 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:54,209 | INFO | [10/100] C-10539 | S.G. College of Education
+2026-07-26 09:18:54,209 | INFO |   URL: http://sgcollegejulana.in/
+2026-07-26 09:18:54,231 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:54,330 | INFO | [11/100] C-1054 | SHRI SAURASHTRA COLLEGE OF MANAGEMENT & COMPUTER SCIENCE, ATKOT
+2026-07-26 09:18:54,330 | INFO |   URL: http://www.spen.edu.in/
+2026-07-26 09:18:54,353 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:54,442 | INFO | [12/100] C-10540 | Kurukshetra College of Education
+2026-07-26 09:18:54,442 | INFO |   URL: http://kurukshetracollegeofeducation.co.in/
+2026-07-26 09:18:54,464 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:54,552 | INFO | [13/100] C-10541 | Arya College of Education
+2026-07-26 09:18:54,553 | INFO |   URL: http://www.aryacollegeofeducation.in/
+2026-07-26 09:18:54,578 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:54,651 | INFO | [14/100] C-10543 | Government College, Naraingarh
+2026-07-26 09:18:54,652 | INFO |   URL: https://gcnaraingarh.edu.in/
+2026-07-26 09:18:54,678 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:54,740 | INFO | [15/100] C-10544 | Shree Ganesh College of Education
+2026-07-26 09:18:54,740 | INFO |   URL: http://shreeganesh.info/
+2026-07-26 09:18:54,767 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:54,866 | INFO | [16/100] C-10545 | Ch. Ishwar Singh Kanya Mahavidyalaya, Dhand-Dadwana Kaithal
+2026-07-26 09:18:54,867 | INFO |   URL: http://www.ciskmvdhand.com/
+2026-07-26 09:18:54,896 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:54,994 | INFO | [17/100] C-10547 | Shanti Niketan College of Education Village Fransi Hisar
+2026-07-26 09:18:54,995 | INFO |   URL: http://www.shantiniketancollegeagroha.com/
+2026-07-26 09:18:55,018 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:55,127 | INFO | [18/100] C-10549 | R.P. Indraprastha Institute of Technology
+2026-07-26 09:18:55,128 | INFO |   URL: http://www.rpiit.com/
+2026-07-26 09:18:55,146 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:55,238 | INFO | [19/100] C-1055 | UMIYAJI MAHILA B.ED. COLLEGE DHROL
+2026-07-26 09:18:55,238 | INFO |   URL: http://www.umiyajicollege.org/
+2026-07-26 09:18:55,257 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:55,338 | INFO | [20/100] C-10550 | D.A.V. College, Cheeka
+2026-07-26 09:18:55,338 | INFO |   URL: http://www.davcollegecheeka.in/
+2026-07-26 09:18:55,369 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:55,481 | INFO | [21/100] C-10553 | D.A.V. College, Ambala City
+2026-07-26 09:18:55,482 | INFO |   URL: http://www.davcambala.ac.in/
+2026-07-26 09:18:55,513 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:55,603 | INFO | [22/100] C-10554 | Swami Devi Dyal Law College
+2026-07-26 09:18:55,604 | INFO |   URL: http://www.sddgpi.com/
+2026-07-26 09:18:55,635 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:55,736 | INFO | [23/100] C-10555 | Guru Nanak Institute of Management
+2026-07-26 09:18:55,737 | INFO |   URL: http://www.gni.edu.in/
+2026-07-26 09:18:55,768 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:55,858 | INFO | [24/100] C-10556 | Guru Gobind Nath College of Education
+2026-07-26 09:18:55,858 | INFO |   URL: https://ggncollegeofeducation.co.in/
+2026-07-26 09:18:55,890 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:56,001 | INFO | [25/100] C-10557 | Rajiv Gandhi Sanatam Dharam Commerce & Science College for women, Narw
+2026-07-26 09:18:56,001 | INFO |   URL: http://www.rgsdwomencollege.com/
+2026-07-26 09:18:56,024 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:56,146 | INFO | [26/100] C-10559 | Lala Ami Chand Monga Memorial College of Law
+2026-07-26 09:18:56,146 | INFO |   URL: http://www.lacmmlawcollege.com/
+2026-07-26 09:18:56,165 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:56,256 | INFO | [27/100] C-1056 | R.R.PATEL MAHILA ARTS & COMMERCE COLLEGE-RAJKOT
+2026-07-26 09:18:56,257 | INFO |   URL: http://www.rrpmc.edu.in/
+2026-07-26 09:18:56,276 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:56,345 | INFO | [28/100] C-10562 | Ch. Kapoori Ram College of Education
+2026-07-26 09:18:56,345 | INFO |   URL: http://www.krcollege.org/
+2026-07-26 09:18:56,365 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:56,434 | INFO | [29/100] C-10563 | Babu Anant Ram Janta College of Education
+2026-07-26 09:18:56,434 | INFO |   URL: http://www.barjce.org/
+2026-07-26 09:18:56,454 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:56,522 | INFO | [30/100] C-10565 | I.G. Mahila Mahavidyalaya
+2026-07-26 09:18:56,523 | INFO |   URL: http://igmmvkaithal.com/
+2026-07-26 09:18:56,543 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:56,611 | INFO | [31/100] C-10567 | Dharam College of Education
+2026-07-26 09:18:56,611 | INFO |   URL: http://www.dharamedu.org/
+2026-07-26 09:18:56,631 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:56,744 | INFO | [32/100] C-10569 | Dyal Singh College Karnal
+2026-07-26 09:18:56,744 | INFO |   URL: http://www.dsckarnal.ac.in/
+2026-07-26 09:18:56,794 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:56,889 | INFO | [33/100] C-10570 | Gurudham College of Education
+2026-07-26 09:18:56,889 | INFO |   URL: http://gurudham.net.in/
+2026-07-26 09:18:56,934 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:57,022 | INFO | [34/100] C-10573 | Swami Ganesha Nand Sanatan Dharam College of Education
+2026-07-26 09:18:57,022 | INFO |   URL: http://www.smsduchana.info/
+2026-07-26 09:18:57,043 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:57,110 | INFO | [35/100] C-10575 | Panipat Institute of Engg. & Technology
+2026-07-26 09:18:57,111 | INFO |   URL: http://www.piet.co.in/
+2026-07-26 09:18:57,131 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:57,199 | INFO | [36/100] C-10576 | R.P. Indraprastha Group of Institutions
+2026-07-26 09:18:57,200 | INFO |   URL: http://www.rpiit.com/
+2026-07-26 09:18:57,220 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:57,288 | INFO | [37/100] C-10578 | Lakshay College of Education
+2026-07-26 09:18:57,288 | INFO |   URL: http://www.edu.lakshay.edu.in/
+2026-07-26 09:18:57,308 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:57,377 | INFO | [38/100] C-10579 | Kinder Kin College of Education
+2026-07-26 09:18:57,377 | INFO |   URL: http://kinderkineducation.com/
+2026-07-26 09:18:57,397 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:57,465 | INFO | [39/100] C-10581 | S.M.S. Khalsa Labana Girls College, Barara
+2026-07-26 09:18:57,466 | INFO |   URL: http://www.smskhalsalabanacollege.com/
+2026-07-26 09:18:57,497 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:57,583 | INFO | [40/100] C-10582 | IPSE College of Education
+2026-07-26 09:18:57,584 | INFO |   URL: http://ipsecollege.in/
+2026-07-26 09:18:57,607 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:57,684 | INFO | [41/100] C-10583 | Chajju Ram Law College
+2026-07-26 09:18:57,685 | INFO |   URL: http://www.crlawcollege.com/
+2026-07-26 09:18:57,705 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:57,795 | INFO | [42/100] C-10584 | Bharat College of Education, Babain
+2026-07-26 09:18:57,795 | INFO |   URL: http://www.bharatcollegeofeducation.org/
+2026-07-26 09:18:57,818 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:57,883 | INFO | [43/100] C-10585 | Aastha College of Education
+2026-07-26 09:18:57,883 | INFO |   URL: http://www.aectbhagwanpur.com/
+2026-07-26 09:18:57,906 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:57,971 | INFO | [44/100] C-10588 | Sardar Chanan singh Ghuman Memorial College of Educaton
+2026-07-26 09:18:57,972 | INFO |   URL: http://www.ghummancollege.com/
+2026-07-26 09:18:57,995 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:58,060 | INFO | [45/100] C-10590 | Ambala College of Engineering & Applied Research
+2026-07-26 09:18:58,061 | INFO |   URL: http://www.ambalacollege.com/
+2026-07-26 09:18:58,094 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:58,179 | INFO | [46/100] C-10591 | SHRI ATMANAND JAIN INSTITUTE OF MANAGEMENT TECHNOLOGY
+2026-07-26 09:18:58,179 | INFO |   URL: http://www.aimtambala.com/
+2026-07-26 09:18:58,204 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:58,268 | INFO | [47/100] C-10592 | Lala Ami Chand Monga Memorial College of Education
+2026-07-26 09:18:58,268 | INFO |   URL: http://amichandcollegeofeducation.com/
+2026-07-26 09:18:58,293 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:58,356 | INFO | [48/100] C-10593 | Dr. Ganesh Dass DAV College of Education for Women
+2026-07-26 09:18:58,357 | INFO |   URL: http://www.gddaveducationknl.org/
+2026-07-26 09:18:58,382 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:58,445 | INFO | [49/100] C-10597 | Gandhi Adrash College, Samalkha
+2026-07-26 09:18:58,446 | INFO |   URL: http://gacsamalkha.com/
+2026-07-26 09:18:58,470 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:58,534 | INFO | [50/100] C-10598 | Vardey Devi College of Education
+2026-07-26 09:18:58,534 | INFO |   URL: http://www.vdiet.org.in/
+2026-07-26 09:18:58,559 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:58,623 | INFO | [51/100] C-10599 | Sri Guru Harkrishan Sahib Khalsa College, Panjokhra Sahib
+2026-07-26 09:18:58,623 | INFO |   URL: http://www.sghskhalsacollege.com/
+2026-07-26 09:18:58,647 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:58,747 | INFO | [52/100] C-10601 | Kanya Gurukul College of Education
+2026-07-26 09:18:58,748 | INFO |   URL: http://www.kanyagurukul.org.in/
+2026-07-26 09:18:58,765 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:58,858 | INFO | [53/100] C-10602 | Hindu Kanya Mahavidyalaya
+2026-07-26 09:18:58,859 | INFO |   URL: http://www.hkmvjind.com/
+2026-07-26 09:18:58,876 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:58,947 | INFO | [54/100] C-10606 | Minerva College of Education
+2026-07-26 09:18:58,947 | INFO |   URL: http://www.chvpedu.com/
+2026-07-26 09:18:58,965 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:59,035 | INFO | [55/100] C-10607 | Ganpati Institute of Hotel Mgt (G.H.I.M.)
+2026-07-26 09:18:59,036 | INFO |   URL: http://www.ganpatis.org/
+2026-07-26 09:18:59,054 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:59,124 | INFO | [56/100] C-10608 | K.M. Government  College, Narwana
+2026-07-26 09:18:59,124 | INFO |   URL: http://kmgcnarwana.edu.in/
+2026-07-26 09:18:59,143 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:59,235 | INFO | [57/100] C-10610 | Ch. P.R.M. College of Education
+2026-07-26 09:18:59,235 | INFO |   URL: http://www.prmce.org.in/
+2026-07-26 09:18:59,253 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:59,323 | INFO | [58/100] C-10612 | Saraswati College of Education
+2026-07-26 09:18:59,324 | INFO |   URL: http://www.scoegangoli.com/
+2026-07-26 09:18:59,342 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:59,423 | INFO | [59/100] C-10613 | NAV NIRMAN SEWA SAMITI'S SAMALKHA GROUP OF INSTITUTIONS
+2026-07-26 09:18:59,423 | INFO |   URL: http://www.sgi.ac.in/
+2026-07-26 09:18:59,453 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:59,545 | INFO | [60/100] C-10614 | Haryana Engineering College
+2026-07-26 09:18:59,545 | INFO |   URL: http://hec.edu.in/
+2026-07-26 09:18:59,563 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:59,633 | INFO | [61/100] C-10615 | Shanti Devi College of Education
+2026-07-26 09:18:59,633 | INFO |   URL: http://www.shantieducation.org/
+2026-07-26 09:18:59,652 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:59,722 | INFO | [62/100] C-10616 | Ch. I.S. Kanya Mahavidyalaya, Fatehpur-Pundri
+2026-07-26 09:18:59,722 | INFO |   URL: http://www.ciskmv.com/
+2026-07-26 09:18:59,740 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:59,832 | INFO | [63/100] C-10617 | Global Research  Institute of  Management. & Technology
+2026-07-26 09:18:59,844 | INFO |   URL: http://www.grimtradaur.ac.in/
+2026-07-26 09:18:59,862 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:18:59,943 | INFO | [64/100] C-10618 | Saraswati College of Education
+2026-07-26 09:18:59,944 | INFO |   URL: http://www.scoe.edu.in/
+2026-07-26 09:18:59,962 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:00,032 | INFO | [65/100] C-1062 | KODINAR ARTS & COMM. COLLEGE, KODINAR
+2026-07-26 09:19:00,032 | INFO |   URL: http://kacckodinar.com/
+2026-07-26 09:19:00,056 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:00,120 | INFO | [66/100] C-10620 | Tau Devi Lal Memorial College of Education,
+2026-07-26 09:19:00,121 | INFO |   URL: http://www.tdlmcollege.com/
+2026-07-26 09:19:00,145 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:00,209 | INFO | [67/100] C-10623 | M.D.S.D. COLLEGE,AMBALA CITY
+2026-07-26 09:19:00,209 | INFO |   URL: http://www.mdsdcollege.ac.in/
+2026-07-26 09:19:00,233 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:00,322 | INFO | [68/100] C-10624 | Government Post Graduate  College for Women ,Panchkula 
+2026-07-26 09:19:00,322 | INFO |   URL: http://www.gcw14pkl.ac.in/
+2026-07-26 09:19:00,341 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:00,411 | INFO | [69/100] C-10626 | Maharaja Agrasen College, Jagadhri
+2026-07-26 09:19:00,411 | INFO |   URL: http://www.mac.ac.in/
+2026-07-26 09:19:00,441 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:00,530 | INFO | [70/100] C-10628 | C.R. College of Education
+2026-07-26 09:19:00,530 | INFO |   URL: http://www.crcoehsr.ac.in/
+2026-07-26 09:19:00,547 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:00,618 | INFO | [71/100] C-10629 | Geeta Institute of Education
+2026-07-26 09:19:00,619 | INFO |   URL: http://www.gie.geeta.edu.in/
+2026-07-26 09:19:00,636 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:00,707 | INFO | [72/100] C-10630 | Government PG College, Israna
+2026-07-26 09:19:00,707 | INFO |   URL: http://gcisrana.ac.in/
+2026-07-26 09:19:00,737 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:00,807 | INFO | [73/100] C-10632 | Bhagwan Parshu Ram College
+2026-07-26 09:19:00,807 | INFO |   URL: http://www.bprcollege.ac.in/
+2026-07-26 09:19:00,825 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:00,917 | INFO | [74/100] C-10633 | Geeta Adarsh College of Education
+2026-07-26 09:19:00,918 | INFO |   URL: http://www.gaersindia.com/
+2026-07-26 09:19:00,936 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:01,039 | INFO | [75/100] C-10635 | Maharaja Aggarsain College of Education Pundri 
+2026-07-26 09:19:01,040 | INFO |   URL: http://www.maharajaaggarsaincollege.com/
+2026-07-26 09:19:01,058 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:01,150 | INFO | [76/100] C-10636 | Gaur College of Education
+2026-07-26 09:19:01,150 | INFO |   URL: http://www.gaurcollege.com/
+2026-07-26 09:19:01,169 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:01,238 | INFO | [77/100] C-10637 | Saraswati College of Education
+2026-07-26 09:19:01,239 | INFO |   URL: http://www.saraswaticollegehisar.com/
+2026-07-26 09:19:01,258 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:01,349 | INFO | [78/100] C-10638 | Jai Mata College of Education
+2026-07-26 09:19:01,350 | INFO |   URL: http://www.jaimatagroup.com/
+2026-07-26 09:19:01,369 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:01,460 | INFO | [79/100] C-10639 | M.L.N. College
+2026-07-26 09:19:01,460 | INFO |   URL: http://www.mlncollegeynr.ac.in/
+2026-07-26 09:19:01,499 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:01,592 | INFO | [80/100] C-10640 | Balaji College of Education
+2026-07-26 09:19:01,593 | INFO |   URL: http://www.sbet.in/
+2026-07-26 09:19:01,613 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:01,681 | INFO | [81/100] C-10642 | S.D. College, Panipat.
+2026-07-26 09:19:01,681 | INFO |   URL: http://www.sdcollegepanipat.org/
+2026-07-26 09:19:01,702 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:01,792 | INFO | [82/100] C-10643 | M.D. College of Education
+2026-07-26 09:19:01,792 | INFO |   URL: http://www.mdcollegepanipat.in/
+2026-07-26 09:19:01,813 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:01,902 | INFO | [83/100] C-10644 | Tilak Raj Chadha Institute of  Management & Technology,
+2026-07-26 09:19:01,903 | INFO |   URL: http://www.timt.ac.in/
+2026-07-26 09:19:01,924 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:02,001 | INFO | [84/100] C-10645 | D.A.V. College, Pundri
+2026-07-26 09:19:02,002 | INFO |   URL: http://davcpundri.com/
+2026-07-26 09:19:02,024 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:02,090 | INFO | [85/100] C-10646 | Dayanand College
+2026-07-26 09:19:02,090 | INFO |   URL: https://www.dnc.ac.in/
+2026-07-26 09:19:02,112 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:02,179 | INFO | [86/100] C-10647 | P.K.R. Jain College of Education
+2026-07-26 09:19:02,179 | INFO |   URL: http://www.pkrjaincollege.com/
+2026-07-26 09:19:02,212 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:02,290 | INFO | [87/100] C-10648 | Modern College of Education
+2026-07-26 09:19:02,290 | INFO |   URL: http://mcepnp.com/
+2026-07-26 09:19:02,311 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:02,389 | INFO | [88/100] C-10649 | Rajadevi Goyal M/P College of Education
+2026-07-26 09:19:02,390 | INFO |   URL: http://www.rajadevi.org/
+2026-07-26 09:19:02,411 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:02,500 | INFO | [89/100] C-10650 | Aakash College of Education, Jind
+2026-07-26 09:19:02,500 | INFO |   URL: http://www.akashcoe.com/
+2026-07-26 09:19:02,522 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:02,611 | INFO | [90/100] C-10651 | Seth Banarasi Dass College of Education
+2026-07-26 09:19:02,611 | INFO |   URL: http://sbdedu.org/
+2026-07-26 09:19:02,633 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:02,699 | INFO | [91/100] C-10653 | Seth Jai Parkash Mukand Lal Inst. of Engineering & Technology
+2026-07-26 09:19:02,700 | INFO |   URL: http://www.jmit.ac.in/
+2026-07-26 09:19:02,722 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:02,788 | INFO | [92/100] C-10654 | R.K.S.D. College of Education
+2026-07-26 09:19:02,788 | INFO |   URL: http://www.rksdcollegeofeducation.org/
+2026-07-26 09:19:02,810 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:02,899 | INFO | [93/100] C-10655 | Ch. Ishwar Singh Mahila Shikshan Mahavidyalaya
+2026-07-26 09:19:02,899 | INFO |   URL: http://www.cismsmv.in/
+2026-07-26 09:19:02,933 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:03,033 | INFO | [94/100] C-10656 | Imperial College
+2026-07-26 09:19:03,033 | INFO |   URL: http://www.imperialcollegehisar.com/
+2026-07-26 09:19:03,053 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:03,155 | INFO | [95/100] C-10657 | Bhagwan Parshuram College of Education
+2026-07-26 09:19:03,155 | INFO |   URL: http://www.bprcollegepanipat.com/
+2026-07-26 09:19:03,208 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:03,299 | INFO | [96/100] C-10658 | J.K. Institute of Management Technology
+2026-07-26 09:19:03,299 | INFO |   URL: http://www.jkinstitutes.com/
+2026-07-26 09:19:03,319 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:03,410 | INFO | [97/100] C-10659 | Saraswati College of Education teek 
+2026-07-26 09:19:03,410 | INFO |   URL: http://shivbholeedusociety.co.in/
+2026-07-26 09:19:03,430 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:03,499 | INFO | [98/100] C-10660 | B.R.College of Education
+2026-07-26 09:19:03,499 | INFO |   URL: http://www.brcollegeofeducation.com/
+2026-07-26 09:19:03,518 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:03,598 | INFO | [99/100] C-10661 | Kumari Vidyavati Anand D.A.V. College for Women, Karnal.
+2026-07-26 09:19:03,599 | INFO |   URL: http://www.kvadav.ac.in/
+2026-07-26 09:19:03,618 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:03,709 | INFO | [100/100] C-10662 | Geeta College of Education
+2026-07-26 09:19:03,710 | INFO |   URL: http://www.geeta.edu.in/
+2026-07-26 09:19:03,729 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-07-26 09:19:03,736 | INFO | 
+2026-07-26 09:19:03,736 | INFO | ==============================================================
+2026-07-26 09:19:03,737 | INFO | SUMMARY | faculty website scrape
+2026-07-26 09:19:03,739 | INFO | ==============================================================
+2026-07-26 09:19:03,739 | INFO | Current run
+2026-07-26 09:19:03,740 | INFO |   Colleges processed:    100
+2026-07-26 09:19:03,740 | INFO |   Emails found:          0
+2026-07-26 09:19:03,741 | INFO |   Failed:                99
+2026-07-26 09:19:03,741 | INFO | --------------------------------------------------------------
+2026-07-26 09:19:03,742 | INFO | Cumulative (database)
+2026-07-26 09:19:03,742 | INFO |   Colleges:              45126
+2026-07-26 09:19:03,743 | INFO |   Emails:                674
+2026-07-26 09:19:03,743 | INFO |   Queue pending:         44700
+2026-07-26 09:19:03,744 | INFO |   Queue done:            251
+2026-07-26 09:19:03,744 | INFO |   Queue failed:          175
+2026-07-26 09:19:03,745 | INFO |   Queue skipped:         0
+2026-07-26 09:19:03,745 | INFO | --------------------------------------------------------------
+2026-07-26 09:19:03,745 | INFO | DB: /Users/sandeepjain/Downloads/Claudes/CollegeFaculty/CollegeFaculty/data/faculty_emails.db
+2026-07-26 09:19:03,748 | INFO | ==============================================================
+2026-07-26 09:19:03,748 | INFO | 

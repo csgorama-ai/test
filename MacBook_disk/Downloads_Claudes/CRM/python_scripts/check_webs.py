@@ -1,0 +1,11 @@
+import sqlite3
+conn = sqlite3.connect(r'/Users/sandeepjain/Downloads/Claudes/CRM/Companies/India/companies_india.db')
+c = conn.cursor()
+c.execute('SELECT COUNT(*) FROM companies WHERE website != "" AND website != "NONE_FOUND" AND website IS NOT NULL')
+print('Resolved websites:', c.fetchone()[0])
+c.execute('SELECT COUNT(*) FROM companies WHERE website = "NONE_FOUND"')
+print('Not found websites:', c.fetchone()[0])
+c.execute('SELECT COUNT(*) FROM companies WHERE website = "" OR website IS NULL')
+print('Empty websites:', c.fetchone()[0])
+c.execute('SELECT COUNT(*) FROM emails')
+print('Emails found:', c.fetchone()[0])

@@ -1,0 +1,1850 @@
+2026-09-03 15:07:08,360 | INFO | Log file: /Users/sandeepjain/Downloads/Claudes/CRM/Colleges/India/FacultyScraper/logs/scrape_2026-09-03_15-07-08.log
+2026-09-03 15:07:08,365 | INFO | macOS sleep prevention active (caffeinate -dims -w 29401)
+2026-09-03 15:07:08,365 | INFO | 
+2026-09-03 15:07:08,365 | INFO | ==============================================================
+2026-09-03 15:07:08,365 | INFO | SUMMARY | overall database status (start)
+2026-09-03 15:07:08,365 | INFO | ==============================================================
+2026-09-03 15:07:08,365 | INFO | Cumulative (database)
+2026-09-03 15:07:08,365 | INFO |   Colleges:              45149
+2026-09-03 15:07:08,365 | INFO |   Emails:                79714
+2026-09-03 15:07:08,365 | INFO |   Queue pending:         15670
+2026-09-03 15:07:08,365 | INFO |   Queue done:            18198
+2026-09-03 15:07:08,365 | INFO |   Queue failed:          11225
+2026-09-03 15:07:08,365 | INFO |   Queue skipped:         31
+2026-09-03 15:07:08,365 | INFO | --------------------------------------------------------------
+2026-09-03 15:07:08,365 | INFO | DB: /Users/sandeepjain/Downloads/Claudes/CRM/databases/colleges/india/faculty_emails.db
+2026-09-03 15:07:08,365 | INFO | ==============================================================
+2026-09-03 15:07:08,365 | INFO | 
+2026-09-03 15:07:08,365 | INFO | Starting scrape | pending=15670 emails=79714 limit=400 max_pages=15 delay=0.2±0.15s college_pause=0.0±0.0s workers=25 timeout=4.0s college_deadline=90.0s max_emails=none state=Uttar Pradesh
+2026-09-03 15:07:08,469 | INFO | START C-62357 | PREM JYOTI DEEN DAYAL SHRINET MAHAVIDYALAYA HARPUR PIPIGANJ  | http://pjddsmgkp.in/
+2026-09-03 15:07:08,469 | INFO | START C-62341 | BHAGWAN BUDDHA LAKSHMI MAHAVIDYALAYA HIRANDAPUR RAMPUR KARKH | http://bblmdeoria.in/
+2026-09-03 15:07:08,469 | INFO | START C-62340 | Dr Gaurav Singh Memorial Girls Degree College Chauri Gonda | http://www.drgavravsinghmgdc.in/
+2026-09-03 15:07:08,470 | INFO | START C-62352 | RAMANAND BEERBAL PATEL MAHAVIDYALAY SARAI SULTAN BAHRIYA  | http://www.ramanandbirbaldc.in/
+2026-09-03 15:07:08,470 | INFO | START C-62339 | G S COLLEGE OF LAW | http://gscollegeoflaw.org.in/
+2026-09-03 15:07:08,470 | INFO | START C-62343 | DAYANAND MAHAVIDYALYA SHERPUR NEWLA KARSANDA BARABANKI | http://www.dmvbbk.in/
+2026-09-03 15:07:08,470 | INFO | START C-62333 | Sai College of Education Mahila Mahavidyalaya Laphiya Lalgan | http://www.saicollegeofeducation.org.in/
+2026-09-03 15:07:08,470 | INFO | START C-62345 | Baba Ramcheej Mahila Mahavidyalaya  | http://www.babaramcheejmmv.org.in/
+2026-09-03 15:07:08,470 | INFO | START C-62427 | Baba Kuber Nath Mukhlal Memorial Vidyapeeth Mahila Sansthan  | http://www.webtechnology.gzp.co.in/
+2026-09-03 15:07:08,470 | INFO | START C-62350 | VIDYA DEVI SHRI B.D. SOMANI ARYA MAHILA UCHCHA SHIKSHAN SANS | http://www.ayramahilauchachsikshansansthan.com/
+2026-09-03 15:07:08,470 | INFO | START C-62354 | Bindu Devi Mahila Mahavidyalaya  | http://bdmc.in/
+2026-09-03 15:07:08,470 | INFO | START C-62326 | JAHANGIRABAD INSTITUTE OF TECHNOLOGY FACULTY OF PHARMACY | http://www.jit.edu.in/
+2026-09-03 15:07:08,470 | INFO | START C-62347 | MATA RAMRAJI DEVI MAHAVIDYALAYA | http://mmrd.in/
+2026-09-03 15:07:08,470 | INFO | START C-62349 | SWAMI VIVEKANAND COLLEGE MAHOBA | http://www.samivivekanandcollegemahoba.org/
+2026-09-03 15:07:08,470 | INFO | START C-62351 | PRADUMAN SINGH SHIKSHAN PRASHIKSHAN SANSTHAN PHARMACY COLLEG | http://www.pradumansinghpharmacycolleges.com/
+2026-09-03 15:07:08,470 | INFO | START C-62338 | LALITA COLLEGE OF EDUCATION | http://lalitabed.org/
+2026-09-03 15:07:08,470 | INFO | START C-62335 | Maa Gayatri Ramnaresh Mahila Mahavidyalaya Dihiya Jaunpur | http://www.mgrmmdj.com/
+2026-09-03 15:07:08,470 | INFO | START C-62359 | GOVERNMENT DEGREE COLLEGE PIPRAHARI TINDWARI BANDA | http://www.gmcptb.ac.in/
+2026-09-03 15:07:08,470 | INFO | START C-62346 | BUNDELKHAND JANTA DEGREE COLLEGE | http://www.bjdcjhansi.org/
+2026-09-03 15:07:08,470 | INFO | START C-62332 | MAA KABOOTARA DEVI SATYABHAMA MAHILA MAHAVIDYALAYA MUBARAKPU | http://www.nkdsmcollege.org.in/
+2026-09-03 15:07:08,470 | INFO | START C-62325 | APS DIGREE COLLEGE Sonughat Deoria | http://www.apsmahavidyalayasonughat2018.com/
+2026-09-03 15:07:08,470 | INFO | START C-62426 | Vimla Devi Mahila Mahavidyalaya, Katghar Khas karaudikala ka | http://svd.org.in/
+2026-09-03 15:07:08,470 | INFO | START C-62331 | LOK BANDHU BABURAM MAHAVIDYALAY GAURI NAGAR GAURI IBRAHIM TA | http://lbbaburampgcollege.in/
+2026-09-03 15:07:08,470 | INFO | START C-62337 | VASDEV MAHAVIDYALAYA  GARAHIYA CHINTAMAN TARYASUJAN KUSHINAG | http://www.vasdevmahavidyalaya.com/
+2026-09-03 15:07:08,470 | INFO | START C-62327 | SHRI HARCHARAN LAL VERMA MAHAVIDHYALAYA | http://www.hlvmagra.com/
+2026-09-03 15:07:08,470 | INFO |   C-62357 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:08,470 | INFO |   C-62341 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:08,470 | INFO |   C-62340 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:08,471 | INFO |   C-62352 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:08,471 | INFO |   C-62339 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:08,471 | INFO |   C-62343 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:08,471 | INFO |   C-62333 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:08,471 | INFO |   C-62345 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:08,471 | INFO |   C-62427 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:08,471 | INFO |   C-62350 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:08,471 | INFO |   C-62354 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:08,471 | INFO |   C-62326 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:08,471 | INFO |   C-62347 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:08,471 | INFO |   C-62349 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:08,471 | INFO |   C-62351 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:08,471 | INFO |   C-62338 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:08,471 | INFO |   C-62335 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:08,471 | INFO |   C-62359 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:08,471 | INFO |   C-62346 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:08,471 | INFO |   C-62332 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:08,471 | INFO |   C-62325 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:08,471 | INFO |   C-62426 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:08,471 | INFO |   C-62331 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:08,471 | INFO |   C-62337 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:08,471 | INFO |   C-62327 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:08,535 | ERROR | [C-62331] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:08,541 | ERROR | [C-62354] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:08,558 | ERROR | [C-62333] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:08,563 | ERROR | [C-62340] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:08,567 | ERROR | [C-62357] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:08,568 | ERROR | [C-62426] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:08,568 | ERROR | [C-62347] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:08,570 | ERROR | [C-62359] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:08,573 | ERROR | [C-62327] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:08,587 | ERROR | [C-62325] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:09,560 | ERROR | [C-62352] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:09,576 | ERROR | [C-62343] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:09,581 | ERROR | [C-62339] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:09,594 | ERROR | [C-62345] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:09,597 | ERROR | [C-62332] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:09,601 | ERROR | [C-62349] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:09,609 | ERROR | [C-62346] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:09,612 | ERROR | [C-62341] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:09,623 | ERROR | [C-62335] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:09,626 | ERROR | [C-62350] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:09,633 | ERROR | [C-62337] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:09,634 | ERROR | [C-62351] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:10,117 | INFO |   C-62326 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:07:10,505 | INFO |   C-62338 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:07:10,861 | INFO |   C-62326 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:07:10,950 | INFO |   C-62427 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:07:11,954 | INFO |   C-62326 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 15:07:12,075 | INFO |   C-62427 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 15:07:12,320 | INFO |   C-62338 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 15:07:12,787 | INFO |   C-62326 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 15:07:13,046 | INFO |   C-62427 ... tried 9 links (loaded 8 pages, 5s)
+2026-09-03 15:07:13,586 | INFO |   C-62338 ... tried 9 links (loaded 8 pages, 5s)
+2026-09-03 15:07:13,677 | INFO |   C-62326 ... tried 15 links (loaded 14 pages, 5s)
+2026-09-03 15:07:13,911 | INFO | [C-62326] JAHANGIRABAD INSTITUTE OF TECHNOLOGY FACULTY OF PHARMACY | pages=15 emails=0
+2026-09-03 15:07:14,247 | INFO |   C-62427 ... tried 12 links (loaded 11 pages, 6s)
+2026-09-03 15:07:15,143 | INFO |   C-62338 ... tried 12 links (loaded 11 pages, 7s)
+2026-09-03 15:07:15,973 | INFO |   C-62427 ... tried 15 links (loaded 14 pages, 8s)
+2026-09-03 15:07:16,628 | INFO | [C-62427] Baba Kuber Nath Mukhlal Memorial Vidyapeeth Mahila Sansthan  | pages=15 emails=0
+2026-09-03 15:07:16,667 | INFO |   C-62338 ... tried 15 links (loaded 14 pages, 8s)
+2026-09-03 15:07:17,312 | INFO | [C-62338] LALITA COLLEGE OF EDUCATION | pages=15 emails=0
+2026-09-03 15:07:17,313 | INFO |   [Audio] Milestone: 25 colleges processed in this cycle
+2026-09-03 15:07:17,348 | INFO | START C-62430 | SHIVLAL MAHAVIDYALAYA, RANIPUR, JHANSI | http://www.shivlalmahavidhyalya.org/
+2026-09-03 15:07:17,351 | INFO | START C-62433 | RANA PRATAP SHIKSHA PRASHIKSHAN SANSTHAN MAHAVIDYALAY,A BHAR | http://rpspsm.in/
+2026-09-03 15:07:17,351 | INFO | START C-62431 | Maa Kaushilya School of Nursing | http://www.mksn.org/
+2026-09-03 15:07:17,352 | INFO |   C-62430 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:17,353 | INFO | START C-62436 | Shri Prabhunath Mahila Mahavidyalaya, Basantchak Saidpur Gha | http://www.prabhunathmahilamahavidyalaya.org.in/
+2026-09-03 15:07:17,353 | INFO |   C-62433 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:17,354 | INFO | START C-62441 | Muhammad Sher Ali Madina Mahavidyalaya Kothilwa Deoria | http://msamm.com/
+2026-09-03 15:07:17,354 | INFO | START C-62432 | MIT College of Pharmacy Moradabad | http://www.mitcop.com/
+2026-09-03 15:07:17,354 | INFO | START C-62445 | PARMARTH COLLEGE OF PHARMACY HAPUR | http://parmarthcollege.com/
+2026-09-03 15:07:17,354 | INFO | START C-62434 | Gunjeshwar Upadhyay Kanya Mahavidyalya, Barwa turkdiha kushi | http://www.gukmkushinagar.org/
+2026-09-03 15:07:17,355 | INFO | START C-62561 | BABU FATEH BAHADUR SINGH VIDHI MAHAVIDHYALAY  | http://www.fbgroup.org/
+2026-09-03 15:07:17,355 | INFO | START C-62435 | Smt Ramkali Iqbal Bahadur Group Of colleges | http://www.sribcollege.com/
+2026-09-03 15:07:17,355 | INFO |   C-62431 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:17,356 | INFO | START C-62439 | Shri Radhakrishna Mahila Mahavidyalaya Sundarpur Govindpur G | http://www.srkmv.in/
+2026-09-03 15:07:17,357 | INFO |   C-62436 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:17,357 | INFO | START C-62556 | B N Singh Memorial Technical Institute | http://www.bnsingh.com/
+2026-09-03 15:07:17,358 | INFO | START C-62566 | PRO DEENANATH PANDEY VIDHI MAHAVIDYALAY BADAUSA BANDA | http://lkpsm.org/
+2026-09-03 15:07:17,358 | INFO |   C-62441 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:17,359 | INFO | START C-62572 | PRO DEENANATH PANDEY MAHAVIDYALAY BERRANV BANDA | http://lkpsm.org/
+2026-09-03 15:07:17,360 | INFO | START C-62594 | Dr Sonelal Patel Mahavidyalaya Birdha  Lalitpur | http://bujhansi.ac.in/
+2026-09-03 15:07:17,360 | INFO | START C-62565 | Pro Deenanath Pandey Shiksha Evam Prakshishan Mahavidyalaya  | http://lkpsm.org/
+2026-09-03 15:07:17,360 | INFO | START C-62440 | RAJPATI MATAPRASAD SHIKSHAK PRASHIKSHAN MAHILA MAHAVIDYALAYA | http://rmspmbasti.in/
+2026-09-03 15:07:17,360 | INFO | START C-62437 | A K National Girls Degree College, Mathkauriya, Sauna, Ghazi | http://www.aknationalgirlsdegreecollege.gzp.org.in/
+2026-09-03 15:07:17,361 | INFO |   C-62432 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:17,361 | INFO | START C-62595 | EXCELLENT COLLEGE INGOHATA HAMIRPUR | http://www.excellentcollage.com/
+2026-09-03 15:07:17,361 | INFO |   C-62445 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:17,361 | INFO | START C-62563 | SHRI BABBOO SINGH MAHAVIDYALAYA KHANNA MAHOBA | http://www.sribabbusinghmahavidyalaya.com/
+2026-09-03 15:07:17,361 | INFO | START C-62443 | Lucknow Model College of Pharmacy | http://www.lmcplucknow.org/
+2026-09-03 15:07:17,361 | INFO | START C-62598 | S K D Girls Degree College Vidavanpur Azamgarh | http://www.skd.org.in/
+2026-09-03 15:07:17,362 | INFO |   C-62434 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:17,362 | INFO | START C-62596 | BABA SUDAMA PANDEY KALAWATI DEVI MAHILA SNATKOTTAR MAHAVIDYA | http://bspkdkic.in/
+2026-09-03 15:07:17,362 | INFO |   C-62561 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:17,362 | INFO |   C-62435 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:17,363 | INFO | START C-62599 | Ramjit Sanshthan Tadawa Khanpur Ghazipur | http://www.ramjeetsansthan.org.in/
+2026-09-03 15:07:17,363 | INFO |   C-62439 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:17,364 | INFO |   C-62556 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:17,364 | INFO | START C-62597 | Bharat Singh Mahila Mahavidyalaya Purev Jalalpur Jaunpur | http://bgirlscollege.com/
+2026-09-03 15:07:17,364 | INFO |   C-62566 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:17,364 | INFO |   C-62572 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:17,364 | INFO |   C-62594 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:17,364 | INFO |   C-62565 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:17,365 | INFO |   C-62440 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:17,365 | INFO |   C-62437 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:17,365 | INFO |   C-62595 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:17,365 | INFO |   C-62563 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:17,366 | INFO |   C-62443 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:17,366 | INFO |   C-62598 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:17,366 | INFO |   C-62596 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:17,366 | INFO |   C-62599 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:17,367 | INFO |   C-62597 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:17,377 | ERROR | [C-62430] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:17,393 | ERROR | [C-62572] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:17,393 | ERROR | [C-62434] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:17,394 | ERROR | [C-62599] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:17,394 | ERROR | [C-62596] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:17,394 | ERROR | [C-62566] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:17,395 | ERROR | [C-62565] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:17,395 | ERROR | [C-62440] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:17,397 | ERROR | [C-62598] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:17,398 | ERROR | [C-62436] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:17,404 | ERROR | [C-62439] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:17,449 | ERROR | [C-62563] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:17,457 | ERROR | [C-62597] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:17,459 | ERROR | [C-62595] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:17,559 | ERROR | [C-62437] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:17,680 | INFO |   C-62561 ... tried 3 links (loaded 2 pages, 0s)
+2026-09-03 15:07:17,769 | ERROR | [C-62435] FAILED: Site down or unreachable: ConnectError: [Errno 61] Connection refused
+2026-09-03 15:07:18,065 | INFO |   C-62594 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:07:18,396 | INFO |   C-62561 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 15:07:18,543 | INFO |   C-62433 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:07:18,731 | INFO |   C-62594 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 15:07:18,735 | INFO |   C-62445 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:07:18,888 | INFO |   C-62443 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:07:19,025 | INFO |   C-62432 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:07:19,026 | INFO |   C-62561 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 15:07:19,463 | INFO |   C-62561 ... tried 12 links (loaded 11 pages, 2s)
+2026-09-03 15:07:19,503 | INFO |   C-62433 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:07:19,527 | INFO |   C-62441 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:07:19,553 | INFO |   C-62556 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:07:19,670 | INFO |   C-62594 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 15:07:20,133 | INFO |   C-62561 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 15:07:20,356 | INFO | [C-62561] BABU FATEH BAHADUR SINGH VIDHI MAHAVIDHYALAY  | pages=15 emails=0
+2026-09-03 15:07:20,385 | INFO |   C-62433 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 15:07:20,481 | INFO |   C-62594 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 15:07:20,587 | INFO |   C-62432 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 15:07:21,309 | INFO |   C-62594 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 15:07:21,430 | INFO |   C-62433 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 15:07:21,505 | INFO |   C-62441 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 15:07:21,510 | INFO | [C-62594] Dr Sonelal Patel Mahavidyalaya Birdha  Lalitpur | pages=15 emails=0
+2026-09-03 15:07:21,754 | INFO |   C-62556 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 15:07:21,948 | INFO |   C-62432 ... tried 9 links (loaded 8 pages, 5s)
+2026-09-03 15:07:22,872 | INFO |   C-62443 ... tried 6 links (loaded 5 pages, 6s)
+2026-09-03 15:07:22,939 | INFO |   C-62433 ... tried 15 links (loaded 14 pages, 6s)
+2026-09-03 15:07:23,107 | INFO | [C-62433] RANA PRATAP SHIKSHA PRASHIKSHAN SANSTHAN MAHAVIDYALAY,A BHARAULI, DEOR | pages=15 emails=0
+2026-09-03 15:07:23,446 | INFO |   C-62432 ... tried 12 links (loaded 11 pages, 6s)
+2026-09-03 15:07:23,575 | INFO |   C-62445 ... tried 6 links (loaded 5 pages, 6s)
+2026-09-03 15:07:23,849 | INFO |   C-62441 ... tried 9 links (loaded 8 pages, 6s)
+2026-09-03 15:07:24,256 | INFO |   C-62556 ... tried 9 links (loaded 8 pages, 7s)
+2026-09-03 15:07:24,731 | INFO |   C-62431 ... tried 3 links (loaded 2 pages, 7s)
+2026-09-03 15:07:24,875 | INFO |   C-62432 ... tried 15 links (loaded 14 pages, 8s)
+2026-09-03 15:07:24,947 | INFO |   C-62443 ... tried 9 links (loaded 8 pages, 8s)
+2026-09-03 15:07:25,238 | INFO | [C-62432] MIT College of Pharmacy Moradabad | pages=15 emails=0
+2026-09-03 15:07:26,038 | INFO |   C-62441 ... tried 12 links (loaded 11 pages, 9s)
+2026-09-03 15:07:26,510 | INFO |   C-62556 ... tried 12 links (loaded 11 pages, 9s)
+2026-09-03 15:07:26,716 | INFO |   C-62443 ... tried 12 links (loaded 11 pages, 9s)
+2026-09-03 15:07:27,995 | INFO |   C-62441 ... tried 15 links (loaded 14 pages, 11s)
+2026-09-03 15:07:28,393 | INFO | [C-62441] Muhammad Sher Ali Madina Mahavidyalaya Kothilwa Deoria | pages=15 emails=0
+2026-09-03 15:07:28,430 | INFO |   C-62556 ... tried 15 links (loaded 14 pages, 11s)
+2026-09-03 15:07:28,678 | INFO |   C-62445 ... tried 9 links (loaded 8 pages, 11s)
+2026-09-03 15:07:29,003 | INFO | [C-62556] B N Singh Memorial Technical Institute | pages=15 emails=0
+2026-09-03 15:07:31,439 | INFO |   C-62443 ... tried 15 links (loaded 14 pages, 14s)
+2026-09-03 15:07:32,078 | INFO | [C-62443] Lucknow Model College of Pharmacy | pages=15 emails=0
+2026-09-03 15:07:34,074 | INFO |   C-62431 ... tried 6 links (loaded 5 pages, 17s)
+2026-09-03 15:07:34,220 | INFO |   C-62445 ... tried 12 links (loaded 11 pages, 17s)
+2026-09-03 15:07:40,133 | INFO |   C-62445 ... tried 15 links (loaded 14 pages, 23s)
+2026-09-03 15:07:40,169 | INFO |   C-62431 ... tried 9 links (loaded 8 pages, 23s)
+2026-09-03 15:07:41,590 | INFO | [C-62445] PARMARTH COLLEGE OF PHARMACY HAPUR | pages=15 emails=0
+2026-09-03 15:07:46,110 | INFO |   C-62431 ... tried 12 links (loaded 11 pages, 29s)
+2026-09-03 15:07:51,348 | INFO |   C-62431 ... tried 15 links (loaded 14 pages, 34s)
+2026-09-03 15:07:53,290 | INFO | [C-62431] Maa Kaushilya School of Nursing | pages=15 emails=0
+2026-09-03 15:07:53,291 | INFO |   [Audio] Milestone: 50 colleges processed in this cycle
+2026-09-03 15:07:53,345 | INFO | START C-62759 | ABESIT COLLEGE OF PHARMACY, GHAZIABAD | http://www.pharmacy.abesit.edu.in/
+2026-09-03 15:07:53,346 | INFO |   C-62759 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:53,346 | INFO | START C-62751 | RAJA AWADH MAHAVIDYALAY | http://rajaawadh.org,in/
+2026-09-03 15:07:53,348 | INFO | START C-62761 | SUYASH INSTITUTE OF PHARMACY | http://www.sipgkp.edu.in/
+2026-09-03 15:07:53,348 | INFO | START C-62750 | M D K P COLLEGE OF LAW MAKANPUR BARABANKI UP | http://www.mdkpcol.com/
+2026-09-03 15:07:53,348 | INFO | START C-62764 | SONIA KIRAN PRASHIKSHAN KENDRA RAMPUR DUBEY | http://skpk.in/
+2026-09-03 15:07:53,349 | INFO |   C-62751 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:53,349 | INFO | START C-62753 | MOTI KALPATI MAHAVIDYALAYA PAKADI BUJURG DEORIA | http://motikalpaticollege.in/
+2026-09-03 15:07:53,349 | INFO | START C-62752 | SAI SAVITRI MEMORIAL MAHAVIDYALAYA | http://www.ssmm.co.in/
+2026-09-03 15:07:53,350 | INFO |   C-62761 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:53,350 | INFO | START C-62754 | Sri Gyan Mati Umashankar Singh Mahila Mahavidyalya | http://sgmusdc.in/
+2026-09-03 15:07:53,350 | INFO | START C-62757 | HARKALI DEVI GIRLS MAHAVIDYALAYA | http://www.hdgm.in/
+2026-09-03 15:07:53,350 | INFO | START C-62872 | ganeshi devi memorial mahavidhyalaya | http://gdmcollage.in/
+2026-09-03 15:07:53,351 | INFO | START C-62827 | LAL BAHADUR SINGH SHIKSHAN EVAM PRASHIKSHAN SANSTHAN | http://www.lbsshikshansansthan.in/
+2026-09-03 15:07:53,351 | INFO | START C-62847 | Sunil Kumar Mahavidyalaya | http://skmahavidyalaya.com/
+2026-09-03 15:07:53,352 | INFO | START C-62825 | TEJAS INSTITUTE OF EDUCATION AND TRAINING  | http://www.tejasinstitute.com/
+2026-09-03 15:07:53,352 | INFO | START C-62843 | ICHCHHARAM SINGH MAHAVIDYALAYA DOBHIYARA SHAHGANJ | http://www.irscollege.co.on/
+2026-09-03 15:07:53,352 | INFO | START C-62836 | KRISHNA INSTITUTE OF PHARMACY AND SCIENCES | http://www.kgikanpur.in/
+2026-09-03 15:07:53,352 | INFO |   C-62750 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:53,353 | INFO | START C-62829 | Amar Bahadur Singh Shikshan Prashikshan Sansthan | http://www.absshikshansansthan.in/
+2026-09-03 15:07:53,353 | INFO | START C-62823 | Krishna Institute of Education Girls, Hapur | http://www.kgigzb.in/
+2026-09-03 15:07:53,353 | INFO | START C-62824 | K S COLLEGE OF HIGHER EDUCATION SHAMLI | https://ksgroupinstitutions.in/
+2026-09-03 15:07:53,353 | INFO | START C-62758 | DR PREM PRAKASH YADAV MAHAVIDHYALAYA  | http://www.drppdegreecollege.com/
+2026-09-03 15:07:53,353 | INFO | START C-62851 | Kite Law College | http://www.klc.kitegroup.edu.in/
+2026-09-03 15:07:53,353 | INFO |   C-62764 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:53,354 | INFO | START C-62871 | GAUTAM BUDDHA MAHAVIDALAYA PACHPERWA SANGATH SANT KABIR NAGA | http://www.gbmahavidyalaya.org/
+2026-09-03 15:07:53,354 | INFO | START C-62841 | Dev Kumari Raja Ram Pharmacy Shikshan Sansthan | http://www.dkrrpharmacollege.org/
+2026-09-03 15:07:53,354 | INFO | START C-62756 | RAMPAL SINGH SMRITI LAW COLLEGE MANEHARU RAEBARELI | http://www.rsslc.org/
+2026-09-03 15:07:53,354 | INFO | START C-62870 | GAURA DEVI MAHILA MAHAVIDYALAYA SIRKOHIYA HADHI BAZAR BASTI | http://www.srrcss.org/
+2026-09-03 15:07:53,354 | INFO |   C-62753 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:53,354 | INFO | START C-62846 | JD SINGH MAHAVIDYALAYA DURGAGANJ AUNG  | http://www.jdscollege.in/
+2026-09-03 15:07:53,354 | INFO |   C-62752 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:53,355 | INFO |   C-62754 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:53,356 | INFO |   C-62757 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:53,356 | INFO |   C-62872 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:53,356 | INFO |   C-62827 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:53,356 | INFO |   C-62847 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:53,356 | INFO |   C-62823 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:53,356 | INFO |   C-62825 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:53,356 | INFO |   C-62836 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:53,357 | INFO |   C-62829 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:53,357 | INFO |   C-62843 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:53,357 | INFO |   C-62824 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:53,357 | INFO |   C-62758 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:53,357 | INFO |   C-62851 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:53,357 | INFO |   C-62871 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:53,357 | INFO |   C-62870 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:53,358 | INFO |   C-62756 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:53,358 | INFO |   C-62841 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:53,358 | INFO |   C-62846 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:07:53,384 | ERROR | [C-62753] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:53,394 | ERROR | [C-62754] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:53,395 | ERROR | [C-62829] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:53,397 | ERROR | [C-62872] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:53,416 | ERROR | [C-62871] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:53,432 | ERROR | [C-62756] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:53,433 | ERROR | [C-62846] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:53,447 | ERROR | [C-62827] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:53,450 | ERROR | [C-62870] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:53,470 | ERROR | [C-62750] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:53,475 | ERROR | [C-62841] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:53,493 | ERROR | [C-62758] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:53,504 | ERROR | [C-62823] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:53,561 | ERROR | [C-62843] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:53,665 | ERROR | [C-62851] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:53,690 | ERROR | [C-62751] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:54,042 | INFO |   C-62764 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:07:54,318 | INFO |   C-62847 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:07:54,403 | INFO |   C-62824 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:07:54,405 | INFO |   C-62825 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:07:54,578 | INFO |   C-62764 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 15:07:55,104 | INFO |   C-62847 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:07:55,114 | INFO |   C-62825 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:07:55,633 | ERROR | [C-62752] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:07:55,636 | INFO |   C-62764 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 15:07:55,915 | INFO |   C-62825 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 15:07:56,083 | INFO |   C-62824 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 15:07:56,173 | INFO |   C-62761 ... tried 3 links (loaded 2 pages, 3s)
+2026-09-03 15:07:56,235 | INFO |   C-62847 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 15:07:56,304 | INFO |   C-62764 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 15:07:56,579 | INFO |   C-62825 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 15:07:56,629 | INFO |   C-62757 ... tried 3 links (loaded 2 pages, 3s)
+2026-09-03 15:07:56,644 | INFO |   C-62759 ... tried 3 links (loaded 2 pages, 3s)
+2026-09-03 15:07:56,910 | INFO |   C-62847 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 15:07:57,021 | INFO |   C-62825 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 15:07:57,130 | INFO |   C-62764 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 15:07:57,167 | INFO | [C-62825] TEJAS INSTITUTE OF EDUCATION AND TRAINING  | pages=15 emails=0
+2026-09-03 15:07:57,429 | INFO | [C-62764] SONIA KIRAN PRASHIKSHAN KENDRA RAMPUR DUBEY | pages=15 emails=0
+2026-09-03 15:07:57,597 | INFO |   C-62847 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 15:07:57,629 | INFO |   C-62824 ... tried 9 links (loaded 8 pages, 4s)
+2026-09-03 15:07:58,026 | INFO | [C-62847] Sunil Kumar Mahavidyalaya | pages=15 emails=0
+2026-09-03 15:07:58,519 | INFO |   C-62761 ... tried 6 links (loaded 5 pages, 5s)
+2026-09-03 15:07:58,619 | INFO |   C-62836 ... tried 3 links (loaded 2 pages, 5s)
+2026-09-03 15:07:58,641 | INFO |   C-62824 ... tried 12 links (loaded 11 pages, 5s)
+2026-09-03 15:07:58,641 | INFO |   C-62757 ... tried 6 links (loaded 5 pages, 5s)
+2026-09-03 15:08:00,065 | INFO |   C-62824 ... tried 15 links (loaded 14 pages, 7s)
+2026-09-03 15:08:00,539 | INFO | [C-62824] K S COLLEGE OF HIGHER EDUCATION SHAMLI | pages=15 emails=0
+2026-09-03 15:08:00,628 | INFO |   C-62757 ... tried 9 links (loaded 8 pages, 7s)
+2026-09-03 15:08:00,819 | INFO |   C-62761 ... tried 9 links (loaded 8 pages, 7s)
+2026-09-03 15:08:01,182 | INFO |   C-62759 ... tried 6 links (loaded 5 pages, 8s)
+2026-09-03 15:08:02,663 | INFO |   C-62757 ... tried 12 links (loaded 11 pages, 9s)
+2026-09-03 15:08:03,884 | INFO |   C-62761 ... tried 12 links (loaded 11 pages, 11s)
+2026-09-03 15:08:03,985 | INFO |   C-62836 ... tried 6 links (loaded 5 pages, 11s)
+2026-09-03 15:08:04,612 | INFO |   C-62757 ... tried 15 links (loaded 14 pages, 11s)
+2026-09-03 15:08:05,207 | INFO | [C-62757] HARKALI DEVI GIRLS MAHAVIDYALAYA | pages=15 emails=0
+2026-09-03 15:08:06,473 | INFO |   C-62759 ... tried 9 links (loaded 8 pages, 13s)
+2026-09-03 15:08:06,751 | INFO |   C-62761 ... tried 15 links (loaded 14 pages, 13s)
+2026-09-03 15:08:07,050 | INFO | [C-62761] SUYASH INSTITUTE OF PHARMACY | pages=15 emails=0
+2026-09-03 15:08:10,455 | INFO |   C-62836 ... tried 9 links (loaded 8 pages, 17s)
+2026-09-03 15:08:11,322 | INFO |   C-62759 ... tried 12 links (loaded 11 pages, 18s)
+2026-09-03 15:08:15,117 | INFO |   C-62759 ... tried 15 links (loaded 14 pages, 22s)
+2026-09-03 15:08:15,315 | INFO | [C-62759] ABESIT COLLEGE OF PHARMACY, GHAZIABAD | pages=15 emails=0
+2026-09-03 15:08:15,344 | INFO |   C-62836 ... tried 12 links (loaded 11 pages, 22s)
+2026-09-03 15:08:20,085 | INFO |   C-62836 ... tried 15 links (loaded 14 pages, 27s)
+2026-09-03 15:08:20,539 | INFO | [C-62836] KRISHNA INSTITUTE OF PHARMACY AND SCIENCES | pages=15 emails=0
+2026-09-03 15:08:20,540 | INFO |   [Audio] Milestone: 75 colleges processed in this cycle
+2026-09-03 15:08:20,569 | INFO | START C-62874 | SMT VIDYAWATI COLLEGE OF LAW | http://www.svcl.org.in/
+2026-09-03 15:08:20,570 | INFO |   C-62874 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:20,572 | INFO | START C-62884 | ITM COLLEGE OF PHARMACY | http://www.itmmaharajganj.ac.in/
+2026-09-03 15:08:20,572 | INFO |   C-62884 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:20,573 | INFO | START C-62877 | KASHI INSTITUTE OF MANAGEMENT AND SCIENCE, GAUR MADHUKARSHAH | http://www.kashiims.ac.in/
+2026-09-03 15:08:20,573 | INFO |   C-62877 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:20,574 | INFO | START C-62875 | DEVVANI MAHILA MAHAVIDYALYA | http://www.devvanimahilamahavidyalya.in/
+2026-09-03 15:08:20,574 | INFO |   C-62875 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:20,575 | INFO | START C-62890 | Sri Gobardhan Mahila Mahavidyalaya Kathatraon Mau | http://www.gmmmau.org.in/
+2026-09-03 15:08:20,575 | INFO | START C-62880 | DR SHIV UMA GUPTA DEGREE COLLEGE | http://drshivumaguptacollege.in/
+2026-09-03 15:08:20,576 | INFO | START C-62895 | SRAM COLLEGE OF PHARMACY | http://srampharmacy.in/
+2026-09-03 15:08:20,576 | INFO | START C-62898 | Virendra College of Education | http://www.virendracollege.in/
+2026-09-03 15:08:20,576 | INFO |   C-62890 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:20,577 | INFO | START C-62889 | Priyanka Mahavidyalaya Narphora Bilari Azamgarh | http://www.priyankamaha.org.in/
+2026-09-03 15:08:20,578 | INFO | START C-62879 | TAHIRA INSTT OF MEDICAL SCIENCES | http://www.timsgida.com/
+2026-09-03 15:08:20,578 | INFO | START C-62891 | Acharya Kripacharya guru prasad mahila mahavidyalya Dabethua | http://akgp.co.in/
+2026-09-03 15:08:20,579 | INFO |   C-62880 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:20,579 | INFO | START C-62897 | Sri Baba Yugul Veer Mahila Mahavidyalaya Abilasan Jahanaganj | http://www.byv.org.in/
+2026-09-03 15:08:20,580 | INFO |   C-62895 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:20,580 | INFO |   C-62898 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:20,581 | INFO | START C-62887 | SB COLLEGE OF LAW | http://www.sbcollege.in/
+2026-09-03 15:08:20,581 | INFO | START C-62896 | Ramkali College of Law  | http://www.rkclbilaspur.co.in/
+2026-09-03 15:08:20,581 | INFO | START C-62886 | RAJKEEYA MAHAVIDYALAYA KUCHLAI, SITAPUR | https://gdckuchlai.in/
+2026-09-03 15:08:20,581 | INFO |   C-62889 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:20,582 | INFO | START C-62892 | SRI BATUK PRASAD MAHILA MAHAVIDYALAY BARJI NAYEPUR | http://www.shreebpmm.in/
+2026-09-03 15:08:20,582 | INFO | START C-62873 | KALAWATI CHHUTTAN LAL KAKA DEGREE COLLEGE, VILLAGE BHONRA, P | http://www.kcl.kakacollege.in/
+2026-09-03 15:08:20,582 | INFO |   C-62879 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:20,582 | INFO |   C-62891 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:20,582 | INFO |   C-62897 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:20,583 | INFO |   C-62887 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:20,583 | INFO |   C-62896 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:20,584 | INFO |   C-62886 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:20,584 | INFO |   C-62892 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:20,584 | INFO |   C-62873 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:20,584 | INFO | START C-62902 | GCRG Memorial Trusts Group of Institutions Faculty of Engine | http://www.gcrg.edu.in/
+2026-09-03 15:08:20,585 | INFO | START C-62882 | RAMSEVAK SHIVHARE INSTITUTE OF LAW PACHNEHI BANDA  | http://www.rssil.in/
+2026-09-03 15:08:20,585 | INFO | START C-62885 | TECHNO INSTITUTE OF MANAGEMENT SCIENCES | http://www.tims.edu.in/
+2026-09-03 15:08:20,585 | INFO | START C-62959 | HANUMAT KRIPA MAHAVIDHYALYA, RORA, MAURANIPUR, JHANSI | http://hkmv.org.in/
+2026-09-03 15:08:20,585 | INFO | START C-62963 | Shri Sain Nath Shikshan Prashikshan Sansthan  Ishipur Mahara | http://www.ssnsps.co.in/
+2026-09-03 15:08:20,585 | INFO | START C-62958 | Jai Bundelkhand Mahveer Mahavidyalaya Khohi Banda | http://www.jaibundelkhandkhohi.co.in/
+2026-09-03 15:08:20,586 | INFO | START C-62962 | RAMPATI BALBHADRA PRASAD SHUKLA VIDYALAY MILKIPUR AYODHYA | http://rpbpsm.co.in/
+2026-09-03 15:08:20,586 | INFO | START C-62961 | Bhagwan Aadinath college of Pharmacy | http://www.bacp.in/
+2026-09-03 15:08:20,586 | INFO |   C-62902 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:20,586 | INFO |   C-62882 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:20,587 | INFO |   C-62885 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:20,587 | INFO |   C-62959 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:20,587 | INFO |   C-62963 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:20,587 | INFO |   C-62958 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:20,587 | INFO |   C-62962 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:20,588 | INFO |   C-62961 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:20,596 | ERROR | [C-62874] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:20,598 | ERROR | [C-62877] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:20,600 | ERROR | [C-62884] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:20,604 | ERROR | [C-62875] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:20,607 | ERROR | [C-62880] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:20,607 | ERROR | [C-62890] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:20,608 | ERROR | [C-62895] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:20,612 | ERROR | [C-62898] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:20,614 | ERROR | [C-62889] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:20,615 | ERROR | [C-62896] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:20,616 | ERROR | [C-62897] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:20,618 | ERROR | [C-62958] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:20,624 | ERROR | [C-62959] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:20,624 | ERROR | [C-62891] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:20,625 | ERROR | [C-62962] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:20,643 | ERROR | [C-62892] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:20,645 | ERROR | [C-62873] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:21,114 | INFO |   C-62961 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:08:21,405 | INFO |   C-62887 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:08:21,778 | INFO |   C-62879 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:08:22,003 | INFO |   C-62961 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 15:08:22,291 | INFO |   C-62887 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:08:22,507 | INFO |   C-62885 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:08:22,761 | INFO |   C-62961 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 15:08:22,918 | INFO |   C-62882 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:08:22,944 | INFO |   C-62963 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:08:23,224 | INFO |   C-62902 ... tried 3 links (loaded 2 pages, 3s)
+2026-09-03 15:08:23,325 | INFO |   C-62887 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 15:08:23,848 | INFO |   C-62961 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 15:08:23,919 | INFO |   C-62963 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 15:08:24,210 | INFO |   C-62887 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 15:08:24,356 | INFO |   C-62886 ... tried 3 links (loaded 2 pages, 4s)
+2026-09-03 15:08:24,386 | INFO |   C-62885 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 15:08:24,531 | INFO |   C-62961 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 15:08:24,814 | INFO | [C-62961] Bhagwan Aadinath college of Pharmacy | pages=15 emails=0
+2026-09-03 15:08:24,983 | INFO |   C-62963 ... tried 9 links (loaded 8 pages, 4s)
+2026-09-03 15:08:25,378 | INFO |   C-62885 ... tried 9 links (loaded 8 pages, 5s)
+2026-09-03 15:08:25,610 | INFO |   C-62887 ... tried 15 links (loaded 14 pages, 5s)
+2026-09-03 15:08:25,798 | INFO | [C-62887] SB COLLEGE OF LAW | pages=15 emails=0
+2026-09-03 15:08:26,024 | INFO |   C-62882 ... tried 6 links (loaded 5 pages, 5s)
+2026-09-03 15:08:26,025 | INFO |   C-62963 ... tried 12 links (loaded 11 pages, 5s)
+2026-09-03 15:08:26,182 | INFO |   C-62902 ... tried 6 links (loaded 5 pages, 6s)
+2026-09-03 15:08:26,332 | INFO |   C-62879 ... tried 6 links (loaded 5 pages, 6s)
+2026-09-03 15:08:26,386 | INFO |   C-62885 ... tried 12 links (loaded 11 pages, 6s)
+2026-09-03 15:08:26,800 | INFO |   C-62963 ... tried 15 links (loaded 14 pages, 6s)
+2026-09-03 15:08:26,948 | INFO |   C-62879 ... tried 9 links (loaded 8 pages, 6s)
+2026-09-03 15:08:27,126 | INFO | [C-62963] Shri Sain Nath Shikshan Prashikshan Sansthan  Ishipur Maharani Paschim | pages=15 emails=0
+2026-09-03 15:08:27,315 | INFO |   C-62885 ... tried 15 links (loaded 14 pages, 7s)
+2026-09-03 15:08:27,491 | INFO | [C-62885] TECHNO INSTITUTE OF MANAGEMENT SCIENCES | pages=15 emails=0
+2026-09-03 15:08:28,499 | INFO |   C-62879 ... tried 12 links (loaded 11 pages, 8s)
+2026-09-03 15:08:28,794 | INFO |   C-62886 ... tried 6 links (loaded 5 pages, 8s)
+2026-09-03 15:08:28,957 | INFO |   C-62882 ... tried 9 links (loaded 8 pages, 8s)
+2026-09-03 15:08:29,184 | INFO |   C-62879 ... tried 15 links (loaded 14 pages, 9s)
+2026-09-03 15:08:29,408 | INFO | [C-62879] TAHIRA INSTT OF MEDICAL SCIENCES | pages=15 emails=0
+2026-09-03 15:08:30,771 | INFO |   C-62902 ... tried 9 links (loaded 8 pages, 10s)
+2026-09-03 15:08:31,562 | INFO |   C-62882 ... tried 12 links (loaded 11 pages, 11s)
+2026-09-03 15:08:32,472 | INFO |   C-62902 ... tried 12 links (loaded 11 pages, 12s)
+2026-09-03 15:08:33,944 | INFO |   C-62886 ... tried 9 links (loaded 8 pages, 13s)
+2026-09-03 15:08:33,979 | INFO |   C-62882 ... tried 15 links (loaded 14 pages, 13s)
+2026-09-03 15:08:35,289 | INFO | [C-62882] RAMSEVAK SHIVHARE INSTITUTE OF LAW PACHNEHI BANDA  | pages=15 emails=0
+2026-09-03 15:08:36,834 | INFO |   C-62902 ... tried 15 links (loaded 14 pages, 16s)
+2026-09-03 15:08:37,177 | INFO | [C-62902] GCRG Memorial Trusts Group of Institutions Faculty of Engineering | pages=15 emails=0
+2026-09-03 15:08:39,144 | INFO |   C-62886 ... tried 12 links (loaded 11 pages, 19s)
+2026-09-03 15:08:44,199 | INFO |   C-62886 ... tried 15 links (loaded 14 pages, 24s)
+2026-09-03 15:08:45,919 | INFO | [C-62886] RAJKEEYA MAHAVIDYALAYA KUCHLAI, SITAPUR | pages=15 emails=0
+2026-09-03 15:08:45,920 | INFO |   [Audio] Milestone: 100 colleges processed in this cycle
+2026-09-03 15:08:45,957 | INFO | START C-62965 | SHRIMATI KALI DEVI MAHAVIDYALAY BHAGANE BHAGWANPURI VAYA BAR | http://smtkd.com/
+2026-09-03 15:08:45,958 | INFO |   C-62965 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:45,959 | INFO | START C-62966 | VISHESH EDUCATIONAL INSTITUTE KUBERPUR ROHINA | http://www.visheshedu.org/
+2026-09-03 15:08:45,960 | INFO |   C-62966 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:45,962 | INFO | START C-62971 | NOIDA INSTITUTE OF ENGINEERING AND TECHNOLOGY (PHARMACY INST | http://www.nietpharmacy.co.in/
+2026-09-03 15:08:45,963 | INFO |   C-62971 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:45,964 | INFO | START C-62983 | RAM VICHARE TRIPATHI MAHILA MAHAVIDYALAYA ASNA BODARWAR KUSH | http://rvtmmabk.in/
+2026-09-03 15:08:45,964 | INFO |   C-62983 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:45,964 | INFO | START C-62989 | Satyam Law College | http://satyamlawcollege.co.in/
+2026-09-03 15:08:45,964 | INFO | START C-62964 | SHAHID BANDHU SINGH DEGREE COLLEGE | http://www.sbsdc.org.in/
+2026-09-03 15:08:45,966 | INFO | START C-62982 | ADARSH SANSKRIT MAHAVIDYALYA | http://adarshsktmvalld.com/
+2026-09-03 15:08:45,966 | INFO | START C-63007 | DEEP INSTITUTE OF EDUCATION AND TECHNOLOGY | http://www.deepinstitute.in/
+2026-09-03 15:08:45,967 | INFO | START C-62992 | CHANDER SINGH GIRLS DEGREE COLLEGE GARHI DULLA BAGHPAT | http://www.kalyankarishikshasamiti.org/
+2026-09-03 15:08:45,968 | INFO | START C-62970 | Swami Vivekanand Law College Premnagar Jhansi | http://www.swamivivekanandlawcollege.in/
+2026-09-03 15:08:45,968 | INFO | START C-62977 | NANDAN BANDAN MAHAVIDYALAYA | http://nandanbandan.com/
+2026-09-03 15:08:45,968 | INFO |   C-62989 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:45,968 | INFO | START C-62976 | R S D ACADEMY INSTITUTE OF MEDICAL SCIENCES | https://www.rsdacademy.in/instmedical/home.php
+2026-09-03 15:08:45,969 | INFO | START C-62969 | TARA DEVI MAHAVIDHYALAYA | http://www.taradevidc.com/
+2026-09-03 15:08:45,969 | INFO |   C-62964 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:45,969 | INFO |   C-62982 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:45,969 | INFO | START C-63012 | Rani Shanti Devi Social Welfare and Educational College | http://www.ranishantidevi.in/
+2026-09-03 15:08:45,970 | INFO | START C-63010 | MAA SHARDA VIDHYAPEETH, VILLAGE SEHRA, BULANDSHAHR | http://www.maashardavidyapeeth.co.in/
+2026-09-03 15:08:45,970 | INFO | START C-63013 | ISHAN INSTITUTE OF LAW | http://www.law.ishan.ac/
+2026-09-03 15:08:45,970 | INFO |   C-63007 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:45,970 | INFO | START C-63011 | Shri Vinayak College of Law Mavikalan Baghpat | http://www.svclaw.com/
+2026-09-03 15:08:45,970 | INFO | START C-62974 | INTEGRAL AND INNOVATIVE SUSTAINABLE EDUCATION COLLEGE | http://www.iise.in/
+2026-09-03 15:08:45,970 | INFO |   C-62992 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:45,970 | INFO |   C-62970 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:45,970 | INFO |   C-62977 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:45,971 | INFO |   C-62976 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:45,971 | INFO |   C-62969 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:45,972 | INFO | START C-62990 | ANJANA COLLEGE | http://www.anjanacollege.org/
+2026-09-03 15:08:45,972 | INFO | START C-63008 | DIKSHA MAHILA MAHAVIDHYALAYA | http://diksha.org/
+2026-09-03 15:08:45,972 | INFO | START C-62995 | Satyam Institute of Education Technology | http://www.satyam.org.in/
+2026-09-03 15:08:45,972 | INFO | START C-62993 | SVM YOGA AND HEALTH SCIENCES COLLEGE | http://svmmzn.com/
+2026-09-03 15:08:45,972 | INFO |   C-63012 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:45,972 | INFO | START C-62991 | KANCHAN DEVI AKHILESH MISHRA MAHAVIDYALAYA RASOOLABAD UNNAO | http://kdammru.org/
+2026-09-03 15:08:45,972 | INFO | START C-62975 | R S D ACADEMY COLLEGE OF PHARMACY | http://www.rsdacademy.in/
+2026-09-03 15:08:45,972 | INFO | START C-62980 | B P SINGH LAW COLLEGE | http://www.bpsinghcollege.site/
+2026-09-03 15:08:45,973 | INFO |   C-63010 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:45,973 | INFO |   C-63013 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:45,973 | INFO |   C-63011 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:45,973 | INFO |   C-62974 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:45,974 | INFO |   C-62990 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:45,974 | INFO |   C-63008 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:45,974 | INFO |   C-62995 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:45,974 | INFO |   C-62993 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:45,974 | INFO |   C-62991 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:45,974 | INFO |   C-62975 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:45,974 | INFO |   C-62980 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:45,991 | ERROR | [C-62966] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:45,994 | ERROR | [C-62983] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:45,998 | ERROR | [C-62970] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:45,999 | ERROR | [C-62964] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:46,000 | ERROR | [C-62992] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:46,001 | ERROR | [C-63012] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:46,018 | ERROR | [C-62990] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:46,019 | ERROR | [C-62980] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:46,022 | ERROR | [C-62991] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:46,030 | ERROR | [C-63013] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:46,045 | ERROR | [C-62982] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:46,052 | ERROR | [C-62977] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:46,054 | ERROR | [C-62969] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:46,055 | ERROR | [C-62993] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:46,249 | ERROR | [C-62971] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:46,260 | ERROR | [C-63011] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:46,621 | INFO |   C-63008 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:08:46,634 | INFO |   C-62989 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:08:46,639 | INFO |   C-63010 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:08:46,770 | INFO |   C-62976 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:08:47,150 | INFO |   C-62989 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 15:08:47,254 | INFO |   C-63008 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 15:08:47,522 | INFO |   C-63010 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:08:47,741 | INFO |   C-63007 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:08:47,816 | INFO |   C-62975 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:08:47,875 | INFO |   C-62989 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 15:08:47,895 | INFO |   C-63008 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 15:08:47,925 | INFO |   C-62976 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:08:48,163 | INFO |   C-63010 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 15:08:48,253 | INFO |   C-62974 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:08:48,336 | INFO |   C-63008 ... tried 12 links (loaded 11 pages, 2s)
+2026-09-03 15:08:48,842 | INFO |   C-62989 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 15:08:48,880 | INFO |   C-63008 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 15:08:49,080 | INFO | [C-63008] DIKSHA MAHILA MAHAVIDHYALAYA | pages=15 emails=0
+2026-09-03 15:08:49,085 | INFO |   C-63007 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 15:08:49,165 | INFO |   C-63010 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 15:08:49,277 | INFO |   C-62976 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 15:08:49,341 | INFO |   C-62989 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 15:08:49,585 | INFO |   C-62975 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 15:08:49,640 | INFO | [C-62989] Satyam Law College | pages=15 emails=0
+2026-09-03 15:08:50,008 | INFO |   C-62965 ... tried 3 links (loaded 2 pages, 4s)
+2026-09-03 15:08:50,044 | INFO |   C-63010 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 15:08:50,389 | INFO | [C-63010] MAA SHARDA VIDHYAPEETH, VILLAGE SEHRA, BULANDSHAHR | pages=15 emails=0
+2026-09-03 15:08:50,466 | INFO |   C-63007 ... tried 9 links (loaded 8 pages, 4s)
+2026-09-03 15:08:50,674 | INFO |   C-62974 ... tried 6 links (loaded 5 pages, 5s)
+2026-09-03 15:08:50,968 | INFO |   C-62976 ... tried 12 links (loaded 11 pages, 5s)
+2026-09-03 15:08:51,187 | INFO |   C-62965 ... tried 6 links (loaded 5 pages, 5s)
+2026-09-03 15:08:51,935 | INFO |   C-62965 ... tried 9 links (loaded 8 pages, 6s)
+2026-09-03 15:08:52,073 | INFO |   C-62975 ... tried 9 links (loaded 8 pages, 6s)
+2026-09-03 15:08:52,210 | INFO |   C-62974 ... tried 9 links (loaded 8 pages, 6s)
+2026-09-03 15:08:52,234 | INFO |   C-63007 ... tried 12 links (loaded 11 pages, 6s)
+2026-09-03 15:08:52,425 | INFO |   C-62976 ... tried 15 links (loaded 14 pages, 6s)
+2026-09-03 15:08:52,766 | INFO | [C-62976] R S D ACADEMY INSTITUTE OF MEDICAL SCIENCES | pages=15 emails=0
+2026-09-03 15:08:53,011 | INFO |   C-62965 ... tried 12 links (loaded 11 pages, 7s)
+2026-09-03 15:08:53,523 | INFO |   C-63007 ... tried 15 links (loaded 14 pages, 8s)
+2026-09-03 15:08:53,566 | INFO |   C-62974 ... tried 12 links (loaded 11 pages, 8s)
+2026-09-03 15:08:53,694 | INFO |   C-62975 ... tried 12 links (loaded 11 pages, 8s)
+2026-09-03 15:08:53,928 | INFO | [C-63007] DEEP INSTITUTE OF EDUCATION AND TECHNOLOGY | pages=15 emails=0
+2026-09-03 15:08:54,113 | INFO |   C-62965 ... tried 15 links (loaded 14 pages, 8s)
+2026-09-03 15:08:54,174 | ERROR | [C-62995] FAILED: Site down or unreachable: ConnectTimeout: timed out
+2026-09-03 15:08:54,395 | INFO | [C-62965] SHRIMATI KALI DEVI MAHAVIDYALAY BHAGANE BHAGWANPURI VAYA BARAHI CHAURI | pages=15 emails=0
+2026-09-03 15:08:55,121 | INFO |   C-62974 ... tried 15 links (loaded 14 pages, 9s)
+2026-09-03 15:08:55,250 | INFO |   C-62975 ... tried 15 links (loaded 14 pages, 9s)
+2026-09-03 15:08:55,508 | INFO | [C-62974] INTEGRAL AND INNOVATIVE SUSTAINABLE EDUCATION COLLEGE | pages=15 emails=0
+2026-09-03 15:08:55,909 | INFO | [C-62975] R S D ACADEMY COLLEGE OF PHARMACY | pages=15 emails=0
+2026-09-03 15:08:55,910 | INFO |   [Audio] Milestone: 125 colleges processed in this cycle
+2026-09-03 15:08:55,947 | INFO | START C-63016 | DVS COLLEGE | http://www.dvscollegeagra.com/
+2026-09-03 15:08:55,948 | INFO |   C-63016 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:55,948 | INFO | START C-63014 | MAA GAYATRI GANGA PRASAD MISHRA MAHILA DEGREE COLLEGE KAPTAN | http://mgic.in.net/
+2026-09-03 15:08:55,948 | INFO | START C-63025 | MANTI DEVI VISHWANATH MAHILA MAHAVIDYALAYA DEVPAR MADANPUR D | http://mantidevimahavidyala.co.in/
+2026-09-03 15:08:55,952 | INFO | START C-63031 | Meerut Institute of Special Education  | http://www.mise.co.in/
+2026-09-03 15:08:55,953 | INFO | START C-63024 | BBDIT College of Pharmacy Ghaziabad | http://www.bbdit.edu.in/
+2026-09-03 15:08:55,953 | INFO | START C-63026 | S A M Mahavidhalaya | http://sammahavidyalaya.com/
+2026-09-03 15:08:55,953 | INFO | START C-63019 | Bala Ji Girls Degree College Bhabhaura Aurihar Ghazipur | http://www.balajicollege.com/
+2026-09-03 15:08:55,954 | INFO |   C-63014 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:55,954 | INFO | START C-63021 | St GEORGE INSTITUTE OF EDUCATION FOR WOMEN | http://www.stgeorginstituteofeducation.com/
+2026-09-03 15:08:55,954 | INFO | START C-63028 | CITY COLLEGE OF PHARMACY | http://citycollegeofpharmacy.com/
+2026-09-03 15:08:55,954 | INFO | START C-63027 | Shri Maharaj Singh Smarak Mahavidhyalaya | http://www.maharajmainpuri.in/
+2026-09-03 15:08:55,955 | INFO | START C-63020 | ASHADEEP DEGREE COLLEGE | http://www.ashadeepcollege.com/
+2026-09-03 15:08:55,955 | INFO | START C-63030 | Saraswati Balika Mahavidyalaya  Shanti Nagar  Etah | http://sbmetah.com/
+2026-09-03 15:08:55,960 | INFO |   C-63030 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:55,956 | INFO | START C-63040 | VIMLA DEVI COLLEGE OF EDUCATION | http://vdcemeerut.com/
+2026-09-03 15:08:55,956 | INFO |   C-63025 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:55,957 | INFO | START C-63037 | MAHABALI MEVALAL MAHAVIDYALAYA TIKAULA KASTA MITAULI LAKHIMP | http://www.mbmldc.org.in/
+2026-09-03 15:08:55,957 | INFO |   C-63031 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:55,957 | INFO | START C-63036 | MODERN SCHOOL FOR EDUCATION, HAPUR | http://www.modernschoolforeducation.com/
+2026-09-03 15:08:55,961 | INFO |   C-63036 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:55,957 | INFO |   C-63024 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:55,958 | INFO |   C-63019 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:55,959 | INFO | START C-63087 | COLONEL JAGANNATH SINGH MAHAVIDYALAYA LORPUR TAJAN AKBARPUR  | http://www.cjsmlp.in/
+2026-09-03 15:08:55,959 | INFO | START C-63042 | vandurga institute of  management  and technology  | http://www.vandurgagroupofinstitutions.com/
+2026-09-03 15:08:55,959 | INFO | START C-63038 | Shri Ram Krishna Mahavidyalaya Kisoli Bulandshahr | http://www.srkkmvkbsr.ac.in/
+2026-09-03 15:08:55,960 | INFO |   C-63021 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:55,960 | INFO |   C-63028 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:55,960 | INFO |   C-63027 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:55,960 | INFO |   C-63020 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:55,956 | INFO | START C-63033 | MOTI PRASAD CHAUDHARY MAHAVIDYALAYA BRAMHPUR MAHARAJGANJ | http://mpcm.in/
+2026-09-03 15:08:55,964 | INFO |   C-63033 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:55,960 | INFO | START C-63089 | Haldaur DegreeCollege Haldaur  | http://www.haldaurdegreecollege.com/
+2026-09-03 15:08:55,964 | INFO |   C-63089 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:55,961 | INFO | START C-63039 | L S R LAW ACADEMY KNOWLEDGE AND INNOVATION CAMPUS NH, FIFTY  | http://www.lsrlawacademy.in/
+2026-09-03 15:08:55,958 | INFO |   C-63026 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:55,962 | INFO | START C-63043 | SARAS COLLEGE OF PHARMACY | http://www.sarascollege.com/
+2026-09-03 15:08:55,963 | INFO |   C-63087 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:55,963 | INFO | START C-63100 | V B S VIDHI MAHAVIDYALAY BAGAI KALA BAGAI KHURD PRAYAGRAJ  | http://www.vbsvidhi.com/
+2026-09-03 15:08:55,963 | INFO | START C-63090 | Saraswati Devi Mahavidyalaya  | http://sdpgcollegenaurangiya.com/
+2026-09-03 15:08:55,963 | INFO |   C-63042 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:55,963 | INFO | START C-63041 | R S COLLEGE OF EDUCATION  | http://www.rscollegeofeducationbamnauli.co.in/
+2026-09-03 15:08:55,963 | INFO |   C-63038 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:55,961 | INFO |   C-63040 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:55,961 | INFO |   C-63037 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:55,965 | INFO |   C-63039 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:55,965 | INFO |   C-63043 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:55,965 | INFO |   C-63100 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:55,965 | INFO |   C-63090 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:55,965 | INFO |   C-63041 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:08:55,989 | ERROR | [C-63025] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:55,990 | ERROR | [C-63027] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:55,993 | ERROR | [C-63033] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:56,007 | ERROR | [C-63041] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:56,009 | ERROR | [C-63087] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:56,011 | ERROR | [C-63038] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:56,014 | ERROR | [C-63037] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:56,036 | ERROR | [C-63036] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:56,052 | ERROR | [C-63020] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:56,059 | ERROR | [C-63100] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:56,068 | ERROR | [C-63042] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:56,117 | ERROR | [C-63016] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:56,419 | INFO |   C-63030 ... tried 3 links (loaded 2 pages, 0s)
+2026-09-03 15:08:56,535 | INFO |   C-63028 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:08:56,727 | INFO |   C-63090 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:08:57,182 | INFO |   C-63030 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 15:08:57,253 | ERROR | [C-63089] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:08:57,290 | INFO |   C-63090 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 15:08:57,325 | INFO |   C-63028 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 15:08:57,549 | INFO |   C-63040 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:08:57,581 | INFO |   C-63026 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:08:57,931 | INFO |   C-63090 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 15:08:57,954 | INFO |   C-63021 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:08:57,990 | INFO |   C-63014 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:08:58,142 | INFO |   C-63028 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 15:08:58,168 | INFO |   C-63030 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 15:08:58,875 | INFO |   C-63030 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 15:08:58,925 | INFO |   C-63039 ... tried 3 links (loaded 2 pages, 3s)
+2026-09-03 15:08:58,949 | INFO |   C-63090 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 15:08:59,154 | INFO |   C-63028 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 15:08:59,230 | INFO |   C-63030 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 15:08:59,349 | INFO |   C-63026 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 15:08:59,447 | INFO |   C-63040 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 15:08:59,450 | INFO | [C-63030] Saraswati Balika Mahavidyalaya  Shanti Nagar  Etah | pages=15 emails=0
+2026-09-03 15:08:59,502 | INFO |   C-63043 ... tried 3 links (loaded 2 pages, 4s)
+2026-09-03 15:08:59,678 | INFO |   C-63021 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 15:08:59,731 | INFO |   C-63031 ... tried 3 links (loaded 2 pages, 4s)
+2026-09-03 15:08:59,765 | INFO |   C-63090 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 15:08:59,780 | INFO |   C-63028 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 15:09:00,047 | INFO | [C-63028] CITY COLLEGE OF PHARMACY | pages=15 emails=0
+2026-09-03 15:09:00,076 | INFO |   C-63024 ... tried 3 links (loaded 2 pages, 4s)
+2026-09-03 15:09:00,094 | INFO |   C-63039 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 15:09:00,114 | INFO | [C-63090] Saraswati Devi Mahavidyalaya  | pages=15 emails=0
+2026-09-03 15:09:00,169 | INFO |   C-63019 ... tried 3 links (loaded 2 pages, 4s)
+2026-09-03 15:09:00,308 | INFO |   C-63040 ... tried 9 links (loaded 8 pages, 4s)
+2026-09-03 15:09:00,372 | INFO |   C-63014 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 15:09:00,716 | INFO |   C-63026 ... tried 9 links (loaded 8 pages, 5s)
+2026-09-03 15:09:00,777 | INFO |   C-63043 ... tried 6 links (loaded 5 pages, 5s)
+2026-09-03 15:09:01,191 | INFO |   C-63021 ... tried 9 links (loaded 8 pages, 5s)
+2026-09-03 15:09:01,347 | INFO |   C-63039 ... tried 9 links (loaded 8 pages, 5s)
+2026-09-03 15:09:01,377 | INFO |   C-63031 ... tried 6 links (loaded 5 pages, 5s)
+2026-09-03 15:09:01,522 | INFO |   C-63040 ... tried 12 links (loaded 11 pages, 6s)
+2026-09-03 15:09:02,216 | INFO |   C-63039 ... tried 12 links (loaded 11 pages, 6s)
+2026-09-03 15:09:02,302 | INFO |   C-63026 ... tried 12 links (loaded 11 pages, 6s)
+2026-09-03 15:09:02,648 | INFO |   C-63040 ... tried 15 links (loaded 14 pages, 7s)
+2026-09-03 15:09:02,717 | INFO |   C-63014 ... tried 9 links (loaded 8 pages, 7s)
+2026-09-03 15:09:02,978 | INFO |   C-63021 ... tried 12 links (loaded 11 pages, 7s)
+2026-09-03 15:09:03,101 | INFO |   C-63031 ... tried 9 links (loaded 8 pages, 7s)
+2026-09-03 15:09:03,146 | INFO | [C-63040] VIMLA DEVI COLLEGE OF EDUCATION | pages=15 emails=0
+2026-09-03 15:09:03,165 | INFO |   C-63043 ... tried 9 links (loaded 8 pages, 7s)
+2026-09-03 15:09:03,696 | INFO |   C-63039 ... tried 15 links (loaded 14 pages, 8s)
+2026-09-03 15:09:03,759 | INFO |   C-63026 ... tried 15 links (loaded 14 pages, 8s)
+2026-09-03 15:09:04,022 | INFO | [C-63039] L S R LAW ACADEMY KNOWLEDGE AND INNOVATION CAMPUS NH, FIFTY EIGHT ABUP | pages=15 emails=0
+2026-09-03 15:09:04,128 | INFO | [C-63026] S A M Mahavidhalaya | pages=15 emails=0
+2026-09-03 15:09:04,269 | INFO |   C-63021 ... tried 15 links (loaded 14 pages, 8s)
+2026-09-03 15:09:04,332 | INFO |   C-63024 ... tried 6 links (loaded 5 pages, 8s)
+2026-09-03 15:09:04,481 | INFO |   C-63031 ... tried 12 links (loaded 11 pages, 9s)
+2026-09-03 15:09:04,622 | INFO |   C-63043 ... tried 12 links (loaded 11 pages, 9s)
+2026-09-03 15:09:04,822 | INFO | [C-63021] St GEORGE INSTITUTE OF EDUCATION FOR WOMEN | pages=15 emails=0
+2026-09-03 15:09:05,004 | INFO |   C-63014 ... tried 12 links (loaded 11 pages, 9s)
+2026-09-03 15:09:05,929 | INFO |   C-63031 ... tried 15 links (loaded 14 pages, 10s)
+2026-09-03 15:09:06,129 | INFO |   C-63019 ... tried 6 links (loaded 5 pages, 10s)
+2026-09-03 15:09:06,509 | INFO | [C-63031] Meerut Institute of Special Education  | pages=15 emails=0
+2026-09-03 15:09:07,260 | INFO |   C-63043 ... tried 15 links (loaded 14 pages, 11s)
+2026-09-03 15:09:07,413 | INFO |   C-63014 ... tried 15 links (loaded 14 pages, 11s)
+2026-09-03 15:09:07,613 | INFO | [C-63043] SARAS COLLEGE OF PHARMACY | pages=15 emails=0
+2026-09-03 15:09:08,324 | INFO | [C-63014] MAA GAYATRI GANGA PRASAD MISHRA MAHILA DEGREE COLLEGE KAPTANGANJ BASTI | pages=15 emails=0
+2026-09-03 15:09:09,997 | INFO |   C-63024 ... tried 9 links (loaded 8 pages, 14s)
+2026-09-03 15:09:13,172 | INFO |   C-63024 ... tried 12 links (loaded 11 pages, 17s)
+2026-09-03 15:09:13,259 | INFO |   C-63019 ... tried 9 links (loaded 8 pages, 17s)
+2026-09-03 15:09:16,316 | INFO |   C-63024 ... tried 15 links (loaded 14 pages, 20s)
+2026-09-03 15:09:17,246 | INFO | [C-63024] BBDIT College of Pharmacy Ghaziabad | pages=15 emails=0
+2026-09-03 15:09:20,217 | INFO |   C-63019 ... tried 12 links (loaded 11 pages, 24s)
+2026-09-03 15:09:26,940 | INFO |   C-63019 ... tried 15 links (loaded 14 pages, 31s)
+2026-09-03 15:09:29,071 | INFO | [C-63019] Bala Ji Girls Degree College Bhabhaura Aurihar Ghazipur | pages=15 emails=0
+2026-09-03 15:09:29,072 | INFO |   [Audio] Milestone: 150 colleges processed in this cycle
+2026-09-03 15:09:29,112 | INFO | START C-63103 | Shri Mahant Vicharanand Sanskrit Mahavidyalya | http://mahantvicharanandskt.com/
+2026-09-03 15:09:29,112 | INFO | START C-63109 | BRAMH DEV INDRAMATI TRIPATHI MAHILA DEGREE COLLEGE | http://www.bitgdc.com/
+2026-09-03 15:09:29,112 | INFO |   C-63103 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:09:29,115 | INFO | START C-63104 | JANTA JAGRITI GIRLS DEGREE COLLEGE EKRI SARDHANA MEERUT | http://www.jjgdigcollegeikri.com/
+2026-09-03 15:09:29,115 | INFO | START C-63113 | BRIJ BEHARI SAHAI MAHAVIDYALAYA | http://www.bbs-college.in/
+2026-09-03 15:09:29,115 | INFO | START C-63110 | kinetic institute department of pharmacy | http://kineticinstitute.in/
+2026-09-03 15:09:29,121 | INFO |   C-63110 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:09:29,115 | INFO |   C-63109 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:09:29,117 | INFO | START C-63121 | VIVEKANAND INSTITUTE OF EDUCATION AND TECHNOLOGY MAHILA MAHA | http://www.vietgs.org/
+2026-09-03 15:09:29,117 | INFO | START C-63117 | MODERN DEGREE COLLEGE OF LAW | http://mdclawgzb.in/
+2026-09-03 15:09:29,118 | INFO | START C-63128 | PARVATI MAHILA MAHAVIDYALAYA KALAN SULTANPUR | http://www.pmmv.org.in/
+2026-09-03 15:09:29,118 | INFO |   C-63104 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:09:29,118 | INFO | START C-63127 | IAMR LAW COLLEGE NINE,KM ,STONE DELHI MEERUT ROAD, DUHAI, GH | http://www.iamr.ac.in/
+2026-09-03 15:09:29,125 | INFO |   C-63127 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:09:29,119 | INFO | START C-63118 | DUNNI LAL JAISWAL DEGREE COLLEGE  | http://www..tuni.nic.in/
+2026-09-03 15:09:29,119 | INFO | START C-63120 | GHAUSIA COLLEGE OF PHARMACY FATEHPUR | http://www.ghausiagroupofinstitute.com/
+2026-09-03 15:09:29,120 | INFO | START C-63122 | SHRI RAM SINGH LODHI RAJPUT MAHAVIDHYALYA  DIBAI  DISTT BULA | http://www.srslrm.org/
+2026-09-03 15:09:29,121 | INFO | START C-63126 | Aastha Institute of Professional Studies | http://www.aasthainstitute.org/
+2026-09-03 15:09:29,126 | INFO |   C-63126 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:09:29,122 | INFO | START C-63129 | sj education centre ramaipur kanpur  | http://sjec.org,in/
+2026-09-03 15:09:29,116 | INFO | START C-63112 | PRIDE COLLEGE OF EDUCATION AMARPUR BHADIWAAR SHANKARGARH | http://www.pridecollege.in/
+2026-09-03 15:09:29,122 | INFO | START C-63169 | YOUTH GIRLS DEGREE COLLEGE | http://www.youthgirlsdegreecollege.com/
+2026-09-03 15:09:29,122 | INFO | START C-63168 | SANT GOPICHAND EDUCATION AND WELFARE SOCIETY | http://www.shrigopichand.org/
+2026-09-03 15:09:29,122 | INFO | START C-63170 | swami sahajanand college of pharmacy | http://www.sspiazm.in/
+2026-09-03 15:09:29,126 | INFO |   C-63170 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:09:29,124 | INFO |   C-63117 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:09:29,123 | INFO |   C-63121 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:09:29,124 | INFO |   C-63128 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:09:29,118 | INFO | START C-63111 | COLLEGE OF EDUCATION BALIKA | http://www.coebalikabilaspur.co.in/
+2026-09-03 15:09:29,125 | INFO | START C-63173 | PRATHVIRAJ SINGH JANTA MAHAVIDHYALAYA KHADINI KANNAUJ | http://www.psjamhavidyalaya.in/
+2026-09-03 15:09:29,127 | INFO |   C-63173 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:09:29,125 | INFO | START C-63176 | PT AKHAND PRATAP NARAYAN COLLEGE OF EDUCATION MAINSIR KHALIL | http://www.pdapncoedu.org/
+2026-09-03 15:09:29,125 | INFO | START C-63175 | DR UDAY PRATAP CHATURVEDI COLLEGE OF EDUCATION NAINAJHALA  V | http://www.drupccoedu.org/
+2026-09-03 15:09:29,125 | INFO | START C-63179 | SRI SURESHCHANDRA EDUCATIONAL INSTITUTE BHITI HANDIA PRAYAGR | http://www.sscei.in/
+2026-09-03 15:09:29,125 | INFO |   C-63120 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:09:29,126 | INFO |   C-63122 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:09:29,121 | INFO |   C-63113 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:09:29,126 | INFO | START C-63178 | GRAMIN BHARAT MAHILA MAHAVIDHYALAYA | http://njkess.org.in/
+2026-09-03 15:09:29,129 | INFO |   C-63178 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:09:29,126 | INFO |   C-63112 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:09:29,126 | INFO |   C-63169 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:09:29,126 | INFO |   C-63168 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:09:29,124 | INFO | START C-63177 | SARVODAY COLLEGE OF EDUCATION AND TRAINING INSTITUTE | http://www.scoeti.org/
+2026-09-03 15:09:29,130 | INFO |   C-63177 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:09:29,128 | INFO |   C-63176 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:09:29,125 | INFO |   C-63118 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:09:29,128 | INFO |   C-63175 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:09:29,128 | INFO |   C-63179 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:09:29,126 | INFO |   C-63129 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:09:29,127 | INFO |   C-63111 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:09:29,131 | ERROR | [C-63118] FAILED: Site down or unreachable: UnicodeEncodeError: 'idna' codec can't encode character '\x2e' in position 4: label empty
+2026-09-03 15:09:29,186 | ERROR | [C-63113] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:09:29,187 | ERROR | [C-63173] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:09:29,194 | ERROR | [C-63128] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:09:29,195 | ERROR | [C-63178] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:09:29,211 | ERROR | [C-63122] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:09:29,213 | ERROR | [C-63126] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:09:29,216 | ERROR | [C-63175] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:09:29,252 | ERROR | [C-63169] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:09:29,284 | ERROR | [C-63176] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:09:29,306 | ERROR | [C-63129] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:09:29,307 | ERROR | [C-63103] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:09:29,323 | ERROR | [C-63104] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:09:29,505 | INFO |   C-63168 ... tried 3 links (loaded 2 pages, 0s)
+2026-09-03 15:09:29,633 | INFO |   C-63117 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:09:29,733 | INFO |   C-63127 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:09:29,753 | INFO |   C-63110 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:09:29,778 | INFO |   C-63111 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:09:30,148 | INFO |   C-63110 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 15:09:30,401 | INFO |   C-63168 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 15:09:30,424 | INFO |   C-63117 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 15:09:30,477 | INFO |   C-63127 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 15:09:30,643 | INFO |   C-63111 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:09:30,757 | INFO |   C-63110 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 15:09:30,990 | INFO |   C-63168 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 15:09:31,153 | INFO |   C-63117 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 15:09:31,168 | INFO |   C-63127 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 15:09:31,462 | INFO |   C-63110 ... tried 12 links (loaded 11 pages, 2s)
+2026-09-03 15:09:31,489 | INFO |   C-63168 ... tried 12 links (loaded 11 pages, 2s)
+2026-09-03 15:09:31,528 | INFO |   C-63111 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 15:09:31,574 | INFO |   C-63179 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:09:31,580 | INFO |   C-63117 ... tried 12 links (loaded 11 pages, 2s)
+2026-09-03 15:09:31,582 | INFO |   C-63109 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:09:31,705 | INFO |   C-63127 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 15:09:31,999 | INFO |   C-63110 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 15:09:32,072 | INFO |   C-63168 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 15:09:32,105 | INFO |   C-63117 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 15:09:32,167 | INFO | [C-63168] SANT GOPICHAND EDUCATION AND WELFARE SOCIETY | pages=15 emails=0
+2026-09-03 15:09:32,229 | INFO | [C-63117] MODERN DEGREE COLLEGE OF LAW | pages=15 emails=0
+2026-09-03 15:09:32,248 | INFO |   C-63111 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 15:09:32,295 | ERROR | [C-63120] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:09:32,297 | INFO | [C-63110] kinetic institute department of pharmacy | pages=15 emails=0
+2026-09-03 15:09:32,473 | INFO |   C-63127 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 15:09:32,610 | INFO | [C-63127] IAMR LAW COLLEGE NINE,KM ,STONE DELHI MEERUT ROAD, DUHAI, GHAZIABAD | pages=15 emails=0
+2026-09-03 15:09:32,868 | INFO |   C-63111 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 15:09:32,977 | INFO | [C-63111] COLLEGE OF EDUCATION BALIKA | pages=15 emails=0
+2026-09-03 15:09:33,137 | INFO |   C-63109 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 15:09:33,435 | ERROR | [C-63121] FAILED: Site down or unreachable: ConnectTimeout: timed out
+2026-09-03 15:09:33,648 | INFO |   C-63179 ... tried 6 links (loaded 5 pages, 5s)
+2026-09-03 15:09:33,862 | ERROR | [C-63177] FAILED: Site down or unreachable: ConnectTimeout: timed out
+2026-09-03 15:09:34,833 | INFO |   C-63109 ... tried 9 links (loaded 8 pages, 6s)
+2026-09-03 15:09:35,758 | INFO |   C-63179 ... tried 9 links (loaded 8 pages, 7s)
+2026-09-03 15:09:36,666 | INFO |   C-63109 ... tried 12 links (loaded 11 pages, 8s)
+2026-09-03 15:09:37,793 | INFO |   C-63179 ... tried 12 links (loaded 11 pages, 9s)
+2026-09-03 15:09:38,245 | INFO |   C-63109 ... tried 15 links (loaded 14 pages, 9s)
+2026-09-03 15:09:38,566 | INFO |   C-63112 ... tried 3 links (loaded 2 pages, 9s)
+2026-09-03 15:09:38,621 | INFO | [C-63109] BRAMH DEV INDRAMATI TRIPATHI MAHILA DEGREE COLLEGE | pages=15 emails=0
+2026-09-03 15:09:39,145 | ERROR | [C-63170] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:09:40,008 | INFO |   C-63179 ... tried 15 links (loaded 14 pages, 11s)
+2026-09-03 15:09:40,938 | INFO | [C-63179] SRI SURESHCHANDRA EDUCATIONAL INSTITUTE BHITI HANDIA PRAYAGRAJ | pages=15 emails=0
+2026-09-03 15:09:46,483 | INFO |   C-63112 ... tried 6 links (loaded 5 pages, 17s)
+2026-09-03 15:09:54,657 | INFO |   C-63112 ... tried 9 links (loaded 8 pages, 26s)
+2026-09-03 15:10:02,241 | INFO |   C-63112 ... tried 12 links (loaded 11 pages, 33s)
+2026-09-03 15:10:06,256 | INFO |   C-63112 ... tried 15 links (loaded 14 pages, 37s)
+2026-09-03 15:10:09,091 | INFO | [C-63112] PRIDE COLLEGE OF EDUCATION AMARPUR BHADIWAAR SHANKARGARH | pages=15 emails=1
+2026-09-03 15:10:09,092 | INFO |   EMAIL: pridecollegeofeducation@gmail.com | name=- | source=https://pridecollege.in/
+2026-09-03 15:10:09,093 | INFO |   [Audio] Milestone: 175 colleges processed in this cycle
+2026-09-03 15:10:09,132 | INFO | START C-63183 | MADHURI SINGH MAHAVIDYALAYA ADAMPUR SANDI | http://www.msmdcsandi@gmail.com/
+2026-09-03 15:10:09,132 | INFO |   C-63183 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:09,134 | INFO | START C-63182 | SAS AYURVEDIC MEDICAL COLLEGE  AND HOSPITAL VARANASI | http://www.sasayurveda.com/
+2026-09-03 15:10:09,134 | INFO |   C-63182 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:09,136 | INFO | START C-63285 | Durga Prasad Smarak Vidhi Mahavidyalaya Unchdeeh soraon alla | http://dpsvm.in/
+2026-09-03 15:10:09,136 | INFO |   C-63285 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:09,137 | INFO | START C-63191 | DIVYA JYOTI NURSING COLLEGE, GHAZIABAD, UTTAR PRADESH | http://www.dental.org/
+2026-09-03 15:10:09,137 | INFO |   C-63191 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:09,138 | INFO | START C-63185 | SANKALP INSTITUTE OF LAW DUHAI, GHAZIABAD | http://www.sankalpins.org/
+2026-09-03 15:10:09,140 | INFO | START C-63192 | GURU RAGHUVAR PRASAD BAUDDH DEGREE COLLEGE | http://www.gururpdc.com/
+2026-09-03 15:10:09,140 | INFO | START C-63286 | MCE | http://www.mcemeerut.org.in/
+2026-09-03 15:10:09,140 | INFO | START C-63287 | NEW SAINIK COLLEGE OF EDUCATION | http://www.nscoe.in/
+2026-09-03 15:10:09,140 | INFO | START C-63309 | DEENANATH VIDHI MAHAVIDYALAYA SEMARI PRATAPPUR HANDIA PRAYAG | http://deenanathvidhimahavidyalaya.org/
+2026-09-03 15:10:09,141 | INFO | START C-63195 | RAMA MEDICAL COLLEGE HOSPITAL AND RESEARCH CENTRE, HAPUR | http://www.ramamedicalcolleges.com/
+2026-09-03 15:10:09,141 | INFO | START C-63289 | Shree Satya Ayurvedic Medical College And Hospital | http://www.ssamch.com/
+2026-09-03 15:10:09,141 | INFO |   C-63185 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:09,141 | INFO | START C-63311 | Shivmangli Devi shikshak prashikshan Sansthan Kandheri Mau | http://www.smdttistitute.org.in/
+2026-09-03 15:10:09,141 | INFO | START C-63190 | Chandrawati Vindo Mahila Mahavidyalya Gopalpur Udharan Balli | http://www.cvmmv.net.in/
+2026-09-03 15:10:09,142 | INFO | START C-63201 | janta mahavidyalaya | http://www.jantamahavidhya.co in/
+2026-09-03 15:10:09,142 | INFO |   C-63192 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:09,142 | INFO | START C-63197 | GS COLLEGE OF NURSING HAPUR | http://www.gsnursingcollege.in/
+2026-09-03 15:10:09,142 | INFO | START C-63288 | CHANMATI EDUCATIONAL AND TEACHERS TRAINING INSTITUTE | https://ceandttigkp.org/
+2026-09-03 15:10:09,142 | INFO | START C-63369 | Maa Ganga College of Education Purdil Nagar Hathras | http://mgcoep.com/
+2026-09-03 15:10:09,143 | INFO | START C-63262 | Maa Sharda College of Education Suithakalan Shahganj Jaunpur | http://www.msmv.edu.in/
+2026-09-03 15:10:09,143 | INFO |   C-63286 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:09,143 | INFO | START C-63200 | S G DEGREE BED PRASHIKSHAN KENDRA  | http://www.sgdegree.org/
+2026-09-03 15:10:09,143 | INFO | START C-63193 | SAI HOSPITAL AND COLLEGE OF NURSING | http://saigrouphs.org/
+2026-09-03 15:10:09,144 | INFO |   C-63287 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:09,144 | INFO | START C-63327 | Shraddhey Baburam Balika College Khanpur Ghazipur | http://www.sbrcollegegzp.com/
+2026-09-03 15:10:09,144 | INFO | START C-63310 | RAJ NARAYAN MISHRA MAHAVIDYALA | http://rnmmahavidyalaya.in/
+2026-09-03 15:10:09,144 | INFO | START C-63194 | Divya Jyoti Ayurvedic Medical College and Hospital, Ajit Mah | http://www.djayurvedacollege.org/
+2026-09-03 15:10:09,144 | INFO | START C-63330 | GANPATI COLLEGE OF HIGHER EDUCATION DASHRATHPUR SAKOTI TANDA | http://www.gchedu.org/
+2026-09-03 15:10:09,144 | INFO |   C-63309 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:09,144 | INFO |   C-63195 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:09,144 | INFO |   C-63289 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:09,145 | INFO | START C-63328 | MAA LILAWATI SUDESHWARI INSTITUTE OF PHARMACY | http://www.mlsip.org.in/
+2026-09-03 15:10:09,145 | INFO |   C-63311 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:09,145 | INFO |   C-63190 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:09,145 | INFO |   C-63201 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:09,145 | INFO |   C-63197 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:09,145 | INFO |   C-63288 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:09,145 | INFO |   C-63369 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:09,145 | INFO |   C-63262 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:09,146 | INFO |   C-63200 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:09,146 | INFO |   C-63193 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:09,146 | INFO |   C-63327 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:09,146 | INFO |   C-63310 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:09,146 | INFO |   C-63194 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:09,146 | INFO |   C-63330 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:09,147 | INFO |   C-63328 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:09,156 | ERROR | [C-63285] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:09,178 | ERROR | [C-63311] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:09,179 | ERROR | [C-63286] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:09,179 | ERROR | [C-63309] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:09,179 | ERROR | [C-63328] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:09,180 | ERROR | [C-63190] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:09,181 | ERROR | [C-63330] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:09,183 | ERROR | [C-63185] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:09,190 | ERROR | [C-63262] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:09,225 | ERROR | [C-63192] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:09,228 | ERROR | [C-63327] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:09,228 | ERROR | [C-63369] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:09,283 | ERROR | [C-63182] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:09,288 | ERROR | [C-63201] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:09,441 | ERROR | [C-63194] FAILED: Site down or unreachable: ConnectError: [Errno 61] Connection refused
+2026-09-03 15:10:10,072 | INFO |   C-63191 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:10:10,145 | INFO |   C-63310 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:10:10,663 | INFO |   C-63183 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:10:10,664 | INFO |   C-63287 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:10:10,664 | INFO |   C-63200 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:10:10,664 | INFO |   C-63197 ... tried 3 links (loaded 1 pages, 2s)
+2026-09-03 15:10:10,780 | INFO |   C-63191 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:10:10,800 | INFO |   C-63289 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:10:10,801 | INFO |   C-63193 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:10:11,256 | INFO |   C-63288 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:10:11,258 | INFO |   C-63195 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:10:11,819 | INFO |   C-63310 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 15:10:11,988 | INFO |   C-63200 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 15:10:11,997 | INFO |   C-63183 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 15:10:12,451 | INFO |   C-63191 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 15:10:12,451 | INFO |   C-63287 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 15:10:12,663 | INFO |   C-63195 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 15:10:12,746 | INFO |   C-63193 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 15:10:13,152 | INFO |   C-63310 ... tried 9 links (loaded 8 pages, 4s)
+2026-09-03 15:10:13,297 | INFO |   C-63200 ... tried 9 links (loaded 8 pages, 4s)
+2026-09-03 15:10:13,382 | INFO |   C-63183 ... tried 9 links (loaded 8 pages, 4s)
+2026-09-03 15:10:13,438 | INFO |   C-63191 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 15:10:13,843 | INFO |   C-63288 ... tried 6 links (loaded 5 pages, 5s)
+2026-09-03 15:10:13,843 | INFO |   C-63197 ... tried 6 links (loaded 1 pages, 5s)
+2026-09-03 15:10:14,516 | INFO |   C-63195 ... tried 9 links (loaded 8 pages, 5s)
+2026-09-03 15:10:14,517 | INFO |   C-63287 ... tried 9 links (loaded 8 pages, 5s)
+2026-09-03 15:10:14,517 | INFO |   C-63289 ... tried 6 links (loaded 5 pages, 5s)
+2026-09-03 15:10:14,517 | INFO |   C-63200 ... tried 12 links (loaded 11 pages, 5s)
+2026-09-03 15:10:14,603 | INFO |   C-63310 ... tried 12 links (loaded 11 pages, 5s)
+2026-09-03 15:10:14,702 | INFO |   C-63191 ... tried 15 links (loaded 14 pages, 6s)
+2026-09-03 15:10:14,765 | INFO |   C-63183 ... tried 12 links (loaded 11 pages, 6s)
+2026-09-03 15:10:14,776 | INFO | [C-63191] DIVYA JYOTI NURSING COLLEGE, GHAZIABAD, UTTAR PRADESH | pages=15 emails=0
+2026-09-03 15:10:14,832 | INFO |   C-63193 ... tried 9 links (loaded 8 pages, 6s)
+2026-09-03 15:10:15,782 | INFO |   C-63200 ... tried 15 links (loaded 14 pages, 7s)
+2026-09-03 15:10:16,229 | INFO |   C-63183 ... tried 15 links (loaded 14 pages, 7s)
+2026-09-03 15:10:16,229 | INFO |   C-63288 ... tried 9 links (loaded 8 pages, 7s)
+2026-09-03 15:10:16,229 | INFO |   C-63195 ... tried 12 links (loaded 11 pages, 7s)
+2026-09-03 15:10:16,230 | INFO |   C-63197 ... tried 9 links (loaded 1 pages, 7s)
+2026-09-03 15:10:16,231 | INFO | [C-63200] S G DEGREE BED PRASHIKSHAN KENDRA  | pages=15 emails=0
+2026-09-03 15:10:16,341 | INFO |   C-63310 ... tried 15 links (loaded 14 pages, 7s)
+2026-09-03 15:10:16,484 | INFO |   C-63193 ... tried 12 links (loaded 11 pages, 7s)
+2026-09-03 15:10:16,881 | INFO |   C-63287 ... tried 12 links (loaded 11 pages, 8s)
+2026-09-03 15:10:16,884 | INFO | [C-63310] RAJ NARAYAN MISHRA MAHAVIDYALA | pages=15 emails=0
+2026-09-03 15:10:16,887 | INFO | [C-63183] MADHURI SINGH MAHAVIDYALAYA ADAMPUR SANDI | pages=15 emails=0
+2026-09-03 15:10:17,744 | INFO |   C-63195 ... tried 15 links (loaded 14 pages, 9s)
+2026-09-03 15:10:18,225 | INFO |   C-63289 ... tried 9 links (loaded 8 pages, 9s)
+2026-09-03 15:10:18,225 | INFO |   C-63288 ... tried 12 links (loaded 11 pages, 9s)
+2026-09-03 15:10:18,226 | INFO | [C-63195] RAMA MEDICAL COLLEGE HOSPITAL AND RESEARCH CENTRE, HAPUR | pages=15 emails=0
+2026-09-03 15:10:18,385 | INFO |   C-63193 ... tried 15 links (loaded 14 pages, 9s)
+2026-09-03 15:10:18,843 | INFO |   C-63287 ... tried 15 links (loaded 14 pages, 10s)
+2026-09-03 15:10:18,940 | INFO |   C-63197 ... tried 12 links (loaded 1 pages, 10s)
+2026-09-03 15:10:19,040 | INFO | [C-63193] SAI HOSPITAL AND COLLEGE OF NURSING | pages=15 emails=0
+2026-09-03 15:10:19,192 | INFO | [C-63287] NEW SAINIK COLLEGE OF EDUCATION | pages=15 emails=0
+2026-09-03 15:10:19,757 | INFO |   C-63288 ... tried 15 links (loaded 14 pages, 11s)
+2026-09-03 15:10:19,940 | INFO |   C-63197 ... tried 15 links (loaded 2 pages, 11s)
+2026-09-03 15:10:20,273 | INFO | [C-63288] CHANMATI EDUCATIONAL AND TEACHERS TRAINING INSTITUTE | pages=15 emails=0
+2026-09-03 15:10:20,591 | INFO | [C-63197] GS COLLEGE OF NURSING HAPUR | pages=15 emails=0
+2026-09-03 15:10:20,730 | INFO |   C-63289 ... tried 12 links (loaded 11 pages, 12s)
+2026-09-03 15:10:23,193 | INFO |   C-63289 ... tried 15 links (loaded 14 pages, 14s)
+2026-09-03 15:10:23,647 | INFO | [C-63289] Shree Satya Ayurvedic Medical College And Hospital | pages=15 emails=0
+2026-09-03 15:10:23,648 | INFO |   [Audio] Milestone: 200 colleges processed in this cycle
+2026-09-03 15:10:23,683 | INFO | START C-63370 | SRI JAI NARAYAN MAHAVIDALAY DURGIPUR BERUWARBARI BALLIA | http://jnmahavidyalaya.in/
+2026-09-03 15:10:23,684 | INFO | START C-63440 | VIDYA MANDIR SHIKSHAN SANSTHAN RAHMAT NAGAR MANIRAM GORAKHPU | http://www.vidyamandir-india.org/
+2026-09-03 15:10:23,685 | INFO |   C-63370 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:23,686 | INFO | START C-63373 | Ramnageena shikshak prashikshan Mahavidyalaya Pahadpur Kalan | http://www.ramnageena.org/
+2026-09-03 15:10:23,686 | INFO | START C-63441 | Purvanchal Vidhi Mahavidyalaya Sammopur Rani Ki Sarai Azamga | http://www.purvanchalvidhi.org.in/
+2026-09-03 15:10:23,686 | INFO | START C-63444 | SRI GOPAL MAHAVIDYLAYA MAHTOLI SIKANDRA KANPUR DEHAT  | http://srigopalmahavidhyalay.com/
+2026-09-03 15:10:23,687 | INFO |   C-63440 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:23,688 | INFO | START C-63457 | SRI SAI RAM BED COLLEGE PHULPUR PRAYAGRAJ | http://www.gsupgcollege.in/
+2026-09-03 15:10:23,688 | INFO | START C-63445 | SHRI SAHUKAR SINGH AVAM SMT KALAWATI M V LILUIYA KANNAUJ | http://www.shrisahukar.co.in/
+2026-09-03 15:10:23,689 | INFO | START C-63374 | Nirmal Moolchani shikshan prashikshan sansthan Mahila Mahavi | http://www.nirmalmoolchani.org.in/
+2026-09-03 15:10:23,689 | INFO | START C-63448 | MOULANA MADANI MEMORIAL EDUCATION COLLEGE | http://www.mmmgc.in/
+2026-09-03 15:10:23,690 | INFO | START C-63452 | Paras Nath Mahavidyalay Jungal Ghorath Kubersthan Kushinagar | http://pnmcollege.co.in/
+2026-09-03 15:10:23,691 | INFO | START C-63459 | Vidya Devi memorial college of education village meerpur | http://www.vdm.org/
+2026-09-03 15:10:23,691 | INFO | START C-63451 | Ramkali Mahila Mahavidayalay | http://www.ramkalimahavidyalaya.in/
+2026-09-03 15:10:23,692 | INFO | START C-63447 | pt ramswaroop upadhyay mahavidalya husenpurkalan girwan band | http://www.ptrsumahavidyalay.com/
+2026-09-03 15:10:23,692 | INFO | START C-63450 | Sw Badelala Gupta Mahavidyalay | http://www.sblgm.in/
+2026-09-03 15:10:23,692 | INFO |   C-63373 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:23,693 | INFO | START C-63455 | S S COLLEGE OF EDUCATION  | http://www.sscollegeofeducation.in/
+2026-09-03 15:10:23,694 | INFO |   C-63441 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:23,695 | INFO | START C-63469 | RAJALI DEVI MAHAVIDYALAY PARGAN MATHIYA KUSHINAGAR  | http://www.smtrajalidevi.nic.com/
+2026-09-03 15:10:23,696 | INFO | START C-63456 | S S COLLEGE OF LAW  | http://sscollegeoflaw.in/
+2026-09-03 15:10:23,696 | INFO |   C-63444 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:23,697 | INFO | START C-63462 | SMDegree college purkazi | http://www.smdegreecollege.com/
+2026-09-03 15:10:23,698 | INFO | START C-63463 | BADRIRAI MAHAVIDYALAYA DUBAULI LAKURINISFIRAI | http://www.brmd.in/
+2026-09-03 15:10:23,698 | INFO | START C-63460 | Shri Mateshwari Mahavidyalay Bardiha Parshuram Deoria | http://www.mateshwaricollege.com/
+2026-09-03 15:10:23,698 | INFO | START C-63465 | Smt Savitri Devi Mahila Mahavidyalay  Dhanaha Jaura Bazar ku | http://smtsvmmahavidyalay570.ac.in/
+2026-09-03 15:10:23,698 | INFO | START C-63461 | Indoo devi Suurya Narayan Verma Shikshan Sansthan | http://irdcollege.in/
+2026-09-03 15:10:23,698 | INFO | START C-63454 | R R MAHAVIDYALAYA BAIJALPUR AMARGARH PRATRAPGARH | http://www.rrm.org.in/
+2026-09-03 15:10:23,698 | INFO | START C-63467 | Bhagwant Ayurvedic College and Bhagwant Hospital | http://www.bhagwantgroup.com/
+2026-09-03 15:10:23,699 | INFO |   C-63457 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:23,699 | INFO |   C-63445 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:23,699 | INFO |   C-63374 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:23,699 | INFO |   C-63448 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:23,699 | INFO |   C-63452 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:23,699 | INFO |   C-63459 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:23,699 | INFO |   C-63451 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:23,699 | INFO | START C-63468 | SARSWATI DEVI WOMEN INSTITUTE OF HIGHER EDUCATION  MAUNAGARH | http://www.sdwi.in/
+2026-09-03 15:10:23,699 | INFO |   C-63447 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:23,700 | INFO |   C-63450 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:23,700 | INFO |   C-63455 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:23,700 | INFO |   C-63469 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:23,700 | INFO |   C-63456 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:23,701 | INFO |   C-63462 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:23,701 | INFO |   C-63463 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:23,701 | INFO |   C-63460 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:23,701 | INFO |   C-63465 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:23,702 | INFO |   C-63454 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:23,702 | INFO |   C-63467 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:23,703 | INFO |   C-63468 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:23,704 | INFO |   C-63461 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:23,713 | ERROR | [C-63370] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:23,729 | ERROR | [C-63450] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:23,729 | ERROR | [C-63445] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:23,729 | ERROR | [C-63441] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:23,730 | ERROR | [C-63451] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:23,731 | ERROR | [C-63463] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:23,733 | ERROR | [C-63440] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:23,740 | ERROR | [C-63373] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:23,747 | ERROR | [C-63457] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:23,748 | ERROR | [C-63461] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:23,748 | ERROR | [C-63468] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:23,755 | ERROR | [C-63465] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:23,775 | ERROR | [C-63444] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:23,778 | ERROR | [C-63374] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:23,779 | ERROR | [C-63447] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:23,794 | ERROR | [C-63460] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:23,799 | ERROR | [C-63462] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:23,849 | ERROR | [C-63469] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:24,191 | INFO |   C-63467 ... tried 3 links (loaded 2 pages, 0s)
+2026-09-03 15:10:24,326 | INFO |   C-63448 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:10:24,390 | INFO |   C-63452 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:10:24,867 | INFO |   C-63448 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 15:10:25,140 | INFO |   C-63452 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 15:10:25,417 | INFO |   C-63467 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:10:25,567 | INFO |   C-63448 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 15:10:26,091 | INFO |   C-63452 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 15:10:26,327 | INFO |   C-63467 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 15:10:26,588 | INFO |   C-63459 ... tried 3 links (loaded 2 pages, 3s)
+2026-09-03 15:10:26,661 | INFO |   C-63448 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 15:10:26,723 | INFO |   C-63455 ... tried 3 links (loaded 2 pages, 3s)
+2026-09-03 15:10:26,868 | INFO |   C-63452 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 15:10:27,215 | INFO |   C-63456 ... tried 3 links (loaded 2 pages, 4s)
+2026-09-03 15:10:27,306 | INFO |   C-63467 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 15:10:27,393 | INFO |   C-63448 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 15:10:27,588 | INFO | [C-63448] MOULANA MADANI MEMORIAL EDUCATION COLLEGE | pages=15 emails=0
+2026-09-03 15:10:27,807 | INFO |   C-63452 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 15:10:27,890 | INFO |   C-63455 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 15:10:28,058 | INFO | [C-63452] Paras Nath Mahavidyalay Jungal Ghorath Kubersthan Kushinagar | pages=15 emails=0
+2026-09-03 15:10:28,285 | INFO |   C-63467 ... tried 15 links (loaded 14 pages, 5s)
+2026-09-03 15:10:28,762 | INFO |   C-63456 ... tried 6 links (loaded 5 pages, 5s)
+2026-09-03 15:10:28,764 | INFO | [C-63467] Bhagwant Ayurvedic College and Bhagwant Hospital | pages=15 emails=0
+2026-09-03 15:10:29,450 | INFO |   C-63455 ... tried 9 links (loaded 8 pages, 6s)
+2026-09-03 15:10:29,644 | INFO |   C-63459 ... tried 6 links (loaded 5 pages, 6s)
+2026-09-03 15:10:30,361 | INFO |   C-63456 ... tried 9 links (loaded 8 pages, 7s)
+2026-09-03 15:10:30,845 | INFO |   C-63455 ... tried 12 links (loaded 11 pages, 7s)
+2026-09-03 15:10:31,834 | INFO |   C-63456 ... tried 12 links (loaded 11 pages, 8s)
+2026-09-03 15:10:31,897 | ERROR | [C-63454] FAILED: Site down or unreachable: ConnectTimeout: timed out
+2026-09-03 15:10:31,993 | INFO |   C-63459 ... tried 9 links (loaded 8 pages, 8s)
+2026-09-03 15:10:32,506 | INFO |   C-63455 ... tried 15 links (loaded 14 pages, 9s)
+2026-09-03 15:10:32,997 | INFO | [C-63455] S S COLLEGE OF EDUCATION  | pages=15 emails=0
+2026-09-03 15:10:33,179 | INFO |   C-63456 ... tried 15 links (loaded 14 pages, 9s)
+2026-09-03 15:10:33,788 | INFO | [C-63456] S S COLLEGE OF LAW  | pages=15 emails=0
+2026-09-03 15:10:34,670 | INFO |   C-63459 ... tried 12 links (loaded 11 pages, 11s)
+2026-09-03 15:10:37,671 | INFO |   C-63459 ... tried 15 links (loaded 14 pages, 14s)
+2026-09-03 15:10:38,474 | INFO | [C-63459] Vidya Devi memorial college of education village meerpur | pages=15 emails=0
+2026-09-03 15:10:38,475 | INFO |   [Audio] Milestone: 225 colleges processed in this cycle
+2026-09-03 15:10:38,513 | INFO | START C-63470 | MAHILA MAHAVIDHYALAYA | http://mdchetimpur.edu.in/
+2026-09-03 15:10:38,514 | INFO |   C-63470 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:38,516 | INFO | START C-63486 | GREATER NOIDA INSTITUTE OF TECHNOLOGY | http://www.gnitipu.in/
+2026-09-03 15:10:38,517 | INFO | START C-63514 | SARASWATI SINGH MAHILA MAHAVIDYALAYA MAIRIYA PAREVPUR SHRAVA | http://www.shravasti.com/
+2026-09-03 15:10:38,518 | INFO |   C-63486 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:38,519 | INFO | START C-63521 | JYOTIRADITYA INSTITUTE OF PHARMACY | http://www.jdians.com/
+2026-09-03 15:10:38,519 | INFO | START C-63512 | LALLAN R TIWARI MAHAVIDYALAYA AWAM BED COLLEGE | http://www.lrtm.in/
+2026-09-03 15:10:38,519 | INFO |   C-63514 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:38,519 | INFO | START C-63525 | KAMLA SUSHILA LAL BAHADUR MAHILA MAHAVIDYALAYA PURE PAHADSIN | http://www.kslbmmpp.co.in/
+2026-09-03 15:10:38,520 | INFO | START C-63522 | TAMANNA BEGUM WOMENS COLLEGE  | http://www.tbwc.org.in/
+2026-09-03 15:10:38,520 | INFO | START C-63524 | Verma Shyam Dulari College of Education Araji Dewara Nainijo | http://www.vsdcoe.ac.in/
+2026-09-03 15:10:38,520 | INFO | START C-63528 | SARASWATI SHIKSHAN PRASHIKSHAN MAHAVIDYALYA | http://www.sspm.org.in/
+2026-09-03 15:10:38,521 | INFO | START C-63520 | MOTI SINGH MEMORIAL COLLEGE | http://msmcollege.co.in/
+2026-09-03 15:10:38,521 | INFO |   C-63521 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:38,522 | INFO |   C-63512 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:38,522 | INFO | START C-63526 | SMT BANSHRAJI DEVI SHIKSHAN PRASHIKSHAN MAHILA MAHAVIDYALAY  | http://www.bdspmm.com/
+2026-09-03 15:10:38,523 | INFO | START C-63535 | AVRL Mahila Mahavidyalaya | http://avrlmm.in/
+2026-09-03 15:10:38,523 | INFO | START C-63529 | LATE GAJRAJ SINGH MAHAVIDYAYA | http://www.lgsdc.org.in/
+2026-09-03 15:10:38,524 | INFO | START C-63533 | LALPATI MUNESARA MAHILA MAHAVIDYALAY BHEEKHARPUR SULTANPUR | http://lalpati.org.in/
+2026-09-03 15:10:38,524 | INFO | START C-63515 | SRI MUNI YADAV SOMNA DEVI MAHILA MAHAVIDYALAY HUJURA SUHAWAN | http://www.smysd.com/
+2026-09-03 15:10:38,524 | INFO | START C-63516 | CHAUDHARY COLLEGE OF EDUCATION | http://www.chaudharycollege.org/
+2026-09-03 15:10:38,525 | INFO |   C-63525 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:38,525 | INFO | START C-63539 | DAYAWATI MAHAVIDYALAYA | http://www.dayawatimahavidyalya.co.in/
+2026-09-03 15:10:38,527 | INFO |   C-63515 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:38,525 | INFO | START C-63511 | Ram Nagina Vindhy Mahavidhyalaya Majhauli Jharokalan Sonbhad | http://www.ramnagina.org.in/
+2026-09-03 15:10:38,525 | INFO | START C-63542 | Dr D P Singh Mahavidyalaya Hathora Bujurg Shahjahanpur | http://dpscollege.com/
+2026-09-03 15:10:38,525 | INFO | START C-63537 | GULSHAN MEMORIAL MAHAVIDYALAYA SARAI CHAHANIYA CHANDAULI | http://www.gulashanmemorialdigreecollege.in/
+2026-09-03 15:10:38,525 | INFO |   C-63524 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:38,525 | INFO | START C-63519 | JAGDISH SINGH MAHAVIDYALAY DEHARI RASRA BALLIA | http://jagdishsinghmahavidyalay.com/
+2026-09-03 15:10:38,526 | INFO |   C-63528 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:38,526 | INFO |   C-63520 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:38,526 | INFO | START C-63534 | PANDIT RAJAN LAW COLLEGE | http://prlaw.in/
+2026-09-03 15:10:38,526 | INFO | START C-63538 | RAM REKHA RAI GANGA RAI VIDHI MAHAVIDYALAYA NEHARU NAGAR MAH | http://rgmmrj.com/
+2026-09-03 15:10:38,527 | INFO |   C-63526 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:38,527 | INFO | START C-63536 | COLONEL JAGANNATH SINGH MAHILA MAHAVIDYALAYA SHIKSHAN PRASHI | http://www.cjsmm.in/
+2026-09-03 15:10:38,529 | INFO |   C-63536 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:38,527 | INFO | START C-63540 | S S Prashikshan Sansthan Mahila Mahavidyalaya | http://sspsmm.in/
+2026-09-03 15:10:38,530 | INFO |   C-63540 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:38,527 | INFO |   C-63516 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:38,525 | INFO |   C-63522 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:38,528 | INFO |   C-63539 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:38,528 | INFO |   C-63533 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:38,528 | INFO |   C-63511 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:38,528 | INFO |   C-63542 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:38,528 | INFO |   C-63537 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:38,528 | INFO |   C-63519 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:38,529 | INFO |   C-63534 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:38,529 | INFO |   C-63538 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:38,527 | INFO |   C-63535 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:38,527 | INFO |   C-63529 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:38,580 | ERROR | [C-63524] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:38,580 | ERROR | [C-63522] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:38,581 | ERROR | [C-63511] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:38,582 | ERROR | [C-63516] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:38,583 | ERROR | [C-63539] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:38,584 | ERROR | [C-63470] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:38,586 | ERROR | [C-63535] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:38,589 | ERROR | [C-63528] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:38,591 | ERROR | [C-63529] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:38,592 | ERROR | [C-63536] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:38,605 | ERROR | [C-63540] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:38,606 | ERROR | [C-63537] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:38,619 | ERROR | [C-63515] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:38,622 | ERROR | [C-63526] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:38,622 | ERROR | [C-63520] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:38,629 | ERROR | [C-63525] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:38,639 | ERROR | [C-63542] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:38,640 | ERROR | [C-63519] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:39,128 | INFO |   C-63534 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:10:39,342 | INFO |   C-63533 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:10:39,601 | INFO |   C-63521 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:10:39,609 | INFO |   C-63514 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:10:39,675 | INFO |   C-63486 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:10:39,762 | INFO |   C-63534 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 15:10:40,006 | INFO |   C-63538 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:10:40,106 | INFO |   C-63533 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:10:40,169 | INFO |   C-63521 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:10:40,555 | INFO |   C-63534 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 15:10:40,565 | INFO |   C-63538 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:10:40,725 | INFO |   C-63521 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 15:10:40,749 | INFO |   C-63486 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:10:41,007 | INFO |   C-63514 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:10:41,054 | INFO |   C-63533 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 15:10:41,162 | INFO |   C-63521 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 15:10:41,275 | INFO |   C-63534 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 15:10:41,465 | INFO |   C-63538 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 15:10:41,658 | INFO |   C-63512 ... tried 3 links (loaded 2 pages, 3s)
+2026-09-03 15:10:41,781 | INFO |   C-63486 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 15:10:41,984 | INFO |   C-63521 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 15:10:42,037 | INFO |   C-63533 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 15:10:42,230 | INFO |   C-63514 ... tried 9 links (loaded 8 pages, 4s)
+2026-09-03 15:10:42,295 | INFO |   C-63538 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 15:10:42,296 | INFO | [C-63521] JYOTIRADITYA INSTITUTE OF PHARMACY | pages=15 emails=0
+2026-09-03 15:10:42,378 | INFO |   C-63534 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 15:10:42,533 | INFO | [C-63534] PANDIT RAJAN LAW COLLEGE | pages=15 emails=0
+2026-09-03 15:10:42,815 | INFO |   C-63486 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 15:10:42,879 | INFO |   C-63533 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 15:10:43,166 | INFO |   C-63538 ... tried 15 links (loaded 14 pages, 5s)
+2026-09-03 15:10:43,294 | INFO | [C-63533] LALPATI MUNESARA MAHILA MAHAVIDYALAY BHEEKHARPUR SULTANPUR | pages=15 emails=0
+2026-09-03 15:10:43,543 | INFO | [C-63538] RAM REKHA RAI GANGA RAI VIDHI MAHAVIDYALAYA NEHARU NAGAR MAHARAJGANJ U | pages=15 emails=0
+2026-09-03 15:10:43,653 | INFO |   C-63514 ... tried 12 links (loaded 11 pages, 5s)
+2026-09-03 15:10:43,818 | INFO |   C-63486 ... tried 15 links (loaded 14 pages, 5s)
+2026-09-03 15:10:44,240 | INFO |   C-63512 ... tried 6 links (loaded 5 pages, 6s)
+2026-09-03 15:10:44,331 | INFO | [C-63486] GREATER NOIDA INSTITUTE OF TECHNOLOGY | pages=15 emails=0
+2026-09-03 15:10:45,031 | INFO |   C-63514 ... tried 15 links (loaded 14 pages, 7s)
+2026-09-03 15:10:45,502 | INFO | [C-63514] SARASWATI SINGH MAHILA MAHAVIDYALAYA MAIRIYA PAREVPUR SHRAVASTI | pages=15 emails=0
+2026-09-03 15:10:46,059 | INFO |   C-63512 ... tried 9 links (loaded 8 pages, 8s)
+2026-09-03 15:10:48,327 | INFO |   C-63512 ... tried 12 links (loaded 11 pages, 10s)
+2026-09-03 15:10:50,632 | INFO |   C-63512 ... tried 15 links (loaded 14 pages, 12s)
+2026-09-03 15:10:51,152 | INFO | [C-63512] LALLAN R TIWARI MAHAVIDYALAYA AWAM BED COLLEGE | pages=15 emails=0
+2026-09-03 15:10:51,152 | INFO |   [Audio] Milestone: 250 colleges processed in this cycle
+2026-09-03 15:10:51,182 | INFO | START C-63552 | R J College of Pharmacy | http://www.rjcollegeofpharmacy.in/
+2026-09-03 15:10:51,183 | INFO | START C-63554 | Shree Krishna College Of Pharmacy | http://www.skcpstp.in/
+2026-09-03 15:10:51,183 | INFO |   C-63552 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:51,184 | INFO | START C-63558 | Shanti College of Teachers Education Khuraso Phoolpur Azamga | http://www.managershanticollege.org/
+2026-09-03 15:10:51,184 | INFO |   C-63554 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:51,184 | INFO | START C-63547 | DIXIT COLLEGE OF LAW | http://www.dixiteducations.org/
+2026-09-03 15:10:51,185 | INFO | START C-63549 | MAHENDRA SINGH MEMORIAL EDUCATIONAL INSTITUTE | http://www.mahendrasinghmv.org/
+2026-09-03 15:10:51,186 | INFO | START C-63620 | Sukhram Singh Shikshak Prashikshan Sansthan Pardaha Mau  | http://sukhramsinghpardahan.mau.org.in/
+2026-09-03 15:10:51,186 | INFO | START C-63555 | DR PUSHPENDRA SINGH COLLEGE OF PHARMACY | http://www.dpscp.org/
+2026-09-03 15:10:51,186 | INFO | START C-63545 | Seeta Sharan Singh Mahavidyalay | http://sssdc.org.in/
+2026-09-03 15:10:51,187 | INFO |   C-63558 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:51,188 | INFO | START C-63560 | TDL COLLEGE OF ENGINEERING AND MANAGEMENT SCIENCES | http://tdl.shiksha/
+2026-09-03 15:10:51,189 | INFO | START C-63718 | Rajnath Memorial Mahavidyalaya Bhitari Ghazipur | http://www.rnmemorialcollege.org.in/
+2026-09-03 15:10:51,190 | INFO |   C-63547 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:51,190 | INFO | START C-63548 | MAHARSHI BABA GALUDAS GANGA SAGAR MAHAVIDYALAYA | http://www.mbgmv.org/
+2026-09-03 15:10:51,190 | INFO |   C-63549 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:51,192 | INFO | START C-63624 | SVD Gurukul Vidhi Mahavidyalaya Dumduma Unchgaon Jaunpur | http://gurukuledu.ac.in/
+2026-09-03 15:10:51,192 | INFO |   C-63620 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:51,192 | INFO |   C-63555 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:51,192 | INFO |   C-63545 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:51,194 | INFO | START C-63716 | CH Sughar Singh Pharmacy College | http://www.csspcj.com/
+2026-09-03 15:10:51,194 | INFO | START C-63719 | RAMKALI MAHILA MAHAVIDYALAYA DARAULI | http://rkmmvdarauli.org.in/
+2026-09-03 15:10:51,195 | INFO | START C-63721 | Ramjanm Saraswati Smarak Mahavidyalaya Molnapur Sarai Dhanes | http://www.rssmv.org.in/
+2026-09-03 15:10:51,196 | INFO | START C-63720 | D K Girls College Rasulpur Pachrasi Devkali Ghazipur | http://www.dkgirlkscollege.com/
+2026-09-03 15:10:51,196 | INFO | START C-63556 | CITY SCHOOL OF PHARMACY | http://cityschoolofpharmacy.com/
+2026-09-03 15:10:51,196 | INFO |   C-63560 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:51,196 | INFO | START C-63562 | SATYADEO COLLEGE OF PHARMACY | http://scpghazipur.ac.in/
+2026-09-03 15:10:51,196 | INFO | START C-63621 | Dr Bhim Rao Ambedkar Mahavidyalaya Niyamupur Adari Mau | http://www.dbramc.co.in/
+2026-09-03 15:10:51,196 | INFO | START C-63768 | Dadi Rajmati Devi Mahila Mahavidyalay | http://www.drdckushi.in/
+2026-09-03 15:10:51,197 | INFO | START C-63767 | JANTA COLLEGE OF PHARMACY, NOORPUR | http://jcopnoorpur.ac.in/
+2026-09-03 15:10:51,197 | INFO | START C-63770 | AMBEKESHWAR INSTITUTE OF PHARMACEUTICAL SCIENCES | http://www.agi.org.in/
+2026-09-03 15:10:51,197 | INFO | START C-63769 | VISHVESHWARYA COLLEGE OF PHARMACY | http://www.vcp.net.in/
+2026-09-03 15:10:51,197 | INFO |   C-63718 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:51,198 | INFO | START C-63765 | Raj School of Management and Sciences | http://www.raj.sms.in/
+2026-09-03 15:10:51,198 | INFO | START C-63766 | SHIVALIK INSTITUTE OF MANAGEMENT AND TECHNOLOGY | http://www.simtsre.com/
+2026-09-03 15:10:51,198 | INFO |   C-63548 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:51,198 | INFO |   C-63624 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:51,199 | INFO |   C-63716 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:51,199 | INFO |   C-63719 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:51,199 | INFO |   C-63721 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:51,199 | INFO |   C-63720 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:51,199 | INFO |   C-63556 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:51,199 | INFO |   C-63562 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:51,199 | INFO |   C-63621 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:51,199 | INFO |   C-63768 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:51,200 | INFO |   C-63767 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:51,200 | INFO |   C-63770 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:51,200 | INFO |   C-63765 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:51,200 | INFO |   C-63766 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:51,201 | INFO |   C-63769 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:10:51,388 | ERROR | [C-63768] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:51,444 | ERROR | [C-63719] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:51,450 | ERROR | [C-63718] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:51,472 | ERROR | [C-63545] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:51,504 | ERROR | [C-63548] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:51,547 | ERROR | [C-63552] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:51,548 | ERROR | [C-63549] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:51,574 | ERROR | [C-63721] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:51,586 | ERROR | [C-63558] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:51,597 | ERROR | [C-63720] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:51,624 | ERROR | [C-63624] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:51,630 | ERROR | [C-63716] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:51,674 | ERROR | [C-63767] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:51,698 | ERROR | [C-63765] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:51,793 | ERROR | [C-63621] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:51,996 | ERROR | [C-63560] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:52,002 | ERROR | [C-63620] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:52,430 | INFO |   C-63547 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:10:52,617 | INFO |   C-63766 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:10:52,713 | INFO |   C-63556 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:10:53,059 | INFO |   C-63547 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:10:53,264 | INFO |   C-63766 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:10:53,344 | INFO |   C-63556 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:10:53,525 | ERROR | [C-63562] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:10:53,747 | INFO |   C-63555 ... tried 3 links (loaded 2 pages, 3s)
+2026-09-03 15:10:53,780 | INFO |   C-63547 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 15:10:53,923 | INFO |   C-63556 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 15:10:54,035 | INFO |   C-63766 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 15:10:54,340 | INFO |   C-63770 ... tried 3 links (loaded 2 pages, 3s)
+2026-09-03 15:10:54,479 | INFO |   C-63556 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 15:10:54,643 | INFO |   C-63766 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 15:10:54,665 | INFO |   C-63547 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 15:10:55,070 | INFO |   C-63555 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 15:10:55,305 | INFO |   C-63766 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 15:10:55,441 | INFO | [C-63766] SHIVALIK INSTITUTE OF MANAGEMENT AND TECHNOLOGY | pages=15 emails=0
+2026-09-03 15:10:55,632 | INFO |   C-63556 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 15:10:55,816 | INFO |   C-63547 ... tried 15 links (loaded 14 pages, 5s)
+2026-09-03 15:10:55,890 | ERROR | [C-63769] FAILED: Site down or unreachable: ConnectTimeout: timed out
+2026-09-03 15:10:56,064 | INFO | [C-63556] CITY SCHOOL OF PHARMACY | pages=15 emails=0
+2026-09-03 15:10:56,151 | INFO | [C-63547] DIXIT COLLEGE OF LAW | pages=15 emails=0
+2026-09-03 15:10:56,229 | ERROR | [C-63554] FAILED: Site down or unreachable: ReadTimeout: The read operation timed out
+2026-09-03 15:10:56,663 | INFO |   C-63555 ... tried 9 links (loaded 8 pages, 5s)
+2026-09-03 15:10:58,259 | INFO |   C-63555 ... tried 12 links (loaded 11 pages, 7s)
+2026-09-03 15:10:59,308 | INFO |   C-63770 ... tried 6 links (loaded 5 pages, 8s)
+2026-09-03 15:10:59,828 | INFO |   C-63555 ... tried 15 links (loaded 14 pages, 9s)
+2026-09-03 15:11:00,412 | INFO | [C-63555] DR PUSHPENDRA SINGH COLLEGE OF PHARMACY | pages=15 emails=0
+2026-09-03 15:11:02,587 | INFO |   C-63770 ... tried 9 links (loaded 8 pages, 11s)
+2026-09-03 15:11:05,780 | INFO |   C-63770 ... tried 12 links (loaded 11 pages, 15s)
+2026-09-03 15:11:09,260 | INFO |   C-63770 ... tried 15 links (loaded 14 pages, 18s)
+2026-09-03 15:11:10,263 | INFO | [C-63770] AMBEKESHWAR INSTITUTE OF PHARMACEUTICAL SCIENCES | pages=15 emails=0
+2026-09-03 15:11:10,264 | INFO |   [Audio] Milestone: 275 colleges processed in this cycle
+2026-09-03 15:11:10,304 | INFO | START C-63777 | SHRI RANVIR SINGH MAHAVIDHYALAYA PARSOTI GARHI SURIR MANT MA | http://www.rvscollegemtr.org/
+2026-09-03 15:11:10,304 | INFO |   C-63777 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:11:10,305 | INFO | START C-63782 | LALITA SINGH INSTITUTE OF HIGHER EDUCATION, KUSHANBRAHMAN, B | http://lsinstitute.org.in/
+2026-09-03 15:11:10,305 | INFO |   C-63782 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:11:10,306 | INFO | START C-63778 | VEER BAHADUR SINGH MEMORIAL COLLEGE | http://vbsmv.in/
+2026-09-03 15:11:10,306 | INFO |   C-63778 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:11:10,307 | INFO | START C-63774 | R J Degree College, Rampur, Balbhadra Ghazipur | http://www.rjdc.org.in/
+2026-09-03 15:11:10,308 | INFO | START C-63772 | CITY COLLEGE | http://www.cgclko.com/
+2026-09-03 15:11:10,308 | INFO | START C-63790 | SHAKUNTALA DEVI COLLEGE OF PHARMACY | http://www.sdcp.jsgroupfbd.in/
+2026-09-03 15:11:10,308 | INFO | START C-63780 | Pt Bhrigunath Chaturvedi College of Law | http://nclbarahalganj.in/
+2026-09-03 15:11:10,310 | INFO | START C-63776 | AIM | http://aimindia.edu.in/
+2026-09-03 15:11:10,310 | INFO | START C-63781 | ANIRUDDH YADAV MAHAVIDLAYA, PUR, BALLIA  | http://www.aymahavidyalay.com/
+2026-09-03 15:11:10,310 | INFO | START C-63794 | Goel Institute of Pharmaceutical Sciences | http://www.gipslko.in/
+2026-09-03 15:11:10,310 | INFO | START C-63789 | SHYAM NARAYAN URMILA GIRLS TEACHER TRAINING COLLEGE | http://www.snugttc.co.in/
+2026-09-03 15:11:10,311 | INFO | START C-63798 | MAHARANA PRATAP COLLEGE OF PHARMACEUTICAL SCIENCES  | http://www.mpgi.edu.in/
+2026-09-03 15:11:10,311 | INFO |   C-63774 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:11:10,311 | INFO | START C-63799 | Government Pharmacy College BRD Medical College Campus Gorak | http://www.gpcbrd.in/
+2026-09-03 15:11:10,311 | INFO | START C-63792 | SISHODIYA MAHAVIDYALAYA, BELA PIPRAICH GORAKHPUR  | http://sishodiyamahavidyalaya.co.in/
+2026-09-03 15:11:10,312 | INFO |   C-63772 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:11:10,312 | INFO | START C-63773 | VIJAY SINGH LAL SINGH SHIKSHAN SANSTHAN | http://www.vslsss.org/
+2026-09-03 15:11:10,313 | INFO | START C-63800 | VIDUSHI MAHILA MAHAVIDYALAYA  | https://college.vidushiinstitute.co.in/
+2026-09-03 15:11:10,313 | INFO | START C-63805 | K D C College of Pharmacy | http://www.kdccollegeofpharmacy.co.in/
+2026-09-03 15:11:10,313 | INFO | START C-63804 |  A G HASHMI DEGREE COLLEGE  | http://aghashmicollege.org.in/
+2026-09-03 15:11:10,313 | INFO | START C-63808 | HAR HAR MAHADEV MAHILA SHIKSHAN SANSTHAN MATHANA CHUNAR MIRZ | http://www.harhar.co.in/
+2026-09-03 15:11:10,314 | INFO | START C-63801 | THE STUDY HALL COLLEGE | https://www.studyhallcollege.org/
+2026-09-03 15:11:10,314 | INFO |   C-63790 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:11:10,314 | INFO |   C-63780 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:11:10,314 | INFO | START C-63797 | CHAUDHARY BADRI PRASAD SITARAM MAHAVIDYALAYA RASADA BILLAHAR | http://www.cbpcollege.org.in/
+2026-09-03 15:11:10,314 | INFO | START C-63809 | ARK COLLEGE OF PHARMACY | http://www.arkcollege.com/
+2026-09-03 15:11:10,314 | INFO | START C-63795 | Mata Shivraji Devi Veer Mahavidyalay | http://msdvm.in/
+2026-09-03 15:11:10,315 | INFO |   C-63776 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:11:10,315 | INFO |   C-63781 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:11:10,315 | INFO |   C-63794 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:11:10,315 | INFO | START C-63810 | KRISHNA PHARMACY COLLEGE | http://www.krishnapharmacy.co.in/
+2026-09-03 15:11:10,315 | INFO | START C-63803 | SHREE SHREE MAHASANT BAIJU BABA SIKSHAN SANSTHAN CHANDAULI | http://ssmb.org.in/
+2026-09-03 15:11:10,315 | INFO |   C-63789 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:11:10,315 | INFO |   C-63798 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:11:10,316 | INFO |   C-63799 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:11:10,316 | INFO |   C-63792 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:11:10,316 | INFO |   C-63773 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:11:10,316 | INFO |   C-63800 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:11:10,316 | INFO |   C-63805 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:11:10,317 | INFO |   C-63804 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:11:10,317 | INFO |   C-63808 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:11:10,317 | INFO |   C-63801 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:11:10,317 | INFO |   C-63797 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:11:10,317 | INFO |   C-63809 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:11:10,317 | INFO |   C-63795 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:11:10,318 | INFO |   C-63810 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:11:10,319 | INFO |   C-63803 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:11:10,338 | ERROR | [C-63778] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:11:10,338 | ERROR | [C-63774] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:11:10,339 | ERROR | [C-63777] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:11:10,339 | ERROR | [C-63790] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:11:10,356 | ERROR | [C-63797] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:11:10,358 | ERROR | [C-63780] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:11:10,360 | ERROR | [C-63803] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:11:10,360 | ERROR | [C-63804] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:11:10,360 | ERROR | [C-63794] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:11:10,361 | ERROR | [C-63792] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:11:10,361 | ERROR | [C-63795] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:11:10,362 | ERROR | [C-63805] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:11:10,379 | ERROR | [C-63810] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:11:10,406 | ERROR | [C-63781] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:11:10,408 | ERROR | [C-63800] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:11:10,877 | INFO |   C-63773 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:11:10,955 | INFO |   C-63772 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:11:11,020 | INFO |   C-63808 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:11:11,586 | INFO |   C-63773 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 15:11:11,724 | INFO |   C-63808 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 15:11:11,780 | INFO |   C-63782 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:11:11,852 | INFO |   C-63772 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:11:11,886 | INFO |   C-63798 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:11:11,984 | INFO |   C-63809 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:11:12,597 | INFO |   C-63773 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 15:11:12,599 | INFO |   C-63808 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 15:11:12,747 | INFO |   C-63772 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 15:11:13,065 | ERROR | [C-63799] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:11:13,087 | INFO |   C-63782 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 15:11:13,112 | ERROR | [C-63776] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:11:13,291 | INFO |   C-63772 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 15:11:13,363 | INFO |   C-63808 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 15:11:13,483 | INFO |   C-63773 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 15:11:13,747 | INFO |   C-63808 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 15:11:13,958 | INFO |   C-63772 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 15:11:14,070 | INFO | [C-63808] HAR HAR MAHADEV MAHILA SHIKSHAN SANSTHAN MATHANA CHUNAR MIRZAPUR | pages=15 emails=0
+2026-09-03 15:11:14,161 | INFO |   C-63809 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 15:11:14,199 | INFO | [C-63772] CITY COLLEGE | pages=15 emails=0
+2026-09-03 15:11:14,299 | INFO |   C-63773 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 15:11:14,535 | INFO |   C-63782 ... tried 9 links (loaded 8 pages, 4s)
+2026-09-03 15:11:14,600 | INFO | [C-63773] VIJAY SINGH LAL SINGH SHIKSHAN SANSTHAN | pages=15 emails=0
+2026-09-03 15:11:14,642 | INFO |   C-63798 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 15:11:16,168 | INFO |   C-63782 ... tried 12 links (loaded 11 pages, 6s)
+2026-09-03 15:11:16,220 | INFO |   C-63809 ... tried 9 links (loaded 8 pages, 6s)
+2026-09-03 15:11:17,221 | INFO |   C-63782 ... tried 15 links (loaded 14 pages, 7s)
+2026-09-03 15:11:17,540 | INFO | [C-63782] LALITA SINGH INSTITUTE OF HIGHER EDUCATION, KUSHANBRAHMAN, BALLIA | pages=15 emails=0
+2026-09-03 15:11:17,571 | ERROR | [C-63801] FAILED: Site down or unreachable: ReadTimeout: The read operation timed out
+2026-09-03 15:11:18,283 | INFO |   C-63798 ... tried 9 links (loaded 8 pages, 8s)
+2026-09-03 15:11:18,331 | INFO |   C-63809 ... tried 12 links (loaded 11 pages, 8s)
+2026-09-03 15:11:19,863 | INFO |   C-63798 ... tried 12 links (loaded 11 pages, 10s)
+2026-09-03 15:11:20,668 | INFO |   C-63809 ... tried 15 links (loaded 14 pages, 10s)
+2026-09-03 15:11:21,230 | INFO | [C-63809] ARK COLLEGE OF PHARMACY | pages=15 emails=0
+2026-09-03 15:11:21,329 | INFO |   C-63798 ... tried 15 links (loaded 14 pages, 11s)
+2026-09-03 15:11:21,581 | INFO | [C-63798] MAHARANA PRATAP COLLEGE OF PHARMACEUTICAL SCIENCES  | pages=15 emails=0
+2026-09-03 15:11:22,841 | INFO |   C-63789 ... tried 3 links (loaded 2 pages, 13s)
+2026-09-03 15:11:40,888 | INFO |   C-63789 ... tried 6 links (loaded 5 pages, 31s)
+2026-09-03 15:11:56,841 | INFO |   C-63789 ... tried 9 links (loaded 8 pages, 47s)
+2026-09-03 15:12:14,316 | INFO |   C-63789 ... tried 12 links (loaded 11 pages, 64s)
+2026-09-03 15:12:30,951 | INFO |   C-63789 ... tried 15 links (loaded 14 pages, 81s)
+2026-09-03 15:12:36,970 | INFO | [C-63789] SHYAM NARAYAN URMILA GIRLS TEACHER TRAINING COLLEGE | pages=15 emails=0
+2026-09-03 15:12:36,972 | INFO |   [Audio] Milestone: 300 colleges processed in this cycle
+2026-09-03 15:12:37,027 | INFO | START C-63819 | BHAGWAN SINGH INSTITUTE OF PHARMACY | https://www.bsiporai.org/
+2026-09-03 15:12:37,027 | INFO | START C-63815 | Shanti Devi Mahila Mahavidyalaya | http://shantidevimmv.in/
+2026-09-03 15:12:37,027 | INFO | START C-63830 | sukhram college of education | http://www.sce.co.in/
+2026-09-03 15:12:37,028 | INFO | START C-63831 | DR B P S COLLEGE OF LAW BAKALPUR SHAMSABAD ROAD AGRA | http://www.drbpscollege.com/
+2026-09-03 15:12:37,028 | INFO |   C-63819 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:37,028 | INFO | START C-63822 | Sheik ul Hind Maulana Mehmood Hasan Medical College Saharanp | http://smmhmedicalcollege.com/
+2026-09-03 15:12:37,028 | INFO | START C-63817 | INDRASHANI KUNWAR INSTITUTE OF HIGHER EDUCATION | http://www.ikinstitute.org.in/
+2026-09-03 15:12:37,028 | INFO |   C-63815 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:37,029 | INFO |   C-63830 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:37,029 | INFO |   C-63831 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:37,029 | INFO | START C-63818 | CHINTA DEVI BALIKA MAHAVIDYALAY | http://www.cdmm.in/
+2026-09-03 15:12:37,030 | INFO | START C-63813 | R P Memorial Mahavidyalaya | http://rpmgkp.in/
+2026-09-03 15:12:37,030 | INFO | START C-63816 | HARIDWAR GAURISHANKAR MAHILA MAHAVIDYALAYA | http://www.hgsmv.org.in/
+2026-09-03 15:12:37,030 | INFO | START C-63829 | RAM SHRI DEVI MAHAVIDHYALAYA NAGLA MAHARI POST KUMROWA DISTR | http://www.ramshridevikashganj.com/
+2026-09-03 15:12:37,031 | INFO | START C-63811 | SUYASH MAHAVIDYALAYA | http://sipgorakhpur.edu.in/
+2026-09-03 15:12:37,031 | INFO | START C-63820 | RAM NARESH LAVKUSH MAHAVIDHALAYA ORILAL NAGAR BARIGHAT LALGA | http://rnlkmvorilal.com/
+2026-09-03 15:12:37,031 | INFO | START C-63897 | DR UDAI JASRAJ RATNA MAHILA MAHAVIDYALAYA | http://dujrdc.co.in/
+2026-09-03 15:12:37,032 | INFO | START C-63957 | MAA SUSHILA SINGH GIRLS COLLEGE OF EDUCATION JAKHAWAN BARAUN | http://www.mssg.org.in/
+2026-09-03 15:12:37,033 | INFO | START C-63890 | K S MAHAVIDHYALAYA, RAM GARH, HATHRAS | http://www.ksdegree.in/
+2026-09-03 15:12:37,034 | INFO |   C-63822 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:37,034 | INFO | START C-63896 | Doon Ayurvedic Medical College and Hospital  | http://www.damch.in/
+2026-09-03 15:12:37,034 | INFO |   C-63817 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:37,034 | INFO | START C-63823 | PREM RAGHU AYURVEDIC MEDICAL COLLEGE AND HOSPITAL  | http://www.premraghuayurvedicmedicalcollege.com/
+2026-09-03 15:12:37,034 | INFO | START C-63825 | SHRIDEVI MEMORIAL MAHAVIDYALAYA KAKRARA SHIKOHABAD FIROZABAD | http://www.sdmm.co.in/
+2026-09-03 15:12:37,035 | INFO | START C-63960 | AXIS INSTITUTE OF PHARMACY | https://axiscolleges.org/axis-institute-of-pharmacy/
+2026-09-03 15:12:37,036 | INFO | START C-63892 | SHRI MAHENDRA PAL SHASTRI MAHAVIDYALAYA, BHAWANKHERA ALIGARH | http://www.smpscoleg.in/
+2026-09-03 15:12:37,036 | INFO | START C-63956 | SHRI DURGA JI MAHAVIDYALAYA KYAMPUR MOHAMMADABAD GOHANA MAU | http://www.sdjm.org.in/
+2026-09-03 15:12:37,036 | INFO |   C-63818 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:37,036 | INFO | START C-64019 | SAKSHI COLLEGE OF PHARMACY | http://www.scopkanpur.org/
+2026-09-03 15:12:37,036 | INFO |   C-63813 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:37,037 | INFO |   C-63816 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:37,037 | INFO |   C-63829 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:37,037 | INFO |   C-63811 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:37,037 | INFO | START C-64218 | RAHUL SANRITYAYAN COLLEGE OF PHARMACY | http://www.rscpazm.org/
+2026-09-03 15:12:37,037 | INFO |   C-63820 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:37,037 | INFO |   C-63897 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:37,037 | INFO |   C-63957 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:37,037 | INFO | START C-64216 | DR H R BACHCHAN COLLEGE OF PHARMACY UNNAO | http://www.dhrbcp.in/
+2026-09-03 15:12:37,037 | INFO | START C-64217 | SRI BRIJPAL SINGH BETI KUNWAR ISMARAK MAHAVIDYALAYA | http://www.sbsbksmahavid.in/
+2026-09-03 15:12:37,038 | INFO |   C-63890 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:37,038 | INFO |   C-63896 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:37,038 | INFO |   C-63823 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:37,038 | INFO |   C-63825 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:37,038 | INFO |   C-63960 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:37,038 | INFO |   C-63892 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:37,039 | INFO |   C-63956 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:37,039 | INFO |   C-64019 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:37,040 | INFO |   C-64218 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:37,040 | INFO |   C-64216 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:37,040 | INFO |   C-64217 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:37,059 | ERROR | [C-63815] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:37,061 | ERROR | [C-63819] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:37,080 | ERROR | [C-63817] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:37,081 | ERROR | [C-63813] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:37,082 | ERROR | [C-63816] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:37,082 | ERROR | [C-63890] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:37,083 | ERROR | [C-63956] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:37,084 | ERROR | [C-64217] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:37,085 | ERROR | [C-63825] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:37,085 | ERROR | [C-63811] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:37,088 | ERROR | [C-63957] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:37,095 | ERROR | [C-63818] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:37,099 | ERROR | [C-63892] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:37,105 | ERROR | [C-64218] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:37,130 | ERROR | [C-63829] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:37,137 | ERROR | [C-63820] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:37,333 | ERROR | [C-63830] FAILED: Site down or unreachable: ConnectError: [Errno 61] Connection refused
+2026-09-03 15:12:37,764 | INFO |   C-64019 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:12:38,006 | INFO |   C-63823 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:12:38,247 | INFO |   C-63822 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:12:38,702 | INFO |   C-64019 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:12:38,883 | INFO |   C-63823 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:12:39,069 | INFO |   C-63960 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:12:39,475 | INFO |   C-64019 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 15:12:39,510 | INFO |   C-63823 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 15:12:39,585 | INFO |   C-63822 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 15:12:40,214 | INFO |   C-63823 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 15:12:40,446 | INFO |   C-63896 ... tried 3 links (loaded 2 pages, 3s)
+2026-09-03 15:12:40,493 | INFO |   C-64019 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 15:12:40,875 | INFO |   C-63822 ... tried 9 links (loaded 8 pages, 4s)
+2026-09-03 15:12:41,099 | INFO |   C-63823 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 15:12:41,206 | ERROR | [C-63831] FAILED: Site down or unreachable: ConnectTimeout: timed out
+2026-09-03 15:12:41,297 | INFO | [C-63823] PREM RAGHU AYURVEDIC MEDICAL COLLEGE AND HOSPITAL  | pages=15 emails=0
+2026-09-03 15:12:41,372 | INFO |   C-63960 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 15:12:41,504 | INFO |   C-64019 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 15:12:41,634 | INFO | [C-64019] SAKSHI COLLEGE OF PHARMACY | pages=15 emails=0
+2026-09-03 15:12:41,868 | INFO |   C-63822 ... tried 12 links (loaded 11 pages, 5s)
+2026-09-03 15:12:42,065 | ERROR | [C-63897] FAILED: Site down or unreachable: ReadTimeout: The read operation timed out
+2026-09-03 15:12:42,946 | INFO |   C-63822 ... tried 15 links (loaded 14 pages, 6s)
+2026-09-03 15:12:43,424 | INFO | [C-63822] Sheik ul Hind Maulana Mehmood Hasan Medical College Saharanpur | pages=15 emails=0
+2026-09-03 15:12:43,728 | INFO |   C-63960 ... tried 9 links (loaded 8 pages, 7s)
+2026-09-03 15:12:43,906 | INFO |   C-63896 ... tried 6 links (loaded 5 pages, 7s)
+2026-09-03 15:12:45,476 | ERROR | [C-64216] FAILED: Site down or unreachable: ConnectTimeout: timed out
+2026-09-03 15:12:46,862 | INFO |   C-63960 ... tried 12 links (loaded 11 pages, 10s)
+2026-09-03 15:12:47,200 | INFO |   C-63896 ... tried 9 links (loaded 8 pages, 10s)
+2026-09-03 15:12:49,150 | INFO |   C-63960 ... tried 15 links (loaded 14 pages, 12s)
+2026-09-03 15:12:49,934 | INFO | [C-63960] AXIS INSTITUTE OF PHARMACY | pages=15 emails=0
+2026-09-03 15:12:50,380 | INFO |   C-63896 ... tried 12 links (loaded 11 pages, 13s)
+2026-09-03 15:12:54,211 | INFO |   C-63896 ... tried 15 links (loaded 14 pages, 17s)
+2026-09-03 15:12:55,373 | INFO | [C-63896] Doon Ayurvedic Medical College and Hospital  | pages=15 emails=0
+2026-09-03 15:12:55,374 | INFO |   [Audio] Milestone: 325 colleges processed in this cycle
+2026-09-03 15:12:55,413 | INFO | START C-64225 | TRINITY INSTITUTE OF INNOVATIONS IN PROFESSIONAL STUDIES  | http://www.tiips.ac.in/
+2026-09-03 15:12:55,413 | INFO | START C-64240 | K S DEGREE COLLEGE AURANDH MAINPURI | http://ksd.org.in/
+2026-09-03 15:12:55,414 | INFO |   C-64225 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:55,414 | INFO | START C-64226 | MATA RAMDULARI RAMASHRAY SHIKSHAK PRASHIKSHAN SANSTHAN NAURA | http://www.mrrsps.org.in/
+2026-09-03 15:12:55,415 | INFO | START C-64228 | KALAWATI DEVI SMARAK VIDHI MAHAVIDHYALAYA UTTAMNAGAR BADNAPU | http://www.kdslawbrh.com/
+2026-09-03 15:12:55,416 | INFO | START C-64239 | R D S COLLEGE OF PHARMACY | http://rdsgroupofcolleges.com/
+2026-09-03 15:12:55,417 | INFO | START C-64230 | DULESHWARI SUKHDEV D S MEMORIAL GIRLS DEGREE COLLEGE RATSAR  | http://www.dsmgdcr.in/
+2026-09-03 15:12:55,417 | INFO | START C-64242 | AZAMGARH GIRLS DEGREE COLLEGE NASEERPUR BILARIYAGANJ AZAMGAR | http://www.agdc.in/
+2026-09-03 15:12:55,417 | INFO |   C-64240 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:55,418 | INFO | START C-64229 | SRI PADUM SINGH MAHAVIDYALAYA KHAMRAMAU MALEHARA SANDILA HAR | http://sripadumsingh.co.in/
+2026-09-03 15:12:55,418 | INFO | START C-64234 | SURSATI INDRADEV MAHILA MAHAVIDYALAYA HARSARPUR CHAUBEPUR GH | http://www.sursatiindradevcollege.org.in/
+2026-09-03 15:12:55,419 | INFO |   C-64226 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:55,419 | INFO | START C-64243 | BRAMHARSHI SRI RAMKRISHNA URMILA MAHILA MAHAVIDYALAYA RAMNAG | http://www.bsrkumm.org.in/
+2026-09-03 15:12:55,419 | INFO |   C-64228 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:55,420 | INFO |   C-64239 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:55,421 | INFO | START C-64248 | SHRI KRISHNA RTS YADAV MAHAVIDYALAYA | http://surl.li/rjjfj
+2026-09-03 15:12:55,421 | INFO | START C-64231 | RUPRANI MAHILA MAHAVIDYALAYA | http://www.rrmmv.ac.in/
+2026-09-03 15:12:55,422 | INFO |   C-64230 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:55,422 | INFO | START C-64249 | PT KAUSHAL KISHOR AWASTHI MAHAVIDHYALAYA BHARATPUR KAKHAWATO | http://www.ptkkdcdigreecollege.com/
+2026-09-03 15:12:55,426 | INFO |   C-64248 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:55,423 | INFO |   C-64242 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:55,423 | INFO | START C-64250 | SHRI SHIV RATAN SINGH MAHAVIDHLAYA BARMUPUR AURAIYA | http://www.shivratancollege.edu.co/
+2026-09-03 15:12:55,424 | INFO | START C-64257 | HEERALAL YADAV MEMORIAL TRUST OF EDUCATION | http://www.hlygc.org/
+2026-09-03 15:12:55,424 | INFO |   C-64229 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:55,424 | INFO |   C-64234 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:55,425 | INFO | START C-64245 | ECI MAHILA MAHAVIDHYALAY TAMSA MARG MIRJAPUR AKBARPUR AMBEDK | http://ecimahilacollege.co.in/
+2026-09-03 15:12:55,425 | INFO | START C-64364 | APEX TRUST NURSING COLLEGE | http://apextrustnursingcollege.in/
+2026-09-03 15:12:55,425 | INFO | START C-64252 | SARSWATI MAHILA MAHAVIDYALAYA NASIRPUR JALALABAD GHAZIPUR | http://www.smmv.org/
+2026-09-03 15:12:55,425 | INFO | START C-64366 | NARSINGH BAHADUR SINGH MAHAVIDYALAYA MUKUNDPUR HOLAGARH SORA | http://www.abc.com/
+2026-09-03 15:12:55,425 | INFO | START C-64253 | JAGRASANI DEVI MAHILA MAHAVIDYALAYA BADANPUR CHACHAIPUR MAU | http://www.jdmm.org.in/
+2026-09-03 15:12:55,425 | INFO |   C-64243 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:55,425 | INFO | START C-64256 | R K SMARAK MAHILA MAHAVIDYALAYA NARIYAON AMBEDKAR NAGAR | http://www.rkmahilacollege.org/
+2026-09-03 15:12:55,426 | INFO | START C-64367 | BABU SUNDER SINGH COLLEGE OF PHARMACY | http://www.bsscop.com/
+2026-09-03 15:12:55,426 | INFO | START C-64254 | SHRI GAYA PRASAD SMRITI MAHAVIDYALAYA BUDHADANA KAKOR AURIYA | http://www.sgps.edu.co/
+2026-09-03 15:12:55,426 | INFO |   C-64231 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:55,423 | INFO | START C-64247 | CITY LAW COLLEGE | http://citylawcollege.com/
+2026-09-03 15:12:55,427 | INFO | START C-64370 | SHRI RAM AUTAR VIDHI MAHAVIDHYALAYA BUJHAVA PAHADIPUR RASULA | https://shriramautarvidhicollege.com/
+2026-09-03 15:12:55,427 | INFO |   C-64249 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:55,428 | INFO |   C-64250 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:55,428 | INFO |   C-64257 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:55,428 | INFO |   C-64245 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:55,428 | INFO |   C-64364 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:55,429 | INFO |   C-64252 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:55,429 | INFO |   C-64366 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:55,429 | INFO |   C-64253 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:55,429 | INFO |   C-64256 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:55,429 | INFO |   C-64367 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:55,429 | INFO |   C-64254 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:55,430 | INFO |   C-64247 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:55,430 | INFO |   C-64370 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:12:55,469 | ERROR | [C-64234] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:55,471 | ERROR | [C-64229] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:55,475 | ERROR | [C-64243] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:55,481 | ERROR | [C-64253] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:55,508 | ERROR | [C-64256] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:55,509 | ERROR | [C-64226] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:55,514 | ERROR | [C-64245] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:55,515 | ERROR | [C-64240] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:55,546 | ERROR | [C-64228] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:55,547 | ERROR | [C-64249] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:55,578 | ERROR | [C-64230] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:55,579 | ERROR | [C-64231] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:55,611 | ERROR | [C-64370] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:55,628 | ERROR | [C-64254] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:55,640 | ERROR | [C-64250] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:12:56,064 | INFO |   C-64239 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:12:56,304 | INFO |   C-64247 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:12:56,647 | INFO |   C-64239 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 15:12:56,762 | INFO |   C-64225 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:12:57,017 | INFO |   C-64257 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:12:57,131 | INFO |   C-64247 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:12:57,316 | INFO |   C-64364 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:12:57,380 | INFO |   C-64248 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:12:57,539 | INFO |   C-64239 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 15:12:58,141 | INFO |   C-64247 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 15:12:58,274 | INFO |   C-64225 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 15:12:58,289 | INFO |   C-64239 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 15:12:58,309 | INFO |   C-64257 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 15:12:58,977 | INFO |   C-64239 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 15:12:58,989 | INFO |   C-64248 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 15:12:59,001 | INFO |   C-64257 ... tried 9 links (loaded 8 pages, 4s)
+2026-09-03 15:12:59,040 | INFO |   C-64247 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 15:12:59,139 | INFO |   C-64366 ... tried 3 links (loaded 2 pages, 4s)
+2026-09-03 15:12:59,307 | INFO | [C-64239] R D S COLLEGE OF PHARMACY | pages=15 emails=0
+2026-09-03 15:12:59,525 | ERROR | [C-64242] FAILED: Site down or unreachable: ReadTimeout: timed out
+2026-09-03 15:12:59,653 | INFO |   C-64367 ... tried 3 links (loaded 2 pages, 4s)
+2026-09-03 15:12:59,686 | ERROR | [C-64252] FAILED: Site down or unreachable: ConnectTimeout: timed out
+2026-09-03 15:12:59,706 | INFO |   C-64225 ... tried 9 links (loaded 8 pages, 4s)
+2026-09-03 15:12:59,720 | INFO |   C-64257 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 15:12:59,739 | INFO |   C-64364 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 15:12:59,906 | INFO |   C-64247 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 15:13:00,068 | INFO | [C-64247] CITY LAW COLLEGE | pages=15 emails=0
+2026-09-03 15:13:00,524 | INFO |   C-64257 ... tried 15 links (loaded 14 pages, 5s)
+2026-09-03 15:13:00,874 | INFO | [C-64257] HEERALAL YADAV MEMORIAL TRUST OF EDUCATION | pages=15 emails=0
+2026-09-03 15:13:01,069 | INFO |   C-64248 ... tried 9 links (loaded 8 pages, 6s)
+2026-09-03 15:13:01,213 | INFO |   C-64225 ... tried 12 links (loaded 11 pages, 6s)
+2026-09-03 15:13:01,864 | INFO |   C-64364 ... tried 9 links (loaded 8 pages, 6s)
+2026-09-03 15:13:02,593 | INFO |   C-64225 ... tried 15 links (loaded 14 pages, 7s)
+2026-09-03 15:13:02,937 | INFO |   C-64248 ... tried 12 links (loaded 11 pages, 8s)
+2026-09-03 15:13:03,216 | INFO | [C-64225] TRINITY INSTITUTE OF INNOVATIONS IN PROFESSIONAL STUDIES  | pages=15 emails=0
+2026-09-03 15:13:03,288 | INFO |   C-64367 ... tried 6 links (loaded 5 pages, 8s)
+2026-09-03 15:13:04,105 | INFO |   C-64364 ... tried 12 links (loaded 11 pages, 9s)
+2026-09-03 15:13:05,244 | INFO |   C-64248 ... tried 15 links (loaded 14 pages, 10s)
+2026-09-03 15:13:05,729 | INFO |   C-64366 ... tried 6 links (loaded 5 pages, 10s)
+2026-09-03 15:13:05,799 | INFO | [C-64248] SHRI KRISHNA RTS YADAV MAHAVIDYALAYA | pages=15 emails=0
+2026-09-03 15:13:06,376 | INFO |   C-64364 ... tried 15 links (loaded 14 pages, 11s)
+2026-09-03 15:13:06,794 | INFO |   C-64367 ... tried 9 links (loaded 8 pages, 11s)
+2026-09-03 15:13:07,135 | INFO | [C-64364] APEX TRUST NURSING COLLEGE | pages=15 emails=0
+2026-09-03 15:13:11,016 | INFO |   C-64367 ... tried 12 links (loaded 11 pages, 16s)
+2026-09-03 15:13:11,571 | INFO |   C-64366 ... tried 9 links (loaded 8 pages, 16s)
+2026-09-03 15:13:13,947 | INFO |   C-64367 ... tried 15 links (loaded 14 pages, 19s)
+2026-09-03 15:13:15,070 | INFO | [C-64367] BABU SUNDER SINGH COLLEGE OF PHARMACY | pages=15 emails=0
+2026-09-03 15:13:18,180 | INFO |   C-64366 ... tried 12 links (loaded 11 pages, 23s)
+2026-09-03 15:13:24,896 | INFO |   C-64366 ... tried 15 links (loaded 14 pages, 29s)
+2026-09-03 15:13:27,385 | INFO | [C-64366] NARSINGH BAHADUR SINGH MAHAVIDYALAYA MUKUNDPUR HOLAGARH SORAV PRAYAGRA | pages=15 emails=0
+2026-09-03 15:13:27,386 | INFO |   [Audio] Milestone: 350 colleges processed in this cycle
+2026-09-03 15:13:27,439 | INFO | START C-64372 | ADARSH MAHAVIDHYALAY BADAHAR | http://adarshmahavidy.org/
+2026-09-03 15:13:27,441 | INFO | START C-64382 | BRINDAWAN LAL JAIN RAM SAHAY RAWAT EDUCATION COLLEGE, NARAHA | http://www.bljrsrecgona.org.com/
+2026-09-03 15:13:27,442 | INFO |   C-64372 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:27,442 | INFO | START C-64380 | SHRI RAM JANAKI MAHILA MAHAVIDYALAYA UMARIGANESHPUR MEHNAGAR | http://www.srjmm.org.in/
+2026-09-03 15:13:27,443 | INFO | START C-64376 | CITY COLLEGE | http://www.cgclko.com/
+2026-09-03 15:13:27,444 | INFO | START C-64603 | DURGA DEVI HEERA LAL DEGREE COLLEGE DELHUPUR | http://ddhlcollege.edu.org/
+2026-09-03 15:13:27,444 | INFO | START C-64447 | GYAN STHALY MAHAVIDYALAYA, BACHAWALI, BADAGAON, JHANSI | http://www.gyansthalygroupjhs.in/
+2026-09-03 15:13:27,444 | INFO | START C-64379 |  AMROHA COLLEGE OF LAW | http://www.amrohalawcollege.com/
+2026-09-03 15:13:27,444 | INFO | START C-64495 | SRI BALBHADRA RAJRANG VIDHI MAHAVIDYALAY KHAPTIHA SAIDABAD P | http://www.sbrvm.com/
+2026-09-03 15:13:27,445 | INFO | START C-64381 | PT SRIRAM PARTAP SHUKLA  MAHILA MAHAVIDHYAL KANJASH MUSAFIRK | http://rmlau.ac.in/
+2026-09-03 15:13:27,445 | INFO |   C-64382 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:27,445 | INFO | START C-64451 | SHYAMA BASANT MAHAVIDYALAYA MEERA REHATI DULLAHPUR GHAZIPUR | http://www.sbmahavidyalayamr.com/
+2026-09-03 15:13:27,445 | INFO | START C-64371 | L S VIDYAPEETH  | http://lsvidyapeeth.in/
+2026-09-03 15:13:27,449 | INFO |   C-64371 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:27,445 | INFO | START C-64456 | GAYA BAKHAS RAM LALI MAHAVIDYALAYA SANDWA PALIYA HAIDERGARH  | http://www.gbrlmahavidyalaya.org.in/
+2026-09-03 15:13:27,446 | INFO | START C-64374 | RAM SHIROMANI GITA SHIKSHAK PRASIKSHAN SANSTHAN | http://www.rsgsps.org.in/
+2026-09-03 15:13:27,446 | INFO | START C-64446 | VIDYAWATI MAHILA MAHAVIDYALAYA MANIYAREPUR CHANDWAK JAUNPUR | http://vmmvchandwak.in/
+2026-09-03 15:13:27,446 | INFO | START C-64385 | HEISENBERG GIRLS INSTITUTE OF ADVANCE STUDIES BHADOHI ROAD S | http://www.heisenberg.org/
+2026-09-03 15:13:27,446 | INFO | START C-64375 | VIMLA DEVI HARIHAR SINGH SMARAK MAHILA MAHAVIDYALAYA  | http://wwwvssmm.in/
+2026-09-03 15:13:27,447 | INFO |   C-64380 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:27,447 | INFO | START C-64496 | GYAN SMARAK MAHILA MAHAVIDYALAYA ALMAPUR AMARTAL AMBEDKARNAG | http://www.gyansmarak.com/
+2026-09-03 15:13:27,450 | INFO |   C-64496 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:27,448 | INFO | START C-64445 | MAIMUNNISHA MUSLIM MAHILA MAHAVIDYALAYA BILAUNJHA MAU | http://www.mmmcollege.org.in/
+2026-09-03 15:13:27,450 | INFO |   C-64445 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:27,448 | INFO | START C-64604 | SAINIK ANJANI KIRAN MAHAVIDYALYA GOTHAIN NAGRA BALLIA | http://www.sakm.org.in/
+2026-09-03 15:13:27,448 | INFO | START C-64646 | ABHINAV COLLEGE OF TEACHING AND TRAINING KOLHAMPUR NAWABGANJ | http://www.ahctte.org.in/
+2026-09-03 15:13:27,448 | INFO | START C-64384 | SMT BUTUBAI MAHAVIDYALAYA ATARRA BANDA | http://www.smtbutubaidc.com/
+2026-09-03 15:13:27,448 | INFO | START C-64455 | BRAJLAL PANDEY MAHAVIDYALAYA BAIRIPUR RAMNATH MANKAPUR GONDA | http://www.brajlalmmv.com/
+2026-09-03 15:13:27,448 | INFO |   C-64603 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:27,448 | INFO | START C-64647 | SHREE RAM SARAN MAHAVIDYALAYA RAI ALIGANJ ETAH | http://srdcaliganj.org.in/
+2026-09-03 15:13:27,448 | INFO |   C-64447 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:27,449 | INFO |   C-64379 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:27,449 | INFO |   C-64495 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:27,449 | INFO |   C-64381 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:27,449 | INFO |   C-64451 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:27,445 | INFO | START C-64497 | SANT SRINATH SRI LAXMAN JI MAHAVIDYALAYA BELAULI SONBARSA MA | http://www.sssljm.in/
+2026-09-03 15:13:27,449 | INFO |   C-64456 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:27,450 | INFO |   C-64374 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:27,450 | INFO |   C-64446 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:27,450 | INFO |   C-64385 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:27,450 | INFO |   C-64375 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:27,448 | INFO |   C-64376 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:27,448 | INFO | START C-64383 | BALRAM MAHAVIDYALAYA MANIHARI GHAZIPUR | http://www.balrammahavidyalaya.gzp.com/
+2026-09-03 15:13:27,451 | INFO |   C-64604 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:27,451 | INFO |   C-64646 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:27,451 | INFO |   C-64384 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:27,451 | INFO |   C-64455 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:27,451 | INFO |   C-64647 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:27,452 | INFO |   C-64497 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:27,453 | INFO |   C-64383 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:27,477 | ERROR | [C-64372] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:27,479 | ERROR | [C-64380] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:27,483 | ERROR | [C-64375] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:27,488 | ERROR | [C-64374] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:27,489 | ERROR | [C-64497] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:27,489 | ERROR | [C-64456] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:27,489 | ERROR | [C-64647] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:27,490 | ERROR | [C-64447] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:27,491 | ERROR | [C-64646] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:27,493 | ERROR | [C-64604] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:27,528 | ERROR | [C-64495] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:27,531 | ERROR | [C-64455] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:27,532 | ERROR | [C-64496] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:27,533 | ERROR | [C-64384] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:27,535 | ERROR | [C-64379] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:27,541 | ERROR | [C-64451] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:27,798 | ERROR | [C-64382] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:27,837 | INFO |   C-64603 ... tried 3 links (loaded 2 pages, 0s)
+2026-09-03 15:13:27,910 | INFO |   C-64371 ... tried 3 links (loaded 2 pages, 0s)
+2026-09-03 15:13:28,063 | INFO |   C-64376 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:13:28,122 | INFO |   C-64445 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:13:28,174 | INFO |   C-64381 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:13:28,877 | INFO |   C-64376 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 15:13:28,924 | INFO |   C-64603 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 15:13:28,999 | INFO |   C-64445 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:13:29,071 | INFO |   C-64446 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 15:13:29,137 | INFO |   C-64371 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:13:29,536 | INFO |   C-64381 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:13:30,252 | INFO |   C-64603 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 15:13:30,389 | INFO |   C-64371 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 15:13:30,786 | INFO |   C-64376 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 15:13:30,787 | INFO |   C-64445 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 15:13:30,930 | INFO |   C-64446 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 15:13:30,943 | INFO |   C-64603 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 15:13:31,386 | INFO |   C-64381 ... tried 9 links (loaded 8 pages, 4s)
+2026-09-03 15:13:31,484 | ERROR | [C-64385] FAILED: Site down or unreachable: ConnectTimeout: timed out
+2026-09-03 15:13:31,596 | INFO |   C-64371 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 15:13:32,187 | INFO |   C-64376 ... tried 12 links (loaded 11 pages, 5s)
+2026-09-03 15:13:32,188 | INFO |   C-64603 ... tried 15 links (loaded 14 pages, 5s)
+2026-09-03 15:13:32,187 | INFO |   C-64445 ... tried 12 links (loaded 11 pages, 5s)
+2026-09-03 15:13:32,469 | INFO | [C-64603] DURGA DEVI HEERA LAL DEGREE COLLEGE DELHUPUR | pages=15 emails=0
+2026-09-03 15:13:32,498 | INFO |   C-64371 ... tried 15 links (loaded 14 pages, 5s)
+2026-09-03 15:13:32,508 | INFO |   C-64381 ... tried 12 links (loaded 11 pages, 5s)
+2026-09-03 15:13:32,950 | INFO |   C-64445 ... tried 15 links (loaded 14 pages, 5s)
+2026-09-03 15:13:32,952 | INFO | [C-64371] L S VIDYAPEETH  | pages=15 emails=0
+2026-09-03 15:13:33,056 | INFO |   C-64446 ... tried 9 links (loaded 8 pages, 6s)
+2026-09-03 15:13:33,099 | INFO |   C-64376 ... tried 15 links (loaded 14 pages, 6s)
+2026-09-03 15:13:33,511 | INFO | [C-64445] MAIMUNNISHA MUSLIM MAHILA MAHAVIDYALAYA BILAUNJHA MAU | pages=15 emails=0
+2026-09-03 15:13:33,679 | INFO | [C-64376] CITY COLLEGE | pages=15 emails=0
+2026-09-03 15:13:33,897 | INFO |   C-64381 ... tried 15 links (loaded 14 pages, 6s)
+2026-09-03 15:13:34,528 | INFO | [C-64381] PT SRIRAM PARTAP SHUKLA  MAHILA MAHAVIDHYAL KANJASH MUSAFIRKHANA AMETH | pages=15 emails=0
+2026-09-03 15:13:35,265 | INFO |   C-64446 ... tried 12 links (loaded 11 pages, 8s)
+2026-09-03 15:13:37,171 | INFO |   C-64446 ... tried 15 links (loaded 14 pages, 10s)
+2026-09-03 15:13:37,387 | INFO | [C-64446] VIDYAWATI MAHILA MAHAVIDYALAYA MANIYAREPUR CHANDWAK JAUNPUR | pages=15 emails=0
+2026-09-03 15:13:37,468 | ERROR | [C-64383] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:37,469 | INFO |   [Audio] Milestone: 375 colleges processed in this cycle
+2026-09-03 15:13:37,507 | INFO | START C-64725 | RADHA KRISHNA COLLEGE OF PHARMACY | http://www.rkcp.in/
+2026-09-03 15:13:37,507 | INFO |   C-64725 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:37,508 | INFO | START C-64728 | ALLENHOUSE INSTITUTE OF MANAGEMENT | https://aiom.ac.in/
+2026-09-03 15:13:37,509 | INFO |   C-64728 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:37,512 | INFO | START C-64886 | SHER BAHADUR CHANDRAWATI SINGH MAHAVIDYALAYA KAIBHA KEMAURA  | http://www.sbcsm.org.in/
+2026-09-03 15:13:37,512 | INFO |   C-64886 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:37,512 | INFO | START C-64648 | SRI SITA RAM KEWALA DEVI MAHA VIDAYAL MALAK TULAPUR SHIVGARH | http://www.ssrkdm.in/
+2026-09-03 15:13:37,513 | INFO | START C-64893 | JANKI DEVI KANYA MAHAVIDYALAYA  ANANDPUR POST DUNKA MEERGANJ | http://www.jankidevigirlscollege.in/
+2026-09-03 15:13:37,513 | INFO | START C-64947 | SONANANDAN TEACHERS TRANING INSTITUTE DHERAPUR KALICHABAD JA | http://www.sonanandan.com/
+2026-09-03 15:13:37,514 | INFO | START C-64887 | VATSALYA NURSING COLLEGE | http://www.vatsalyanursing.com/
+2026-09-03 15:13:37,514 | INFO |   C-64648 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:37,515 | INFO |   C-64893 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:37,515 | INFO | START C-64734 | B T U MAHILA SIKSHA EVEM PRASHIKSHAN SANSTHAN DULLAHPUR GHAZ | http://www.btumm.in/
+2026-09-03 15:13:37,515 | INFO | START C-64730 | MATA DULARI DEVI PHARMACY COLLEGE PHOOLPUR AZAMGARH | http://www.mddp.co.in/
+2026-09-03 15:13:37,516 | INFO | START C-64946 | GAURA DEVI DHANAI PRASAD MAHILA MAHAVIDYALAYA LAKHANSENPUR B | http://www.gddpmm.in/
+2026-09-03 15:13:37,516 | INFO | START C-64896 | BABU MAHIPATI SINGH MAHAVIDYALAYA TILOI AMETHI | http://www.bmsmahavidyalaya.in/
+2026-09-03 15:13:37,516 | INFO |   C-64947 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:37,516 | INFO | START C-64978 | DEV RISHI INSTITUTE OF LAW | https://devrishilaw.in/
+2026-09-03 15:13:37,516 | INFO | START C-64885 | RASHTRIYA MAHAVIDYALAYA MANDA RASRA BALLIA | http://www.sspamv.org.in/
+2026-09-03 15:13:37,516 | INFO | START C-64729 | JAINATH MEMORIAL PHARMACY COLLEGE VILLAGE HARAIRAMPUR POST C | http://www.jainath.pc.in/
+2026-09-03 15:13:37,517 | INFO | START C-64895 | KAILASH INSTITUTE OF MANAGEMENT GIDA GORAKHPUR | http://kipm.edu.in/
+2026-09-03 15:13:37,517 | INFO |   C-64887 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:37,518 | INFO | START C-64933 | SANT BHAGWANA NAND JI MAHARAJ MAHAVIDYALAYA RAMPUR GHATAMPUR | http://sbnjmmv.ac.in/
+2026-09-03 15:13:37,518 | INFO | START C-64997 | RIDDHI SIDDHI COLLEGE OF HIGHER EDUCATION  | http://www.riddhisiddhihigher.co.in/
+2026-09-03 15:13:37,519 | INFO | START C-64979 | ST THOMAS COLLEGE OF LAW | http://stthomascollegeoflaw.co.in/
+2026-09-03 15:13:37,519 | INFO | START C-64941 | KANHAIYA LAL MAHILA MAHAVIDYALAYA SUCHITTAGANJ SOHAWAL AYODH | http://www.klmmcollege.in/
+2026-09-03 15:13:37,519 | INFO | START C-64732 | KCC INSTITUTE OF LEGAL AND HIGHER EDUCATION | http://www.kccitm.edu.in/
+2026-09-03 15:13:37,519 | INFO | START C-65008 | SHRI VISHWANATH COLLEGE OF PHARMACY VILL KALAN POST KALAN DI | https://www.svs-pharmacy.in/
+2026-09-03 15:13:37,520 | INFO | START C-64894 | BAREILLY INSTITUTE OF PARA MEDICAL SCIENCES | http://www.bareillyparamedical.com/
+2026-09-03 15:13:37,520 | INFO |   C-64734 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:37,520 | INFO |   C-64730 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:37,521 | INFO |   C-64946 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:37,521 | INFO |   C-64896 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:37,521 | INFO |   C-64978 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:37,521 | INFO |   C-64885 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:37,521 | INFO | START C-64998 | SHRI RATAN SINGH COLLEGE OF PHARMACY | http://www..rscollegeofpharmacy.in/
+2026-09-03 15:13:37,521 | INFO | START C-64944 | KASHI DARSHAN D U MAHILA MAHAVIDYALAYA | http://kddumm.in/
+2026-09-03 15:13:37,521 | INFO | START C-64981 | RAM KRIPAL SINGH MAHAVIDYALAYA SARAI BHIKHARI KHILAI PRATAPG | http://www.rkmsbkp.co.in/
+2026-09-03 15:13:37,521 | INFO |   C-64729 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:37,521 | INFO |   C-64895 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:37,522 | INFO |   C-64933 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:37,522 | INFO |   C-64997 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:37,522 | INFO |   C-64979 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:37,522 | INFO |   C-64941 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:37,522 | INFO |   C-64732 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:37,522 | INFO |   C-65008 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:37,522 | INFO |   C-64894 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:37,523 | INFO |   C-64998 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:37,524 | INFO |   C-64944 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:37,524 | INFO |   C-64981 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 15:13:37,526 | ERROR | [C-64998] FAILED: Site down or unreachable: UnicodeEncodeError: 'idna' codec can't encode character '\x2e' in position 4: label empty
+2026-09-03 15:13:37,552 | ERROR | [C-64886] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:37,552 | ERROR | [C-64893] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:37,553 | ERROR | [C-64730] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:37,554 | ERROR | [C-64734] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:37,555 | ERROR | [C-64896] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:37,556 | ERROR | [C-64729] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:37,556 | ERROR | [C-64648] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:37,558 | ERROR | [C-64981] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:37,559 | ERROR | [C-64885] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:37,560 | ERROR | [C-64933] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:37,561 | ERROR | [C-64997] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:37,561 | ERROR | [C-64941] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:37,608 | ERROR | [C-64887] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:37,630 | ERROR | [C-64947] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:38,298 | INFO |   C-64725 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:13:38,366 | INFO |   C-64944 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:13:38,378 | INFO |   C-64894 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:13:38,541 | INFO |   C-64978 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:13:38,554 | INFO |   C-65008 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:13:38,583 | INFO |   C-64946 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 15:13:39,128 | INFO |   C-64725 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:13:39,176 | INFO |   C-64944 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:13:39,398 | INFO |   C-64894 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:13:39,487 | INFO |   C-64978 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:13:39,516 | INFO |   C-64946 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:13:39,676 | INFO |   C-65008 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 15:13:39,879 | INFO |   C-64725 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 15:13:40,304 | INFO |   C-64944 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 15:13:40,349 | INFO |   C-64894 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 15:13:40,524 | INFO |   C-64946 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 15:13:40,582 | INFO |   C-64978 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 15:13:40,686 | INFO |   C-64732 ... tried 3 links (loaded 2 pages, 3s)
+2026-09-03 15:13:40,900 | INFO |   C-64725 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 15:13:41,064 | INFO |   C-65008 ... tried 9 links (loaded 8 pages, 4s)
+2026-09-03 15:13:41,142 | INFO |   C-64944 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 15:13:41,174 | INFO |   C-64894 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 15:13:41,370 | INFO |   C-64946 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 15:13:41,409 | INFO |   C-64978 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 15:13:41,471 | INFO |   C-64725 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 15:13:41,666 | INFO |   C-64728 ... tried 3 links (loaded 2 pages, 4s)
+2026-09-03 15:13:41,781 | INFO | [C-64725] RADHA KRISHNA COLLEGE OF PHARMACY | pages=15 emails=0
+2026-09-03 15:13:41,872 | INFO |   C-64978 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 15:13:41,998 | INFO |   C-64894 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 15:13:42,079 | INFO | [C-64978] DEV RISHI INSTITUTE OF LAW | pages=15 emails=0
+2026-09-03 15:13:42,124 | INFO |   C-64944 ... tried 15 links (loaded 14 pages, 5s)
+2026-09-03 15:13:42,186 | INFO |   C-65008 ... tried 12 links (loaded 11 pages, 5s)
+2026-09-03 15:13:42,198 | INFO |   C-64946 ... tried 15 links (loaded 14 pages, 5s)
+2026-09-03 15:13:42,220 | INFO | [C-64894] BAREILLY INSTITUTE OF PARA MEDICAL SCIENCES | pages=15 emails=0
+2026-09-03 15:13:42,420 | INFO | [C-64944] KASHI DARSHAN D U MAHILA MAHAVIDYALAYA | pages=15 emails=0
+2026-09-03 15:13:42,548 | INFO | [C-64946] GAURA DEVI DHANAI PRASAD MAHILA MAHAVIDYALAYA LAKHANSENPUR BANKAT SEWA | pages=15 emails=0
+2026-09-03 15:13:43,307 | INFO |   C-65008 ... tried 15 links (loaded 14 pages, 6s)
+2026-09-03 15:13:43,361 | INFO |   C-64732 ... tried 6 links (loaded 5 pages, 6s)
+2026-09-03 15:13:43,740 | INFO | [C-65008] SHRI VISHWANATH COLLEGE OF PHARMACY VILL KALAN POST KALAN DISTT SULTAN | pages=15 emails=0
+2026-09-03 15:13:43,993 | INFO |   C-64728 ... tried 6 links (loaded 5 pages, 6s)
+2026-09-03 15:13:45,779 | INFO |   C-64728 ... tried 9 links (loaded 8 pages, 8s)
+2026-09-03 15:13:45,954 | INFO |   C-64895 ... tried 3 links (loaded 2 pages, 8s)
+2026-09-03 15:13:47,539 | ERROR | [C-64979] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 15:13:48,043 | INFO |   C-64728 ... tried 12 links (loaded 11 pages, 11s)
+2026-09-03 15:13:49,800 | INFO |   C-64732 ... tried 9 links (loaded 8 pages, 12s)
+2026-09-03 15:13:50,701 | INFO |   C-64728 ... tried 15 links (loaded 14 pages, 13s)
+2026-09-03 15:13:51,742 | INFO | [C-64728] ALLENHOUSE INSTITUTE OF MANAGEMENT | pages=15 emails=0
+2026-09-03 15:13:53,546 | INFO |   C-64732 ... tried 12 links (loaded 11 pages, 16s)
+2026-09-03 15:13:53,979 | INFO |   C-64895 ... tried 6 links (loaded 5 pages, 16s)
+2026-09-03 15:13:55,674 | INFO |   C-64732 ... tried 15 links (loaded 14 pages, 18s)
+2026-09-03 15:13:56,548 | INFO | [C-64732] KCC INSTITUTE OF LEGAL AND HIGHER EDUCATION | pages=15 emails=0
+2026-09-03 15:14:02,247 | INFO |   C-64895 ... tried 9 links (loaded 8 pages, 25s)
+2026-09-03 15:14:10,814 | INFO |   C-64895 ... tried 12 links (loaded 11 pages, 33s)
+2026-09-03 15:14:15,094 | INFO |   C-64895 ... tried 15 links (loaded 14 pages, 38s)
+2026-09-03 15:14:17,480 | INFO | [C-64895] KAILASH INSTITUTE OF MANAGEMENT GIDA GORAKHPUR | pages=15 emails=0
+2026-09-03 15:14:17,481 | INFO |   [Audio] Milestone: 400 colleges processed in this cycle
+2026-09-03 15:14:17,550 | INFO | 
+2026-09-03 15:14:17,550 | INFO | ==============================================================
+2026-09-03 15:14:17,550 | INFO | SUMMARY | faculty website scrape
+2026-09-03 15:14:17,550 | INFO | ==============================================================
+2026-09-03 15:14:17,550 | INFO | Current run
+2026-09-03 15:14:17,550 | INFO |   Colleges processed:    400
+2026-09-03 15:14:17,550 | INFO |   Emails found:          1
+2026-09-03 15:14:17,550 | INFO |   Failed:                281
+2026-09-03 15:14:17,550 | INFO | --------------------------------------------------------------
+2026-09-03 15:14:17,550 | INFO | Cumulative (database)
+2026-09-03 15:14:17,550 | INFO |   Colleges:              45149
+2026-09-03 15:14:17,550 | INFO |   Emails:                79715
+2026-09-03 15:14:17,550 | INFO |   Queue pending:         15270
+2026-09-03 15:14:17,550 | INFO |   Queue done:            18317
+2026-09-03 15:14:17,550 | INFO |   Queue failed:          11506
+2026-09-03 15:14:17,550 | INFO |   Queue skipped:         31
+2026-09-03 15:14:17,550 | INFO | --------------------------------------------------------------
+2026-09-03 15:14:17,551 | INFO | DB: /Users/sandeepjain/Downloads/Claudes/CRM/databases/colleges/india/faculty_emails.db
+2026-09-03 15:14:17,551 | INFO | ==============================================================
+2026-09-03 15:14:17,551 | INFO | 

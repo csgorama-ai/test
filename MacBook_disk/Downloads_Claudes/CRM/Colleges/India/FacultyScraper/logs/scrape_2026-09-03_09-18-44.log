@@ -1,0 +1,1770 @@
+2026-09-03 09:18:44,238 | INFO | Log file: /Users/sandeepjain/Downloads/Claudes/CRM/Colleges/India/FacultyScraper/logs/scrape_2026-09-03_09-18-44.log
+2026-09-03 09:18:44,243 | INFO | macOS sleep prevention active (caffeinate -dims -w 20680)
+2026-09-03 09:18:44,244 | INFO | 
+2026-09-03 09:18:44,244 | INFO | ==============================================================
+2026-09-03 09:18:44,244 | INFO | SUMMARY | overall database status (start)
+2026-09-03 09:18:44,244 | INFO | ==============================================================
+2026-09-03 09:18:44,244 | INFO | Cumulative (database)
+2026-09-03 09:18:44,244 | INFO |   Colleges:              45149
+2026-09-03 09:18:44,244 | INFO |   Emails:                78751
+2026-09-03 09:18:44,244 | INFO |   Queue pending:         34447
+2026-09-03 09:18:44,244 | INFO |   Queue done:            10671
+2026-09-03 09:18:44,244 | INFO |   Queue failed:          6
+2026-09-03 09:18:44,244 | INFO |   Queue skipped:         0
+2026-09-03 09:18:44,244 | INFO | --------------------------------------------------------------
+2026-09-03 09:18:44,244 | INFO | DB: /Users/sandeepjain/Downloads/Claudes/CRM/databases/colleges/india/faculty_emails.db
+2026-09-03 09:18:44,244 | INFO | ==============================================================
+2026-09-03 09:18:44,244 | INFO | 
+2026-09-03 09:18:44,244 | INFO | Starting scrape | pending=34447 emails=78751 limit=400 max_pages=15 delay=0.2±0.15s college_pause=0.0±0.0s workers=25 timeout=4.0s college_deadline=90.0s max_emails=none state=Kerala
+2026-09-03 09:18:44,344 | INFO | START C-11646 | Mannam Memorial N.S.S College, Konni, Pathanamthitta- 689 69 | http://www.mmnsscollegekonni.org/
+2026-09-03 09:18:44,344 | INFO | START C-11621 | MES T.O. Abdulla Memorial College, Kunnukara | http://www.mescollegekunnukara.ac.in/
+2026-09-03 09:18:44,344 | INFO | START C-11598 | Nirmala Training College, Thalacode P.O., Mulanthuruthy, Ern | http://www.nirmalatrainingcollege.com/
+2026-09-03 09:18:44,344 | INFO | START C-11576 | Viswabrahmana College, Vechoochira, Pathanamthitta- 686 511 | http://www.viswabrahmanacollege.com/
+2026-09-03 09:18:44,344 | INFO | START C-11612 | Pushpagiri College of Dental Sciences, Medicity, Perumthurut | http://www.dentalcollege.pushpagiri.net/
+2026-09-03 09:18:44,344 | INFO | START C-11602 | Little Flower College of Nursing, Angamaly, Ernakulam- 683 5 | http://www.lfcon.org/
+2026-09-03 09:18:44,344 | INFO | START C-11580 | M.E.S M.K. MACKAR PILLAY COLLEGE FOR ADVANCED STUDIES, EDATH | http://www.mescas.org/
+2026-09-03 09:18:44,344 | INFO | START C-11554 | Rajagiri School of Engineering and Technology, Rajagiri Vall | http://www.rajagiritech.ac.in/
+2026-09-03 09:18:44,344 | INFO | START C-11555 | BCF College of Phsiotheraphy, Chemmanakary, Akkarapadam P.O, | http://www.bcfcollegeofpysiotherapy.com/
+2026-09-03 09:18:44,344 | INFO | START C-11583 | Bishop Abraham Memorial College, Thuruthicaud 689 597 | http://www.bamcollege.ac.in/
+2026-09-03 09:18:44,344 | INFO | START C-11609 | Kuttukaram Polytechnic College, North Paravur | http://www.mathacollegeoftechnology.edu.in/
+2026-09-03 09:18:44,345 | INFO | START C-11574 | St. Marys Womens College for Teacher Education, Paliakara, T | http://www.stmarysbedcollege.org/
+2026-09-03 09:18:44,345 | INFO | START C-11636 | College of Applied Sciences, Nedumkandam, ldukki- 685 553 | http://www.casnedumkandam.ihrd.ac.in/
+2026-09-03 09:18:44,345 | INFO | START C-11654 | Malik Deenar Arts & Science College, Adivadu, Pallarimangala | http://www.malikdeenarcollege.co.in/
+2026-09-03 09:18:44,345 | INFO | START C-11585 | SNGIST Group of Institutions | http://www.sngist.org/
+2026-09-03 09:18:44,345 | INFO | START C-11645 | College of Applied Science, Petta, Kanjirappally, Kottayam-6 | http://caskanjiappally.ihrd.ac.in/
+2026-09-03 09:18:44,345 | INFO | START C-11575 | Govt. College, Munnar- 685 612 | http://gcmunnar.ac.in/
+2026-09-03 09:18:44,345 | INFO | START C-11566 | NSS Training College, Perunnai P.O, Changanacherry-686 102 | http://www.nsstcchry.org/
+2026-09-03 09:18:44,345 | INFO | START C-11655 | St. Gregorious College of Nursing, Parumala, Pathanamthitta | http://www.sgcon.in/
+2026-09-03 09:18:44,345 | INFO | START C-11560 | Thiruvalla Medical Mission College of Nursing, Anjilithanam. | http://www.tmmnursingcollge.in/
+2026-09-03 09:18:44,345 | INFO | START C-11614 | H.M. Arts and Science College, Randarkara, Muvattupuzha, Ern | http://www.hmartsandsciencecollege.com/
+2026-09-03 09:18:44,345 | INFO | START C-11595 | Muthoot College of Nursing, Kozhencherry, Pathanamthitta- 68 | http://www.muthootnursingkzy.com/
+2026-09-03 09:18:44,345 | INFO | START C-11649 | St. Peters Training College, Kolencherry, Ernakulam 682 311 | http://www.sptkly.org/
+2026-09-03 09:18:44,345 | INFO | START C-11651 | Govt. College, Tripunithura - 682 301 | http://www.gcte.ac.in/
+2026-09-03 09:18:44,345 | INFO | START C-11629 | Kesari Government Arts & Science College, North Paravur | http://www.kesarigovtcollege.ac/
+2026-09-03 09:18:44,345 | INFO |   C-11646 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:18:44,345 | INFO |   C-11621 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:18:44,345 | INFO |   C-11598 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:18:44,345 | INFO |   C-11576 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:18:44,345 | INFO |   C-11612 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:18:44,345 | INFO |   C-11602 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:18:44,345 | INFO |   C-11580 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:18:44,346 | INFO |   C-11554 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:18:44,346 | INFO |   C-11555 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:18:44,346 | INFO |   C-11583 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:18:44,346 | INFO |   C-11609 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:18:44,346 | INFO |   C-11574 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:18:44,346 | INFO |   C-11636 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:18:44,346 | INFO |   C-11654 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:18:44,346 | INFO |   C-11585 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:18:44,346 | INFO |   C-11645 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:18:44,346 | INFO |   C-11575 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:18:44,346 | INFO |   C-11566 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:18:44,346 | INFO |   C-11655 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:18:44,346 | INFO |   C-11560 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:18:44,346 | INFO |   C-11614 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:18:44,346 | INFO |   C-11595 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:18:44,346 | INFO |   C-11649 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:18:44,346 | INFO |   C-11651 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:18:44,346 | INFO |   C-11629 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:18:44,387 | ERROR | [C-11629] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:18:44,389 | ERROR | [C-11609] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:18:44,404 | ERROR | [C-11654] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:18:44,405 | ERROR | [C-11560] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:18:44,410 | ERROR | [C-11575] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:18:44,423 | ERROR | [C-11636] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:18:44,424 | ERROR | [C-11645] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:18:44,449 | ERROR | [C-11614] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:18:44,450 | ERROR | [C-11555] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:18:44,457 | ERROR | [C-11595] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:18:44,522 | ERROR | [C-11655] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:18:44,551 | ERROR | [C-11612] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:18:44,844 | INFO |   C-11646 ... tried 3 links (loaded 2 pages, 0s)
+2026-09-03 09:18:45,027 | INFO |   C-11576 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:18:45,204 | INFO |   C-11646 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:18:45,540 | INFO |   C-11649 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:18:45,776 | INFO |   C-11646 ... tried 9 links (loaded 8 pages, 1s)
+2026-09-03 09:18:45,961 | INFO |   C-11574 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:18:45,981 | INFO |   C-11566 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:18:46,261 | INFO |   C-11621 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:18:46,359 | INFO |   C-11602 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:18:46,413 | INFO |   C-11646 ... tried 12 links (loaded 11 pages, 2s)
+2026-09-03 09:18:46,524 | INFO |   C-11576 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:18:46,816 | INFO |   C-11598 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:18:46,822 | INFO |   C-11649 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:18:46,982 | INFO |   C-11574 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 09:18:47,116 | INFO |   C-11566 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 09:18:47,184 | INFO |   C-11576 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:18:47,255 | INFO |   C-11646 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 09:18:47,427 | INFO | [C-11646] Mannam Memorial N.S.S College, Konni, Pathanamthitta- 689 691 | pages=15 emails=0
+2026-09-03 09:18:47,463 | INFO |   C-11602 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 09:18:47,660 | INFO |   C-11621 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 09:18:47,676 | INFO |   C-11574 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:18:47,847 | INFO |   C-11649 ... tried 9 links (loaded 8 pages, 4s)
+2026-09-03 09:18:47,991 | INFO |   C-11598 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 09:18:48,151 | INFO |   C-11576 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 09:18:48,418 | INFO |   C-11602 ... tried 9 links (loaded 8 pages, 4s)
+2026-09-03 09:18:48,530 | INFO |   C-11566 ... tried 9 links (loaded 8 pages, 4s)
+2026-09-03 09:18:48,594 | INFO |   C-11574 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 09:18:48,620 | ERROR | [C-11651] FAILED: Site down or unreachable: ReadTimeout: timed out
+2026-09-03 09:18:48,765 | ERROR | [C-11585] FAILED: Site down or unreachable: ReadTimeout: timed out
+2026-09-03 09:18:49,066 | INFO |   C-11649 ... tried 12 links (loaded 11 pages, 5s)
+2026-09-03 09:18:49,079 | INFO |   C-11576 ... tried 15 links (loaded 14 pages, 5s)
+2026-09-03 09:18:49,085 | INFO |   C-11598 ... tried 9 links (loaded 8 pages, 5s)
+2026-09-03 09:18:49,116 | INFO |   C-11602 ... tried 12 links (loaded 11 pages, 5s)
+2026-09-03 09:18:49,216 | INFO |   C-11621 ... tried 9 links (loaded 8 pages, 5s)
+2026-09-03 09:18:49,457 | INFO |   C-11574 ... tried 15 links (loaded 14 pages, 5s)
+2026-09-03 09:18:49,561 | INFO | [C-11576] Viswabrahmana College, Vechoochira, Pathanamthitta- 686 511 | pages=15 emails=0
+2026-09-03 09:18:49,637 | INFO |   C-11566 ... tried 12 links (loaded 11 pages, 5s)
+2026-09-03 09:18:49,764 | INFO | [C-11574] St. Marys Womens College for Teacher Education, Paliakara, Thiruvalla- | pages=15 emails=0
+2026-09-03 09:18:50,162 | INFO |   C-11602 ... tried 15 links (loaded 14 pages, 6s)
+2026-09-03 09:18:50,237 | INFO |   C-11649 ... tried 15 links (loaded 14 pages, 6s)
+2026-09-03 09:18:50,305 | INFO |   C-11598 ... tried 12 links (loaded 11 pages, 6s)
+2026-09-03 09:18:50,464 | INFO | [C-11602] Little Flower College of Nursing, Angamaly, Ernakulam- 683 572 | pages=15 emails=0
+2026-09-03 09:18:50,508 | INFO |   C-11621 ... tried 12 links (loaded 11 pages, 6s)
+2026-09-03 09:18:50,720 | INFO | [C-11649] St. Peters Training College, Kolencherry, Ernakulam 682 311 | pages=15 emails=1
+2026-09-03 09:18:50,761 | INFO |   C-11566 ... tried 15 links (loaded 14 pages, 6s)
+2026-09-03 09:18:51,242 | INFO | [C-11566] NSS Training College, Perunnai P.O, Changanacherry-686 102 | pages=15 emails=0
+2026-09-03 09:18:51,288 | INFO |   C-11598 ... tried 15 links (loaded 14 pages, 7s)
+2026-09-03 09:18:51,387 | INFO |   C-11580 ... tried 3 links (loaded 2 pages, 7s)
+2026-09-03 09:18:51,832 | INFO | [C-11598] Nirmala Training College, Thalacode P.O., Mulanthuruthy, Ernakulam- 68 | pages=15 emails=0
+2026-09-03 09:18:51,964 | INFO |   C-11583 ... tried 3 links (loaded 2 pages, 8s)
+2026-09-03 09:18:52,064 | INFO |   C-11621 ... tried 15 links (loaded 14 pages, 8s)
+2026-09-03 09:18:52,566 | ERROR | [C-11554] FAILED: Site down or unreachable: ConnectTimeout: timed out
+2026-09-03 09:18:52,635 | INFO | [C-11621] MES T.O. Abdulla Memorial College, Kunnukara | pages=15 emails=0
+2026-09-03 09:18:56,401 | INFO |   C-11583 ... tried 6 links (loaded 5 pages, 12s)
+2026-09-03 09:18:57,876 | INFO |   C-11580 ... tried 6 links (loaded 5 pages, 14s)
+2026-09-03 09:19:00,162 | INFO |   C-11583 ... tried 9 links (loaded 8 pages, 16s)
+2026-09-03 09:19:03,160 | INFO |   C-11580 ... tried 9 links (loaded 8 pages, 19s)
+2026-09-03 09:19:04,112 | INFO |   C-11583 ... tried 12 links (loaded 11 pages, 20s)
+2026-09-03 09:19:07,047 | INFO |   C-11580 ... tried 12 links (loaded 11 pages, 23s)
+2026-09-03 09:19:08,130 | INFO |   C-11583 ... tried 15 links (loaded 14 pages, 24s)
+2026-09-03 09:19:09,017 | INFO | [C-11583] Bishop Abraham Memorial College, Thuruthicaud 689 597 | pages=15 emails=0
+2026-09-03 09:19:09,849 | INFO |   C-11580 ... tried 15 links (loaded 14 pages, 26s)
+2026-09-03 09:19:10,811 | INFO | [C-11580] M.E.S M.K. MACKAR PILLAY COLLEGE FOR ADVANCED STUDIES, EDATHALA | pages=15 emails=0
+2026-09-03 09:19:10,812 | INFO |   EMAIL: sptkly1@ymail.com | name=- | source=http://www.sptkly.org/contact.html
+2026-09-03 09:19:10,812 | INFO |   [Audio] Milestone: 25 colleges processed in this cycle
+2026-09-03 09:19:10,854 | INFO | START C-11701 | College of Applied Science IHRD, Kuttikanam, Peerumedu, - 68 | http://www.caspeermade.ihrd.ac.in/
+2026-09-03 09:19:10,855 | INFO |   C-11701 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:19:10,857 | INFO | START C-11661 | Sree Narayana Arts & Science College, Kumarakom, Kottayam-68 | http://www.snascollege.com/
+2026-09-03 09:19:10,857 | INFO |   C-11661 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:19:10,857 | INFO | START C-11669 | C.E.T. College of Management, Science & Technology, Airapura | http://www.cetcollege.org/
+2026-09-03 09:19:10,858 | INFO | START C-11689 | St. Johns College of Nursing, Kattappana South P.O. 685 515 | http://www.stjohnscollege.co.in/
+2026-09-03 09:19:10,858 | INFO | START C-11670 | Sree Narayana Arts & Science College, Kedamangalam, N.Paravu | http://www.snkedamangalam.in/
+2026-09-03 09:19:10,858 | INFO | START C-11681 | H. M. Training College, Randarkara P.O. Muvattupuzha 686 673 | http://www.hmtrainingcollege.com/
+2026-09-03 09:19:10,858 | INFO | START C-11673 | Porukara College of Education, Gagultha Monastery Campus, Ch | http://porukara.edu.in/
+2026-09-03 09:19:10,859 | INFO | START C-11680 | College of Applied Science (IHRD), Puthuppally | http://caspayyappady.ihrd.ac.in/
+2026-09-03 09:19:10,859 | INFO | START C-11657 | College of Indigenous Food Technology, Anakuthi, Perinjottak | http://www.cfrdkerala.in, www.supplycokerala.in/
+2026-09-03 09:19:10,859 | INFO | START C-11710 | ST.JOSEPH'S ACADEMY OF HIGHER EDUCATION AND RESEARCH,MOOLAMA | https://academy.stjosephsacademymoolamattom.org/
+2026-09-03 09:19:10,859 | INFO |   C-11669 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:19:10,860 | INFO | START C-11712 | John Paul Memorial B.Ed College, Labbakkada | http://www.jpmteachersedu.com/
+2026-09-03 09:19:10,860 | INFO | START C-11704 | St.Thomas College of Nursing, Chethipuzha, Changanacherry | http://www.collegeofnursingchethippuzha.org/
+2026-09-03 09:19:10,861 | INFO | START C-11693 | P.G.M. College, Devagiri P.O. Kangazha-686 555 | http://www.pgmcollege.ac.in/
+2026-09-03 09:19:10,861 | INFO |   C-11689 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:19:10,861 | INFO |   C-11670 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:19:10,861 | INFO | START C-11697 | Maharaja's College, Ernakulam- 682 011 | http://www.maharajascollege.in/
+2026-09-03 09:19:10,861 | INFO |   C-11681 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:19:10,862 | INFO |   C-11673 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:19:10,862 | INFO | START C-11676 | RLV College of Music and Fine Arts, Tripunithura | http://www.rlvcollege.ac.in/
+2026-09-03 09:19:10,863 | INFO |   C-11680 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:19:10,863 | INFO | START C-11720 | Govt. College, Kattappana - 685 508 | http://gckattappana.ac.in/
+2026-09-03 09:19:10,863 | INFO | START C-11715 | Indira Gandhi Institute of Engineering and Technology | http://www.iiet.org.in/
+2026-09-03 09:19:10,868 | INFO |   C-11715 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:19:10,863 | INFO | START C-11721 | Mar Thoma College For Women, Perumbavoor 683 542 | http://www.marthomacollege.ac.in/
+2026-09-03 09:19:10,865 | INFO |   C-11657 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:19:10,865 | INFO | START C-11703 | Lissie College of Nursing, Lissie Hospital, P B No. 3053 Ern | http://www.lcon.edu.in/
+2026-09-03 09:19:10,865 | INFO | START C-11716 | Santhigiri College of Computer Sciences, Vazhithala P.O., Th | http://www.santhigiricollege.ac.in/
+2026-09-03 09:19:10,865 | INFO |   C-11710 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:19:10,866 | INFO | START C-11723 | St. Gregorios Dental College, Chelad P.O, Kothamangalam, Ema | http://www.sgdc.ac.in/
+2026-09-03 09:19:10,866 | INFO | START C-11711 | T.M.JACOB MEMORIAL GOVERNMENT COLLEGE,MANIMALAKUNNU | http://www.tmjmgcm.ac.in/
+2026-09-03 09:19:10,867 | INFO |   C-11712 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:19:10,867 | INFO |   C-11704 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:19:10,867 | INFO | START C-11724 | B.C.M. College, Kottayam - 686 001 | http://www.bcmcollege.ac.in/
+2026-09-03 09:19:10,867 | INFO |   C-11693 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:19:10,867 | INFO |   C-11697 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:19:10,868 | INFO |   C-11676 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:19:10,868 | INFO | START C-11722 | Ilahia College of Engg. and Technology, Mulavoor P.O., Muvat | http://www.icet.ac.in/
+2026-09-03 09:19:10,868 | INFO |   C-11720 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:19:10,869 | INFO |   C-11721 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:19:10,864 | INFO | START C-11717 | Nazareth College of Pharmacy, Othera, Tiruvalla- 689 546 | https://nazarethpharmacycollege.edu.in/
+2026-09-03 09:19:10,869 | INFO |   C-11703 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:19:10,869 | INFO |   C-11716 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:19:10,869 | INFO |   C-11723 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:19:10,869 | INFO |   C-11711 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:19:10,870 | INFO |   C-11724 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:19:10,871 | INFO |   C-11722 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:19:10,871 | INFO |   C-11717 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:19:10,878 | ERROR | [C-11701] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:19:10,891 | ERROR | [C-11673] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:19:10,894 | ERROR | [C-11669] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:19:10,930 | ERROR | [C-11661] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:19:10,958 | ERROR | [C-11710] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:19:10,960 | ERROR | [C-11657] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:19:11,145 | ERROR | [C-11689] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:19:11,352 | INFO |   C-11680 ... tried 3 links (loaded 2 pages, 0s)
+2026-09-03 09:19:11,458 | INFO |   C-11704 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:19:11,750 | INFO |   C-11712 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:19:11,751 | INFO |   C-11720 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:19:11,943 | INFO |   C-11697 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:19:12,096 | INFO |   C-11704 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:19:12,154 | INFO |   C-11680 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:19:12,442 | INFO |   C-11720 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:19:12,454 | INFO |   C-11711 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:19:12,470 | INFO |   C-11712 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:19:12,592 | INFO |   C-11704 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:19:12,758 | INFO |   C-11670 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:19:12,851 | INFO |   C-11697 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:19:12,946 | INFO |   C-11680 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:19:13,010 | INFO |   C-11712 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:19:13,017 | INFO |   C-11711 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:19:13,138 | INFO |   C-11704 ... tried 12 links (loaded 11 pages, 2s)
+2026-09-03 09:19:13,221 | INFO |   C-11723 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:19:13,294 | INFO |   C-11716 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:19:13,440 | INFO |   C-11711 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:19:13,441 | INFO |   C-11693 ... tried 3 links (loaded 2 pages, 3s)
+2026-09-03 09:19:13,642 | INFO |   C-11720 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:19:13,670 | INFO |   C-11712 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:19:13,756 | INFO |   C-11724 ... tried 3 links (loaded 2 pages, 3s)
+2026-09-03 09:19:13,802 | INFO |   C-11703 ... tried 3 links (loaded 2 pages, 3s)
+2026-09-03 09:19:13,959 | INFO |   C-11680 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:19:13,985 | INFO |   C-11704 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 09:19:14,121 | INFO |   C-11711 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:19:14,165 | INFO |   C-11697 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:19:14,306 | INFO | [C-11704] St.Thomas College of Nursing, Chethipuzha, Changanacherry | pages=15 emails=0
+2026-09-03 09:19:14,369 | INFO |   C-11712 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:19:14,385 | INFO |   C-11720 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 09:19:14,602 | INFO | [C-11712] John Paul Memorial B.Ed College, Labbakkada | pages=15 emails=1
+2026-09-03 09:19:14,636 | INFO |   C-11716 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 09:19:14,716 | INFO |   C-11723 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 09:19:14,770 | INFO |   C-11680 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:19:14,788 | INFO |   C-11717 ... tried 3 links (loaded 2 pages, 4s)
+2026-09-03 09:19:14,835 | INFO |   C-11670 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 09:19:14,845 | INFO |   C-11693 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 09:19:14,947 | INFO |   C-11711 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:19:15,007 | ERROR | [C-11676] FAILED: Site down or unreachable: ReadTimeout: timed out
+2026-09-03 09:19:15,111 | INFO | [C-11680] College of Applied Science (IHRD), Puthuppally | pages=15 emails=0
+2026-09-03 09:19:15,145 | INFO |   C-11721 ... tried 3 links (loaded 2 pages, 4s)
+2026-09-03 09:19:15,296 | INFO |   C-11697 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 09:19:15,325 | INFO | [C-11711] T.M.JACOB MEMORIAL GOVERNMENT COLLEGE,MANIMALAKUNNU | pages=15 emails=0
+2026-09-03 09:19:15,344 | INFO |   C-11720 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:19:15,462 | INFO | [C-11720] Govt. College, Kattappana - 685 508 | pages=15 emails=4
+2026-09-03 09:19:15,495 | INFO |   C-11715 ... tried 3 links (loaded 2 pages, 5s)
+2026-09-03 09:19:15,580 | INFO |   C-11724 ... tried 6 links (loaded 5 pages, 5s)
+2026-09-03 09:19:16,215 | INFO |   C-11716 ... tried 9 links (loaded 8 pages, 5s)
+2026-09-03 09:19:16,313 | INFO |   C-11693 ... tried 9 links (loaded 8 pages, 5s)
+2026-09-03 09:19:16,455 | INFO |   C-11697 ... tried 15 links (loaded 14 pages, 6s)
+2026-09-03 09:19:16,877 | INFO | [C-11697] Maharaja's College, Ernakulam- 682 011 | pages=15 emails=0
+2026-09-03 09:19:16,908 | INFO |   C-11670 ... tried 9 links (loaded 8 pages, 6s)
+2026-09-03 09:19:16,964 | INFO |   C-11717 ... tried 6 links (loaded 5 pages, 6s)
+2026-09-03 09:19:17,085 | INFO |   C-11723 ... tried 9 links (loaded 8 pages, 6s)
+2026-09-03 09:19:17,568 | INFO |   C-11724 ... tried 9 links (loaded 8 pages, 7s)
+2026-09-03 09:19:17,659 | INFO |   C-11703 ... tried 6 links (loaded 5 pages, 7s)
+2026-09-03 09:19:17,699 | INFO |   C-11716 ... tried 12 links (loaded 11 pages, 7s)
+2026-09-03 09:19:18,167 | INFO |   C-11693 ... tried 12 links (loaded 11 pages, 7s)
+2026-09-03 09:19:18,659 | INFO |   C-11721 ... tried 6 links (loaded 5 pages, 8s)
+2026-09-03 09:19:18,673 | INFO |   C-11723 ... tried 12 links (loaded 11 pages, 8s)
+2026-09-03 09:19:18,926 | INFO |   C-11670 ... tried 12 links (loaded 11 pages, 8s)
+2026-09-03 09:19:19,068 | INFO |   C-11717 ... tried 9 links (loaded 8 pages, 8s)
+2026-09-03 09:19:19,105 | INFO |   C-11716 ... tried 15 links (loaded 14 pages, 8s)
+2026-09-03 09:19:19,152 | INFO |   C-11724 ... tried 12 links (loaded 11 pages, 8s)
+2026-09-03 09:19:19,687 | INFO | [C-11716] Santhigiri College of Computer Sciences, Vazhithala P.O., Thodupuzha 6 | pages=15 emails=0
+2026-09-03 09:19:19,980 | INFO |   C-11693 ... tried 15 links (loaded 14 pages, 9s)
+2026-09-03 09:19:20,259 | INFO |   C-11722 ... tried 3 links (loaded 1 pages, 9s)
+2026-09-03 09:19:20,347 | INFO | [C-11693] P.G.M. College, Devagiri P.O. Kangazha-686 555 | pages=15 emails=0
+2026-09-03 09:19:20,563 | INFO |   C-11723 ... tried 15 links (loaded 14 pages, 10s)
+2026-09-03 09:19:20,759 | INFO |   C-11715 ... tried 6 links (loaded 5 pages, 10s)
+2026-09-03 09:19:20,781 | INFO |   C-11724 ... tried 15 links (loaded 14 pages, 10s)
+2026-09-03 09:19:20,890 | ERROR | [C-11681] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:19:20,931 | INFO |   C-11717 ... tried 12 links (loaded 11 pages, 10s)
+2026-09-03 09:19:21,140 | INFO |   C-11670 ... tried 15 links (loaded 14 pages, 10s)
+2026-09-03 09:19:21,253 | INFO | [C-11723] St. Gregorios Dental College, Chelad P.O, Kothamangalam, Emakulam - 68 | pages=15 emails=0
+2026-09-03 09:19:21,291 | INFO | [C-11724] B.C.M. College, Kottayam - 686 001 | pages=15 emails=81
+2026-09-03 09:19:21,794 | INFO | [C-11670] Sree Narayana Arts & Science College, Kedamangalam, N.Paravur - 683 51 | pages=15 emails=0
+2026-09-03 09:19:21,866 | INFO |   C-11721 ... tried 9 links (loaded 8 pages, 11s)
+2026-09-03 09:19:21,974 | INFO |   C-11703 ... tried 9 links (loaded 8 pages, 11s)
+2026-09-03 09:19:22,833 | INFO |   C-11717 ... tried 15 links (loaded 14 pages, 12s)
+2026-09-03 09:19:23,696 | INFO | [C-11717] Nazareth College of Pharmacy, Othera, Tiruvalla- 689 546 | pages=15 emails=1
+2026-09-03 09:19:24,944 | INFO |   C-11703 ... tried 12 links (loaded 11 pages, 14s)
+2026-09-03 09:19:25,209 | INFO |   C-11721 ... tried 12 links (loaded 11 pages, 14s)
+2026-09-03 09:19:26,801 | INFO |   C-11715 ... tried 9 links (loaded 8 pages, 16s)
+2026-09-03 09:19:27,752 | INFO |   C-11721 ... tried 15 links (loaded 14 pages, 17s)
+2026-09-03 09:19:28,528 | INFO | [C-11721] Mar Thoma College For Women, Perumbavoor 683 542 | pages=15 emails=14
+2026-09-03 09:19:28,694 | INFO |   C-11703 ... tried 15 links (loaded 14 pages, 18s)
+2026-09-03 09:19:30,485 | INFO | [C-11703] Lissie College of Nursing, Lissie Hospital, P B No. 3053 Ernakulam 682 | pages=15 emails=0
+2026-09-03 09:19:32,625 | INFO |   C-11715 ... tried 12 links (loaded 11 pages, 22s)
+2026-09-03 09:19:35,244 | INFO |   C-11722 ... tried 6 links (loaded 4 pages, 24s)
+2026-09-03 09:19:37,856 | INFO |   C-11715 ... tried 15 links (loaded 14 pages, 27s)
+2026-09-03 09:19:38,930 | INFO | [C-11715] Indira Gandhi Institute of Engineering and Technology | pages=15 emails=0
+2026-09-03 09:19:53,425 | INFO |   C-11722 ... tried 9 links (loaded 6 pages, 43s)
+2026-09-03 09:20:04,549 | INFO |   C-11722 ... tried 12 links (loaded 9 pages, 54s)
+2026-09-03 09:20:10,574 | INFO |   C-11722 ... tried 15 links (loaded 12 pages, 60s)
+2026-09-03 09:20:10,835 | INFO | [C-11722] Ilahia College of Engg. and Technology, Mulavoor P.O., Muvattupuzha, E | pages=15 emails=1
+2026-09-03 09:20:10,836 | INFO |   EMAIL: bed@jpmcollege.ac.in | name=- | source=https://www.jpmteachersedu.com/
+2026-09-03 09:20:10,836 | INFO |   EMAIL: gckattappana@gmail.com | name=- | source=https://www.gckattappana.ac.in/
+2026-09-03 09:20:10,837 | INFO |   EMAIL: betsydec9@gmail.com | name=- | source=https://www.gckattappana.ac.in/faculty/betsy.html
+2026-09-03 09:20:10,837 | INFO |   EMAIL: deepaanchuplackal@gmail.com | name=- | source=https://www.gckattappana.ac.in/faculty/deepa.html
+2026-09-03 09:20:10,837 | INFO |   EMAIL: nichuanil@gmail.com | name=- | source=https://www.gckattappana.ac.in/faculty/nisha.html
+2026-09-03 09:20:10,837 | INFO |   EMAIL: riya@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,838 | INFO |   EMAIL: neethu@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,838 | INFO |   EMAIL: ponnuliz@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,838 | INFO |   EMAIL: phionaej@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,838 | INFO |   EMAIL: minu@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,838 | INFO |   EMAIL: nithya@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,838 | INFO |   EMAIL: bijoy@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,838 | INFO |   EMAIL: ancycyriac@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,838 | INFO |   EMAIL: philcy@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,839 | INFO |   EMAIL: donasam@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,839 | INFO |   EMAIL: nisha@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,839 | INFO |   EMAIL: anupaanna@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,839 | INFO |   EMAIL: anilstepheng@yahoo.com | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,839 | INFO |   EMAIL: naveena@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,840 | INFO |   EMAIL: annjohns@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,840 | INFO |   EMAIL: anuvarghese@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,840 | INFO |   EMAIL: lijualex@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,841 | INFO |   EMAIL: jintumol@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,841 | INFO |   EMAIL: stephy@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,841 | INFO |   EMAIL: albi@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,841 | INFO |   EMAIL: asha@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,841 | INFO |   EMAIL: donajoseph@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,841 | INFO |   EMAIL: dai.smitha@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,841 | INFO |   EMAIL: elizjo@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,841 | INFO |   EMAIL: tinu12ann@gmail.com | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,841 | INFO |   EMAIL: annuthomas@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,841 | INFO |   EMAIL: jaisyjoy@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,841 | INFO |   EMAIL: remyasimon@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,841 | INFO |   EMAIL: mamatha@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,841 | INFO |   EMAIL: neenaplathanam@gmail.com | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,841 | INFO |   EMAIL: peter@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,841 | INFO |   EMAIL: antu@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,842 | INFO |   EMAIL: sharon@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,842 | INFO |   EMAIL: helseenaeh@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,842 | INFO |   EMAIL: priya@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,842 | INFO |   EMAIL: elizabeth@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,842 | INFO |   EMAIL: emi@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,842 | INFO |   EMAIL: varun@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,842 | INFO |   EMAIL: remyasabs@gmail.com | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,842 | INFO |   EMAIL: anila@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,842 | INFO |   EMAIL: navamimm999@gmail.com | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,842 | INFO |   EMAIL: ajisben@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,842 | INFO |   EMAIL: suman@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,842 | INFO |   EMAIL: ligikthomson@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,842 | INFO |   EMAIL: shalini@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,842 | INFO |   EMAIL: deltta@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,842 | INFO |   EMAIL: adithyars@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,842 | INFO |   EMAIL: alphonsa@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,842 | INFO |   EMAIL: anna@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,842 | INFO |   EMAIL: reeja@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,842 | INFO |   EMAIL: jipin@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,842 | INFO |   EMAIL: reshma@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,842 | INFO |   EMAIL: elizj@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,843 | INFO |   EMAIL: ajisha@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,843 | INFO |   EMAIL: vavzvajra@gmail.com | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,843 | INFO |   EMAIL: rajesh@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,843 | INFO |   EMAIL: luke@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,843 | INFO |   EMAIL: anugrace@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,843 | INFO |   EMAIL: ashidhamahal@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,843 | INFO |   EMAIL: nimishaj@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,843 | INFO |   EMAIL: ipe@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,843 | INFO |   EMAIL: bursar@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,843 | INFO |   EMAIL: maneesha@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,843 | INFO |   EMAIL: aneena@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,843 | INFO |   EMAIL: lukose@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,843 | INFO |   EMAIL: anju@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,843 | INFO |   EMAIL: rittu@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,843 | INFO |   EMAIL: gopikamohan8001@gmail.com | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,843 | INFO |   EMAIL: amrithakr2203@gmail.com | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,843 | INFO |   EMAIL: sunilaalexy@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,843 | INFO |   EMAIL: lintu@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,843 | INFO |   EMAIL: soumyascaria@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,843 | INFO |   EMAIL: pradoshak@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,843 | INFO |   EMAIL: vyshnavishaji@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,844 | INFO |   EMAIL: jaise@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,844 | INFO |   EMAIL: anilkumarkk@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,844 | INFO |   EMAIL: minnumariamjose@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,844 | INFO |   EMAIL: sreelakshmiks@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,844 | INFO |   EMAIL: riyaanna@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,844 | INFO |   EMAIL: reshmam@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,844 | INFO |   EMAIL: susan@bcmcollege.ac.in | name=- | source=https://www.bcmcollege.ac.in/faculty
+2026-09-03 09:20:10,844 | INFO |   EMAIL: nazarethpharmacy@yahoo.co.in | name=- | source=https://www.nazarethpharmacycollege.edu.in/
+2026-09-03 09:20:10,844 | INFO |   EMAIL: mtcwpbr@yahoo.in | name=- | source=https://marthomacollege.ac.in/
+2026-09-03 09:20:10,844 | INFO |   EMAIL: bindhushajim@gmail.com | name=- | source=https://marthomacollege.ac.in/administrative-staff/
+2026-09-03 09:20:10,844 | INFO |   EMAIL: eldhouthup@gmail.com | name=- | source=https://marthomacollege.ac.in/administrative-staff/
+2026-09-03 09:20:10,844 | INFO |   EMAIL: sambabu195@gmail.com | name=- | source=https://marthomacollege.ac.in/administrative-staff/
+2026-09-03 09:20:10,844 | INFO |   EMAIL: febapvj@gmail.com | name=- | source=https://marthomacollege.ac.in/administrative-staff/
+2026-09-03 09:20:10,844 | INFO |   EMAIL: bennyjohnthattil@gmail.com | name=- | source=https://marthomacollege.ac.in/administrative-staff/
+2026-09-03 09:20:10,844 | INFO |   EMAIL: dileepsukumaran25@gmail.com | name=- | source=https://marthomacollege.ac.in/administrative-staff/
+2026-09-03 09:20:10,844 | INFO |   EMAIL: rajurenju2@gmail.com | name=- | source=https://marthomacollege.ac.in/administrative-staff/
+2026-09-03 09:20:10,844 | INFO |   EMAIL: sincykuriakoseaby@gmail.com | name=- | source=https://marthomacollege.ac.in/administrative-staff/
+2026-09-03 09:20:10,844 | INFO |   EMAIL: ajaygeorgejohn2000@gmail.com | name=- | source=https://marthomacollege.ac.in/administrative-staff/
+2026-09-03 09:20:10,844 | INFO |   EMAIL: jinilbaby92@gmail.com | name=- | source=https://marthomacollege.ac.in/administrative-staff/
+2026-09-03 09:20:10,845 | INFO |   EMAIL: arunjmathew22@gmail.com | name=- | source=https://marthomacollege.ac.in/administrative-staff/
+2026-09-03 09:20:10,845 | INFO |   EMAIL: habinbabujohn@gmail.com | name=- | source=https://marthomacollege.ac.in/administrative-staff/
+2026-09-03 09:20:10,845 | INFO |   EMAIL: karishmakaran95@gmail.com | name=- | source=https://marthomacollege.ac.in/administrative-staff/
+2026-09-03 09:20:10,845 | INFO |   EMAIL: ilahia@icet.ac.in | name=- | source=https://icet.ac.in/department-sample/
+2026-09-03 09:20:10,845 | INFO |   [Audio] Milestone: 50 colleges processed in this cycle
+2026-09-03 09:20:10,900 | INFO | START C-11787 | Chinmaya College of Arts, Commerce and Science, Layam Road,  | http://www.chinmayacollege.ac.in/
+2026-09-03 09:20:10,900 | INFO |   C-11787 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:10,901 | INFO | START C-11726 | Mount Zion College of Engineering | http://www.mzce.ac.in/
+2026-09-03 09:20:10,901 | INFO | START C-11784 | College of Applied Science (IHRD), Njeezhoor P.O., Kaduthuru | http://www.caskaduthuruthy.ihrd.ac.in/
+2026-09-03 09:20:10,902 | INFO | START C-11792 | Sidhi Sadan Lourdes College of Nursing, Chembumukku.Thrikkak | http://www.lourdescollegeofnursing.in/
+2026-09-03 09:20:10,902 | INFO | START C-11755 | St. Aloysius College, Edathua - 689 573 | http://www.aloysiuscollege.org/
+2026-09-03 09:20:10,902 | INFO | START C-11802 | Patriarch Ignatius Zakka -1 Training College, Malecruz, Puth | http://www.piztc.org/
+2026-09-03 09:20:10,902 | INFO | START C-11748 | Sahodaran Ayyappan Memorial College of Education, Poothotta- | http://www.sampoothotta.org/
+2026-09-03 09:20:10,903 | INFO | START C-11763 | Baselius College, Kottayam-686 001 | http://www.baseliuscollege.ac.in/
+2026-09-03 09:20:10,903 | INFO | START C-11807 | K.M.M. College of Arts & Science, Thrikkakara. Cochin - 682  | http://www.kmmcollege.com/
+2026-09-03 09:20:10,904 | INFO | START C-11728 | College of Applied Sciences, Anchanadu, Marayoor, Idukki | http://casmarayoor.ihrd.ac.in/
+2026-09-03 09:20:10,904 | INFO | START C-11732 | M. E. S College, Marampally, North Vazhakulam, Aluva- 683 10 | http://www.mesmarampally.org/
+2026-09-03 09:20:10,904 | INFO | START C-11806 | St.Xaviers Training College for Women, Aluva - 683 101 | http://www.stxavierstrainingcollege.org/
+2026-09-03 09:20:10,904 | INFO |   C-11726 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:10,904 | INFO | START C-11727 | Nirmala College of Pharmacy, Muvattupuzha - 686 661 | http://www.nirmalacp.org/
+2026-09-03 09:20:10,904 | INFO | START C-11809 | Seth Ram Bahadur Singh Gujarathi College, Gujarathi Road, Ko | http://srbsgujaraticollege.ac.in/
+2026-09-03 09:20:10,904 | INFO | START C-11785 | Govt. Law College, Ernakulam 682 011 | http://www.glcekm.com/
+2026-09-03 09:20:10,904 | INFO |   C-11784 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:10,904 | INFO | START C-11734 | Rajiv Gandhi Institute of Technology, Velloor P.O.,Pampady.  | http://www.rit.ac.in/
+2026-09-03 09:20:10,904 | INFO | START C-11747 | Gurudeva Institute of Science and Technology, Vennimala, Pay | http://www.gisat.co.in/
+2026-09-03 09:20:10,905 | INFO |   C-11792 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:10,905 | INFO |   C-11755 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:10,905 | INFO | START C-11817 | Baselios Poulose Second College, Piramadom, Emakulam - 686 6 | http://www.bpscollege.com/
+2026-09-03 09:20:10,905 | INFO | START C-11830 | Mar Thoma College of Management & Technology (MCMAT), Asrama | http://www.mcmat.org, www.mcmat.edu.in/
+2026-09-03 09:20:10,907 | INFO |   C-11817 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:10,905 | INFO | START C-11828 | College of Applied Science IHRD, Mallappally West, Pathanamt | http://www.casmallappally.ihrd.ac.in/
+2026-09-03 09:20:10,906 | INFO | START C-11832 | College of Applied Science IHRD, Pulimoottil Bldg., Moolamat | http://www.casthodupuzha.ihrd.ac.in/
+2026-09-03 09:20:10,906 | INFO | START C-11740 | HDPY College of Education, Mattupuram P.O., Mannam, Ernakula | http://hdpycollegeofeducation.org.in/
+2026-09-03 09:20:10,906 | INFO |   C-11748 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:10,907 | INFO |   C-11828 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:10,906 | INFO | START C-11812 | Caarmel Engineering College, Perinadu, Ranni- 689 711 | http://www.bccaarmel.ac.in/
+2026-09-03 09:20:10,906 | INFO | START C-11824 | College of Applied Science IHRD, Madathil Arcade, Erattayar  | http://www.ihrd.ac.in/
+2026-09-03 09:20:10,906 | INFO |   C-11763 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:10,906 | INFO |   C-11807 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:10,906 | INFO |   C-11728 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:10,906 | INFO |   C-11732 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:10,906 | INFO |   C-11806 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:10,906 | INFO |   C-11727 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:10,906 | INFO |   C-11809 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:10,906 | INFO |   C-11785 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:10,907 | INFO |   C-11734 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:10,907 | INFO |   C-11747 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:10,905 | INFO |   C-11802 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:10,907 | INFO |   C-11830 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:10,906 | INFO | START C-11827 | Pushpagiri Institute of Medical Sciences and Research Centre | http://www.pushpagiri.edu.in/
+2026-09-03 09:20:10,908 | INFO |   C-11740 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:10,908 | INFO |   C-11832 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:10,908 | INFO |   C-11812 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:10,908 | INFO |   C-11824 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:10,909 | INFO |   C-11827 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:10,927 | ERROR | [C-11755] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:10,933 | ERROR | [C-11784] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:10,935 | ERROR | [C-11763] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:10,937 | ERROR | [C-11740] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:10,938 | ERROR | [C-11812] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:10,939 | ERROR | [C-11806] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:10,940 | ERROR | [C-11827] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:10,940 | ERROR | [C-11828] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:10,956 | ERROR | [C-11832] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:11,002 | ERROR | [C-11817] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:11,326 | INFO |   C-11824 ... tried 3 links (loaded 2 pages, 0s)
+2026-09-03 09:20:11,489 | INFO |   C-11728 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:20:11,500 | INFO |   C-11792 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:20:11,508 | ERROR | [C-11807] FAILED: Site down or unreachable: RemoteProtocolError: Server disconnected without sending a response.
+2026-09-03 09:20:11,535 | INFO |   C-11726 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:20:11,559 | INFO |   C-11748 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:20:11,938 | INFO |   C-11809 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:20:12,050 | INFO |   C-11726 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:20:12,143 | ERROR | [C-11830] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:12,272 | INFO |   C-11728 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:20:12,320 | INFO |   C-11792 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:20:12,398 | INFO |   C-11824 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:20:12,537 | INFO |   C-11748 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:20:12,557 | INFO |   C-11787 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:20:12,602 | INFO |   C-11747 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:20:12,709 | INFO |   C-11726 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:20:12,858 | INFO |   C-11785 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:20:12,915 | INFO |   C-11728 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:20:13,007 | INFO |   C-11809 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:20:13,051 | INFO |   C-11792 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:20:13,243 | INFO |   C-11748 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:20:13,323 | INFO |   C-11824 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:20:13,356 | INFO |   C-11802 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:20:13,436 | INFO |   C-11726 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:20:13,572 | INFO |   C-11792 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:20:13,740 | INFO |   C-11728 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:20:13,759 | INFO |   C-11734 ... tried 3 links (loaded 2 pages, 3s)
+2026-09-03 09:20:13,939 | INFO |   C-11809 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:20:13,968 | INFO |   C-11726 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 09:20:13,975 | INFO |   C-11747 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 09:20:14,054 | INFO |   C-11824 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:20:14,072 | INFO |   C-11727 ... tried 3 links (loaded 2 pages, 3s)
+2026-09-03 09:20:14,072 | INFO |   C-11732 ... tried 3 links (loaded 2 pages, 3s)
+2026-09-03 09:20:14,097 | INFO | [C-11726] Mount Zion College of Engineering | pages=15 emails=0
+2026-09-03 09:20:14,152 | INFO |   C-11748 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:20:14,168 | INFO |   C-11787 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 09:20:14,358 | INFO |   C-11792 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 09:20:14,534 | INFO |   C-11728 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:20:14,597 | INFO | [C-11792] Sidhi Sadan Lourdes College of Nursing, Chembumukku.Thrikkakara P.O.,  | pages=15 emails=0
+2026-09-03 09:20:14,640 | INFO |   C-11748 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:20:14,693 | INFO |   C-11785 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 09:20:14,765 | INFO |   C-11809 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 09:20:14,820 | INFO | [C-11728] College of Applied Sciences, Anchanadu, Marayoor, Idukki | pages=15 emails=0
+2026-09-03 09:20:14,854 | INFO | [C-11748] Sahodaran Ayyappan Memorial College of Education, Poothotta- 682 307 | pages=15 emails=0
+2026-09-03 09:20:14,943 | INFO |   C-11824 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:20:15,218 | INFO |   C-11747 ... tried 9 links (loaded 8 pages, 4s)
+2026-09-03 09:20:15,247 | INFO | [C-11824] College of Applied Science IHRD, Madathil Arcade, Erattayar Road, Katt | pages=15 emails=0
+2026-09-03 09:20:15,327 | INFO |   C-11787 ... tried 9 links (loaded 8 pages, 4s)
+2026-09-03 09:20:15,745 | INFO |   C-11802 ... tried 6 links (loaded 5 pages, 5s)
+2026-09-03 09:20:15,802 | INFO |   C-11809 ... tried 15 links (loaded 14 pages, 5s)
+2026-09-03 09:20:15,906 | INFO |   C-11734 ... tried 6 links (loaded 5 pages, 5s)
+2026-09-03 09:20:16,182 | INFO | [C-11809] Seth Ram Bahadur Singh Gujarathi College, Gujarathi Road, Kochi - 682  | pages=15 emails=2
+2026-09-03 09:20:16,265 | INFO |   C-11785 ... tried 9 links (loaded 8 pages, 5s)
+2026-09-03 09:20:16,627 | INFO |   C-11747 ... tried 12 links (loaded 11 pages, 6s)
+2026-09-03 09:20:16,694 | INFO |   C-11727 ... tried 6 links (loaded 5 pages, 6s)
+2026-09-03 09:20:16,987 | INFO |   C-11787 ... tried 12 links (loaded 11 pages, 6s)
+2026-09-03 09:20:17,016 | INFO |   C-11732 ... tried 6 links (loaded 5 pages, 6s)
+2026-09-03 09:20:17,653 | INFO |   C-11785 ... tried 12 links (loaded 11 pages, 7s)
+2026-09-03 09:20:17,797 | INFO |   C-11802 ... tried 9 links (loaded 8 pages, 7s)
+2026-09-03 09:20:17,905 | INFO |   C-11747 ... tried 15 links (loaded 14 pages, 7s)
+2026-09-03 09:20:18,110 | INFO |   C-11734 ... tried 9 links (loaded 8 pages, 7s)
+2026-09-03 09:20:18,252 | INFO | [C-11747] Gurudeva Institute of Science and Technology, Vennimala, Payappady P.O | pages=15 emails=0
+2026-09-03 09:20:18,711 | INFO |   C-11787 ... tried 15 links (loaded 14 pages, 8s)
+2026-09-03 09:20:18,876 | INFO |   C-11727 ... tried 9 links (loaded 7 pages, 8s)
+2026-09-03 09:20:19,100 | INFO |   C-11785 ... tried 15 links (loaded 14 pages, 8s)
+2026-09-03 09:20:19,414 | INFO | [C-11787] Chinmaya College of Arts, Commerce and Science, Layam Road, Tripunithu | pages=15 emails=0
+2026-09-03 09:20:19,522 | INFO | [C-11785] Govt. Law College, Ernakulam 682 011 | pages=15 emails=0
+2026-09-03 09:20:19,922 | INFO |   C-11732 ... tried 9 links (loaded 8 pages, 9s)
+2026-09-03 09:20:20,089 | INFO |   C-11802 ... tried 12 links (loaded 11 pages, 9s)
+2026-09-03 09:20:20,602 | INFO |   C-11734 ... tried 12 links (loaded 11 pages, 10s)
+2026-09-03 09:20:21,034 | INFO |   C-11727 ... tried 12 links (loaded 9 pages, 10s)
+2026-09-03 09:20:22,315 | INFO |   C-11802 ... tried 15 links (loaded 14 pages, 11s)
+2026-09-03 09:20:22,799 | INFO |   C-11732 ... tried 12 links (loaded 11 pages, 12s)
+2026-09-03 09:20:22,890 | INFO |   C-11734 ... tried 15 links (loaded 14 pages, 12s)
+2026-09-03 09:20:23,019 | INFO | [C-11802] Patriarch Ignatius Zakka -1 Training College, Malecruz, Puthencruz 682 | pages=15 emails=0
+2026-09-03 09:20:23,657 | INFO | [C-11734] Rajiv Gandhi Institute of Technology, Velloor P.O.,Pampady. Kottayam - | pages=15 emails=0
+2026-09-03 09:20:25,826 | INFO |   C-11727 ... tried 15 links (loaded 12 pages, 15s)
+2026-09-03 09:20:25,892 | INFO |   C-11732 ... tried 15 links (loaded 14 pages, 15s)
+2026-09-03 09:20:26,471 | INFO | [C-11727] Nirmala College of Pharmacy, Muvattupuzha - 686 661 | pages=15 emails=1
+2026-09-03 09:20:26,761 | INFO | [C-11732] M. E. S College, Marampally, North Vazhakulam, Aluva- 683 107 | pages=15 emails=0
+2026-09-03 09:20:26,762 | INFO |   EMAIL: srbscollege@yahoo.co.in | name=- | source=https://srbsgujaraticollege.ac.in/
+2026-09-03 09:20:26,763 | INFO |   EMAIL: srbsoffice@gmail.com | name=- | source=https://srbsgujaraticollege.ac.in/
+2026-09-03 09:20:26,763 | INFO |   EMAIL: nip_mvpa@yahoo.co.in | name=- | source=https://nirmalacp.org/
+2026-09-03 09:20:26,763 | INFO |   [Audio] Milestone: 75 colleges processed in this cycle
+2026-09-03 09:20:26,817 | INFO | START C-11837 | Mar Kuriakose Arts & Science College, Koothattukulam, Emakul | http://www.markuriakosecollege.com/
+2026-09-03 09:20:26,817 | INFO |   C-11837 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:26,821 | INFO | START C-11841 | College of Applied Sciences, Konni | http://caskonni.ihrd.ac.in/
+2026-09-03 09:20:26,821 | INFO | START C-43279 | CHRIST COLLEGE OF PHYSICAL EDUCATION, IRINJALAKKUDA | http://www.ccpeijk.in/
+2026-09-03 09:20:26,821 | INFO | START C-11842 | Amal Jyothi College of Engineering, Kanjirappally, Koovapall | http://www.amaljyothi.ac.in/
+2026-09-03 09:20:26,822 | INFO | START C-11835 | College of Applied Sciences, Puthenvelikkara P.O, North Para | http://www.casputhenvelikkara.ihrd.ac.in/
+2026-09-03 09:20:26,822 | INFO |   C-11841 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:26,822 | INFO | START C-43281 | COLLEGE OF APPLIED SCIENCES, KUZHALMANNAM | http://www.caskuzhalmannam.ihrd.ac.in/
+2026-09-03 09:20:26,823 | INFO | START C-33070 | Natyaveda College of Performing Arts,Vattiyurkavu P.O.- Thir | http://www.natyaveda.in/
+2026-09-03 09:20:26,823 | INFO | START C-43296 | MES ARTS AND SCIENCE COLLEGE, AMAYUR, PATTAMBI | http://www.mescollegeptb.com/
+2026-09-03 09:20:26,823 | INFO | START C-43272 | CHERPULASSERY COLLEGE OF SCIENCE & TECHNOLOGY | http://www.ccst.ac.in/
+2026-09-03 09:20:26,824 | INFO |   C-43279 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:26,824 | INFO |   C-11842 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:26,825 | INFO |   C-11835 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:26,825 | INFO | START C-43288 | MH College of Arts and Science Kuttiady | http://www.mhcollege.org/
+2026-09-03 09:20:26,826 | INFO | START C-43283 | IDEALCOLLEGE OF ARTS & SCIENCE, KUTTIADI | http://www.retinstitutions.com/
+2026-09-03 09:20:26,827 | INFO | START C-43304 | NOBLE WOMENS COLLEGE, MANJERI | http://www.noblewomenscollege.edu.in/
+2026-09-03 09:20:26,827 | INFO | START C-43299 | GOVERNMENT MEDICAL COLLEGE, THRISSUR | http://www.mctsr.org/
+2026-09-03 09:20:26,827 | INFO | START C-43305 | COLLEGE OF APPLIED SCIENCES, MALAMPUZHA | http://www.casmalampuzha.ihrd.ac.in/
+2026-09-03 09:20:26,827 | INFO | START C-43271 | MERCY COLLEGE OF TEACHER EDUCATION, EDODI, VADAKARA | http://www.mercybedvatakara.co.in/
+2026-09-03 09:20:26,828 | INFO | START C-43309 | COLLEGE OF APPLIED SCIENCES, AYALUR | http://casayalur.ihrd.ac.in/
+2026-09-03 09:20:26,828 | INFO | START C-43273 | SNEHA COLLEGE OF ARCHITECTURE, GOVINDAPURAM | http://www.snehacollegeofarchitecture.com/
+2026-09-03 09:20:26,828 | INFO | START C-43326 | V.K.H.M.O. COLLEGE OF ARTS & SCIENCE FOR WOMEN, MUKKAM | http://www.vkhmocollege.com/
+2026-09-03 09:20:26,828 | INFO |   C-43281 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:26,829 | INFO | START C-43318 | PRIME COLLEGE OF ENGINEERING FOR WOMEN, KADUMBU | http://www.primecollegeofengineering.com/
+2026-09-03 09:20:26,829 | INFO | START C-43327 | JAMIA NADWIYYA WOMEN'S ARABIC COLLEGE, EDAVANNA | http://www.jamianadwiyya.org/
+2026-09-03 09:20:26,829 | INFO | START C-43324 | SADANAM KUMARAN COLLEGE, MANKARA | http://www.sadanamkumarancollege.com/
+2026-09-03 09:20:26,829 | INFO | START C-43329 | MGM TECHNOLOGICAL CAMPUS, VALANCHERY | http://www.mgmcet.in/
+2026-09-03 09:20:26,829 | INFO | START C-43333 | NATIONAL INSTITUTE OF ELIT, REC, KOZHIKKODE | https://nielit.gov.in/calicut/
+2026-09-03 09:20:26,829 | INFO |   C-33070 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:26,829 | INFO |   C-43296 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:26,830 | INFO | START C-43300 | COLLEGE OF APPLIED SCIENCES, VADAKKANCHERY | http://www.casvdy.ihrd.ac.in/
+2026-09-03 09:20:26,830 | INFO |   C-43272 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:26,830 | INFO | START C-43336 | CPA COLLEGE OF GLOBAL STUDIES, PUNNATHALA, PUTHANATHANI | http://www.cpacollege.ac.in/
+2026-09-03 09:20:26,831 | INFO |   C-43288 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:26,831 | INFO |   C-43283 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:26,831 | INFO |   C-43304 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:26,831 | INFO |   C-43299 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:26,831 | INFO |   C-43305 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:26,831 | INFO |   C-43271 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:26,831 | INFO |   C-43309 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:26,832 | INFO |   C-43273 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:26,832 | INFO |   C-43326 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:26,832 | INFO |   C-43318 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:26,832 | INFO |   C-43327 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:26,832 | INFO |   C-43324 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:26,832 | INFO |   C-43329 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:26,832 | INFO |   C-43333 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:26,832 | INFO |   C-43300 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:26,833 | INFO |   C-43336 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:26,880 | ERROR | [C-11835] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:26,881 | ERROR | [C-43281] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:26,884 | ERROR | [C-43300] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:26,885 | ERROR | [C-43299] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:26,887 | ERROR | [C-43305] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:26,902 | ERROR | [C-43272] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:26,926 | ERROR | [C-43279] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:26,937 | ERROR | [C-43283] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:26,939 | ERROR | [C-43326] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:26,955 | ERROR | [C-43318] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:27,178 | INFO |   C-11841 ... tried 3 links (loaded 2 pages, 0s)
+2026-09-03 09:20:27,454 | INFO |   C-43309 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:20:27,549 | INFO |   C-43273 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:20:27,743 | INFO |   C-43324 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:20:27,774 | INFO |   C-11842 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:20:27,831 | INFO |   C-11841 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:20:28,042 | INFO |   C-43296 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:20:28,146 | INFO |   C-43327 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:20:28,264 | INFO |   C-43324 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:20:28,332 | INFO |   C-43273 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:20:28,355 | INFO |   C-43309 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:20:28,385 | INFO |   C-43271 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:20:28,417 | INFO |   C-43304 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:20:28,429 | INFO |   C-43336 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:20:28,516 | INFO |   C-11842 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:20:28,644 | INFO |   C-11837 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:20:28,693 | INFO |   C-43288 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:20:28,912 | INFO |   C-11841 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:20:29,054 | INFO |   C-43273 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:20:29,068 | INFO |   C-43309 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:20:29,105 | INFO |   C-43336 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:20:29,155 | INFO |   C-43324 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:20:29,264 | INFO |   C-43271 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:20:29,299 | INFO |   C-33070 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:20:29,301 | INFO |   C-43304 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:20:29,313 | INFO |   C-43296 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:20:29,412 | INFO |   C-11837 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 09:20:29,463 | INFO |   C-11842 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:20:29,636 | INFO |   C-43273 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:20:29,677 | INFO |   C-43336 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:20:29,818 | INFO |   C-43327 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 09:20:29,842 | INFO |   C-11841 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:20:29,918 | INFO |   C-43324 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:20:29,983 | INFO |   C-43309 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:20:30,125 | INFO |   C-43273 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 09:20:30,147 | INFO |   C-43271 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:20:30,175 | INFO |   C-43304 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:20:30,202 | INFO |   C-43296 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:20:30,276 | INFO | [C-43273] SNEHA COLLEGE OF ARCHITECTURE, GOVINDAPURAM | pages=15 emails=0
+2026-09-03 09:20:30,276 | INFO |   C-11842 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:20:30,401 | INFO |   C-43336 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 09:20:30,401 | INFO |   C-11837 ... tried 9 links (loaded 8 pages, 4s)
+2026-09-03 09:20:30,428 | INFO |   C-11841 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:20:30,628 | INFO | [C-11841] College of Applied Sciences, Konni | pages=15 emails=0
+2026-09-03 09:20:30,796 | INFO |   C-43324 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:20:30,955 | ERROR | [C-43333] FAILED: Site down or unreachable: ConnectTimeout: timed out
+2026-09-03 09:20:30,977 | INFO |   C-43336 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:20:30,979 | ERROR | [C-43329] FAILED: Site down or unreachable: ReadTimeout: The read operation timed out
+2026-09-03 09:20:30,987 | INFO |   C-11842 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:20:30,988 | INFO | [C-43324] SADANAM KUMARAN COLLEGE, MANKARA | pages=15 emails=0
+2026-09-03 09:20:31,028 | INFO |   C-43271 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 09:20:31,071 | INFO |   C-43309 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:20:31,096 | INFO |   C-11837 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 09:20:31,131 | INFO |   C-43288 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 09:20:31,131 | INFO |   C-43304 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 09:20:31,259 | INFO | [C-43309] COLLEGE OF APPLIED SCIENCES, AYALUR | pages=15 emails=0
+2026-09-03 09:20:31,288 | INFO |   C-43327 ... tried 9 links (loaded 8 pages, 4s)
+2026-09-03 09:20:31,340 | INFO | [C-11842] Amal Jyothi College of Engineering, Kanjirappally, Koovapally PO, Kott | pages=15 emails=0
+2026-09-03 09:20:31,349 | INFO | [C-43336] CPA COLLEGE OF GLOBAL STUDIES, PUNNATHALA, PUTHANATHANI | pages=15 emails=0
+2026-09-03 09:20:31,434 | INFO |   C-43296 ... tried 12 links (loaded 11 pages, 5s)
+2026-09-03 09:20:31,766 | INFO |   C-43271 ... tried 15 links (loaded 14 pages, 5s)
+2026-09-03 09:20:31,933 | INFO |   C-43304 ... tried 15 links (loaded 14 pages, 5s)
+2026-09-03 09:20:31,984 | INFO | [C-43271] MERCY COLLEGE OF TEACHER EDUCATION, EDODI, VADAKARA | pages=15 emails=0
+2026-09-03 09:20:32,053 | INFO |   C-11837 ... tried 15 links (loaded 14 pages, 5s)
+2026-09-03 09:20:32,227 | INFO | [C-43304] NOBLE WOMENS COLLEGE, MANJERI | pages=15 emails=0
+2026-09-03 09:20:32,247 | INFO | [C-11837] Mar Kuriakose Arts & Science College, Koothattukulam, Emakulam-686 662 | pages=15 emails=0
+2026-09-03 09:20:32,513 | INFO |   C-43296 ... tried 15 links (loaded 14 pages, 6s)
+2026-09-03 09:20:32,663 | INFO |   C-43327 ... tried 12 links (loaded 11 pages, 6s)
+2026-09-03 09:20:32,784 | INFO | [C-43296] MES ARTS AND SCIENCE COLLEGE, AMAYUR, PATTAMBI | pages=15 emails=0
+2026-09-03 09:20:32,933 | INFO |   C-33070 ... tried 6 links (loaded 5 pages, 6s)
+2026-09-03 09:20:32,985 | INFO |   C-43288 ... tried 9 links (loaded 8 pages, 6s)
+2026-09-03 09:20:33,840 | INFO |   C-43327 ... tried 15 links (loaded 14 pages, 7s)
+2026-09-03 09:20:34,238 | INFO | [C-43327] JAMIA NADWIYYA WOMEN'S ARABIC COLLEGE, EDAVANNA | pages=15 emails=0
+2026-09-03 09:20:34,922 | INFO |   C-43288 ... tried 12 links (loaded 11 pages, 8s)
+2026-09-03 09:20:36,884 | INFO |   C-33070 ... tried 9 links (loaded 8 pages, 10s)
+2026-09-03 09:20:37,173 | INFO |   C-43288 ... tried 15 links (loaded 14 pages, 10s)
+2026-09-03 09:20:37,734 | INFO | [C-43288] MH College of Arts and Science Kuttiady | pages=15 emails=0
+2026-09-03 09:20:40,367 | INFO |   C-33070 ... tried 12 links (loaded 11 pages, 14s)
+2026-09-03 09:20:45,059 | INFO |   C-33070 ... tried 15 links (loaded 14 pages, 18s)
+2026-09-03 09:20:46,564 | INFO | [C-33070] Natyaveda College of Performing Arts,Vattiyurkavu P.O.- Thiruvanthapur | pages=15 emails=2
+2026-09-03 09:20:46,567 | INFO |   EMAIL: natyaveda.in@gmail.com | name=- | source=https://natyaveda.in/
+2026-09-03 09:20:46,568 | INFO |   EMAIL: bongdalu1.us.com@gmail.com | name=- | source=https://natyaveda.in/
+2026-09-03 09:20:46,568 | INFO |   [Audio] Milestone: 100 colleges processed in this cycle
+2026-09-03 09:20:46,619 | INFO | START C-43338 | COLLEGE OF APPLIED SCIENCES, THAMARASSERY | http://www.casthamarassery.ihrd.ac.in/
+2026-09-03 09:20:46,619 | INFO | START C-43595 | Sree Sankara Vidya Peetom College, Nagaroor, Kilimanoor | http://www.sssvcollegenagaroor.com/
+2026-09-03 09:20:46,620 | INFO |   C-43338 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:46,620 | INFO | START C-43597 | Kerala Law Academy Law College, Thiruvananthapuram | http://keralalawacademy.in/
+2026-09-03 09:20:46,620 | INFO | START C-43605 | T.K.Madhava Memorial College, Nangiarkulangara | http://tkmmc.ac.in/
+2026-09-03 09:20:46,621 | INFO |   C-43595 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:46,622 | INFO |   C-43597 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:46,622 | INFO |   C-43605 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:46,623 | INFO | START C-43594 | K.R.Gouri Amma College of Engineering for Women, Valamangala | http://www.krgce.in/
+2026-09-03 09:20:46,625 | INFO | START C-43604 | Victory College of Teacher Education Centr, Olathanni, Thiru | http://www.vcteolathanni.com/
+2026-09-03 09:20:46,625 | INFO | START C-43602 | Raja Ravi Varma College of Fine Arts, Mavelikkara | http://www.cfamavelikara.com/
+2026-09-03 09:20:46,626 | INFO | START C-43607 | ST.Jacob's Training College, Menamkulam, Kazhakkootom, Thiru | http://www.stjacobsbed.org/
+2026-09-03 09:20:46,626 | INFO | START C-43613 | Valiyam Memorial College of Teacher Education, Edappallycott | http://valiyambedcollege.com/
+2026-09-03 09:20:46,633 | INFO |   C-43613 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:46,629 | INFO | START C-43639 | Heera College of Engineering and Technology, Panavoor, Nedum | http://www.hcet.in/
+2026-09-03 09:20:46,629 | INFO | START C-43628 | Shahul Hameed Memorial Engineering College, Kadakkal, Kollam | http://www.shmec.in/
+2026-09-03 09:20:46,629 | INFO | START C-43622 | Sree Narayana Gurukripa B.Ed College, Pothencode | http://www.sngurukripa.com/
+2026-09-03 09:20:46,629 | INFO |   C-43604 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:46,630 | INFO |   C-43602 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:46,631 | INFO | START C-43625 | G.Karunakaran Memorial Co-operative College of Management, A | http://www.gkmcmt.com/
+2026-09-03 09:20:46,631 | INFO | START C-43619 | Baselios Mathew II College of Engineering, Sasthamcottah, Ko | http://www.bmce.ac.in/
+2026-09-03 09:20:46,631 | INFO | START C-43624 | Govt. Engineering College, Barton Hill, Thiruvananthapuram | http://www.gecbh.ac.in/
+2026-09-03 09:20:46,631 | INFO |   C-43607 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:46,632 | INFO | START C-43663 | Sree Swathi Thirunal College of Music, Thiruvananthapuram | http://sstcmtvpm.ac.in/
+2026-09-03 09:20:46,628 | INFO |   C-43594 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:46,634 | INFO | START C-43668 | KPM B.Ed. College, Cheriyavelinelloor, Kollam | http://www.kpmbedcollege.com/
+2026-09-03 09:20:46,639 | INFO |   C-43668 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:46,635 | INFO | START C-43671 | University College, Thiruvananthapuram | http://www.universitycollege.ac.in/
+2026-09-03 09:20:46,634 | INFO | START C-43693 | Sabarigiri College of Education, Anchal, Kollam | http://www.sabarigiribedcollege.in/
+2026-09-03 09:20:46,637 | INFO |   C-43628 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:46,637 | INFO | START C-43673 | Hindustan College of Engineering, Arippa, Kulathupuzha, Koll | http://www.hcekollam.com/
+2026-09-03 09:20:46,637 | INFO | START C-43692 | Sree Narayana College of Technology, Vadakkevila, Kollam | http://www.snct.ac.in/
+2026-09-03 09:20:46,637 | INFO | START C-43640 | College of Applied Science (IHRD), Adoor | http://www.casadoor.ihrd.ac.in/
+2026-09-03 09:20:46,640 | INFO |   C-43640 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:46,637 | INFO | START C-43695 | K.V.V.S. Institute of Technology, Kaithaparambu, Adoor. | http://www.kvvsit.com/
+2026-09-03 09:20:46,637 | INFO |   C-43622 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:46,638 | INFO | START C-43680 | NSS Training College, Pandalam | http://www.nsstcpdlm.org/
+2026-09-03 09:20:46,638 | INFO |   C-43625 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:46,638 | INFO |   C-43619 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:46,638 | INFO |   C-43624 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:46,639 | INFO |   C-43663 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:46,639 | INFO |   C-43671 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:46,635 | INFO |   C-43639 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:46,639 | INFO |   C-43693 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:46,639 | INFO |   C-43673 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:46,640 | INFO |   C-43692 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:46,637 | INFO | START C-43664 | Govt.Arts and Science College, Ambalappuzha, Alappuzha | http://www.gcambalapuzha.ac.in/
+2026-09-03 09:20:46,640 | INFO |   C-43695 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:46,640 | INFO |   C-43680 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:46,642 | INFO |   C-43664 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:20:46,644 | ERROR | [C-43338] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:46,662 | ERROR | [C-43628] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:46,663 | ERROR | [C-43607] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:46,663 | ERROR | [C-43640] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:46,666 | ERROR | [C-43693] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:46,720 | ERROR | [C-43595] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:46,737 | ERROR | [C-43625] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:46,753 | ERROR | [C-43622] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:46,754 | ERROR | [C-43602] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:46,756 | ERROR | [C-43604] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:46,757 | ERROR | [C-43673] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:46,848 | ERROR | [C-43695] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:20:47,284 | INFO |   C-43639 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:20:47,663 | INFO |   C-43619 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:20:47,947 | INFO |   C-43605 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:20:47,952 | INFO |   C-43639 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:20:48,048 | INFO |   C-43680 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:20:48,093 | INFO |   C-43671 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:20:48,450 | INFO |   C-43619 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:20:48,642 | INFO |   C-43594 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:20:48,715 | INFO |   C-43680 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:20:48,768 | INFO |   C-43624 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:20:48,932 | INFO |   C-43605 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:20:48,982 | INFO |   C-43597 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:20:49,014 | INFO |   C-43671 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:20:49,043 | INFO |   C-43639 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:20:49,184 | INFO |   C-43619 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:20:49,351 | INFO |   C-43680 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:20:49,360 | INFO |   C-43664 ... tried 3 links (loaded 2 pages, 3s)
+2026-09-03 09:20:49,616 | INFO |   C-43671 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:20:49,651 | INFO |   C-43639 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:20:49,759 | INFO |   C-43619 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:20:49,948 | INFO |   C-43680 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:20:50,021 | INFO |   C-43597 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 09:20:50,120 | INFO |   C-43594 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 09:20:50,242 | INFO |   C-43605 ... tried 9 links (loaded 8 pages, 4s)
+2026-09-03 09:20:50,286 | INFO |   C-43671 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 09:20:50,298 | INFO |   C-43624 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 09:20:50,321 | INFO |   C-43664 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 09:20:50,514 | INFO |   C-43639 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:20:50,602 | INFO |   C-43619 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:20:50,700 | INFO | [C-43639] Heera College of Engineering and Technology, Panavoor, Nedumangad | pages=15 emails=0
+2026-09-03 09:20:50,736 | INFO |   C-43671 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:20:50,768 | INFO | [C-43619] Baselios Mathew II College of Engineering, Sasthamcottah, Kollam | pages=15 emails=0
+2026-09-03 09:20:50,788 | INFO |   C-43680 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:20:50,806 | ERROR | [C-43663] FAILED: Site down or unreachable: ReadTimeout: timed out
+2026-09-03 09:20:51,061 | INFO | [C-43671] University College, Thiruvananthapuram | pages=15 emails=0
+2026-09-03 09:20:51,078 | INFO | [C-43680] NSS Training College, Pandalam | pages=15 emails=0
+2026-09-03 09:20:51,253 | INFO |   C-43664 ... tried 9 links (loaded 8 pages, 5s)
+2026-09-03 09:20:51,277 | INFO |   C-43597 ... tried 9 links (loaded 8 pages, 5s)
+2026-09-03 09:20:51,292 | INFO |   C-43605 ... tried 12 links (loaded 11 pages, 5s)
+2026-09-03 09:20:51,298 | INFO |   C-43594 ... tried 9 links (loaded 8 pages, 5s)
+2026-09-03 09:20:51,517 | INFO |   C-43624 ... tried 9 links (loaded 8 pages, 5s)
+2026-09-03 09:20:51,820 | ERROR | [C-43613] FAILED: Site down or unreachable: ReadTimeout: The read operation timed out
+2026-09-03 09:20:52,006 | INFO |   C-43664 ... tried 12 links (loaded 11 pages, 5s)
+2026-09-03 09:20:52,395 | INFO |   C-43597 ... tried 12 links (loaded 11 pages, 6s)
+2026-09-03 09:20:52,544 | INFO |   C-43692 ... tried 3 links (loaded 2 pages, 6s)
+2026-09-03 09:20:52,590 | INFO |   C-43594 ... tried 12 links (loaded 11 pages, 6s)
+2026-09-03 09:20:52,679 | INFO |   C-43664 ... tried 15 links (loaded 14 pages, 6s)
+2026-09-03 09:20:52,763 | INFO |   C-43605 ... tried 15 links (loaded 14 pages, 6s)
+2026-09-03 09:20:52,875 | INFO |   C-43624 ... tried 12 links (loaded 11 pages, 6s)
+2026-09-03 09:20:53,077 | INFO | [C-43664] Govt.Arts and Science College, Ambalappuzha, Alappuzha | pages=15 emails=1
+2026-09-03 09:20:53,259 | INFO |   C-43597 ... tried 15 links (loaded 14 pages, 7s)
+2026-09-03 09:20:53,366 | INFO | [C-43605] T.K.Madhava Memorial College, Nangiarkulangara | pages=15 emails=0
+2026-09-03 09:20:53,470 | INFO | [C-43597] Kerala Law Academy Law College, Thiruvananthapuram | pages=15 emails=0
+2026-09-03 09:20:53,867 | INFO |   C-43594 ... tried 15 links (loaded 14 pages, 7s)
+2026-09-03 09:20:54,042 | INFO |   C-43624 ... tried 15 links (loaded 14 pages, 7s)
+2026-09-03 09:20:54,354 | INFO | [C-43594] K.R.Gouri Amma College of Engineering for Women, Valamangalam South P. | pages=15 emails=0
+2026-09-03 09:20:54,571 | INFO | [C-43624] Govt. Engineering College, Barton Hill, Thiruvananthapuram | pages=15 emails=0
+2026-09-03 09:20:55,689 | INFO |   C-43668 ... tried 3 links (loaded 2 pages, 9s)
+2026-09-03 09:20:56,506 | INFO |   C-43692 ... tried 6 links (loaded 5 pages, 10s)
+2026-09-03 09:20:58,958 | INFO |   C-43692 ... tried 9 links (loaded 8 pages, 12s)
+2026-09-03 09:20:59,565 | INFO |   C-43668 ... tried 6 links (loaded 5 pages, 13s)
+2026-09-03 09:21:01,618 | INFO |   C-43692 ... tried 12 links (loaded 11 pages, 15s)
+2026-09-03 09:21:04,082 | INFO |   C-43668 ... tried 9 links (loaded 8 pages, 17s)
+2026-09-03 09:21:04,775 | INFO |   C-43692 ... tried 15 links (loaded 14 pages, 18s)
+2026-09-03 09:21:05,943 | INFO | [C-43692] Sree Narayana College of Technology, Vadakkevila, Kollam | pages=15 emails=0
+2026-09-03 09:21:07,661 | INFO |   C-43668 ... tried 12 links (loaded 11 pages, 21s)
+2026-09-03 09:21:11,674 | INFO |   C-43668 ... tried 15 links (loaded 14 pages, 25s)
+2026-09-03 09:21:12,318 | INFO | [C-43668] KPM B.Ed. College, Cheriyavelinelloor, Kollam | pages=15 emails=0
+2026-09-03 09:21:12,319 | INFO |   EMAIL: ambalapuzhagc@gmail.com | name=- | source=http://gcambalapuzha.ac.in/
+2026-09-03 09:21:12,320 | INFO |   [Audio] Milestone: 125 colleges processed in this cycle
+2026-09-03 09:21:12,370 | INFO | START C-43701 | College of Applied Sciences, Dhanuvachapuram, Parassala | http://www.casdvpm.ihrd.ac.in/
+2026-09-03 09:21:12,371 | INFO |   C-43701 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:12,372 | INFO | START C-43719 | Millath College of Teacher Education, Sooranad P.O., Kollam | http://www.millathcollege.org/
+2026-09-03 09:21:12,373 | INFO |   C-43719 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:12,373 | INFO | START C-43716 | MAET  Training College, Nettayam, Thiruvananthapuram | http://www.maet-trainingcollege.com/
+2026-09-03 09:21:12,373 | INFO | START C-43722 | KTCT College of Teacher Education, Kaduvayil, Thottakkadu, K | http://www.ktctcte.com/
+2026-09-03 09:21:12,373 | INFO | START C-43703 | Mar Baselios Institute of Technology, Anchal, P.O. Kollam. | http://www.mbit.ac.in/
+2026-09-03 09:21:12,374 | INFO |   C-43716 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:12,375 | INFO | START C-43714 | NSS College, Nilamel | http://www.nsscnilamel.org/
+2026-09-03 09:21:12,375 | INFO |   C-43722 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:12,375 | INFO | START C-43727 | NSS College, Cherthala, Alappuzha | http://www.nsscollegecherthala.ac.in/
+2026-09-03 09:21:12,375 | INFO | START C-43721 | Govt.Sanskrit College, Thiruvananthapuram | http://gsctvpm.ac.in/
+2026-09-03 09:21:12,376 | INFO |   C-43703 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:12,377 | INFO | START C-43730 | Badhariya B.Ed Training College, Velichikkala, Kollam | http://www.badhiriyaedu.in/
+2026-09-03 09:21:12,378 | INFO | START C-43769 | Oriental College of Hotel Management & Culinary Arts, Vythir | http://www.orientalschool.com/
+2026-09-03 09:21:12,378 | INFO |   C-43714 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:12,378 | INFO | START C-43751 | Govt.College of Teacher Education, Thycaud, Thiruvananthapur | http://www.gctetvm.com/
+2026-09-03 09:21:12,378 | INFO | START C-43763 | Govt.College, Nedumangad | http://www.gcn.ac.in/
+2026-09-03 09:21:12,378 | INFO | START C-43729 | Sri Vidyadhiraja Model College of Teacher Education, Kundara | http://www.srividyadhiraja.mcte.ac.in/
+2026-09-03 09:21:12,382 | INFO |   C-43729 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:12,378 | INFO | START C-43754 | Younus College of Engineering and Technology, Vadakkevila, K | http://www.ycet.ac.in/
+2026-09-03 09:21:12,379 | INFO |   C-43727 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:12,380 | INFO | START C-43772 | Mahatma College of Education, Pandikot, Nileswar, Kasaragod | http://www.mahatmaeducation.org/
+2026-09-03 09:21:12,380 | INFO |   C-43721 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:12,380 | INFO | START C-43767 | Mar Ivanios College (Autonomous), Thiruvananthapuram | http://mic.ac.in / marivanioscollege.ac.in
+2026-09-03 09:21:12,383 | INFO |   C-43767 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:12,381 | INFO |   C-43730 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:12,381 | INFO | START C-43737 | KNM Govt. Arts and Science College, Kanjiramkulam | http://www.kanjiramkulamcollege.in/
+2026-09-03 09:21:12,381 | INFO | START C-43768 | Oriental School of Hotel Management, Valley View, Lakkidi | http://www.orientalschool.com/
+2026-09-03 09:21:12,384 | INFO |   C-43768 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:12,381 | INFO | START C-43765 | UKF College of Engineering and Technology, Parippally, Kolla | http://www.ukfcet.ac.in/
+2026-09-03 09:21:12,381 | INFO | START C-43752 | KNM B.Ed College, Mavila, Thiruvananthapuram | http://www.knmbedcollege.com/
+2026-09-03 09:21:12,382 | INFO | START C-43775 | College of Applied Science- Neruvambram-Payyanur | http://caspayyannur.ihrd.ac.in/
+2026-09-03 09:21:12,382 | INFO | START C-43776 | Govt. Brennen College of Teacher Education, Thalassery | http://www.gbctethalassery.ac.in/
+2026-09-03 09:21:12,382 | INFO |   C-43751 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:12,382 | INFO |   C-43763 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:12,382 | INFO | START C-43777 | College of Applied Science , Pinarayi, Kannur | http://caspinarayi.ihrd.ac.in/
+2026-09-03 09:21:12,379 | INFO | START C-43758 | St.John's College, Anchal | http://www.stjohns.ac.in/
+2026-09-03 09:21:12,382 | INFO |   C-43754 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:12,383 | INFO |   C-43772 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:12,381 | INFO | START C-43761 | LBS Institute of Technology for Women, Poojappura, Thiruvana | http://www.lbsitw.ac.in/
+2026-09-03 09:21:12,384 | INFO |   C-43737 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:12,381 | INFO |   C-43769 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:12,384 | INFO |   C-43765 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:12,384 | INFO |   C-43752 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:12,384 | INFO |   C-43775 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:12,384 | INFO |   C-43776 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:12,385 | INFO |   C-43777 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:12,385 | INFO |   C-43758 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:12,386 | INFO |   C-43761 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:12,391 | ERROR | [C-43701] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:12,417 | ERROR | [C-43772] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:12,418 | ERROR | [C-43703] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:12,447 | ERROR | [C-43729] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:12,463 | ERROR | [C-43751] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:12,515 | ERROR | [C-43716] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:12,522 | ERROR | [C-43767] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:12,788 | ERROR | [C-43752] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:12,986 | INFO |   C-43777 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:21:12,992 | INFO |   C-43730 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:21:13,230 | INFO |   C-43754 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:21:13,237 | INFO |   C-43775 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:21:13,391 | INFO |   C-43769 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:21:13,452 | INFO |   C-43765 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:21:13,453 | INFO |   C-43730 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:21:13,465 | INFO |   C-43768 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:21:13,597 | INFO |   C-43763 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:21:13,951 | INFO |   C-43722 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:21:14,001 | INFO |   C-43777 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:21:14,018 | INFO |   C-43775 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:21:14,024 | INFO |   C-43730 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:21:14,046 | INFO |   C-43727 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:21:14,085 | INFO |   C-43754 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:21:14,164 | INFO |   C-43769 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:21:14,225 | INFO |   C-43761 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:21:14,332 | INFO |   C-43765 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:21:14,346 | INFO |   C-43763 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:21:14,459 | INFO |   C-43768 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:21:14,688 | INFO |   C-43777 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:21:14,721 | INFO |   C-43730 ... tried 12 links (loaded 11 pages, 2s)
+2026-09-03 09:21:14,778 | INFO |   C-43714 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:21:14,865 | INFO |   C-43719 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:21:14,971 | INFO |   C-43727 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 09:21:14,972 | INFO |   C-43763 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:21:15,103 | INFO |   C-43775 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:21:15,129 | INFO |   C-43754 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:21:15,257 | INFO |   C-43722 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 09:21:15,328 | INFO |   C-43765 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:21:15,385 | INFO |   C-43777 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:21:15,391 | INFO |   C-43730 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 09:21:15,544 | INFO |   C-43769 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:21:15,568 | INFO | [C-43730] Badhariya B.Ed Training College, Velichikkala, Kollam | pages=15 emails=0
+2026-09-03 09:21:15,602 | INFO |   C-43763 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:21:15,667 | INFO |   C-43768 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:21:15,745 | INFO |   C-43758 ... tried 3 links (loaded 2 pages, 3s)
+2026-09-03 09:21:15,750 | INFO |   C-43761 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 09:21:15,916 | INFO |   C-43727 ... tried 9 links (loaded 8 pages, 4s)
+2026-09-03 09:21:16,042 | INFO |   C-43754 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 09:21:16,045 | INFO |   C-43775 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 09:21:16,169 | INFO |   C-43765 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 09:21:16,240 | INFO |   C-43777 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:21:16,461 | INFO | [C-43777] College of Applied Science , Pinarayi, Kannur | pages=15 emails=0
+2026-09-03 09:21:16,508 | INFO |   C-43763 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:21:16,509 | ERROR | [C-43737] FAILED: Site down or unreachable: ConnectTimeout: timed out
+2026-09-03 09:21:16,560 | ERROR | [C-43776] FAILED: Site down or unreachable: ReadTimeout: timed out
+2026-09-03 09:21:16,562 | ERROR | [C-43721] FAILED: Site down or unreachable: ReadTimeout: timed out
+2026-09-03 09:21:16,630 | INFO | [C-43763] Govt.College, Nedumangad | pages=15 emails=0
+2026-09-03 09:21:16,711 | INFO |   C-43769 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 09:21:16,764 | INFO |   C-43722 ... tried 9 links (loaded 8 pages, 4s)
+2026-09-03 09:21:16,772 | INFO |   C-43727 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 09:21:16,781 | INFO |   C-43754 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:21:16,800 | INFO |   C-43714 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 09:21:16,897 | INFO |   C-43768 ... tried 12 links (loaded 11 pages, 5s)
+2026-09-03 09:21:16,964 | INFO |   C-43765 ... tried 15 links (loaded 14 pages, 5s)
+2026-09-03 09:21:16,996 | INFO |   C-43775 ... tried 15 links (loaded 14 pages, 5s)
+2026-09-03 09:21:16,998 | INFO | [C-43754] Younus College of Engineering and Technology, Vadakkevila, Kollam | pages=15 emails=0
+2026-09-03 09:21:17,157 | INFO | [C-43765] UKF College of Engineering and Technology, Parippally, Kollam | pages=15 emails=0
+2026-09-03 09:21:17,221 | INFO |   C-43719 ... tried 6 links (loaded 5 pages, 5s)
+2026-09-03 09:21:17,338 | INFO | [C-43775] College of Applied Science- Neruvambram-Payyanur | pages=15 emails=0
+2026-09-03 09:21:17,370 | INFO |   C-43727 ... tried 15 links (loaded 14 pages, 5s)
+2026-09-03 09:21:17,524 | INFO |   C-43761 ... tried 9 links (loaded 8 pages, 5s)
+2026-09-03 09:21:17,620 | INFO | [C-43727] NSS College, Cherthala, Alappuzha | pages=15 emails=0
+2026-09-03 09:21:17,819 | INFO |   C-43769 ... tried 15 links (loaded 14 pages, 5s)
+2026-09-03 09:21:17,891 | INFO |   C-43758 ... tried 6 links (loaded 5 pages, 6s)
+2026-09-03 09:21:17,914 | INFO |   C-43768 ... tried 15 links (loaded 14 pages, 6s)
+2026-09-03 09:21:18,178 | INFO | [C-43768] Oriental School of Hotel Management, Valley View, Lakkidi | pages=15 emails=0
+2026-09-03 09:21:18,245 | INFO | [C-43769] Oriental College of Hotel Management & Culinary Arts, Vythiri | pages=15 emails=0
+2026-09-03 09:21:18,429 | INFO |   C-43722 ... tried 12 links (loaded 11 pages, 6s)
+2026-09-03 09:21:18,767 | INFO |   C-43714 ... tried 9 links (loaded 8 pages, 6s)
+2026-09-03 09:21:18,968 | INFO |   C-43761 ... tried 12 links (loaded 11 pages, 7s)
+2026-09-03 09:21:19,787 | INFO |   C-43719 ... tried 9 links (loaded 8 pages, 7s)
+2026-09-03 09:21:19,810 | INFO |   C-43758 ... tried 9 links (loaded 8 pages, 7s)
+2026-09-03 09:21:19,930 | INFO |   C-43722 ... tried 15 links (loaded 14 pages, 8s)
+2026-09-03 09:21:20,405 | INFO | [C-43722] KTCT College of Teacher Education, Kaduvayil, Thottakkadu, Kallambalam | pages=15 emails=0
+2026-09-03 09:21:20,602 | INFO |   C-43761 ... tried 15 links (loaded 14 pages, 8s)
+2026-09-03 09:21:20,954 | INFO |   C-43714 ... tried 12 links (loaded 11 pages, 9s)
+2026-09-03 09:21:21,104 | INFO | [C-43761] LBS Institute of Technology for Women, Poojappura, Thiruvananthapuram | pages=15 emails=0
+2026-09-03 09:21:22,530 | INFO |   C-43719 ... tried 12 links (loaded 11 pages, 10s)
+2026-09-03 09:21:23,084 | INFO |   C-43714 ... tried 15 links (loaded 14 pages, 11s)
+2026-09-03 09:21:23,648 | INFO |   C-43758 ... tried 12 links (loaded 11 pages, 11s)
+2026-09-03 09:21:23,742 | INFO | [C-43714] NSS College, Nilamel | pages=15 emails=0
+2026-09-03 09:21:25,242 | INFO |   C-43719 ... tried 15 links (loaded 14 pages, 13s)
+2026-09-03 09:21:26,002 | INFO | [C-43719] Millath College of Teacher Education, Sooranad P.O., Kollam | pages=15 emails=0
+2026-09-03 09:21:26,128 | INFO |   C-43758 ... tried 15 links (loaded 14 pages, 14s)
+2026-09-03 09:21:27,018 | INFO | [C-43758] St.John's College, Anchal | pages=15 emails=0
+2026-09-03 09:21:27,019 | INFO |   [Audio] Milestone: 150 colleges processed in this cycle
+2026-09-03 09:21:27,066 | INFO | START C-43785 | Mary Matha Arts & Science College, P.O. Vemom, Mananthavady, | http://www.marymathacollege.org/
+2026-09-03 09:21:27,066 | INFO |   C-43785 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:27,068 | INFO | START C-43780 | Mahatma Gandhi Arts & Science College, Chendayad-PO | http://www.mgascchendayad.org/
+2026-09-03 09:21:27,069 | INFO |   C-43780 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:27,072 | INFO | START C-43779 | Pariyaram Dental College, A.C.M.E. , Pariyaram, Kannur | http://www.mcpariyaram.com/
+2026-09-03 09:21:27,074 | INFO |   C-43779 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:27,075 | INFO | START C-43804 | Deva Matha Arts & Science College , Paisakari | http://www.devamathacollege.ac.in/
+2026-09-03 09:21:27,075 | INFO | START C-43788 | Wadihuda Institute of Research and Advanced Studies, Vilayan | http://www.wiras.ac.in/
+2026-09-03 09:21:27,075 | INFO | START C-43792 | EMS Memorial College of Applied Science , Vallithode, Iritty | http://casiritty.ihrd.ac.in/
+2026-09-03 09:21:27,076 | INFO |   C-43804 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:27,076 | INFO | START C-43813 | Don Bosco College, Angadikadavu, Kannur | http://www.dbc.ac.in/
+2026-09-03 09:21:27,077 | INFO | START C-43793 | Crescent  College of Pharmaceutical Sciences, Madaipara, Pay | http://ccops.edu.in/
+2026-09-03 09:21:27,077 | INFO | START C-43803 | College of Pharmaceutical Sciences Kannur | http://www.mcpariyaram.com/
+2026-09-03 09:21:27,077 | INFO | START C-43787 | Model College, Madikkai, Neeleshwaram , Kasaragod | http://www.ihrd.ac.in/
+2026-09-03 09:21:27,078 | INFO |   C-43788 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:27,078 | INFO | START C-43820 | Mary Matha Arts & Science College Alakode | http://www.marymathacollege.in/
+2026-09-03 09:21:27,083 | INFO |   C-43820 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:27,079 | INFO | START C-43806 | Nehru Arts & Science College, P.O. Padanekat, Kanhangad, Kas | http://www.nasc.ac.in/
+2026-09-03 09:21:27,079 | INFO |   C-43792 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:27,080 | INFO |   C-43813 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:27,081 | INFO | START C-43815 | Government Medical College Kannur | http://www.mcpariyaram.com/
+2026-09-03 09:21:27,081 | INFO | START C-43814 | MECF College of Teacher Education, Peringathur, Kannur | http://www.mecfcte.org/
+2026-09-03 09:21:27,081 | INFO |   C-43793 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:27,082 | INFO |   C-43803 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:27,082 | INFO | START C-43850 | Morazha Co-operative Arts & Science College, Morazha P.O. ,  | http://www.morazhacoopcollege.ac.in/
+2026-09-03 09:21:27,082 | INFO | START C-43852 | Sa-Adiya Arabic College, Deli, P.O. Kalanad, Kasaragod | http://www.saadiya.org/
+2026-09-03 09:21:27,082 | INFO | START C-43834 | North Malabar Institute of Technology , Nelliadukam, P.O Par | http://www.nmitkerala.ac.in/
+2026-09-03 09:21:27,082 | INFO |   C-43787 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:27,082 | INFO | START C-43837 | Govt. College, Mananthavady, P.O. Nalloornad, Mananthavady,  | http://www.gcmananthavady.ac.in/
+2026-09-03 09:21:27,084 | INFO |   C-43806 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:27,078 | INFO | START C-43794 | College of Applied Science, P.O. Pettikundu (Cheemeni), Via  | http://www.cascheemeni.ihrd.ac.in/
+2026-09-03 09:21:27,084 | INFO | START C-43832 | Orphanage Arabic College Kanhangad , Kottachery, P.O.Kanhang | http://www.yatheemkhana.com/
+2026-09-03 09:21:27,084 | INFO | START C-43829 | Gurudev Arts & Science College, Mathil-PO,Mathil | http://www.gurudev.ac.in/
+2026-09-03 09:21:27,084 | INFO | START C-43848 | Jaybees Training College of B. Ed., Kuttoor, P.O. Mathamanga | http://www.jaybees.in/
+2026-09-03 09:21:27,085 | INFO | START C-43843 | Sree Narayana College, Kannur | http://www.sncollgekannur.ac.in/
+2026-09-03 09:21:27,085 | INFO |   C-43815 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:27,085 | INFO | START C-43840 | College of Nursing, ACME, Pariyaram, Kannur | http://www.mcpariyaram.com/
+2026-09-03 09:21:27,085 | INFO |   C-43814 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:27,085 | INFO | START C-43845 | P.K.K.M. College of Applied Science, Mananthavady | http://casmananthavady.ihrd.ac.in/
+2026-09-03 09:21:27,086 | INFO |   C-43850 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:27,086 | INFO |   C-43852 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:27,086 | INFO |   C-43834 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:27,086 | INFO |   C-43837 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:27,087 | INFO |   C-43794 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:27,087 | INFO |   C-43832 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:27,087 | INFO |   C-43829 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:27,087 | INFO |   C-43848 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:27,087 | INFO |   C-43843 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:27,087 | INFO |   C-43840 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:27,087 | INFO |   C-43845 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:27,092 | ERROR | [C-43780] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:27,127 | ERROR | [C-43850] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:27,127 | ERROR | [C-43834] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:27,127 | ERROR | [C-43843] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:27,128 | ERROR | [C-43813] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:27,128 | ERROR | [C-43852] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:27,128 | ERROR | [C-43845] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:27,129 | ERROR | [C-43829] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:27,130 | ERROR | [C-43794] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:27,171 | ERROR | [C-43832] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:27,547 | INFO |   C-43792 ... tried 3 links (loaded 2 pages, 0s)
+2026-09-03 09:21:27,635 | INFO |   C-43787 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:21:27,665 | INFO |   C-43804 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:21:27,785 | INFO |   C-43785 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:21:27,869 | INFO |   C-43788 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:21:27,914 | INFO |   C-43814 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:21:27,993 | INFO |   C-43806 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:21:28,275 | INFO |   C-43792 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:21:28,382 | INFO |   C-43804 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:21:28,425 | INFO |   C-43787 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:21:28,431 | INFO |   C-43806 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:21:28,447 | INFO |   C-43785 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:21:28,525 | INFO |   C-43820 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:21:28,587 | INFO |   C-43837 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:21:28,614 | INFO |   C-43803 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:21:28,628 | INFO |   C-43814 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:21:28,660 | INFO |   C-43840 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:21:28,713 | INFO |   C-43815 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:21:28,798 | INFO |   C-43779 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:21:28,841 | INFO |   C-43788 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:21:28,992 | INFO |   C-43792 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:21:29,123 | INFO |   C-43785 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:21:29,166 | INFO |   C-43804 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:21:29,209 | INFO |   C-43848 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:21:29,289 | INFO |   C-43806 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:21:29,434 | INFO |   C-43788 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:21:29,443 | INFO |   C-43787 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:21:29,481 | INFO |   C-43837 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:21:29,497 | INFO |   C-43820 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:21:29,540 | INFO |   C-43814 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:21:29,747 | INFO |   C-43804 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:21:29,774 | INFO |   C-43792 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:21:29,815 | INFO |   C-43785 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:21:29,947 | INFO |   C-43788 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:21:29,999 | INFO |   C-43815 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 09:21:30,089 | INFO |   C-43840 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 09:21:30,145 | INFO |   C-43803 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 09:21:30,205 | INFO |   C-43806 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:21:30,297 | INFO |   C-43787 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:21:30,304 | INFO |   C-43779 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 09:21:30,306 | INFO |   C-43785 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 09:21:30,352 | INFO |   C-43837 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:21:30,402 | INFO |   C-43804 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 09:21:30,430 | INFO |   C-43820 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:21:30,534 | INFO |   C-43788 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 09:21:30,583 | INFO |   C-43848 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 09:21:30,668 | INFO | [C-43785] Mary Matha Arts & Science College, P.O. Vemom, Mananthavady, Wayanad | pages=15 emails=0
+2026-09-03 09:21:30,694 | INFO |   C-43792 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:21:30,700 | INFO | [C-43804] Deva Matha Arts & Science College , Paisakari | pages=15 emails=0
+2026-09-03 09:21:30,718 | INFO |   C-43814 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 09:21:30,864 | INFO | [C-43788] Wadihuda Institute of Research and Advanced Studies, Vilayancode, Kann | pages=15 emails=0
+2026-09-03 09:21:30,899 | INFO |   C-43837 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 09:21:30,980 | INFO |   C-43793 ... tried 3 links (loaded 2 pages, 4s)
+2026-09-03 09:21:31,047 | INFO |   C-43806 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:21:31,061 | INFO | [C-43792] EMS Memorial College of Applied Science , Vallithode, Iritty, Kannur | pages=15 emails=0
+2026-09-03 09:21:31,065 | INFO |   C-43787 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:21:31,264 | INFO | [C-43787] Model College, Madikkai, Neeleshwaram , Kasaragod | pages=15 emails=0
+2026-09-03 09:21:31,328 | INFO |   C-43840 ... tried 9 links (loaded 8 pages, 4s)
+2026-09-03 09:21:31,467 | INFO | [C-43806] Nehru Arts & Science College, P.O. Padanekat, Kanhangad, Kasaragod | pages=15 emails=1
+2026-09-03 09:21:31,468 | INFO |   C-43814 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:21:31,496 | INFO |   C-43820 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 09:21:31,632 | INFO |   C-43803 ... tried 9 links (loaded 8 pages, 5s)
+2026-09-03 09:21:31,675 | INFO | [C-43814] MECF College of Teacher Education, Peringathur, Kannur | pages=15 emails=0
+2026-09-03 09:21:31,781 | INFO |   C-43837 ... tried 15 links (loaded 14 pages, 5s)
+2026-09-03 09:21:31,782 | INFO |   C-43815 ... tried 9 links (loaded 8 pages, 5s)
+2026-09-03 09:21:31,908 | INFO |   C-43779 ... tried 9 links (loaded 8 pages, 5s)
+2026-09-03 09:21:32,075 | INFO | [C-43837] Govt. College, Mananthavady, P.O. Nalloornad, Mananthavady, Waynad | pages=15 emails=0
+2026-09-03 09:21:32,219 | INFO |   C-43848 ... tried 9 links (loaded 8 pages, 5s)
+2026-09-03 09:21:32,674 | INFO |   C-43820 ... tried 15 links (loaded 14 pages, 6s)
+2026-09-03 09:21:32,810 | INFO |   C-43803 ... tried 12 links (loaded 11 pages, 6s)
+2026-09-03 09:21:32,918 | INFO |   C-43840 ... tried 12 links (loaded 11 pages, 6s)
+2026-09-03 09:21:33,055 | INFO |   C-43815 ... tried 12 links (loaded 11 pages, 6s)
+2026-09-03 09:21:33,059 | INFO | [C-43820] Mary Matha Arts & Science College Alakode | pages=15 emails=0
+2026-09-03 09:21:33,226 | INFO |   C-43793 ... tried 6 links (loaded 5 pages, 6s)
+2026-09-03 09:21:33,348 | INFO |   C-43779 ... tried 12 links (loaded 11 pages, 6s)
+2026-09-03 09:21:33,638 | INFO |   C-43848 ... tried 12 links (loaded 11 pages, 7s)
+2026-09-03 09:21:34,411 | INFO |   C-43840 ... tried 15 links (loaded 14 pages, 7s)
+2026-09-03 09:21:34,442 | INFO |   C-43803 ... tried 15 links (loaded 14 pages, 7s)
+2026-09-03 09:21:34,620 | INFO |   C-43815 ... tried 15 links (loaded 14 pages, 8s)
+2026-09-03 09:21:34,761 | INFO | [C-43803] College of Pharmaceutical Sciences Kannur | pages=15 emails=0
+2026-09-03 09:21:34,810 | INFO | [C-43840] College of Nursing, ACME, Pariyaram, Kannur | pages=15 emails=0
+2026-09-03 09:21:34,947 | INFO |   C-43779 ... tried 15 links (loaded 14 pages, 8s)
+2026-09-03 09:21:35,177 | INFO | [C-43815] Government Medical College Kannur | pages=15 emails=0
+2026-09-03 09:21:35,350 | INFO |   C-43793 ... tried 9 links (loaded 8 pages, 8s)
+2026-09-03 09:21:35,387 | INFO | [C-43779] Pariyaram Dental College, A.C.M.E. , Pariyaram, Kannur | pages=15 emails=0
+2026-09-03 09:21:37,477 | INFO |   C-43793 ... tried 12 links (loaded 11 pages, 10s)
+2026-09-03 09:21:38,759 | INFO |   C-43848 ... tried 15 links (loaded 13 pages, 12s)
+2026-09-03 09:21:39,903 | INFO |   C-43793 ... tried 15 links (loaded 14 pages, 13s)
+2026-09-03 09:21:40,916 | INFO | [C-43793] Crescent  College of Pharmaceutical Sciences, Madaipara, Payangadi | pages=15 emails=0
+2026-09-03 09:21:43,099 | INFO | [C-43848] Jaybees Training College of B. Ed., Kuttoor, P.O. Mathamangalam | pages=15 emails=0
+2026-09-03 09:21:43,100 | INFO |   EMAIL: nascollegekanhangad@gmail.com | name=- | source=https://www.nasc.ac.in/
+2026-09-03 09:21:43,100 | INFO |   [Audio] Milestone: 175 colleges processed in this cycle
+2026-09-03 09:21:43,120 | INFO | START C-43858 | Sharaf  Arts & Science College, Padanne, Kasaragode | http://www.sharafcollege.org/
+2026-09-03 09:21:43,121 | INFO |   C-43858 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:43,123 | INFO | START C-43859 | Sunrise College of Advanced Studies | http://www.exesunrise.com/
+2026-09-03 09:21:43,123 | INFO |   C-43859 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:43,126 | INFO | START C-43861 | College of Applied Science (Pattuvam),Kuttikkol | http://www.caspattuvam.ihrd.ac.in/
+2026-09-03 09:21:43,126 | INFO | START C-43862 | Kannur Dental  College, Anjarakandy, P.O. Mamba | http://www.anajarakandy.in/
+2026-09-03 09:21:43,127 | INFO | START C-43860 | Naher Arts & Science College, Kanhirode, P.O Kanhirode(Via K | http://www.nahercollege.ac.in/
+2026-09-03 09:21:43,127 | INFO |   C-43861 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:43,128 | INFO |   C-43862 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:43,128 | INFO | START C-43866 | College of Applied Science,PO- Kuthuparamba-Kannur | http://www.caskuthuparamba.ihrd.ac.in/
+2026-09-03 09:21:43,128 | INFO |   C-43860 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:43,129 | INFO | START C-43867 | Khansa Women's College for Advanced Studies , Milekallu, Kum | http://www.khansacollege.com/
+2026-09-03 09:21:43,131 | INFO |   C-43866 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:43,131 | INFO | START C-43880 | Nusrathul Islam Arabic College, P.O. Kadavathur, Kannur | https://www.niacollege.org/
+2026-09-03 09:21:43,132 | INFO | START C-43881 | S.N.D.P. Yogam Arts & Science College, Near F.C.I, Perole, N | http://www.sndpcollege.org/
+2026-09-03 09:21:43,132 | INFO | START C-43871 | SIBGA Institute of Advanced Studies, Irikkur | http://sibga.in/
+2026-09-03 09:21:43,132 | INFO | START C-43886 | Keyi Sahib Training College, Karimbam, Taliparamba, Kannur | http://www.keyisahibtrainingcollege.in/
+2026-09-03 09:21:43,134 | INFO | START C-43869 | Century International Institute of- Dental Science and Resea | http://www.centurydentalcollege.ac.in/
+2026-09-03 09:21:43,135 | INFO | START C-43884 | Malik Deenar Institute of Management Studies , Seethangoli,  | http://www.malikdeenarmba.com/
+2026-09-03 09:21:43,136 | INFO |   C-43867 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:43,136 | INFO | START C-44471 | PRS College of Engineering and Technology, Dalumukham, Neyya | http://www.prscet.edu.in/
+2026-09-03 09:21:43,136 | INFO | START C-43872 | Crescent College of Nursing, Mottambram, Kannur | http://www.crescentnursing.org/
+2026-09-03 09:21:43,137 | INFO | START C-43888 | AMSTECK Arts & Science College, Kalliassery | http://www.amsteck.org/
+2026-09-03 09:21:43,138 | INFO | START C-43882 | College of Applied Science, Manjeswaram, Kumbala P.O | http://www.casmanjeswaram.ihrd.ac.in/
+2026-09-03 09:21:43,138 | INFO | START C-44372 | College of Engineering and Technology, Payyannur | http://www.cetp.edu.in/
+2026-09-03 09:21:43,138 | INFO | START C-44480 | Baby John Memorial Govt. College, Chavara | http://www.bjmgovtcollege.ac.in/
+2026-09-03 09:21:43,138 | INFO | START C-48099 | ST JOSEPH's COLLEGE OF PHARMACY, NAIPUNYA ROAD | http://www.sjpharmacycollege.com/
+2026-09-03 09:21:43,139 | INFO |   C-43880 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:43,139 | INFO |   C-43881 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:43,139 | INFO | START C-48097 | KVM INSTITUTE OF PARAMEDICAL SCIENCES, CHERTHALA | http://www.kvmparamedicalsciences.com/
+2026-09-03 09:21:43,139 | INFO |   C-43871 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:43,139 | INFO | START C-48109 | UPASANA COLLEGE OF NURSING | http://www.upasanacollege.edu.in/
+2026-09-03 09:21:43,140 | INFO |   C-43886 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:43,140 | INFO | START C-48113 | ARCHANA COLLEGE OF NURSING, ARCHANA HOSPITAL COMPLEX | http://www.archanacollegeofnursing.org/
+2026-09-03 09:21:43,140 | INFO |   C-43869 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:43,140 | INFO | START C-48100 | ST THOMAS COLLEGE OF NURSING | http://www.stthomascollegeofnursingkattanam.com/
+2026-09-03 09:21:43,140 | INFO |   C-43884 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:43,140 | INFO | START C-48112 | MERCY COLLEGE OF NURSING | http://www.mercycollegeofnursing.com/
+2026-09-03 09:21:43,140 | INFO |   C-44471 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:43,141 | INFO |   C-43872 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:43,141 | INFO |   C-43888 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:43,141 | INFO |   C-43882 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:43,141 | INFO |   C-44372 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:43,141 | INFO |   C-44480 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:43,141 | INFO |   C-48099 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:43,142 | INFO |   C-48097 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:43,142 | INFO |   C-48109 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:43,142 | INFO |   C-48113 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:43,142 | INFO |   C-48100 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:43,142 | INFO |   C-48112 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:43,199 | ERROR | [C-43871] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:43,209 | ERROR | [C-43862] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:43,218 | ERROR | [C-48113] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:43,222 | ERROR | [C-43861] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:43,228 | ERROR | [C-44471] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:43,236 | ERROR | [C-43858] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:43,237 | ERROR | [C-43866] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:43,238 | ERROR | [C-43882] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:43,254 | ERROR | [C-43867] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:43,259 | ERROR | [C-48109] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:43,267 | ERROR | [C-43881] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:43,299 | ERROR | [C-48100] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:43,302 | ERROR | [C-43859] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:43,313 | ERROR | [C-48097] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:43,801 | INFO |   C-43880 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:21:43,962 | INFO |   C-43888 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:21:44,137 | INFO |   C-43872 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:21:44,443 | INFO |   C-43888 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:21:44,632 | INFO |   C-43860 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:21:44,643 | INFO |   C-43872 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:21:44,646 | INFO |   C-43880 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:21:44,688 | ERROR | [C-48112] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:44,710 | INFO |   C-43884 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:21:44,714 | INFO |   C-43869 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:21:44,996 | INFO |   C-44372 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:21:45,181 | INFO |   C-43880 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:21:45,223 | INFO |   C-43888 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:21:45,315 | INFO |   C-43872 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:21:45,345 | INFO |   C-43886 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:21:45,530 | INFO |   C-48099 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:21:45,715 | INFO |   C-43884 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 09:21:45,802 | INFO |   C-43880 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:21:45,843 | INFO |   C-43872 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:21:45,926 | INFO |   C-43869 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 09:21:45,945 | INFO |   C-43888 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:21:46,017 | INFO |   C-43860 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 09:21:46,425 | INFO |   C-44372 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 09:21:46,443 | INFO |   C-43872 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 09:21:46,531 | INFO | [C-43872] Crescent College of Nursing, Mottambram, Kannur | pages=15 emails=0
+2026-09-03 09:21:46,584 | INFO |   C-43880 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 09:21:46,592 | INFO |   C-48099 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 09:21:46,719 | INFO | [C-43880] Nusrathul Islam Arabic College, P.O. Kadavathur, Kannur | pages=15 emails=0
+2026-09-03 09:21:46,786 | INFO |   C-43888 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:21:46,809 | INFO |   C-43886 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 09:21:46,921 | INFO |   C-43884 ... tried 9 links (loaded 8 pages, 4s)
+2026-09-03 09:21:46,990 | INFO | [C-43888] AMSTECK Arts & Science College, Kalliassery | pages=15 emails=0
+2026-09-03 09:21:47,234 | INFO |   C-43860 ... tried 9 links (loaded 8 pages, 4s)
+2026-09-03 09:21:47,320 | ERROR | [C-44480] FAILED: Site down or unreachable: ReadTimeout: timed out
+2026-09-03 09:21:47,440 | INFO |   C-43869 ... tried 9 links (loaded 8 pages, 4s)
+2026-09-03 09:21:47,831 | INFO |   C-48099 ... tried 9 links (loaded 8 pages, 5s)
+2026-09-03 09:21:47,867 | INFO |   C-43884 ... tried 12 links (loaded 11 pages, 5s)
+2026-09-03 09:21:48,022 | INFO |   C-44372 ... tried 9 links (loaded 8 pages, 5s)
+2026-09-03 09:21:48,080 | INFO |   C-43886 ... tried 9 links (loaded 8 pages, 5s)
+2026-09-03 09:21:48,675 | INFO |   C-43860 ... tried 12 links (loaded 11 pages, 6s)
+2026-09-03 09:21:48,812 | INFO |   C-43869 ... tried 12 links (loaded 11 pages, 6s)
+2026-09-03 09:21:49,017 | INFO |   C-43884 ... tried 15 links (loaded 14 pages, 6s)
+2026-09-03 09:21:49,153 | INFO |   C-48099 ... tried 12 links (loaded 11 pages, 6s)
+2026-09-03 09:21:49,377 | INFO |   C-43886 ... tried 12 links (loaded 11 pages, 6s)
+2026-09-03 09:21:49,459 | INFO | [C-43884] Malik Deenar Institute of Management Studies , Seethangoli, Kasaragod | pages=15 emails=0
+2026-09-03 09:21:49,764 | INFO |   C-44372 ... tried 12 links (loaded 11 pages, 7s)
+2026-09-03 09:21:49,881 | INFO |   C-43869 ... tried 15 links (loaded 14 pages, 7s)
+2026-09-03 09:21:50,239 | INFO | [C-43869] Century International Institute of- Dental Science and Research Centre | pages=15 emails=0
+2026-09-03 09:21:50,292 | INFO |   C-43860 ... tried 15 links (loaded 14 pages, 7s)
+2026-09-03 09:21:50,557 | INFO |   C-48099 ... tried 15 links (loaded 14 pages, 7s)
+2026-09-03 09:21:50,761 | INFO | [C-43860] Naher Arts & Science College, Kanhirode, P.O Kanhirode(Via Koodali, Ka | pages=15 emails=0
+2026-09-03 09:21:50,835 | INFO |   C-43886 ... tried 15 links (loaded 14 pages, 8s)
+2026-09-03 09:21:51,110 | INFO | [C-43886] Keyi Sahib Training College, Karimbam, Taliparamba, Kannur | pages=15 emails=0
+2026-09-03 09:21:51,135 | INFO | [C-48099] ST JOSEPH's COLLEGE OF PHARMACY, NAIPUNYA ROAD | pages=15 emails=0
+2026-09-03 09:21:51,231 | INFO |   C-44372 ... tried 15 links (loaded 14 pages, 8s)
+2026-09-03 09:21:51,574 | INFO | [C-44372] College of Engineering and Technology, Payyannur | pages=15 emails=0
+2026-09-03 09:21:51,575 | INFO |   [Audio] Milestone: 200 colleges processed in this cycle
+2026-09-03 09:21:51,631 | INFO | START C-48132 | RUCKMONI COLLEGE OF NURSING | http://www.ruckmonicollege.in/
+2026-09-03 09:21:51,633 | INFO | START C-48127 | NIGHTINGALE COLLEGE OF NURSING | http://nightingalecollegeofnursing.com/
+2026-09-03 09:21:51,633 | INFO | START C-48117 | CSI COLLEGE OF NURSING | http://drsmcsimch.org/
+2026-09-03 09:21:51,663 | INFO |   C-48117 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:51,633 | INFO | START C-48128 | NIMS COLLEGE OF NURSING | http://www.nimscollegeofnursing.com/
+2026-09-03 09:21:51,635 | INFO |   C-48127 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:51,635 | INFO | START C-48178 | YMCA COLLEGE, THOTTUMUGHAM, ALUVA | http://www.ymcacollegealuva.com/
+2026-09-03 09:21:51,635 | INFO | START C-48120 | GOVERNMENT AYURVEDA MEDICAL COLLEGE | http://www.gactvm.kerala.gov.in/
+2026-09-03 09:21:51,670 | INFO | START C-48172 | ILAHIA SCHOOL OF SCIENCE & TECHNOLOGY, PEZHAKKAPPILLY, MUVAT | http://www.ilahiapoly@co.in/
+2026-09-03 09:21:51,672 | INFO | START C-48293 | ARAFA COLLEGE OF ARTS & SCIENCE, PEZHAKKAPPILLY, MUVATTUPUZH | http://www.arafacollege.com/
+2026-09-03 09:21:51,705 | INFO |   C-48293 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:51,700 | INFO | START C-48292 | FR PORUKARA CMI COLLEGE OF ADVANCED STUDIES, CHAMPAKULAM, AL | http://www.porukaracollege.in/
+2026-09-03 09:21:51,706 | INFO |   C-48292 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:51,634 | INFO |   C-48132 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:51,703 | INFO | START C-48295 | COCHIN INSTITUTE OF SCIENCE & TECHNOLOGY, ETTAPPILLY, ERNAKU | http://www.cochinisat.ac.in/
+2026-09-03 09:21:51,703 | INFO | START C-48298 | ILM COLLEGE OF ARTS & SCIENCE, METHALA, KEEZHILLAM, PERUMBAV | http://www.ilmartscollege.ac.in/
+2026-09-03 09:21:51,703 | INFO | START C-48301 | ST KURIAKOSE COLLEGE OF MANAGEMENT AND SCIENCE | http://www.skcmscollege.com/
+2026-09-03 09:21:51,704 | INFO | START C-48138 | SREE SANKARA DENTAL COLLEGE | http://www.srisankaradentalcollege.edu.in/
+2026-09-03 09:21:51,707 | INFO |   C-48301 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:51,704 | ERROR | [C-48117] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:51,704 | INFO |   C-48128 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:51,704 | INFO | START C-48300 | MOOKAMBIKA TECHNICAL CAMPUS, ETTAPIILLY, MANNATHUR | http://www.mookambika.ac.in/
+2026-09-03 09:21:51,704 | INFO | START C-48141 | SUT ACADEMY OF MEDICAL SCIENCES | http://www.sutams.org/
+2026-09-03 09:21:51,704 | INFO | START C-48304 | GOOD SHEPHERD COLLEGE, NATTAKOM | http://www.goodshepherdcollege.ac.in/
+2026-09-03 09:21:51,704 | INFO | START C-48299 | KMP COLLEGE OF ARTS & SCIENCE, ASAMANNOOR P.O, PERUMBAVOOR | http://www.kmpcas.org/
+2026-09-03 09:21:51,704 | INFO | START C-48343 | MES COLLEGE, ERATTUPETTA | http://www.mescollegeerattupetta.org/
+2026-09-03 09:21:51,704 | INFO | START C-48389 | UNIVERSITY TEACHER EDUCATION CENTRE, CALICUT | http://www.cuteccalicut.uoc.ac.in/
+2026-09-03 09:21:51,705 | INFO | START C-48345 | SREE NARAYANA LAW COLLEGE, POOTHOTTA | http://www.snlcpoothotta.org/
+2026-09-03 09:21:51,705 | INFO |   C-48178 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:51,705 | INFO |   C-48120 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:51,705 | INFO | START C-48294 | BHARATA MATA SCHOOL OF LEGAL STUDIES, ALUVA EAST, CHUNGAMVEL | http://www.bsols.edu.in/
+2026-09-03 09:21:51,705 | INFO |   C-48172 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:51,677 | INFO | START C-48169 | BASELIOS THOMAS I CATHOLICOSE COLLEGE OF ENGINEERING & TECHN | http://www.btcc.ac.in/
+2026-09-03 09:21:51,707 | INFO | START C-48393 | SCHOOL OF HEALTH SCIENCES, UNIVERSITY CAMPUS | http://www.universityofcalicut.info/
+2026-09-03 09:21:51,700 | INFO | START C-48305 | MUSALIAR COLLEGE OF ARTS & SCIENCE, CHEENKALTHADOM, MALAYALA | http://www.musaliarartscollege.in/
+2026-09-03 09:21:51,707 | INFO |   C-48295 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:51,707 | INFO |   C-48298 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:51,707 | INFO |   C-48138 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:51,704 | INFO | START C-48170 | HOLY CRESCENT COLLEGE OF ARCHITECTURE, SOUTH VAZHAKKULAM, AL | http://www.holycrescent.in/
+2026-09-03 09:21:51,710 | INFO |   C-48300 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:51,711 | INFO |   C-48141 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:51,711 | INFO |   C-48304 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:51,711 | INFO |   C-48299 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:51,711 | INFO |   C-48343 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:51,711 | INFO |   C-48389 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:51,711 | INFO |   C-48345 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:51,712 | INFO |   C-48294 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:51,712 | INFO |   C-48169 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:51,712 | INFO |   C-48393 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:51,712 | INFO |   C-48305 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:51,713 | INFO |   C-48170 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:21:51,741 | ERROR | [C-48132] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:51,747 | ERROR | [C-48304] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:51,747 | ERROR | [C-48172] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:51,748 | ERROR | [C-48295] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:51,749 | ERROR | [C-48300] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:51,767 | ERROR | [C-48169] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:51,768 | ERROR | [C-48299] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:51,768 | ERROR | [C-48343] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:51,810 | ERROR | [C-48389] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:52,041 | ERROR | [C-48393] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:52,062 | ERROR | [C-48178] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:21:52,197 | INFO |   C-48292 ... tried 3 links (loaded 2 pages, 0s)
+2026-09-03 09:21:52,226 | INFO |   C-48128 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:21:52,237 | INFO |   C-48301 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:21:52,359 | INFO |   C-48127 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:21:52,444 | INFO |   C-48294 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:21:52,502 | INFO |   C-48345 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:21:52,765 | INFO |   C-48128 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:21:52,948 | INFO |   C-48127 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:21:53,029 | INFO |   C-48292 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:21:53,177 | INFO |   C-48120 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:21:53,189 | INFO |   C-48301 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:21:53,210 | INFO |   C-48294 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:21:53,247 | INFO |   C-48345 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:21:53,453 | INFO |   C-48128 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:21:53,657 | INFO |   C-48127 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:21:53,665 | INFO |   C-48141 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:21:53,752 | INFO |   C-48292 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:21:53,827 | INFO |   C-48301 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:21:53,955 | INFO |   C-48293 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:21:53,958 | INFO |   C-48128 ... tried 12 links (loaded 11 pages, 2s)
+2026-09-03 09:21:53,959 | INFO |   C-48120 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:21:53,967 | INFO |   C-48170 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:21:54,043 | INFO |   C-48294 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:21:54,059 | INFO |   C-48345 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:21:54,175 | INFO |   C-48127 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:21:54,428 | INFO |   C-48292 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:21:54,483 | INFO |   C-48301 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:21:54,604 | INFO |   C-48128 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 09:21:54,794 | INFO |   C-48120 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:21:54,803 | INFO | [C-48128] NIMS COLLEGE OF NURSING | pages=15 emails=0
+2026-09-03 09:21:54,831 | INFO |   C-48127 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 09:21:54,856 | INFO |   C-48294 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:21:54,968 | INFO |   C-48292 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 09:21:55,059 | INFO |   C-48301 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 09:21:55,075 | INFO |   C-48345 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:21:55,093 | INFO | [C-48127] NIGHTINGALE COLLEGE OF NURSING | pages=15 emails=0
+2026-09-03 09:21:55,131 | INFO |   C-48298 ... tried 3 links (loaded 2 pages, 3s)
+2026-09-03 09:21:55,157 | INFO | [C-48292] FR PORUKARA CMI COLLEGE OF ADVANCED STUDIES, CHAMPAKULAM, ALAPPUZHA | pages=15 emails=0
+2026-09-03 09:21:55,305 | INFO |   C-48170 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 09:21:55,343 | INFO | [C-48301] ST KURIAKOSE COLLEGE OF MANAGEMENT AND SCIENCE | pages=15 emails=0
+2026-09-03 09:21:55,368 | INFO |   C-48293 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 09:21:55,472 | INFO |   C-48305 ... tried 3 links (loaded 2 pages, 4s)
+2026-09-03 09:21:55,589 | INFO |   C-48120 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 09:21:55,613 | INFO |   C-48294 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:21:55,900 | INFO | [C-48294] BHARATA MATA SCHOOL OF LEGAL STUDIES, ALUVA EAST, CHUNGAMVELIL | pages=15 emails=0
+2026-09-03 09:21:55,975 | INFO |   C-48345 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:21:56,219 | INFO | [C-48345] SREE NARAYANA LAW COLLEGE, POOTHOTTA | pages=15 emails=0
+2026-09-03 09:21:56,270 | INFO |   C-48141 ... tried 6 links (loaded 5 pages, 5s)
+2026-09-03 09:21:56,554 | INFO |   C-48293 ... tried 9 links (loaded 8 pages, 5s)
+2026-09-03 09:21:56,568 | INFO |   C-48170 ... tried 9 links (loaded 8 pages, 5s)
+2026-09-03 09:21:56,922 | INFO |   C-48120 ... tried 15 links (loaded 14 pages, 5s)
+2026-09-03 09:21:57,306 | INFO | [C-48120] GOVERNMENT AYURVEDA MEDICAL COLLEGE | pages=15 emails=6
+2026-09-03 09:21:57,863 | INFO |   C-48170 ... tried 12 links (loaded 11 pages, 6s)
+2026-09-03 09:21:57,983 | INFO |   C-48298 ... tried 6 links (loaded 5 pages, 6s)
+2026-09-03 09:21:58,121 | INFO |   C-48293 ... tried 12 links (loaded 11 pages, 6s)
+2026-09-03 09:21:59,014 | INFO |   C-48141 ... tried 9 links (loaded 8 pages, 7s)
+2026-09-03 09:21:59,517 | INFO |   C-48170 ... tried 15 links (loaded 14 pages, 8s)
+2026-09-03 09:21:59,718 | INFO |   C-48293 ... tried 15 links (loaded 14 pages, 8s)
+2026-09-03 09:21:59,942 | INFO |   C-48305 ... tried 6 links (loaded 5 pages, 8s)
+2026-09-03 09:21:59,987 | INFO | [C-48170] HOLY CRESCENT COLLEGE OF ARCHITECTURE, SOUTH VAZHAKKULAM, ALUVA | pages=15 emails=0
+2026-09-03 09:22:00,307 | INFO | [C-48293] ARAFA COLLEGE OF ARTS & SCIENCE, PEZHAKKAPPILLY, MUVATTUPUZHA | pages=15 emails=0
+2026-09-03 09:22:00,897 | INFO |   C-48298 ... tried 9 links (loaded 8 pages, 9s)
+2026-09-03 09:22:01,094 | INFO |   C-48138 ... tried 3 links (loaded 2 pages, 9s)
+2026-09-03 09:22:02,031 | INFO |   C-48141 ... tried 12 links (loaded 11 pages, 10s)
+2026-09-03 09:22:03,905 | INFO |   C-48298 ... tried 12 links (loaded 11 pages, 12s)
+2026-09-03 09:22:04,333 | INFO |   C-48305 ... tried 9 links (loaded 8 pages, 13s)
+2026-09-03 09:22:04,775 | INFO |   C-48141 ... tried 15 links (loaded 14 pages, 13s)
+2026-09-03 09:22:05,269 | INFO |   C-48138 ... tried 6 links (loaded 5 pages, 14s)
+2026-09-03 09:22:05,784 | INFO | [C-48141] SUT ACADEMY OF MEDICAL SCIENCES | pages=15 emails=0
+2026-09-03 09:22:06,728 | INFO |   C-48298 ... tried 15 links (loaded 14 pages, 15s)
+2026-09-03 09:22:07,710 | INFO | [C-48298] ILM COLLEGE OF ARTS & SCIENCE, METHALA, KEEZHILLAM, PERUMBAVOOR | pages=15 emails=0
+2026-09-03 09:22:08,798 | INFO |   C-48305 ... tried 12 links (loaded 11 pages, 17s)
+2026-09-03 09:22:09,176 | INFO |   C-48138 ... tried 9 links (loaded 8 pages, 17s)
+2026-09-03 09:22:13,120 | INFO |   C-48305 ... tried 15 links (loaded 14 pages, 21s)
+2026-09-03 09:22:14,488 | INFO | [C-48305] MUSALIAR COLLEGE OF ARTS & SCIENCE, CHEENKALTHADOM, MALAYALAPPUZHA | pages=15 emails=0
+2026-09-03 09:22:14,732 | INFO |   C-48138 ... tried 12 links (loaded 11 pages, 23s)
+2026-09-03 09:22:19,050 | INFO |   C-48138 ... tried 15 links (loaded 14 pages, 27s)
+2026-09-03 09:22:20,494 | INFO | [C-48138] SREE SANKARA DENTAL COLLEGE | pages=15 emails=0
+2026-09-03 09:22:20,495 | INFO |   EMAIL: drrsreekumar@yahoo.com | name=- | source=https://gactvm.kerala.gov.in/index.php/roganidan-teaching-staffs
+2026-09-03 09:22:20,495 | INFO |   EMAIL: dr.k.n.ajithkumar@gmail.com | name=- | source=https://gactvm.kerala.gov.in/index.php/roganidan-teaching-staffs
+2026-09-03 09:22:20,495 | INFO |   EMAIL: drradhekarani@yahoo.co.in | name=- | source=https://gactvm.kerala.gov.in/index.php/roganidan-teaching-staffs
+2026-09-03 09:22:20,495 | INFO |   EMAIL: neenupeter24@gmail.com | name=- | source=https://gactvm.kerala.gov.in/index.php/roganidan-teaching-staffs
+2026-09-03 09:22:20,496 | INFO |   EMAIL: bijimak@gmail.com | name=- | source=https://gactvm.kerala.gov.in/index.php/roganidan-teaching-staffs
+2026-09-03 09:22:20,496 | INFO |   EMAIL: shilpa.u.sreenivasan1988@gmail.com | name=- | source=https://gactvm.kerala.gov.in/index.php/roganidan-teaching-staffs
+2026-09-03 09:22:20,496 | INFO |   [Audio] Milestone: 225 colleges processed in this cycle
+2026-09-03 09:22:20,516 | INFO | START C-48452 | JM COLLEGE OF ARTS AND SCIENCE, PANNEKAD, TIRUR | http://www.jmcollege.com/
+2026-09-03 09:22:20,516 | INFO |   C-48452 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:20,517 | INFO | START C-48445 | SREE GOKULAM ARTS AND SCIENCE COLLEGE, KOOTALIDA, BALUSSERY | http://www.sgasc.in/
+2026-09-03 09:22:20,517 | INFO |   C-48445 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:20,517 | INFO | START C-48448 | ERANAD KNOWLEDGE CITY COLLEGE OF COMMERCE AND SCIENCES, MANJ | http://www.ekc.edu.in/
+2026-09-03 09:22:20,518 | INFO | START C-48444 | SNES COLLEGE OF ARTS, COMMERCE AND MANAGEMENT,CHETHUKADAVU,  | http://www.snescollege.ac.in/
+2026-09-03 09:22:20,518 | INFO | START C-48460 | TALENT INSTITUTE OF MANAGEMENT STUDIES, MUDUR, EDAPAL | http://www.talentims.org/
+2026-09-03 09:22:20,518 | INFO | START C-48434 | DARUNNUJOOM COLLEGE OF ARTS AND SCIENCE, PERAMBRA | http://www.dignitycollege.com/
+2026-09-03 09:22:20,518 | INFO |   C-48448 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:20,519 | INFO | START C-48451 | GOVERNMENT ARTS AND SCIENCE COLLEGE, MANKADA | http://www.gcmankada.ac.in/
+2026-09-03 09:22:20,519 | INFO | START C-48436 | Dr...B.R Ambedkar Memorial GOVERNMENT ARTS AND SCIENCE COLLE | http://www.gcbalussery.ac.in/
+2026-09-03 09:22:20,520 | INFO | START C-50844 | FOCUS INSTITUTE OF SCIENCE AND TECHNOLOGY | http://www.focusfoundationindia.com/
+2026-09-03 09:22:20,520 | INFO | START C-48449 | GOVERNMENT ARTS AND SCIENCE COLLEGE, TANUR | http://gctanur.ac.in/
+2026-09-03 09:22:20,520 | INFO |   C-48444 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:20,520 | INFO | START C-48468 | PARAMEKKAVU COLLEGE OF ARTS AND SCIENCE THRISSUR | http://www.paramekkavucollegeofartsandscience.com/
+2026-09-03 09:22:20,520 | INFO | START C-48467 | GOVERNMENT ARTS AND SCIENCE COLLEGE, CHELAKKARA | http://govtcollegechelakkara.ac.in/
+2026-09-03 09:22:20,520 | INFO | START C-50527 | ST ANTONYs COLLEGE, PERUVANTHANAM, PEERUMEDU | http://www.stantonyscollegepeerumade.ac.in/
+2026-09-03 09:22:20,521 | INFO |   C-48460 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:20,521 | INFO | START C-50538 | SREE NARAYANA GURU COLLEGE OF ADVANCED STUDIES, MEZHUVELI, K | http://www.sngcasmezhuveli.com/
+2026-09-03 09:22:20,521 | INFO | START C-50711 | VISWABHARATHI S N ARTS & SCIENCE COLLEGE, NJEEZHOOR | http://www.neezhoorsndp.com/
+2026-09-03 09:22:20,521 | INFO |   C-48434 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:20,521 | INFO | START C-50531 | SREE NARAYANA COLLEGE OF ARTS AND SCIENCE, PARATHOD, KONNATH | http://www.sncparathodu.com/
+2026-09-03 09:22:20,521 | INFO | START C-51006 | College of Pharmaceutical Sciences | http://www.cpstvm.org/
+2026-09-03 09:22:20,522 | INFO | START C-50536 | SREE NARAYANA ARTS AND SCIENCE COLLEGE OTHARA KUTTOOR, THIRU | http://www.sncollegethiruvalla.com/
+2026-09-03 09:22:20,522 | INFO | START C-50534 | AMAN COLLEGE OF SCIENCE & TECHNOLOGY, PAIPPAD, CHANGANASSERY | http://www.amancollege.com/
+2026-09-03 09:22:20,522 | INFO |   C-48451 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:20,522 | INFO |   C-48436 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:20,522 | INFO | START C-48463 | NETHAJI MEMORIAL ARTS AND SCIENCE COLLEGE, NENMARA | http://www.nemmaranethajicollege.com/
+2026-09-03 09:22:20,523 | INFO |   C-50844 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:20,523 | INFO | START C-51287 | JDT ISLAM COLLEGE OF NURSING | http://www.jdtnursing.org/
+2026-09-03 09:22:20,523 | INFO |   C-48449 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:20,523 | INFO | START C-50655 | FATHIMA ARTS AND SCIENCE COLLEGE, MOOTHEDAM | http://www.fathimaascnilambur.com/
+2026-09-03 09:22:20,524 | INFO | START C-51323 | C S I CHRISTIAN MULLER WOMENS COLLEGE, CHOMBALA, VATAKARA | http://christianmullercollege.in/
+2026-09-03 09:22:20,524 | INFO |   C-48468 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:20,524 | INFO |   C-48467 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:20,524 | INFO | START C-51331 | MUSLIM ORPHANAGES COLLEGE OF ARTS AND SCIENCE, CHERUVATTA,   | http://mocasclt.com/
+2026-09-03 09:22:20,524 | INFO |   C-50527 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:20,524 | INFO | START C-51288 | AL IRSHAD ARTS AND SCIENCE COLLEGE FOR WOMEN | http://www.irshadcollege.com/
+2026-09-03 09:22:20,525 | INFO |   C-50655 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:20,524 | INFO |   C-50711 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:20,525 | INFO |   C-50531 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:20,525 | INFO |   C-51006 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:20,525 | INFO |   C-50536 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:20,525 | INFO |   C-50534 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:20,525 | INFO |   C-48463 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:20,525 | INFO |   C-51287 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:20,524 | INFO |   C-50538 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:20,526 | INFO |   C-51323 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:20,526 | INFO |   C-51331 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:20,526 | INFO |   C-51288 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:20,571 | ERROR | [C-51006] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:22:20,580 | ERROR | [C-48460] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:22:20,622 | ERROR | [C-48468] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:22:20,633 | ERROR | [C-50538] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:22:20,636 | ERROR | [C-51323] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:22:20,643 | ERROR | [C-50844] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:22:20,661 | ERROR | [C-50655] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:22:20,670 | ERROR | [C-50711] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:22:20,686 | ERROR | [C-51331] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:22:20,700 | ERROR | [C-50531] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:22:20,704 | ERROR | [C-51288] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:22:20,710 | ERROR | [C-50536] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:22:20,840 | ERROR | [C-50534] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:22:21,042 | ERROR | [C-51287] FAILED: Site down or unreachable: RemoteProtocolError: Server disconnected without sending a response.
+2026-09-03 09:22:21,077 | INFO |   C-48434 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:22:21,245 | INFO |   C-48445 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:22:21,263 | INFO |   C-48444 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:22:21,369 | INFO |   C-48463 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:22:21,918 | INFO |   C-48445 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:22:21,937 | INFO |   C-48436 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:22:21,983 | INFO |   C-48449 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:22:22,059 | INFO |   C-48467 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:22:22,064 | INFO |   C-48434 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:22:22,100 | INFO |   C-48444 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:22:22,122 | INFO |   C-48463 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:22:22,331 | INFO |   C-48445 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:22:22,490 | INFO |   C-48434 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:22:22,614 | INFO |   C-48436 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:22:22,684 | INFO |   C-48449 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:22:22,825 | INFO |   C-48463 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:22:22,917 | INFO |   C-48444 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:22:22,931 | INFO |   C-48467 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:22:23,057 | INFO |   C-48434 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:22:23,281 | INFO |   C-48445 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:22:23,292 | INFO |   C-48449 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:22:23,332 | INFO |   C-48434 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 09:22:23,428 | INFO |   C-48467 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:22:23,430 | INFO |   C-48448 ... tried 3 links (loaded 2 pages, 3s)
+2026-09-03 09:22:23,564 | INFO |   C-48436 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:22:23,608 | INFO | [C-48434] DARUNNUJOOM COLLEGE OF ARTS AND SCIENCE, PERAMBRA | pages=15 emails=0
+2026-09-03 09:22:23,730 | INFO |   C-48463 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:22:23,739 | INFO |   C-48444 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:22:23,948 | INFO |   C-48449 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:22:23,976 | INFO |   C-48445 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 09:22:24,242 | INFO |   C-48444 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:22:24,303 | INFO |   C-48467 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 09:22:24,311 | INFO |   C-48436 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 09:22:24,327 | INFO | [C-48445] SREE GOKULAM ARTS AND SCIENCE COLLEGE, KOOTALIDA, BALUSSERY | pages=15 emails=0
+2026-09-03 09:22:24,441 | INFO |   C-48449 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:22:24,557 | INFO | [C-48444] SNES COLLEGE OF ARTS, COMMERCE AND MANAGEMENT,CHETHUKADAVU, KUNNAMANGA | pages=15 emails=0
+2026-09-03 09:22:24,682 | INFO |   C-48463 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:22:24,701 | ERROR | [C-48451] FAILED: Site down or unreachable: ReadTimeout: timed out
+2026-09-03 09:22:24,806 | INFO | [C-48449] GOVERNMENT ARTS AND SCIENCE COLLEGE, TANUR | pages=15 emails=0
+2026-09-03 09:22:24,948 | INFO |   C-48467 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:22:24,985 | INFO | [C-48463] NETHAJI MEMORIAL ARTS AND SCIENCE COLLEGE, NENMARA | pages=15 emails=0
+2026-09-03 09:22:25,031 | INFO |   C-48436 ... tried 15 links (loaded 14 pages, 5s)
+2026-09-03 09:22:25,071 | INFO |   C-48452 ... tried 3 links (loaded 2 pages, 5s)
+2026-09-03 09:22:25,324 | INFO | [C-48467] GOVERNMENT ARTS AND SCIENCE COLLEGE, CHELAKKARA | pages=15 emails=0
+2026-09-03 09:22:25,423 | INFO | [C-48436] Dr...B.R Ambedkar Memorial GOVERNMENT ARTS AND SCIENCE COLLEGE, BALUSS | pages=15 emails=0
+2026-09-03 09:22:25,702 | INFO |   C-48448 ... tried 6 links (loaded 5 pages, 5s)
+2026-09-03 09:22:27,987 | INFO |   C-50527 ... tried 3 links (loaded 2 pages, 7s)
+2026-09-03 09:22:28,247 | INFO |   C-48448 ... tried 9 links (loaded 8 pages, 8s)
+2026-09-03 09:22:28,548 | INFO |   C-48452 ... tried 6 links (loaded 5 pages, 8s)
+2026-09-03 09:22:30,983 | INFO |   C-48448 ... tried 12 links (loaded 11 pages, 10s)
+2026-09-03 09:22:32,328 | INFO |   C-48452 ... tried 9 links (loaded 8 pages, 12s)
+2026-09-03 09:22:33,163 | INFO |   C-48448 ... tried 15 links (loaded 14 pages, 13s)
+2026-09-03 09:22:33,995 | INFO | [C-48448] ERANAD KNOWLEDGE CITY COLLEGE OF COMMERCE AND SCIENCES, MANJERI | pages=15 emails=0
+2026-09-03 09:22:34,681 | INFO |   C-50527 ... tried 6 links (loaded 5 pages, 14s)
+2026-09-03 09:22:36,295 | INFO |   C-48452 ... tried 12 links (loaded 11 pages, 16s)
+2026-09-03 09:22:38,799 | INFO |   C-48452 ... tried 15 links (loaded 14 pages, 18s)
+2026-09-03 09:22:39,869 | INFO | [C-48452] JM COLLEGE OF ARTS AND SCIENCE, PANNEKAD, TIRUR | pages=15 emails=0
+2026-09-03 09:22:41,895 | INFO |   C-50527 ... tried 9 links (loaded 8 pages, 21s)
+2026-09-03 09:22:51,208 | INFO |   C-50527 ... tried 12 links (loaded 11 pages, 31s)
+2026-09-03 09:22:56,086 | INFO |   C-50527 ... tried 15 links (loaded 14 pages, 36s)
+2026-09-03 09:22:57,601 | INFO | [C-50527] ST ANTONYs COLLEGE, PERUVANTHANAM, PEERUMEDU | pages=15 emails=0
+2026-09-03 09:22:57,602 | INFO |   [Audio] Milestone: 250 colleges processed in this cycle
+2026-09-03 09:22:57,645 | INFO | START C-51347 | SI WOMENS COLLEGE OF ARTS AND SCIENCE, UMMATHUR, PARAKKADAVU | https://siasummathur.in/
+2026-09-03 09:22:57,646 | INFO |   C-51347 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:57,650 | INFO | START C-51631 | PINNACLE SCHOOL OF ENGINEERING AND TECHNOLOGY | http://www.pinnacle.ac.in/
+2026-09-03 09:22:57,653 | INFO |   C-51631 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:57,651 | INFO | START C-51651 | MALIK DEENAR COLLEGE OF GRADUATE STUDIES | http://www.mdcgs.in/
+2026-09-03 09:22:57,651 | INFO | START C-51353 | Ahalia School of Pharmacy | http://www.ahaliaschoolofpharmacy.org/
+2026-09-03 09:22:57,655 | INFO | START C-51653 | Muslim Association College of Arts and Science | http://www.macas.in/
+2026-09-03 09:22:57,656 | INFO | START C-51673 | GOVERNMENT ARTS AND SCIENCE COLLEGE,ELANTHOOR | http://www.gasce.org/
+2026-09-03 09:22:57,663 | INFO | START C-51521 | J.D.T. Islam College of Physiotherapy | http://www.jdtphysiotherapy.org/
+2026-09-03 09:22:57,663 | INFO |   C-51653 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:57,659 | INFO | START C-51515 | COLLEGE OF NURSING THALASSERY | http://www.collegeofnursing.com/
+2026-09-03 09:22:57,673 | INFO |   C-51515 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:57,660 | INFO | START C-51658 | Malabar Arts and Science Collegefor Women,Chekkiad | http://www.malabarcollege.co.in/
+2026-09-03 09:22:57,661 | INFO |   C-51353 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:57,662 | INFO | START C-51690 | MOTHER THERESA COLLEGE | http://www.mtc.ac.in/
+2026-09-03 09:22:57,730 | INFO |   C-51690 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:57,730 | ERROR | [C-51347] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:22:57,664 | INFO | START C-51670 | BABY MEMORIAL COLLEGE OF ALLIED MEDICAL SCIENCES | http://www.babymhospital.org/
+2026-09-03 09:22:57,731 | INFO |   C-51670 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:57,664 | INFO |   C-51673 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:57,667 | INFO | START C-51671 | SREENARAYAGURU COLLEGE OF ARTS AND SCIENCE | http://www.sngcollegeiritty.org/
+2026-09-03 09:22:57,739 | INFO |   C-51671 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:57,672 | INFO | START C-51642 | Nucleus College of Arts and Science Muthuthala , Pattambi | http://www.nucleuseducity.com/
+2026-09-03 09:22:57,672 | INFO | START C-51774 | SSM COLLEGE, RAJAKKAD | http://www.ssmcolleges.com/
+2026-09-03 09:22:57,741 | INFO |   C-51774 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:57,672 | INFO | START C-51779 | COLLEGE OF APPLIED SCIENCES, PERISSERY, CHENGANNUR | http://www.casperissery.ihrd.ac.in/
+2026-09-03 09:22:57,750 | INFO |   C-51779 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:57,681 | INFO | START C-51783 | JAYASREE ARTS AND SCIENCE COLLEGE, PULPALLY | http://www.jayasreeartscollege.com/
+2026-09-03 09:22:57,660 | INFO |   C-51651 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:57,726 | INFO | START C-51768 | SREENARAYANA GURU COLLEGE OF ARTS AND SCIENCE, PAINGOTTOOR,  | http://www.sngc.ac.in/
+2026-09-03 09:22:57,752 | INFO |   C-51768 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:57,726 | INFO | START C-51785 | Labour India College | http://www.labourindiacollege.org/
+2026-09-03 09:22:57,757 | INFO |   C-51785 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:57,665 | INFO |   C-51521 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:57,671 | INFO | START C-51777 | GOVT. DENTAL COLLEGE ALAPPUZHA | http://www.gdcalappuzha/
+2026-09-03 09:22:57,758 | INFO |   C-51777 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:57,660 | INFO | START C-51608 | TRIKARIPUR ARTS AND SCIENCE COLLEGE,TRIKARIPUR | http://www.tasctkr.com/
+2026-09-03 09:22:57,759 | INFO |   C-51608 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:57,741 | INFO |   C-51642 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:57,675 | INFO |   C-51658 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:57,752 | INFO |   C-51783 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:57,758 | INFO | START C-51971 | AHALIA AYURVEDA MEDICAL COLLEGE | http://www.ahaliaayurvedic.org/
+2026-09-03 09:22:57,727 | INFO | START C-51699 | MMS Govt Arts and Science College | http://gcmalayikeezhu.ac.in/
+2026-09-03 09:22:57,659 | INFO | START C-51539 | ERANAD KNOWLEDGE CITY COLLEGE OF ARCHITECTURE, CHERUKULAM, M | http://www.ekc.edu.in/
+2026-09-03 09:22:57,740 | INFO | START C-51968 | POYANIL COLLEGE OF NURSING | http://www.poyanilcollegeofnursing.in/
+2026-09-03 09:22:57,761 | INFO |   C-51968 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:57,691 | ERROR | [C-51631] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:22:57,760 | INFO |   C-51971 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:57,760 | INFO |   C-51699 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:57,761 | INFO |   C-51539 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:57,759 | INFO | START C-51969 | SANTHI COLLEGE OF NURSING | http://www.santhicollegeofnursing.com/
+2026-09-03 09:22:57,763 | INFO |   C-51969 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:22:57,771 | ERROR | [C-51673] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:22:57,790 | ERROR | [C-51779] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:22:57,792 | ERROR | [C-51671] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:22:57,804 | ERROR | [C-51699] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:22:57,818 | ERROR | [C-51774] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:22:57,834 | ERROR | [C-51608] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:22:57,849 | ERROR | [C-51642] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:22:57,849 | ERROR | [C-51783] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:22:57,863 | ERROR | [C-51651] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:22:58,091 | ERROR | [C-51777] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:22:58,181 | INFO |   C-51515 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:22:58,188 | ERROR | [C-51521] FAILED: Site down or unreachable: RemoteProtocolError: Server disconnected without sending a response.
+2026-09-03 09:22:58,236 | INFO |   C-51353 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:22:58,236 | INFO |   C-51971 ... tried 3 links (loaded 2 pages, 0s)
+2026-09-03 09:22:58,371 | INFO |   C-51658 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:22:58,551 | ERROR | [C-51785] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:22:58,746 | INFO |   C-51653 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:22:58,773 | INFO |   C-51515 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:22:58,882 | INFO |   C-51353 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:22:58,950 | INFO |   C-51658 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:22:58,964 | INFO |   C-51971 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:22:59,143 | INFO |   C-51539 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:22:59,292 | INFO |   C-51968 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:22:59,297 | INFO |   C-51515 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:22:59,446 | INFO |   C-51653 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:22:59,597 | INFO |   C-51971 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:22:59,631 | INFO |   C-51353 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:22:59,634 | INFO |   C-51658 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:23:00,030 | INFO |   C-51515 ... tried 12 links (loaded 11 pages, 2s)
+2026-09-03 09:23:00,197 | INFO |   C-51690 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:23:00,238 | INFO |   C-51353 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:23:00,280 | INFO |   C-51658 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:23:00,342 | INFO |   C-51653 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:23:00,388 | INFO |   C-51971 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:23:00,655 | INFO |   C-51353 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 09:23:00,854 | INFO |   C-51515 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 09:23:00,952 | INFO |   C-51968 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 09:23:01,026 | INFO |   C-51653 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:23:01,092 | INFO | [C-51353] Ahalia School of Pharmacy | pages=15 emails=0
+2026-09-03 09:23:01,102 | INFO |   C-51658 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 09:23:01,102 | ERROR | [C-51969] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:23:01,159 | INFO | [C-51515] COLLEGE OF NURSING THALASSERY | pages=15 emails=0
+2026-09-03 09:23:01,251 | INFO | [C-51658] Malabar Arts and Science Collegefor Women,Chekkiad | pages=15 emails=0
+2026-09-03 09:23:01,410 | INFO |   C-51971 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:23:01,585 | INFO | [C-51971] AHALIA AYURVEDA MEDICAL COLLEGE | pages=15 emails=0
+2026-09-03 09:23:02,049 | INFO |   C-51539 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 09:23:02,056 | INFO |   C-51653 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:23:02,342 | INFO |   C-51690 ... tried 6 links (loaded 5 pages, 5s)
+2026-09-03 09:23:02,420 | INFO | [C-51653] Muslim Association College of Arts and Science | pages=15 emails=0
+2026-09-03 09:23:03,122 | INFO |   C-51968 ... tried 9 links (loaded 8 pages, 5s)
+2026-09-03 09:23:03,216 | INFO |   C-51768 ... tried 3 links (loaded 2 pages, 5s)
+2026-09-03 09:23:04,622 | INFO |   C-51690 ... tried 9 links (loaded 8 pages, 7s)
+2026-09-03 09:23:04,839 | INFO |   C-51539 ... tried 9 links (loaded 8 pages, 7s)
+2026-09-03 09:23:04,984 | INFO |   C-51968 ... tried 12 links (loaded 11 pages, 7s)
+2026-09-03 09:23:05,089 | INFO |   C-51670 ... tried 3 links (loaded 2 pages, 7s)
+2026-09-03 09:23:06,413 | INFO |   C-51670 ... tried 6 links (loaded 5 pages, 9s)
+2026-09-03 09:23:06,459 | INFO |   C-51968 ... tried 15 links (loaded 14 pages, 9s)
+2026-09-03 09:23:06,480 | INFO |   C-51690 ... tried 12 links (loaded 11 pages, 9s)
+2026-09-03 09:23:06,882 | INFO | [C-51968] POYANIL COLLEGE OF NURSING | pages=15 emails=0
+2026-09-03 09:23:07,148 | INFO |   C-51539 ... tried 12 links (loaded 11 pages, 9s)
+2026-09-03 09:23:07,758 | INFO |   C-51670 ... tried 9 links (loaded 8 pages, 10s)
+2026-09-03 09:23:08,478 | INFO |   C-51690 ... tried 15 links (loaded 14 pages, 11s)
+2026-09-03 09:23:08,989 | INFO | [C-51690] MOTHER THERESA COLLEGE | pages=15 emails=0
+2026-09-03 09:23:09,138 | INFO |   C-51670 ... tried 12 links (loaded 11 pages, 11s)
+2026-09-03 09:23:09,190 | INFO |   C-51768 ... tried 6 links (loaded 5 pages, 11s)
+2026-09-03 09:23:09,880 | INFO |   C-51539 ... tried 15 links (loaded 14 pages, 12s)
+2026-09-03 09:23:10,432 | INFO |   C-51670 ... tried 15 links (loaded 14 pages, 13s)
+2026-09-03 09:23:10,727 | INFO | [C-51539] ERANAD KNOWLEDGE CITY COLLEGE OF ARCHITECTURE, CHERUKULAM, MANJERI | pages=15 emails=0
+2026-09-03 09:23:10,876 | INFO | [C-51670] BABY MEMORIAL COLLEGE OF ALLIED MEDICAL SCIENCES | pages=15 emails=0
+2026-09-03 09:23:14,294 | INFO |   C-51768 ... tried 9 links (loaded 8 pages, 17s)
+2026-09-03 09:23:18,939 | INFO |   C-51768 ... tried 12 links (loaded 11 pages, 21s)
+2026-09-03 09:23:24,817 | INFO |   C-51768 ... tried 15 links (loaded 14 pages, 27s)
+2026-09-03 09:23:26,578 | INFO | [C-51768] SREENARAYANA GURU COLLEGE OF ARTS AND SCIENCE, PAINGOTTOOR, KADAVOOR,  | pages=15 emails=0
+2026-09-03 09:23:26,579 | INFO |   [Audio] Milestone: 275 colleges processed in this cycle
+2026-09-03 09:23:26,608 | INFO | START C-51972 | BHARATHAMATHA COLLEGE OF ARTS AND SCIENCE | http://www.bharathamathacollege.in/
+2026-09-03 09:23:26,608 | INFO |   C-51972 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:23:26,609 | INFO | START C-51988 | COLLEGE OF APPLIED SCIENCE,KARTHIKAPPALLY | http://caskarthikapally.ihrd.ac.in/
+2026-09-03 09:23:26,609 | INFO |   C-51988 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:23:26,611 | INFO | START C-52084 | MANNAM NSS COLLEGE, EDAMULACKAL, ANCHAL | http://www.mannamnsscollege.org/
+2026-09-03 09:23:26,611 | INFO | START C-51993 | SREE NARAYANA GURU COLLEGE OF ADVANCED STUDIES, VAZHUKUMPARA | http://www.sngcollegevazhukumpara.org/
+2026-09-03 09:23:26,611 | INFO | START C-52016 | Mar Thoma College for the Hearing Impaired, Cherkala | http://www.marthoma.ac.in/
+2026-09-03 09:23:26,611 | INFO | START C-51978 | CHRIST COLLEGE | http://christcollegekattappana.org/
+2026-09-03 09:23:26,611 | INFO |   C-52084 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:23:26,612 | INFO | START C-51974 | R.SANKAR SMARAKA SREE NARAYANA COLLEGE Nedumkunnam Chanagana | http://www.sncollegenedumkunnam.com/
+2026-09-03 09:23:26,613 | INFO |   C-51993 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:23:26,613 | INFO | START C-52032 | TALENT INSTITUTE OF ARCHITECTURE (TIBA) | http://www.talentiba.org/
+2026-09-03 09:23:26,613 | INFO | START C-52081 | LAXMI MEGHAN COLLEGE OF NURSING | http://www.laxmimeghan.com/
+2026-09-03 09:23:26,613 | INFO | START C-52000 | M E S GOLDEN JUBILEE COLLEGE KOTTAYAM | http://www.mescollegekottayam.com/
+2026-09-03 09:23:26,613 | INFO | START C-52024 | COLLEGE OF APPLIED SCIENCE | http://caskalanjoor.ihrd.ac.in/
+2026-09-03 09:23:26,614 | INFO | START C-52027 | THEJUS COLLEGE OF ATCHITECTURE | http://www.thejusarch.ac.in/
+2026-09-03 09:23:26,616 | INFO | START C-51975 | EDUCOS ARTS AND SCIENCE COLLEGE | http://educoskuttiadi.in/
+2026-09-03 09:23:26,616 | INFO | START C-52033 | SMI ARTS AND SCIENCE COLLEGE | https://smicollegekunhippally.com/
+2026-09-03 09:23:26,616 | INFO | START C-52008 | C K NAIR ARTS AND MANAGEMENT COLLEGE | http://www.cknaircollege.com/
+2026-09-03 09:23:26,616 | INFO | START C-52115 | Government Arts and Science College, Tavanur | http://gasthavanur.ac.in/
+2026-09-03 09:23:26,616 | INFO | START C-52149 | MICHAELS INSTITUTE OF MANAGEMENT AND TECHNOLOGY | http://mimat.in/
+2026-09-03 09:23:26,617 | INFO | START C-52003 | KMM COLLEGE FOR WOMEN | http://www.kmmwomenscollege.com/
+2026-09-03 09:23:26,617 | INFO | START C-52126 | MOTHER COLLEGE OF PARAMEDICAL SCIENCES, Thrissur | http://www.motherhospitalthrissur.org/
+2026-09-03 09:23:26,617 | INFO |   C-52016 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:23:26,617 | INFO | START C-51976 | KODIYERI BALAKRISHAN MEMORIAL GOVT. COLLEGE (KBMGC), THALASS | http://govtcollegetly.ac.in/
+2026-09-03 09:23:26,617 | INFO | START C-52085 | MAHATHAMA GANDHI UNIVERSITY INSTITUTE OF ARTS AND COMMERCE,C | http://cacpta.cpas.ac.in/
+2026-09-03 09:23:26,617 | INFO |   C-51978 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:23:26,618 | INFO | START C-51995 | GOVERNMENT ARTS AND SCIENCE COLLEGE,NADAPURAM,P.O.VANIMEL,(V | http://www.governmentcollegenadapuram.ac.in/
+2026-09-03 09:23:26,618 | INFO | START C-52029 | VIGYAAN COLLEGE OF APPLIED SCIENCES | http://www.vigyaancollege.in/
+2026-09-03 09:23:26,618 | INFO |   C-51974 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:23:26,618 | INFO | START C-52098 | CONCORD ARTS AND SCIENCE COLLEGE,MUTTANUR | http://www.concordeducity.com/
+2026-09-03 09:23:26,618 | INFO | START C-52082 | Dr.PALPU COLLEGE OF ARTS AND SCIENCE | http://www.drpalpucollege.com/
+2026-09-03 09:23:26,619 | INFO |   C-52032 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:23:26,619 | INFO |   C-52081 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:23:26,619 | INFO |   C-52000 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:23:26,619 | INFO |   C-52024 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:23:26,619 | INFO |   C-52027 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:23:26,619 | INFO |   C-51975 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:23:26,619 | INFO |   C-52033 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:23:26,620 | INFO |   C-52008 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:23:26,620 | INFO |   C-52115 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:23:26,620 | INFO |   C-52149 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:23:26,620 | INFO |   C-52003 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:23:26,620 | INFO |   C-52126 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:23:26,620 | INFO |   C-51976 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:23:26,620 | INFO |   C-52085 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:23:26,621 | INFO |   C-51995 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:23:26,621 | INFO |   C-52029 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:23:26,621 | INFO |   C-52098 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:23:26,621 | INFO |   C-52082 ... tried 1 links (loaded 0 pages, 0s)
+2026-09-03 09:23:26,637 | ERROR | [C-51972] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:23:26,646 | ERROR | [C-52016] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:23:26,647 | ERROR | [C-51993] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:23:26,650 | ERROR | [C-52084] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:23:26,668 | ERROR | [C-52115] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:23:26,671 | ERROR | [C-51995] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:23:26,693 | ERROR | [C-52081] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:23:26,698 | ERROR | [C-52085] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:23:26,701 | ERROR | [C-51974] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:23:26,714 | ERROR | [C-52003] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:23:26,770 | ERROR | [C-52000] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:23:26,802 | ERROR | [C-52008] FAILED: Site down or unreachable: ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-09-03 09:23:26,938 | INFO |   C-51978 ... tried 3 links (loaded 2 pages, 0s)
+2026-09-03 09:23:27,157 | INFO |   C-52032 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:23:27,234 | INFO |   C-51988 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:23:27,329 | INFO |   C-52024 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:23:27,335 | INFO |   C-52149 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:23:27,367 | INFO |   C-52098 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:23:27,497 | INFO |   C-51975 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:23:27,542 | INFO |   C-51978 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:23:27,823 | INFO |   C-52029 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:23:27,894 | INFO |   C-52149 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:23:27,937 | INFO |   C-52027 ... tried 3 links (loaded 2 pages, 1s)
+2026-09-03 09:23:27,989 | INFO |   C-51988 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:23:28,023 | INFO |   C-52098 ... tried 6 links (loaded 5 pages, 1s)
+2026-09-03 09:23:28,230 | INFO |   C-52032 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:23:28,273 | INFO |   C-52024 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:23:28,376 | INFO |   C-51975 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:23:28,454 | INFO |   C-52149 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:23:28,455 | INFO |   C-52082 ... tried 3 links (loaded 2 pages, 2s)
+2026-09-03 09:23:28,505 | INFO |   C-51978 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:23:28,589 | INFO |   C-51988 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:23:28,696 | INFO |   C-52098 ... tried 9 links (loaded 8 pages, 2s)
+2026-09-03 09:23:28,761 | INFO |   C-52029 ... tried 6 links (loaded 5 pages, 2s)
+2026-09-03 09:23:28,881 | INFO |   C-51978 ... tried 12 links (loaded 11 pages, 2s)
+2026-09-03 09:23:28,897 | INFO |   C-52149 ... tried 12 links (loaded 11 pages, 2s)
+2026-09-03 09:23:29,019 | INFO |   C-52098 ... tried 12 links (loaded 11 pages, 2s)
+2026-09-03 09:23:29,131 | INFO |   C-52024 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:23:29,216 | INFO |   C-52032 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:23:29,270 | INFO |   C-52027 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 09:23:29,286 | INFO |   C-52082 ... tried 6 links (loaded 5 pages, 3s)
+2026-09-03 09:23:29,327 | INFO |   C-51975 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:23:29,429 | INFO |   C-51988 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:23:29,478 | INFO |   C-52126 ... tried 3 links (loaded 2 pages, 3s)
+2026-09-03 09:23:29,611 | INFO |   C-51978 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 09:23:29,649 | INFO |   C-52149 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 09:23:29,702 | INFO |   C-52098 ... tried 15 links (loaded 14 pages, 3s)
+2026-09-03 09:23:29,755 | INFO |   C-52032 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:23:29,793 | INFO | [C-52149] MICHAELS INSTITUTE OF MANAGEMENT AND TECHNOLOGY | pages=15 emails=0
+2026-09-03 09:23:29,847 | INFO |   C-52082 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:23:29,916 | INFO | [C-51978] CHRIST COLLEGE | pages=15 emails=0
+2026-09-03 09:23:30,020 | INFO |   C-52024 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:23:30,027 | INFO |   C-52029 ... tried 9 links (loaded 8 pages, 3s)
+2026-09-03 09:23:30,044 | INFO | [C-52098] CONCORD ARTS AND SCIENCE COLLEGE,MUTTANUR | pages=15 emails=0
+2026-09-03 09:23:30,049 | INFO |   C-51975 ... tried 12 links (loaded 11 pages, 3s)
+2026-09-03 09:23:30,282 | INFO |   C-52082 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 09:23:30,375 | INFO |   C-52032 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:23:30,401 | INFO |   C-52027 ... tried 9 links (loaded 8 pages, 4s)
+2026-09-03 09:23:30,426 | INFO |   C-51988 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:23:30,637 | INFO | [C-52032] TALENT INSTITUTE OF ARCHITECTURE (TIBA) | pages=15 emails=0
+2026-09-03 09:23:30,638 | INFO | [C-51988] COLLEGE OF APPLIED SCIENCE,KARTHIKAPPALLY | pages=15 emails=0
+2026-09-03 09:23:30,764 | ERROR | [C-51976] FAILED: Site down or unreachable: ReadTimeout: timed out
+2026-09-03 09:23:30,913 | INFO |   C-52024 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:23:30,951 | INFO |   C-51975 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:23:30,983 | INFO |   C-52082 ... tried 15 links (loaded 14 pages, 4s)
+2026-09-03 09:23:31,014 | INFO |   C-52126 ... tried 6 links (loaded 5 pages, 4s)
+2026-09-03 09:23:31,110 | INFO |   C-52029 ... tried 12 links (loaded 11 pages, 4s)
+2026-09-03 09:23:31,112 | INFO | [C-52082] Dr.PALPU COLLEGE OF ARTS AND SCIENCE | pages=15 emails=0
+2026-09-03 09:23:31,112 | INFO | [C-52024] COLLEGE OF APPLIED SCIENCE | pages=15 emails=0
+2026-09-03 09:23:31,202 | ERROR | [C-52033] FAILED: Site down or unreachable: ReadTimeout: The read operation timed out
+2026-09-03 09:23:31,277 | INFO | [C-51975] EDUCOS ARTS AND SCIENCE COLLEGE | pages=15 emails=0
+2026-09-03 09:23:31,705 | INFO |   C-52027 ... tried 12 links (loaded 11 pages, 5s)
+2026-09-03 09:23:32,339 | INFO |   C-52029 ... tried 15 links (loaded 14 pages, 6s)
+2026-09-03 09:23:32,448 | INFO |   C-52126 ... tried 9 links (loaded 8 pages, 6s)
+2026-09-03 09:23:32,732 | INFO | [C-52029] VIGYAAN COLLEGE OF APPLIED SCIENCES | pages=15 emails=0
+2026-09-03 09:23:33,057 | INFO |   C-52027 ... tried 15 links (loaded 14 pages, 6s)
+2026-09-03 09:23:33,530 | INFO | [C-52027] THEJUS COLLEGE OF ATCHITECTURE | pages=15 emails=0
+2026-09-03 09:23:34,853 | INFO |   C-52126 ... tried 12 links (loaded 11 pages, 8s)
+2026-09-03 09:23:37,175 | INFO |   C-52126 ... tried 15 links (loaded 14 pages, 11s)
+2026-09-03 09:23:37,609 | INFO | [C-52126] MOTHER COLLEGE OF PARAMEDICAL SCIENCES, Thrissur | pages=15 emails=0

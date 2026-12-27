@@ -1,0 +1,25 @@
+{
+  "query_templates": [
+    "site:x.com \"{name}\"",
+    "site:twitter.com \"{name}\"",
+    "\"{name}\" twitter"
+  ],
+  "engines": [
+    "bing",
+    "yandex",
+    "yahoo"
+  ],
+  "max_results": 10,
+  "min_match_score": 0.55,
+  "max_handles_per_college": 3,
+  "workers": 2,
+  "batch": 0,
+  "progress_every": 1000,
+  "notify_milestones": [
+    50,
+    75
+  ],
+  "blocked_pause_seconds": 300,
+  "db_path": null,
+  "source_db_path": null
+}

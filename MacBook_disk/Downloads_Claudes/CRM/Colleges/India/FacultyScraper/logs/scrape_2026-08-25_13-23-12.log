@@ -1,0 +1,1635 @@
+2026-08-25 13:23:12,342 | INFO | Log file: /Users/sandeepjain/Downloads/Claudes/CRM/Colleges/India/FacultyScraper/logs/scrape_2026-08-25_13-23-12.log
+2026-08-25 13:23:12,343 | INFO | 
+2026-08-25 13:23:12,343 | INFO | ==============================================================
+2026-08-25 13:23:12,344 | INFO | SUMMARY | overall database status (start)
+2026-08-25 13:23:12,344 | INFO | ==============================================================
+2026-08-25 13:23:12,344 | INFO | Cumulative (database)
+2026-08-25 13:23:12,344 | INFO |   Colleges:              45126
+2026-08-25 13:23:12,345 | INFO |   Emails:                45008
+2026-08-25 13:23:12,345 | INFO |   Queue pending:         35480
+2026-08-25 13:23:12,345 | INFO |   Queue done:            6784
+2026-08-25 13:23:12,346 | INFO |   Queue failed:          2841
+2026-08-25 13:23:12,346 | INFO |   Queue skipped:         11
+2026-08-25 13:23:12,346 | INFO | --------------------------------------------------------------
+2026-08-25 13:23:12,346 | INFO | DB: /Users/sandeepjain/Downloads/Claudes/CRM/databases/colleges/india/faculty_emails.db
+2026-08-25 13:23:12,346 | INFO | ==============================================================
+2026-08-25 13:23:12,347 | INFO | 
+2026-08-25 13:23:12,347 | INFO | Starting scrape | pending=35480 emails=45008 limit=250 max_pages=80 delay=2.5±2.0s college_pause=8.0±6.0s max_emails=none state=Andhra Pradesh
+2026-08-25 13:23:12,810 | INFO | [1/250] C-51879 | Mangalakara Degree College, Jagaraju Palli
+2026-08-25 13:23:12,810 | INFO |   URL: http://www.mangalakaradegreecollege.com/
+2026-08-25 13:23:12,932 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:23:18,781 | INFO |   [Pause] 5.8s before next college
+2026-08-25 13:23:18,782 | INFO | [2/250] C-51893 | SRINIVASA DEGREE COLLEGE, JAMMALAMADUGU
+2026-08-25 13:23:18,783 | INFO |   URL: http://www.srinivasaedu.org/
+2026-08-25 13:23:18,854 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:23:25,030 | INFO |   [Pause] 6.2s before next college
+2026-08-25 13:23:25,030 | INFO | [3/250] C-51923 | GOVERNMENT DEGREE COLLEGE,RAMACHANDRAPURAM
+2026-08-25 13:23:25,031 | INFO |   URL: http://www.gdcrcpm.ac.in/
+2026-08-25 13:23:37,706 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 13:23:51,813 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 13:24:04,057 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 13:24:14,112 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 13:24:26,855 | INFO |   -> pages=23 emails=2
+2026-08-25 13:24:26,856 | INFO |   EMAIL: visakhapatnam.idcollege@gmail.com | name=- | source=http://www.gdcrcpm.ac.in/
+2026-08-25 13:24:26,857 | INFO |   EMAIL: jkcrjyec.ramachandrapuram@gmail.com | name=- | source=http://www.gdcrcpm.ac.in/
+2026-08-25 13:24:35,578 | INFO |   [Pause] 8.7s before next college
+2026-08-25 13:24:35,578 | INFO | [4/250] C-52006 | ACSR GOVERNMENT MEDICAL COLLEGE
+2026-08-25 13:24:35,579 | INFO |   URL: http://www.acsrgmcnlr.edu.in/
+2026-08-25 13:24:47,759 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 13:25:02,615 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 13:25:16,258 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 13:25:22,385 | INFO |   -> pages=16 emails=0
+2026-08-25 13:25:28,705 | INFO |   [Pause] 6.3s before next college
+2026-08-25 13:25:28,705 | INFO | [5/250] C-52007 | MEDHA DEGREE COLLEGE
+2026-08-25 13:25:28,706 | INFO |   URL: http://medhagroups.com/
+2026-08-25 13:25:28,850 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:25:40,053 | INFO |   [Pause] 11.2s before next college
+2026-08-25 13:25:40,053 | INFO | [6/250] C-52041 | SRI KRISHNA CHAITANYA DEGREE COLLEGE, NARSARAOPET
+2026-08-25 13:25:40,054 | INFO |   URL: http://www.skcdc.com/
+2026-08-25 13:25:40,193 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:25:53,447 | INFO |   [Pause] 13.2s before next college
+2026-08-25 13:25:53,448 | INFO | [7/250] C-52042 | SRI GOWTHAMI DEGREE COLLEGE, CHIRALA
+2026-08-25 13:25:53,449 | INFO |   URL: http://www.srigowthamidegreechirala.in/
+2026-08-25 13:25:53,544 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:25:56,018 | INFO |   [Pause] 2.4s before next college
+2026-08-25 13:25:56,019 | INFO | [8/250] C-52043 | SRI VIVEKA DEGREE COLLEGE, KANDUKUAR
+2026-08-25 13:25:56,020 | INFO |   URL: http://www.vivekakdkr.org/
+2026-08-25 13:25:56,112 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:26:08,415 | INFO |   [Pause] 12.3s before next college
+2026-08-25 13:26:08,415 | INFO | [9/250] C-52108 | Vagdevi Degree College, Narsaraopeta
+2026-08-25 13:26:08,416 | INFO |   URL: https://vagdevidegreecollege.com/
+2026-08-25 13:26:08,521 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:26:19,174 | INFO |   [Pause] 10.6s before next college
+2026-08-25 13:26:19,175 | INFO | [10/250] C-54054 | VIKAS INSTITUTE OF PHARMACEUTICAL SCIENCES
+2026-08-25 13:26:19,175 | INFO |   URL: http://vips.global/
+2026-08-25 13:26:30,868 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 13:26:43,637 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 13:26:57,830 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 13:27:11,252 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 13:27:24,759 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 13:27:37,377 | INFO |   ... tried 30 links (successfully loaded 29 pages) ...
+2026-08-25 13:27:38,750 | INFO |   -> pages=30 emails=0
+2026-08-25 13:27:43,804 | INFO |   [Pause] 5.0s before next college
+2026-08-25 13:27:43,805 | INFO | [11/250] C-54177 | sri sainatha degree college
+2026-08-25 13:27:43,806 | INFO |   URL: http://srisainathedu.org.com/
+2026-08-25 13:27:44,230 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:27:53,068 | INFO |   [Pause] 8.8s before next college
+2026-08-25 13:27:53,069 | INFO | [12/250] C-54179 | NOVA PG COLLEGE(MBA)
+2026-08-25 13:27:53,069 | INFO |   URL: http://www.nova.ac.in/
+2026-08-25 13:27:53,261 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:28:01,479 | INFO |   [Pause] 8.2s before next college
+2026-08-25 13:28:01,479 | INFO | [13/250] C-54180 | S S R DEGREE COLLEGE
+2026-08-25 13:28:01,480 | INFO |   URL: http://www.ssrcollegemtm.com/
+2026-08-25 13:28:11,676 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 13:28:25,511 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 13:28:40,164 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 13:28:45,445 | INFO |   -> pages=16 emails=0
+2026-08-25 13:28:57,701 | INFO |   [Pause] 12.2s before next college
+2026-08-25 13:28:57,702 | INFO | [14/250] C-54181 | AYYANNA DEGREE COLLEGE
+2026-08-25 13:28:57,703 | INFO |   URL: http://www.ayyannaeducations.org/
+2026-08-25 13:29:08,725 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 13:29:25,651 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 13:29:40,125 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 13:29:53,116 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 13:30:04,616 | INFO |   -> pages=23 emails=1
+2026-08-25 13:30:04,617 | INFO |   EMAIL: ayyannacollegekkp@gmail.com | name=- | source=http://www.ayyannaeducations.org/contactus.php
+2026-08-25 13:30:18,347 | INFO |   [Pause] 13.7s before next college
+2026-08-25 13:30:18,347 | INFO | [15/250] C-54182 | KITES DEGREE COLLEGE, ATCHUTHAPURAM
+2026-08-25 13:30:18,348 | INFO |   URL: https://www.kitesdegreecollege.com/
+2026-08-25 13:30:33,379 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 13:30:45,471 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 13:30:59,495 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 13:31:08,987 | INFO |   -> pages=17 emails=0
+2026-08-25 13:31:18,768 | INFO |   [Pause] 9.8s before next college
+2026-08-25 13:31:18,769 | INFO | [16/250] C-54206 | SIDDHARTHA DEGREE COLLEGE
+2026-08-25 13:31:18,770 | INFO |   URL: https://siddharthaygr.org/
+2026-08-25 13:31:18,851 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:31:23,634 | INFO |   [Pause] 4.7s before next college
+2026-08-25 13:31:23,634 | INFO | [17/250] C-54208 | Netaji Degree College, Vinjamur
+2026-08-25 13:31:23,635 | INFO |   URL: http://netajiinstitionsvinjamur.co.in/
+2026-08-25 13:31:23,721 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:31:30,547 | INFO |   [Pause] 6.8s before next college
+2026-08-25 13:31:30,548 | INFO | [18/250] C-54236 | Sri Vivekananda Degree College, Vinjamur
+2026-08-25 13:31:30,549 | INFO |   URL: http://srivivekanandadegreecollegevinjamur.in/
+2026-08-25 13:31:30,650 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:31:42,195 | INFO |   [Pause] 11.5s before next college
+2026-08-25 13:31:42,195 | INFO | [19/250] C-54358 | MADHURAI MEENAKSHI DEGREE COLLEGE
+2026-08-25 13:31:42,196 | INFO |   URL: http://www.solointerns.com/
+2026-08-25 13:31:42,340 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:31:47,376 | INFO |   [Pause] 5.0s before next college
+2026-08-25 13:31:47,377 | INFO | [20/250] C-54369 | SIDDARTHA COLLEGE OF PHYSICAL EDUCATION -TIRUPATI
+2026-08-25 13:31:47,377 | INFO |   URL: http://www.siddarthaphysicaledu.in/
+2026-08-25 13:32:08,702 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 13:32:22,630 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 13:32:35,575 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 13:32:53,198 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 13:33:15,596 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 13:33:23,883 | INFO |   -> pages=26 emails=1
+2026-08-25 13:33:23,884 | INFO |   EMAIL: siddarthabped@gmail.com | name=- | source=https://siddarthaphysicaledu.in/
+2026-08-25 13:33:33,870 | INFO |   [Pause] 10.0s before next college
+2026-08-25 13:33:33,870 | INFO | [21/250] C-54370 | SRI SHIRDI SAI DEGREE COLLEGE
+2026-08-25 13:33:33,871 | INFO |   URL: http://sssdc.edu.in/
+2026-08-25 13:33:33,957 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:33:37,579 | INFO |   [Pause] 3.6s before next college
+2026-08-25 13:33:37,580 | INFO | [22/250] C-54371 | SRI SHIRIDI SAI NARAYANA DEGREE COLLEGE
+2026-08-25 13:33:37,581 | INFO |   URL: http://sssndc.edu.in/
+2026-08-25 13:33:37,665 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:33:44,373 | INFO |   [Pause] 6.7s before next college
+2026-08-25 13:33:44,374 | INFO | [23/250] C-54372 | Aditya Degree College
+2026-08-25 13:33:44,374 | INFO |   URL: http://www.rajadegree.ac.in/
+2026-08-25 13:33:44,462 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:33:47,866 | INFO |   [Pause] 3.4s before next college
+2026-08-25 13:33:47,866 | INFO | [24/250] C-54373 | ASIAN COLLEGE OF HOTEL MANAGEMENT
+2026-08-25 13:33:47,867 | INFO |   URL: http://www.asiancollege.ac.in/
+2026-08-25 13:33:47,960 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:33:57,162 | INFO |   [Pause] 9.2s before next college
+2026-08-25 13:33:57,162 | INFO | [25/250] C-54374 | CHAITANYA DEGREE COLLEGE-PAMARRU
+2026-08-25 13:33:57,163 | INFO |   URL: http://cdcpamarru.com/
+2026-08-25 13:33:57,303 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:33:57,304 | INFO |   [Audio] Milestone: 25 colleges processed in this cycle
+2026-08-25 13:34:09,502 | INFO |   [Pause] 11.7s before next college
+2026-08-25 13:34:09,502 | INFO | [26/250] C-54375 | JANET DEGREE COLLEGE
+2026-08-25 13:34:09,503 | INFO |   URL: http://uccicesda.com/
+2026-08-25 13:34:09,657 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:34:16,342 | INFO |   [Pause] 6.7s before next college
+2026-08-25 13:34:16,342 | INFO | [27/250] C-54376 | SRI VIJAYANANDA DEGREE COLLEGE, Machilipatnam
+2026-08-25 13:34:16,343 | INFO |   URL: http://srivijayanandacollegemtm.com/
+2026-08-25 13:34:16,487 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:34:21,020 | INFO |   [Pause] 4.5s before next college
+2026-08-25 13:34:21,020 | INFO | [28/250] C-54378 | ALLIANCE COLLEGE OF HOTEL MANAGEMENT
+2026-08-25 13:34:21,021 | INFO |   URL: http://alliancemgt.org/
+2026-08-25 13:34:31,011 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 13:34:40,731 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 13:34:50,688 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 13:34:55,995 | INFO |   -> pages=16 emails=0
+2026-08-25 13:35:09,579 | INFO |   [Pause] 13.6s before next college
+2026-08-25 13:35:09,580 | INFO | [29/250] C-54379 | TRINITY COLLEGE OF EDUCATION
+2026-08-25 13:35:09,580 | INFO |   URL: http://trinitycollegeofeducation.com/
+2026-08-25 13:35:09,712 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:35:12,232 | INFO |   [Pause] 2.5s before next college
+2026-08-25 13:35:12,232 | INFO | [30/250] C-54464 | Narayana B.P.Ed. College, Tadipatri
+2026-08-25 13:35:12,233 | INFO |   URL: http://www.nara2015.com/
+2026-08-25 13:35:12,378 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:35:26,082 | INFO |   [Pause] 13.7s before next college
+2026-08-25 13:35:26,082 | INFO | [31/250] C-54466 | Space Degree College for Women, Kadiri
+2026-08-25 13:35:26,083 | INFO |   URL: http://www.spacedegreecollegeforwomen.com/
+2026-08-25 13:35:26,226 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:35:34,484 | INFO |   [Pause] 8.2s before next college
+2026-08-25 13:35:34,484 | INFO | [32/250] C-54467 | Sreedevi Degree College, Borampalli, Kalyandurg
+2026-08-25 13:35:34,485 | INFO |   URL: http://sreedevidegree.in/
+2026-08-25 13:35:34,576 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:35:47,862 | INFO |   [Pause] 13.2s before next college
+2026-08-25 13:35:47,862 | INFO | [33/250] C-54469 |  SRI VARI DEGREE COLLEGE
+2026-08-25 13:35:47,863 | INFO |   URL: http://www.srivari.org/
+2026-08-25 13:36:09,486 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 13:36:22,778 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 13:36:36,940 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 13:36:58,103 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 13:37:15,855 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 13:37:20,256 | INFO |   -> pages=25 emails=3
+2026-08-25 13:37:20,256 | INFO |   EMAIL: ceo@srivari.org | name=- | source=https://srivari.org/
+2026-08-25 13:37:20,257 | INFO |   EMAIL: xmediaseoxbs@gmail.com | name=- | source=https://srivari.org/
+2026-08-25 13:37:20,257 | INFO |   EMAIL: tamilamuthan406@gmail.com | name=- | source=https://srivari.org/
+2026-08-25 13:37:26,354 | INFO |   [Pause] 6.1s before next college
+2026-08-25 13:37:26,354 | INFO | [34/250] C-54471 | DIVYA COLLEGE OF EDUCATION
+2026-08-25 13:37:26,355 | INFO |   URL: http://www.divyacollegesrjy.org.in/
+2026-08-25 13:37:43,093 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 13:38:01,583 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 13:38:27,640 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 13:38:42,052 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 13:39:06,433 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 13:39:10,049 | INFO |   -> pages=26 emails=1
+2026-08-25 13:39:10,050 | INFO |   EMAIL: dvya747@gmail.com | name=- | source=https://www.divyacollegesrjy.org.in/
+2026-08-25 13:39:12,448 | INFO |   [Pause] 2.4s before next college
+2026-08-25 13:39:12,448 | INFO | [35/250] C-54473 | KAKINADA COLLEGE OF EDUCATION
+2026-08-25 13:39:12,449 | INFO |   URL: http://www.kakinadacoe.in/
+2026-08-25 13:39:33,287 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 13:40:00,319 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 13:40:24,424 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 13:40:45,221 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 13:41:01,491 | INFO |   -> pages=23 emails=1
+2026-08-25 13:41:01,491 | INFO |   EMAIL: kakinada.college.of.education@gmail.com | name=- | source=http://kakinadacoe.in/
+2026-08-25 13:41:15,092 | INFO |   [Pause] 13.5s before next college
+2026-08-25 13:41:15,092 | INFO | [36/250] C-54474 | Smt.BARLA SUBBALAKSHMI DEGREE COLLEGE
+2026-08-25 13:41:15,093 | INFO |   URL: http://www.degree.divyacollegesrjy.org.in/
+2026-08-25 13:41:15,395 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:41:27,777 | INFO |   [Pause] 12.4s before next college
+2026-08-25 13:41:27,778 | INFO | [37/250] C-54475 | SREE KONASEEMA BHANOJI RAMARS COLLEGE
+2026-08-25 13:41:27,779 | INFO |   URL: http://www.skbrcollege.org/
+2026-08-25 13:41:41,479 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 13:41:54,297 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 13:42:04,130 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 13:42:08,146 | INFO |   -> pages=16 emails=0
+2026-08-25 13:42:12,228 | INFO |   [Pause] 4.0s before next college
+2026-08-25 13:42:12,228 | INFO | [38/250] C-54477 | Social Welfare Residential Government Degree College for Girls, Kanchi
+2026-08-25 13:42:12,229 | INFO |   URL: http://www.swrgdcgkch.ac.in/
+2026-08-25 13:42:12,317 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:42:24,260 | INFO |   [Pause] 11.9s before next college
+2026-08-25 13:42:24,261 | INFO | [39/250] C-54478 | SRI V.R.J.C. WOMENS DEGREE COLLEGE
+2026-08-25 13:42:24,262 | INFO |   URL: http://www.srivrjcwdc.com.in/
+2026-08-25 13:42:24,306 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:42:37,543 | INFO |   [Pause] 13.2s before next college
+2026-08-25 13:42:37,543 | INFO | [40/250] C-54480 | Government Degree college Arakuvalley
+2026-08-25 13:42:37,544 | INFO |   URL: http://gdcaraku.ac.in/
+2026-08-25 13:42:51,974 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 13:43:04,445 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 13:43:23,186 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 13:43:40,415 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 13:43:58,768 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 13:44:15,618 | INFO |   ... tried 30 links (successfully loaded 29 pages) ...
+2026-08-25 13:44:33,364 | INFO |   ... tried 35 links (successfully loaded 34 pages) ...
+2026-08-25 13:44:37,646 | INFO |   -> pages=35 emails=0
+2026-08-25 13:44:49,909 | INFO |   [Pause] 12.2s before next college
+2026-08-25 13:44:49,909 | INFO | [41/250] C-54483 | SUN INSTITUTE OF HOTEL MANAGEMENT AND CATERING TECHNOLOGY
+2026-08-25 13:44:49,910 | INFO |   URL: http://www.sun.edu.in/
+2026-08-25 13:45:12,340 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 13:45:29,754 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 13:45:49,712 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 13:46:13,421 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 13:46:53,345 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 13:47:08,474 | INFO |   -> pages=26 emails=1
+2026-08-25 13:47:08,475 | INFO |   EMAIL: executivedirector@sun.edu.in | name=- | source=https://www.sun.edu.in/
+2026-08-25 13:47:12,178 | INFO |   [Pause] 3.7s before next college
+2026-08-25 13:47:12,178 | INFO | [42/250] C-54484 | VIDHYARDHI DEGREE COLLEGE CHODAVARAM
+2026-08-25 13:47:12,179 | INFO |   URL: http://vidhyardhidegreecollege.com/
+2026-08-25 13:47:12,315 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:47:23,887 | INFO |   [Pause] 11.5s before next college
+2026-08-25 13:47:23,888 | INFO | [43/250] C-54487 | SRI VENKATA SRINIVASA DEGREE COLLEGE , MAKKUVA
+2026-08-25 13:47:23,889 | INFO |   URL: http://svsdc.org/
+2026-08-25 13:47:35,525 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 13:47:52,318 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 13:48:06,114 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 13:48:20,520 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 13:48:29,448 | INFO |   -> pages=22 emails=0
+2026-08-25 13:48:40,007 | INFO |   [Pause] 10.5s before next college
+2026-08-25 13:48:40,007 | INFO | [44/250] C-54488 | ADITYA DEGREE COLLEGE FOR WOMEN
+2026-08-25 13:48:40,008 | INFO |   URL: http://www.aditya.ac.in/awdcvzm
+2026-08-25 13:48:52,861 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 13:49:07,108 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 13:49:22,289 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 13:49:30,629 | INFO |   -> pages=17 emails=0
+2026-08-25 13:49:37,805 | INFO |   [Pause] 7.1s before next college
+2026-08-25 13:49:37,805 | INFO | [45/250] C-54591 | Vignan Degree College, O.D. Cheruvu
+2026-08-25 13:49:37,806 | INFO |   URL: http://vignandegreecollegeodc.com/demo/
+2026-08-25 13:49:37,957 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:49:40,748 | INFO |   [Pause] 2.8s before next college
+2026-08-25 13:49:40,748 | INFO | [46/250] C-54593 | SRI MUNINARAYANA DEGREE COLEGE, CHOWDEPALLI
+2026-08-25 13:49:40,749 | INFO |   URL: http://www.smndc.org.in/
+2026-08-25 13:49:40,835 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:49:54,409 | INFO |   [Pause] 13.6s before next college
+2026-08-25 13:49:54,410 | INFO | [47/250] C-54594 | SRI MUNINARYANA DEGREE COLLEGE
+2026-08-25 13:49:54,411 | INFO |   URL: http://www.smndc.com/
+2026-08-25 13:49:54,806 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11002] getaddrinfo failed
+2026-08-25 13:49:57,387 | INFO |   [Pause] 2.5s before next college
+2026-08-25 13:49:57,387 | INFO | [48/250] C-54597 | Dr.PAUL RAJ ENGINEERING COLLEGE
+2026-08-25 13:49:57,388 | INFO |   URL: http://www.dprec.ac.in/
+2026-08-25 13:50:08,828 | INFO |   ... tried 5 links (successfully loaded 3 pages) ...
+2026-08-25 13:50:23,224 | INFO |   ... tried 10 links (successfully loaded 7 pages) ...
+2026-08-25 13:50:35,747 | INFO |   ... tried 15 links (successfully loaded 12 pages) ...
+2026-08-25 13:50:53,109 | INFO |   ... tried 20 links (successfully loaded 17 pages) ...
+2026-08-25 13:51:02,787 | INFO |   ... tried 25 links (successfully loaded 22 pages) ...
+2026-08-25 13:51:11,497 | INFO |   -> pages=28 emails=25
+2026-08-25 13:51:11,498 | INFO |   EMAIL: secretary@dprec.ac.in | name=Smt. V.Varalakshmi Chairman | source=http://www.dprec.ac.in/Contactus.html
+2026-08-25 13:51:11,498 | INFO |   EMAIL: dprecexam@gmail.com | name=- | source=http://www.dprec.ac.in/Contactus.html
+2026-08-25 13:51:11,499 | INFO |   EMAIL: exambranch@dprec.edu.in | name=Mr.Prasanna Kumar Academic Officer | source=http://www.dprec.ac.in/Contactus.html
+2026-08-25 13:51:11,499 | INFO |   EMAIL: hodcse@dprec.edu.in | name=- | source=http://www.dprec.ac.in/Contactus.html
+2026-08-25 13:51:11,499 | INFO |   EMAIL: hodece@dprec.edu.in | name=- | source=http://www.dprec.ac.in/Contactus.html
+2026-08-25 13:51:11,500 | INFO |   EMAIL: hodme@dprec.edu.in | name=- | source=http://www.dprec.ac.in/Contactus.html
+2026-08-25 13:51:11,500 | INFO |   EMAIL: hodeee@dprec.edu.in | name=- | source=http://www.dprec.ac.in/Contactus.html
+2026-08-25 13:51:11,500 | INFO |   EMAIL: hodsh@dprec.edu.in | name=- | source=http://www.dprec.ac.in/Contactus.html
+2026-08-25 13:51:11,500 | INFO |   EMAIL: prasanna@dprec.edu.in | name=- | source=http://www.dprec.ac.in/shFaculty.html
+2026-08-25 13:51:11,500 | INFO |   EMAIL: sornamaragatham@dprec.edu.in | name=- | source=http://www.dprec.ac.in/shFaculty.html
+2026-08-25 13:51:11,501 | INFO |   EMAIL: jagadeesh@dprec.edu.in | name=- | source=http://www.dprec.ac.in/shFaculty.html
+2026-08-25 13:51:11,501 | INFO |   EMAIL: nagaraju@dprec.edu.in | name=- | source=http://www.dprec.ac.in/shFaculty.html
+2026-08-25 13:51:11,501 | INFO |   EMAIL: praneeth@yahoo.co.in | name=- | source=http://www.dprec.ac.in/shFaculty.html
+2026-08-25 13:51:11,501 | INFO |   EMAIL: goutham@dprec.edu.in | name=- | source=http://www.dprec.ac.in/shFaculty.html
+2026-08-25 13:51:11,502 | INFO |   EMAIL: nandakumar@dprec.edu.in | name=- | source=http://www.dprec.ac.in/shFaculty.html
+2026-08-25 13:51:11,502 | INFO |   EMAIL: ramesh@dprec.edu.in | name=- | source=http://www.dprec.ac.in/shFaculty.html
+2026-08-25 13:51:11,502 | INFO |   EMAIL: rajani@dprec.edu.in | name=- | source=http://www.dprec.ac.in/shFaculty.html
+2026-08-25 13:51:11,502 | INFO |   EMAIL: chravi@dprec.edu.in | name=- | source=http://www.dprec.ac.in/shFaculty.html
+2026-08-25 13:51:11,502 | INFO |   EMAIL: deepthi@dprec.edu.in | name=- | source=http://www.dprec.ac.in/shFaculty.html
+2026-08-25 13:51:11,503 | INFO |   EMAIL: lakshmidurga@dprec.edu.in | name=- | source=http://www.dprec.ac.in/shFaculty.html
+2026-08-25 13:51:11,503 | INFO |   EMAIL: himabindhu@dprec.edu.in | name=- | source=http://www.dprec.ac.in/shFaculty.html
+2026-08-25 13:51:11,503 | INFO |   EMAIL: namitha@dprec.edu.in | name=- | source=http://www.dprec.ac.in/shFaculty.html
+2026-08-25 13:51:11,503 | INFO |   EMAIL: vinodkumar@dprec.edu.in | name=- | source=http://www.dprec.ac.in/shFaculty.html
+2026-08-25 13:51:11,503 | INFO |   EMAIL: naik_bigboss@yahoo.co.in | name=- | source=http://www.dprec.ac.in/shFaculty.html
+2026-08-25 13:51:11,504 | INFO |   EMAIL: hodhs@dprec.edu.in | name=- | source=http://www.dprec.ac.in/shContactus.html
+2026-08-25 13:51:15,508 | INFO |   [Pause] 4.0s before next college
+2026-08-25 13:51:15,508 | INFO | [49/250] C-54598 | SRI NARAHARI SETTI VENKATARAO DEGREE COLLEGE
+2026-08-25 13:51:15,509 | INFO |   URL: http://na.com/
+2026-08-25 13:51:28,214 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 13:51:46,576 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 13:52:04,271 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 13:52:16,087 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 13:52:31,542 | INFO |   -> pages=23 emails=0
+2026-08-25 13:52:40,157 | INFO |   [Pause] 8.6s before next college
+2026-08-25 13:52:40,157 | INFO | [50/250] C-54606 | Donbosco Degree College
+2026-08-25 13:52:40,158 | INFO |   URL: http://donboscocollegenarsipatnam.com/
+2026-08-25 13:52:52,900 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 13:53:05,619 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 13:53:21,475 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 13:53:37,777 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 13:53:52,457 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 13:54:00,919 | INFO |   -> pages=27 emails=1
+2026-08-25 13:54:00,920 | INFO |   EMAIL: donbosconpm@gmail.com | name=- | source=https://donboscocollegenarsipatnam.com/
+2026-08-25 13:54:00,921 | INFO |   [Audio] Milestone: 50 colleges processed in this cycle
+2026-08-25 13:54:11,054 | INFO |   [Pause] 9.6s before next college
+2026-08-25 13:54:11,054 | INFO | [51/250] C-54608 | Govt. College of Nursing
+2026-08-25 13:54:11,055 | INFO |   URL: http://www.governemt college of nursing visakhapatnam/
+2026-08-25 13:54:11,115 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:54:13,360 | INFO |   [Pause] 2.2s before next college
+2026-08-25 13:54:13,361 | INFO | [52/250] C-54612 | HEZEKIAH COLLEGE OF EDUCATION
+2026-08-25 13:54:13,361 | INFO |   URL: http://hezekiahcollegeofeducation.com/
+2026-08-25 13:54:13,506 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:54:22,457 | INFO |   [Pause] 8.9s before next college
+2026-08-25 13:54:22,457 | INFO | [53/250] C-54615 | Indira College of Education
+2026-08-25 13:54:22,458 | INFO |   URL: http://www.indiracollegeofeducation.edu/
+2026-08-25 13:54:22,594 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:54:29,658 | INFO |   [Pause] 7.0s before next college
+2026-08-25 13:54:29,658 | INFO | [54/250] C-54616 | Priyadarshini Degree College
+2026-08-25 13:54:29,659 | INFO |   URL: http://indiracollegeofeducation.edu.in/
+2026-08-25 13:54:29,779 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:54:31,961 | INFO |   [Pause] 2.1s before next college
+2026-08-25 13:54:31,962 | INFO | [55/250] C-54617 | Sahitya Degree College
+2026-08-25 13:54:31,963 | INFO |   URL: http://www.sahithyadegreecollege.org/
+2026-08-25 13:54:32,059 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:54:38,087 | INFO |   [Pause] 6.0s before next college
+2026-08-25 13:54:38,087 | INFO | [56/250] C-54619 | SRI DUGGANAPALLI KRISHNAREDDY DEGREE COLLEGE. VEERABALLI
+2026-08-25 13:54:38,088 | INFO |   URL: http://www.sdkrdcvrds.co.in/
+2026-08-25 13:54:38,181 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:54:46,471 | INFO |   [Pause] 8.2s before next college
+2026-08-25 13:54:46,472 | INFO | [57/250] C-54620 | Sri Venkateswara Degree College, Mudhanur
+2026-08-25 13:54:46,473 | INFO |   URL: http://www.svdc.org/
+2026-08-25 13:54:54,302 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 13:55:09,135 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 13:55:25,385 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 13:55:30,995 | INFO |   -> pages=16 emails=0
+2026-08-25 13:55:42,568 | INFO |   [Pause] 11.5s before next college
+2026-08-25 13:55:42,568 | INFO | [58/250] C-54621 | Sri Venkateswara Degree College, Porumamilla
+2026-08-25 13:55:42,569 | INFO |   URL: http://www.svdcpml.in/
+2026-08-25 13:55:42,662 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:55:56,453 | INFO |   [Pause] 13.8s before next college
+2026-08-25 13:55:56,453 | INFO | [59/250] C-54623 | SVSRM College of Education 
+2026-08-25 13:55:56,454 | INFO |   URL: http://www.svrsmce.org/
+2026-08-25 13:56:08,799 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 13:56:20,632 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 13:56:32,776 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 13:56:50,107 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 13:56:54,560 | INFO |   -> pages=21 emails=0
+2026-08-25 13:57:07,276 | INFO |   [Pause] 12.7s before next college
+2026-08-25 13:57:07,276 | INFO | [60/250] C-54883 | K.G.R.DEGREE COLLEGE
+2026-08-25 13:57:07,277 | INFO |   URL: http://kgrdegreecollege.in/
+2026-08-25 13:57:07,490 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:57:11,131 | INFO |   [Pause] 3.6s before next college
+2026-08-25 13:57:11,132 | INFO | [61/250] C-54885 | Samata Degree College.
+2026-08-25 13:57:11,133 | INFO |   URL: http://www.samatacollege.co.in/
+2026-08-25 13:57:28,869 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 13:57:42,651 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 13:57:58,577 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 13:58:17,154 | INFO |   -> pages=19 emails=0
+2026-08-25 13:58:22,083 | INFO |   [Pause] 4.9s before next college
+2026-08-25 13:58:22,083 | INFO | [62/250] C-54919 | Jyothirmayee Degree College for Women, Kalyandurg
+2026-08-25 13:58:22,084 | INFO |   URL: http://jyothirmayeewomensdegreecollege.com/
+2026-08-25 13:58:22,233 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:58:32,463 | INFO |   [Pause] 10.2s before next college
+2026-08-25 13:58:32,463 | INFO | [63/250] C-54920 | Sri Chaitanya Degree College, Bukkarayasamudram, Anantapuramu.
+2026-08-25 13:58:32,464 | INFO |   URL: http://www.ssvea2015.in/
+2026-08-25 13:58:32,597 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 13:58:43,963 | INFO |   [Pause] 11.3s before next college
+2026-08-25 13:58:43,963 | INFO | [64/250] C-54921 | Sri Venkateswara Degree College, Guntakal
+2026-08-25 13:58:43,964 | INFO |   URL: http://www.svdcguntakal.com/
+2026-08-25 13:58:54,980 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 13:59:06,481 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 13:59:21,174 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 13:59:34,436 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 13:59:49,711 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 13:59:58,198 | INFO |   -> pages=26 emails=1
+2026-08-25 13:59:58,199 | INFO |   EMAIL: svdcollege15@gmail.com | name=Email Address | source=https://www.svdcguntakal.com/home/contactus
+2026-08-25 14:00:04,848 | INFO |   [Pause] 6.6s before next college
+2026-08-25 14:00:04,848 | INFO | [65/250] C-54922 | DNR COLLEGE OF EDUCATION 
+2026-08-25 14:00:04,849 | INFO |   URL: http://www.edu.dnrcollege.org/
+2026-08-25 14:00:22,687 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 14:00:34,817 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 14:00:51,274 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 14:01:12,320 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 14:01:17,371 | INFO |   -> pages=21 emails=1
+2026-08-25 14:01:17,372 | INFO |   EMAIL: dedenf@gmail.com | name=- | source=https://www.edu.dnrcollege.org/
+2026-08-25 14:01:20,957 | INFO |   [Pause] 3.6s before next college
+2026-08-25 14:01:20,957 | INFO | [66/250] C-54923 | SRI SHIRIDI SAI DEGREE COLLEGE, JAMMALAMADUGU 
+2026-08-25 14:01:20,958 | INFO |   URL: http://www.reeshiriisaidc.org/
+2026-08-25 14:01:21,035 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:01:25,300 | INFO |   [Pause] 4.2s before next college
+2026-08-25 14:01:25,301 | INFO | [67/250] C-54924 | Vikas College of Education, Pabbapuram
+2026-08-25 14:01:25,301 | INFO |   URL: http://vikascollegeofeducatuion.in/
+2026-08-25 14:01:25,386 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:01:28,873 | INFO |   [Pause] 3.5s before next college
+2026-08-25 14:01:28,874 | INFO | [68/250] C-54939 | SANA DEGREE COLLEGE, KOILAKUNTLA
+2026-08-25 14:01:28,875 | INFO |   URL: http://sanadegreecollege.in/
+2026-08-25 14:01:41,026 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 14:01:55,987 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 14:02:18,994 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 14:02:36,986 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 14:02:42,821 | INFO |   -> pages=21 emails=1
+2026-08-25 14:02:42,821 | INFO |   EMAIL: ramniwas977020@gmail.com | name=- | source=http://sanadegreecollege.in/dmca/
+2026-08-25 14:02:52,586 | INFO |   [Pause] 9.7s before next college
+2026-08-25 14:02:52,586 | INFO | [69/250] C-54940 | KONDAVEETI DEGREE COLLEGE-404 GOPALAPURAM
+2026-08-25 14:02:52,587 | INFO |   URL: http://www.kondaveeti.info.in/
+2026-08-25 14:02:52,684 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:02:59,648 | INFO |   [Pause] 6.9s before next college
+2026-08-25 14:02:59,649 | INFO | [70/250] C-54942 | SHANKARI DEGREE COLLEGE
+2026-08-25 14:02:59,650 | INFO |   URL: http://shankaricollege.com/
+2026-08-25 14:02:59,780 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:03:13,051 | INFO |   [Pause] 13.2s before next college
+2026-08-25 14:03:13,051 | INFO | [71/250] C-54943 | SRI RAMACHANDRA DEGREE COLLEGE
+2026-08-25 14:03:13,052 | INFO |   URL: https://www.sites.google.com/site/sriramachandradegreecollege/
+2026-08-25 14:03:30,851 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 14:03:48,733 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 14:04:04,983 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 14:04:27,822 | WARNING | [Network] Internet connection lost. Pausing for 10 seconds...
+2026-08-25 14:04:39,694 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 14:04:56,736 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 14:05:18,209 | INFO |   ... tried 30 links (successfully loaded 29 pages) ...
+2026-08-25 14:05:35,955 | INFO |   ... tried 35 links (successfully loaded 34 pages) ...
+2026-08-25 14:05:52,196 | INFO |   ... tried 40 links (successfully loaded 39 pages) ...
+2026-08-25 14:06:10,086 | INFO |   ... tried 45 links (successfully loaded 44 pages) ...
+2026-08-25 14:06:28,078 | INFO |   ... tried 50 links (successfully loaded 49 pages) ...
+2026-08-25 14:06:45,802 | INFO |   ... tried 55 links (successfully loaded 54 pages) ...
+2026-08-25 14:07:00,598 | INFO |   ... tried 60 links (successfully loaded 59 pages) ...
+2026-08-25 14:07:17,110 | INFO |   ... tried 65 links (successfully loaded 64 pages) ...
+2026-08-25 14:07:31,660 | INFO |   ... tried 70 links (successfully loaded 69 pages) ...
+2026-08-25 14:07:49,248 | INFO |   ... tried 75 links (successfully loaded 74 pages) ...
+2026-08-25 14:08:07,877 | INFO |   ... tried 80 links (successfully loaded 79 pages) ...
+2026-08-25 14:08:12,887 | INFO |   -> pages=80 emails=0
+2026-08-25 14:08:26,551 | INFO |   [Pause] 13.6s before next college
+2026-08-25 14:08:26,551 | INFO | [72/250] C-54945 | Elite Degree College
+2026-08-25 14:08:26,552 | INFO |   URL: http://www.elitedubacherla.org/
+2026-08-25 14:08:26,647 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:08:38,332 | INFO |   [Pause] 11.7s before next college
+2026-08-25 14:08:38,332 | INFO | [73/250] C-54957 | SANSKRITHI SCHOOL OF ENGINEERING, PUTTAPARTHI
+2026-08-25 14:08:38,333 | INFO |   URL: http://www.sseptp.org/
+2026-08-25 14:08:51,995 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 14:09:06,773 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 14:09:24,029 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 14:09:27,728 | INFO |   -> pages=16 emails=0
+2026-08-25 14:09:31,548 | INFO |   [Pause] 3.8s before next college
+2026-08-25 14:09:31,548 | INFO | [74/250] C-54959 | ANOOP DEGREE COLLEGE
+2026-08-25 14:09:31,549 | INFO |   URL: http://www.anoopeducational@gmail.com/
+2026-08-25 14:09:51,611 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 14:10:06,386 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 14:10:20,290 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 14:10:41,714 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 14:11:03,992 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 14:11:25,223 | INFO |   ... tried 30 links (successfully loaded 29 pages) ...
+2026-08-25 14:11:44,143 | INFO |   ... tried 35 links (successfully loaded 34 pages) ...
+2026-08-25 14:12:00,705 | INFO |   ... tried 40 links (successfully loaded 39 pages) ...
+2026-08-25 14:12:15,929 | INFO |   ... tried 45 links (successfully loaded 44 pages) ...
+2026-08-25 14:12:33,195 | INFO |   ... tried 50 links (successfully loaded 49 pages) ...
+2026-08-25 14:12:46,728 | INFO |   ... tried 55 links (successfully loaded 54 pages) ...
+2026-08-25 14:12:59,315 | INFO |   ... tried 60 links (successfully loaded 59 pages) ...
+2026-08-25 14:13:16,944 | INFO |   ... tried 65 links (successfully loaded 64 pages) ...
+2026-08-25 14:13:33,092 | INFO |   ... tried 70 links (successfully loaded 69 pages) ...
+2026-08-25 14:13:45,231 | INFO |   ... tried 75 links (successfully loaded 74 pages) ...
+2026-08-25 14:14:02,795 | INFO |   ... tried 80 links (successfully loaded 79 pages) ...
+2026-08-25 14:14:05,787 | INFO |   -> pages=80 emails=0
+2026-08-25 14:14:12,810 | INFO |   [Pause] 7.0s before next college
+2026-08-25 14:14:12,811 | INFO | [75/250] C-54960 | SIDDI DEGREE COLLEGE
+2026-08-25 14:14:12,812 | INFO |   URL: http://www.csd.net/
+2026-08-25 14:14:31,172 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 14:14:47,266 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 14:14:57,494 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 14:15:09,945 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 14:15:14,481 | INFO |   -> pages=21 emails=0
+2026-08-25 14:15:14,482 | INFO |   [Audio] Milestone: 75 colleges processed in this cycle
+2026-08-25 14:15:19,957 | INFO |   [Pause] 5.0s before next college
+2026-08-25 14:15:19,958 | INFO | [76/250] C-54963 | Prathibha Arts and Science College
+2026-08-25 14:15:19,959 | INFO |   URL: http://www.srisaiprathibhaedu.com/
+2026-08-25 14:15:37,164 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 14:15:53,932 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 14:16:15,694 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 14:16:35,001 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 14:16:42,931 | INFO |   -> pages=22 emails=2
+2026-08-25 14:16:42,932 | INFO |   EMAIL: prathibha.pkd99@gmail.com | name=- | source=https://www.srisaiprathibhaedu.com/
+2026-08-25 14:16:42,933 | INFO |   EMAIL: pkd99@gmail.com | name=- | source=https://www.srisaiprathibhaedu.com/academics
+2026-08-25 14:16:52,390 | INFO |   [Pause] 9.4s before next college
+2026-08-25 14:16:52,391 | INFO | [77/250] C-54964 | SRI RAGHAVENDRA DEGREE COLLEGE-074,ALUR
+2026-08-25 14:16:52,391 | INFO |   URL: http://www.srdcalur.wixsite.com/srdc
+2026-08-25 14:17:03,102 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 14:17:18,262 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 14:17:28,064 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 14:17:34,918 | INFO |   -> pages=17 emails=0
+2026-08-25 14:17:38,674 | INFO |   [Pause] 3.7s before next college
+2026-08-25 14:17:38,674 | INFO | [78/250] C-54965 | GEETANJALI DEGREE COLLEGE
+2026-08-25 14:17:38,675 | INFO |   URL: http://geniusbraintrainers.com/
+2026-08-25 14:17:38,804 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:17:43,960 | INFO |   [Pause] 5.1s before next college
+2026-08-25 14:17:43,960 | INFO | [79/250] C-55014 | Aadilakshmi college of Education
+2026-08-25 14:17:43,961 | INFO |   URL: http://www.adlkcoe.com/
+2026-08-25 14:17:58,873 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 14:18:10,942 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 14:18:23,122 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 14:18:38,100 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 14:18:42,710 | INFO |   -> pages=22 emails=0
+2026-08-25 14:18:45,335 | INFO |   [Pause] 2.6s before next college
+2026-08-25 14:18:45,336 | INFO | [80/250] C-55017 | LITTLE ROSE COLLEGE OF EDUCATION
+2026-08-25 14:18:45,336 | INFO |   URL: http://www.littlerose.org.in/
+2026-08-25 14:18:45,433 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:18:54,936 | INFO |   [Pause] 9.5s before next college
+2026-08-25 14:18:54,937 | INFO | [81/250] C-55018 | VIVEKANANDA DEGREE COLLEGE
+2026-08-25 14:18:54,938 | INFO |   URL: http://www.vivekananda.org.in/
+2026-08-25 14:18:55,032 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:19:00,670 | INFO |   [Pause] 5.6s before next college
+2026-08-25 14:19:00,670 | INFO | [82/250] C-55028 | Elim College of Education 
+2026-08-25 14:19:00,671 | INFO |   URL: http://www.elimcoeamp.org.in/
+2026-08-25 14:19:00,766 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:19:05,278 | INFO |   [Pause] 4.5s before next college
+2026-08-25 14:19:05,278 | INFO | [83/250] C-55029 | HAJIKAREEM COLLEGE OF EDUCATION
+2026-08-25 14:19:05,279 | INFO |   URL: http://www.hkcebkrap.com/
+2026-08-25 14:19:05,405 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:19:10,913 | INFO |   [Pause] 5.5s before next college
+2026-08-25 14:19:10,913 | INFO | [84/250] C-55031 | AKULA SREE RAMULU COLLEGE of EDUCATION Kovvur
+2026-08-25 14:19:10,914 | INFO |   URL: http://www.bedkvr.asrgroup.co.in/
+2026-08-25 14:19:11,048 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:19:13,863 | INFO |   [Pause] 2.8s before next college
+2026-08-25 14:19:13,863 | INFO | [85/250] C-55032 | B.R.S.DEGREE COLLEGE
+2026-08-25 14:19:13,864 | INFO |   URL: http://www.brs.com/
+2026-08-25 14:19:26,332 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 14:19:43,229 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 14:20:02,085 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 14:20:20,632 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 14:20:39,947 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 14:20:44,753 | INFO |   -> pages=25 emails=0
+2026-08-25 14:20:55,294 | INFO |   [Pause] 10.5s before next college
+2026-08-25 14:20:55,294 | INFO | [86/250] C-55034 | G.T.P.COLLEGE OF EDUCATION FOR WOMEN
+2026-08-25 14:20:55,295 | INFO |   URL: http://www.gtpcollege.org/
+2026-08-25 14:21:24,823 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 14:22:03,038 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 14:22:41,666 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 14:23:14,786 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 14:23:42,181 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 14:24:09,081 | INFO |   ... tried 30 links (successfully loaded 29 pages) ...
+2026-08-25 14:24:57,026 | INFO |   -> pages=32 emails=1
+2026-08-25 14:24:57,027 | INFO |   EMAIL: gtpwcollege@gmail.com | name=- | source=http://gtpcollege.org/contact/
+2026-08-25 14:25:04,753 | INFO |   [Pause] 7.7s before next college
+2026-08-25 14:25:04,754 | INFO | [87/250] C-55074 | Sri Sai Krishna Degree College
+2026-08-25 14:25:04,755 | INFO |   URL: http://www.srisaikrishnadegreecollege.com/
+2026-08-25 14:25:14,740 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 14:25:29,649 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 14:25:43,084 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 14:25:45,170 | INFO |   -> pages=16 emails=0
+2026-08-25 14:25:51,603 | INFO |   [Pause] 6.4s before next college
+2026-08-25 14:25:51,604 | INFO | [88/250] C-55117 | S.R.DEGREE COLLEGE GUDUR
+2026-08-25 14:25:51,605 | INFO |   URL: http://srdcgudur.com/
+2026-08-25 14:25:51,746 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:25:59,065 | INFO |   [Pause] 7.3s before next college
+2026-08-25 14:25:59,065 | INFO | [89/250] C-55119 | Mother College of Education
+2026-08-25 14:25:59,066 | INFO |   URL: http://mothercollegeofeducation.co.in/
+2026-08-25 14:25:59,135 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:26:08,713 | INFO |   [Pause] 9.5s before next college
+2026-08-25 14:26:08,714 | INFO | [90/250] C-55120 | Sir C.R.R College of Education, Eluru
+2026-08-25 14:26:08,714 | INFO |   URL: http://sircrrcollegeofeducation.org/
+2026-08-25 14:26:18,320 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 14:26:26,335 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 14:26:37,879 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 14:26:47,883 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 14:27:03,163 | INFO |   -> pages=24 emails=1
+2026-08-25 14:27:03,164 | INFO |   EMAIL: sircrrcoe@gmail.com | name=- | source=http://sircrrcollegeofeducation.org/
+2026-08-25 14:27:11,494 | INFO |   [Pause] 8.3s before next college
+2026-08-25 14:27:11,495 | INFO | [91/250] C-55169 | Blue Moon Degree College, Kadiri
+2026-08-25 14:27:11,496 | INFO |   URL: http://bmdc.edu.in/
+2026-08-25 14:27:23,461 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 14:27:39,295 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 14:27:54,499 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 14:28:00,537 | INFO |   -> pages=16 emails=0
+2026-08-25 14:28:13,410 | INFO |   [Pause] 12.8s before next college
+2026-08-25 14:28:13,410 | INFO | [92/250] C-55170 | Sri YVS and Sri BRM College of Physical Education
+2026-08-25 14:28:13,411 | INFO |   URL: http://www.yvsbrmbped.org/
+2026-08-25 14:28:13,788 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:28:20,303 | INFO |   [Pause] 6.4s before next college
+2026-08-25 14:28:20,303 | INFO | [93/250] C-55171 | SV DEGREE COLLEGE
+2026-08-25 14:28:20,304 | INFO |   URL: https://youtu.be/Dw0Vh-unvnA
+2026-08-25 14:28:44,452 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 14:29:10,090 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 14:29:32,867 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 14:29:42,835 | INFO |   -> pages=17 emails=0
+2026-08-25 14:29:55,030 | INFO |   [Pause] 12.2s before next college
+2026-08-25 14:29:55,031 | INFO | [94/250] C-55172 | Government Degree College, Pathapatnam 
+2026-08-25 14:29:55,031 | INFO |   URL: http://gdcpathapatnam.ac.in/
+2026-08-25 14:30:06,746 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 14:30:22,001 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 14:30:35,981 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 14:30:53,051 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 14:31:04,063 | INFO |   -> pages=23 emails=1
+2026-08-25 14:31:04,064 | INFO |   EMAIL: pathapatnam.jkc@gmail.com | name=- | source=http://gdcpathapatnam.ac.in/
+2026-08-25 14:31:14,270 | INFO |   [Pause] 10.2s before next college
+2026-08-25 14:31:14,270 | INFO | [95/250] C-55173 | Jai Aruna Degreee College, Kothakota
+2026-08-25 14:31:14,271 | INFO |   URL: http://www.jaiarunadegreecollege.com/
+2026-08-25 14:31:14,451 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:31:16,821 | INFO |   [Pause] 2.3s before next college
+2026-08-25 14:31:16,821 | INFO | [96/250] C-55248 | Sai Ram Degree College, Mudinepalli, Krishna District
+2026-08-25 14:31:16,822 | INFO |   URL: http://www.sairamdc.com/
+2026-08-25 14:31:16,970 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:31:26,693 | INFO |   [Pause] 9.7s before next college
+2026-08-25 14:31:26,694 | INFO | [97/250] C-55250 | Vikas College of Physical Education, Nunna
+2026-08-25 14:31:26,695 | INFO |   URL: http://www.vikascpe.in/
+2026-08-25 14:31:26,789 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:31:40,742 | INFO |   [Pause] 13.9s before next college
+2026-08-25 14:31:40,743 | INFO | [98/250] C-55266 | MOTHER COLLEGE OF EDUCATION
+2026-08-25 14:31:40,744 | INFO |   URL: https://motherknr.wixsite.com/mother/bed
+2026-08-25 14:31:51,342 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 14:32:08,432 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 14:32:28,500 | WARNING | [Network] Internet connection lost. Pausing for 10 seconds...
+2026-08-25 14:32:49,671 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 14:33:06,479 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 14:33:44,337 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 14:34:22,201 | INFO |   -> pages=29 emails=2
+2026-08-25 14:34:22,202 | INFO |   EMAIL: motherknr@gmail.com | name=- | source=https://motherknr.wixsite.com/mother
+2026-08-25 14:34:22,203 | INFO |   EMAIL: mothersociety1999@gmail.com | name=Get Started | source=https://motherknr.wixsite.com/mother
+2026-08-25 14:34:25,623 | INFO |   [Pause] 3.4s before next college
+2026-08-25 14:34:25,623 | INFO | [99/250] C-55291 | Haritha Nursing Academy
+2026-08-25 14:34:25,624 | INFO |   URL: http://www.harithahospitalsandnursingacademy.com/
+2026-08-25 14:34:25,766 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:34:33,184 | INFO |   [Pause] 7.4s before next college
+2026-08-25 14:34:33,184 | INFO | [100/250] C-55302 | S L N DEGREE COLLEGE
+2026-08-25 14:34:33,185 | INFO |   URL: http://www.slndegreecollege.com/
+2026-08-25 14:34:33,338 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:34:33,339 | INFO |   [Audio] Milestone: 100 colleges processed in this cycle
+2026-08-25 14:34:36,259 | INFO |   [Pause] 2.4s before next college
+2026-08-25 14:34:36,259 | INFO | [101/250] C-55304 | SRI GOWTHAMI DEGREE COLLEGE, CHIMAKURTHY, 
+2026-08-25 14:34:36,260 | INFO |   URL: http://www.sgei.ac.in/
+2026-08-25 14:34:36,360 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:34:40,412 | INFO |   [Pause] 4.0s before next college
+2026-08-25 14:34:40,412 | INFO | [102/250] C-55305 | SRI GOWTHAMI DEGREE COLLEGE, DONAKONDA, PRAKASAM DISTRICT
+2026-08-25 14:34:40,413 | INFO |   URL: http://www.sgei.ac.in/
+2026-08-25 14:34:40,468 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:34:54,415 | INFO |   [Pause] 13.9s before next college
+2026-08-25 14:34:54,415 | INFO | [103/250] C-55306 | Aditya Degree College, Sondipudi
+2026-08-25 14:34:54,416 | INFO |   URL: http://aditya.com/
+2026-08-25 14:35:05,707 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 14:35:19,784 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 14:35:35,894 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 14:35:40,575 | INFO |   -> pages=16 emails=0
+2026-08-25 14:35:49,744 | INFO |   [Pause] 9.1s before next college
+2026-08-25 14:35:49,745 | INFO | [104/250] C-55307 | Akshara Techno Degree College, Kasibugga
+2026-08-25 14:35:49,745 | INFO |   URL: http://www.aksharatechno.com/
+2026-08-25 14:35:49,896 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:35:53,606 | INFO |   [Pause] 3.7s before next college
+2026-08-25 14:35:53,607 | INFO | [105/250] C-55308 | Government Degree College, Rajam 
+2026-08-25 14:35:53,607 | INFO |   URL: http://www.gdcrajam.ac.in/
+2026-08-25 14:36:03,815 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 14:36:19,859 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 14:36:32,478 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 14:36:49,861 | INFO |   -> pages=19 emails=1
+2026-08-25 14:36:49,861 | INFO |   EMAIL: gdc.rajam@gmail.com | name=- | source=http://www.gdcrajam.ac.in/home.php
+2026-08-25 14:36:58,746 | INFO |   [Pause] 8.9s before next college
+2026-08-25 14:36:58,747 | INFO | [106/250] C-55309 | H.P.N. Degree College, Gara
+2026-08-25 14:36:58,748 | INFO |   URL: http://www.hpnedugara.org/
+2026-08-25 14:36:58,839 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:37:12,633 | INFO |   [Pause] 13.8s before next college
+2026-08-25 14:37:12,633 | INFO | [107/250] C-55310 | KonchadaRajeswaraRao Degree College, Sompeta
+2026-08-25 14:37:12,634 | INFO |   URL: http://www.ksdc.spt.com/
+2026-08-25 14:37:13,152 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:37:19,571 | INFO |   [Pause] 6.4s before next college
+2026-08-25 14:37:19,572 | INFO | [108/250] C-55311 | PPRS Kaumudi Degree College, Balaga
+2026-08-25 14:37:19,573 | INFO |   URL: http://www.pprskaumudidegreecollege.com/
+2026-08-25 14:37:19,717 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:37:30,567 | INFO |   [Pause] 10.8s before next college
+2026-08-25 14:37:30,567 | INFO | [109/250] C-55312 | Pranavi College of Arts and Science, Ijjavaram
+2026-08-25 14:37:30,568 | INFO |   URL: http://pranavicollegeofartsandscience.com/
+2026-08-25 14:37:30,698 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:37:41,909 | INFO |   [Pause] 11.2s before next college
+2026-08-25 14:37:41,909 | INFO | [110/250] C-55314 | Sri Kumar Degree College, Haripuram
+2026-08-25 14:37:41,910 | INFO |   URL: http://www.kumarcolleges.com/
+2026-08-25 14:37:43,090 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:37:50,492 | INFO |   [Pause] 7.4s before next college
+2026-08-25 14:37:50,493 | INFO | [111/250] C-55315 | Sri Sai Aditya Degree College, Ponduru
+2026-08-25 14:37:50,493 | INFO |   URL: http://www.sri sai aditya degree college ponduru./
+2026-08-25 14:37:50,557 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:38:00,532 | INFO |   [Pause] 9.9s before next college
+2026-08-25 14:38:00,533 | INFO | [112/250] C-55317 | Sri Vidya vahini Degree College, Kasibugga
+2026-08-25 14:38:00,533 | INFO |   URL: http://srividyavahinicollege.org/
+2026-08-25 14:38:00,619 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:38:14,300 | INFO |   [Pause] 13.7s before next college
+2026-08-25 14:38:14,300 | INFO | [113/250] C-55318 | Swarna Bharathi Degree College, Ichapuram
+2026-08-25 14:38:14,301 | INFO |   URL: http://www.sbdgree14.info/
+2026-08-25 14:38:14,511 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:38:27,898 | INFO |   [Pause] 13.4s before next college
+2026-08-25 14:38:27,899 | INFO | [114/250] C-55319 | T.S.R. Degree College,Amadalavalasa
+2026-08-25 14:38:27,900 | INFO |   URL: http://tsrcollege.in/
+2026-08-25 14:38:48,141 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 14:39:09,959 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 14:39:30,624 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 14:39:54,382 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 14:39:57,682 | INFO |   -> pages=20 emails=2
+2026-08-25 14:39:57,682 | INFO |   EMAIL: tsrdgc@gmail.com | name=Faculty Guidance | source=https://www.tsrcollege.in/
+2026-08-25 14:39:57,683 | INFO |   EMAIL: tsrgdc@gmail.com | name=- | source=https://www.tsrcollege.in/
+2026-08-25 14:40:01,414 | INFO |   [Pause] 3.7s before next college
+2026-08-25 14:40:01,415 | INFO | [115/250] C-55321 | EMMANUEL COLLEGE OF PHARMACY
+2026-08-25 14:40:01,415 | INFO |   URL: http://www.emmanuelcollegeofpharmacy.com/
+2026-08-25 14:40:01,855 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11002] getaddrinfo failed
+2026-08-25 14:40:13,146 | INFO |   [Pause] 11.3s before next college
+2026-08-25 14:40:13,146 | INFO | [116/250] C-55329 | S.V. College of Higher Education 
+2026-08-25 14:40:13,147 | INFO |   URL: http://svdcmyd.website3.me/
+2026-08-25 14:40:26,152 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 14:40:45,413 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 14:41:03,919 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 14:41:20,949 | INFO |   -> pages=18 emails=1
+2026-08-25 14:41:20,950 | INFO |   EMAIL: amrmyd@gmail.com | name=- | source=http://svdcmyd.website3.me/
+2026-08-25 14:41:27,710 | INFO |   [Pause] 6.7s before next college
+2026-08-25 14:41:27,711 | INFO | [117/250] C-55416 | Smt.NARAYANAMMA COLLEGE OF PHYSICAL EDUCATION
+2026-08-25 14:41:27,711 | INFO |   URL: http://www.sbvr.in/
+2026-08-25 14:41:42,257 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 14:41:59,285 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 14:42:14,512 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 14:42:20,461 | INFO |   -> pages=16 emails=0
+2026-08-25 14:42:27,219 | INFO |   [Pause] 6.7s before next college
+2026-08-25 14:42:27,219 | INFO | [118/250] C-55427 | Gayatri Degree College, Buchayyapeta
+2026-08-25 14:42:27,220 | INFO |   URL: http://indiastudychannel.com/
+2026-08-25 14:42:47,016 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 14:43:03,962 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 14:43:15,573 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 14:43:30,990 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 14:43:44,373 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 14:44:03,681 | INFO |   ... tried 30 links (successfully loaded 29 pages) ...
+2026-08-25 14:44:15,285 | INFO |   ... tried 35 links (successfully loaded 34 pages) ...
+2026-08-25 14:44:30,272 | INFO |   ... tried 40 links (successfully loaded 39 pages) ...
+2026-08-25 14:44:41,606 | INFO |   ... tried 45 links (successfully loaded 44 pages) ...
+2026-08-25 14:44:55,082 | INFO |   ... tried 50 links (successfully loaded 49 pages) ...
+2026-08-25 14:45:10,702 | INFO |   ... tried 55 links (successfully loaded 54 pages) ...
+2026-08-25 14:45:25,959 | INFO |   ... tried 60 links (successfully loaded 59 pages) ...
+2026-08-25 14:45:37,875 | INFO |   ... tried 65 links (successfully loaded 64 pages) ...
+2026-08-25 14:45:52,027 | INFO |   ... tried 70 links (successfully loaded 69 pages) ...
+2026-08-25 14:46:06,835 | INFO |   ... tried 75 links (successfully loaded 74 pages) ...
+2026-08-25 14:46:18,629 | INFO |   ... tried 80 links (successfully loaded 79 pages) ...
+2026-08-25 14:46:20,708 | INFO |   -> pages=80 emails=18
+2026-08-25 14:46:20,708 | INFO |   EMAIL: kvclri@gmail.com | name=- | source=https://www.indiastudychannel.com/jobs/485013-pm-shri-kendriya-vidyalaya-clri-adyar-chennai-is-hiring-teachers-2024
+2026-08-25 14:46:20,709 | INFO |   EMAIL: gsshettyinternationalschool@gmail.com | name=- | source=https://www.indiastudychannel.com/jobs/484990-teachers-hods-coordinators-counsellor-jobs-at-g-s-shetty-international
+2026-08-25 14:46:20,709 | INFO |   EMAIL: ppminstitute24@gmail.com | name=- | source=https://www.indiastudychannel.com/jobs/485024-pharate-patil-management-institute-shirur-pune-is-hiring-director-faculty
+2026-08-25 14:46:20,709 | INFO |   EMAIL: interviews@richmonddglobalschool.edu.in | name=- | source=https://www.indiastudychannel.com/jobs/484989-richmondd-global-school-paschim-vihar-delhi-is-hiring-teachers-nurse-staff
+2026-08-25 14:46:20,710 | INFO |   EMAIL: career.igef@gmail.com | name=- | source=https://www.indiastudychannel.com/jobs/484216-indo-global-group-of-colleges-abhipur-vacancies-of-professors-asso-asst
+2026-08-25 14:46:20,710 | INFO |   EMAIL: ladylrdschool@gmail.com | name=- | source=https://www.indiastudychannel.com/jobs/484185-teaching-and-non-teaching-staff-vacancies-by-lady-lrd-public-school-mandi
+2026-08-25 14:46:20,710 | INFO |   EMAIL: tagoreresume@gmail.com | name=- | source=https://www.indiastudychannel.com/jobs/484191-tagore-international-school-vasant-vihar-delhi-is-hiring-teachers-special
+2026-08-25 14:46:20,710 | INFO |   EMAIL: shahisportscollege@gmail.com | name=- | source=https://www.indiastudychannel.com/jobs/484223-principal-and-faculty-vacancies-by-mata-gurdev-kaur-memorial-shahi-sports
+2026-08-25 14:46:20,711 | INFO |   EMAIL: shimt0037@gmail.com | name=- | source=https://www.indiastudychannel.com/jobs/484228-shree-hanumat-imt-gtroad-goraya-recruitment-of-faculty-and-other-staff
+2026-08-25 14:46:20,711 | INFO |   EMAIL: either@www.allduniv.ac.in | name=- | source=https://www.indiastudychannel.com/jobs/484245-university-of-allahabad-is-hiring-professors-associate-professors-asst
+2026-08-25 14:46:20,711 | INFO |   EMAIL: sdpskandi2008@gmail.com | name=- | source=https://www.indiastudychannel.com/jobs/484262-saraswati-devi-public-school-murshidabad-is-hiring-teachers
+2026-08-25 14:46:20,711 | INFO |   EMAIL: prattmemorialschool@yahoo.in | name=- | source=https://www.indiastudychannel.com/jobs/484263-pratt-memorial-school-kolkata-is-hiring-icse-and-isc-teachers
+2026-08-25 14:46:20,711 | INFO |   EMAIL: siphp2014@gmail.com | name=- | source=https://www.indiastudychannel.com/jobs/484272-faculty-recruitment-by-shiva-institute-of-pharmacy-bilaspur
+2026-08-25 14:46:20,712 | INFO |   EMAIL: bbpsip@gmail.com | name=- | source=https://www.indiastudychannel.com/jobs/484255-bal-bharati-public-school-ghaziabad-is-hiring-teachers-librarian
+2026-08-25 14:46:20,712 | INFO |   EMAIL: shantiniketanacademy1@gmail.com | name=- | source=https://www.indiastudychannel.com/jobs/484260-shanti-niketan-academy-gaya-is-hiring-vice-principal-teachers-staff
+2026-08-25 14:46:20,712 | INFO |   EMAIL: kritipublicschoolbbk@gmail.com | name=- | source=https://www.indiastudychannel.com/jobs/484259-kriti-public-school-barabanki-is-hiring-vice-principal-teachers-staff
+2026-08-25 14:46:20,712 | INFO |   EMAIL: gennextsmartschool@gmail.com | name=- | source=https://www.indiastudychannel.com/jobs/484233-walk-in-interview-for-teachers-and-more-by-gennext-smart-school-sector-27
+2026-08-25 14:46:20,713 | INFO |   EMAIL: dpsbti2003@gmail.com | name=- | source=https://www.indiastudychannel.com/jobs/484182-delhi-public-school-bathinda-recruitment-of-teching-and-non-teaching-staff
+2026-08-25 14:46:34,086 | INFO |   [Pause] 13.3s before next college
+2026-08-25 14:46:34,086 | INFO | [119/250] C-55432 | SANJEEV INSTITUTE OF PLANNING and MANAGEMENT
+2026-08-25 14:46:34,087 | INFO |   URL: http://www.sim.edu.in/
+2026-08-25 14:46:55,265 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 14:47:19,621 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 14:47:47,883 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 14:48:14,213 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 14:48:35,270 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 14:48:55,445 | INFO |   ... tried 30 links (successfully loaded 29 pages) ...
+2026-08-25 14:49:05,892 | INFO |   -> pages=31 emails=1
+2026-08-25 14:49:05,892 | INFO |   EMAIL: sipm602@gmail.com | name=- | source=https://sim.edu.in/
+2026-08-25 14:49:15,987 | INFO |   [Pause] 10.0s before next college
+2026-08-25 14:49:15,987 | INFO | [120/250] C-55451 | VISWATEJA DEGREE COLLEGE
+2026-08-25 14:49:15,988 | INFO |   URL: http://viswatejacollege.org/
+2026-08-25 14:49:16,076 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:49:20,047 | INFO |   [Pause] 3.9s before next college
+2026-08-25 14:49:20,047 | INFO | [121/250] C-55457 | SRI VASAVI DEGREE and PG COLLEGE
+2026-08-25 14:49:20,048 | INFO |   URL: http://www.srivasavidegreecollege.com/
+2026-08-25 14:49:26,359 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 14:49:40,933 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 14:49:49,033 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 14:50:02,692 | INFO |   -> pages=18 emails=0
+2026-08-25 14:50:13,646 | INFO |   [Pause] 10.9s before next college
+2026-08-25 14:50:13,646 | INFO | [122/250] C-55465 | GAYATRI DEGREE COLLEGE ANANDAPURAM
+2026-08-25 14:50:13,647 | INFO |   URL: http://gayatridegreecollegeanandapuram.co.in/
+2026-08-25 14:50:13,787 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:50:21,099 | INFO |   [Pause] 7.3s before next college
+2026-08-25 14:50:21,099 | INFO | [123/250] C-55469 | smt.B.S.R.College of Education,
+2026-08-25 14:50:21,100 | INFO |   URL: http://bsrcoeblogspot.com/
+2026-08-25 14:50:21,246 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:50:26,558 | INFO |   [Pause] 5.3s before next college
+2026-08-25 14:50:26,558 | INFO | [124/250] C-55475 | LYDIA COLLEGE OF PHARMACY
+2026-08-25 14:50:26,559 | INFO |   URL: http://www.lydiacollegeofpharmacy/
+2026-08-25 14:50:26,792 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:50:35,423 | INFO |   [Pause] 8.6s before next college
+2026-08-25 14:50:35,423 | INFO | [125/250] C-55479 | VIVEKA DEGREE COLLEGE
+2026-08-25 14:50:35,424 | INFO |   URL: http://www.gses-tuni.org/
+2026-08-25 14:50:35,515 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:50:35,516 | INFO |   [Audio] Milestone: 125 colleges processed in this cycle
+2026-08-25 14:50:48,033 | INFO |   [Pause] 12.1s before next college
+2026-08-25 14:50:48,033 | INFO | [126/250] C-55483 | Nalanda Degree College
+2026-08-25 14:50:48,034 | INFO |   URL: http://www.nalndacollege.in/
+2026-08-25 14:50:48,131 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:51:01,630 | INFO |   [Pause] 13.3s before next college
+2026-08-25 14:51:01,630 | INFO | [127/250] C-55489 | AKULA SREERAMULU COLLEGE OF EDUCATION TANUKU.
+2026-08-25 14:51:01,631 | INFO |   URL: http://www.asrbedtnkgroup.co.in/
+2026-08-25 14:51:01,740 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:51:12,312 | INFO |   [Pause] 10.5s before next college
+2026-08-25 14:51:12,313 | INFO | [128/250] C-55490 | C.N.R.DEGREE COLLEGE,GUDIPALA
+2026-08-25 14:51:12,314 | INFO |   URL: http://www.cnrinstitutions.com/
+2026-08-25 14:51:12,463 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:51:25,430 | INFO |   [Pause] 12.9s before next college
+2026-08-25 14:51:25,430 | INFO | [129/250] C-55496 | SREE VENKATESWARA DEGREE COLLEGE, B. MATTAM
+2026-08-25 14:51:25,431 | INFO |   URL: http://svdcbmattam.edu/
+2026-08-25 14:51:25,537 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:51:30,073 | INFO |   [Pause] 4.5s before next college
+2026-08-25 14:51:30,073 | INFO | [130/250] C-55498 | VIGNAN DEGREE COLLEGE, KADAPA
+2026-08-25 14:51:30,074 | INFO |   URL: http://www.vignandckdp.com/
+2026-08-25 14:51:30,208 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:51:40,693 | INFO |   [Pause] 10.5s before next college
+2026-08-25 14:51:40,693 | INFO | [131/250] C-55504 | REGENCY NALANDA DEGREE COLLEGE, RAJAMPET
+2026-08-25 14:51:40,694 | INFO |   URL: http://regencynalana.in/
+2026-08-25 14:51:40,758 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:51:46,417 | INFO |   [Pause] 5.6s before next college
+2026-08-25 14:51:46,418 | INFO | [132/250] C-55536 | SRI NIKHILA DEGREE COLLEGE, CHILAKALURIPET, GUNTUR DISTRICT, 522616
+2026-08-25 14:51:46,419 | INFO |   URL: http://www.srinikhiladegreecollege.com/
+2026-08-25 14:51:46,570 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:51:56,088 | INFO |   [Pause] 9.5s before next college
+2026-08-25 14:51:56,088 | INFO | [133/250] C-55538 | KRISHNA CHAITANYA DEGREE COLLEGE, KANIGIRI
+2026-08-25 14:51:56,089 | INFO |   URL: http://www.krishnachaitanyadegreecollege.com/
+2026-08-25 14:51:56,234 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:51:58,330 | INFO |   [Pause] 2.1s before next college
+2026-08-25 14:51:58,330 | INFO | [134/250] C-55539 | Akshara Degree College, Pamuru
+2026-08-25 14:51:58,331 | INFO |   URL: http://aksharainstitute.org/
+2026-08-25 14:51:58,426 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:52:06,262 | INFO |   [Pause] 7.8s before next college
+2026-08-25 14:52:06,262 | INFO | [135/250] C-55540 | SRI NAGARJUNA ARTS AND SCIENCE COLLEGE, CHEKURAPADU
+2026-08-25 14:52:06,263 | INFO |   URL: http://www.srinagarjunagroupofcolleges.com/
+2026-08-25 14:52:16,097 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 14:52:25,398 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 14:52:38,381 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 14:52:44,585 | INFO |   -> pages=16 emails=0
+2026-08-25 14:52:47,060 | INFO |   [Pause] 2.4s before next college
+2026-08-25 14:52:47,060 | INFO | [136/250] C-55541 | Sri Palakondraya Swamy Degree College
+2026-08-25 14:52:47,061 | INFO |   URL: http://www.spsdc.org/
+2026-08-25 14:52:47,164 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:52:54,939 | INFO |   [Pause] 7.8s before next college
+2026-08-25 14:52:54,939 | INFO | [137/250] C-55548 | Sri Pathanjali Maharshi Naturopathy and Yoga Medical College Guntakal
+2026-08-25 14:52:54,940 | INFO |   URL: http://www.pathanjalinaturopathy.com/
+2026-08-25 14:53:03,168 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 14:53:22,187 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 14:53:36,086 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 14:53:48,071 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 14:53:57,817 | INFO |   -> pages=23 emails=0
+2026-08-25 14:54:11,579 | INFO |   [Pause] 13.7s before next college
+2026-08-25 14:54:11,580 | INFO | [138/250] C-55560 | GSL dental college
+2026-08-25 14:54:11,581 | INFO |   URL: http://www.gsldc.in/
+2026-08-25 14:54:24,287 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 14:54:42,709 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 14:54:55,677 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 14:55:04,976 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 14:55:17,100 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 14:55:29,679 | INFO |   -> pages=28 emails=2
+2026-08-25 14:55:29,680 | INFO |   EMAIL: gsldentalcollege@gmail.com | name=- | source=http://www.gsldc.in/
+2026-08-25 14:55:29,681 | INFO |   EMAIL: www.gsldc@gmail.com | name=- | source=http://www.gsldc.in/contact.html
+2026-08-25 14:55:33,940 | INFO |   [Pause] 4.2s before next college
+2026-08-25 14:55:33,940 | INFO | [139/250] C-55561 | SRI MANJUNADHA COLLEGE OF EDUCATION, PODILI, PRAKASAM DISTRICT
+2026-08-25 14:55:33,941 | INFO |   URL: http://www.manjunadhacoe.com/
+2026-08-25 14:55:34,075 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:55:38,048 | INFO |   [Pause] 3.9s before next college
+2026-08-25 14:55:38,048 | INFO | [140/250] C-55572 | JOY KARTHIK DEGREE COLLEGE
+2026-08-25 14:55:38,049 | INFO |   URL: http://www.joykarthikdc.com/
+2026-08-25 14:55:38,268 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:55:52,138 | INFO |   [Pause] 13.8s before next college
+2026-08-25 14:55:52,138 | INFO | [141/250] C-55752 | B. G. College of Education, Piduguralla
+2026-08-25 14:55:52,139 | INFO |   URL: http://www.bgedn.com/
+2026-08-25 14:56:06,497 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 14:56:31,517 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 14:56:52,346 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 14:57:12,136 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 14:57:35,281 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 14:57:43,923 | INFO |   -> pages=26 emails=2
+2026-08-25 14:57:43,924 | INFO |   EMAIL: sales.o@bgedn.com | name=- | source=https://www.bgedn.com/
+2026-08-25 14:57:43,924 | INFO |   EMAIL: factory@bgedn.com | name=- | source=https://www.bgedn.com/
+2026-08-25 14:57:57,171 | INFO |   [Pause] 13.2s before next college
+2026-08-25 14:57:57,172 | INFO | [142/250] C-55755 | Sanviya College of Education, Bapatla
+2026-08-25 14:57:57,173 | INFO |   URL: https://seredbpt.com/
+2026-08-25 14:58:17,768 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 14:58:36,910 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 14:59:02,718 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 14:59:16,670 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 14:59:25,023 | INFO |   -> pages=21 emails=0
+2026-08-25 14:59:35,301 | INFO |   [Pause] 10.2s before next college
+2026-08-25 14:59:35,302 | INFO | [143/250] C-55759 | SRI VYSHNAVI DEGREE COLLEGE,NANDIKOTKUR
+2026-08-25 14:59:35,303 | INFO |   URL: http://www.srivyshnavicollegendk.com/
+2026-08-25 14:59:35,438 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:59:43,066 | INFO |   [Pause] 7.6s before next college
+2026-08-25 14:59:43,066 | INFO | [144/250] C-55831 | KSK COLLEGE OF EDUCATION, Bhattiprolu
+2026-08-25 14:59:43,067 | INFO |   URL: http://www.kskinstiturions.org/
+2026-08-25 14:59:43,133 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:59:46,101 | INFO |   [Pause] 2.9s before next college
+2026-08-25 14:59:46,102 | INFO | [145/250] C-55832 | SREE LAKSHMI SREENIVASA COLLEGE OF EDUCATION ,KURNOOL
+2026-08-25 14:59:46,103 | INFO |   URL: http://www.slsce.in/
+2026-08-25 14:59:46,188 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 14:59:52,780 | INFO |   [Pause] 6.6s before next college
+2026-08-25 14:59:52,781 | INFO | [146/250] C-55849 | KATTUPALLI YOHAN COLLEGE OF EDUCATION, Bhattiprolu
+2026-08-25 14:59:52,782 | INFO |   URL: http://www.ydceeducation.org/
+2026-08-25 15:00:05,154 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:00:18,509 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:00:32,997 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:00:46,204 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 15:01:03,171 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 15:01:13,751 | INFO |   -> pages=28 emails=3
+2026-08-25 15:01:13,751 | INFO |   EMAIL: kycedn@gmail.com | name=- | source=http://www.ydceeducation.org/contact.html
+2026-08-25 15:01:13,752 | INFO |   EMAIL: kycedn1@gmail.com | name=- | source=http://www.ydceeducation.org/contact.html
+2026-08-25 15:01:13,752 | INFO |   EMAIL: c.davidjoseph@yahoo.com | name=- | source=http://www.ydceeducation.org/mandatory_disclosure.html
+2026-08-25 15:01:21,501 | INFO |   [Pause] 7.7s before next college
+2026-08-25 15:01:21,501 | INFO | [147/250] C-55852 | VJP and DLB DEGREE COLLEGE, Mangalagiri
+2026-08-25 15:01:21,502 | INFO |   URL: http://www.vjpdlbdegereecollege.in/
+2026-08-25 15:01:21,579 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:01:26,947 | INFO |   [Pause] 5.3s before next college
+2026-08-25 15:01:26,948 | INFO | [148/250] C-56049 | PRAKASH DEGREE COLLEGE
+2026-08-25 15:01:26,949 | INFO |   URL: http://www.prakashsunkarapalem.com/
+2026-08-25 15:01:27,089 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:01:30,267 | INFO |   [Pause] 3.2s before next college
+2026-08-25 15:01:30,267 | INFO | [149/250] C-56050 | SRI VENKATESWARA COLLEGE OF ENGINEERING
+2026-08-25 15:01:30,268 | INFO |   URL: http://www.svck.edu.in/
+2026-08-25 15:01:42,500 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:01:53,644 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:02:09,319 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:02:27,591 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 15:02:37,685 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 15:02:40,483 | INFO |   -> pages=25 emails=0
+2026-08-25 15:02:44,548 | INFO |   [Pause] 4.0s before next college
+2026-08-25 15:02:44,548 | INFO | [150/250] C-56051 | SAI SARANYA DEGREE COLLEGE
+2026-08-25 15:02:44,549 | INFO |   URL: http://www.saisaranyapower.com/
+2026-08-25 15:02:44,727 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:02:44,727 | INFO |   [Audio] Milestone: 150 colleges processed in this cycle
+2026-08-25 15:02:55,620 | INFO |   [Pause] 10.4s before next college
+2026-08-25 15:02:55,621 | INFO | [151/250] C-56295 | SRI VIDYANIKETAN DEGREE COLLEGE
+2026-08-25 15:02:55,622 | INFO |   URL: http://www.svnvld.org/
+2026-08-25 15:02:55,704 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:03:07,237 | INFO |   [Pause] 11.5s before next college
+2026-08-25 15:03:07,238 | INFO | [152/250] C-56452 | Sapthagiri Institute of Management, Hindupur
+2026-08-25 15:03:07,239 | INFO |   URL: http://simmba.in/
+2026-08-25 15:03:17,359 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:03:32,109 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:03:44,998 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:03:52,837 | INFO |   -> pages=16 emails=0
+2026-08-25 15:03:56,450 | INFO |   [Pause] 3.6s before next college
+2026-08-25 15:03:56,451 | INFO | [153/250] C-56499 | LAKSHMI NARASIMHA B.ED COLLEGE, Darsi
+2026-08-25 15:03:56,452 | INFO |   URL: http://www.sgei.ac.in/
+2026-08-25 15:03:56,546 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:04:03,415 | INFO |   [Pause] 6.8s before next college
+2026-08-25 15:04:03,415 | INFO | [154/250] C-56500 | KGR B.ED COLLEGE, Darsi
+2026-08-25 15:04:03,416 | INFO |   URL: http://www.sgei.ac.in/
+2026-08-25 15:04:03,495 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:04:10,939 | INFO |   [Pause] 7.4s before next college
+2026-08-25 15:04:10,940 | INFO | [155/250] C-56501 | SRI GOWTHAMI B.ED COLLEGE, YERRAGONDAPALEM
+2026-08-25 15:04:10,940 | INFO |   URL: http://www.sgei.ac.in/
+2026-08-25 15:04:11,022 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:04:19,179 | INFO |   [Pause] 8.1s before next college
+2026-08-25 15:04:19,179 | INFO | [156/250] C-56502 | K.S.R B.ED COLLEGE, CUMBUM
+2026-08-25 15:04:19,180 | INFO |   URL: http://www.sgei.ac.in/
+2026-08-25 15:04:19,272 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:04:28,563 | INFO |   [Pause] 9.3s before next college
+2026-08-25 15:04:28,563 | INFO | [157/250] C-56562 | Raghavendra Institute of Arts & Sciences, Krishnamareddy Palli
+2026-08-25 15:04:28,564 | INFO |   URL: http://www.riasatp.org/
+2026-08-25 15:04:28,660 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:04:35,556 | INFO |   [Pause] 6.9s before next college
+2026-08-25 15:04:35,556 | INFO | [158/250] C-56606 | SRI LAKSHMI VIGNESWARA DEGREE COLLEGE , CHENNEKOTHAPALLI
+2026-08-25 15:04:35,557 | INFO |   URL: http://slvdcollege.com/
+2026-08-25 15:04:35,700 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:04:48,484 | INFO |   [Pause] 12.8s before next college
+2026-08-25 15:04:48,485 | INFO | [159/250] C-56607 | Sri Krishnadevaraya College of Agricultural Sciences
+2026-08-25 15:04:48,486 | INFO |   URL: http://www.skcas.ac.in/
+2026-08-25 15:04:58,701 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:05:08,230 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:05:16,338 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:05:33,179 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 15:05:47,608 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 15:06:02,782 | INFO |   ... tried 30 links (successfully loaded 29 pages) ...
+2026-08-25 15:06:23,119 | INFO |   ... tried 35 links (successfully loaded 34 pages) ...
+2026-08-25 15:06:41,759 | INFO |   ... tried 40 links (successfully loaded 39 pages) ...
+2026-08-25 15:06:55,719 | INFO |   ... tried 45 links (successfully loaded 44 pages) ...
+2026-08-25 15:07:07,021 | INFO |   ... tried 50 links (successfully loaded 49 pages) ...
+2026-08-25 15:07:10,485 | INFO |   -> pages=51 emails=1
+2026-08-25 15:07:10,485 | INFO |   EMAIL: skagricollege@gmail.com | name=- | source=https://www.skcas.ac.in/
+2026-08-25 15:07:21,467 | INFO |   [Pause] 10.9s before next college
+2026-08-25 15:07:21,467 | INFO | [160/250] C-56608 | N.S.Agricultural college, Markapur
+2026-08-25 15:07:21,468 | INFO |   URL: http://nsagri.ac.in/
+2026-08-25 15:07:34,843 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:07:46,919 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:08:04,699 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:08:25,068 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 15:08:45,770 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 15:09:01,634 | INFO |   ... tried 30 links (successfully loaded 29 pages) ...
+2026-08-25 15:09:18,433 | INFO |   ... tried 35 links (successfully loaded 34 pages) ...
+2026-08-25 15:09:33,666 | INFO |   ... tried 40 links (successfully loaded 39 pages) ...
+2026-08-25 15:09:51,006 | INFO |   -> pages=43 emails=1
+2026-08-25 15:09:51,007 | INFO |   EMAIL: nsagriculturalcollege@gmail.com | name=- | source=https://nsagri.ac.in/
+2026-08-25 15:09:56,043 | INFO |   [Pause] 5.0s before next college
+2026-08-25 15:09:56,044 | INFO | [161/250] C-56609 | J.C.Diwakar Reddy Agricultural College, Tadiptri
+2026-08-25 15:09:56,045 | INFO |   URL: http://jcdragriclg.com/
+2026-08-25 15:10:09,885 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:10:22,501 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:10:39,992 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:10:46,834 | INFO |   -> pages=16 emails=0
+2026-08-25 15:10:58,529 | INFO |   [Pause] 11.7s before next college
+2026-08-25 15:10:58,529 | INFO | [162/250] C-56610 | Kadiri Babu Rao College For Agriculture
+2026-08-25 15:10:58,530 | INFO |   URL: http://kbragri.in/
+2026-08-25 15:11:13,959 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:11:29,532 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:11:45,804 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:12:02,171 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 15:12:14,281 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 15:12:18,336 | INFO |   -> pages=25 emails=4
+2026-08-25 15:12:18,336 | INFO |   EMAIL: kbragcollege@gmail.com | name=- | source=https://kbragri.in/
+2026-08-25 15:12:18,337 | INFO |   EMAIL: kbrhorticollege@gmail.com | name=- | source=https://kbragri.in/contact-us/
+2026-08-25 15:12:18,338 | INFO |   EMAIL: kbrcollegecareers@gmail.com | name=- | source=https://kbragri.in/contact-us/
+2026-08-25 15:12:18,338 | INFO |   EMAIL: kbragcareers@gmail.com | name=- | source=https://kbragri.in/contact-us/
+2026-08-25 15:12:21,569 | INFO |   [Pause] 3.2s before next college
+2026-08-25 15:12:21,569 | INFO | [163/250] C-56612 | KURLI ANNAPURANAMMA RAMIREDDY DEGREE COLLEGE 
+2026-08-25 15:12:21,570 | INFO |   URL: http://www.kurliannapurnammaramireddy.com/
+2026-08-25 15:12:21,701 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:12:23,855 | INFO |   [Pause] 2.1s before next college
+2026-08-25 15:12:23,856 | INFO | [164/250] C-56614 | DRK REDDY COLLEGE OF PHYSICAL EDUCATION, G. MAMIDADA
+2026-08-25 15:12:23,857 | INFO |   URL: http://www.dlrcollege.org/
+2026-08-25 15:12:32,647 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:12:39,824 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:12:52,291 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:13:08,212 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 15:13:23,874 | INFO |   -> pages=24 emails=9
+2026-08-25 15:13:23,874 | INFO |   EMAIL: dlrcollege@gmail.com | name=- | source=http://www.dlrcollege.org/contactus.html
+2026-08-25 15:13:23,875 | INFO |   EMAIL: drkreddy.mjf@gmail.com | name=- | source=http://www.dlrcollege.org/contactus.html
+2026-08-25 15:13:23,875 | INFO |   EMAIL: dvreddy43@yahoo.com | name=- | source=http://www.dlrcollege.org/contactus.html
+2026-08-25 15:13:23,876 | INFO |   EMAIL: director.dlr@gmail.com | name=- | source=http://www.dlrcollege.org/contactus.html
+2026-08-25 15:13:23,876 | INFO |   EMAIL: krishnareddy.svr@gmail.com | name=- | source=http://www.dlrcollege.org/contactus.html
+2026-08-25 15:13:23,876 | INFO |   EMAIL: svrreddyap@yahoo.com | name=- | source=http://www.dlrcollege.org/contactus.html
+2026-08-25 15:13:23,876 | INFO |   EMAIL: tsreddy68@yahoo.com | name=- | source=http://www.dlrcollege.org/contactus.html
+2026-08-25 15:13:23,877 | INFO |   EMAIL: acharyulu.nvrmk@gmail.com | name=- | source=http://www.dlrcollege.org/contactus.html
+2026-08-25 15:13:23,877 | INFO |   EMAIL: grk.lcci@gmail.com | name=- | source=http://www.dlrcollege.org/contactus.html
+2026-08-25 15:13:34,693 | INFO |   [Pause] 10.8s before next college
+2026-08-25 15:13:34,694 | INFO | [165/250] C-56615 | SRI VIVEKANANDA DEGREE COLLEGE
+2026-08-25 15:13:34,695 | INFO |   URL: http://www.svdc.com/
+2026-08-25 15:13:49,025 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:14:04,748 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:14:21,611 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:14:27,066 | INFO |   -> pages=16 emails=0
+2026-08-25 15:14:36,961 | INFO |   [Pause] 9.9s before next college
+2026-08-25 15:14:36,961 | INFO | [166/250] C-56622 | St. Thomas College of Education
+2026-08-25 15:14:36,962 | INFO |   URL: http://stthomascollegetvr.com/
+2026-08-25 15:14:47,729 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:15:03,257 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:15:16,734 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:15:34,529 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 15:15:43,724 | INFO |   -> pages=23 emails=0
+2026-08-25 15:15:46,269 | INFO |   [Pause] 2.5s before next college
+2026-08-25 15:15:46,269 | INFO | [167/250] C-56624 | ZOHARS COLLEGE OF EDUCATION
+2026-08-25 15:15:46,270 | INFO |   URL: http://zoharcolleges.org/
+2026-08-25 15:15:59,799 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:16:09,936 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:16:22,866 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:16:34,781 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 15:16:45,154 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 15:16:59,768 | INFO |   ... tried 30 links (successfully loaded 29 pages) ...
+2026-08-25 15:17:14,768 | INFO |   ... tried 35 links (successfully loaded 34 pages) ...
+2026-08-25 15:17:18,448 | INFO |   -> pages=35 emails=2
+2026-08-25 15:17:18,449 | INFO |   EMAIL: zohareducations@yahoo.com | name=- | source=http://zoharcolleges.org/
+2026-08-25 15:17:18,450 | INFO |   EMAIL: shamshuzohar@gmail.com | name=- | source=http://zoharcolleges.org/contactus.html
+2026-08-25 15:17:27,028 | INFO |   [Pause] 8.5s before next college
+2026-08-25 15:17:27,028 | INFO | [168/250] C-56625 | SRI SRINIVASA DEGREE COLLEGE
+2026-08-25 15:17:27,029 | INFO |   URL: http://www.ssvdctbpl.com/
+2026-08-25 15:17:27,172 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:17:34,995 | INFO |   [Pause] 7.8s before next college
+2026-08-25 15:17:34,995 | INFO | [169/250] C-56626 | Jyothisri College of Education, Kandulapuram, Cumbum
+2026-08-25 15:17:34,996 | INFO |   URL: http://www.jsrsedu.in/
+2026-08-25 15:17:48,972 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:17:59,770 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:18:15,154 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:18:32,471 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 15:18:42,777 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 15:18:45,269 | INFO |   -> pages=25 emails=1
+2026-08-25 15:18:45,269 | INFO |   EMAIL: jyothisribedcollege@gmail.com | name=Prakasam District. A.P | source=https://www.jsrsedu.in/
+2026-08-25 15:18:47,730 | INFO |   [Pause] 2.4s before next college
+2026-08-25 15:18:47,731 | INFO | [170/250] C-56627 | VIJETHA COLLEGE OF EDUCATION, Singarayakonda
+2026-08-25 15:18:47,731 | INFO |   URL: http://www.vdcskd.com/
+2026-08-25 15:19:08,582 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:19:25,159 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:19:44,233 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:20:11,848 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 15:20:52,848 | INFO |   -> pages=24 emails=1
+2026-08-25 15:20:52,848 | INFO |   EMAIL: vijethacoe123@gmail.com | name=- | source=https://www.vdcskd.com/
+2026-08-25 15:21:01,549 | INFO |   [Pause] 8.7s before next college
+2026-08-25 15:21:01,550 | INFO | [171/250] C-56628 | EDGE International Business School
+2026-08-25 15:21:01,551 | INFO |   URL: http://www.svect.in/
+2026-08-25 15:21:01,651 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:21:12,327 | INFO |   [Pause] 10.6s before next college
+2026-08-25 15:21:12,328 | INFO | [172/250] C-56629 | RUSHI ARTS And SCIENCE DEGREE COLLEGE 
+2026-08-25 15:21:12,329 | INFO |   URL: http://rushidegreecollege.com/
+2026-08-25 15:21:12,478 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:21:21,224 | INFO |   [Pause] 8.7s before next college
+2026-08-25 15:21:21,225 | INFO | [173/250] C-56632 | Sri Vijayabharathi College of Education, Throvagunta, Ongole, Prakasam
+2026-08-25 15:21:21,225 | INFO |   URL: http://www.vijayabharathiedu.org/
+2026-08-25 15:21:21,375 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:21:26,891 | INFO |   [Pause] 5.5s before next college
+2026-08-25 15:21:26,892 | INFO | [174/250] C-56633 | Kakatiya Degree College, Dakkili
+2026-08-25 15:21:26,893 | INFO |   URL: http://www.kakatiya.com/
+2026-08-25 15:21:47,392 | ERROR |   -> FAILED: Site down or unreachable: ConnectTimeout: timed out
+2026-08-25 15:21:51,869 | INFO |   [Pause] 4.4s before next college
+2026-08-25 15:21:51,869 | INFO | [175/250] C-56634 | Kakatiya Degree College, Podalakur
+2026-08-25 15:21:51,870 | INFO |   URL: http://www.kakatiya.co.in/
+2026-08-25 15:21:51,960 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:21:51,961 | INFO |   [Audio] Milestone: 175 colleges processed in this cycle
+2026-08-25 15:22:04,499 | INFO |   [Pause] 12.0s before next college
+2026-08-25 15:22:04,499 | INFO | [176/250] C-56635 | Dr.Mallela Ramaiah College of Nursing
+2026-08-25 15:22:04,500 | INFO |   URL: http://www.jayabharath.com/
+2026-08-25 15:22:27,125 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:22:52,763 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:23:08,947 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:23:29,649 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 15:23:47,221 | INFO |   -> pages=22 emails=0
+2026-08-25 15:23:58,375 | INFO |   [Pause] 11.1s before next college
+2026-08-25 15:23:58,375 | INFO | [177/250] C-56636 | KIMS DENTAL COLLEGE And HOSPITAL
+2026-08-25 15:23:58,376 | INFO |   URL: https://kimsdental.in/
+2026-08-25 15:24:11,522 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:24:28,610 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:24:48,759 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:25:07,937 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 15:25:32,829 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 15:25:36,083 | INFO |   -> pages=25 emails=1
+2026-08-25 15:25:36,084 | INFO |   EMAIL: kimsdentalcollege@gmail.com | name=Mail Us | source=https://kimsdental.in/contact-us/
+2026-08-25 15:25:39,175 | INFO |   [Pause] 3.0s before next college
+2026-08-25 15:25:39,176 | INFO | [178/250] C-56726 | DLR College PG Courses, G.Mamidada
+2026-08-25 15:25:39,176 | INFO |   URL: http://www.dlrcollege.org/
+2026-08-25 15:25:54,765 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:26:06,743 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:26:15,604 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:26:30,419 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 15:26:45,217 | INFO |   -> pages=24 emails=9
+2026-08-25 15:26:45,217 | INFO |   EMAIL: dlrcollege@gmail.com | name=- | source=http://www.dlrcollege.org/contactus.html
+2026-08-25 15:26:45,218 | INFO |   EMAIL: drkreddy.mjf@gmail.com | name=- | source=http://www.dlrcollege.org/contactus.html
+2026-08-25 15:26:45,218 | INFO |   EMAIL: dvreddy43@yahoo.com | name=- | source=http://www.dlrcollege.org/contactus.html
+2026-08-25 15:26:45,219 | INFO |   EMAIL: director.dlr@gmail.com | name=- | source=http://www.dlrcollege.org/contactus.html
+2026-08-25 15:26:45,219 | INFO |   EMAIL: krishnareddy.svr@gmail.com | name=- | source=http://www.dlrcollege.org/contactus.html
+2026-08-25 15:26:45,219 | INFO |   EMAIL: svrreddyap@yahoo.com | name=- | source=http://www.dlrcollege.org/contactus.html
+2026-08-25 15:26:45,219 | INFO |   EMAIL: tsreddy68@yahoo.com | name=- | source=http://www.dlrcollege.org/contactus.html
+2026-08-25 15:26:45,220 | INFO |   EMAIL: acharyulu.nvrmk@gmail.com | name=- | source=http://www.dlrcollege.org/contactus.html
+2026-08-25 15:26:45,220 | INFO |   EMAIL: grk.lcci@gmail.com | name=- | source=http://www.dlrcollege.org/contactus.html
+2026-08-25 15:26:52,790 | INFO |   [Pause] 7.5s before next college
+2026-08-25 15:26:52,791 | INFO | [179/250] C-56759 | SRI KINJARAPU YERRAN NAIDU COLLEGE OF AGRICULTURAL SCIENCES
+2026-08-25 15:26:52,791 | INFO |   URL: http://svcagriculture.in/
+2026-08-25 15:27:08,843 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:27:30,263 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:27:57,464 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:28:30,429 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 15:28:58,516 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 15:29:27,356 | INFO |   ... tried 30 links (successfully loaded 29 pages) ...
+2026-08-25 15:29:41,405 | INFO |   -> pages=32 emails=1
+2026-08-25 15:29:41,406 | INFO |   EMAIL: vesagri@gmail.com | name=- | source=http://svcagriculture.in/
+2026-08-25 15:29:54,094 | INFO |   [Pause] 12.4s before next college
+2026-08-25 15:29:54,094 | INFO | [180/250] C-56763 | KSK Degree College, Bhattiprolu
+2026-08-25 15:29:54,095 | INFO |   URL: http://www.kskinstitutions.org/
+2026-08-25 15:30:09,466 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:30:28,573 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:30:48,408 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:31:08,338 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 15:31:15,801 | INFO |   -> pages=22 emails=1
+2026-08-25 15:31:15,802 | INFO |   EMAIL: infokluhelp@gmail.com | name=- | source=https://dainiknewzdaily24.in/contact-us/
+2026-08-25 15:31:29,219 | INFO |   [Pause] 13.4s before next college
+2026-08-25 15:31:29,219 | INFO | [181/250] C-56769 | Govt Degree College, Marripalem, Koyyur Mandal
+2026-08-25 15:31:29,220 | INFO |   URL: http://gdc.website2025@gmail.com/
+2026-08-25 15:31:47,715 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:32:02,539 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:32:13,948 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:32:33,417 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 15:32:50,918 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 15:33:07,607 | INFO |   ... tried 30 links (successfully loaded 29 pages) ...
+2026-08-25 15:33:24,377 | INFO |   ... tried 35 links (successfully loaded 34 pages) ...
+2026-08-25 15:33:39,180 | INFO |   ... tried 40 links (successfully loaded 39 pages) ...
+2026-08-25 15:33:58,171 | INFO |   ... tried 45 links (successfully loaded 44 pages) ...
+2026-08-25 15:34:13,948 | INFO |   ... tried 50 links (successfully loaded 49 pages) ...
+2026-08-25 15:34:30,007 | INFO |   ... tried 55 links (successfully loaded 54 pages) ...
+2026-08-25 15:34:46,512 | INFO |   ... tried 60 links (successfully loaded 59 pages) ...
+2026-08-25 15:35:06,536 | INFO |   ... tried 65 links (successfully loaded 64 pages) ...
+2026-08-25 15:35:28,053 | INFO |   ... tried 70 links (successfully loaded 69 pages) ...
+2026-08-25 15:35:41,256 | INFO |   ... tried 75 links (successfully loaded 74 pages) ...
+2026-08-25 15:36:02,425 | INFO |   ... tried 80 links (successfully loaded 79 pages) ...
+2026-08-25 15:36:06,726 | INFO |   -> pages=80 emails=0
+2026-08-25 15:36:20,315 | INFO |   [Pause] 13.6s before next college
+2026-08-25 15:36:20,315 | INFO | [182/250] C-56777 | Rangumudri M.Ed. College
+2026-08-25 15:36:20,316 | INFO |   URL: http://www.rangumudri.com/
+2026-08-25 15:36:20,453 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:36:25,117 | INFO |   [Pause] 4.6s before next college
+2026-08-25 15:36:25,118 | INFO | [183/250] C-56778 | Rangumudri Appalaswamy Naidu Physical Education College
+2026-08-25 15:36:25,119 | INFO |   URL: http://www.rangumudri.com/
+2026-08-25 15:36:25,178 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:36:36,626 | INFO |   [Pause] 11.4s before next college
+2026-08-25 15:36:36,627 | INFO | [184/250] C-56782 | GITAMS Degree College, Kadapa
+2026-08-25 15:36:36,627 | INFO |   URL: http://www.gitamsdegree.org/
+2026-08-25 15:36:53,962 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:37:14,481 | INFO |   ... tried 10 links (successfully loaded 8 pages) ...
+2026-08-25 15:37:33,760 | INFO |   ... tried 15 links (successfully loaded 12 pages) ...
+2026-08-25 15:37:50,340 | INFO |   ... tried 20 links (successfully loaded 17 pages) ...
+2026-08-25 15:38:11,514 | INFO |   -> pages=24 emails=2
+2026-08-25 15:38:11,514 | INFO |   EMAIL: gitams.degree@gmail.com | name=- | source=https://gitamsdegree.org/contact-us/
+2026-08-25 15:38:11,515 | INFO |   EMAIL: gitams.kadapa@gmail.com | name=- | source=https://gitamsdegree.org/tos/
+2026-08-25 15:38:19,539 | INFO |   [Pause] 8.0s before next college
+2026-08-25 15:38:19,540 | INFO | [185/250] C-56783 | Bellamkonda Degree College, C.S. Puram.
+2026-08-25 15:38:19,540 | INFO |   URL: http://www.bitspodili.com/
+2026-08-25 15:38:39,943 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:39:00,769 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:39:19,604 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:39:42,465 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 15:39:51,939 | INFO |   -> pages=21 emails=0
+2026-08-25 15:40:04,806 | INFO |   [Pause] 12.8s before next college
+2026-08-25 15:40:04,806 | INFO | [186/250] C-56784 | ANANTHA DEGREE COLLEGE
+2026-08-25 15:40:04,807 | INFO |   URL: http://www.ananthadegreecollege.com/
+2026-08-25 15:40:04,924 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:40:07,194 | INFO |   [Pause] 2.2s before next college
+2026-08-25 15:40:07,195 | INFO | [187/250] C-56785 | R C REDDY DEGREE COLLEGE
+2026-08-25 15:40:07,196 | INFO |   URL: http://www.rcreddydcknl.org/
+2026-08-25 15:40:07,282 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:40:11,665 | INFO |   [Pause] 4.3s before next college
+2026-08-25 15:40:11,666 | INFO | [188/250] C-56786 | Govt. Degree College (Girls)
+2026-08-25 15:40:11,666 | INFO |   URL: http://www.gdcwbapatla.edu.in/
+2026-08-25 15:40:25,179 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:40:38,911 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:40:52,968 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:41:10,632 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 15:41:19,955 | INFO |   -> pages=23 emails=0
+2026-08-25 15:41:28,983 | INFO |   [Pause] 9.0s before next college
+2026-08-25 15:41:28,983 | INFO | [189/250] C-56788 | S.K.B.R. P.G. COLLEGE
+2026-08-25 15:41:28,984 | INFO |   URL: http://www.skbrcollege.org/
+2026-08-25 15:41:40,773 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:41:55,263 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:42:05,123 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:42:11,073 | INFO |   -> pages=16 emails=0
+2026-08-25 15:42:22,114 | INFO |   [Pause] 11.0s before next college
+2026-08-25 15:42:22,114 | INFO | [190/250] C-56827 | Sri Hari Degree College(047), Balaji Nagar, Kadapa, Andhra Pradesh
+2026-08-25 15:42:22,115 | INFO |   URL: http://www.sriharidegreecollege.ac.in/
+2026-08-25 15:42:31,306 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:42:49,104 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:43:06,717 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:43:21,554 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 15:43:31,918 | INFO |   -> pages=22 emails=0
+2026-08-25 15:43:41,537 | INFO |   [Pause] 9.6s before next college
+2026-08-25 15:43:41,537 | INFO | [191/250] C-56828 | BEHARA COLLEGE OF EDUCATION (B.Ed)
+2026-08-25 15:43:41,538 | INFO |   URL: http://www.beharacollegeofeducation.com/
+2026-08-25 15:43:41,692 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:43:44,342 | INFO |   [Pause] 2.6s before next college
+2026-08-25 15:43:44,342 | INFO | [192/250] C-56829 | GIET SCHOOL OF PHARMACY
+2026-08-25 15:43:44,343 | INFO |   URL: http://www.gietpharmacy.in/
+2026-08-25 15:44:12,632 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:44:36,768 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:45:03,675 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:45:16,876 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 15:46:03,643 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 15:46:19,705 | INFO |   -> pages=26 emails=1
+2026-08-25 15:46:19,705 | INFO |   EMAIL: pharmacy@giet.ac.in | name=- | source=https://www.gietpharmacy.in/
+2026-08-25 15:46:22,629 | INFO |   [Pause] 2.9s before next college
+2026-08-25 15:46:22,629 | INFO | [193/250] C-56830 | DVR and DS MEMORIAL DEEPTHI B.Ed College
+2026-08-25 15:46:22,630 | INFO |   URL: http://deepthies.org.in/
+2026-08-25 15:46:37,512 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:46:48,737 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:47:06,733 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:47:21,372 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 15:47:27,250 | INFO |   -> pages=21 emails=0
+2026-08-25 15:47:31,025 | INFO |   [Pause] 3.7s before next college
+2026-08-25 15:47:31,025 | INFO | [194/250] C-56832 | Pragati College of Education
+2026-08-25 15:47:31,026 | INFO |   URL: http://www.pbed.in/
+2026-08-25 15:47:37,833 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:47:53,750 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:48:05,306 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:48:10,690 | INFO |   -> pages=16 emails=0
+2026-08-25 15:48:23,803 | INFO |   [Pause] 13.1s before next college
+2026-08-25 15:48:23,804 | INFO | [195/250] C-56833 | Social Welfare Residential Govt.Degree College for Girls
+2026-08-25 15:48:23,805 | INFO |   URL: http://www.swrgdckalikiri.ac.in/
+2026-08-25 15:48:35,313 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:48:49,727 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:49:05,702 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:49:21,821 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 15:49:30,350 | INFO |   -> pages=22 emails=0
+2026-08-25 15:49:37,310 | INFO |   [Pause] 6.9s before next college
+2026-08-25 15:49:37,310 | INFO | [196/250] C-56947 | ZENEX VISION DEGREE COLLEGE
+2026-08-25 15:49:37,311 | INFO |   URL: http://www.zenexvisionacademy.com/
+2026-08-25 15:49:37,453 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:49:46,970 | INFO |   [Pause] 9.5s before next college
+2026-08-25 15:49:46,971 | INFO | [197/250] C-57010 | NIMRA INSTITUTE OF MEDICAL SCIENCES (NIMS)
+2026-08-25 15:49:46,972 | INFO |   URL: http://www.nims.in/
+2026-08-25 15:49:59,434 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:50:17,228 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:50:33,609 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:50:47,905 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 15:51:03,549 | INFO |   -> pages=24 emails=2
+2026-08-25 15:51:03,549 | INFO |   EMAIL: nimsvijayawada@gmail.com | name=- | source=http://www.nims.in/college/index.html
+2026-08-25 15:51:03,550 | INFO |   EMAIL: nimsacademic@gmail.com | name=- | source=http://www.nims.in/college/contact.html
+2026-08-25 15:51:07,696 | INFO |   [Pause] 4.1s before next college
+2026-08-25 15:51:07,696 | INFO | [198/250] C-57026 | SUJATHA COLLEGE OF NURSING
+2026-08-25 15:51:07,697 | INFO |   URL: http://sujathacollegenursing.nic.in/
+2026-08-25 15:51:07,810 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:51:19,891 | INFO |   [Pause] 12.0s before next college
+2026-08-25 15:51:19,891 | INFO | [199/250] C-57028 | SRI SAI RAJESWARI B.Ed COLLEGE, LINGAPURAM, PRODDATUR,
+2026-08-25 15:51:19,892 | INFO |   URL: http://www.srisairajeswaribedcollege.org/
+2026-08-25 15:51:19,976 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:51:33,926 | INFO |   [Pause] 13.9s before next college
+2026-08-25 15:51:33,927 | INFO | [200/250] C-57029 | SRI LAKSHMI VENKATESWARA DEGREE COLLEGE, DHONE
+2026-08-25 15:51:33,928 | INFO |   URL: http://www.slvdc2014/
+2026-08-25 15:51:34,146 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:51:34,146 | INFO |   [Audio] Milestone: 200 colleges processed in this cycle
+2026-08-25 15:51:42,356 | INFO |   [Pause] 7.7s before next college
+2026-08-25 15:51:42,356 | INFO | [201/250] C-57030 | Gnana Saraswathi Degree College,Bethamcherla - 518599
+2026-08-25 15:51:42,357 | INFO |   URL: http://www.gsecs.in/
+2026-08-25 15:51:42,442 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:51:48,696 | INFO |   [Pause] 6.2s before next college
+2026-08-25 15:51:48,697 | INFO | [202/250] C-57046 | Sri Saraswathi College of Education, Tallur Village, Prakasam District
+2026-08-25 15:51:48,698 | INFO |   URL: http://www.srisaraswathibedcollege.com/
+2026-08-25 15:52:00,720 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:52:16,478 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:52:31,516 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:52:48,053 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 15:52:55,348 | INFO |   -> pages=21 emails=0
+2026-08-25 15:53:05,908 | INFO |   [Pause] 10.5s before next college
+2026-08-25 15:53:05,908 | INFO | [203/250] C-57049 | SBVR Agriculture College
+2026-08-25 15:53:05,909 | INFO |   URL: http://www.sbvr.in/
+2026-08-25 15:53:17,525 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:53:33,512 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:53:41,652 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:53:44,454 | INFO |   -> pages=16 emails=0
+2026-08-25 15:53:58,078 | INFO |   [Pause] 13.6s before next college
+2026-08-25 15:53:58,078 | INFO | [204/250] C-57050 | SRI HARA DEGREE COLLEGE
+2026-08-25 15:53:58,079 | INFO |   URL: http://www.sriharadegree.com/
+2026-08-25 15:53:58,214 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:54:02,445 | INFO |   [Pause] 4.2s before next college
+2026-08-25 15:54:02,446 | INFO | [205/250] C-57051 | VIJAYA BEHARA COLLEGE OF EDUCATION 
+2026-08-25 15:54:02,446 | INFO |   URL: http://www.vijayabeharacollegeofeducation.com/
+2026-08-25 15:54:02,565 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:54:14,972 | INFO |   [Pause] 12.4s before next college
+2026-08-25 15:54:14,972 | INFO | [206/250] C-57052 | SRI SRINIVASA DEGREE COLLEGE
+2026-08-25 15:54:14,973 | INFO |   URL: http://ssdcollege.com/
+2026-08-25 15:54:15,118 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:54:26,531 | INFO |   [Pause] 11.4s before next college
+2026-08-25 15:54:26,531 | INFO | [207/250] C-57053 | NARAYANA DEGREE COLLEGE
+2026-08-25 15:54:26,532 | INFO |   URL: https://www.narayanadegreecollege.org/
+2026-08-25 15:54:26,678 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:54:38,709 | INFO |   [Pause] 12.0s before next college
+2026-08-25 15:54:38,709 | INFO | [208/250] C-57055 | Pujitha College of Education, Ravipadu, Narsaraopeta, Guntur District 
+2026-08-25 15:54:38,710 | INFO |   URL: http://www.pujithabed.com/
+2026-08-25 15:54:52,135 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:55:01,199 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:55:14,600 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:55:28,084 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 15:55:40,180 | INFO |   -> pages=23 emails=0
+2026-08-25 15:55:47,820 | INFO |   [Pause] 7.6s before next college
+2026-08-25 15:55:47,820 | INFO | [209/250] C-57056 | GOVERNMENT DEGREE COLLEGE, ALAMURU
+2026-08-25 15:55:47,821 | INFO |   URL: http://www.gdcalamuru.ac.in/
+2026-08-25 15:55:47,914 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:55:59,144 | INFO |   [Pause] 11.2s before next college
+2026-08-25 15:55:59,145 | INFO | [210/250] C-57057 | Government college of nursing
+2026-08-25 15:55:59,145 | INFO |   URL: http://www.acsrgnc.com/
+2026-08-25 15:55:59,295 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:56:06,393 | INFO |   [Pause] 7.1s before next college
+2026-08-25 15:56:06,393 | INFO | [211/250] C-57058 | St.GREGORY B.Ed COLLEGE, Vetapalem
+2026-08-25 15:56:06,394 | INFO |   URL: http://www.marpu.co.in/
+2026-08-25 15:56:17,792 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:56:29,912 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:56:46,583 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:57:04,824 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 15:57:23,071 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 15:57:37,193 | INFO |   ... tried 30 links (successfully loaded 29 pages) ...
+2026-08-25 15:57:54,880 | INFO |   ... tried 35 links (successfully loaded 34 pages) ...
+2026-08-25 15:58:00,674 | INFO |   -> pages=37 emails=0
+2026-08-25 15:58:11,896 | INFO |   [Pause] 11.2s before next college
+2026-08-25 15:58:11,897 | INFO | [212/250] C-57059 | SRI BHANODAYA COLLEGE OF EDUCATION
+2026-08-25 15:58:11,898 | INFO |   URL: http://www.sbtti.weebly.com/
+2026-08-25 15:58:23,392 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 15:58:42,403 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 15:58:58,425 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 15:59:12,523 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 15:59:19,496 | INFO |   -> pages=20 emails=0
+2026-08-25 15:59:26,554 | INFO |   [Pause] 7.0s before next college
+2026-08-25 15:59:26,554 | INFO | [213/250] C-57060 | Sri Venkateswara Degree College Alur Kurnool(D).
+2026-08-25 15:59:26,555 | INFO |   URL: http://svdcalur.com/
+2026-08-25 15:59:26,675 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:59:39,720 | INFO |   [Pause] 13.0s before next college
+2026-08-25 15:59:39,720 | INFO | [214/250] C-57061 | SARAYU B.ED COLLEGE, Darsi
+2026-08-25 15:59:39,721 | INFO |   URL: http://www.sarayujhansi.com/
+2026-08-25 15:59:39,887 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:59:45,651 | INFO |   [Pause] 5.7s before next college
+2026-08-25 15:59:45,651 | INFO | [215/250] C-57062 | VRR DEGREE COLLEGE
+2026-08-25 15:59:45,652 | INFO |   URL: http://vrrdckallur.in/
+2026-08-25 15:59:45,726 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 15:59:50,244 | INFO |   [Pause] 4.5s before next college
+2026-08-25 15:59:50,244 | INFO | [216/250] C-57064 | Mother College of Education (B.Ed) Darsi, Prakasam District
+2026-08-25 15:59:50,245 | INFO |   URL: http://www.motheredu.com/
+2026-08-25 16:00:10,609 | ERROR |   -> FAILED: Site down or unreachable: ConnectTimeout: timed out
+2026-08-25 16:00:15,114 | INFO |   [Pause] 4.5s before next college
+2026-08-25 16:00:15,114 | INFO | [217/250] C-57065 | Shaida College of Education, Plot No 259/1C, Darsi, Prakasam District
+2026-08-25 16:00:15,115 | INFO |   URL: http://www.smeducationalsociety.com/
+2026-08-25 16:00:25,190 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11002] getaddrinfo failed
+2026-08-25 16:00:30,395 | INFO |   [Pause] 5.2s before next college
+2026-08-25 16:00:30,395 | INFO | [218/250] C-57066 | Sri Rajarajeswari College of Education, Pulipadu Village, Mundlamur Ma
+2026-08-25 16:00:30,396 | INFO |   URL: http://www.srrcied.in/
+2026-08-25 16:00:30,568 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 16:00:42,863 | INFO |   [Pause] 12.3s before next college
+2026-08-25 16:00:42,863 | INFO | [219/250] C-57067 | Akshara College of Education, Gundlapalli Village, Maddipadu Mandal, P
+2026-08-25 16:00:42,864 | INFO |   URL: http://www.aksharaedu.com/
+2026-08-25 16:00:52,899 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 16:01:03,462 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 16:01:14,276 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 16:01:26,114 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 16:01:37,053 | INFO |   -> pages=23 emails=1
+2026-08-25 16:01:37,054 | INFO |   EMAIL: sreenu@aksharaedu.com | name=- | source=https://www.aksharaedu.com/
+2026-08-25 16:01:40,202 | INFO |   [Pause] 3.1s before next college
+2026-08-25 16:01:40,203 | INFO | [220/250] C-57081 | VIJAYA SAI DEGREE COLLEGE(085),PATTIKONDA.
+2026-08-25 16:01:40,203 | INFO |   URL: http://www.vijayasai.org/
+2026-08-25 16:01:55,682 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 16:02:03,744 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 16:02:18,299 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 16:02:31,051 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 16:02:43,872 | INFO |   -> pages=24 emails=2
+2026-08-25 16:02:43,872 | INFO |   EMAIL: ramanareddymsc17@gmail.com | name=- | source=https://www.vijayasai.org/contact_us.html
+2026-08-25 16:02:43,873 | INFO |   EMAIL: vijayasai085@gmail.com | name=- | source=https://www.vijayasai.org/contact_us.html
+2026-08-25 16:02:50,389 | INFO |   [Pause] 6.5s before next college
+2026-08-25 16:02:50,390 | INFO | [221/250] C-57137 | Sri Harsha Institute of PG Studies
+2026-08-25 16:02:50,390 | INFO |   URL: http://www.sriharshaedu.org/
+2026-08-25 16:03:07,412 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 16:03:22,855 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 16:03:39,377 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 16:03:47,455 | INFO |   -> pages=17 emails=0
+2026-08-25 16:03:51,182 | INFO |   [Pause] 3.7s before next college
+2026-08-25 16:03:51,183 | INFO | [222/250] C-57141 | Govt college of Nursing,RIMS
+2026-08-25 16:03:51,184 | INFO |   URL: http://www.gconsklm.com/
+2026-08-25 16:03:51,320 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 16:04:00,023 | INFO |   [Pause] 8.7s before next college
+2026-08-25 16:04:00,023 | INFO | [223/250] C-57143 | Sree Tirumalesa Degree College
+2026-08-25 16:04:00,024 | INFO |   URL: http://www.sree tirumalesa degree college/
+2026-08-25 16:04:00,185 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 16:04:02,621 | INFO |   [Pause] 2.4s before next college
+2026-08-25 16:04:02,621 | INFO | [224/250] C-57158 | SAI SREE MAHILA DEGREE COLLEGE, DHONE
+2026-08-25 16:04:02,622 | INFO |   URL: http://ssmdcdhone.co.in/
+2026-08-25 16:04:10,613 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 16:04:24,495 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 16:04:42,856 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 16:04:53,200 | INFO |   -> pages=17 emails=0
+2026-08-25 16:04:55,275 | INFO |   [Pause] 2.0s before next college
+2026-08-25 16:04:55,276 | INFO | [225/250] C-57159 | AGR College of Arts and Science Degree College
+2026-08-25 16:04:55,276 | INFO |   URL: http://www.agrdc.org/
+2026-08-25 16:04:55,370 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 16:04:55,371 | INFO |   [Audio] Milestone: 225 colleges processed in this cycle
+2026-08-25 16:05:04,656 | INFO |   [Pause] 8.8s before next college
+2026-08-25 16:05:04,657 | INFO | [226/250] C-57160 | HARINADHA REDDY INSTITUTE OF MANAGEMENT SCIENCES
+2026-08-25 16:05:04,658 | INFO |   URL: http://www.harinadhareddy.com/
+2026-08-25 16:05:04,813 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 16:05:17,021 | INFO |   [Pause] 12.2s before next college
+2026-08-25 16:05:17,021 | INFO | [227/250] C-57161 | JRR B.Ed College, Cumbum
+2026-08-25 16:05:17,022 | INFO |   URL: http://www.jrrcollege.com/
+2026-08-25 16:05:17,178 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 16:05:26,136 | INFO |   [Pause] 8.9s before next college
+2026-08-25 16:05:26,136 | INFO | [228/250] C-57164 | sree chaitanya degree college kavali
+2026-08-25 16:05:26,137 | INFO |   URL: http://www.sreechaitanyadegreecollegekavali.com/
+2026-08-25 16:05:32,269 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 16:05:46,452 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 16:05:59,510 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 16:06:12,542 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 16:06:16,658 | INFO |   -> pages=20 emails=0
+2026-08-25 16:06:23,214 | INFO |   [Pause] 6.5s before next college
+2026-08-25 16:06:23,215 | INFO | [229/250] C-57165 | Kalam B.Ed College, Kanigiri
+2026-08-25 16:06:23,216 | INFO |   URL: http://www.kalamcollege.org/
+2026-08-25 16:06:23,311 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 16:06:30,446 | INFO |   [Pause] 7.1s before next college
+2026-08-25 16:06:30,446 | INFO | [230/250] C-57167 | Nalanda Degree College Hanumapuram Yemmiganur
+2026-08-25 16:06:30,447 | INFO |   URL: http://www.nalandaygr.com/
+2026-08-25 16:06:41,998 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 16:06:55,832 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 16:07:08,152 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 16:07:23,635 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 16:07:38,416 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 16:07:43,378 | INFO |   -> pages=26 emails=1
+2026-08-25 16:07:43,378 | INFO |   EMAIL: nalandattci@gmail.com | name=Email Us | source=https://www.nalandaygr.com/views/site/nalanda_teacher_training_institute.php
+2026-08-25 16:07:48,024 | INFO |   [Pause] 4.6s before next college
+2026-08-25 16:07:48,024 | INFO | [231/250] C-57208 | Ramesh B.Ed College, Mangamuru, S.N Padu, Prakasam District
+2026-08-25 16:07:48,025 | INFO |   URL: http://www.santhieducationalsociety.org/
+2026-08-25 16:07:58,051 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 16:08:14,298 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 16:08:28,533 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 16:08:42,817 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 16:08:55,623 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 16:09:03,968 | INFO |   -> pages=28 emails=0
+2026-08-25 16:09:17,277 | INFO |   [Pause] 13.3s before next college
+2026-08-25 16:09:17,277 | INFO | [232/250] C-57209 | Sri Venkateshwara B.Ed College, Darsi
+2026-08-25 16:09:17,278 | INFO |   URL: http://www.svdarsi.com/
+2026-08-25 16:09:17,425 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 16:09:24,131 | INFO |   [Pause] 6.7s before next college
+2026-08-25 16:09:24,131 | INFO | [233/250] C-57210 | Mohammed Arhan B.Ed College, Darsi, Prakasam District
+2026-08-25 16:09:24,132 | INFO |   URL: http://www.mdarhancollegeofeducation.com/
+2026-08-25 16:09:24,281 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 16:09:36,410 | INFO |   [Pause] 12.0s before next college
+2026-08-25 16:09:36,410 | INFO | [234/250] C-57211 | Sri Srinivasa College of Education, Plot No. 571, Darsi, Prakasam Dist
+2026-08-25 16:09:36,412 | INFO |   URL: http://www.srisrinivasaedu.com/
+2026-08-25 16:09:36,532 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 16:09:48,087 | INFO |   [Pause] 11.5s before next college
+2026-08-25 16:09:48,087 | INFO | [235/250] C-57212 | Aditya College of Education, Yerragondapalem
+2026-08-25 16:09:48,088 | INFO |   URL: http://www.adityaedn.com/
+2026-08-25 16:09:48,336 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 16:09:56,867 | INFO |   [Pause] 8.5s before next college
+2026-08-25 16:09:56,867 | INFO | [236/250] C-57213 | Sri Harsha B.Ed College, Chetticherla Village, Bestavaripeta, Prakasam
+2026-08-25 16:09:56,868 | INFO |   URL: http://www.sriharshabedcollege.co.in/
+2026-08-25 16:09:56,960 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 16:10:07,701 | INFO |   [Pause] 10.7s before next college
+2026-08-25 16:10:07,701 | INFO | [237/250] C-57214 | Sri Sadhana B.Ed College, Markapur
+2026-08-25 16:10:07,702 | INFO |   URL: http://www.sreesadhanaeducation.com/
+2026-08-25 16:10:07,842 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 16:10:20,301 | INFO |   [Pause] 12.4s before next college
+2026-08-25 16:10:20,301 | INFO | [238/250] C-57215 | Sri Viswabharathi College of Education, Giddalur, Prakasam District
+2026-08-25 16:10:20,302 | INFO |   URL: http://viswabharathibed.org/
+2026-08-25 16:10:20,395 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 16:10:28,294 | INFO |   [Pause] 7.8s before next college
+2026-08-25 16:10:28,294 | INFO | [239/250] C-57216 | Chanikya College of Education (B.Ed) Sri Bramaramba Mallikarjuna Eduat
+2026-08-25 16:10:28,295 | INFO |   URL: http://www.chanikayaeducation.com/
+2026-08-25 16:10:28,432 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 16:10:36,858 | INFO |   [Pause] 8.4s before next college
+2026-08-25 16:10:36,858 | INFO | [240/250] C-57269 | Sai Deepthi College of Physical Education, Edulapalem Village, Pathipa
+2026-08-25 16:10:36,859 | INFO |   URL: http://www.sdcpeducation.com/
+2026-08-25 16:10:45,069 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 16:11:02,490 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 16:11:18,306 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 16:11:28,823 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 16:11:38,144 | INFO |   -> pages=23 emails=0
+2026-08-25 16:11:41,590 | INFO |   [Pause] 3.4s before next college
+2026-08-25 16:11:41,590 | INFO | [241/250] C-57270 | Sri Venkata Sai College of Education (B.Ed), Plot No 104-1, Addanki, P
+2026-08-25 16:11:41,591 | INFO |   URL: http://www.srivenkatasai.com/
+2026-08-25 16:11:41,795 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 16:11:48,508 | INFO |   [Pause] 6.7s before next college
+2026-08-25 16:11:48,509 | INFO | [242/250] C-57271 | Sri Vivekananda B.Ed College, Ramayanakandrika Village, Podili, Prakas
+2026-08-25 16:11:48,509 | INFO |   URL: http://www.svded-bed.net/
+2026-08-25 16:12:12,128 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 16:12:30,927 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 16:12:41,556 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 16:12:58,877 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 16:13:07,396 | INFO |   -> pages=23 emails=1
+2026-08-25 16:13:07,396 | INFO |   EMAIL: kvr.pdl@gmail.com | name=- | source=http://www.svded-bed.net/
+2026-08-25 16:13:16,663 | INFO |   [Pause] 9.2s before next college
+2026-08-25 16:13:16,663 | INFO | [243/250] C-57272 | Sri Vivekananda B.P.Ed College, Ramayanakandrika Village, Madireddy Pa
+2026-08-25 16:13:16,664 | INFO |   URL: http://www.svbpedcollege.in/
+2026-08-25 16:13:33,161 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 16:13:48,320 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 16:14:05,250 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 16:14:14,321 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 16:14:24,736 | INFO |   -> pages=23 emails=1
+2026-08-25 16:14:24,736 | INFO |   EMAIL: kvr.pdl@gmail.com | name=- | source=http://www.svbpedcollege.in/
+2026-08-25 16:14:31,649 | INFO |   [Pause] 6.9s before next college
+2026-08-25 16:14:31,649 | INFO | [244/250] C-57273 | Sri Vivekananda D.P.Ed College, Podili Village, Podili, Prakasam Distr
+2026-08-25 16:14:31,650 | INFO |   URL: http://www.svbpedcollege.in/
+2026-08-25 16:14:45,631 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 16:15:00,004 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 16:15:12,387 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 16:15:25,000 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 16:15:36,920 | INFO |   -> pages=23 emails=1
+2026-08-25 16:15:36,920 | INFO |   EMAIL: kvr.pdl@gmail.com | name=- | source=http://www.svbpedcollege.in/
+2026-08-25 16:15:45,680 | INFO |   [Pause] 8.7s before next college
+2026-08-25 16:15:45,681 | INFO | [245/250] C-57276 | S.L.N. Degree College
+2026-08-25 16:15:45,681 | INFO |   URL: https://slndcatp.in/
+2026-08-25 16:15:58,954 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-25 16:16:15,598 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-25 16:16:31,011 | INFO |   ... tried 15 links (successfully loaded 14 pages) ...
+2026-08-25 16:16:46,834 | INFO |   ... tried 20 links (successfully loaded 19 pages) ...
+2026-08-25 16:17:00,873 | INFO |   ... tried 25 links (successfully loaded 24 pages) ...
+2026-08-25 16:17:16,648 | INFO |   ... tried 30 links (successfully loaded 29 pages) ...
+2026-08-25 16:17:27,212 | INFO |   ... tried 35 links (successfully loaded 34 pages) ...
+2026-08-25 16:17:43,478 | INFO |   ... tried 40 links (successfully loaded 39 pages) ...
+2026-08-25 16:17:50,720 | INFO |   -> pages=41 emails=1
+2026-08-25 16:17:50,720 | INFO |   EMAIL: slndegreecollegeatp@gmail.com | name=- | source=https://slndcatp.in/
+2026-08-25 16:17:58,429 | INFO |   [Pause] 7.7s before next college
+2026-08-25 16:17:58,429 | INFO | [246/250] C-57277 | Vikas Degree College
+2026-08-25 16:17:58,430 | INFO |   URL: http://vikaseducationalsociety.co.in/
+2026-08-25 16:17:58,524 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 16:18:06,060 | INFO |   [Pause] 7.5s before next college
+2026-08-25 16:18:06,060 | INFO | [247/250] C-57297 | SRINIVASA COLLEGE OF EDUCATION
+2026-08-25 16:18:06,061 | INFO |   URL: http://www.psaranya.org/
+2026-08-25 16:18:06,151 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 16:18:19,437 | INFO |   [Pause] 13.3s before next college
+2026-08-25 16:18:19,437 | INFO | [248/250] C-57299 | Dr.VARALAKSHMI B P Ed COLLEGE
+2026-08-25 16:18:19,438 | INFO |   URL: http://www.drvaralakshmibpedcollege.org/
+2026-08-25 16:18:19,524 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 16:18:29,065 | INFO |   [Pause] 9.5s before next college
+2026-08-25 16:18:29,065 | INFO | [249/250] C-57345 | ALNM Degree College for Women, Kanigiri, Prakasam District,523230
+2026-08-25 16:18:29,066 | INFO |   URL: http://www.alnmdegreecollege.com/
+2026-08-25 16:18:29,221 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 16:18:42,046 | INFO |   [Pause] 12.8s before next college
+2026-08-25 16:18:42,047 | INFO | [250/250] C-57346 | Bellamkonda Sudha College of Education, Thripurapuram village, Giddalu
+2026-08-25 16:18:42,048 | INFO |   URL: http://bellamkondasudhacollegeofeducation.com/
+2026-08-25 16:18:42,195 | ERROR |   -> FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-25 16:18:42,196 | INFO |   [Audio] Milestone: 250 colleges processed in this cycle
+2026-08-25 16:18:42,643 | INFO | 
+2026-08-25 16:18:42,644 | INFO | ==============================================================
+2026-08-25 16:18:42,644 | INFO | SUMMARY | faculty website scrape
+2026-08-25 16:18:42,644 | INFO | ==============================================================
+2026-08-25 16:18:42,644 | INFO | Current run
+2026-08-25 16:18:42,644 | INFO |   Colleges processed:    250
+2026-08-25 16:18:42,644 | INFO |   Emails found:          120
+2026-08-25 16:18:42,645 | INFO |   Failed:                151
+2026-08-25 16:18:42,645 | INFO | --------------------------------------------------------------
+2026-08-25 16:18:42,645 | INFO | Cumulative (database)
+2026-08-25 16:18:42,645 | INFO |   Colleges:              45126
+2026-08-25 16:18:42,645 | INFO |   Emails:                45128
+2026-08-25 16:18:42,645 | INFO |   Queue pending:         35230
+2026-08-25 16:18:42,645 | INFO |   Queue done:            6883
+2026-08-25 16:18:42,646 | INFO |   Queue failed:          2992
+2026-08-25 16:18:42,646 | INFO |   Queue skipped:         11
+2026-08-25 16:18:42,646 | INFO | --------------------------------------------------------------
+2026-08-25 16:18:42,646 | INFO | DB: /Users/sandeepjain/Downloads/Claudes/CRM/databases/colleges/india/faculty_emails.db
+2026-08-25 16:18:42,646 | INFO | ==============================================================
+2026-08-25 16:18:42,646 | INFO | 

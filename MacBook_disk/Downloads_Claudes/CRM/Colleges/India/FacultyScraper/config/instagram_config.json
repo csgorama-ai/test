@@ -1,0 +1,21 @@
+{
+  "query_templates": [
+    "site:instagram.com \"{name}\""
+  ],
+  "engines": [
+    "bing",
+    "yandex"
+  ],
+  "max_results": 10,
+  "min_match_score": 0.6,
+  "max_handles_per_college": 3,
+  "workers": 2,
+  "batch": 0,
+  "progress_every": 1000,
+  "notify_milestones": [
+    50,
+    75
+  ],
+  "blocked_pause_seconds": 300,
+  "db_path": null
+}

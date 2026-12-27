@@ -1,0 +1,1654 @@
+2026-08-08 20:23:23,428 | INFO | Log file: /Users/sandeepjain/Downloads/Claudes/NasscomScraper/logs/scrape_emails_2026-08-08_20-23-23.log
+2026-08-08 20:23:23,431 | INFO | 
+2026-08-08 20:23:23,432 | INFO | ==============================================================
+2026-08-08 20:23:23,432 | INFO | SUMMARY | overall database status (start)
+2026-08-08 20:23:23,433 | INFO | ==============================================================
+2026-08-08 20:23:23,433 | INFO | Cumulative (database)
+2026-08-08 20:23:23,433 | INFO |   Companies::            3337
+2026-08-08 20:23:23,434 | INFO |   Emails::               3426
+2026-08-08 20:23:23,434 | INFO |   Queue pending::        1628
+2026-08-08 20:23:23,435 | INFO |   Queue done::           1411
+2026-08-08 20:23:23,436 | INFO |   Queue failed::         92
+2026-08-08 20:23:23,436 | INFO |   Queue skipped::        6
+2026-08-08 20:23:23,437 | INFO | --------------------------------------------------------------
+2026-08-08 20:23:23,437 | INFO | DB: /Users/sandeepjain/Downloads/Claudes/NasscomScraper/data/nasscom_companies.db
+2026-08-08 20:23:23,437 | INFO | ==============================================================
+2026-08-08 20:23:23,438 | INFO | 
+2026-08-08 20:23:23,573 | INFO | Starting scrape | pending_claimed=250 limit=250 max_pages=10 delay=1.0s dry_run=False
+2026-08-08 20:23:23,891 | INFO | [1/250] id=1710 | jas.com
+2026-08-08 20:23:23,891 | INFO |   URL: https://www.jas.com/
+2026-08-08 20:23:36,199 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:23:54,587 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:23:55,771 | INFO |   -> pages=10 emails=0
+2026-08-08 20:23:55,772 | INFO | [2/250] id=1711 | jasmin-infotech.com
+2026-08-08 20:23:55,772 | INFO |   URL: http://www.jasmin-infotech.com/
+2026-08-08 20:24:00,891 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:24:07,095 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:24:08,369 | INFO |   -> pages=10 emails=2
+2026-08-08 20:24:08,370 | INFO |   EMAIL: marketing@jasmin-infotech.com | name=Talk With Us | source=http://www.jasmin-infotech.com/contact
+2026-08-08 20:24:08,371 | INFO |   EMAIL: hrteam@jasmin-infotech.com | name=- | source=https://jasmin-infotech.com/contactus
+2026-08-08 20:24:08,371 | INFO | [3/250] id=1712 | jasonschool.com
+2026-08-08 20:24:08,372 | INFO |   URL: https://jasonschool.com/
+2026-08-08 20:24:17,633 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:24:26,260 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:24:27,877 | INFO |   -> pages=10 emails=2
+2026-08-08 20:24:27,877 | INFO |   EMAIL: career@jasonschool.com | name=- | source=https://jasonschool.com/contact/
+2026-08-08 20:24:27,878 | INFO |   EMAIL: inquiry@jasonschool.com | name=- | source=https://jasonschool.com/contact/
+2026-08-08 20:24:27,879 | INFO | [4/250] id=1713 | jaydu.com
+2026-08-08 20:24:27,879 | INFO |   URL: https://jaydu.com/
+2026-08-08 20:24:37,431 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:24:47,605 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:24:49,017 | INFO |   -> pages=10 emails=1
+2026-08-08 20:24:49,018 | INFO |   EMAIL: contactus@jaydu.com | name=- | source=https://jaydu.com/contact-us/
+2026-08-08 20:24:49,019 | INFO | [5/250] id=1714 | jbpoindexter.com
+2026-08-08 20:24:49,019 | INFO |   URL: https://www.jbpoindexter.com/
+2026-08-08 20:26:14,635 | INFO |   ... tried 5 links (successfully loaded 0 pages) ...
+2026-08-08 20:27:38,287 | WARNING |   FAILED: Site down or unreachable: ConnectTimeout: timed out
+2026-08-08 20:27:38,308 | INFO | [6/250] id=1715 | jdsoft.in
+2026-08-08 20:27:38,308 | INFO |   URL: http://www.jdsoft.in/
+2026-08-08 20:28:01,846 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:28:29,220 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:28:33,125 | INFO |   -> pages=10 emails=1
+2026-08-08 20:28:33,125 | INFO |   EMAIL: info@jdsoft.in | name=- | source=https://www.jdsoft.in/contact/
+2026-08-08 20:28:33,126 | INFO | [7/250] id=1716 | jellyfishtechnologies.com
+2026-08-08 20:28:33,127 | INFO |   URL: https://www.jellyfishtechnologies.com/
+2026-08-08 20:28:39,305 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:28:47,684 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:28:48,999 | INFO |   -> pages=10 emails=2
+2026-08-08 20:28:48,999 | INFO |   EMAIL: enquiry@jellyfishtechnologies.com | name=- | source=https://www.jellyfishtechnologies.com/contact-us/
+2026-08-08 20:28:49,000 | INFO |   EMAIL: hr@jellyfishtechnologies.com | name=- | source=https://www.jellyfishtechnologies.com/contact-us/
+2026-08-08 20:28:49,001 | INFO | [8/250] id=1717 | jesperapps.com
+2026-08-08 20:28:49,001 | INFO |   URL: https://www.jesperapps.com/
+2026-08-08 20:28:54,981 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:29:02,317 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:29:03,799 | INFO |   -> pages=10 emails=1
+2026-08-08 20:29:03,800 | INFO |   EMAIL: sales@jesperapps.com | name=- | source=https://www.jesperapps.com/contact
+2026-08-08 20:29:03,801 | INFO | [9/250] id=1718 | jetsmartis.com
+2026-08-08 20:29:03,801 | INFO |   URL: https://jetsmartis.com/
+2026-08-08 20:29:37,961 | INFO |   ... tried 5 links (successfully loaded 3 pages) ...
+2026-08-08 20:29:44,376 | INFO |   ... tried 10 links (successfully loaded 8 pages) ...
+2026-08-08 20:29:45,677 | INFO |   -> pages=10 emails=5
+2026-08-08 20:29:45,677 | INFO |   EMAIL: suraj@jetsmartis.com | name=- | source=https://jetsmartis.com/about/
+2026-08-08 20:29:45,678 | INFO |   EMAIL: dipti@jetsmartis.com | name=- | source=https://jetsmartis.com/about/
+2026-08-08 20:29:45,679 | INFO |   EMAIL: debasis@jetsmartis.com | name=- | source=https://jetsmartis.com/about/
+2026-08-08 20:29:45,679 | INFO |   EMAIL: admin@jetsmartis.com | name=- | source=https://jetsmartis.com/about/
+2026-08-08 20:29:45,680 | INFO |   EMAIL: info@jetsmartis.com | name=- | source=https://jetsmartis.com/about/
+2026-08-08 20:29:45,680 | INFO | [10/250] id=1719 | jidoka-tech.ai
+2026-08-08 20:29:45,681 | INFO |   URL: http://jidoka-tech.ai/
+2026-08-08 20:29:55,171 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:30:05,824 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:30:08,192 | INFO |   -> pages=10 emails=0
+2026-08-08 20:30:08,193 | INFO | [11/250] id=1720 | jio.com
+2026-08-08 20:30:08,194 | INFO |   URL: http://www.jio.com/
+2026-08-08 20:30:13,332 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:30:20,151 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:30:21,653 | INFO |   -> pages=10 emails=10
+2026-08-08 20:30:21,654 | INFO |   EMAIL: business@jio.com | name=- | source=https://www.jio.com/help/contact-us
+2026-08-08 20:30:21,655 | INFO |   EMAIL: jio.bugsreporting@jio.com | name=- | source=https://www.jio.com/help/contact-us
+2026-08-08 20:30:21,655 | INFO |   EMAIL: u003ebusiness@jio.com | name=- | source=https://www.jio.com/help/contact-us
+2026-08-08 20:30:21,656 | INFO |   EMAIL: u003ejio.bugsreporting@jio.com | name=- | source=https://www.jio.com/help/contact-us
+2026-08-08 20:30:21,656 | INFO |   EMAIL: myjiost@ic.cdn.jio.com | name=- | source=https://www.jio.com/help/contact-us
+2026-08-08 20:30:21,657 | INFO |   EMAIL: api.wh@sapp.com | name=- | source=https://www.jio.com/help/contact-us
+2026-08-08 20:30:21,657 | INFO |   EMAIL: reliancefound@ion.org | name=- | source=https://www.jio.com/help/contact-us
+2026-08-08 20:30:21,657 | INFO |   EMAIL: enterprisecare@jio.com | name=- | source=https://www.jio.com/jcms/business/segment/contact-us/
+2026-08-08 20:30:21,658 | INFO |   EMAIL: businesscare@jio.com | name=- | source=https://www.jio.com/jcms/business/segment/contact-us/
+2026-08-08 20:30:21,658 | INFO |   EMAIL: st@ic.hotjar.com | name=- | source=https://www.jio.com/about/
+2026-08-08 20:30:21,659 | INFO | [12/250] id=1721 | jisgroup.org
+2026-08-08 20:30:21,659 | INFO |   URL: http://www.jisgroup.org/
+2026-08-08 20:30:26,540 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:30:32,363 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:30:33,598 | INFO |   -> pages=10 emails=0
+2026-08-08 20:30:33,598 | INFO | [13/250] id=1722 | jktech.com
+2026-08-08 20:30:33,599 | INFO |   URL: http://www.jktech.com/
+2026-08-08 20:30:38,828 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:30:44,782 | INFO |   ... tried 10 links (successfully loaded 8 pages) ...
+2026-08-08 20:30:46,240 | INFO |   -> pages=10 emails=0
+2026-08-08 20:30:46,240 | INFO | [14/250] id=1723 | jmrinfotech.com
+2026-08-08 20:30:46,241 | INFO |   URL: http://www.jmrinfotech.com/
+2026-08-08 20:30:51,126 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:30:56,987 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:30:58,139 | INFO |   -> pages=10 emails=0
+2026-08-08 20:30:58,140 | INFO | [15/250] id=1724 | jmsadvisory.in
+2026-08-08 20:30:58,141 | INFO |   URL: https://www.jmsadvisory.in/
+2026-08-08 20:31:02,882 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:31:08,766 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:31:09,962 | INFO |   -> pages=10 emails=0
+2026-08-08 20:31:09,963 | INFO | [16/250] id=1725 | deere.co.in
+2026-08-08 20:31:09,964 | INFO |   URL: https://www.deere.co.in/en/finance/financing/
+2026-08-08 20:31:16,676 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:31:23,339 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:31:24,727 | INFO |   -> pages=10 emails=0
+2026-08-08 20:31:24,728 | INFO | [17/250] id=1726 | deere.com
+2026-08-08 20:31:24,729 | INFO |   URL: http://www.deere.com/
+2026-08-08 20:31:32,350 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:31:43,038 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:31:44,539 | INFO |   -> pages=10 emails=1
+2026-08-08 20:31:44,539 | INFO |   EMAIL: d@adoghq.com | name=- | source=https://www.deere.com/contact
+2026-08-08 20:31:44,540 | INFO | [18/250] id=1727 | johnsoncontrols.com
+2026-08-08 20:31:44,541 | INFO |   URL: https://www.johnsoncontrols.com/
+2026-08-08 20:31:52,657 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:32:02,599 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:32:04,532 | INFO |   -> pages=10 emails=1
+2026-08-08 20:32:04,532 | INFO |   EMAIL: inquiry@jci.com | name=- | source=https://www.johnsoncontrols.com/contact-us
+2026-08-08 20:32:04,533 | INFO | [19/250] id=1728 | johnturingwatson.ai
+2026-08-08 20:32:04,534 | INFO |   URL: https://johnturingwatson.ai/
+2026-08-08 20:32:10,076 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:32:16,452 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:32:17,786 | INFO |   -> pages=10 emails=1
+2026-08-08 20:32:17,787 | INFO |   EMAIL: info@johnturingwatson.ai | name=- | source=https://johnturingwatson.ai/contact
+2026-08-08 20:32:17,788 | INFO | [20/250] id=1729 | jll.co.in
+2026-08-08 20:32:17,788 | INFO |   URL: https://www.jll.co.in/
+2026-08-08 20:32:22,681 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:32:29,622 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:32:30,838 | INFO |   -> pages=10 emails=0
+2026-08-08 20:32:30,839 | INFO | [21/250] id=1730 | joshtalks.com
+2026-08-08 20:32:30,840 | INFO |   URL: https://www.joshtalks.com/
+2026-08-08 20:32:37,259 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:32:45,142 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:32:46,582 | INFO |   -> pages=10 emails=9
+2026-08-08 20:32:46,582 | INFO |   EMAIL: darpansah@joshtalks.com | name=- | source=https://www.joshtalks.com/contact-2/
+2026-08-08 20:32:46,583 | INFO |   EMAIL: varun@joshtalks.com | name=- | source=https://www.joshtalks.com/contact-2/
+2026-08-08 20:32:46,584 | INFO |   EMAIL: people@joshtalks.com | name=- | source=https://www.joshtalks.com/contact-2/
+2026-08-08 20:32:46,584 | INFO |   EMAIL: mitul@joshtalks.com | name=- | source=https://www.joshtalks.com/contact-2/
+2026-08-08 20:32:46,585 | INFO |   EMAIL: vijay.yadav@joshtalks.com | name=- | source=https://www.joshtalks.com/contact-2/
+2026-08-08 20:32:46,585 | INFO |   EMAIL: speakers@joshtalks.com | name=- | source=https://www.joshtalks.com/contact-us/
+2026-08-08 20:32:46,586 | INFO |   EMAIL: palakgupta@joshtalks.com | name=- | source=https://www.joshtalks.com/contact-us/
+2026-08-08 20:32:46,586 | INFO |   EMAIL: harshgupta@joshtalks.com | name=- | source=https://www.joshtalks.com/contact-us/
+2026-08-08 20:32:46,587 | INFO |   EMAIL: general@joshtalks.com | name=- | source=https://www.joshtalks.com/contact-us/
+2026-08-08 20:32:46,587 | INFO | [22/250] id=1731 | jothisoftware.com
+2026-08-08 20:32:46,587 | INFO |   URL: http://www.jothisoftware.com/
+2026-08-08 20:32:55,907 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:33:07,103 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:33:09,047 | INFO |   -> pages=10 emails=0
+2026-08-08 20:33:09,048 | INFO | [23/250] id=1732 | jpmorgan.com
+2026-08-08 20:33:09,049 | INFO |   URL: http://www.jpmorgan.com/
+2026-08-08 20:33:15,443 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:33:26,199 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:33:27,715 | INFO |   -> pages=10 emails=7
+2026-08-08 20:33:27,715 | INFO |   EMAIL: asiapac.cvg.mumbai@jpmorgan.com | name=- | source=https://www.jpmorgan.com/IN/en/about-us
+2026-08-08 20:33:27,716 | INFO |   EMAIL: cpd.india@jpmorgan.com | name=- | source=https://www.jpmorgan.com/IN/en/about-us
+2026-08-08 20:33:27,717 | INFO |   EMAIL: customerservice.india@jpmorgan.com | name=- | source=https://www.jpmorgan.com/IN/en/about-us
+2026-08-08 20:33:27,717 | INFO |   EMAIL: global.audit.confirmations@jpmchase.com | name=- | source=https://www.jpmorgan.com/contact-us
+2026-08-08 20:33:27,718 | INFO |   EMAIL: gts.client.services@jpmchase.com | name=- | source=https://www.jpmorgan.com/contact-us
+2026-08-08 20:33:27,718 | INFO |   EMAIL: priv@ebank.jpmorgan.com | name=- | source=https://privatebank.jpmorgan.com/apac/en/contact
+2026-08-08 20:33:27,719 | INFO |   EMAIL: x22priv@ebank.jpmorgan.com | name=- | source=https://privatebank.jpmorgan.com/apac/en/contact
+2026-08-08 20:33:27,719 | INFO | [24/250] id=1733 | stewart.com
+2026-08-08 20:33:27,719 | INFO |   URL: https://www.stewart.com/en/ind/services.html
+2026-08-08 20:33:32,269 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:33:37,974 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:33:39,183 | INFO |   -> pages=10 emails=0
+2026-08-08 20:33:39,183 | INFO | [25/250] id=1734 | jsspro.com
+2026-08-08 20:33:39,184 | INFO |   URL: https://www.jsspro.com/
+2026-08-08 20:33:49,541 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:34:03,114 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:34:07,328 | INFO |   -> pages=10 emails=2
+2026-08-08 20:34:07,328 | INFO |   EMAIL: contact@jsspro.com | name=- | source=https://www.jsspro.com/contact
+2026-08-08 20:34:07,329 | INFO |   EMAIL: st@ic.hotjar.com | name=- | source=https://www.jsspro.com/contact
+2026-08-08 20:34:07,330 | INFO | [26/250] id=1735 | jtb-india.com
+2026-08-08 20:34:07,330 | INFO |   URL: https://www.jtb-india.com/
+2026-08-08 20:34:13,964 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:34:21,398 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:34:22,743 | INFO |   -> pages=10 emails=5
+2026-08-08 20:34:22,743 | INFO |   EMAIL: hr.in@jtbap.com | name=- | source=https://www.jtb-india.com/contact-us
+2026-08-08 20:34:22,744 | INFO |   EMAIL: info.in@jtbap.com | name=- | source=https://www.jtb-india.com/contact-us
+2026-08-08 20:34:22,745 | INFO |   EMAIL: ast-separ@e-container.site | name=- | source=https://www.jtb-india.com/contact-us
+2026-08-08 20:34:22,745 | INFO |   EMAIL: ast-page-builder-templ@e.single-post.site | name=- | source=https://www.jtb-india.com/contact-us
+2026-08-08 20:34:22,746 | INFO |   EMAIL: single.ast-separ@e-container.site | name=- | source=https://www.jtb-india.com/contact-us
+2026-08-08 20:34:22,746 | INFO | [27/250] id=1736 | judge.com
+2026-08-08 20:34:22,747 | INFO |   URL: https://www.judge.com/
+2026-08-08 20:34:27,512 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:34:33,077 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:34:34,202 | INFO |   -> pages=10 emails=0
+2026-08-08 20:34:34,203 | INFO | [28/250] id=1737 | juegotech.com
+2026-08-08 20:34:34,204 | INFO |   URL: https://juegotech.com/#
+2026-08-08 20:34:39,978 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:34:46,929 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:34:48,347 | INFO |   -> pages=10 emails=0
+2026-08-08 20:34:48,347 | INFO | [29/250] id=1738 | jupiterorison.com
+2026-08-08 20:34:48,348 | INFO |   URL: http://jupiterorison.com/
+2026-08-08 20:34:57,152 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:35:07,303 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:35:09,348 | INFO |   -> pages=10 emails=0
+2026-08-08 20:35:09,348 | INFO | [30/250] id=1739 | appcodesk.com
+2026-08-08 20:35:09,349 | INFO |   URL: https://www.appcodesk.com/
+2026-08-08 20:35:14,866 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:35:21,397 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:35:22,721 | INFO |   -> pages=10 emails=0
+2026-08-08 20:35:22,721 | INFO | [31/250] id=1740 | mintbook.com
+2026-08-08 20:35:22,722 | INFO |   URL: http://www.mintbook.com/
+2026-08-08 20:35:27,787 | INFO |   ... tried 5 links (successfully loaded 0 pages) ...
+2026-08-08 20:35:31,698 | WARNING |   FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-08 20:35:31,751 | INFO | [32/250] id=1741 | ksrct.ac.in
+2026-08-08 20:35:31,752 | INFO |   URL: https://ksrct.ac.in/
+2026-08-08 20:35:36,406 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:35:42,029 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:35:43,177 | INFO |   -> pages=10 emails=0
+2026-08-08 20:35:43,177 | INFO | [33/250] id=1742 | kuk-personal.com
+2026-08-08 20:35:43,178 | INFO |   URL: https://kuk-personal.com/
+2026-08-08 20:35:51,883 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:36:01,610 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:36:03,600 | INFO |   -> pages=10 emails=5
+2026-08-08 20:36:03,600 | INFO |   EMAIL: 20i.heinrichs@kk-talents.de | name=- | source=https://kk-talents.com/en/contact/
+2026-08-08 20:36:03,601 | INFO |   EMAIL: 20d.ziehnert@kk-talents.com | name=- | source=https://kk-talents.com/en/contact/
+2026-08-08 20:36:03,602 | INFO |   EMAIL: i.heinrichs@kk-talents.de | name=- | source=https://kk-talents.com/en/contact/
+2026-08-08 20:36:03,602 | INFO |   EMAIL: d.ziehnert@kk-talents.de | name=- | source=https://kk-talents.com/en/contact/
+2026-08-08 20:36:03,603 | INFO |   EMAIL: rahul.k@kk-talents.de | name=- | source=https://kk-talents.com/en/contact/
+2026-08-08 20:36:03,603 | INFO | [34/250] id=1743 | kandsdigiprotect.com
+2026-08-08 20:36:03,604 | INFO |   URL: https://kandsdigiprotect.com/
+2026-08-08 20:36:09,955 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:36:17,482 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:36:19,574 | INFO |   -> pages=10 emails=2
+2026-08-08 20:36:19,574 | INFO |   EMAIL: connect@knsdigiprotect.com | name=- | source=https://kandsdigiprotect.com/contact/
+2026-08-08 20:36:19,575 | INFO |   EMAIL: response@knsdigiprotect.com | name=- | source=https://kandsdigiprotect.com/contact/
+2026-08-08 20:36:19,576 | INFO | [35/250] id=1744 | knspartners.com
+2026-08-08 20:36:19,576 | INFO |   URL: http://www.knspartners.com/
+2026-08-08 20:36:26,970 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:36:36,122 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:36:38,072 | INFO |   -> pages=10 emails=1
+2026-08-08 20:36:38,073 | INFO |   EMAIL: info@knspartners.com | name=- | source=https://kandspartners.com/contact
+2026-08-08 20:36:38,074 | INFO | [36/250] id=1745 | k7computing.com
+2026-08-08 20:36:38,074 | INFO |   URL: http://www.k7computing.com/
+2026-08-08 20:36:43,105 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:36:48,781 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:36:49,927 | INFO |   -> pages=10 emails=0
+2026-08-08 20:36:49,927 | INFO | [37/250] id=1746 | kaartech.com
+2026-08-08 20:36:49,928 | INFO |   URL: http://www.kaartech.com/
+2026-08-08 20:39:43,448 | INFO |   ... tried 5 links (successfully loaded 0 pages) ...
+2026-08-08 20:42:31,832 | WARNING |   FAILED: Site down or unreachable: ConnectTimeout: timed out
+2026-08-08 20:42:34,199 | INFO | [38/250] id=1747 | kaara.ai
+2026-08-08 20:42:34,200 | INFO |   URL: https://kaara.ai/
+2026-08-08 20:42:39,189 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:42:44,946 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:42:46,190 | INFO |   -> pages=10 emails=1
+2026-08-08 20:42:46,190 | INFO |   EMAIL: info@kaaratech.com | name=- | source=https://kaara.ai/contact
+2026-08-08 20:42:46,191 | INFO | [39/250] id=1748 | kairhos.com
+2026-08-08 20:42:46,191 | INFO |   URL: http://www.kairhos.com/
+2026-08-08 20:42:54,652 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:43:04,404 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:43:06,505 | INFO |   -> pages=10 emails=0
+2026-08-08 20:43:06,506 | INFO | [40/250] id=1749 | kairostech.com
+2026-08-08 20:43:06,507 | INFO |   URL: http://kairostech.com/
+2026-08-08 20:43:11,478 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:43:17,293 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:43:18,525 | INFO |   -> pages=10 emails=0
+2026-08-08 20:43:18,525 | INFO | [41/250] id=1750 | kaisemicontrolsystems.com
+2026-08-08 20:43:18,526 | INFO |   URL: https://kaisemicontrolsystems.com/
+2026-08-08 20:43:25,030 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:43:32,267 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:43:33,790 | INFO |   -> pages=10 emails=2
+2026-08-08 20:43:33,791 | INFO |   EMAIL: technix@support.com | name=- | source=https://kaisemicontrolsystems.com/contact/
+2026-08-08 20:43:33,792 | INFO |   EMAIL: contact@kaisemicontrolsystems.com | name=- | source=https://kaisemicontrolsystems.com/contact/
+2026-08-08 20:43:33,792 | INFO | [42/250] id=1751 | kaizenvoiz.com
+2026-08-08 20:43:33,793 | INFO |   URL: http://www.kaizenvoiz.com/
+2026-08-08 20:43:48,079 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:44:02,228 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:44:05,239 | INFO |   -> pages=10 emails=8
+2026-08-08 20:44:05,240 | INFO |   EMAIL: sales@kaizenvoiz.com | name=- | source=https://kaizenvoiz.com/contact
+2026-08-08 20:44:05,241 | INFO |   EMAIL: info@kaizenvoiz.com | name=- | source=https://kaizenvoiz.com/contact
+2026-08-08 20:44:05,241 | INFO |   EMAIL: support@kaizenvoiz.com | name=- | source=https://kaizenvoiz.com/contact
+2026-08-08 20:44:05,242 | INFO |   EMAIL: hrd@kaizenvoiz.com | name=- | source=https://kaizenvoiz.com/contact
+2026-08-08 20:44:05,242 | INFO |   EMAIL: ast-separ@e-container.site | name=- | source=https://kaizenvoiz.com/contact
+2026-08-08 20:44:05,243 | INFO |   EMAIL: single.ast-separ@e-container.site | name=- | source=https://kaizenvoiz.com/contact
+2026-08-08 20:44:05,243 | INFO |   EMAIL: jobs@kaizenvoiz.com | name=- | source=https://kaizenvoiz.com/contact-us/
+2026-08-08 20:44:05,244 | INFO |   EMAIL: ast-page-builder-templ@e.single-post.site | name=- | source=https://kaizenvoiz.com/contact-us/
+2026-08-08 20:44:05,244 | INFO | [43/250] id=1752 | kalp.studio
+2026-08-08 20:44:05,245 | INFO |   URL: https://www.kalp.studio/
+2026-08-08 20:44:09,849 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:44:15,472 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:44:16,604 | INFO |   -> pages=10 emails=0
+2026-08-08 20:44:16,605 | INFO | [44/250] id=1753 | kalsofte.com
+2026-08-08 20:44:16,606 | INFO |   URL: http://kalsofte.com/new/
+2026-08-08 20:44:24,085 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:44:32,177 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:44:33,822 | INFO |   -> pages=10 emails=0
+2026-08-08 20:44:33,822 | INFO | [45/250] id=1754 | kanakinfosystems.com
+2026-08-08 20:44:33,823 | INFO |   URL: http://kanakinfosystems.com/
+2026-08-08 20:44:38,443 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:44:43,900 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:44:45,064 | INFO |   -> pages=10 emails=0
+2026-08-08 20:44:45,065 | INFO | [46/250] id=1755 | mykanaq.com
+2026-08-08 20:44:45,066 | INFO |   URL: https://mykanaq.com/
+2026-08-08 20:44:57,092 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:45:07,982 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:45:10,507 | INFO |   -> pages=10 emails=5
+2026-08-08 20:45:10,508 | INFO |   EMAIL: info@mykanaq.com | name=India Hyderabad | source=https://mykanaq.com/contact-us/
+2026-08-08 20:45:10,508 | INFO |   EMAIL: 20info@mykanaq.com | name=- | source=https://mykanaq.com/contact-us/
+2026-08-08 20:45:10,509 | INFO |   EMAIL: ast-separ@e-container.site | name=- | source=https://mykanaq.com/contact-us/
+2026-08-08 20:45:10,509 | INFO |   EMAIL: ast-page-builder-templ@e.single-post.site | name=- | source=https://mykanaq.com/contact-us/
+2026-08-08 20:45:10,510 | INFO |   EMAIL: single.ast-separ@e-container.site | name=- | source=https://mykanaq.com/contact-us/
+2026-08-08 20:45:10,510 | INFO | [47/250] id=1756 | kandeepaicloud.com
+2026-08-08 20:45:10,511 | INFO |   URL: https://www.kandeepaicloud.com/
+2026-08-08 20:45:15,361 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:45:21,083 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:45:22,318 | INFO |   -> pages=10 emails=0
+2026-08-08 20:45:22,319 | INFO | [48/250] id=1757 | kanini.com
+2026-08-08 20:45:22,319 | INFO |   URL: http://www.kanini.com/
+2026-08-08 20:45:34,312 | INFO |   ... tried 5 links (successfully loaded 3 pages) ...
+2026-08-08 20:45:46,810 | INFO |   ... tried 10 links (successfully loaded 8 pages) ...
+2026-08-08 20:45:50,093 | INFO |   -> pages=10 emails=1
+2026-08-08 20:45:50,093 | INFO |   EMAIL: transformations@kanini.com | name=Product Engineering Contact Us | source=https://kanini.com/reach-us
+2026-08-08 20:45:50,094 | INFO | [49/250] id=1758 | kapilit.com
+2026-08-08 20:45:50,095 | INFO |   URL: http://www.kapilit.com/
+2026-08-08 20:45:55,559 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:46:01,514 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:46:02,767 | INFO |   -> pages=10 emails=1
+2026-08-08 20:46:02,768 | INFO |   EMAIL: info@kapilit.com | name=Home Quick Contact | source=https://kapilit.com/contact
+2026-08-08 20:46:02,769 | INFO | [50/250] id=1759 | kapilguru.com
+2026-08-08 20:46:02,769 | INFO |   URL: https://kapilguru.com/
+2026-08-08 20:47:27,721 | INFO |   ... tried 5 links (successfully loaded 0 pages) ...
+2026-08-08 20:48:51,005 | WARNING |   FAILED: Site down or unreachable: ConnectTimeout: timed out
+2026-08-08 20:48:51,148 | INFO | [51/250] id=1760 | kapilitshub.com
+2026-08-08 20:48:51,149 | INFO |   URL: https://www.kapilitshub.com/
+2026-08-08 20:48:58,301 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:49:05,441 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:49:06,891 | INFO |   -> pages=10 emails=0
+2026-08-08 20:49:06,892 | INFO | [52/250] id=1761 | karkinos.in
+2026-08-08 20:49:06,893 | INFO |   URL: https://www.karkinos.in/
+2026-08-08 20:49:17,297 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:49:29,086 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:49:31,798 | INFO |   -> pages=10 emails=3
+2026-08-08 20:49:31,799 | INFO |   EMAIL: health@karkinos.in | name=- | source=https://www.karkinos.in/contact-us/
+2026-08-08 20:49:31,800 | INFO |   EMAIL: lab@karkinos.in | name=For General Queries | source=https://www.karkinos.in/contact-us/
+2026-08-08 20:49:31,800 | INFO |   EMAIL: careers@karkinos.in | name=For Diagnostics | source=https://www.karkinos.in/contact-us/
+2026-08-08 20:49:31,801 | INFO | [53/250] id=1762 | karmamgmt.com
+2026-08-08 20:49:31,801 | INFO |   URL: https://karmamgmt.com/
+2026-08-08 20:49:36,470 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:49:41,917 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:49:43,057 | INFO |   -> pages=10 emails=1
+2026-08-08 20:49:43,057 | INFO |   EMAIL: enquiry@karmamgmt.com | name=- | source=https://karmamgmt.com/contact
+2026-08-08 20:49:43,058 | INFO | [54/250] id=1763 | mallinathgroup.com
+2026-08-08 20:49:43,059 | INFO |   URL: http://www.mallinathgroup.com/
+2026-08-08 20:49:47,820 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:49:53,389 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:49:54,558 | INFO |   -> pages=10 emails=0
+2026-08-08 20:49:54,559 | INFO | [55/250] id=1764 | karnisoftsol.com
+2026-08-08 20:49:54,561 | INFO |   URL: http://www.karnisoftsol.com/
+2026-08-08 20:49:59,045 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:50:04,623 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:50:05,782 | INFO |   -> pages=10 emails=0
+2026-08-08 20:50:05,783 | INFO | [56/250] id=1765 | hiremee.co.in
+2026-08-08 20:50:05,783 | INFO |   URL: https://www.hiremee.co.in/
+2026-08-08 20:50:11,133 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:50:17,303 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:50:18,626 | INFO |   -> pages=10 emails=3
+2026-08-08 20:50:18,626 | INFO |   EMAIL: support@hiremee.co.in | name=- | source=https://hiremee.co.in/contact-us
+2026-08-08 20:50:18,627 | INFO |   EMAIL: privacyofficer@hiremee.co.in | name=- | source=https://hiremee.co.in/contact-us
+2026-08-08 20:50:18,628 | INFO |   EMAIL: contact@hiremee.co.in | name=- | source=https://hiremee.co.in/reach-us
+2026-08-08 20:50:18,628 | INFO | [57/250] id=1766 | kasadara.com
+2026-08-08 20:50:18,629 | INFO |   URL: https://kasadara.com/
+2026-08-08 20:50:35,549 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:50:49,811 | INFO |   ... tried 10 links (successfully loaded 8 pages) ...
+2026-08-08 20:50:53,943 | INFO |   -> pages=10 emails=5
+2026-08-08 20:50:53,944 | INFO |   EMAIL: info@kasadara.com | name=- | source=https://kasadara.com/contact
+2026-08-08 20:50:53,944 | INFO |   EMAIL: hr@kasadara.com | name=- | source=https://kasadara.com/contact
+2026-08-08 20:50:53,944 | INFO |   EMAIL: 20careers@kasadara.com | name=- | source=https://kasadara.com/contact
+2026-08-08 20:50:53,945 | INFO |   EMAIL: sales@kasadara.com | name=- | source=https://kasadara.com/contact
+2026-08-08 20:50:53,945 | INFO |   EMAIL: careers@kasadara.com | name=- | source=https://kasadara.com/contact
+2026-08-08 20:50:53,945 | INFO | [58/250] id=1767 | kautech.in
+2026-08-08 20:50:53,946 | INFO |   URL: https://www.kautech.in/
+2026-08-08 20:50:58,786 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:51:04,480 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:51:05,704 | INFO |   -> pages=10 emails=0
+2026-08-08 20:51:05,704 | INFO | [59/250] id=1768 | solventum.com
+2026-08-08 20:51:05,705 | INFO |   URL: https://www.solventum.com/en-us/home/
+2026-08-08 20:51:18,556 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:51:32,869 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:51:36,404 | INFO |   -> pages=10 emails=5
+2026-08-08 20:51:36,405 | INFO |   EMAIL: hcbgregul@ory.3m.com | name=- | source=https://www.solventum.com/contact/
+2026-08-08 20:51:36,406 | INFO |   EMAIL: supplieronboarding@solventum.com | name=- | source=https://www.solventum.com/en-us/home/our-company/contact-us/
+2026-08-08 20:51:36,407 | INFO |   EMAIL: news@solventum.com | name=- | source=https://www.solventum.com/en-us/home/our-company/contact-us/
+2026-08-08 20:51:36,407 | INFO |   EMAIL: investors@solventum.com | name=- | source=https://www.solventum.com/en-us/home/our-company/contact-us/
+2026-08-08 20:51:36,407 | INFO |   EMAIL: helps.us@solventum.com | name=- | source=https://www.solventum.com/en-us/home/our-company/contact-us/
+2026-08-08 20:51:36,408 | INFO | [60/250] id=1769 | kcp.net
+2026-08-08 20:51:36,408 | INFO |   URL: http://www.kcp.net/
+2026-08-08 20:53:01,266 | INFO |   ... tried 5 links (successfully loaded 0 pages) ...
+2026-08-08 20:54:24,482 | WARNING |   FAILED: Site down or unreachable: ConnectTimeout: timed out
+2026-08-08 20:54:24,495 | INFO | [61/250] id=1770 | keevestechnologies.com
+2026-08-08 20:54:24,495 | INFO |   URL: http://www.keevestechnologies.com/
+2026-08-08 20:54:32,271 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:54:40,370 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:54:41,969 | INFO |   -> pages=10 emails=0
+2026-08-08 20:54:41,969 | INFO | [62/250] id=1771 | kbr.com
+2026-08-08 20:54:41,970 | INFO |   URL: https://www.kbr.com/en
+2026-08-08 20:54:49,760 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:54:59,056 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:55:01,457 | INFO |   -> pages=10 emails=1
+2026-08-08 20:55:01,457 | INFO |   EMAIL: ch@gpt.com | name=- | source=https://www.kbr.com/en/contact-us
+2026-08-08 20:55:01,458 | INFO | [63/250] id=1772 | kelltontech.com
+2026-08-08 20:55:01,459 | INFO |   URL: http://www.kelltontech.com/
+2026-08-08 20:55:13,255 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:55:24,045 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:55:26,167 | INFO |   -> pages=10 emails=4
+2026-08-08 20:55:26,168 | INFO |   EMAIL: ask@kellton.com | name=- | source=https://www.kellton.com/our-global-presence
+2026-08-08 20:55:26,168 | INFO |   EMAIL: info@kellton.com | name=- | source=https://www.kellton.com/our-global-presence
+2026-08-08 20:55:26,169 | INFO |   EMAIL: career@kellton.com | name=- | source=https://www.kellton.com/our-global-presence
+2026-08-08 20:55:26,169 | INFO |   EMAIL: ch@bot.kellton.net | name=- | source=https://www.kellton.com/our-global-presence
+2026-08-08 20:55:26,169 | INFO | [64/250] id=1773 | kenanmcpl.com
+2026-08-08 20:55:26,169 | INFO |   URL: https://kenanmcpl.com/
+2026-08-08 20:55:34,531 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:55:44,242 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:55:47,600 | INFO |   -> pages=10 emails=1
+2026-08-08 20:55:47,600 | INFO |   EMAIL: info@kenanmcpl.com | name=Management Consultants Pvt Ltd. | source=https://kenanmcpl.com/contact
+2026-08-08 20:55:47,601 | INFO | [65/250] id=1774 | linkedin.com (6)
+2026-08-08 20:55:47,602 | INFO |   URL: https://www.linkedin.com/company/kennedysiq/
+2026-08-08 20:55:47,652 | INFO |   -> pages=0 emails=0
+2026-08-08 20:55:47,653 | INFO | [66/250] id=1775 | kenvue.com
+2026-08-08 20:55:47,654 | INFO |   URL: http://www.kenvue.com/
+2026-08-08 20:55:56,048 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:56:09,446 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:56:13,290 | INFO |   -> pages=10 emails=0
+2026-08-08 20:56:13,291 | INFO | [67/250] id=1776 | kevnit.com
+2026-08-08 20:56:13,292 | INFO |   URL: https://www.kevnit.com/
+2026-08-08 20:56:24,025 | INFO |   ... tried 5 links (successfully loaded 3 pages) ...
+2026-08-08 20:56:33,481 | INFO |   ... tried 10 links (successfully loaded 8 pages) ...
+2026-08-08 20:56:35,428 | INFO |   -> pages=10 emails=1
+2026-08-08 20:56:35,429 | INFO |   EMAIL: info@kevnit.com | name=- | source=https://kevnit.com/reach-us
+2026-08-08 20:56:35,429 | INFO | [68/250] id=1777 | keylines.net
+2026-08-08 20:56:35,429 | INFO |   URL: https://keylines.net/
+2026-08-08 20:56:48,908 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:57:29,777 | INFO |   ... tried 10 links (successfully loaded 8 pages) ...
+2026-08-08 20:57:34,575 | INFO |   -> pages=10 emails=2
+2026-08-08 20:57:34,576 | INFO |   EMAIL: info@keylines.net | name=- | source=https://keylines.net/contact-us/
+2026-08-08 20:57:34,576 | INFO |   EMAIL: wh@sapp-chat-widget.web.app | name=- | source=https://keylines.net/contact-us/
+2026-08-08 20:57:34,577 | INFO | [69/250] id=1778 | kginvicta.com
+2026-08-08 20:57:34,577 | INFO |   URL: https://www.kginvicta.com/
+2026-08-08 20:57:42,416 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:57:51,094 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:57:52,785 | INFO |   -> pages=10 emails=1
+2026-08-08 20:57:52,785 | INFO |   EMAIL: info@kgis.co | name=- | source=https://www.kginvicta.com/contact/
+2026-08-08 20:57:52,785 | INFO | [70/250] id=1779 | kgetechnologies.com
+2026-08-08 20:57:52,786 | INFO |   URL: https://www.kgetechnologies.com/
+2026-08-08 20:57:58,812 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:58:05,643 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:58:07,020 | INFO |   -> pages=10 emails=0
+2026-08-08 20:58:07,021 | INFO | [71/250] id=1780 | kgisl.com
+2026-08-08 20:58:07,022 | INFO |   URL: https://www.kgisl.com/
+2026-08-08 20:58:20,910 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:58:36,346 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:58:39,511 | INFO |   -> pages=10 emails=2
+2026-08-08 20:58:39,512 | INFO |   EMAIL: sales@kgisl.com | name=Contact Our Sales Team | source=https://www.kgisl.com/contact-us/
+2026-08-08 20:58:39,513 | INFO |   EMAIL: tag@kgisl.com | name=- | source=https://www.kgisl.com/contact-us/
+2026-08-08 20:58:39,514 | INFO | [72/250] id=1781 | microcollege.in
+2026-08-08 20:58:39,514 | INFO |   URL: http://microcollege.in/
+2026-08-08 20:58:52,836 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:59:09,772 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:59:13,186 | INFO |   -> pages=10 emails=2
+2026-08-08 20:59:13,186 | INFO |   EMAIL: info@kgisl.microcollege.in | name=- | source=https://microcollege.in/contact/
+2026-08-08 20:59:13,187 | INFO |   EMAIL: admissions@kgisl.microcollege.in | name=- | source=https://microcollege.in/contact/
+2026-08-08 20:59:13,187 | INFO | [73/250] id=1782 | khuranaandkhurana.com
+2026-08-08 20:59:13,188 | INFO |   URL: https://www.khuranaandkhurana.com/
+2026-08-08 20:59:31,972 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 20:59:56,128 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 20:59:59,014 | INFO |   -> pages=10 emails=1
+2026-08-08 20:59:59,014 | INFO |   EMAIL: info@khuranaandkhurana.com | name=- | source=https://www.khuranaandkhurana.com/contact-us-india
+2026-08-08 20:59:59,015 | INFO | [74/250] id=1783 | kimberly-clark.com
+2026-08-08 20:59:59,016 | INFO |   URL: https://www.kimberly-clark.com/
+2026-08-08 21:00:03,911 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:00:09,657 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:00:10,859 | INFO |   -> pages=10 emails=0
+2026-08-08 21:00:10,859 | INFO | [75/250] id=1784 | keical.edu.in
+2026-08-08 21:00:10,860 | INFO |   URL: http://www.keical.edu.in/
+2026-08-08 21:00:17,634 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:00:25,352 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:00:26,845 | INFO |   -> pages=10 emails=1
+2026-08-08 21:00:26,845 | INFO |   EMAIL: keduins@gmail.com | name=- | source=https://keical.edu.in/contact-us/
+2026-08-08 21:00:26,846 | INFO | [76/250] id=1785 | kkr.com
+2026-08-08 21:00:26,846 | INFO |   URL: https://www.kkr.com/
+2026-08-08 21:00:35,341 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:00:44,847 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:00:46,049 | INFO |   -> pages=10 emails=5
+2026-08-08 21:00:46,050 | INFO |   EMAIL: kseries_apac@kkr.com | name=- | source=https://www.kkr.com/contact
+2026-08-08 21:00:46,051 | INFO |   EMAIL: kseries_emea@kkr.com | name=- | source=https://www.kkr.com/contact
+2026-08-08 21:00:46,051 | INFO |   EMAIL: client.services@kkr.com | name=- | source=https://www.kkr.com/contact
+2026-08-08 21:00:46,052 | INFO |   EMAIL: kkrpr-uk@kkr.com | name=- | source=https://www.kkr.com/contact
+2026-08-08 21:00:46,052 | INFO |   EMAIL: investor-relations@kkr.com | name=- | source=https://www.kkr.com/contact
+2026-08-08 21:00:46,053 | INFO | [77/250] id=1786 | kizzyconsulting.com
+2026-08-08 21:00:46,054 | INFO |   URL: http://kizzyconsulting.com/
+2026-08-08 21:00:59,398 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:01:10,945 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:01:13,689 | INFO |   -> pages=10 emails=1
+2026-08-08 21:01:13,690 | INFO |   EMAIL: sales@kizzyconsulting.com | name=- | source=https://kizzyconsulting.com/contact-us/
+2026-08-08 21:01:13,691 | INFO | [78/250] id=1787 | kla-tencor.com
+2026-08-08 21:01:13,691 | INFO |   URL: http://www.kla-tencor.com/
+2026-08-08 21:01:19,772 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:01:26,502 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:01:27,906 | INFO |   -> pages=10 emails=0
+2026-08-08 21:01:27,906 | INFO | [79/250] id=1788 | klenty.com
+2026-08-08 21:01:27,907 | INFO |   URL: http://www.klenty.com/
+2026-08-08 21:01:34,608 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:01:42,390 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:01:44,243 | INFO |   -> pages=10 emails=0
+2026-08-08 21:01:44,243 | INFO | [80/250] id=1789 | kliotech.com
+2026-08-08 21:01:44,244 | INFO |   URL: http://www.kliotech.com/
+2026-08-08 21:01:51,091 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:01:58,496 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:02:00,015 | INFO |   -> pages=10 emails=0
+2026-08-08 21:02:00,016 | INFO | [81/250] id=1790 | kloctechnologies.com
+2026-08-08 21:02:00,020 | INFO |   URL: https://www.kloctechnologies.com/
+2026-08-08 21:02:10,717 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:02:19,495 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:02:21,537 | INFO |   -> pages=10 emails=1
+2026-08-08 21:02:21,538 | INFO |   EMAIL: info@kloctechnologies.com | name=- | source=https://kloctechnologies.com
+2026-08-08 21:02:21,538 | INFO | [82/250] id=1791 | klodev.com
+2026-08-08 21:02:21,539 | INFO |   URL: https://www.klodev.com/
+2026-08-08 21:02:27,575 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:02:35,334 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:02:36,935 | INFO |   -> pages=10 emails=1
+2026-08-08 21:02:36,936 | INFO |   EMAIL: support@klodev.com | name=- | source=https://www.klodev.com/contact-us
+2026-08-08 21:02:36,936 | INFO | [83/250] id=1792 | kloudportal.com
+2026-08-08 21:02:36,937 | INFO |   URL: https://www.kloudportal.com/
+2026-08-08 21:02:55,840 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:03:11,824 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:03:17,030 | INFO |   -> pages=10 emails=0
+2026-08-08 21:03:17,030 | INFO | [84/250] id=1793 | kmct.org
+2026-08-08 21:03:17,031 | INFO |   URL: https://kmct.org/
+2026-08-08 21:03:24,537 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:03:33,359 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:03:35,206 | INFO |   -> pages=10 emails=3
+2026-08-08 21:03:35,206 | INFO |   EMAIL: info@kmct.org | name=- | source=https://kmct.org/contact
+2026-08-08 21:03:35,207 | INFO |   EMAIL: ch@bot.in8.nopaperforms.com | name=- | source=https://kmct.org/contact
+2026-08-08 21:03:35,207 | INFO |   EMAIL: yii.valid@ion.email | name=- | source=https://kmct.org/contact
+2026-08-08 21:03:35,207 | INFO | [85/250] id=1794 | knightfrank.co.in
+2026-08-08 21:03:35,208 | INFO |   URL: http://www.knightfrank.co.in/
+2026-08-08 21:03:41,610 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:03:50,333 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:03:52,232 | INFO |   -> pages=10 emails=0
+2026-08-08 21:03:52,232 | INFO | [86/250] id=1795 | knotsolutions.com
+2026-08-08 21:03:52,232 | INFO |   URL: http://www.knotsolutions.com/
+2026-08-08 21:04:04,484 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:04:17,624 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:04:20,726 | INFO |   -> pages=10 emails=1
+2026-08-08 21:04:20,726 | INFO |   EMAIL: inquiries@knotsolutions.com | name=- | source=https://knotsolutions.com/contact-us/
+2026-08-08 21:04:20,727 | INFO | [87/250] id=1796 | knowy.co.in
+2026-08-08 21:04:20,728 | INFO |   URL: https://knowy.co.in/
+2026-08-08 21:04:26,520 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:04:33,966 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:04:35,316 | INFO |   -> pages=10 emails=2
+2026-08-08 21:04:35,316 | INFO |   EMAIL: sales@knowy.co.in | name=- | source=https://knowy.co.in/contact-us
+2026-08-08 21:04:35,317 | INFO |   EMAIL: vendors@knowy.co.in | name=- | source=https://knowy.co.in/contact-us
+2026-08-08 21:04:35,318 | INFO | [88/250] id=1797 | kochind.com
+2026-08-08 21:04:35,318 | INFO |   URL: https://www.kochind.com/
+2026-08-08 21:04:43,626 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:04:53,500 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:04:55,673 | INFO |   -> pages=10 emails=0
+2026-08-08 21:04:55,673 | INFO | [89/250] id=1798 | kochhar.com
+2026-08-08 21:04:55,675 | INFO |   URL: https://kochhar.com/
+2026-08-08 21:05:00,593 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:05:06,261 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:05:07,468 | INFO |   -> pages=10 emails=0
+2026-08-08 21:05:07,469 | INFO | [90/250] id=1799 | kodnest.com
+2026-08-08 21:05:07,470 | INFO |   URL: https://www.kodnest.com/
+2026-08-08 21:05:19,905 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:05:30,803 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:05:32,985 | INFO |   -> pages=10 emails=0
+2026-08-08 21:05:32,985 | INFO | [91/250] id=1800 | kogo.ai
+2026-08-08 21:05:32,986 | INFO |   URL: https://www.kogo.ai/business
+2026-08-08 21:05:37,321 | INFO |   ... tried 5 links (successfully loaded 0 pages) ...
+2026-08-08 21:05:40,562 | WARNING |   FAILED: Site down or unreachable: ConnectError: [Errno 11001] getaddrinfo failed
+2026-08-08 21:05:40,623 | INFO | [92/250] id=1801 | kongsberg.com
+2026-08-08 21:05:40,624 | INFO |   URL: http://www.kongsberg.com/
+2026-08-08 21:05:45,171 | INFO |   ... tried 5 links (successfully loaded 0 pages) ...
+2026-08-08 21:05:55,106 | INFO |   ... tried 10 links (successfully loaded 5 pages) ...
+2026-08-08 21:05:57,332 | INFO |   -> pages=10 emails=3
+2026-08-08 21:05:57,332 | INFO |   EMAIL: ai.oper@ion.name | name=- | source=https://www.kongsberg.com/inquiry/
+2026-08-08 21:05:57,333 | INFO |   EMAIL: hr.itstab@kongsberg.com | name=- | source=https://www.kongsberg.com/about-us/contact/
+2026-08-08 21:05:57,334 | INFO |   EMAIL: faktura@kongsberg.com | name=- | source=https://www.kongsberg.com/about-us/contact/
+2026-08-08 21:05:57,334 | INFO | [93/250] id=1802 | kongsberg.com (2)
+2026-08-08 21:05:57,335 | INFO |   URL: https://www.kongsberg.com/maritime/
+2026-08-08 21:06:04,230 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:06:12,088 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:06:13,750 | INFO |   -> pages=10 emails=3
+2026-08-08 21:06:13,751 | INFO |   EMAIL: ai.oper@ion.name | name=- | source=https://www.kongsberg.com/about-us/
+2026-08-08 21:06:13,752 | INFO |   EMAIL: hr.itstab@kongsberg.com | name=- | source=https://www.kongsberg.com/about-us/contact/
+2026-08-08 21:06:13,752 | INFO |   EMAIL: faktura@kongsberg.com | name=- | source=https://www.kongsberg.com/about-us/contact/
+2026-08-08 21:06:13,753 | INFO | [94/250] id=1803 | konstantinfo.com
+2026-08-08 21:06:13,754 | INFO |   URL: http://www.konstantinfo.com/
+2026-08-08 21:06:23,551 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:06:35,056 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:06:37,423 | INFO |   -> pages=10 emails=3
+2026-08-08 21:06:37,423 | INFO |   EMAIL: mail@konstantinfo.com | name=- | source=https://www.konstantinfo.com/contact-us
+2026-08-08 21:06:37,424 | INFO |   EMAIL: career@konstantinfo.com | name=- | source=https://www.konstantinfo.com/contact-us
+2026-08-08 21:06:37,425 | INFO |   EMAIL: sales@konstantinfo.com | name=- | source=https://www.konstantinfo.com/contact-us
+2026-08-08 21:06:37,425 | INFO | [95/250] id=1804 | korecent.com
+2026-08-08 21:06:37,426 | INFO |   URL: http://www.korecent.com/
+2026-08-08 21:06:59,010 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:07:15,250 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:07:18,806 | INFO |   -> pages=10 emails=6
+2026-08-08 21:07:18,807 | INFO |   EMAIL: sales@korecent.com.com | name=- | source=https://www.korecent.com/contact-us
+2026-08-08 21:07:18,808 | INFO |   EMAIL: info@korecent.com | name=For Any Inquiry | source=https://www.korecent.com/contact-us
+2026-08-08 21:07:18,808 | INFO |   EMAIL: careers@korecent.com.com | name=- | source=https://www.korecent.com/contact-us
+2026-08-08 21:07:18,808 | INFO |   EMAIL: sales@korecent.com | name=For Sales | source=https://www.korecent.com/contact-us
+2026-08-08 21:07:18,809 | INFO |   EMAIL: careers@korecent.com | name=For Career Opportunity | source=https://www.korecent.com/contact-us
+2026-08-08 21:07:18,809 | INFO |   EMAIL: learning@korecent.com | name=- | source=https://www.korecent.com/contact-us
+2026-08-08 21:07:18,810 | INFO | [96/250] id=1805 | kovai.co
+2026-08-08 21:07:18,810 | INFO |   URL: https://www.kovai.co/
+2026-08-08 21:07:25,613 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:07:33,046 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:07:35,105 | INFO |   -> pages=10 emails=6
+2026-08-08 21:07:35,106 | INFO |   EMAIL: contact@kovai.co | name=Contact Us Connect Us | source=https://www.kovai.co/contact-us/
+2026-08-08 21:07:35,106 | INFO |   EMAIL: careers@kovai.co | name=- | source=https://www.kovai.co/contact-us/
+2026-08-08 21:07:35,107 | INFO |   EMAIL: we@kovai.co | name=Global Businesses | source=https://www.kovai.co/about-us/
+2026-08-08 21:07:35,107 | INFO |   EMAIL: values@kovai.co | name=- | source=https://www.kovai.co/about-us/
+2026-08-08 21:07:35,108 | INFO |   EMAIL: life@kovai.co | name=- | source=https://www.kovai.co/about-us/
+2026-08-08 21:07:35,108 | INFO |   EMAIL: look@kovai.co | name=- | source=https://www.kovai.co/about-us/
+2026-08-08 21:07:35,109 | INFO | [97/250] id=1806 | kovaion.com
+2026-08-08 21:07:35,109 | INFO |   URL: http://www.kovaion.com/
+2026-08-08 21:08:59,649 | INFO |   ... tried 5 links (successfully loaded 0 pages) ...
+2026-08-08 21:10:22,989 | WARNING |   FAILED: Site down or unreachable: ConnectTimeout: timed out
+2026-08-08 21:10:23,045 | INFO | [98/250] id=1807 | kpit.com
+2026-08-08 21:10:23,046 | INFO |   URL: https://www.kpit.com/
+2026-08-08 21:10:27,921 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:10:33,667 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:10:34,880 | INFO |   -> pages=10 emails=0
+2026-08-08 21:10:34,880 | INFO | [99/250] id=1808 | in.kpmg.com
+2026-08-08 21:10:34,881 | INFO |   URL: http://www.in.kpmg.com/
+2026-08-08 21:10:40,496 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:10:46,974 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:10:48,394 | INFO |   -> pages=10 emails=1
+2026-08-08 21:10:48,394 | INFO |   EMAIL: st@ement.info | name=- | source=https://kpmg.com/in/en/misc/generic-contact-page.html
+2026-08-08 21:10:48,395 | INFO | [100/250] id=1809 | home.kpmg
+2026-08-08 21:10:48,396 | INFO |   URL: https://home.kpmg/in
+2026-08-08 21:10:57,759 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:11:12,581 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:11:13,762 | INFO |   -> pages=10 emails=3
+2026-08-08 21:11:13,763 | INFO |   EMAIL: go-fmglobalalumni@kpmg.com | name=Contact Alumni | source=https://kpmg.com/reach-us.html
+2026-08-08 21:11:13,764 | INFO |   EMAIL: vm.countrysited@a.i18nlabel.site | name=- | source=https://kpmg.com/reach-us.html
+2026-08-08 21:11:13,764 | INFO |   EMAIL: vm.siteselectorlist.flyout.cell1.countrysited@a.i18nlabel.site | name=- | source=https://kpmg.com/reach-us.html
+2026-08-08 21:11:13,765 | INFO | [101/250] id=1810 | kpmg.com
+2026-08-08 21:11:13,765 | INFO |   URL: http://www.kpmg.com/
+2026-08-08 21:11:20,278 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:11:29,960 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:11:31,112 | INFO |   -> pages=10 emails=3
+2026-08-08 21:11:31,113 | INFO |   EMAIL: go-fmglobalalumni@kpmg.com | name=Contact Alumni | source=https://kpmg.com/reach-us.html
+2026-08-08 21:11:31,113 | INFO |   EMAIL: vm.countrysited@a.i18nlabel.site | name=- | source=https://kpmg.com/reach-us.html
+2026-08-08 21:11:31,114 | INFO |   EMAIL: vm.siteselectorlist.flyout.cell1.countrysited@a.i18nlabel.site | name=- | source=https://kpmg.com/reach-us.html
+2026-08-08 21:11:31,115 | INFO | [102/250] id=1811 | kpriet.ac.in
+2026-08-08 21:11:31,115 | INFO |   URL: http://www.kpriet.ac.in/
+2026-08-08 21:11:36,384 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:11:42,179 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:11:43,342 | INFO |   -> pages=10 emails=2
+2026-08-08 21:11:43,343 | INFO |   EMAIL: admission@kpriet.ac.in | name=- | source=https://www.kpriet.ac.in/contact
+2026-08-08 21:11:43,343 | INFO |   EMAIL: director.mba@kpriet.ac.in | name=- | source=https://www.kpriet.ac.in/contact
+2026-08-08 21:11:43,344 | INFO | [103/250] id=1812 | kreatetechnologies.com
+2026-08-08 21:11:43,344 | INFO |   URL: https://kreatetechnologies.com/
+2026-08-08 21:11:49,092 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:11:54,969 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:11:56,187 | INFO |   -> pages=10 emails=4
+2026-08-08 21:11:56,188 | INFO |   EMAIL: communications@kreatetechnologies.com | name=- | source=https://kreatetechnologies.com/contact-us/
+2026-08-08 21:11:56,188 | INFO |   EMAIL: kre@etechnologies.com | name=- | source=https://kreatetechnologies.com/contact-us/
+2026-08-08 21:11:56,189 | INFO |   EMAIL: api.kre@etechnologies.com | name=- | source=https://kreatetechnologies.com/contact-us/
+2026-08-08 21:11:56,189 | INFO |   EMAIL: cloudfiles.kre@etechnologies.com | name=- | source=https://kreatetechnologies.com/contact-us/
+2026-08-08 21:11:56,190 | INFO | [104/250] id=1813 | kreateworks.com
+2026-08-08 21:11:56,190 | INFO |   URL: https://www.kreateworks.com/
+2026-08-08 21:12:01,156 | INFO |   ... tried 5 links (successfully loaded 0 pages) ...
+2026-08-08 21:12:04,984 | WARNING |   FAILED: Site down or unreachable: ConnectError: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)
+2026-08-08 21:12:05,049 | INFO | [105/250] id=1814 | kreeti.com
+2026-08-08 21:12:05,049 | INFO |   URL: http://www.kreeti.com/
+2026-08-08 21:12:09,725 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:12:15,200 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:12:16,318 | INFO |   -> pages=10 emails=3
+2026-08-08 21:12:16,318 | INFO |   EMAIL: career@kreeti.com | name=- | source=https://www.kreeti.com/contact
+2026-08-08 21:12:16,319 | INFO |   EMAIL: marketing@kreeti.com | name=- | source=https://www.kreeti.com/contact
+2026-08-08 21:12:16,319 | INFO |   EMAIL: info@kreeti.com | name=- | source=https://www.kreeti.com/contact
+2026-08-08 21:12:16,320 | INFO | [106/250] id=1815 | kitlabs.us
+2026-08-08 21:12:16,320 | INFO |   URL: https://www.kitlabs.us/
+2026-08-08 21:12:27,605 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:12:40,778 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:12:43,162 | INFO |   -> pages=10 emails=3
+2026-08-08 21:12:43,162 | INFO |   EMAIL: info@kitlabs.us | name=- | source=https://www.kitlabs.us/contact-us
+2026-08-08 21:12:43,163 | INFO |   EMAIL: career@kitlabs.tech | name=- | source=https://www.kitlabs.us/contact-us
+2026-08-08 21:12:43,164 | INFO |   EMAIL: 20info@kitlabs.us | name=- | source=https://www.kitlabs.us/contact-us
+2026-08-08 21:12:43,164 | INFO | [107/250] id=1816 | krgtech.com
+2026-08-08 21:12:43,165 | INFO |   URL: https://www.krgtech.com/
+2026-08-08 21:12:49,522 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:12:56,052 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:12:57,589 | INFO |   -> pages=10 emails=0
+2026-08-08 21:12:57,590 | INFO | [108/250] id=1817 | kribindia.com
+2026-08-08 21:12:57,591 | INFO |   URL: http://www.kribindia.com/
+2026-08-08 21:13:11,459 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:13:20,957 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:13:23,378 | INFO |   -> pages=10 emails=2
+2026-08-08 21:13:23,379 | INFO |   EMAIL: contact@kribindia.com | name=- | source=https://kribindia.com/contact-us/
+2026-08-08 21:13:23,380 | INFO |   EMAIL: web.wh@sapp.com | name=- | source=https://kribindia.com/contact-us/
+2026-08-08 21:13:23,380 | INFO | [109/250] id=1818 | kripya.com
+2026-08-08 21:13:23,381 | INFO |   URL: https://www.kripya.com/
+2026-08-08 21:13:28,721 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:13:34,442 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:13:35,633 | INFO |   -> pages=10 emails=0
+2026-08-08 21:13:35,633 | INFO | [110/250] id=1819 | krishservicesgroup.com
+2026-08-08 21:13:35,634 | INFO |   URL: http://www.krishservicesgroup.com/
+2026-08-08 21:13:42,831 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:13:50,501 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:13:51,657 | INFO |   -> pages=10 emails=1
+2026-08-08 21:13:51,658 | INFO |   EMAIL: social@krishservicesgroup.com | name=Email | source=https://krishservicesgroup.com/ai-copy/contact/
+2026-08-08 21:13:51,658 | INFO | [111/250] id=1820 | krisin.in
+2026-08-08 21:13:51,659 | INFO |   URL: https://krisin.in/
+2026-08-08 21:13:59,799 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:14:08,352 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:14:09,575 | INFO |   -> pages=10 emails=1
+2026-08-08 21:14:09,576 | INFO |   EMAIL: sales.team@krisin.in | name=- | source=https://krisin.cloud/contactus
+2026-08-08 21:14:09,577 | INFO | [112/250] id=1821 | kristujayanti.edu.in
+2026-08-08 21:14:09,577 | INFO |   URL: https://kristujayanti.edu.in/
+2026-08-08 21:14:14,238 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:14:19,740 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:14:20,897 | INFO |   -> pages=10 emails=1
+2026-08-08 21:14:20,898 | INFO |   EMAIL: server@www.kristujayanti.edu.in | name=- | source=https://www.kristujayanti.edu.in/contact
+2026-08-08 21:14:20,899 | INFO | [113/250] id=1822 | kritilabs.com
+2026-08-08 21:14:20,899 | INFO |   URL: http://www.kritilabs.com/
+2026-08-08 21:14:25,773 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:14:31,418 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:14:32,587 | INFO |   -> pages=10 emails=0
+2026-08-08 21:14:32,587 | INFO | [114/250] id=1823 | kriyatec.com
+2026-08-08 21:14:32,588 | INFO |   URL: http://www.kriyatec.com/
+2026-08-08 21:14:38,784 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:14:47,685 | WARNING | [Network] Internet connection lost. Pausing for 10 seconds...
+2026-08-08 21:14:59,294 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:15:00,848 | INFO |   -> pages=10 emails=3
+2026-08-08 21:15:00,849 | INFO |   EMAIL: sales@kriyatec.com | name=- | source=https://kriyatec.com/contact-us/
+2026-08-08 21:15:00,850 | INFO |   EMAIL: info@kriyatec.com | name=- | source=https://kriyatec.com/contact-us/
+2026-08-08 21:15:00,850 | INFO |   EMAIL: kriy@ec.com | name=- | source=https://kriyatec.com/contact-us/
+2026-08-08 21:15:00,851 | INFO | [115/250] id=1824 | thetechnovate.com
+2026-08-08 21:15:00,851 | INFO |   URL: https://thetechnovate.com/
+2026-08-08 21:15:09,013 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:15:17,965 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:15:19,301 | INFO |   -> pages=10 emails=1
+2026-08-08 21:15:19,302 | INFO |   EMAIL: info@thetechnovate.com | name=- | source=https://thetechnovate.com/contact
+2026-08-08 21:15:19,302 | INFO | [116/250] id=1825 | krones.com
+2026-08-08 21:15:19,303 | INFO |   URL: https://www.krones.com/en/career/krones.digital/location-india.php
+2026-08-08 21:15:24,166 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:15:29,811 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:15:30,921 | INFO |   -> pages=10 emails=0
+2026-08-08 21:15:30,922 | INFO | [117/250] id=1826 | kronos.com
+2026-08-08 21:15:30,923 | INFO |   URL: http://www.kronos.com/
+2026-08-08 21:15:35,867 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:15:41,678 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:15:42,880 | INFO |   -> pages=10 emails=0
+2026-08-08 21:15:42,881 | INFO | [118/250] id=1827 | krtrimaiq.ai
+2026-08-08 21:15:42,882 | INFO |   URL: https://www.krtrimaiq.ai/
+2026-08-08 21:15:47,939 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:15:53,809 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:15:54,950 | INFO |   -> pages=10 emails=1
+2026-08-08 21:15:54,951 | INFO |   EMAIL: info@krtrimaiq.ai | name=- | source=https://www.krtrimaiq.ai/contact
+2026-08-08 21:15:54,951 | INFO | [119/250] id=1828 | krypc.com
+2026-08-08 21:15:54,952 | INFO |   URL: http://www.krypc.com/
+2026-08-08 21:17:20,064 | INFO |   ... tried 5 links (successfully loaded 0 pages) ...
+2026-08-08 21:18:43,790 | WARNING |   FAILED: Site down or unreachable: ConnectTimeout: timed out
+2026-08-08 21:18:43,825 | INFO | [120/250] id=1829 | kryptoninc.co
+2026-08-08 21:18:43,826 | INFO |   URL: https://kryptoninc.co/
+2026-08-08 21:18:52,541 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:19:03,166 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:19:05,517 | INFO |   -> pages=10 emails=1
+2026-08-08 21:19:05,517 | INFO |   EMAIL: hello@kryptoninc.co | name=- | source=https://kryptoninc.co/contact/
+2026-08-08 21:19:05,518 | INFO | [121/250] id=1830 | kryptostech.com
+2026-08-08 21:19:05,519 | INFO |   URL: https://kryptostech.com/
+2026-08-08 21:19:11,466 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:19:18,772 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:19:20,445 | INFO |   -> pages=10 emails=2
+2026-08-08 21:19:20,446 | INFO |   EMAIL: sales@kryptostech.com | name=SEND US MAIL | source=https://kryptostech.com/contact-us/
+2026-08-08 21:19:20,446 | INFO |   EMAIL: st@ic.hotjar.com | name=- | source=https://kryptostech.com/contact-us/
+2026-08-08 21:19:20,447 | INFO | [122/250] id=1831 | kserve.co.in
+2026-08-08 21:19:20,447 | INFO |   URL: http://www.kserve.co.in/
+2026-08-08 21:19:27,187 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:19:34,853 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:19:36,154 | INFO |   -> pages=10 emails=1
+2026-08-08 21:19:36,155 | INFO |   EMAIL: enquiry@kserve.co.in | name=- | source=https://www.kserve.co.in/contact-us/
+2026-08-08 21:19:36,156 | INFO | [123/250] id=1832 | ksolves.com
+2026-08-08 21:19:36,156 | INFO |   URL: http://www.ksolves.com/
+2026-08-08 21:19:45,535 | INFO |   ... tried 5 links (successfully loaded 3 pages) ...
+2026-08-08 21:19:58,322 | INFO |   ... tried 10 links (successfully loaded 8 pages) ...
+2026-08-08 21:20:01,935 | INFO |   -> pages=10 emails=5
+2026-08-08 21:20:01,936 | INFO |   EMAIL: contact@ksolves.com | name=- | source=https://www.ksolves.com/contact
+2026-08-08 21:20:01,937 | INFO |   EMAIL: sales@ksolves.com | name=- | source=https://www.ksolves.com/contact
+2026-08-08 21:20:01,937 | INFO |   EMAIL: careers@ksolves.com | name=- | source=https://www.ksolves.com/contact
+2026-08-08 21:20:01,938 | INFO |   EMAIL: ir@ksolves.com | name=- | source=https://www.ksolves.com/contact
+2026-08-08 21:20:01,938 | INFO |   EMAIL: d@a.ksolves.com | name=- | source=https://www.ksolves.com/contact
+2026-08-08 21:20:01,939 | INFO | [124/250] id=1833 | qwiktrace.com
+2026-08-08 21:20:01,939 | INFO |   URL: https://qwiktrace.com/
+2026-08-08 21:20:08,438 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:20:15,047 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:20:16,414 | INFO |   -> pages=10 emails=1
+2026-08-08 21:20:16,415 | INFO |   EMAIL: support@qwiktrace.com | name=- | source=https://qwiktrace.com/contact
+2026-08-08 21:20:16,416 | INFO | [125/250] id=1834 | ktree.com
+2026-08-08 21:20:16,416 | INFO |   URL: http://www.ktree.com/
+2026-08-08 21:20:37,548 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:21:02,436 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:21:07,580 | INFO |   -> pages=10 emails=2
+2026-08-08 21:21:07,580 | INFO |   EMAIL: info@ktree.com | name=- | source=https://ktree.com/contact
+2026-08-08 21:21:07,581 | INFO |   EMAIL: info-us@ktree.com | name=- | source=https://ktree.com/about-us.html
+2026-08-08 21:21:07,581 | INFO | [126/250] id=1835 | kulsys.com
+2026-08-08 21:21:07,582 | INFO |   URL: https://www.kulsys.com/
+2026-08-08 21:21:23,851 | INFO |   ... tried 5 links (successfully loaded 3 pages) ...
+2026-08-08 21:21:38,152 | INFO |   ... tried 10 links (successfully loaded 8 pages) ...
+2026-08-08 21:21:39,649 | INFO |   -> pages=10 emails=1
+2026-08-08 21:21:39,649 | INFO |   EMAIL: info@kulsys.com | name=- | source=https://kulsys.com/contact-us/
+2026-08-08 21:21:39,650 | INFO | [127/250] id=1836 | kumaran.com
+2026-08-08 21:21:39,651 | INFO |   URL: http://www.kumaran.com/
+2026-08-08 21:21:49,710 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:21:59,452 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:22:01,600 | INFO |   -> pages=10 emails=1
+2026-08-08 21:22:01,600 | INFO |   EMAIL: info@kumaran.com | name=- | source=https://kumaran.com/contact/
+2026-08-08 21:22:01,601 | INFO | [128/250] id=1837 | kvaliteta.in
+2026-08-08 21:22:01,601 | INFO |   URL: http://www.kvaliteta.in/
+2026-08-08 21:22:06,986 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:22:13,308 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:22:14,620 | INFO |   -> pages=10 emails=1
+2026-08-08 21:22:14,621 | INFO |   EMAIL: info@kvaliteta.in | name=- | source=http://www.kvaliteta.in/about/contactus.html
+2026-08-08 21:22:14,622 | INFO | [129/250] id=1838 | kyndryl.com
+2026-08-08 21:22:14,622 | INFO |   URL: https://www.kyndryl.com/
+2026-08-08 21:22:25,719 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:22:34,936 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:22:37,119 | INFO |   -> pages=10 emails=3
+2026-08-08 21:22:37,120 | INFO |   EMAIL: sales@kyndryl.com | name=- | source=https://www.kyndryl.com/ar/es/contact
+2026-08-08 21:22:37,121 | INFO |   EMAIL: inquiry@kyndryl.com | name=- | source=https://www.kyndryl.com/ar/es/contact
+2026-08-08 21:22:37,121 | INFO |   EMAIL: austria@kyndryl.com | name=- | source=https://www.kyndryl.com/at/de/contact
+2026-08-08 21:22:37,122 | INFO | [130/250] id=1839 | kynode.co.in
+2026-08-08 21:22:37,122 | INFO |   URL: https://www.kynode.co.in/
+2026-08-08 21:22:41,944 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:22:47,412 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:22:48,547 | INFO |   -> pages=10 emails=0
+2026-08-08 21:22:48,548 | INFO | [131/250] id=1840 | kyptronix.com
+2026-08-08 21:22:48,549 | INFO |   URL: https://kyptronix.com/
+2026-08-08 21:22:54,031 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:23:00,166 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:23:01,445 | INFO |   -> pages=10 emails=0
+2026-08-08 21:23:01,446 | INFO | [132/250] id=1841 | lnqtech.com
+2026-08-08 21:23:01,447 | INFO |   URL: https://lnqtech.com/
+2026-08-08 21:23:07,696 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:23:14,289 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:23:15,668 | INFO |   -> pages=10 emails=0
+2026-08-08 21:23:15,668 | INFO | [133/250] id=1842 | ltts.com
+2026-08-08 21:23:15,669 | INFO |   URL: https://www.ltts.com/
+2026-08-08 21:23:21,659 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:23:31,108 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:23:32,555 | INFO |   -> pages=10 emails=1
+2026-08-08 21:23:32,556 | INFO |   EMAIL: info@ltts.com | name=Terms Privacy Sitemap | source=https://www.ltts.com/contact
+2026-08-08 21:23:32,557 | INFO | [134/250] id=1843 | laderatechnology.com
+2026-08-08 21:23:32,557 | INFO |   URL: https://laderatechnology.com/
+2026-08-08 21:23:42,025 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:23:53,142 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:23:54,660 | INFO |   -> pages=10 emails=5
+2026-08-08 21:23:54,660 | INFO |   EMAIL: info@laderatechnology.com | name=- | source=https://laderatechnology.com/contact-us/
+2026-08-08 21:23:54,661 | INFO |   EMAIL: info.uk@laderatechnology.com | name=- | source=https://laderatechnology.com/contact-us/
+2026-08-08 21:23:54,662 | INFO |   EMAIL: info.de@laderatechnology.com | name=- | source=https://laderatechnology.com/contact-us/
+2026-08-08 21:23:54,662 | INFO |   EMAIL: info.us@laderatechnology.com | name=- | source=https://laderatechnology.com/contact-us/
+2026-08-08 21:23:54,663 | INFO |   EMAIL: lader@echnology.com | name=- | source=https://laderatechnology.com/contact-us/
+2026-08-08 21:23:54,663 | INFO | [135/250] id=1844 | ladybirdweb.com
+2026-08-08 21:23:54,664 | INFO |   URL: https://www.ladybirdweb.com/
+2026-08-08 21:24:00,893 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:24:07,460 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:24:08,825 | INFO |   -> pages=10 emails=0
+2026-08-08 21:24:08,826 | INFO | [136/250] id=1845 | lakshya-soft.com
+2026-08-08 21:24:08,826 | INFO |   URL: https://www.lakshya-soft.com/
+2026-08-08 21:24:14,963 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:24:21,571 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:24:22,951 | INFO |   -> pages=10 emails=0
+2026-08-08 21:24:22,951 | INFO | [137/250] id=1846 | lancesoft.com
+2026-08-08 21:24:22,952 | INFO |   URL: https://www.lancesoft.com/
+2026-08-08 21:24:28,868 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:24:35,486 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:24:36,854 | INFO |   -> pages=10 emails=0
+2026-08-08 21:24:36,855 | INFO | [138/250] id=1847 | landisgyr.com
+2026-08-08 21:24:36,856 | INFO |   URL: https://www.landisgyr.com/
+2026-08-08 21:24:43,019 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:24:51,556 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:24:53,926 | INFO |   -> pages=10 emails=3
+2026-08-08 21:24:53,927 | INFO |   EMAIL: brsales-ext@landisgyr.com | name=- | source=https://www.landisgyr.com/us/en/home/contact/site-locator
+2026-08-08 21:24:53,927 | INFO |   EMAIL: br.at@landisgyr.com | name=- | source=https://www.landisgyr.com/us/en/home/contact/site-locator
+2026-08-08 21:24:53,928 | INFO |   EMAIL: brsuporte@landisgyr.com | name=- | source=https://www.landisgyr.com/us/en/home/contact/site-locator
+2026-08-08 21:24:53,928 | INFO | [139/250] id=1848 | lantronix.com
+2026-08-08 21:24:53,929 | INFO |   URL: https://www.lantronix.com/
+2026-08-08 21:24:58,754 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:25:04,511 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:25:05,735 | INFO |   -> pages=10 emails=0
+2026-08-08 21:25:05,736 | INFO | [140/250] id=1849 | lapizdigital.com
+2026-08-08 21:25:05,736 | INFO |   URL: http://www.lapizdigital.com/
+2026-08-08 21:25:14,492 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:25:23,128 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:25:31,141 | INFO |   -> pages=10 emails=1
+2026-08-08 21:25:31,141 | INFO |   EMAIL: contact@lapizdigital.com | name=Print Publishing | source=http://www.lapizdigital.com/contact
+2026-08-08 21:25:31,142 | INFO | [141/250] id=1850 | latentview.com
+2026-08-08 21:25:31,142 | INFO |   URL: https://www.latentview.com/
+2026-08-08 21:25:36,027 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:25:41,728 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:25:42,918 | INFO |   -> pages=10 emails=1
+2026-08-08 21:25:42,919 | INFO |   EMAIL: www.l@entview.com | name=- | source=https://www.latentview.com/contact
+2026-08-08 21:25:42,920 | INFO | [142/250] id=1851 | latticesemi.com
+2026-08-08 21:25:42,920 | INFO |   URL: https://www.latticesemi.com/
+2026-08-08 21:25:47,607 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:25:53,231 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:25:54,398 | INFO |   -> pages=10 emails=1
+2026-08-08 21:25:54,399 | INFO |   EMAIL: www.l@ticesemi.com | name=- | source=https://www.latticesemi.com/contact
+2026-08-08 21:25:54,400 | INFO | [143/250] id=1852 | launchedglobal.in
+2026-08-08 21:25:54,400 | INFO |   URL: https://launchedglobal.in/
+2026-08-08 21:25:59,056 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:26:04,633 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:26:05,811 | INFO |   -> pages=10 emails=0
+2026-08-08 21:26:05,812 | INFO | [144/250] id=1853 | lazerken.com
+2026-08-08 21:26:05,813 | INFO |   URL: http://www.lazerken.com/
+2026-08-08 21:26:10,346 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:26:15,834 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:26:16,947 | INFO |   -> pages=10 emails=0
+2026-08-08 21:26:16,948 | INFO | [145/250] id=1854 | ldotr.red
+2026-08-08 21:26:16,949 | INFO |   URL: https://www.ldotr.red/
+2026-08-08 21:26:23,628 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:26:30,989 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:26:33,430 | INFO |   -> pages=10 emails=1
+2026-08-08 21:26:33,431 | INFO |   EMAIL: contact@ldotr.com | name=- | source=https://www.ldotr.red/about-us
+2026-08-08 21:26:33,432 | INFO | [146/250] id=1855 | ldsinfotech.com
+2026-08-08 21:26:33,432 | INFO |   URL: https://www.ldsinfotech.com/
+2026-08-08 21:26:38,363 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:26:44,070 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:26:45,311 | INFO |   -> pages=10 emails=6
+2026-08-08 21:26:45,312 | INFO |   EMAIL: sales@ldsinfotech.com | name=- | source=https://www.ldsinfotech.com/contact
+2026-08-08 21:26:45,312 | INFO |   EMAIL: st@ic.hotjar.com | name=- | source=https://www.ldsinfotech.com/contact
+2026-08-08 21:26:45,313 | INFO |   EMAIL: sales.bangalore@ldsinfotech.com | name=- | source=https://www.ldsinfotech.com/contact-us
+2026-08-08 21:26:45,313 | INFO |   EMAIL: sales.pune@ldsinfotech.com | name=- | source=https://www.ldsinfotech.com/contact-us
+2026-08-08 21:26:45,314 | INFO |   EMAIL: info@ldsinfotech.com | name=- | source=https://www.ldsinfotech.com/contact-us
+2026-08-08 21:26:45,314 | INFO |   EMAIL: sales.delhi@ldsinfotech.com | name=- | source=https://www.ldsinfotech.com/contact-us
+2026-08-08 21:26:45,315 | INFO | [147/250] id=1856 | leadingedgeinfosolutions.com
+2026-08-08 21:26:45,315 | INFO |   URL: https://www.leadingedgeinfosolutions.com/
+2026-08-08 21:26:59,636 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:27:12,477 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:27:15,883 | INFO |   -> pages=10 emails=3
+2026-08-08 21:27:15,884 | INFO |   EMAIL: sales@leadingedgeinfosolutions.com | name=- | source=https://leadingedgeinfosolutions.com/contact-us/
+2026-08-08 21:27:15,885 | INFO |   EMAIL: hr@leadingedgeinfosolutions.com | name=- | source=https://leadingedgeinfosolutions.com/contact-us/
+2026-08-08 21:27:15,885 | INFO |   EMAIL: info@leadingedgeinfosolutions.com | name=- | source=https://leadingedgeinfosolutions.com/contact-us/
+2026-08-08 21:27:15,886 | INFO | [148/250] id=1857 | leadows.com
+2026-08-08 21:27:15,886 | INFO |   URL: https://leadows.com/
+2026-08-08 21:27:27,957 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:27:37,883 | INFO |   ... tried 10 links (successfully loaded 8 pages) ...
+2026-08-08 21:27:39,140 | INFO |   -> pages=10 emails=2
+2026-08-08 21:27:39,141 | INFO |   EMAIL: support@ledows.com | name=- | source=https://leadows.com/contact-us/
+2026-08-08 21:27:39,142 | INFO |   EMAIL: support@leadows.com | name=- | source=https://leadows.com/contact-us/
+2026-08-08 21:27:39,142 | INFO | [149/250] id=1858 | leanimpeccable.com
+2026-08-08 21:27:39,143 | INFO |   URL: https://www.leanimpeccable.com/
+2026-08-08 21:27:53,294 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:28:06,031 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:28:09,150 | INFO |   -> pages=10 emails=1
+2026-08-08 21:28:09,151 | INFO |   EMAIL: admin@leanimpeccable.com | name=- | source=https://leanimpeccable.com/contact-us/
+2026-08-08 21:28:09,152 | INFO | [150/250] id=1859 | leanitcorp.com
+2026-08-08 21:28:09,152 | INFO |   URL: https://www.leanitcorp.com/
+2026-08-08 21:28:21,416 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:28:37,800 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:28:41,176 | INFO |   -> pages=10 emails=1
+2026-08-08 21:28:41,176 | INFO |   EMAIL: contact@leanitcorp.com | name=- | source=https://leanitcorp.com/contact/
+2026-08-08 21:28:41,177 | INFO | [151/250] id=1860 | qikpod.com
+2026-08-08 21:28:41,178 | INFO |   URL: http://www.qikpod.com/
+2026-08-08 21:28:45,941 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:28:51,553 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:28:52,733 | INFO |   -> pages=10 emails=1
+2026-08-08 21:28:52,733 | INFO |   EMAIL: info@leapmile.com | name=- | source=https://leapmile.com/qikpod
+2026-08-08 21:28:52,734 | INFO | [152/250] id=1861 | learnbay.co
+2026-08-08 21:28:52,735 | INFO |   URL: https://www.learnbay.co/
+2026-08-08 21:28:57,691 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:29:03,282 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:29:04,511 | INFO |   -> pages=10 emails=1
+2026-08-08 21:29:04,512 | INFO |   EMAIL: contacts@learnbay.co | name=- | source=https://www.learnbay.co/contact
+2026-08-08 21:29:04,512 | INFO | [153/250] id=1862 | leewaysoftech.com
+2026-08-08 21:29:04,513 | INFO |   URL: https://www.leewaysoftech.com/
+2026-08-08 21:29:09,741 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:29:15,467 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:29:16,677 | INFO |   -> pages=10 emails=0
+2026-08-08 21:29:16,677 | INFO | [154/250] id=1863 | legasis.in
+2026-08-08 21:29:16,678 | INFO |   URL: http://www.legasis.in/
+2026-08-08 21:29:21,397 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:29:27,164 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:29:28,355 | INFO |   -> pages=10 emails=0
+2026-08-08 21:29:28,355 | INFO | [155/250] id=1864 | legionrealtyservices.com
+2026-08-08 21:29:28,356 | INFO |   URL: https://www.legionrealtyservices.com/
+2026-08-08 21:29:33,629 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:29:40,216 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:29:41,517 | INFO |   -> pages=10 emails=0
+2026-08-08 21:29:41,517 | INFO | [156/250] id=1865 | lendingtree.com
+2026-08-08 21:29:41,518 | INFO |   URL: https://lendingtree.com/
+2026-08-08 21:29:49,666 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:30:00,198 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:30:02,284 | INFO |   -> pages=10 emails=2
+2026-08-08 21:30:02,284 | INFO |   EMAIL: lendingtreecustomercare@lendingtree.com | name=- | source=https://www.lendingtree.com/about/contact-us/
+2026-08-08 21:30:02,285 | INFO |   EMAIL: cnizzardini@tree.com | name=- | source=https://www.lendingtree.com/about/contact-us/
+2026-08-08 21:30:02,286 | INFO | [157/250] id=1866 | lennoxindia.com
+2026-08-08 21:30:02,286 | INFO |   URL: https://www.lennoxindia.com/
+2026-08-08 21:30:17,396 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:30:34,090 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:30:37,480 | INFO |   -> pages=10 emails=9
+2026-08-08 21:30:37,481 | INFO |   EMAIL: hrpd.feedback@heatcraftrpd.com | name=- | source=https://www.lennox.com/contact-us
+2026-08-08 21:30:37,481 | INFO |   EMAIL: ordersny@durodyne.com | name=- | source=https://www.lennox.com/contact-us
+2026-08-08 21:30:37,482 | INFO |   EMAIL: custserv@supco.com | name=- | source=https://www.lennox.com/contact-us
+2026-08-08 21:30:37,482 | INFO |   EMAIL: investor@lennoxintl.com | name=- | source=https://www.lennox.com/contact-us
+2026-08-08 21:30:37,482 | INFO |   EMAIL: liipublicrelations@lennoxintl.com | name=- | source=https://www.lennox.com/contact-us
+2026-08-08 21:30:37,483 | INFO |   EMAIL: orders@supco.com | name=- | source=https://www.lennox.com/contact-us
+2026-08-08 21:30:37,483 | INFO |   EMAIL: investor@lennox.com | name=- | source=https://www.lennox.com/contact-us
+2026-08-08 21:30:37,483 | INFO |   EMAIL: pr@lennox.com | name=- | source=https://www.lennox.com/contact-us
+2026-08-08 21:30:37,483 | INFO |   EMAIL: st@us.live | name=- | source=https://www.lennox.com/commercial-services/nas/contact
+2026-08-08 21:30:37,484 | INFO | [158/250] id=1867 | lenovo.com
+2026-08-08 21:30:37,484 | INFO |   URL: https://www.lenovo.com/in/en/
+2026-08-08 21:30:41,908 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:30:47,471 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:30:48,655 | INFO |   -> pages=10 emails=0
+2026-08-08 21:30:48,656 | INFO | [159/250] id=1868 | lentera.in
+2026-08-08 21:30:48,657 | INFO |   URL: http://www.lentera.in/
+2026-08-08 21:30:56,218 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:31:05,249 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:31:07,087 | INFO |   -> pages=10 emails=2
+2026-08-08 21:31:07,088 | INFO |   EMAIL: info@lentera.in | name=- | source=https://www.lentera.in/contact-us/
+2026-08-08 21:31:07,088 | INFO |   EMAIL: hi@lentera.in | name=- | source=https://www.lentera.in/contact-us/
+2026-08-08 21:31:07,089 | INFO | [160/250] id=1869 | leptonsoftware.com
+2026-08-08 21:31:07,089 | INFO |   URL: http://www.leptonsoftware.com/
+2026-08-08 21:31:12,611 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:31:18,673 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:31:19,939 | INFO |   -> pages=10 emails=2
+2026-08-08 21:31:19,939 | INFO |   EMAIL: info@leptonsoftware.com | name=- | source=https://leptonsoftware.com/contactus
+2026-08-08 21:31:19,940 | INFO |   EMAIL: hr@leptonmaps.com | name=- | source=https://leptonsoftware.com/contactus
+2026-08-08 21:31:19,940 | INFO | [161/250] id=1870 | lesterinc.com
+2026-08-08 21:31:19,941 | INFO |   URL: http://www.lesterinc.com/
+2026-08-08 21:31:32,398 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:31:46,326 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:31:48,887 | INFO |   -> pages=10 emails=1
+2026-08-08 21:31:48,887 | INFO |   EMAIL: information@lesterinc.com | name=- | source=https://www.lesterinc.com/contact-us/
+2026-08-08 21:31:48,888 | INFO | [162/250] id=1871 | letitbexai.com
+2026-08-08 21:31:48,888 | INFO |   URL: https://www.letitbexai.com/
+2026-08-08 21:31:53,733 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:31:59,333 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:32:00,512 | INFO |   -> pages=10 emails=1
+2026-08-08 21:32:00,512 | INFO |   EMAIL: sales@letitbexai.com | name=- | source=https://www.letitbexai.com/contact
+2026-08-08 21:32:00,513 | INFO | [163/250] id=1872 | leuwint.com
+2026-08-08 21:32:00,513 | INFO |   URL: https://leuwint.com/
+2026-08-08 21:32:05,576 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:32:11,030 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:32:12,147 | INFO |   -> pages=10 emails=1
+2026-08-08 21:32:12,147 | INFO |   EMAIL: server@leuwint.com | name=- | source=https://leuwint.com/contact
+2026-08-08 21:32:12,148 | INFO | [164/250] id=1873 | lexprotector.com
+2026-08-08 21:32:12,148 | INFO |   URL: https://www.lexprotector.com/
+2026-08-08 21:33:37,274 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:35:22,924 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:35:43,762 | INFO |   -> pages=10 emails=0
+2026-08-08 21:35:43,762 | INFO | [165/250] id=1874 | lexiconinfotech.com
+2026-08-08 21:35:43,763 | INFO |   URL: http://lexiconinfotech.com/
+2026-08-08 21:35:50,634 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:35:57,441 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:35:58,821 | INFO |   -> pages=10 emails=0
+2026-08-08 21:35:58,821 | INFO | [166/250] id=1875 | lexingtonsoft.com
+2026-08-08 21:35:58,822 | INFO |   URL: http://www.lexingtonsoft.com/
+2026-08-08 21:36:04,306 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:36:10,782 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:36:12,148 | INFO |   -> pages=10 emails=0
+2026-08-08 21:36:12,149 | INFO | [167/250] id=1876 | lexplosion.in
+2026-08-08 21:36:12,150 | INFO |   URL: http://www.lexplosion.in/
+2026-08-08 21:36:20,912 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:36:30,940 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:36:32,904 | INFO |   -> pages=10 emails=8
+2026-08-08 21:36:32,905 | INFO |   EMAIL: inquiries@lexplosion.in | name=- | source=https://lexplosion.in/contact
+2026-08-08 21:36:32,905 | INFO |   EMAIL: shantanu.das@lexplosion.in | name=Shantanu Das | source=https://lexplosion.in/contact
+2026-08-08 21:36:32,906 | INFO |   EMAIL: getintouch@lexplosion.in | name=- | source=https://lexplosion.in/get-in-touch/
+2026-08-08 21:36:32,906 | INFO |   EMAIL: saikat.mondal@lexplosion.in | name=Saikat Mondal | source=https://lexplosion.in/get-in-touch/
+2026-08-08 21:36:32,907 | INFO |   EMAIL: kanishka.bose@lexplosion.in | name=- | source=https://lexplosion.in/get-in-touch/
+2026-08-08 21:36:32,907 | INFO |   EMAIL: koushik.sinha@lexplosion.in | name=Koushik Sinha | source=https://lexplosion.in/get-in-touch/
+2026-08-08 21:36:32,908 | INFO |   EMAIL: chittabrato.paul@lexplosion.in | name=Chittabrato Paul | source=https://lexplosion.in/get-in-touch/
+2026-08-08 21:36:32,908 | INFO |   EMAIL: swapna.umakanth@lexplosion.in | name=Swapna Umakanth | source=https://lexplosion.in/get-in-touch/
+2026-08-08 21:36:32,909 | INFO | [168/250] id=1877 | libertyinsurance.in
+2026-08-08 21:36:32,909 | INFO |   URL: https://www.libertyinsurance.in/
+2026-08-08 21:36:37,398 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:36:42,997 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:36:44,155 | INFO |   -> pages=10 emails=0
+2026-08-08 21:36:44,155 | INFO | [169/250] id=1878 | lifekraftacademy.com
+2026-08-08 21:36:44,156 | INFO |   URL: https://lifekraftacademy.com/
+2026-08-08 21:36:50,813 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:36:58,259 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:36:59,795 | INFO |   -> pages=10 emails=0
+2026-08-08 21:36:59,796 | INFO | [170/250] id=1879 | lifeline-sys.com
+2026-08-08 21:36:59,796 | INFO |   URL: http://www.lifeline-sys.com/
+2026-08-08 21:37:08,081 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:37:15,387 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:37:16,862 | INFO |   -> pages=10 emails=0
+2026-08-08 21:37:16,863 | INFO | [171/250] id=1880 | nlpbots.com
+2026-08-08 21:37:16,864 | INFO |   URL: https://www.nlpbots.com/
+2026-08-08 21:37:21,343 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:37:26,867 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:37:28,043 | INFO |   -> pages=10 emails=0
+2026-08-08 21:37:28,044 | INFO | [172/250] id=1881 | lightwaveindia.com
+2026-08-08 21:37:28,045 | INFO |   URL: http://www.lightwaveindia.com/
+2026-08-08 21:37:33,519 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:37:40,039 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:37:41,284 | INFO |   -> pages=10 emails=0
+2026-08-08 21:37:41,285 | INFO | [173/250] id=1882 | lightcast.io
+2026-08-08 21:37:41,286 | INFO |   URL: https://www.lightcast.io/
+2026-08-08 21:37:50,223 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:37:58,262 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:37:59,813 | INFO |   -> pages=10 emails=5
+2026-08-08 21:37:59,814 | INFO |   EMAIL: marketplace.d@abricks.com | name=- | source=https://lightcast.io/contact-us
+2026-08-08 21:37:59,815 | INFO |   EMAIL: www.d@ocms-assets.com | name=- | source=https://lightcast.io/contact-us
+2026-08-08 21:37:59,815 | INFO |   EMAIL: app.str@igens.io | name=- | source=https://lightcast.io/contact-us
+2026-08-08 21:37:59,816 | INFO |   EMAIL: ch@gpt.com | name=- | source=https://lightcast.io/contact-us
+2026-08-08 21:37:59,816 | INFO |   EMAIL: st@us.lightcast.io | name=- | source=https://lightcast.io/contact-us
+2026-08-08 21:37:59,817 | INFO | [174/250] id=1883 | lighthouseglobal.com
+2026-08-08 21:37:59,817 | INFO |   URL: https://www.lighthouseglobal.com/
+2026-08-08 21:38:06,035 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:38:13,250 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:38:14,868 | INFO |   -> pages=10 emails=2
+2026-08-08 21:38:14,869 | INFO |   EMAIL: info@lighthouseglobal.com | name=- | source=https://www.lighthouseglobal.com/contact
+2026-08-08 21:38:14,869 | INFO |   EMAIL: communications@lighthouseglobal.com | name=- | source=https://www.lighthouseglobal.com/contact
+2026-08-08 21:38:14,870 | INFO | [175/250] id=1884 | lighthouseindia.com
+2026-08-08 21:38:14,870 | INFO |   URL: http://www.lighthouseindia.com/
+2026-08-08 21:38:20,094 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:38:26,098 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:38:27,322 | INFO |   -> pages=10 emails=0
+2026-08-08 21:38:27,323 | INFO | [176/250] id=1885 | lightstormtelecom.com
+2026-08-08 21:38:27,323 | INFO |   URL: https://www.lightstormtelecom.com/
+2026-08-08 21:38:31,922 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:38:37,503 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:38:38,646 | INFO |   -> pages=10 emails=1
+2026-08-08 21:38:38,647 | INFO |   EMAIL: lightstorm@tip-offs.in | name=- | source=https://www.lightstormtelecom.com/contact-us
+2026-08-08 21:38:38,647 | INFO | [177/250] id=1886 | ligiotec.net
+2026-08-08 21:38:38,648 | INFO |   URL: https://www.ligiotec.net/
+2026-08-08 21:38:43,202 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:38:48,950 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:38:50,118 | INFO |   -> pages=10 emails=0
+2026-08-08 21:38:50,119 | INFO | [178/250] id=1887 | linchpin-analytics.com
+2026-08-08 21:38:50,120 | INFO |   URL: https://www.linchpin-analytics.com/
+2026-08-08 21:38:55,978 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:39:02,363 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:39:03,697 | INFO |   -> pages=10 emails=1
+2026-08-08 21:39:03,698 | INFO |   EMAIL: info@linchpin-analytics.com | name=- | source=https://www.linchpin-analytics.com/contact
+2026-08-08 21:39:03,699 | INFO | [179/250] id=1888 | linearcode.in
+2026-08-08 21:39:03,699 | INFO |   URL: https://linearcode.in/
+2026-08-08 21:39:09,052 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:39:15,062 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:39:16,262 | INFO |   -> pages=10 emails=1
+2026-08-08 21:39:16,262 | INFO |   EMAIL: info@linearcode.in | name=- | source=https://www.linearcode.in/contact
+2026-08-08 21:39:16,262 | INFO | [180/250] id=1889 | lingarogroup.com
+2026-08-08 21:39:16,263 | INFO |   URL: https://lingarogroup.com/
+2026-08-08 21:39:24,607 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:39:34,172 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:39:36,334 | INFO |   -> pages=10 emails=2
+2026-08-08 21:39:36,334 | INFO |   EMAIL: contact@lingarogroup.com | name=- | source=https://lingarogroup.com/contact
+2026-08-08 21:39:36,335 | INFO |   EMAIL: privacy@lingarogroup.com | name=- | source=https://lingarogroup.com/emergency-contact-policy
+2026-08-08 21:39:36,336 | INFO | [181/250] id=1890 | linkageit.com
+2026-08-08 21:39:36,336 | INFO |   URL: https://www.linkageit.com/
+2026-08-08 21:39:42,148 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:39:48,858 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:39:50,212 | INFO |   -> pages=10 emails=3
+2026-08-08 21:39:50,213 | INFO |   EMAIL: sales@linkageit.com | name=Phone Submit Contact Sales | source=https://www.linkageit.com/contact-us
+2026-08-08 21:39:50,214 | INFO |   EMAIL: talent@linkageit.com | name=- | source=https://www.linkageit.com/contact-us
+2026-08-08 21:39:50,214 | INFO |   EMAIL: vendors@linkageit.com | name=- | source=https://www.linkageit.com/contact-us
+2026-08-08 21:39:50,215 | INFO | [182/250] id=1891 | in.linkedin.com
+2026-08-08 21:39:50,215 | INFO |   URL: https://in.linkedin.com/
+2026-08-08 21:39:50,235 | INFO |   -> pages=0 emails=0
+2026-08-08 21:39:50,235 | INFO | [183/250] id=1892 | linkfields.com
+2026-08-08 21:39:50,236 | INFO |   URL: https://www.linkfields.com/
+2026-08-08 21:39:55,126 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:40:00,783 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:40:02,312 | INFO |   -> pages=10 emails=4
+2026-08-08 21:40:02,312 | INFO |   EMAIL: info@linkfields.com | name=- | source=https://www.linkfields.com/contact
+2026-08-08 21:40:02,313 | INFO |   EMAIL: careers@linkfields.com | name=- | source=https://www.linkfields.com/contact-us
+2026-08-08 21:40:02,314 | INFO |   EMAIL: sales@linkfields.com | name=- | source=https://www.linkfields.com/contact-us
+2026-08-08 21:40:02,314 | INFO |   EMAIL: gampasaivineeth@gmail.com | name=- | source=https://www.linkfields.com/about-us
+2026-08-08 21:40:02,315 | INFO | [184/250] id=1893 | lionsworkforce.com
+2026-08-08 21:40:02,315 | INFO |   URL: https://lionsworkforce.com/
+2026-08-08 21:40:07,396 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:40:13,098 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:40:14,311 | INFO |   -> pages=10 emails=1
+2026-08-08 21:40:14,312 | INFO |   EMAIL: enquiry@lionsworkforce.com | name=Mail | source=https://lionsworkforce.com/contact
+2026-08-08 21:40:14,313 | INFO | [185/250] id=1894 | lionsverify.com
+2026-08-08 21:40:14,313 | INFO |   URL: https://lionsverify.com/
+2026-08-08 21:40:18,844 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:40:24,508 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:40:25,666 | INFO |   -> pages=10 emails=0
+2026-08-08 21:40:25,666 | INFO | [186/250] id=1895 | mysmartgrc.com
+2026-08-08 21:40:25,667 | INFO |   URL: https://mysmartgrc.com/
+2026-08-08 21:40:31,486 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:40:38,756 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:40:40,248 | INFO |   -> pages=10 emails=0
+2026-08-08 21:40:40,249 | INFO | [187/250] id=1896 | litmus7.com
+2026-08-08 21:40:40,250 | INFO |   URL: http://www.litmus7.com/
+2026-08-08 21:40:45,699 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:40:52,233 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:40:53,576 | INFO |   -> pages=10 emails=0
+2026-08-08 21:40:53,576 | INFO | [188/250] id=1897 | deftsoft.com
+2026-08-08 21:40:53,577 | INFO |   URL: https://deftsoft.com/index.php
+2026-08-08 21:41:03,368 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:41:14,036 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:41:16,624 | INFO |   -> pages=10 emails=2
+2026-08-08 21:41:16,624 | INFO |   EMAIL: info@deftsoft.com | name=- | source=https://deftsoft.com/contact-us/
+2026-08-08 21:41:16,625 | INFO |   EMAIL: hr@deftsoft.com | name=- | source=https://deftsoft.com/contact-us/
+2026-08-08 21:41:16,626 | INFO | [189/250] id=1898 | lloydsbank.com
+2026-08-08 21:41:16,626 | INFO |   URL: https://www.lloydsbank.com/
+2026-08-08 21:41:23,614 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:41:30,499 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:41:31,955 | INFO |   -> pages=10 emails=0
+2026-08-08 21:41:31,955 | INFO | [190/250] id=1899 | lnwebworks.com
+2026-08-08 21:41:31,956 | INFO |   URL: https://www.lnwebworks.com/
+2026-08-08 21:41:40,191 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:41:51,095 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:41:53,154 | INFO |   -> pages=10 emails=1
+2026-08-08 21:41:53,155 | INFO |   EMAIL: info@lnwebworks.com | name=- | source=https://www.lnwebworks.com/contact
+2026-08-08 21:41:53,155 | INFO | [191/250] id=1900 | housing.com
+2026-08-08 21:41:53,156 | INFO |   URL: http://www.housing.com/
+2026-08-08 21:41:57,642 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:42:03,199 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:42:04,345 | INFO |   -> pages=10 emails=0
+2026-08-08 21:42:04,346 | INFO | [192/250] id=1901 | logicerp.com
+2026-08-08 21:42:04,346 | INFO |   URL: http://www.logicerp.com/
+2026-08-08 21:42:08,988 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:42:14,473 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:42:15,620 | INFO |   -> pages=10 emails=0
+2026-08-08 21:42:15,620 | INFO | [193/250] id=1902 | logicsystems.co.in
+2026-08-08 21:42:15,621 | INFO |   URL: https://logicsystems.co.in/
+2026-08-08 21:42:21,691 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:42:28,688 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:42:30,038 | INFO |   -> pages=10 emails=2
+2026-08-08 21:42:30,039 | INFO |   EMAIL: info@logicsystems.co.in | name=- | source=https://logicsystems.co.in/contact-us/
+2026-08-08 21:42:30,040 | INFO |   EMAIL: rajesh@logicsystems.co.in | name=- | source=https://logicsystems.co.in/contact-us/
+2026-08-08 21:42:30,040 | INFO | [194/250] id=1903 | logicielglobal.com
+2026-08-08 21:42:30,040 | INFO |   URL: https://logicielglobal.com/
+2026-08-08 21:42:34,970 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:42:40,637 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:42:41,828 | INFO |   -> pages=10 emails=0
+2026-08-08 21:42:41,829 | INFO | [195/250] id=1904 | logicladder.com
+2026-08-08 21:42:41,829 | INFO |   URL: http://www.logicladder.com/
+2026-08-08 21:42:58,631 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:43:17,019 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:43:22,088 | INFO |   -> pages=10 emails=4
+2026-08-08 21:43:22,089 | INFO |   EMAIL: hr@logicladder.com | name=- | source=https://www.thesustainabilitycloud.com/contact/
+2026-08-08 21:43:22,090 | INFO |   EMAIL: hello@mail.logicladder.com | name=- | source=https://www.thesustainabilitycloud.com/contact/
+2026-08-08 21:43:22,090 | INFO |   EMAIL: support@logicladder.com | name=- | source=https://www.thesustainabilitycloud.com/contact/
+2026-08-08 21:43:22,091 | INFO |   EMAIL: info@logicladder.com | name=- | source=https://www.thesustainabilitycloud.com/contact/
+2026-08-08 21:43:22,092 | INFO | [196/250] id=1905 | logicmonitor.com
+2026-08-08 21:43:22,092 | INFO |   URL: https://www.logicmonitor.com/
+2026-08-08 21:43:26,783 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:43:32,585 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:43:33,790 | INFO |   -> pages=10 emails=0
+2026-08-08 21:43:33,790 | INFO | [197/250] id=1906 | logicwind.com
+2026-08-08 21:43:33,791 | INFO |   URL: https://www.logicwind.com/
+2026-08-08 21:43:39,330 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:43:46,094 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:43:47,573 | INFO |   -> pages=10 emails=4
+2026-08-08 21:43:47,574 | INFO |   EMAIL: hr@logicwind.com | name=- | source=https://www.logicwind.com/contact-us
+2026-08-08 21:43:47,575 | INFO |   EMAIL: sales@logicwind.com | name=- | source=https://www.logicwind.com/contact-us
+2026-08-08 21:43:47,575 | INFO |   EMAIL: nsales@logicwind.com | name=- | source=https://www.logicwind.com/contact-us
+2026-08-08 21:43:47,576 | INFO |   EMAIL: st@ic.zinq.ai | name=- | source=https://www.logicwind.com/contact-us
+2026-08-08 21:43:47,576 | INFO | [198/250] id=1907 | logiquad.com
+2026-08-08 21:43:47,577 | INFO |   URL: http://www.logiquad.com/
+2026-08-08 21:44:11,555 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:44:37,603 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:44:44,377 | INFO |   -> pages=10 emails=4
+2026-08-08 21:44:44,378 | INFO |   EMAIL: sales@logiquad.com | name=- | source=https://logiquad.com/contact-us/
+2026-08-08 21:44:44,379 | INFO |   EMAIL: hr@logiquad.com.com | name=- | source=https://logiquad.com/contact-us/
+2026-08-08 21:44:44,379 | INFO |   EMAIL: info@logiquad.com | name=- | source=https://logiquad.com/contact-us/
+2026-08-08 21:44:44,380 | INFO |   EMAIL: hr@logiquad.com | name=- | source=https://logiquad.com/contact-us/
+2026-08-08 21:44:44,380 | INFO | [199/250] id=1908 | logixshapers.com
+2026-08-08 21:44:44,381 | INFO |   URL: http://www.logixshapers.com/
+2026-08-08 21:44:49,080 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:44:54,725 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:44:55,939 | INFO |   -> pages=10 emails=0
+2026-08-08 21:44:55,939 | INFO | [200/250] id=1909 | logixal.com
+2026-08-08 21:44:55,940 | INFO |   URL: http://www.logixal.com/
+2026-08-08 21:45:05,544 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:45:16,248 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:45:18,487 | INFO |   -> pages=10 emails=0
+2026-08-08 21:45:18,488 | INFO | [201/250] id=1910 | bnedloudcloud.com
+2026-08-08 21:45:18,489 | INFO |   URL: https://www.bnedloudcloud.com/
+2026-08-08 21:45:27,597 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:45:36,455 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:45:37,930 | INFO |   -> pages=10 emails=0
+2026-08-08 21:45:37,931 | INFO | [202/250] id=1911 | lpu.co.in
+2026-08-08 21:45:37,932 | INFO |   URL: http://www.lpu.co.in/
+2026-08-08 21:46:15,474 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:46:38,798 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:46:43,044 | INFO |   -> pages=10 emails=0
+2026-08-08 21:46:43,044 | INFO | [203/250] id=1912 | lowcodelabs.in
+2026-08-08 21:46:43,045 | INFO |   URL: https://www.lowcodelabs.in/
+2026-08-08 21:46:47,723 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:46:53,421 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:46:54,595 | INFO |   -> pages=10 emails=1
+2026-08-08 21:46:54,596 | INFO |   EMAIL: salesteam@lowcodelabs.in | name=- | source=https://www.lowcodelabs.in/contact
+2026-08-08 21:46:54,596 | INFO | [204/250] id=1913 | lowes.com
+2026-08-08 21:46:54,596 | INFO |   URL: http://www.lowes.com/
+2026-08-08 21:46:59,043 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:47:04,607 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:47:05,754 | INFO |   -> pages=10 emails=0
+2026-08-08 21:47:05,754 | INFO | [205/250] id=1914 | lowlightking.com
+2026-08-08 21:47:05,755 | INFO |   URL: https://lowlightking.com/
+2026-08-08 21:47:11,561 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:47:18,322 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:47:19,724 | INFO |   -> pages=10 emails=2
+2026-08-08 21:47:19,724 | INFO |   EMAIL: productions@lowlightking.com | name=- | source=https://lowlightking.com/contact/
+2026-08-08 21:47:19,725 | INFO |   EMAIL: web.wh@sapp.com | name=- | source=https://lowlightking.com/contact/
+2026-08-08 21:47:19,726 | INFO | [206/250] id=1915 | ltm.com
+2026-08-08 21:47:19,726 | INFO |   URL: https://www.ltm.com/
+2026-08-08 21:47:25,214 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:47:31,457 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:47:32,823 | INFO |   -> pages=10 emails=0
+2026-08-08 21:47:32,824 | INFO | [207/250] id=1916 | lucidtech.com
+2026-08-08 21:47:32,824 | INFO |   URL: http://www.lucidtech.com/
+2026-08-08 21:47:37,352 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:47:42,809 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:47:43,957 | INFO |   -> pages=10 emails=0
+2026-08-08 21:47:43,958 | INFO | [208/250] id=1917 | lulutechpark.com
+2026-08-08 21:47:43,959 | INFO |   URL: https://lulutechpark.com/
+2026-08-08 21:47:49,562 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:47:56,073 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:47:57,319 | INFO |   -> pages=10 emails=3
+2026-08-08 21:47:57,320 | INFO |   EMAIL: contact@lulutechpark.com | name=- | source=https://lulutechpark.com/contact
+2026-08-08 21:47:57,321 | INFO |   EMAIL: marketing@lulutechpark.com | name=- | source=https://lulutechpark.com/contact
+2026-08-08 21:47:57,321 | INFO |   EMAIL: inform@ion.name | name=- | source=https://lulutechpark.com/contact
+2026-08-08 21:47:57,322 | INFO | [209/250] id=1918 | lululemon.com
+2026-08-08 21:47:57,322 | INFO |   URL: http://www.lululemon.com/
+2026-08-08 21:49:21,638 | INFO |   ... tried 5 links (successfully loaded 0 pages) ...
+2026-08-08 21:50:44,786 | WARNING |   FAILED: Site down or unreachable: ReadTimeout: timed out
+2026-08-08 21:50:45,189 | INFO | [210/250] id=1919 | lumen.com
+2026-08-08 21:50:45,189 | INFO |   URL: http://www.lumen.com/
+2026-08-08 21:50:54,937 | INFO |   ... tried 5 links (successfully loaded 0 pages) ...
+2026-08-08 21:51:01,178 | WARNING |   FAILED: Site down or unreachable: TooManyRedirects: Exceeded maximum allowed redirects.
+2026-08-08 21:51:01,242 | INFO | [211/250] id=1920 | luminousinfoways.com
+2026-08-08 21:51:01,242 | INFO |   URL: https://luminousinfoways.com/
+2026-08-08 21:51:09,716 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:51:18,040 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:51:20,027 | INFO |   -> pages=10 emails=2
+2026-08-08 21:51:20,028 | INFO |   EMAIL: info@lipl.in | name=- | source=https://luminousinfoways.com/contacts/
+2026-08-08 21:51:20,028 | INFO |   EMAIL: ch@bot.lipl.in | name=- | source=https://luminousinfoways.com/contacts/
+2026-08-08 21:51:20,029 | INFO | [212/250] id=1921 | lytty.com
+2026-08-08 21:51:20,029 | INFO |   URL: https://www.lytty.com/
+2026-08-08 21:51:24,827 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:51:30,661 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:51:31,917 | INFO |   -> pages=10 emails=2
+2026-08-08 21:51:31,917 | INFO |   EMAIL: support@paragonfootwear.com | name=- | source=https://www.lytty.com/about-us
+2026-08-08 21:51:31,918 | INFO |   EMAIL: personalis@ion.visitorqueue.com | name=- | source=https://www.lytty.com/about-us
+2026-08-08 21:51:31,919 | INFO | [213/250] id=1922 | prudential.co.uk
+2026-08-08 21:51:31,919 | INFO |   URL: http://www.prudential.co.uk/
+2026-08-08 21:51:36,638 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:51:42,118 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:51:43,488 | INFO |   -> pages=10 emails=0
+2026-08-08 21:51:43,488 | INFO | [214/250] id=1923 | m2pfintech.com
+2026-08-08 21:51:43,489 | INFO |   URL: https://m2pfintech.com/
+2026-08-08 21:51:48,106 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:51:53,716 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:51:54,953 | INFO |   -> pages=10 emails=2
+2026-08-08 21:51:54,953 | INFO |   EMAIL: help@m2pfintech.com | name=- | source=https://m2pfintech.com/contact
+2026-08-08 21:51:54,954 | INFO |   EMAIL: reportbug@m2pfintech.com | name=- | source=https://m2pfintech.com/contact
+2026-08-08 21:51:54,955 | INFO | [215/250] id=1924 | maangcareers.com
+2026-08-08 21:51:54,955 | INFO |   URL: https://www.maangcareers.com/
+2026-08-08 21:51:59,618 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:52:05,186 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:52:06,343 | INFO |   -> pages=10 emails=0
+2026-08-08 21:52:06,344 | INFO | [216/250] id=1925 | maantt.com
+2026-08-08 21:52:06,344 | INFO |   URL: https://www.maantt.com/
+2026-08-08 21:52:10,953 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:52:16,457 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:52:17,604 | INFO |   -> pages=10 emails=0
+2026-08-08 21:52:17,604 | INFO | [217/250] id=1926 | macawsinfotech.com
+2026-08-08 21:52:17,605 | INFO |   URL: http://www.macawsinfotech.com/
+2026-08-08 21:52:22,645 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:52:28,454 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:52:29,667 | INFO |   -> pages=10 emails=0
+2026-08-08 21:52:29,668 | INFO | [218/250] id=1927 | maclogs.com
+2026-08-08 21:52:29,669 | INFO |   URL: https://www.maclogs.com/
+2026-08-08 21:52:38,341 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:52:47,939 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:52:49,848 | INFO |   -> pages=10 emails=5
+2026-08-08 21:52:49,849 | INFO |   EMAIL: hr@maclogs.com | name=- | source=https://www.maclogs.com/contact/
+2026-08-08 21:52:49,850 | INFO |   EMAIL: info@maclogs.com | name=- | source=https://www.maclogs.com/contact/
+2026-08-08 21:52:49,850 | INFO |   EMAIL: ast-page-builder-templ@e.single-post.site | name=- | source=https://www.maclogs.com/contact/
+2026-08-08 21:52:49,851 | INFO |   EMAIL: main-header-bar-navig@ion.site | name=- | source=https://www.maclogs.com/contact/
+2026-08-08 21:52:49,851 | INFO |   EMAIL: ast-separ@e-container.site | name=- | source=https://www.maclogs.com/reach-us
+2026-08-08 21:52:49,852 | INFO | [219/250] id=1928 | macquarie.com
+2026-08-08 21:52:49,852 | INFO |   URL: https://www.macquarie.com/in/corporate
+2026-08-08 21:53:01,448 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:53:12,163 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:53:13,991 | INFO |   -> pages=10 emails=2
+2026-08-08 21:53:13,992 | INFO |   EMAIL: macquarie@cm.mpms.mufg.com | name=Email our share registry | source=https://www.macquarie.com/in/en/investors/contacts.html
+2026-08-08 21:53:13,993 | INFO |   EMAIL: investorrelations@macquarie.com | name=Email Investor Relations | source=https://www.macquarie.com/in/en/investors/contacts.html
+2026-08-08 21:53:13,993 | INFO | [220/250] id=1929 | macronix.in
+2026-08-08 21:53:13,994 | INFO |   URL: http://www.macronix.in/
+2026-08-08 21:53:24,244 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:53:34,250 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:53:36,750 | INFO |   -> pages=10 emails=3
+2026-08-08 21:53:36,751 | INFO |   EMAIL: info@macronix.in | name=- | source=https://macronix.in/contacts/
+2026-08-08 21:53:36,752 | INFO |   EMAIL: bgv@macronix.in | name=Ex Employee Verification | source=https://macronix.in/contacts/
+2026-08-08 21:53:36,752 | INFO |   EMAIL: qualific@ions.company | name=- | source=https://macronix.in/about-us/
+2026-08-08 21:53:36,753 | INFO | [221/250] id=1930 | maerskline.com
+2026-08-08 21:53:36,753 | INFO |   URL: http://www.maerskline.com/
+2026-08-08 21:54:00,489 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:54:25,043 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:54:28,657 | INFO |   -> pages=10 emails=10
+2026-08-08 21:54:28,658 | INFO |   EMAIL: jesper.lov@maersk.com | name=- | source=https://www.maersk.com/press/press-contacts
+2026-08-08 21:54:28,658 | INFO |   EMAIL: mikkel.elbek.linnet@maersk.com | name=- | source=https://www.maersk.com/press/press-contacts
+2026-08-08 21:54:28,659 | INFO |   EMAIL: sissel.s@maersk.com | name=- | source=https://www.maersk.com/press/press-contacts
+2026-08-08 21:54:28,659 | INFO |   EMAIL: povl.rasmussen@maersk.com | name=- | source=https://www.maersk.com/press/press-contacts
+2026-08-08 21:54:28,660 | INFO |   EMAIL: rainer.horn@maersk.com | name=- | source=https://www.maersk.com/press/press-contacts
+2026-08-08 21:54:28,661 | INFO |   EMAIL: summer.s@maersk.com | name=- | source=https://www.maersk.com/press/press-contacts
+2026-08-08 21:54:28,661 | INFO |   EMAIL: adhish.alawani@maersk.com | name=- | source=https://www.maersk.com/press/press-contacts
+2026-08-08 21:54:28,662 | INFO |   EMAIL: monica.martinez@maersk.com | name=- | source=https://www.maersk.com/press/press-contacts
+2026-08-08 21:54:28,662 | INFO |   EMAIL: chelsea.pavona@maersk.com | name=- | source=https://www.maersk.com/press/press-contacts
+2026-08-08 21:54:28,663 | INFO |   EMAIL: alexis.fitzenreiter@apmterminals.com | name=- | source=https://www.maersk.com/press/press-contacts
+2026-08-08 21:54:28,663 | INFO | [222/250] id=1931 | magicsw.com
+2026-08-08 21:54:28,664 | INFO |   URL: http://www.magicsw.com/
+2026-08-08 21:55:54,362 | INFO |   ... tried 5 links (successfully loaded 0 pages) ...
+2026-08-08 21:57:18,452 | WARNING |   FAILED: Site down or unreachable: ConnectTimeout: timed out
+2026-08-08 21:57:18,909 | INFO | [223/250] id=1932 | magnetoitsolutions.com
+2026-08-08 21:57:18,909 | INFO |   URL: https://magnetoitsolutions.com/
+2026-08-08 21:57:26,651 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:57:36,456 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:57:37,711 | INFO |   -> pages=10 emails=2
+2026-08-08 21:57:37,711 | INFO |   EMAIL: info@magnetoitsolutions.com | name=- | source=https://magnetoitsolutions.com/contact
+2026-08-08 21:57:37,712 | INFO |   EMAIL: sales@magnetoitsolutions.com | name=- | source=https://magnetoitsolutions.com/contact
+2026-08-08 21:57:37,713 | INFO | [224/250] id=1933 | mahindraworldcity.com
+2026-08-08 21:57:37,713 | INFO |   URL: http://www.mahindraworldcity.com/jaipur
+2026-08-08 21:57:43,654 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 21:57:51,033 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 21:57:54,378 | INFO |   -> pages=10 emails=5
+2026-08-08 21:57:54,378 | INFO |   EMAIL: mahindraworldcity@mahindra.com | name=- | source=https://www.mahindralifespaces.com/contact-us/
+2026-08-08 21:57:54,379 | INFO |   EMAIL: jaipurinfo@mahindra.com | name=- | source=https://www.mahindralifespaces.com/contact-us/
+2026-08-08 21:57:54,380 | INFO |   EMAIL: info@mahindraworldcity.com | name=- | source=https://www.mahindralifespaces.com/contact-us/
+2026-08-08 21:57:54,380 | INFO |   EMAIL: investor.mldl@mahindra.com | name=- | source=https://www.mahindralifespaces.com/investor-center/shareholder-and-services/investor-contact/
+2026-08-08 21:57:54,381 | INFO |   EMAIL: einward.ris@kfintech.com | name=- | source=https://www.mahindralifespaces.com/investor-center/shareholder-and-services/investor-contact/
+2026-08-08 21:57:54,381 | INFO | [225/250] id=1934 | makemytrip.com
+2026-08-08 21:57:54,382 | INFO |   URL: http://www.makemytrip.com/
+2026-08-08 21:59:20,271 | INFO |   ... tried 5 links (successfully loaded 0 pages) ...
+2026-08-08 22:00:43,685 | WARNING |   FAILED: Site down or unreachable: ReadTimeout: timed out
+2026-08-08 22:00:44,121 | INFO | [226/250] id=1935 | makoitlab.com
+2026-08-08 22:00:44,121 | INFO |   URL: http://www.makoitlab.com/
+2026-08-08 22:00:48,938 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 22:00:54,738 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 22:00:55,879 | INFO |   -> pages=10 emails=1
+2026-08-08 22:00:55,879 | INFO |   EMAIL: hello@makoitlab.com | name=- | source=https://www.makoitlab.com/contact
+2026-08-08 22:00:55,880 | INFO | [227/250] id=1936 | mallareddyuniversity.ac.in
+2026-08-08 22:00:55,881 | INFO |   URL: https://mallareddyuniversity.ac.in/
+2026-08-08 22:01:02,990 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 22:01:14,592 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 22:01:16,280 | INFO |   -> pages=10 emails=2
+2026-08-08 22:01:16,281 | INFO |   EMAIL: info@mallareddyuniversity.ac.in | name=- | source=https://www.mallareddyuniversity.ac.in/contact-us
+2026-08-08 22:01:16,281 | INFO |   EMAIL: admissions@mallareddyuniversity.ac.in | name=- | source=https://www.mallareddyuniversity.ac.in/contact-us
+2026-08-08 22:01:16,282 | INFO | [228/250] id=1937 | mallow-tech.com
+2026-08-08 22:01:16,283 | INFO |   URL: http://www.mallow-tech.com/
+2026-08-08 22:01:29,702 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 22:01:46,533 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 22:01:49,821 | INFO |   -> pages=10 emails=0
+2026-08-08 22:01:49,822 | INFO | [229/250] id=1938 | malomatia.com
+2026-08-08 22:01:49,823 | INFO |   URL: https://www.malomatia.com/
+2026-08-08 22:01:54,820 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 22:02:00,626 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 22:02:01,844 | INFO |   -> pages=10 emails=1
+2026-08-08 22:02:01,844 | INFO |   EMAIL: www.malom@ia.com | name=- | source=https://www.malomatia.com/contact
+2026-08-08 22:02:01,845 | INFO | [230/250] id=1939 | mantruckandbusindia.com
+2026-08-08 22:02:01,846 | INFO |   URL: https://www.mantruckandbusindia.com/
+2026-08-08 22:02:09,010 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 22:02:17,800 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 22:02:19,428 | INFO |   -> pages=10 emails=0
+2026-08-08 22:02:19,429 | INFO | [231/250] id=1940 | mccit.co.in
+2026-08-08 22:02:19,429 | INFO |   URL: http://www.mccit.co.in/
+2026-08-08 22:02:30,447 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 22:02:40,496 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 22:02:42,536 | INFO |   -> pages=10 emails=2
+2026-08-08 22:02:42,536 | INFO |   EMAIL: moulina.karak@mccit.co.in | name=- | source=https://mccit.co.in/contact-us/
+2026-08-08 22:02:42,537 | INFO |   EMAIL: akash.arora@mccit.co.in | name=- | source=https://mccit.co.in/contact-us/
+2026-08-08 22:02:42,538 | INFO | [232/250] id=1941 | mancerconsulting.com
+2026-08-08 22:02:42,538 | INFO |   URL: http://www.mancerconsulting.com/
+2026-08-08 22:02:49,102 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 22:02:55,921 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 22:02:57,458 | INFO |   -> pages=10 emails=1
+2026-08-08 22:02:57,459 | INFO |   EMAIL: info@mancerconsulting.com | name=Consulting Services Pvt. Ltd. | source=https://www.mancerconsulting.com/contact/
+2026-08-08 22:02:57,459 | INFO | [233/250] id=1942 | mangalaminfotech.com
+2026-08-08 22:02:57,460 | INFO |   URL: https://mangalaminfotech.com/
+2026-08-08 22:03:06,580 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 22:03:18,100 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 22:03:21,017 | INFO |   -> pages=10 emails=2
+2026-08-08 22:03:21,017 | INFO |   EMAIL: sales@mangalaminfotech.com | name=- | source=https://mangalaminfotech.com/contact-us/
+2026-08-08 22:03:21,018 | INFO |   EMAIL: jobs@mangalaminfotech.com | name=- | source=https://mangalaminfotech.com/contact-us/
+2026-08-08 22:03:21,018 | INFO | [234/250] id=1943 | manh.com
+2026-08-08 22:03:21,019 | INFO |   URL: http://www.manh.com/
+2026-08-08 22:03:29,459 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 22:03:38,081 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 22:03:39,634 | INFO |   -> pages=10 emails=3
+2026-08-08 22:03:39,635 | INFO |   EMAIL: clientsupport@manh.com | name=- | source=https://www.manh.com/contact-us
+2026-08-08 22:03:39,636 | INFO |   EMAIL: ai.oper@ion.name | name=- | source=https://www.manh.com/contact-us
+2026-08-08 22:03:39,636 | INFO |   EMAIL: manh-resource.p@hfactory.com | name=- | source=https://www.manh.com/contact-us
+2026-08-08 22:03:39,637 | INFO | [235/250] id=1944 | maniwind.com
+2026-08-08 22:03:39,637 | INFO |   URL: https://maniwind.com/
+2026-08-08 22:03:44,174 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 22:03:49,601 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 22:03:50,745 | INFO |   -> pages=10 emails=0
+2026-08-08 22:03:50,745 | INFO | [236/250] id=1945 | manogatam.in
+2026-08-08 22:03:50,746 | INFO |   URL: https://manogatam.in/
+2026-08-08 22:03:55,225 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 22:04:00,660 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 22:04:01,818 | INFO |   -> pages=10 emails=0
+2026-08-08 22:04:01,818 | INFO | [237/250] id=1946 | manoramahealthcare.com
+2026-08-08 22:04:01,819 | INFO |   URL: http://www.manoramahealthcare.com/
+2026-08-08 22:04:07,526 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 22:04:14,700 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 22:04:16,125 | INFO |   -> pages=10 emails=1
+2026-08-08 22:04:16,125 | INFO |   EMAIL: info@manoramasoft.com | name=- | source=https://www.manoramahealthcare.com/contact-us
+2026-08-08 22:04:16,126 | INFO | [238/250] id=1947 | googleadservices.com
+2026-08-08 22:04:16,126 | INFO |   URL: https://www.googleadservices.com/pagead/aclk?sa=L&ai=DChcSEwiGlt_53PvwAhVSWWAKHalNAnAYABABGgJ0bQ&ae=2&ohost=www.google.com&cid=CAASE-Ro0k069O-peFHsykNZhltuX5M&sig=AOD64_0Lhk-6J-NtzeT1_96Jhje6bahw_w&q&adurl&ved=2ahUKEwjG5tT53PvwAhUp3jgGHWQ6CFwQ0Qx6BAgDEAE
+2026-08-08 22:04:20,912 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 22:04:26,923 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 22:04:28,147 | INFO |   -> pages=10 emails=0
+2026-08-08 22:04:28,148 | INFO | [239/250] id=1948 | maraekat.com
+2026-08-08 22:04:28,148 | INFO |   URL: http://www.maraekat.com/
+2026-08-08 22:04:33,217 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 22:04:38,984 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 22:04:40,175 | INFO |   -> pages=10 emails=0
+2026-08-08 22:04:40,176 | INFO | [240/250] id=1949 | mmcoe.edu.in
+2026-08-08 22:04:40,176 | INFO |   URL: https://www.mmcoe.edu.in/
+2026-08-08 22:04:45,007 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 22:04:50,810 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 22:04:52,053 | INFO |   -> pages=10 emails=0
+2026-08-08 22:04:52,054 | INFO | [241/250] id=1950 | marensolutions.com
+2026-08-08 22:04:52,054 | INFO |   URL: http://www.marensolutions.com/
+2026-08-08 22:04:56,996 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 22:05:02,666 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 22:05:03,842 | INFO |   -> pages=10 emails=0
+2026-08-08 22:05:03,843 | INFO | [242/250] id=1951 | margadvisory.com
+2026-08-08 22:05:03,844 | INFO |   URL: https://margadvisory.com/
+2026-08-08 22:05:13,823 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 22:05:24,994 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 22:05:27,166 | INFO |   -> pages=10 emails=0
+2026-08-08 22:05:27,167 | INFO | [243/250] id=1952 | margonline.com
+2026-08-08 22:05:27,167 | INFO |   URL: https://margonline.com/
+2026-08-08 22:05:34,794 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 22:05:43,492 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 22:05:45,033 | INFO |   -> pages=10 emails=6
+2026-08-08 22:05:45,033 | INFO |   EMAIL: talktous@margonline.com | name=- | source=https://margonline.com/contact-us/
+2026-08-08 22:05:45,034 | INFO |   EMAIL: margmexico@margonline.com | name=- | source=https://margonline.com/contact-us/
+2026-08-08 22:05:45,035 | INFO |   EMAIL: prosci@margonline.com | name=- | source=https://margonline.com/contact-us/
+2026-08-08 22:05:45,035 | INFO |   EMAIL: learning@margonline.com | name=- | source=https://margonline.com/contact-us/
+2026-08-08 22:05:45,036 | INFO |   EMAIL: ast-page-builder-templ@e.single-post.site | name=- | source=https://margonline.com/contact-us/
+2026-08-08 22:05:45,036 | INFO |   EMAIL: gre@leaders.in | name=- | source=https://margonline.com/about-us/
+2026-08-08 22:05:45,037 | INFO | [244/250] id=1953 | market-xcel.com
+2026-08-08 22:05:45,037 | INFO |   URL: https://www.market-xcel.com/
+2026-08-08 22:05:50,488 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 22:05:57,010 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 22:05:58,671 | INFO |   -> pages=10 emails=3
+2026-08-08 22:05:58,672 | INFO |   EMAIL: info@market-xcel.com | name=Email Address | source=https://www.market-xcel.com/contact
+2026-08-08 22:05:58,673 | INFO |   EMAIL: info-us@market-xcel.com | name=- | source=https://www.market-xcel.com/contact
+2026-08-08 22:05:58,673 | INFO |   EMAIL: info.sg@market-xcel.com | name=- | source=https://www.market-xcel.com/contact
+2026-08-08 22:05:58,674 | INFO | [245/250] id=1954 | markivis.com
+2026-08-08 22:05:58,674 | INFO |   URL: https://www.markivis.com/
+2026-08-08 22:06:07,470 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 22:06:16,115 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 22:06:17,545 | INFO |   -> pages=10 emails=1
+2026-08-08 22:06:17,545 | INFO |   EMAIL: digital@markivis.com | name=- | source=https://www.markivis.com/contact
+2026-08-08 22:06:17,546 | INFO | [246/250] id=1955 | marktine.com
+2026-08-08 22:06:17,546 | INFO |   URL: https://marktine.com/
+2026-08-08 22:06:23,581 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 22:06:30,621 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 22:06:32,101 | INFO |   -> pages=10 emails=2
+2026-08-08 22:06:32,102 | INFO |   EMAIL: info@marktine.com | name=- | source=https://marktine.com/contact
+2026-08-08 22:06:32,103 | INFO |   EMAIL: ch@bot.vaarta.ai | name=- | source=https://marktine.com/contact
+2026-08-08 22:06:32,103 | INFO | [247/250] id=1956 | marlabs.com
+2026-08-08 22:06:32,104 | INFO |   URL: https://www.marlabs.com/?r=0
+2026-08-08 22:06:38,604 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 22:06:45,923 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 22:06:47,788 | INFO |   -> pages=10 emails=14
+2026-08-08 22:06:47,788 | INFO |   EMAIL: contact@marlabs.com | name=- | source=https://www.marlabs.com/contact-us
+2026-08-08 22:06:47,789 | INFO |   EMAIL: autom@ion.in | name=- | source=https://www.marlabs.com/contact-us
+2026-08-08 22:06:47,790 | INFO |   EMAIL: autom@ion.cloud | name=- | source=https://www.marlabs.com/contact-us
+2026-08-08 22:06:47,790 | INFO |   EMAIL: mailin@or.org | name=- | source=https://www.marlabs.com/contact-us
+2026-08-08 22:06:47,791 | INFO |   EMAIL: mailin@or.co | name=- | source=https://www.marlabs.com/contact-us
+2026-08-08 22:06:47,791 | INFO |   EMAIL: gmailin@or.com | name=- | source=https://www.marlabs.com/contact-us
+2026-08-08 22:06:47,792 | INFO |   EMAIL: mai@or.com | name=- | source=https://www.marlabs.com/contact-us
+2026-08-08 22:06:47,792 | INFO |   EMAIL: ailin@or.com | name=- | source=https://www.marlabs.com/contact-us
+2026-08-08 22:06:47,793 | INFO |   EMAIL: mailin@or.us | name=- | source=https://www.marlabs.com/contact-us
+2026-08-08 22:06:47,793 | INFO |   EMAIL: symp@ico.ca | name=- | source=https://www.marlabs.com/contact-us
+2026-08-08 22:06:47,794 | INFO |   EMAIL: mailin@or.com | name=- | source=https://www.marlabs.com/contact-us
+2026-08-08 22:06:47,794 | INFO |   EMAIL: primed@aservices.com | name=- | source=https://www.marlabs.com/contact-us
+2026-08-08 22:06:47,795 | INFO |   EMAIL: str@egyprospects.com | name=- | source=https://www.marlabs.com/contact-us
+2026-08-08 22:06:47,795 | INFO |   EMAIL: signific@iva.com | name=- | source=https://www.marlabs.com/pt-br/contact-us
+2026-08-08 22:06:47,796 | INFO | [248/250] id=1957 | marmon.com
+2026-08-08 22:06:47,796 | INFO |   URL: https://www.marmon.com/
+2026-08-08 22:06:52,653 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 22:06:58,647 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 22:06:59,843 | INFO |   -> pages=10 emails=0
+2026-08-08 22:06:59,843 | INFO | [249/250] id=1958 | talent500.com
+2026-08-08 22:06:59,844 | INFO |   URL: https://talent500.com/jobs/marriott-tech-accelerator/
+2026-08-08 22:07:11,975 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 22:07:26,859 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 22:07:29,344 | INFO |   -> pages=10 emails=5
+2026-08-08 22:07:29,345 | INFO |   EMAIL: growth@talent500.co | name=- | source=https://talent500.com/contact/
+2026-08-08 22:07:29,345 | INFO |   EMAIL: support@talent500.co | name=- | source=https://talent500.com/contact/
+2026-08-08 22:07:29,346 | INFO |   EMAIL: ast-page-builder-templ@e.single-post.site | name=- | source=https://talent500.com/contact/
+2026-08-08 22:07:29,346 | INFO |   EMAIL: single.ast-separ@e-container.site | name=- | source=https://talent500.com/contact/
+2026-08-08 22:07:29,347 | INFO |   EMAIL: ast-separ@e-container.site | name=- | source=https://talent500.com/reach-us
+2026-08-08 22:07:29,348 | INFO | [250/250] id=1959 | mercer.co.in
+2026-08-08 22:07:29,348 | INFO |   URL: http://www.mercer.co.in/
+2026-08-08 22:07:35,500 | INFO |   ... tried 5 links (successfully loaded 4 pages) ...
+2026-08-08 22:07:43,281 | INFO |   ... tried 10 links (successfully loaded 9 pages) ...
+2026-08-08 22:07:45,019 | INFO |   -> pages=10 emails=20
+2026-08-08 22:07:45,019 | INFO |   EMAIL: fei.tierney@mmc.com | name=Email | source=https://www.mercer.com/en-in/about/newsroom/press-contacts/
+2026-08-08 22:07:45,020 | INFO |   EMAIL: patricia.romero@mmc.com | name=Email | source=https://www.mercer.com/en-in/about/newsroom/press-contacts/
+2026-08-08 22:07:45,021 | INFO |   EMAIL: 20helene.bajeux@marsh.com | name=Email | source=https://www.mercer.com/en-in/about/newsroom/press-contacts/
+2026-08-08 22:07:45,021 | INFO |   EMAIL: robin.rein@mmc.com | name=Email | source=https://www.mercer.com/en-in/about/newsroom/press-contacts/
+2026-08-08 22:07:45,022 | INFO |   EMAIL: audrey.baldwin@mercer.com | name=Email | source=https://www.mercer.com/en-in/about/newsroom/press-contacts/
+2026-08-08 22:07:45,022 | INFO |   EMAIL: silvio.pagliara@marsh.com | name=Email | source=https://www.mercer.com/en-in/about/newsroom/press-contacts/
+2026-08-08 22:07:45,023 | INFO |   EMAIL: aleksandra.koczergo@marsh.com | name=Email | source=https://www.mercer.com/en-in/about/newsroom/press-contacts/
+2026-08-08 22:07:45,023 | INFO |   EMAIL: vaniafilipa.silva@marsh.com | name=Email | source=https://www.mercer.com/en-in/about/newsroom/press-contacts/
+2026-08-08 22:07:45,024 | INFO |   EMAIL: maria.esparragoacosta@marsh.com | name=Email | source=https://www.mercer.com/en-in/about/newsroom/press-contacts/
+2026-08-08 22:07:45,024 | INFO |   EMAIL: fabio.good@mmc.com | name=Email | source=https://www.mercer.com/en-in/about/newsroom/press-contacts/
+2026-08-08 22:07:45,025 | INFO |   EMAIL: rasime.chalil@marsh.com | name=Email | source=https://www.mercer.com/en-in/about/newsroom/press-contacts/
+2026-08-08 22:07:45,025 | INFO |   EMAIL: whilemina.prendergast@mmc.com | name=Email | source=https://www.mercer.com/en-in/about/newsroom/press-contacts/
+2026-08-08 22:07:45,026 | INFO |   EMAIL: roberta.ferreira@marsh.com | name=Email | source=https://www.mercer.com/en-in/about/newsroom/press-contacts/
+2026-08-08 22:07:45,026 | INFO |   EMAIL: armando.reyes@mmc.com | name=Email | source=https://www.mercer.com/en-in/about/newsroom/press-contacts/
+2026-08-08 22:07:45,026 | INFO |   EMAIL: gabriela.freitas@marsh.com | name=Email | source=https://www.mercer.com/en-in/about/newsroom/press-contacts/
+2026-08-08 22:07:45,027 | INFO |   EMAIL: paula.andrea.perez@mercer.com | name=Email | source=https://www.mercer.com/en-in/about/newsroom/press-contacts/
+2026-08-08 22:07:45,027 | INFO |   EMAIL: alfredo.bocanegra@marsh.com | name=Email | source=https://www.mercer.com/en-in/about/newsroom/press-contacts/
+2026-08-08 22:07:45,028 | INFO |   EMAIL: cecilia.perez@marsh.com | name=Email | source=https://www.mercer.com/en-in/about/newsroom/press-contacts/
+2026-08-08 22:07:45,028 | INFO |   EMAIL: natalie1.wilson@mmc.com | name=Email | source=https://www.mercer.com/en-in/about/newsroom/press-contacts/
+2026-08-08 22:07:45,029 | INFO |   EMAIL: tim.matthews@mmc.com | name=Email | source=https://www.mercer.com/en-in/about/newsroom/press-contacts/
+2026-08-08 22:07:45,030 | INFO | 
+2026-08-08 22:07:45,031 | INFO | ==============================================================
+2026-08-08 22:07:45,031 | INFO | SUMMARY | company website scrape
+2026-08-08 22:07:45,032 | INFO | ==============================================================
+2026-08-08 22:07:45,032 | INFO | Current run
+2026-08-08 22:07:45,033 | INFO |   Processed::            237
+2026-08-08 22:07:45,033 | INFO |   Failed::               13
+2026-08-08 22:07:45,034 | INFO |   Emails found::         385
+2026-08-08 22:07:45,034 | INFO | --------------------------------------------------------------
+2026-08-08 22:07:45,034 | INFO | Cumulative (database)
+2026-08-08 22:07:45,035 | INFO |   Companies::            3337
+2026-08-08 22:07:45,035 | INFO |   Emails::               3811
+2026-08-08 22:07:45,036 | INFO |   Queue pending::        1378
+2026-08-08 22:07:45,036 | INFO |   Queue done::           1646
+2026-08-08 22:07:45,037 | INFO |   Queue failed::         105
+2026-08-08 22:07:45,037 | INFO |   Queue skipped::        8
+2026-08-08 22:07:45,037 | INFO | ==============================================================
+2026-08-08 22:07:45,038 | INFO | 

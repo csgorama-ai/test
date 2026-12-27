@@ -1,0 +1,129 @@
+{
+  "roles": [
+    {
+      "tag": "student_council",
+      "label": "Student Council",
+      "phrases": [
+        "Student Council",
+        "Students Council"
+      ],
+      "local_hints": [
+        "studentcouncil",
+        "studentscouncil",
+        "council",
+        "studcouncil"
+      ]
+    },
+    {
+      "tag": "students_union",
+      "label": "Students' Union",
+      "phrases": [
+        "Students' Union",
+        "Students Union",
+        "Student Union",
+        "Gymkhana"
+      ],
+      "local_hints": [
+        "studentsunion",
+        "studentunion",
+        "union",
+        "gymkhana"
+      ]
+    },
+    {
+      "tag": "sac",
+      "label": "Student Affairs Council",
+      "phrases": [
+        "Student Affairs Council",
+        "SAC",
+        "Student Affairs"
+      ],
+      "local_hints": [
+        "sac",
+        "studentaffairs",
+        "student.affairs",
+        "affairs"
+      ]
+    },
+    {
+      "tag": "e_cell",
+      "label": "Entrepreneurship Cell",
+      "phrases": [
+        "Entrepreneurship Cell",
+        "E-Cell",
+        "ECell",
+        "ED Cell"
+      ],
+      "local_hints": [
+        "ecell",
+        "e-cell",
+        "entrepreneurship",
+        "edcell",
+        "startup"
+      ]
+    },
+    {
+      "tag": "placement_cell",
+      "label": "Placement Cell",
+      "phrases": [
+        "Placement Cell",
+        "Training and Placement",
+        "TPO",
+        "Student Placement Coordinators"
+      ],
+      "local_hints": [
+        "placement",
+        "placements",
+        "tpo",
+        "tnp",
+        "trainingplacement",
+        "placementcell",
+        "career",
+        "careers"
+      ]
+    }
+  ],
+  "query_templates": [
+    "\"{name}\" \"{phrase}\" email OR contact OR @",
+    "\"{name}\" \"{phrase}\" (email OR \"contact us\" OR mailbox)"
+  ],
+  "site_query_templates": [
+    "site:{host} \"{phrase}\" (email OR contact OR @)"
+  ],
+  "probe_paths": [
+    "/student-council",
+    "/students-council",
+    "/students-union",
+    "/student-union",
+    "/gymkhana",
+    "/sac",
+    "/student-affairs",
+    "/e-cell",
+    "/ecell",
+    "/entrepreneurship-cell",
+    "/placement",
+    "/placements",
+    "/tpo",
+    "/tnp",
+    "/training-placement",
+    "/career-services"
+  ],
+  "engines": [
+    "seznam",
+    "brave",
+    "mojeek"
+  ],
+  "max_results": 8,
+  "fetch_pages_per_role": 2,
+  "fetch_timeout": 12,
+  "crawl_college_site": true,
+  "workers": 2,
+  "batch": 0,
+  "progress_every": 1000,
+  "notify_milestones": [
+    50,
+    75
+  ],
+  "blocked_pause_seconds": 300,
+  "db_path": null
+}

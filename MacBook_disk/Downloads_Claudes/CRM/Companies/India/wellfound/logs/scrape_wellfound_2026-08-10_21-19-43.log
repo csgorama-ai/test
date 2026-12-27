@@ -1,0 +1,78 @@
+2026-08-10 21:19:43,458 [INFO] Mode=profile pace=glacial target=15 (daily remaining 100/100)
+2026-08-10 21:19:43,459 [INFO] Full browser close every 10 companies for 10 minutes. Each reopen uses a DIFFERENT Chrome profile. DevTools stay CLOSED.
+2026-08-10 21:19:43,459 [INFO] Emails are separate: run extract_wellfound_emails.py / run_extract_emails.bat
+2026-08-10 21:19:49,683 [INFO] Browser fingerprint: viewport 1440x900, locale=en-IN, tz=Asia/Kolkata
+2026-08-10 21:19:49,685 [INFO] New Playwright Chrome profile: /Users/sandeepjain/Downloads/Claudes/wellfound/browser_profiles/human_20260810_211949_5134
+2026-08-10 21:19:53,294 [INFO] Opening https://wellfound.com/startups
+2026-08-10 21:19:58,138 [INFO] Waiting 149s — initial page settle
+2026-08-10 21:22:27,420 [INFO] New Chrome profile. Solve CAPTCHA or log in if needed. Waiting about one minute.
+2026-08-10 21:23:35,220 [INFO] Setting location filter to India (if available)...
+2026-08-10 21:23:35,641 [WARNING] Location input not found — set India manually if needed.
+2026-08-10 21:23:35,654 [INFO] Filtering industry: Healthcare
+2026-08-10 21:23:36,031 [WARNING] Industry input not found — switch filter manually if needed.
+2026-08-10 21:23:36,493 [INFO] Waiting 24s — scroll 1/3
+2026-08-10 21:24:00,437 [INFO] Waiting 32s — scroll 2/3
+2026-08-10 21:24:32,734 [INFO] Waiting 26s — scroll 3/3
+2026-08-10 21:24:59,200 [INFO] Waiting 69s — hover Next
+2026-08-10 21:26:08,532 [INFO] Waiting 119s — next page
+2026-08-10 21:28:08,456 [INFO] Waiting 35s — scroll 1/4
+2026-08-10 21:28:43,896 [INFO] Waiting 37s — scroll 2/4
+2026-08-10 21:29:21,578 [INFO] Waiting 35s — scroll 3/4
+2026-08-10 21:29:56,986 [INFO] Waiting 40s — scroll 4/4
+2026-08-10 21:30:37,238 [INFO] Waiting 57s — reading a card
+2026-08-10 21:31:35,046 [INFO] Waiting 68s — hover Next
+2026-08-10 21:32:43,702 [INFO] Waiting 126s — next page
+2026-08-10 21:34:50,561 [INFO] Waiting 22s — scroll 1/2
+2026-08-10 21:35:13,064 [INFO] Waiting 65s — reading a card
+2026-08-10 21:36:18,487 [INFO] Waiting 44s — scroll 2/2
+2026-08-10 21:36:42,307 [ERROR] Error on reading from the event loop self pipe
+loop: <ProactorEventLoop running=True closed=False debug=False>
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\proactor_events.py", line 794, in _loop_self_reading
+    f.result()  # may raise
+    ~~~~~~~~^^
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\windows_events.py", line 804, in _poll
+    value = callback(transferred, key, ov)
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\windows_events.py", line 463, in finish_socket_func
+    return ov.getresult()
+           ~~~~~~~~~~~~^^
+ConnectionAbortedError: [WinError 1236] The network connection was aborted by the local system
+2026-08-10 21:37:02,374 [INFO] Waiting 82s — reading a card
+2026-08-10 21:38:25,074 [INFO] Waiting 57s — hover Next
+2026-08-10 21:39:24,584 [INFO] Waiting 134s — next page
+2026-08-10 21:41:39,047 [INFO] [1/15] Grammarly — http://www.grammarly.com (today 1/100, since break 1/10)
+2026-08-10 21:41:39,048 [INFO] Waiting 174s — pause between companies
+2026-08-10 21:44:49,644 [INFO] Waiting 25s — scroll 1/2
+2026-08-10 21:45:38,481 [INFO] Waiting 34s — scroll 2/2
+2026-08-10 21:46:12,703 [INFO] Waiting 80s — reading a card
+2026-08-10 21:47:50,830 [INFO] Waiting 57s — hover Next
+2026-08-10 21:48:49,686 [INFO] Waiting 142s — next page
+2026-08-10 21:51:11,654 [INFO] No new cards — next industry after cool-down.
+2026-08-10 21:51:11,654 [INFO] Waiting 457s — cool-down after Healthcare
+2026-08-10 21:58:48,347 [INFO] Filtering industry: Artificial Intelligence
+2026-08-10 21:59:09,434 [WARNING] Industry input not found — switch filter manually if needed.
+2026-08-10 21:59:28,487 [INFO] Waiting 30s — scroll 1/3
+2026-08-10 21:59:58,524 [INFO] Waiting 84s — reading a card
+2026-08-10 22:01:47,792 [INFO] Waiting 36s — scroll 2/3
+2026-08-10 22:02:48,722 [INFO] Waiting 46s — scroll 3/3
+2026-08-10 22:04:02,545 [INFO] Waiting 85s — hover Next
+2026-08-10 22:05:30,040 [INFO] Waiting 108s — next page
+2026-08-10 22:07:45,029 [INFO] Waiting 36s — scroll 1/4
+2026-08-10 22:08:21,294 [INFO] Waiting 86s — reading a card
+2026-08-10 22:10:07,141 [INFO] Waiting 28s — scroll 2/4
+2026-08-10 22:10:56,592 [INFO] Waiting 43s — scroll 3/4
+2026-08-10 22:11:55,681 [INFO] Waiting 37s — scroll 4/4
+2026-08-10 22:12:53,063 [INFO] Waiting 46s — hover Next
+2026-08-10 22:13:41,083 [INFO] Waiting 168s — next page
+2026-08-10 22:16:56,522 [INFO] Waiting 23s — scroll 1/4
+2026-08-10 22:17:44,590 [INFO] Waiting 45s — scroll 2/4
+2026-08-10 22:18:47,226 [INFO] Waiting 44s — scroll 3/4
+2026-08-10 22:19:30,996 [INFO] Waiting 69s — reading a card
+2026-08-10 22:21:02,566 [INFO] Waiting 31s — scroll 4/4
+2026-08-10 22:21:33,279 [INFO] Waiting 81s — reading a card
+2026-08-10 22:23:15,338 [INFO] Waiting 67s — hover Next
+2026-08-10 22:24:24,261 [INFO] Waiting 168s — next page
+2026-08-10 22:27:34,972 [INFO] Waiting 21s — scroll 1/2
+2026-08-10 22:28:16,870 [INFO] Waiting 23s — scroll 2/2
+2026-08-10 22:29:10,570 [INFO] Waiting 78s — hover Next
+2026-08-10 22:30:19,942 [INFO] Browser closed completely (left profile human_20260810_211949_5134 unused next time)

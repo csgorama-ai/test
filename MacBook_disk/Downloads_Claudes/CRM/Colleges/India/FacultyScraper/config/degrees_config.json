@@ -1,0 +1,21 @@
+{
+  "query_templates": [
+    "site:{host} \"{token}\" programmes"
+  ],
+  "engines": [
+    "bing",
+    "yandex"
+  ],
+  "max_results": 6,
+  "fetch_pages": 3,
+  "fetch_timeout": 12,
+  "workers": 2,
+  "batch": 0,
+  "progress_every": 1000,
+  "notify_milestones": [
+    50,
+    75
+  ],
+  "blocked_pause_seconds": 300,
+  "db_path": null
+}
