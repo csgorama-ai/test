@@ -1,0 +1,5 @@
+#!/bin/zsh
+# Started by launchd via Terminal (background jobs cannot read ~/Downloads; Terminal can).
+cd "/Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79" || exit 1
+/bin/zsh "/Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/src/run_double_prove_cycles.sh" >> "/Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/logs/launchd_daily0700.out.log" 2>> "/Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/logs/launchd_daily0700.err.log"
+exit $?

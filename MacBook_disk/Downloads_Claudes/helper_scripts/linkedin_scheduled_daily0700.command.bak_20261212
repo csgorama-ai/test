@@ -1,0 +1,11 @@
+#!/bin/zsh
+# Started by launchd via Terminal (background jobs cannot read ~/Downloads; Terminal can).
+# Waits (up to 90 min) while the morning Instagram campaign runs - one automation at a time.
+for i in $(seq 1 90); do
+  pgrep -f 'scheduled_instagram.sh|college_suite' >/dev/null || break
+  [ $((i % 15)) -eq 1 ] && echo "$(date '+%H:%M') waiting for the Instagram run..." >> "/Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/logs/launchd_daily0700.out.log"
+  sleep 60
+done
+cd "/Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79" || exit 1
+/bin/zsh "/Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/src/run_double_prove_cycles.sh" >> "/Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/logs/launchd_daily0700.out.log" 2>> "/Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/logs/launchd_daily0700.err.log"
+exit $?

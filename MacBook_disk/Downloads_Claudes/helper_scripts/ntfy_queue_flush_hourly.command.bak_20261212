@@ -1,0 +1,5 @@
+#!/bin/zsh
+# Hourly: send queued conclusion messages as ONE ntfy once the 30-min window is free (shared/ntfy_gate.py).
+export PATH="/Library/Frameworks/Python.framework/Versions/3.13/bin:/usr/bin:/bin"
+python3 /Volumes/Seagate/Claudes/shared/ntfy_gate.py >> /Volumes/Seagate/Launchers/logs/ntfy_queue_flush.log 2>&1
+exit $?

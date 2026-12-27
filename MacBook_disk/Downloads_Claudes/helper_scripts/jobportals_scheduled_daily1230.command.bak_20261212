@@ -1,0 +1,5 @@
+#!/bin/zsh
+# Started by launchd via Terminal (Terminal has access to the Seagate disk; background jobs do not).
+# Job portals (NaukriGulf, Hiredly, Bayt): 20 min hard stop in total.
+/bin/zsh /Volumes/Seagate/Launchers/scheduled_portals.sh 20
+exit $?

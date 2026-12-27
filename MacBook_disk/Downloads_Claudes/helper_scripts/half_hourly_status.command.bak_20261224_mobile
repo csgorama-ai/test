@@ -1,0 +1,20 @@
+#!/bin/zsh
+# Started by launchd via Terminal every hour (at :00) (Terminal has access to the Seagate disk).
+# Sends a status summary to ntfy, then closes its own Terminal window so runs do not pile up windows.
+LOG=/Volumes/Seagate/Launchers/logs/half_hourly_status.log
+mkdir -p /Volumes/Seagate/Launchers/logs 2>/dev/null
+echo "================ $(date '+%Y-%m-%d %H:%M:%S') half-hourly status" >> "$LOG" 2>/dev/null
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 /Volumes/Seagate/Launchers/half_hourly_status.py < /dev/null >> "$LOG" 2>&1
+rc=$?
+MYTTY="$(tty)"
+osascript >/dev/null 2>&1 <<APPLESCRIPT &
+delay 1
+tell application "Terminal"
+  repeat with w in windows
+    repeat with t in tabs of w
+      if tty of t is "$MYTTY" then close w
+    end repeat
+  end repeat
+end tell
+APPLESCRIPT
+exit $rc
