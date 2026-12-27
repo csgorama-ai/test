@@ -1,0 +1,58 @@
+=== role_scrape started 2026-11-25T16:10:31.022683 ===
+[log] writing to /Users/sandeepjain/Downloads/Claudes/gmail_jainsandeep729/roles/data/logs/role_scrape_20261125_161031.log
+
+============================================================
+ANNOUNCEMENT: Role search is now cycle-based.
+  Each cycle has its own keywords in role_search_queries.json.
+  Default: one cycle per run, then rotate to the next.
+  Use --all-cycles for every enabled cycle, or --cycle <id>.
+============================================================
+
+Mode: FULL
+Date filter: OFF
+Engines: brave, yahoo, yandex
+Query file: role_search_queries.json
+Enabled cycles total: 3
+This run:
+  • [programme_manager] Programme Manager — keywords=['programme manager']
+      - site:linkedin.com/posts "programme manager" hiring
+[ntfy] ok: Started: Role hiring search
+
+######## CYCLE [programme_manager] Programme Manager ########
+
+=== Q1/1 [programme_manager::t0::programme_manager] ===
+  site:linkedin.com/posts "programme manager" hiring
+
+============================================================
+CAPTCHA on brave.
+  Checkbox: click it in Chrome, wait for results, then Enter.
+  Hard/puzzle: type s then Enter to skip this engine.
+============================================================
+  [Enter]=continue after solve · [s]=skip engine >     [brave-direct] 0 linkedin posts
+  [cool-off] before yahoo: 33s
+    [yahoo-direct] 7 linkedin posts
+  [cool-off] before yandex: 45s
+
+============================================================
+CAPTCHA on yandex.
+  Checkbox: click it in Chrome, wait for results, then Enter.
+  Hard/puzzle: type s then Enter to skip this engine.
+============================================================
+  [Enter]=continue after solve · [s]=skip engine >     [yandex-direct] 0 linkedin posts
+
++--------------------+-------------------------+
+|              ROLE CYCLE SUMMARY              |
++--------------------+-------------------------+
+| Metric             | Value                   |
++--------------------+-------------------------+
+| Cycles run         | programme_manager       |
+| Queries run        | 1                       |
+| Matching hits kept | 5                       |
+| New this run       | 5                       |
+| Total on file      | 17                      |
+| Next cycle         | project_manager         |
+| Output             | role_scraped_posts.json |
++--------------------+-------------------------+
+  Next: enrich + send with --posts roles/data/role_scraped_posts.json
+
+[ntfy] ok: Done: Role hiring search (+5)

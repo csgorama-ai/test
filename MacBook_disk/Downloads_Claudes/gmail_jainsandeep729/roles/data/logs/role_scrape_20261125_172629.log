@@ -1,0 +1,33 @@
+=== role_scrape started 2026-11-25T17:26:29.174287 ===
+[log] writing to /Users/sandeepjain/Downloads/Claudes/gmail_jainsandeep729/roles/data/logs/role_scrape_20261125_172629.log
+
+============================================================
+ANNOUNCEMENT: Role search is now cycle-based.
+  Each cycle has its own keywords in role_search_queries.json.
+  Default: one cycle per run, then rotate to the next.
+  Use --all-cycles for every enabled cycle, or --cycle <id>.
+============================================================
+
+Mode: DRY-RUN
+Date filter: OFF
+SERP email filter: ON (snippet must show email — no LinkedIn open needed)
+Engines: google, brave, yahoo
+Query file: role_search_queries.json
+Enabled cycles total: 3
+This run:
+  • [program_manager] Program Manager — keywords=['Program Manager']
+      - site:linkedin.com/posts/ "Program Manager" ("hiring" OR "we are hiring" OR "urgent hiring") ("send CV" OR "send your CV" OR "email your CV" OR "share your resume" OR "send resume") "@"
+
++------------------+----------------------+
+|             ROLE CYCLE PLAN             |
++------------------+----------------------+
+| Metric           | Value                |
++------------------+----------------------+
+| Cycles this run  | 1                    |
+| Cycle ids        | program_manager      |
+| Queries total    | 1                    |
+| Next cycle index | 1                    |
+| Engines          | google, brave, yahoo |
++------------------+----------------------+
+  Edit roles/role_search_queries.json to add/reorder cycles. Default run = next cycle only; --all-cycles = every enabled cycle.
+

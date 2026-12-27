@@ -1,0 +1,26 @@
+{
+  "_readme": "Role + hiring only. Find posts via SERP, then enrich guest HTML for emails. (Google CV/@ variation: scrape_hiring_google_cv.py)",
+  "query_templates": [
+    "site:linkedin.com/posts \"{keyword}\" hiring"
+  ],
+  "cycles": [
+    {
+      "id": "program_manager",
+      "label": "Program Manager",
+      "enabled": true,
+      "keywords": ["program manager"]
+    },
+    {
+      "id": "programme_manager",
+      "label": "Programme Manager",
+      "enabled": true,
+      "keywords": ["programme manager"]
+    },
+    {
+      "id": "project_manager",
+      "label": "Project Manager",
+      "enabled": true,
+      "keywords": ["project manager"]
+    }
+  ]
+}

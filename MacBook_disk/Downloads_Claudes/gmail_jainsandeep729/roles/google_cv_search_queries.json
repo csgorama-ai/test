@@ -1,0 +1,26 @@
+{
+  "_readme": "Google-only CV/@ queries for scrape_hiring_google_cv.py. Emails often appear in the SERP snippet.",
+  "query_templates": [
+    "site:linkedin.com/posts/ \"{keyword}\" (\"hiring\" OR \"we are hiring\" OR \"urgent hiring\") (\"send CV\" OR \"send your CV\" OR \"email your CV\" OR \"share your resume\" OR \"send resume\") \"@\""
+  ],
+  "cycles": [
+    {
+      "id": "program_manager",
+      "label": "Program Manager",
+      "enabled": true,
+      "keywords": ["Program Manager"]
+    },
+    {
+      "id": "programme_manager",
+      "label": "Programme Manager",
+      "enabled": true,
+      "keywords": ["Programme Manager"]
+    },
+    {
+      "id": "project_manager",
+      "label": "Project Manager",
+      "enabled": true,
+      "keywords": ["Project Manager"]
+    }
+  ]
+}

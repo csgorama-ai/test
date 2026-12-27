@@ -1,0 +1,43 @@
+=== role_scrape started 2026-11-25T16:27:27.052425 ===
+[log] writing to /Users/sandeepjain/Downloads/Claudes/gmail_jainsandeep729/roles/data/logs/role_scrape_20261125_162727.log
+
+============================================================
+ANNOUNCEMENT: Role search is now cycle-based.
+  Each cycle has its own keywords in role_search_queries.json.
+  Default: one cycle per run, then rotate to the next.
+  Use --all-cycles for every enabled cycle, or --cycle <id>.
+============================================================
+
+Mode: FULL
+Date filter: OFF
+SERP email filter: ON (only keep hits with email in title/snippet)
+Engines: brave
+Query file: role_search_queries.json
+Enabled cycles total: 3
+This run:
+  • [project_manager] Project Manager — keywords=['project manager']
+      - site:linkedin.com/posts "project manager" hiring "@"
+[ntfy] ok: Started: Role hiring search
+
+######## CYCLE [project_manager] Project Manager ########
+
+=== Q1/1 [project_manager::t0::project_manager] ===
+  site:linkedin.com/posts "project manager" hiring "@"
+    [brave-direct] 0 linkedin posts
+
++--------------------+-------------------------+
+|              ROLE CYCLE SUMMARY              |
++--------------------+-------------------------+
+| Metric             | Value                   |
++--------------------+-------------------------+
+| Cycles run         | project_manager         |
+| Queries run        | 1                       |
+| Matching hits kept | 0                       |
+| New this run       | 0                       |
+| Total on file      | 17                      |
+| Next cycle         | program_manager         |
+| Output             | role_scraped_posts.json |
++--------------------+-------------------------+
+  Next: enrich + send with --posts roles/data/role_scraped_posts.json
+
+[ntfy] ok: Done: Role hiring search (+0)

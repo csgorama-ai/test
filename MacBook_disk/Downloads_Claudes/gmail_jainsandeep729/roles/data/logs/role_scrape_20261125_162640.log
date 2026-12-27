@@ -1,0 +1,20 @@
+=== role_scrape started 2026-11-25T16:26:40.424127 ===
+[log] writing to /Users/sandeepjain/Downloads/Claudes/gmail_jainsandeep729/roles/data/logs/role_scrape_20261125_162640.log
+
+============================================================
+ANNOUNCEMENT: Role search is now cycle-based.
+  Each cycle has its own keywords in role_search_queries.json.
+  Default: one cycle per run, then rotate to the next.
+  Use --all-cycles for every enabled cycle, or --cycle <id>.
+============================================================
+
+Mode: DRY-RUN
+Date filter: OFF
+Traceback (most recent call last):
+  File "/Users/sandeepjain/Downloads/Claudes/gmail_jainsandeep729/roles/scrape_hiring_by_role.py", line 508, in <module>
+    main()
+    ~~~~^^
+  File "/Users/sandeepjain/Downloads/Claudes/gmail_jainsandeep729/roles/scrape_hiring_by_role.py", line 319, in main
+    if args.keep_without_email
+       ^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Namespace' object has no attribute 'keep_without_email'

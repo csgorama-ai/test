@@ -1,0 +1,33 @@
+=== role_scrape started 2026-11-25T16:03:57.609303 ===
+[log] writing to /Users/sandeepjain/Downloads/Claudes/gmail_jainsandeep729/roles/data/logs/role_scrape_20261125_160357.log
+
+============================================================
+ANNOUNCEMENT: Role search is now cycle-based.
+  Each cycle has its own keywords in role_search_queries.json.
+  Default: one cycle per run, then rotate to the next.
+  Use --all-cycles for every enabled cycle, or --cycle <id>.
+============================================================
+
+Mode: FULL
+Date filter: OFF
+Engines: google, brave, yahoo, yandex, bing, duckduckgo
+Query file: role_search_queries.json
+Enabled cycles total: 3
+This run:
+  • [programme_manager] Programme Manager — keywords=['programme manager']
+      - site:linkedin.com/posts "programme manager" hiring
+[ntfy] ok: Started: Role hiring search
+
+######## CYCLE [programme_manager] Programme Manager ########
+
+=== Q1/1 [programme_manager::t0::programme_manager] ===
+  site:linkedin.com/posts "programme manager" hiring
+
+============================================================
+CAPTCHA on google.
+  If it is a simple checkbox: click it in Chrome, wait for
+  results to load, then press Enter here.
+  If it is a hard/puzzle captcha (e.g. DuckDuckGo): type s
+  then Enter to skip this engine.
+============================================================
+  [Enter]=continue after solve · [s]=skip engine > 
