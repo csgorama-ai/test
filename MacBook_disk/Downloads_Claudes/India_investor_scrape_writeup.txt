@@ -1,0 +1,106 @@
+India investor scrape — write-up for the ThinkPad
+================================================
+
+Paste this into Cursor on the Lenovo ThinkPad. The Claudes folder is already copied there.
+
+Goal
+----
+Scrape public contact emails for Indian venture capital firms, micro-VCs, angel networks, and angel investors. Save only emails that appear on a published page. Do not invent or guess addresses.
+
+Separate category
+-----------------
+This is not part of colleges or employers. Do not connect it to those databases.
+
+- Do not open or write europe_company_scrape/India/data/companies_india.db.
+- Do not open Naukri, Nasscom, faculty, or hire_interns_sent.db.
+- Do not add this database to elasticmail/India/employers/mail_config.json.
+- Do not import college or employer send scripts.
+- Do not change europe_company_scrape, the India employer scrape, or any college scraper.
+
+New folder and new database only:
+
+  elasticmail/investor_scrape/India/
+    scrape.py
+    config.json
+    cities.json
+    data/investors_india.db
+
+Reuse the existing scraper, not its data
+-----------------------------------------
+The engine already does search, resume, website crawl, and email extraction.
+
+- Runner to copy: elasticmail/europe_company_scrape/Germany/scrape.py
+  Change the description to India investors.
+  Keep --config, --workers, --init-only, --status.
+- Engine: elasticmail/europe_company_scrape/shared/scrape_engine.py
+  Function: run_scrape
+- Database helpers: elasticmail/europe_company_scrape/shared/db.py
+- Search: Jobs/multi_search.py
+- Email crawl: elasticmail/europe_company_scrape/shared/email_crawl.py
+
+scrape.py must put europe_company_scrape on sys.path before importing shared.scrape_engine.
+From elasticmail/investor_scrape/India/scrape.py, that directory is parents[2] / "europe_company_scrape".
+
+The engine creates search_queries, companies, and emails in whatever database path config.json sets. Point that path at data/investors_india.db. The word "companies" in the schema means "organisation row". For this scrape, each row is a fund, network, or investor, not an employer.
+
+Config
+------
+Model it on europe_company_scrape/India/config.json, with these differences:
+
+- country: India
+- database.path: data/investors_india.db
+- cities_file: cities.json
+  Copy the city names from europe_company_scrape/India/cities.json.
+- workers: 2
+- caffeinate: true
+  On Windows the engine already does nothing with this.
+- Search engines: seznam, brave, mojeek.
+  Do not use Google, Bing, or DuckDuckGo.
+  Pass the engines list in config.
+  multi_search.py already paces them and pauses an engine after it returns "too many requests".
+- max_pages: 2
+- results_per_page: 10
+- pause_between_queries_seconds: [5, 10]
+- Crawl: max_pages_per_site 2, timeout_seconds 12
+
+Queries
+-------
+Seed two kinds.
+
+List queries (kind "list") find a directory page, then open the fund and investor sites linked from it. Use national queries such as:
+
+- list of venture capital firms in India
+- list of micro VC firms in India
+- list of Indian angel networks
+- list of angel investors in India
+- Indian seed funds list
+- India startup venture capital directory
+
+Search queries (kind "search") are city by type, for a site that is the fund itself:
+
+- venture capital firms in {city} India
+- micro VC firms in {city} India
+- angel network in {city} India
+- angel investors in {city} India
+- seed funds in {city} India
+
+run_scrape already turns list_queries into kind "list", and query_template plus cities and industries into kind "search". Set industries to those five types and query_template to "{industry} in {city} India".
+
+Contact rules
+-------------
+- Keep an email only when it is printed on the fund's, network's, or investor's own site (home, contact, team, or about).
+- Skip LinkedIn, Crunchbase, Tracxn, Wellfound, AngelList, PitchBook, and news articles as the place the email is stored. A news or directory page may be used only to discover the organisation's own website.
+- Do not guess personal emails from a person's name.
+- Skip noreply, example.com, image filenames, and other junk. email_crawl.py already drops those when email_intelligence is missing.
+
+Run on the ThinkPad
+-------------------
+The Mac .venv does not run on Windows. Install Python there and install requests, beautifulsoup4, and ddgs.
+
+From elasticmail/investor_scrape/India:
+
+  python scrape.py --init-only
+  python scrape.py --status
+  python scrape.py --workers 2
+
+--init-only only fills the queue. Running it again resumes: pending queries continue, and queries left in "running" go back to pending. Stop and start freely. Two workers is enough. This job waits on search engines, so a faster processor does not speed it up.
