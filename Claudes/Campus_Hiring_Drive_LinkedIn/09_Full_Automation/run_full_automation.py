@@ -131,6 +131,32 @@ def public_ip() -> str:
         return "unknown"
 
 
+CSV_EMAIL_TO = "placementhub.support@gmail.com"                     # user 2026-12-26
+EMAIL_CONFIG = Path("/Volumes/Seagate/Claudes/ATS/email_config729.json")  # Gmail app password (jainsandeep729) - never printed
+
+
+def email_csv(path, caption: str) -> bool:
+    """2026-12-26 (user): also email the clean CSV to placementhub.support@gmail.com, from jainsandeep729@gmail.com
+    (its app password, until another Google app password is set up). Never raises."""
+    try:
+        import json as _j, smtplib
+        from email.message import EmailMessage
+        addr, pw = next(iter(_j.loads(EMAIL_CONFIG.read_text(encoding="utf-8"))["profiles"].items()))
+        msg = EmailMessage()
+        msg["From"], msg["To"] = addr, CSV_EMAIL_TO
+        msg["Subject"] = f"Campus hiring drive contacts - {date.today():%d %b %Y}"
+        msg.set_content(caption + "\n\nThe clean contacts CSV is attached (all runs merged, one row per person).\n"
+                        "Sent automatically by the Campus Script.")
+        msg.add_attachment(Path(path).read_bytes(), maintype="text", subtype="csv", filename=Path(path).name)
+        with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=60) as smtp:
+            smtp.login(addr, pw)
+            smtp.send_message(msg)
+        return True
+    except Exception as e:  # noqa: BLE001
+        print(f"   (CSV email failed: {type(e).__name__}: {str(e)[:120]})")
+        return False
+
+
 def send_csv_on_telegram(r: "Runner", started: float, results: list) -> None:
     """Mac (README_MAC 3a/3b, user 2026-12-21): after extraction run the cleanup step (Script 10,
     10_Clean_Contacts_CSV/clean_contacts.py: all runs merged, Record Type, Email 1-2, Phone 1-3, Phone Status,
@@ -168,6 +194,11 @@ def send_csv_on_telegram(r: "Runner", started: float, results: list) -> None:
     caption += f" Public IP of this run: {public_ip()}."              # user 2026-12-25
     ok = telegram_document(str(cc.OUT), "❗ IMPORTANT\n" + caption, "text/csv")   # user 2026-12-24
     r.say(f"Telegram: {'sent' if ok else 'FAILED to send'} {cc.OUT.name} ({len(main_rows)} contacts, {new} new)")
+    sent = email_csv(cc.OUT, caption)                                  # 2026-12-26 user: CSV by email too
+    r.say(f"Email: {'sent' if sent else 'FAILED'} {cc.OUT.name} to {CSV_EMAIL_TO}")
+    if not sent:
+        _telegram("Campus hiring drive: CSV email FAILED", f"The CSV could not be emailed to {CSV_EMAIL_TO} (it was sent on Telegram).\n"
+                  "ACTION - check the Gmail app password (ATS/email_config729.json)")
 
 
 def notify_failure(body: str) -> None:

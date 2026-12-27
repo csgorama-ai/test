@@ -48,7 +48,7 @@ c7.STATE_FILE = HERE / "run_state.json"     # own progress file; Script 07's att
 c7.LOG_DIR = HERE / "logs"
 log = c7.log
 
-QUERY_GAP = (20, 45)            # seconds between queries (random)
+QUERY_GAP = (60, 120)           # seconds between queries (random); 2026-12-26 user: 1-2 min (was 20-45 s)
 RESULT_WAIT = 90                # seconds for a results page to appear
 CAPTCHA_WAIT = 20               # Mac: short (README_MAC: never hang on a block); then the run stops Google
 AUTOSAVE_WAIT = 40              # seconds for SingleFile auto-save before this script saves the page itself
@@ -335,24 +335,13 @@ class Searcher:
         if kind == "results":
             self.keep_results(item, info)
             return
+        # 2026-12-26 (user): no reload and no second load of the same search - fewer Google page loads per search.
         if kind == "soft_block":
-            log("   'no results' page - one reload in 5 s")
-            time.sleep(5)
-            self.driver.refresh()
-            kind, info = self.wait_page()
-            if kind == "results":
-                self.keep_results(item, info)
-                return
-        if kind == "soft_block":
-            log("   still 'no results' - checking with a control search")
+            log("   'no results' page - checking with a control search")
+            time.sleep(random.uniform(6, 15))          # human pace before the next page load
             if self.control_has_results():
-                self.load(item.url)
-                kind, info = self.wait_page()
-                if kind == "results":
-                    self.keep_results(item, info)
-                else:
-                    self.state.set(item.key, "empty")
-                    log("   control search works, so this search is genuinely empty")
+                self.state.set(item.key, "empty")
+                log("   control search works, so this search is genuinely empty")
                 return
         self.state.set(item.key, "blocked")
         self.blocks += 1
