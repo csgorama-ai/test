@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AssociatedBundleIdentifiers</key>
+	<string>com.grammarly.ProjectLlama</string>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>GD_AGENT_LABEL</key>
+		<string>com.grammarly.ProjectLlama.Shepherd</string>
+		<key>GD_AGENT_PLIST_PATH</key>
+		<string>/Users/sandeepjain/Library/LaunchAgents/com.grammarly.ProjectLlama.Shepherd.plist</string>
+		<key>GD_BUNDLE_ID</key>
+		<string>com.grammarly.ProjectLlama</string>
+		<key>GD_BUNDLE_NAME</key>
+		<string>Grammarly Desktop</string>
+		<key>GD_EXECUTABLE_NAME</key>
+		<string>Grammarly Desktop</string>
+	</dict>
+	<key>KeepAlive</key>
+	<true/>
+	<key>Label</key>
+	<string>com.grammarly.ProjectLlama.Shepherd</string>
+	<key>MachServices</key>
+	<dict>
+		<key>com.grammarly.nativemessaging.discovery</key>
+		<true/>
+	</dict>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/Applications/Grammarly Desktop.app/Contents/Library/LaunchAgents/Grammarly Desktop Helper.app/Contents/MacOS/Grammarly Desktop Helper</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+</dict>
+</plist>

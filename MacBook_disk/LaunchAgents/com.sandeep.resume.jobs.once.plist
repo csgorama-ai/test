@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.sandeep.resume.jobs.once</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/bin/zsh</string>
+		<string>/Volumes/Seagate/Launchers/resume_job_schedules.sh</string>
+	</array>
+	<key>StandardErrorPath</key>
+	<string>/Volumes/Seagate/Launchers/logs/resume_job_schedules.log</string>
+	<key>StandardOutPath</key>
+	<string>/Volumes/Seagate/Launchers/logs/resume_job_schedules.log</string>
+	<key>StartCalendarInterval</key>
+	<dict>
+		<key>Day</key>
+		<integer>20</integer>
+		<key>Hour</key>
+		<integer>0</integer>
+		<key>Minute</key>
+		<integer>5</integer>
+		<key>Month</key>
+		<integer>12</integer>
+	</dict>
+</dict>
+</plist>

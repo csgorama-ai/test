@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.sandeep.keepawake.onac</string>
+	<key>ProgramArguments</key>
+	<array>
+		<!-- -s: prevent system sleep while on AC power (no effect on battery); -i: no idle sleep -->
+		<string>/usr/bin/caffeinate</string>
+		<string>-s</string>
+		<string>-i</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>KeepAlive</key>
+	<true/>
+</dict>
+</plist>
