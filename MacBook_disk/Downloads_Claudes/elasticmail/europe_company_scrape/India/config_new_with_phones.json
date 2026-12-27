@@ -1,0 +1,81 @@
+{
+  "country": "India",
+  "country_code": "IN",
+  "hq_country": "India",
+  "database": {
+    "path": "data/companies_india.db"
+  },
+  "cities_file": "cities.json",
+  "industries_file": "../shared/startup_sectors.json",
+  "query_template": [
+    "{industry} startups in {city} India",
+    "{industry} SME companies in {city} India"
+  ],
+  "national_query_templates": [
+    "{industry} startups in India",
+    "{industry} SME companies India",
+    "Indian {industry} startups directory",
+    "list of {industry} companies in India"
+  ],
+  "list_queries": [
+    "list of startups in India",
+    "Indian startups directory",
+    "Indian SME tech companies list",
+    "Indian SaaS startups list",
+    "Indian edtech companies list",
+    "Indian fintech startups list",
+    "Indian AI startups list",
+    "NASSCOM startups list India",
+    "Indian startup accelerator portfolio companies",
+    "Indian startup incubator companies",
+    "list of hiring companies in India for interns",
+    "Indian companies hiring interns directory"
+  ],
+  "search": {
+    "engines": [
+      "bing",
+      "yandex",
+      "brave_api",
+      "seznam",
+      "brave",
+      "mojeek"
+    ],
+    "fixed_engine_order": true,
+    "max_pages": 3,
+    "results_per_page": 10,
+    "region": "in-en",
+    "local_tld": ".in",
+    "append_site_tld": false,
+    "filter_local_tld": false,
+    "keep_generic_tlds": true,
+    "list_page_keywords": [
+      "india",
+      "indian",
+      "bharat"
+    ],
+    "pause_between_pages_seconds": [
+      1.5,
+      3.0
+    ],
+    "pause_between_queries_seconds": [
+      15.0,
+      30.0
+    ],
+    "blocked_cooldown_seconds": [
+      240,
+      420
+    ]
+  },
+  "crawl": {
+    "max_pages_per_site": 3,
+    "timeout_seconds": 12,
+    "skip_known_domains": true,
+    "collect_phones": true,
+    "max_phone_pages": 4,
+    "max_phones_per_company": 10,
+    "max_companies_per_list": 150
+  },
+  "workers": 1,
+  "progress_every": 1000,
+  "caffeinate": true
+}

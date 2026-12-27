@@ -1,0 +1,11 @@
+LinkedIn leadership finder for USA / European employer company DBs.
+
+For each company in europe_company_scrape/<Country>/data/companies_*.db,
+run a browser-style search:
+
+  site:linkedin.com/in/ "Company Name" ("CEO" OR "Managing Director" OR ...)
+
+Parse people from LinkedIn profile hits, then guess work emails in four
+formats (same as linkedin_international/email_guess.py) into four columns.
+
+Does not send email. Output: data/leadership.db (+ optional CSV export).

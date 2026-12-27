@@ -1,0 +1,8 @@
+Campaign: email Bangladesh employers to hire interns from InternSafari.
+Sources (Bangladesh only):
+  - Bangladesh (Companies): CRM/databases/companies/bangladesh/companies_bangladesh.db
+  - Bangladesh (Startups): CRM/databases/companies/bangladesh/startups_bangladesh.db
+Flow: verify 1000 -> send Valid, until cycle cap (100 / 1000 / 10000)
+Launchers: Run_Hire_Interns_BD_Batch_100.command, _1000, _10000
+Tracking: hire_interns_bangladesh_sent.db (local)
+Set campaign.calendar_link in mail_config.json before live sends.

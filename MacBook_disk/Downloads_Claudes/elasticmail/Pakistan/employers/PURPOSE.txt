@@ -1,0 +1,6 @@
+Campaign: email Pakistan employers to hire interns from InternSafari.
+Sources:
+  - Pakistan (Companies): /Users/sandeepjain/Downloads/Claudes/CRM/databases/companies/pakistan/companies_pakistan.db
+  - Pakistan (Startups): /Users/sandeepjain/Downloads/Claudes/CRM/databases/companies/pakistan/startups_pakistan.db
+Flow: verify 1000 -> send Valid, until cycle cap
+Launchers: Run_Hire_Interns_Batch_100/1000/10000.command

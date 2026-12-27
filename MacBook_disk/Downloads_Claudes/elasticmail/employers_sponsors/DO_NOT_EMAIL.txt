@@ -1,0 +1,25 @@
+# Shared never-mail list for ALL job campaigns (any country, incl. India):
+#   elasticmail GCC senders (US H1B, UK, international, country GCC, India GCC),
+#   Jobs/GovData_* Brevo senders, LinkedIn CV senders (CVL), StaffingUSA.
+#
+# DB:    ../shared_do_not_email.db   table: do_not_email
+# Flag:  exclude_always = 1  -> responded / had a discussion; never emailed again,
+#                               even after a 'sent' reset or a new campaign version.
+#        exclude_always = 0  -> temporary blocks (already_sent_gcc, prefilter_invalid).
+#
+# Master responder list: gcc_mailer_emails.txt (this folder)
+#   ~/Downloads/gcc_mailer_emails.txt is also merged automatically at each send.
+#
+# Refresh now:        python3 ../do_not_email.py
+# Counts:             python3 ../do_not_email.py --stats
+# Check one address:  python3 ../do_not_email.py --check someone@company.com
+# Re-run a country:   python3 ../do_not_email.py --clear-already-sent --source united_kingdom
+#                     (removes only already_sent_gcc blocks; responders stay excluded)
+#
+# Company blocks (whole domain + subdomains, all job campaigns):
+#   table: do_not_email_domains   (uniqueschools.ie, keba.com, isg.com)
+#   Block:    python3 ../do_not_email.py --block-domain uniqueschools.ie
+#   Unblock:  python3 ../do_not_email.py --unblock-domain uniqueschools.ie
+#
+# Person-name exclusions for LinkedIn campaigns stay in
+#   Jobs/CVL-ScraperLinkedIn_SendMails/data/csv/exclusion_list.csv

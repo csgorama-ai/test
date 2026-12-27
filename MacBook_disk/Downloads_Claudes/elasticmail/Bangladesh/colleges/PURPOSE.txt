@@ -1,0 +1,6 @@
+Campaign: email Bangladesh colleges about InternSafari.
+DB: CRM/databases/colleges/bangladesh/colleges_bangladesh.db (one email per college)
+Flow: verify 1000 -> send Valid, until cycle cap (100 / 1000 / 10000)
+Launchers: Run_Colleges_BD_Batch_100.command, _1000, _10000
+Tracking: email_sent table inside the college DB
+Set campaign.calendar_link in mail_config.json before live sends.

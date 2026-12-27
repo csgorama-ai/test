@@ -1,0 +1,10 @@
+---
+description: Test emails and Elastic Email send path for Internsafar/PlacementHub
+alwaysApply: true
+---
+
+# Mail testing
+
+- Default **test inbox** for campaign `--test-to` / sample sends: `csgorama@gmail.com` (two a's). Do not use personal Gmail for routine tests unless asked.
+- Progress notes to Sandeep stay at `jainsandeep729@gmail.com` when that loop is armed.
+- College/employer campaign sends use **Elastic Email** API (`send_via_api` → `https://api.elasticemail.com/v4/emails/transactional`) via each folder’s `send_emails.py` and `mail_config.json`. Do not switch to another ESP unless asked.

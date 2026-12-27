@@ -1,0 +1,8 @@
+Campaign: India GCC / delivery capability outreach to France employers.
+Same stack as Poland / Gulf / international (verify-then-send, GCC template).
+Source: /Users/sandeepjain/Downloads/Claudes/elasticmail/europe_company_scrape/France/data/companies_france.db
+HQ placeholder: {{hq_country}} = France
+Multi-email per company OK; role locals not pre-filtered (Elastic verify gates).
+Tracking: france_gcc_sent.db
+Launcher: Run_France_Employers_Full.command
+List: python3 send_emails.py --list-sources

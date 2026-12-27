@@ -1,0 +1,510 @@
+========================================================================
+ Europe RE-SCRAPE (DuckDuckGo only, country region, requeue on block)
+ Started  : 2026-09-28 03:41:23 UTC
+ Countries: Denmark, Belgium, Finland, Germany, France, Spain, Ireland, Netherlands, Italy, Portugal, Hungary, Romania
+========================================================================
+[Preflight] 'software companies in Denmark site:.dk': 10 results, 10 on .dk
+
+[2026-09-28 03:41:24 UTC] START Denmark | re-queued this time: 0 | region=dk-da local=.dk
+======================================================================
+[2026-09-28 09:11:24] Europe scrape — Denmark
+[2026-09-28 09:11:24] Cities=20 industries=200 queries=4000 (newly seeded=0)
+[2026-09-28 09:11:24] DB=/Users/sandeepjain/Downloads/Claudes/elasticmail/europe_company_scrape/Denmark/data/companies_denmark.db
+[2026-09-28 09:11:24] Queue: {'done': 3200, 'pending': 800}
+[2026-09-28 09:11:24] Workers=1 | DDG pages=5 x 10
+======================================================================
+[2026-09-28 09:11:24] macOS caffeinate active (lid can stay closed on AC power)
+[2026-09-28 09:11:24] [Q1] START  Software Development companies in Copenhagen Denmark site:.dk
+[2026-09-28 09:11:25] [Q1] [DDG] ddgs empty — retrying once in 10s
+[2026-09-28 09:11:36] [Q1] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 09:11:40] [Q1] [DDG] fallback auto returned 7 results
+[2026-09-28 09:11:40] [Q1] SERP   7 URLs (target up to 50) | local .dk: 7
+[2026-09-28 09:11:43] [Q1] SITE   'TDB Group | Custom software engineering ' | https://tdb-group.dk/en-dk/ | emails=1 new_rows=1
+[2026-09-28 09:11:48] [Q1] SITE   'Custom Software Development in Copenhage' | https://www.twincurrent.dk/services/skraeddersyet-softwareud | emails=4 new_rows=4
+[2026-09-28 09:11:53] [Q1] SITE   'Copenhagen Fintech | Nordic Fintech Inno' | https://www.copenhagenfintech.dk/ | emails=1 new_rows=1
+[2026-09-28 09:12:05] [Q1] SITE   'IT Developers Denmark' | https://itdevelopers.dk/ | emails=1 new_rows=1
+[2026-09-28 09:12:23] [Q1] DONE   results=7 companies+=7 emails+=7
+[2026-09-28 09:12:23] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 09:12:28] [Q2] [DDG] ddgs empty — retrying once in 13s
+[2026-09-28 09:12:46] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 09:12:56] [Q2] BLOCKED search error — requeued, cooling down 328s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 09:18:24] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 09:18:29] [Q2] [DDG] ddgs empty — retrying once in 8s
+[2026-09-28 09:18:42] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 09:18:52] [Q2] BLOCKED search error — requeued, cooling down 314s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 09:24:06] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 09:24:11] [Q2] [DDG] ddgs empty — retrying once in 13s
+[2026-09-28 09:24:29] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 09:24:39] [Q2] BLOCKED search error — requeued, cooling down 253s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 09:28:52] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 09:28:57] [Q2] [DDG] ddgs empty — retrying once in 14s
+[2026-09-28 09:29:17] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 09:29:27] [Q2] BLOCKED search error — requeued, cooling down 270s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 09:33:56] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 09:34:01] [Q2] [DDG] ddgs empty — retrying once in 9s
+[2026-09-28 09:34:15] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 09:34:25] [Q2] BLOCKED search error — requeued, cooling down 319s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 09:39:44] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 09:39:49] [Q2] [DDG] ddgs empty — retrying once in 11s
+[2026-09-28 09:40:05] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 09:40:15] [Q2] BLOCKED search error — requeued, cooling down 303s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 09:45:18] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 09:45:23] [Q2] [DDG] ddgs empty — retrying once in 14s
+[2026-09-28 09:45:42] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 09:45:52] [Q2] BLOCKED search error — requeued, cooling down 375s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 09:52:07] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 09:52:12] [Q2] [DDG] ddgs empty — retrying once in 9s
+[2026-09-28 09:52:26] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 09:52:41] [Q2] BLOCKED search error — requeued, cooling down 312s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 09:57:52] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 09:57:57] [Q2] [DDG] ddgs empty — retrying once in 11s
+[2026-09-28 09:58:14] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 09:58:24] [Q2] BLOCKED search error — requeued, cooling down 333s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 10:03:57] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 10:04:02] [Q2] [DDG] ddgs empty — retrying once in 9s
+[2026-09-28 10:04:16] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 10:04:26] [Q2] BLOCKED search error — requeued, cooling down 284s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 10:09:10] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 10:09:15] [Q2] [DDG] ddgs empty — retrying once in 12s
+[2026-09-28 10:09:32] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 10:09:42] [Q2] BLOCKED search error — requeued, cooling down 378s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 10:16:00] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 10:16:05] [Q2] [DDG] ddgs empty — retrying once in 13s
+[2026-09-28 10:16:23] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 10:16:33] [Q2] BLOCKED search error — requeued, cooling down 356s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 10:22:29] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 10:22:34] [Q2] [DDG] ddgs empty — retrying once in 13s
+[2026-09-28 10:22:52] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 10:23:02] [Q2] BLOCKED search error — requeued, cooling down 268s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 10:27:30] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 10:27:35] [Q2] [DDG] ddgs empty — retrying once in 13s
+[2026-09-28 10:27:54] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 10:28:04] [Q2] BLOCKED search error — requeued, cooling down 391s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 10:34:35] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 10:34:40] [Q2] [DDG] ddgs empty — retrying once in 8s
+[2026-09-28 10:34:53] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 10:35:03] [Q2] BLOCKED search error — requeued, cooling down 348s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 10:40:51] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 10:40:56] [Q2] [DDG] ddgs empty — retrying once in 13s
+[2026-09-28 10:41:14] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 10:41:24] [Q2] BLOCKED search error — requeued, cooling down 295s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 10:46:19] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 10:46:24] [Q2] [DDG] ddgs empty — retrying once in 15s
+[2026-09-28 10:46:44] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 10:46:54] [Q2] BLOCKED search error — requeued, cooling down 353s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 10:52:47] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 10:52:52] [Q2] [DDG] ddgs empty — retrying once in 10s
+[2026-09-28 10:53:07] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 10:53:17] [Q2] BLOCKED search error — requeued, cooling down 273s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 10:57:50] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 10:57:55] [Q2] [DDG] ddgs empty — retrying once in 13s
+[2026-09-28 10:58:13] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 10:58:23] [Q2] BLOCKED search error — requeued, cooling down 394s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 11:04:57] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 11:05:02] [Q2] [DDG] ddgs empty — retrying once in 10s
+[2026-09-28 11:05:17] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 11:05:27] [Q2] BLOCKED search error — requeued, cooling down 409s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 11:12:15] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 11:12:21] [Q2] [DDG] ddgs empty — retrying once in 13s
+[2026-09-28 11:12:38] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 11:12:48] [Q2] BLOCKED search error — requeued, cooling down 260s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 11:17:08] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 11:17:13] [Q2] [DDG] ddgs empty — retrying once in 13s
+[2026-09-28 11:17:31] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 11:17:41] [Q2] BLOCKED search error — requeued, cooling down 336s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 11:23:17] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 11:23:22] [Q2] [DDG] ddgs empty — retrying once in 10s
+[2026-09-28 11:23:37] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 11:23:47] [Q2] BLOCKED search error — requeued, cooling down 250s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 11:27:57] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 11:28:02] [Q2] [DDG] ddgs empty — retrying once in 9s
+[2026-09-28 11:28:17] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 11:28:27] [Q2] BLOCKED search error — requeued, cooling down 343s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 11:34:10] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 11:34:15] [Q2] [DDG] ddgs empty — retrying once in 11s
+[2026-09-28 11:34:31] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 11:34:41] [Q2] BLOCKED search error — requeued, cooling down 362s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 11:40:43] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 11:40:48] [Q2] [DDG] ddgs empty — retrying once in 10s
+[2026-09-28 11:41:04] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 11:41:14] [Q2] BLOCKED search error — requeued, cooling down 373s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 11:47:26] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 11:47:31] [Q2] [DDG] ddgs empty — retrying once in 9s
+[2026-09-28 11:47:46] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 11:47:56] [Q2] BLOCKED search error — requeued, cooling down 304s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 11:53:00] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 11:53:05] [Q2] [DDG] ddgs empty — retrying once in 10s
+[2026-09-28 11:53:20] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 11:53:30] [Q2] BLOCKED search error — requeued, cooling down 263s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 11:57:53] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 11:57:58] [Q2] [DDG] ddgs empty — retrying once in 9s
+[2026-09-28 11:58:13] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 11:58:23] [Q2] BLOCKED search error — requeued, cooling down 253s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 12:02:36] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 12:02:41] [Q2] [DDG] ddgs empty — retrying once in 14s
+[2026-09-28 12:03:00] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 12:03:10] [Q2] BLOCKED search error — requeued, cooling down 332s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 12:08:42] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 12:08:47] [Q2] [DDG] ddgs empty — retrying once in 9s
+[2026-09-28 12:09:01] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 12:09:11] [Q2] BLOCKED search error — requeued, cooling down 263s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 12:13:35] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 12:13:40] [Q2] [DDG] ddgs empty — retrying once in 10s
+[2026-09-28 12:13:55] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 12:14:05] [Q2] BLOCKED search error — requeued, cooling down 250s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 12:18:15] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 12:18:20] [Q2] [DDG] ddgs empty — retrying once in 10s
+[2026-09-28 12:18:35] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 12:18:45] [Q2] BLOCKED search error — requeued, cooling down 408s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 12:25:33] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 12:25:38] [Q2] [DDG] ddgs empty — retrying once in 15s
+[2026-09-28 12:25:58] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 12:26:08] [Q2] BLOCKED search error — requeued, cooling down 296s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 12:31:04] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 12:31:09] [Q2] [DDG] ddgs empty — retrying once in 12s
+[2026-09-28 12:31:26] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 12:31:36] [Q2] BLOCKED search error — requeued, cooling down 394s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 12:38:09] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 12:38:14] [Q2] [DDG] ddgs empty — retrying once in 10s
+[2026-09-28 12:38:30] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 12:38:40] [Q2] BLOCKED search error — requeued, cooling down 304s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 12:43:44] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 12:43:49] [Q2] [DDG] ddgs empty — retrying once in 8s
+[2026-09-28 12:44:02] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 12:44:12] [Q2] BLOCKED search error — requeued, cooling down 327s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 12:49:40] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 12:49:45] [Q2] [DDG] ddgs empty — retrying once in 11s
+[2026-09-28 12:50:01] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 12:50:11] [Q2] BLOCKED search error — requeued, cooling down 379s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 12:56:30] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 12:56:35] [Q2] [DDG] ddgs empty — retrying once in 12s
+[2026-09-28 12:56:52] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 12:57:02] [Q2] BLOCKED search error — requeued, cooling down 328s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 13:02:30] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 13:02:35] [Q2] [DDG] ddgs empty — retrying once in 14s
+[2026-09-28 13:02:54] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 13:03:04] [Q2] BLOCKED search error — requeued, cooling down 327s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 13:08:30] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 13:08:35] [Q2] [DDG] ddgs empty — retrying once in 9s
+[2026-09-28 13:08:50] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 13:09:00] [Q2] BLOCKED search error — requeued, cooling down 320s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 13:14:20] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 13:14:25] [Q2] [DDG] ddgs empty — retrying once in 8s
+[2026-09-28 13:14:38] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 13:14:48] [Q2] BLOCKED search error — requeued, cooling down 368s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 13:20:56] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 13:21:01] [Q2] [DDG] ddgs empty — retrying once in 11s
+[2026-09-28 13:21:17] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 13:21:27] [Q2] BLOCKED search error — requeued, cooling down 288s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 13:26:16] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 13:26:21] [Q2] [DDG] ddgs empty — retrying once in 9s
+[2026-09-28 13:26:34] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 13:26:44] [Q2] BLOCKED search error — requeued, cooling down 283s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 13:31:27] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 13:31:32] [Q2] [DDG] ddgs empty — retrying once in 9s
+[2026-09-28 13:31:46] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 13:31:56] [Q2] BLOCKED search error — requeued, cooling down 246s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 13:36:02] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 13:36:07] [Q2] [DDG] ddgs empty — retrying once in 9s
+[2026-09-28 13:36:21] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 13:36:31] [Q2] BLOCKED search error — requeued, cooling down 403s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 13:43:15] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 13:43:20] [Q2] [DDG] ddgs empty — retrying once in 13s
+[2026-09-28 13:43:37] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 13:43:47] [Q2] BLOCKED search error — requeued, cooling down 322s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 13:49:10] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 13:49:15] [Q2] [DDG] ddgs empty — retrying once in 10s
+[2026-09-28 13:49:29] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 13:49:39] [Q2] BLOCKED search error — requeued, cooling down 245s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 13:53:44] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 13:53:49] [Q2] [DDG] ddgs empty — retrying once in 9s
+[2026-09-28 13:54:04] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 13:54:14] [Q2] BLOCKED search error — requeued, cooling down 337s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 13:59:51] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 13:59:56] [Q2] [DDG] ddgs empty — retrying once in 11s
+[2026-09-28 14:00:12] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 14:00:22] [Q2] BLOCKED search error — requeued, cooling down 321s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 14:05:42] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 14:05:47] [Q2] [DDG] ddgs empty — retrying once in 10s
+[2026-09-28 14:06:02] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 14:06:17] [Q2] BLOCKED search error — requeued, cooling down 293s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 14:11:10] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 14:11:15] [Q2] [DDG] ddgs empty — retrying once in 12s
+[2026-09-28 14:11:27] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 14:11:27] [Q2] BLOCKED search error — requeued, cooling down 398s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 14:18:05] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 14:18:10] [Q2] [DDG] ddgs empty — retrying once in 14s
+[2026-09-28 14:18:29] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 14:18:39] [Q2] BLOCKED search error — requeued, cooling down 255s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 14:22:54] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 14:22:59] [Q2] [DDG] ddgs empty — retrying once in 10s
+[2026-09-28 14:23:14] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 14:23:24] [Q2] BLOCKED search error — requeued, cooling down 274s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 14:27:58] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 14:28:03] [Q2] [DDG] ddgs empty — retrying once in 10s
+[2026-09-28 14:28:17] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 14:28:27] [Q2] BLOCKED search error — requeued, cooling down 273s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 14:33:00] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 14:33:05] [Q2] [DDG] ddgs empty — retrying once in 10s
+[2026-09-28 14:33:20] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 14:33:30] [Q2] BLOCKED search error — requeued, cooling down 394s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 14:40:05] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 14:40:10] [Q2] [DDG] ddgs empty — retrying once in 11s
+[2026-09-28 14:40:25] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 14:40:35] [Q2] BLOCKED search error — requeued, cooling down 316s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 14:45:52] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 14:45:57] [Q2] [DDG] ddgs empty — retrying once in 9s
+[2026-09-28 14:46:11] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 14:46:21] [Q2] BLOCKED search error — requeued, cooling down 297s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 14:51:18] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 14:51:23] [Q2] [DDG] ddgs empty — retrying once in 15s
+[2026-09-28 14:51:42] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 14:51:52] [Q2] BLOCKED search error — requeued, cooling down 259s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 14:56:11] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 14:56:16] [Q2] [DDG] ddgs empty — retrying once in 10s
+[2026-09-28 14:56:31] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 14:56:41] [Q2] BLOCKED search error — requeued, cooling down 284s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 15:01:25] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 15:01:30] [Q2] [DDG] ddgs empty — retrying once in 12s
+[2026-09-28 15:01:47] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 15:01:57] [Q2] BLOCKED search error — requeued, cooling down 383s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 15:08:21] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 15:08:26] [Q2] [DDG] ddgs empty — retrying once in 14s
+[2026-09-28 15:08:45] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 15:08:55] [Q2] BLOCKED search error — requeued, cooling down 411s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 15:15:46] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 15:15:51] [Q2] [DDG] ddgs empty — retrying once in 15s
+[2026-09-28 15:16:10] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 15:16:20] [Q2] BLOCKED search error — requeued, cooling down 313s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 15:21:34] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 15:21:39] [Q2] [DDG] ddgs empty — retrying once in 12s
+[2026-09-28 15:21:55] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 15:22:05] [Q2] BLOCKED search error — requeued, cooling down 312s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 15:27:17] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 15:27:22] [Q2] [DDG] ddgs empty — retrying once in 9s
+[2026-09-28 15:27:37] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 15:27:47] [Q2] BLOCKED search error — requeued, cooling down 269s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 15:32:15] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 15:32:20] [Q2] [DDG] ddgs empty — retrying once in 11s
+[2026-09-28 15:32:37] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 15:32:47] [Q2] BLOCKED search error — requeued, cooling down 342s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 15:38:29] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 15:38:34] [Q2] [DDG] ddgs empty — retrying once in 11s
+[2026-09-28 15:38:50] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 15:39:00] [Q2] BLOCKED search error — requeued, cooling down 256s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 15:43:16] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 15:43:21] [Q2] [DDG] ddgs empty — retrying once in 12s
+[2026-09-28 15:43:38] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 15:43:48] [Q2] BLOCKED search error — requeued, cooling down 415s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 15:50:42] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 15:50:47] [Q2] [DDG] ddgs empty — retrying once in 12s
+[2026-09-28 15:51:04] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 15:51:14] [Q2] BLOCKED search error — requeued, cooling down 360s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 15:57:14] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 15:57:19] [Q2] [DDG] ddgs empty — retrying once in 13s
+[2026-09-28 15:57:36] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 15:57:46] [Q2] BLOCKED search error — requeued, cooling down 262s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 16:02:08] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 16:02:13] [Q2] [DDG] ddgs empty — retrying once in 9s
+[2026-09-28 16:02:27] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 16:02:37] [Q2] BLOCKED search error — requeued, cooling down 318s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 16:07:55] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 16:08:00] [Q2] [DDG] ddgs empty — retrying once in 11s
+[2026-09-28 16:08:16] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 16:08:26] [Q2] BLOCKED search error — requeued, cooling down 299s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 16:13:24] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 16:13:29] [Q2] [DDG] ddgs empty — retrying once in 10s
+[2026-09-28 16:13:45] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 16:13:55] [Q2] BLOCKED search error — requeued, cooling down 291s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 16:18:46] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 16:18:51] [Q2] [DDG] ddgs empty — retrying once in 11s
+[2026-09-28 16:19:07] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 16:19:17] [Q2] BLOCKED search error — requeued, cooling down 391s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 16:25:48] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 16:25:53] [Q2] [DDG] ddgs empty — retrying once in 12s
+[2026-09-28 16:26:11] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 16:26:26] [Q2] BLOCKED search error — requeued, cooling down 244s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 16:30:29] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 16:30:34] [Q2] [DDG] ddgs empty — retrying once in 11s
+[2026-09-28 16:30:51] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 16:31:01] [Q2] BLOCKED search error — requeued, cooling down 406s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 16:37:46] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 16:37:51] [Q2] [DDG] ddgs empty — retrying once in 12s
+[2026-09-28 16:38:09] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 16:38:19] [Q2] BLOCKED search error — requeued, cooling down 357s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 16:44:15] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 16:44:20] [Q2] [DDG] ddgs empty — retrying once in 14s
+[2026-09-28 16:44:40] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 16:44:50] [Q2] BLOCKED search error — requeued, cooling down 411s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 16:51:40] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 16:51:45] [Q2] [DDG] ddgs empty — retrying once in 15s
+[2026-09-28 16:52:05] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 16:52:20] [Q2] BLOCKED search error — requeued, cooling down 394s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 16:58:55] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 16:59:00] [Q2] [DDG] ddgs empty — retrying once in 9s
+[2026-09-28 16:59:14] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 16:59:24] [Q2] BLOCKED search error — requeued, cooling down 306s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 17:04:30] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 17:04:35] [Q2] [DDG] ddgs empty — retrying once in 8s
+[2026-09-28 17:04:48] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 17:04:58] [Q2] BLOCKED search error — requeued, cooling down 359s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 17:10:58] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 17:11:03] [Q2] [DDG] ddgs empty — retrying once in 8s
+[2026-09-28 17:11:16] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 17:11:31] [Q2] BLOCKED search error — requeued, cooling down 377s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 17:17:48] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 17:17:53] [Q2] [DDG] ddgs empty — retrying once in 11s
+[2026-09-28 17:18:10] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 17:18:20] [Q2] BLOCKED search error — requeued, cooling down 362s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 17:24:22] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 17:24:27] [Q2] [DDG] ddgs empty — retrying once in 11s
+[2026-09-28 17:24:43] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 17:24:53] [Q2] BLOCKED search error — requeued, cooling down 265s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 17:29:18] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 17:29:23] [Q2] [DDG] ddgs empty — retrying once in 10s
+[2026-09-28 17:29:38] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 17:29:48] [Q2] BLOCKED search error — requeued, cooling down 413s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 17:36:41] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 17:36:46] [Q2] [DDG] ddgs empty — retrying once in 13s
+[2026-09-28 17:37:05] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 17:37:15] [Q2] BLOCKED search error — requeued, cooling down 285s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 17:42:00] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 17:42:05] [Q2] [DDG] ddgs empty — retrying once in 13s
+[2026-09-28 17:42:23] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 17:42:33] [Q2] BLOCKED search error — requeued, cooling down 373s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 17:48:46] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 17:48:51] [Q2] [DDG] ddgs empty — retrying once in 11s
+[2026-09-28 17:49:07] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 17:49:17] [Q2] BLOCKED search error — requeued, cooling down 330s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 17:54:48] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 17:54:53] [Q2] [DDG] ddgs empty — retrying once in 10s
+[2026-09-28 17:55:08] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 17:55:18] [Q2] BLOCKED search error — requeued, cooling down 392s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 18:01:50] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 18:01:55] [Q2] [DDG] ddgs empty — retrying once in 13s
+[2026-09-28 18:02:13] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 18:02:23] [Q2] BLOCKED search error — requeued, cooling down 412s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 18:09:15] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 18:09:20] [Q2] [DDG] ddgs empty — retrying once in 11s
+[2026-09-28 18:09:36] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 18:09:46] [Q2] BLOCKED search error — requeued, cooling down 302s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 18:14:49] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 18:14:54] [Q2] [DDG] ddgs empty — retrying once in 13s
+[2026-09-28 18:15:11] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 18:15:22] [Q2] BLOCKED search error — requeued, cooling down 274s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 18:19:55] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 18:20:00] [Q2] [DDG] ddgs empty — retrying once in 8s
+[2026-09-28 18:20:13] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 18:20:23] [Q2] BLOCKED search error — requeued, cooling down 373s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 18:26:36] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 18:26:41] [Q2] [DDG] ddgs empty — retrying once in 12s
+[2026-09-28 18:26:58] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 18:27:08] [Q2] BLOCKED search error — requeued, cooling down 414s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 18:34:02] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 18:34:07] [Q2] [DDG] ddgs empty — retrying once in 13s
+[2026-09-28 18:34:25] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 18:34:35] [Q2] BLOCKED search error — requeued, cooling down 359s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 18:40:34] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 18:40:39] [Q2] [DDG] ddgs empty — retrying once in 10s
+[2026-09-28 18:40:54] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 18:41:09] [Q2] BLOCKED search error — requeued, cooling down 330s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 18:46:39] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 18:46:44] [Q2] [DDG] ddgs empty — retrying once in 12s
+[2026-09-28 18:47:01] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 18:47:11] [Q2] BLOCKED search error — requeued, cooling down 289s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 18:52:00] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 18:52:05] [Q2] [DDG] ddgs empty — retrying once in 15s
+[2026-09-28 18:52:25] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 18:52:35] [Q2] BLOCKED search error — requeued, cooling down 327s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 18:58:01] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 18:58:06] [Q2] [DDG] ddgs empty — retrying once in 9s
+[2026-09-28 18:58:20] [Q2] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 18:58:30] [Q2] BLOCKED search error — requeued, cooling down 321s | TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out
+[2026-09-28 19:03:51] [Q2] START  SaaS companies in Copenhagen Denmark site:.dk
+[2026-09-28 19:03:52] [Q2] [DDG] ddgs package returned 10 results
+[2026-09-28 19:03:52] [Q2] SERP   10 URLs (target up to 50) | local .dk: 10
+[2026-09-28 19:03:56] [Q2] SITE   'Liste over alle SaaS i København - burea' | https://bureau.dk/saas/koebenhavn | emails=1 new_rows=1
+[2026-09-28 19:04:00] [Q2] SITE   'Top 50 SaaS forretninger (2024): Sådan p' | https://bonzer.dk/blog/top-50-saas-virksomheder-2024 | emails=7 new_rows=7
+[2026-09-28 19:04:05] [Q2] SITE   'Introducing Nordic SaaS: 26 companies in' | https://www.inderes.dk/en/analyst-comments/introducing-nordi | emails=3 new_rows=3
+[2026-09-28 19:04:15] [Q2] SITE   'Her er de 10 største danske SaaS-virksom' | https://markedsforing.dk/artikler/nyheder/her-er-de-de-10-st | emails=5 new_rows=5
+[2026-09-28 19:04:21] [Q2] SITE   'ENLIGHT ApS | SaaS Development and Consu' | https://www.enlight.dk/ | emails=1 new_rows=1
+[2026-09-28 19:04:26] [Q2] SITE   'Evora Digital' | https://evoradigital.dk/ | emails=1 new_rows=1
+[2026-09-28 19:04:47] [Q2] DONE   results=10 companies+=8 emails+=18
+[2026-09-28 19:04:47] [Q3] START  IT Services companies in Copenhagen Denmark site:.dk
+[2026-09-28 19:04:47] [Q3] [DDG] ddgs empty — retrying once in 13s
+[2026-09-28 19:05:01] [Q3] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 19:05:05] [Q3] [DDG] all search attempts empty — skipping HTML fallback
+[2026-09-28 19:05:05] [Q3] SERP   0 URLs (target up to 50) | local .dk: 0
+[2026-09-28 19:05:32] [Q3] DONE   results=0 companies+=0 emails+=0
+[2026-09-28 19:05:32] [Q4] START  IT Consulting companies in Copenhagen Denmark site:.dk
+[2026-09-28 19:05:33] [Q4] [DDG] ddgs package returned 10 results
+[2026-09-28 19:05:33] [Q4] SERP   10 URLs (target up to 50) | local .dk: 10
+[2026-09-28 19:05:38] [Q4] SITE   'IT Consulting in Copenhagen | Tradløs' | https://tradlos.dk/copenhagen/ | emails=1 new_rows=1
+[2026-09-28 19:05:53] [Q4] SITE   'AI & Cloud Consulting Company in Denmark' | https://thinkgen.dk/ | emails=1 new_rows=1
+[2026-09-28 19:05:55] [Q4] SITE   'Types of Danish IT consulting firms: Lis' | https://www.hyperbolic.dk/en/hyperacademy/danish-it-consulti | emails=2 new_rows=2
+[2026-09-28 19:05:56] [Q4] SITE   'Microsoft 365 & IT Consulting Copenhagen' | https://abits.dk/ | emails=1 new_rows=1
+[2026-09-28 19:06:01] [Q4] SITE   'Home | FP Consultants' | https://www.fpconsultants.dk/ | emails=1 new_rows=1
+[2026-09-28 19:06:05] [Q4] SITE   'Cortex Consult A/S' | https://cortexconsult.dk/ | emails=5 new_rows=5
+[2026-09-28 19:06:29] [Q4] DONE   results=10 companies+=8 emails+=11
+[2026-09-28 19:06:29] [Q5] START  Cybersecurity companies in Copenhagen Denmark site:.dk
+[2026-09-28 19:06:30] [Q5] [DDG] ddgs empty — retrying once in 10s
+[2026-09-28 19:06:40] [Q5] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 19:06:43] [Q5] [DDG] all search attempts empty — skipping HTML fallback
+[2026-09-28 19:06:43] [Q5] SERP   0 URLs (target up to 50) | local .dk: 0
+[2026-09-28 19:07:05] [Q5] DONE   results=0 companies+=0 emails+=0
+[2026-09-28 19:07:05] [Q6] START  Cloud Computing companies in Copenhagen Denmark site:.dk
+[2026-09-28 19:07:05] [Q6] [DDG] ddgs empty — retrying once in 12s
+[2026-09-28 19:07:18] [Q6] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 19:07:24] [Q6] [DDG] fallback auto returned 7 results
+[2026-09-28 19:07:24] [Q6] SERP   7 URLs (target up to 50) | local .dk: 7
+[2026-09-28 19:07:29] [Q6] SITE   'Copenhagen Cloud | Copenhagen Cloud' | https://copenhagencloud.dk/ | emails=2 new_rows=2
+[2026-09-28 19:07:59] [Q6] DONE   results=7 companies+=2 emails+=2
+[2026-09-28 19:07:59] [Q7] START  Cloud Services companies in Copenhagen Denmark site:.dk
+[2026-09-28 19:08:00] [Q7] [DDG] ddgs empty — retrying once in 10s
+[2026-09-28 19:08:10] [Q7] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 19:08:14] [Q7] [DDG] fallback auto returned 7 results
+[2026-09-28 19:08:14] [Q7] SERP   7 URLs (target up to 50) | local .dk: 7
+[2026-09-28 19:08:26] [Q7] SITE   'Home - CloudX' | https://cloudx.dk/ | emails=1 new_rows=1
+[2026-09-28 19:08:30] [Q7] SITE   'DK Cloud Solutions - Secure Danish Cloud' | https://www.dkcloudsolutions.dk/en | emails=2 new_rows=2
+[2026-09-28 19:08:36] [Q7] SITE   'Rackhosting - sikker dansk webhosting og' | https://rackhosting.dk/ | emails=1 new_rows=1
+[2026-09-28 19:08:41] [Q7] SITE   'DK Cloud Solutions - Secure Danish Cloud' | https://dkcs.dk/en/about | emails=5 new_rows=5
+[2026-09-28 19:08:45] [Q7] SITE   'Anycloud - An international vendor of le' | https://www.anycloud.dk/ | emails=4 new_rows=4
+[2026-09-28 19:09:09] [Q7] DONE   results=7 companies+=5 emails+=13
+[2026-09-28 19:09:09] [Q8] START  Artificial Intelligence companies in Copenhagen Denmark site:.dk
+[2026-09-28 19:09:09] [Q8] [DDG] ddgs empty — retrying once in 11s
+[2026-09-28 19:09:21] [Q8] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 19:09:24] [Q8] [DDG] all search attempts empty — skipping HTML fallback
+[2026-09-28 19:09:24] [Q8] SERP   0 URLs (target up to 50) | local .dk: 0
+[2026-09-28 19:09:41] [Q8] DONE   results=0 companies+=0 emails+=0
+[2026-09-28 19:09:41] [Q9] START  Machine Learning companies in Copenhagen Denmark site:.dk
+[2026-09-28 19:09:41] [Q9] [DDG] ddgs empty — retrying once in 13s
+[2026-09-28 19:09:55] [Q9] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 19:09:59] [Q9] [DDG] all search attempts empty — skipping HTML fallback
+[2026-09-28 19:09:59] [Q9] SERP   0 URLs (target up to 50) | local .dk: 0
+[2026-09-28 19:10:24] [Q9] DONE   results=0 companies+=0 emails+=0
+[2026-09-28 19:10:24] [Q10] START  Data Analytics companies in Copenhagen Denmark site:.dk
+[2026-09-28 19:10:25] [Q10] [DDG] ddgs empty — retrying once in 10s
+[2026-09-28 19:10:36] [Q10] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 19:10:39] [Q10] [DDG] all search attempts empty — skipping HTML fallback
+[2026-09-28 19:10:39] [Q10] SERP   0 URLs (target up to 50) | local .dk: 0
+[2026-09-28 19:10:56] [Q10] DONE   results=0 companies+=0 emails+=0
+[2026-09-28 19:10:56] [Q11] START  Big Data companies in Copenhagen Denmark site:.dk
+[2026-09-28 19:10:57] [Q11] [DDG] ddgs empty — retrying once in 9s
+[2026-09-28 19:11:07] [Q11] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 19:11:10] [Q11] [DDG] fallback auto returned 7 results
+[2026-09-28 19:11:10] [Q11] SERP   7 URLs (target up to 50) | local .dk: 7
+[2026-09-28 19:11:15] [Q11] SITE   'dataon - Power your data' | https://www.dataon.dk/ | emails=1 new_rows=1
+[2026-09-28 19:11:20] [Q11] SITE   'Danish Data Center Industry (DDI)' | https://www.datacenterindustrien.dk/ | emails=4 new_rows=4
+[2026-09-28 19:11:24] [Q11] SITE   'Backstage - AI Data Consultancy | Built ' | https://www.backstagecph.dk/ | emails=2 new_rows=2
+[2026-09-28 19:11:29] [Q11] SITE   'About - Wintra Analytics' | https://wintra.dk/about/ | emails=2 new_rows=2
+[2026-09-28 19:11:32] [Q11] SITE   'Pyne | AI Made Useful' | https://www.pyne.dk/ | emails=2 new_rows=2
+[2026-09-28 19:12:01] [Q11] DONE   results=7 companies+=5 emails+=11
+[2026-09-28 19:12:01] [Q12] START  Business Intelligence companies in Copenhagen Denmark site:.dk
+[2026-09-28 19:12:01] [Q12] [DDG] ddgs empty — retrying once in 10s
+[2026-09-28 19:12:12] [Q12] [DDG] primary empty — trying fallback backend=auto
+[2026-09-28 19:12:14] [Q12] [DDG] fallback auto returned 7 results
+[2026-09-28 19:12:14] [Q12] SERP   7 URLs (target up to 50) | local .dk: 7
+[2026-09-28 19:12:19] [Q12] SITE   'Publicis Intelligence | Publicis Groupe ' | https://publicisgroupe.dk/agency/intelligence/ | emails=6 new_rows=6
+[2026-09-28 19:12:23] [Q12] SITE   'Business Intelligence and Analytics | Ba' | https://www.bakertilly.dk/en/services/business-service-outso | emails=1 new_rows=1
+[2026-09-28 19:12:27] [Q12] SITE   '18 danske leverandører af business intel' | https://www.computerworld.dk/art/241057/18-danske-leverandoe | emails=12 new_rows=12
+[2026-09-28 19:12:32] [Q12] SITE   'Turning Danish Accounting Data into Real' | https://radner.dk/transform-accounting-records-business-inte | emails=1 new_rows=1

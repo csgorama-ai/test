@@ -1,0 +1,18 @@
+Campaign: PlacementHub college outreach to internship-form candidates.
+Each recipient is intended to receive two emails (do not send until asked):
+  1) Intercollegiate Business Plan Competition (templates/campaign_1)
+  2) Two-month incentive-based college-outreach internship (templates/campaign_2)
+
+Sources: candidates.zip → data/csv/*.csv (Google Forms exports; schemas differ).
+DB: data/candidates.db  (table: recipients — name + email only, deduped by email)
+Import: python3 import_candidates.py
+Send (both emails, all pending):
+  python3 send_emails.py --campaign both --no-prompt
+Separate:
+  python3 send_emails.py --campaign campaign_1 --no-prompt
+  python3 send_emails.py --campaign campaign_2 --no-prompt
+Test samples:
+  python3 send_emails.py --campaign both --test-to csgorama@gmail.com --no-prompt
+
+Sender brand: PlacementHub / support@placementhub.online (Elastic Email API).
+Test inbox: csgorama@gmail.com

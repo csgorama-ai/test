@@ -1,0 +1,36 @@
+{
+  "country": "Belgium investors",
+  "country_code": "BE",
+  "hq_country": "Belgium",
+  "database": {
+    "path": "data/investors_belgium.db"
+  },
+  "cities_file": "cities.json",
+  "industries_file": "../shared/investor_types.json",
+  "query_template": "{industry} in {city} Belgium",
+  "search": {
+    "engine": "duckduckgo",
+    "max_pages": 2,
+    "results_per_page": 10,
+    "pause_between_pages_seconds": [
+      6,
+      15
+    ],
+    "pause_between_queries_seconds": [
+      6,
+      15
+    ],
+    "blocked_cooldown_seconds": [
+      2700,
+      3000
+    ]
+  },
+  "crawl": {
+    "max_pages_per_site": 3,
+    "timeout_seconds": 12,
+    "skip_known_domains": true
+  },
+  "workers": 1,
+  "caffeinate": true,
+  "_note": "Investor-only scrape (user, 2026-12-12): VCs, angels, seed funds, accelerators, incubators, family offices, CVC, impact investors. Own DB. Human pace: one worker, 6-15 s between page loads."
+}

@@ -1,0 +1,490 @@
+{
+  "started": "2026-09-23 13:32:01 UTC",
+  "python": "/Users/sandeepjain/Downloads/Claudes/.venv/bin/python",
+  "countries": [
+    "Slovakia",
+    "Czechia",
+    "Switzerland",
+    "Romania",
+    "Netherlands",
+    "Italy",
+    "Ireland",
+    "Hungary",
+    "Portugal",
+    "Spain",
+    "Germany",
+    "France",
+    "Finland",
+    "Denmark",
+    "Belgium"
+  ],
+  "workers": null
+}
+
+========================================================================
+[2026-09-23 13:32:01 UTC] START Slovakia
+  dir=/Users/sandeepjain/Downloads/Claudes/elasticmail/europe_company_scrape/Slovakia
+  before: companies=0 emails=0 queries={}
+========================================================================
+======================================================================
+[2026-09-23 19:02:01] Europe scrape — Slovakia
+[2026-09-23 19:02:01] Cities=20 industries=200 queries=4000 (newly seeded=4000)
+[2026-09-23 19:02:01] DB=/Users/sandeepjain/Downloads/Claudes/elasticmail/europe_company_scrape/Slovakia/data/companies_slovakia.db
+[2026-09-23 19:02:01] Queue: {'pending': 4000}
+[2026-09-23 19:02:01] Workers=8 | DDG pages=5 x 10
+======================================================================
+[2026-09-23 19:02:01] macOS caffeinate active (lid can stay closed on AC power)
+[2026-09-23 19:02:01] [Q1] START  Software Development companies in Bratislava Slovakia
+[2026-09-23 19:02:01] [Q2] START  SaaS companies in Bratislava Slovakia
+[2026-09-23 19:02:01] [Q3] START  IT Services companies in Bratislava Slovakia
+[2026-09-23 19:02:01] [Q4] START  IT Consulting companies in Bratislava Slovakia
+[2026-09-23 19:02:01] [Q5] START  Cybersecurity companies in Bratislava Slovakia
+[2026-09-23 19:02:01] [Q6] START  Cloud Computing companies in Bratislava Slovakia
+[2026-09-23 19:02:01] [Q7] START  Cloud Services companies in Bratislava Slovakia
+[2026-09-23 19:02:01] [Q8] START  Artificial Intelligence companies in Bratislava Slovakia
+[2026-09-23 19:02:03] [Q4] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:02:03] [Q2] [DDG] ddgs package returned 10 results
+[2026-09-23 19:02:03] [Q2] SERP   10 URLs (target up to 50)
+[2026-09-23 19:02:03] [Q4] [DDG] HTML returned 0 results
+[2026-09-23 19:02:03] [Q4] SERP   0 URLs (target up to 50)
+[2026-09-23 19:02:04] [Q2] SITE   '12 Top SaaS Companies in Bratislava · Se' | https://www.f6s.com/companies/saas/slovakia/bratislava/co | emails=1 new_rows=1
+[2026-09-23 19:02:04] [Q2] SITE   '15 Top SaaS Companies in Slovakia · Sept' | https://www.f6s.com/companies/saas/slovakia/co | emails=1 new_rows=0
+[2026-09-23 19:02:04] [Q6] [DDG] ddgs package returned 7 results
+[2026-09-23 19:02:04] [Q6] SERP   7 URLs (target up to 50)
+[2026-09-23 19:02:04] [Q7] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:02:04] [Q7] [DDG] HTML returned 0 results
+[2026-09-23 19:02:04] [Q7] SERP   0 URLs (target up to 50)
+[2026-09-23 19:02:04] [Q1] [DDG] ddgs package returned 7 results
+[2026-09-23 19:02:04] [Q1] SERP   7 URLs (target up to 50)
+[2026-09-23 19:02:05] [Q3] [DDG] ddgs package returned 7 results
+[2026-09-23 19:02:05] [Q3] SERP   7 URLs (target up to 50)
+[2026-09-23 19:02:06] [Q2] SITE   'Top 16 Saas Companies in Slovakia - Emai' | https://aeroleads.com/list/top-saas-companies-in-slovakia | emails=5 new_rows=5
+[2026-09-23 19:02:06] [Q5] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:02:06] [Q8] [DDG] ddgs package returned 7 results
+[2026-09-23 19:02:06] [Q8] SERP   7 URLs (target up to 50)
+[2026-09-23 19:02:06] [Q6] SITE   'Top Cloud Computing Companies In Slovaki' | https://aeroleads.com/list/top-cloud-computing-companies-in- | emails=4 new_rows=3
+[2026-09-23 19:02:06] [Q5] [DDG] HTML returned 0 results
+[2026-09-23 19:02:06] [Q5] SERP   0 URLs (target up to 50)
+[2026-09-23 19:02:06] [Q4] DONE   results=0 companies+=0 emails+=0
+[2026-09-23 19:02:06] [Q9] START  Machine Learning companies in Bratislava Slovakia
+[2026-09-23 19:02:06] [Q3] SITE   'Top 25 IT services companies based in Br' | https://revenuebase.ai/companies/it-services-companies/slova | emails=1 new_rows=1
+[2026-09-23 19:02:07] [Q6] SITE   'Top 6 Cloud Computing Companies in Slova' | https://ensun.io/search/cloud-computing/slovakia | emails=17 new_rows=17
+[2026-09-23 19:02:08] [Q1] SITE   'Top Software Development Companies in Br' | https://www.goodfirms.co/directory/state/top-software-develo | emails=2 new_rows=2
+[2026-09-23 19:02:08] [Q1] SITE   '8 Top Software Development Companies in ' | https://www.f6s.com/companies/software-development/slovakia/ | emails=1 new_rows=0
+[2026-09-23 19:02:08] [Q3] SITE   'Top 25 IT consulting companies based in ' | https://revenuebase.ai/companies/it-consulting-companies/slo | emails=1 new_rows=0
+[2026-09-23 19:02:08] [Q7] DONE   results=0 companies+=0 emails+=0
+[2026-09-23 19:02:08] [Q10] START  Data Analytics companies in Bratislava Slovakia
+[2026-09-23 19:02:08] [Q2] SITE   'List of SAAS Startup Companies in Bratis' | https://startuprise.co.uk/industry/saas/bratislava/ | emails=1 new_rows=1
+[2026-09-23 19:02:08] [Q8] SITE   'Top Artificial Intelligence Companies in' | https://www.goodfirms.co/artificial-intelligence/bratislava | emails=2 new_rows=0
+[2026-09-23 19:02:08] [Q8] SITE   '15 Top AI (Artificial Intelligence) Comp' | https://www.f6s.com/companies/artificial-intelligence/slovak | emails=1 new_rows=0
+[2026-09-23 19:02:09] [Q6] SITE   'Top Cloud Computing Companies In Bratisl' | https://aeroleads.com/list/top-cloud-computing-companies-in- | emails=6 new_rows=5
+[2026-09-23 19:02:09] [Q6] SITE   'Top Cloud Computing Software Companies i' | https://ensun.io/search/cloud-computing-software/slovakia | emails=8 new_rows=2
+[2026-09-23 19:02:10] [Q6] SITE   '12 Top SaaS Companies in Bratislava · Se' | https://www.f6s.com/companies/saas/slovakia/bratislava/co | emails=1 new_rows=0
+[2026-09-23 19:02:10] [Q3] SITE   'Top 10 IT Companies in Bratislava - Emai' | https://aeroleads.com/list/top-it-companies-in-bratislava | emails=9 new_rows=8
+[2026-09-23 19:02:10] [Q5] DONE   results=0 companies+=0 emails+=0
+[2026-09-23 19:02:10] [Q11] START  Big Data companies in Bratislava Slovakia
+[2026-09-23 19:02:10] [Q3] SITE   '28 Top Software Companies in Bratislava ' | https://www.f6s.com/companies/software/slovakia/bratislava/c | emails=1 new_rows=0
+[2026-09-23 19:02:10] [Q8] SITE   'Top Artificial Intelligence Companies in' | https://www.goodfirms.co/artificial-intelligence/slovakia | emails=2 new_rows=0
+[2026-09-23 19:02:10] [Q9] [DDG] ddgs package returned 7 results
+[2026-09-23 19:02:10] [Q9] SERP   7 URLs (target up to 50)
+[2026-09-23 19:02:10] [Q1] SITE   'Top Software Development Companies in Sl' | https://www.goodfirms.co/directory/country/top-software-deve | emails=2 new_rows=0
+[2026-09-23 19:02:11] [Q1] SITE   '28 Top Software Companies in Bratislava ' | https://www.f6s.com/companies/software/slovakia/bratislava/c | emails=1 new_rows=0
+[2026-09-23 19:02:11] [Q2] SITE   'Top 10 Best SaaS Companies in Slovakia -' | https://enests.co/blog/top-10-best-saas-companies-in-slovaki | emails=1 new_rows=1
+[2026-09-23 19:02:11] [Q8] SITE   'Top 63 Artificial Intelligence Companies' | https://ensun.io/search/artificial-intelligence/slovakia/reg | emails=2 new_rows=2
+[2026-09-23 19:02:12] [Q10] [DDG] ddgs package returned 7 results
+[2026-09-23 19:02:12] [Q10] SERP   7 URLs (target up to 50)
+[2026-09-23 19:02:13] [Q3] DONE   results=7 companies+=1 emails+=9
+[2026-09-23 19:02:13] [Q12] START  Business Intelligence companies in Bratislava Slovakia
+[2026-09-23 19:02:13] [Q11] [DDG] ddgs package returned 7 results
+[2026-09-23 19:02:13] [Q11] SERP   7 URLs (target up to 50)
+[2026-09-23 19:02:13] [Q6] DONE   results=7 companies+=3 emails+=27
+[2026-09-23 19:02:13] [Q13] START  Internet Services companies in Bratislava Slovakia
+[2026-09-23 19:02:14] [Q10] SITE   'Top 13 Analytics companies based in Brat' | https://revenuebase.ai/companies/analytics-companies/slovaki | emails=1 new_rows=0
+[2026-09-23 19:02:14] [Q10] SITE   '9 Top Data & Analytics Companies in Brat' | https://www.f6s.com/companies/data-analytics/slovakia/bratis | emails=1 new_rows=0
+[2026-09-23 19:02:14] [Q8] DONE   results=7 companies+=1 emails+=2
+[2026-09-23 19:02:14] [Q14] START  Web Development companies in Bratislava Slovakia
+[2026-09-23 19:02:15] [Q1] DONE   results=7 companies+=2 emails+=2
+[2026-09-23 19:02:15] [Q15] START  Mobile App Development companies in Bratislava Slovakia
+[2026-09-23 19:02:15] [Q9] SITE   'Top Machine Learning Companies in Bratis' | https://ensun.io/search/machine-learning/slovakia/region-of- | emails=18 new_rows=18
+[2026-09-23 19:02:15] [Q13] [DDG] ddgs package returned 6 results
+[2026-09-23 19:02:15] [Q13] SERP   6 URLs (target up to 50)
+[2026-09-23 19:02:15] [Q9] SITE   'Top Artificial Intelligence Companies in' | https://ensun.io/search/artificial-intelligence/slovakia/reg | emails=2 new_rows=0
+[2026-09-23 19:02:15] [Q12] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:02:16] [Q9] SITE   '15 Top AI (Artificial Intelligence) Comp' | https://www.f6s.com/companies/artificial-intelligence/slovak | emails=1 new_rows=0
+[2026-09-23 19:02:16] [Q12] [DDG] HTML returned 0 results
+[2026-09-23 19:02:16] [Q12] SERP   0 URLs (target up to 50)
+[2026-09-23 19:02:16] [Q10] SITE   'Top Data Analytics Consulting Companies ' | https://ensun.io/search/data-analytics-consulting/slovakia/r | emails=13 new_rows=11
+[2026-09-23 19:02:16] [Q11] SITE   'Top 68 Big Data Companies in Bratislava ' | https://ensun.io/search/big-data/slovakia/region-of-bratisla | emails=15 new_rows=11
+[2026-09-23 19:02:16] [Q14] [DDG] ddgs package returned 7 results
+[2026-09-23 19:02:16] [Q14] SERP   7 URLs (target up to 50)
+[2026-09-23 19:02:16] [Q10] SITE   'Top Big Data Analytics Companies in Brat' | https://ensun.io/search/big-data-analytics/slovakia/region-o | emails=14 new_rows=2
+[2026-09-23 19:02:17] [Q11] SITE   'Top Big Data Analytics Companies in Brat' | https://ensun.io/search/big-data-analytics/slovakia/region-o | emails=14 new_rows=0
+[2026-09-23 19:02:17] [Q11] SITE   '9 Top Data & Analytics Companies in Brat' | https://www.f6s.com/companies/data-analytics/slovakia/bratis | emails=1 new_rows=0
+[2026-09-23 19:02:17] [Q15] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:02:18] [Q15] [DDG] HTML returned 0 results
+[2026-09-23 19:02:18] [Q15] SERP   0 URLs (target up to 50)
+[2026-09-23 19:02:18] [Q14] SITE   'Top Web Development Companies in Bratisl' | https://www.goodfirms.co/companies/web-development-agency/br | emails=2 new_rows=0
+[2026-09-23 19:02:18] [Q10] SITE   'Top Data Analytics Companies In Bratisla' | https://aeroleads.com/list/top-data-analytics-companies-in-b | emails=3 new_rows=2
+[2026-09-23 19:02:19] [Q2] DONE   results=10 companies+=8 emails+=8
+[2026-09-23 19:02:19] [Q16] START  Software Testing companies in Bratislava Slovakia
+[2026-09-23 19:02:19] [Q12] DONE   results=0 companies+=0 emails+=0
+[2026-09-23 19:02:19] [Q17] START  DevOps companies in Bratislava Slovakia
+[2026-09-23 19:02:19] [Q11] SITE   'Top Big Data Companies In Bratislava In ' | https://aeroleads.com/list/top-big-data-companies-in-bratisl | emails=2 new_rows=1
+[2026-09-23 19:02:19] [Q11] SITE   '17 Top Data & Analytics Companies in Slo' | https://www.f6s.com/companies/data-analytics/slovakia/co | emails=1 new_rows=0
+[2026-09-23 19:02:19] [Q14] SITE   'Top Web Development Companies in Bratisl' | https://www.goodfirms.co/companies/web-development-agency/br | emails=2 new_rows=0
+[2026-09-23 19:02:20] [Q9] DONE   results=7 companies+=0 emails+=18
+[2026-09-23 19:02:20] [Q18] START  IT Infrastructure companies in Bratislava Slovakia
+[2026-09-23 19:02:20] [Q10] SITE   'Top 10 Best Data Analytics Companies in ' | https://enests.co/blog/top-10-best-data-analytics-companies- | emails=1 new_rows=0
+[2026-09-23 19:02:20] [Q10] SITE   '17 Top Data & Analytics Companies in Slo' | https://www.f6s.com/companies/data-analytics/slovakia/co | emails=1 new_rows=0
+[2026-09-23 19:02:20] [Q14] SITE   '12 Trusted Web Development Companies in ' | https://easifytechnologies.com/web-development-companies-in- | emails=1 new_rows=1
+[2026-09-23 19:02:21] [Q17] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:02:21] [Q17] [DDG] HTML returned 0 results
+[2026-09-23 19:02:21] [Q17] SERP   0 URLs (target up to 50)
+[2026-09-23 19:02:21] [Q16] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:02:21] [Q16] [DDG] HTML returned 0 results
+[2026-09-23 19:02:21] [Q16] SERP   0 URLs (target up to 50)
+[2026-09-23 19:02:22] [Q15] DONE   results=0 companies+=0 emails+=0
+[2026-09-23 19:02:22] [Q19] START  Managed IT Services companies in Bratislava Slovakia
+[2026-09-23 19:02:22] [Q18] [DDG] ddgs package returned 7 results
+[2026-09-23 19:02:22] [Q18] SERP   7 URLs (target up to 50)
+[2026-09-23 19:02:22] [Q11] DONE   results=7 companies+=0 emails+=12
+[2026-09-23 19:02:22] [Q20] START  Database Services companies in Bratislava Slovakia
+[2026-09-23 19:02:23] [Q18] SITE   'Top 24 IT infrastructure consulting firm' | https://revenuebase.ai/companies/it-infrastructure-consultin | emails=1 new_rows=0
+[2026-09-23 19:02:23] [Q17] DONE   results=0 companies+=0 emails+=0
+[2026-09-23 19:02:23] [Q21] START  ERP Software companies in Bratislava Slovakia
+[2026-09-23 19:02:24] [Q14] DONE   results=7 companies+=3 emails+=1
+[2026-09-23 19:02:24] [Q22] START  CRM Software companies in Bratislava Slovakia
+[2026-09-23 19:02:24] [Q18] SITE   'Top 25 IT services companies based in Br' | https://revenuebase.ai/companies/it-services-companies/slova | emails=1 new_rows=0
+[2026-09-23 19:02:24] [Q19] [DDG] ddgs package returned 7 results
+[2026-09-23 19:02:24] [Q19] SERP   7 URLs (target up to 50)
+[2026-09-23 19:02:24] [Q10] DONE   results=7 companies+=0 emails+=15
+[2026-09-23 19:02:24] [Q23] START  HR Software companies in Bratislava Slovakia
+[2026-09-23 19:02:25] [Q20] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:02:25] [Q16] DONE   results=0 companies+=0 emails+=0
+[2026-09-23 19:02:25] [Q20] [DDG] HTML returned 0 results
+[2026-09-23 19:02:25] [Q20] SERP   0 URLs (target up to 50)
+[2026-09-23 19:02:25] [Q24] START  FinTech Software companies in Bratislava Slovakia
+[2026-09-23 19:02:25] [Q19] SITE   'Top 13 Managed IT services companies bas' | https://revenuebase.ai/companies/managed-it-services-compani | emails=1 new_rows=0
+[2026-09-23 19:02:26] [Q18] SITE   'Top It Infrastructure Companies In Brati' | https://aeroleads.com/list/top-it-infrastructure-companies-i | emails=10 new_rows=9
+[2026-09-23 19:02:26] [Q23] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:02:27] [Q23] [DDG] HTML returned 0 results
+[2026-09-23 19:02:27] [Q23] SERP   0 URLs (target up to 50)
+[2026-09-23 19:02:27] [Q22] [DDG] ddgs package returned 7 results
+[2026-09-23 19:02:27] [Q22] SERP   7 URLs (target up to 50)
+[2026-09-23 19:02:28] [Q21] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:02:28] [Q22] SITE   'Top 13 CRM Companies in Bratislava - Ema' | https://aeroleads.com/list/top-crm-companies-in-bratislava | emails=7 new_rows=6
+[2026-09-23 19:02:28] [Q21] [DDG] HTML returned 0 results
+[2026-09-23 19:02:28] [Q21] SERP   0 URLs (target up to 50)
+[2026-09-23 19:02:28] [Q24] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:02:28] [Q24] [DDG] HTML returned 0 results
+[2026-09-23 19:02:28] [Q24] SERP   0 URLs (target up to 50)
+[2026-09-23 19:02:28] [Q18] SITE   'Placomp – IT Infrastructure, Service & C' | https://placomp.sk/ | emails=2 new_rows=2
+[2026-09-23 19:02:28] [Q18] SITE   '28 Top Software Companies in Bratislava ' | https://www.f6s.com/companies/software/slovakia/bratislava/c | emails=1 new_rows=0
+[2026-09-23 19:02:29] [Q20] DONE   results=0 companies+=0 emails+=0
+[2026-09-23 19:02:29] [Q25] START  EdTech companies in Bratislava Slovakia
+[2026-09-23 19:02:29] [Q13] SITE   'List of All Internet Providers in Slovak' | https://www.newsmedialists.com/isps/slovakia | emails=1 new_rows=1
+[2026-09-23 19:02:29] [Q23] DONE   results=0 companies+=0 emails+=0
+[2026-09-23 19:02:29] [Q26] START  HealthTech companies in Bratislava Slovakia
+h2 connection driver error: connection reset
+h2 connection driver error: connection reset
+[2026-09-23 19:02:30] [Q22] SITE   'Top Customer Experience Software Compani' | https://ensun.io/search/customer-experience-software/slovaki | emails=5 new_rows=4
+[2026-09-23 19:02:30] [Q18] DONE   results=7 companies+=1 emails+=11
+[2026-09-23 19:02:30] [Q27] START  LegalTech companies in Bratislava Slovakia
+[2026-09-23 19:02:31] [Q24] DONE   results=0 companies+=0 emails+=0
+[2026-09-23 19:02:31] [Q28] START  PropTech companies in Bratislava Slovakia
+[2026-09-23 19:02:31] [Q26] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:02:31] [Q21] DONE   results=0 companies+=0 emails+=0
+[2026-09-23 19:02:31] [Q29] START  MarTech companies in Bratislava Slovakia
+[2026-09-23 19:02:33] [Q22] DONE   results=7 companies+=1 emails+=10
+[2026-09-23 19:02:33] [Q30] START  InsurTech companies in Bratislava Slovakia
+[2026-09-23 19:02:35] [Q13] SITE   '55 Best Internet Providers in Slovakia, ' | https://rejnac.com/internet-providers-in-slovakia | emails=1 new_rows=1
+[2026-09-23 19:02:35] [Q25] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:02:35] [Q13] SITE   'Top 11 Internet Companies in Slovakia (2' | https://ensun.io/search/internet/slovakia | emails=1 new_rows=1
+[2026-09-23 19:02:37] [Q27] [DDG] ddgs package returned 6 results
+[2026-09-23 19:02:37] [Q27] SERP   6 URLs (target up to 50)
+[2026-09-23 19:02:38] [Q29] [DDG] ddgs package returned 7 results
+[2026-09-23 19:02:38] [Q29] SERP   7 URLs (target up to 50)
+[2026-09-23 19:02:38] [Q13] SITE   'Best TV & Internet Providers in Slovakia' | https://topproviders.net/country/slovakia/ | emails=1 new_rows=1
+[2026-09-23 19:02:38] [Q28] [DDG] ddgs package returned 5 results
+[2026-09-23 19:02:38] [Q28] SERP   5 URLs (target up to 50)
+[2026-09-23 19:02:38] [Q29] SITE   'Top Adtech And Martech Companies in Slov' | https://ensun.io/search/adtech-and-martech/slovakia | emails=8 new_rows=8
+[2026-09-23 19:02:39] [Q28] SITE   'Top 8 Proptech Companies in Slovakia (20' | https://ensun.io/search/proptech/slovakia | emails=11 new_rows=9
+[2026-09-23 19:02:39] [Q29] SITE   '100 Top Companies in Bratislava · Septem' | https://www.f6s.com/companies/slovakia/bratislava/lo | emails=1 new_rows=0
+[2026-09-23 19:02:39] [Q27] SITE   'Top 10 Best Legal Tech Companies in Slov' | https://enests.co/blog/top-10-best-legal-tech-companies-in-s | emails=1 new_rows=0
+[2026-09-23 19:02:39] [Q29] SITE   '8 Top Marketing Companies in Bratislava ' | https://www.f6s.com/companies/marketing/slovakia/bratislava/ | emails=1 new_rows=0
+[2026-09-23 19:02:39] [Q27] SITE   'Top 8 Legal Tech Companies in Slovakia (' | https://ensun.io/search/legal-tech/slovakia | emails=11 new_rows=10
+[2026-09-23 19:02:40] [Q30] [DDG] ddgs package returned 7 results
+[2026-09-23 19:02:40] [Q30] SERP   7 URLs (target up to 50)
+[2026-09-23 19:02:41] [Q30] SITE   '15 Top InsurTech Companies in Maharashtr' | https://www.f6s.com/companies/insurtech/india/maharashtra/no | emails=1 new_rows=0
+[2026-09-23 19:02:41] [Q27] SITE   'Top 24 Legal consulting firms based in B' | https://revenuebase.ai/companies/legal-consulting-firms/slov | emails=1 new_rows=0
+[2026-09-23 19:02:42] [Q19] DONE   results=7 companies+=1 emails+=0
+[2026-09-23 19:02:42] [Q29] SITE   'Best MarTech Software Development Compan' | https://www.krowdbase.com/top-martech-software-development-c | emails=1 new_rows=1
+[2026-09-23 19:02:42] [Q31] START  Mechanical Engineering companies in Bratislava Slovakia
+[2026-09-23 19:02:43] [Q27] SITE   'Právny tím pre váš biznis | Advokátska k' | http://www.mathisonlegal.sk/ | emails=1 new_rows=1
+[2026-09-23 19:02:44] [Q28] SITE   'Proptech slovakia - digitálne technológi' | https://www.proptechslovakia.sk/ | emails=1 new_rows=1
+[2026-09-23 19:02:44] [Q28] SITE   '100 Top Companies in Bratislava · Septem' | https://www.f6s.com/companies/slovakia/bratislava/lo | emails=1 new_rows=0
+[2026-09-23 19:02:48] [Q30] SITE   'Domov Finas - Fintech & Insurtech Asociá' | https://finas.sk/ | emails=1 new_rows=1
+[2026-09-23 19:02:48] [Q31] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:02:50] [Q27] SITE   'Legal Tech Hub | Technológie pre právnik' | https://legaltechhub.sk/ | emails=1 new_rows=1
+[2026-09-23 19:02:50] [Q13] SITE   'Internet Providers in Slovakia (Slovensk' | https://www.newsmedialists.com/isp/slovakia | emails=1 new_rows=0
+[2026-09-23 19:02:51] [Q28] SITE   'Proptech slovakia - Products, Competitor' | https://www.cbinsights.com/company/proptech-slovakia | emails=1 new_rows=1
+[2026-09-23 19:02:53] [Q27] DONE   results=6 companies+=2 emails+=12
+[2026-09-23 19:02:53] [Q32] START  Electrical Engineering companies in Bratislava Slovakia
+[2026-09-23 19:02:53] [Q29] SITE   'Tech companies in Slovakia | European Te' | https://europeantechmap.eu/country/slovakia | emails=5 new_rows=5
+[2026-09-23 19:02:53] [Q13] DONE   results=6 companies+=4 emails+=4
+[2026-09-23 19:02:53] [Q33] START  Electronics Engineering companies in Bratislava Slovakia
+[2026-09-23 19:02:53] [Q30] SITE   'Home Finas - Fintech & Insurtech Associa' | https://finas.sk/en/domov/ | emails=1 new_rows=0
+[2026-09-23 19:02:54] [Q30] SITE   'Top 18 Fintech Companies in Slovakia (20' | https://ensun.io/search/fintech/slovakia | emails=7 new_rows=6
+[2026-09-23 19:02:54] [Q28] DONE   results=5 companies+=3 emails+=11
+[2026-09-23 19:02:54] [Q34] START  Civil Engineering companies in Bratislava Slovakia
+[2026-09-23 19:02:56] [Q29] DONE   results=7 companies+=3 emails+=14
+[2026-09-23 19:02:56] [Q35] START  Chemical Engineering companies in Bratislava Slovakia
+[2026-09-23 19:02:56] [Q30] SITE   'Positive - InsurTech List' | https://insurtechlist.com/companies/positive/ | emails=1 new_rows=1
+[2026-09-23 19:02:56] [Q34] [DDG] ddgs package returned 6 results
+[2026-09-23 19:02:56] [Q34] SERP   6 URLs (target up to 50)
+[2026-09-23 19:02:59] [Q33] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:02:59] [Q32] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:03:01] [Q30] DONE   results=7 companies+=4 emails+=8
+[2026-09-23 19:03:01] [Q36] START  Industrial Engineering companies in Bratislava Slovakia
+[2026-09-23 19:03:02] [Q35] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:03:07] [Q36] [DDG] ddgs package returned 9 results
+[2026-09-23 19:03:07] [Q36] SERP   9 URLs (target up to 50)
+[2026-09-23 19:03:17] [Q34] SITE   'Expert Engineering Services - Engineerin' | https://www.bing.com/aclick?ld=e8h08qWjbIJsFMfZYvW-yY_zVUCUx | emails=1 new_rows=1
+[2026-09-23 19:03:20] [Q34] SITE   'Top Civil Engineering Companies In Slova' | https://aeroleads.com/list/top-civil-engineering-companies-i | emails=1 new_rows=0
+[2026-09-23 19:03:21] [Q34] SITE   'Top 25 Construction Companies in Bratisl' | https://aeroleads.com/list/top-construction-companies-in-bra | emails=4 new_rows=3
+[2026-09-23 19:03:21] [Q26] [DDG] HTML returned 0 results
+[2026-09-23 19:03:21] [Q26] SERP   0 URLs (target up to 50)
+[2026-09-23 19:03:22] [Q36] SITE   'Engineering Services - Experienced Engin' | https://www.bing.com/aclick?ld=e8CztxIVwTPgv73S9OnieMazVUCUz | emails=1 new_rows=0
+[2026-09-23 19:03:23] [Q36] SITE   'Top 15 Industrial engineering companies ' | https://revenuebase.ai/companies/industrial-engineering-comp | emails=1 new_rows=0
+[2026-09-23 19:03:24] [Q34] DONE   results=6 companies+=1 emails+=4
+[2026-09-23 19:03:24] [Q37] START  Manufacturing Engineering companies in Bratislava Slovakia
+[2026-09-23 19:03:25] [Q36] SITE   'Top 22 Industrial engineering firms base' | https://revenuebase.ai/companies/industrial-engineering-firm | emails=1 new_rows=0
+[2026-09-23 19:03:25] [Q25] [DDG] HTML returned 0 results
+[2026-09-23 19:03:25] [Q25] SERP   0 URLs (target up to 50)
+[2026-09-23 19:03:25] [Q26] DONE   results=0 companies+=0 emails+=0
+[2026-09-23 19:03:25] [Q38] START  Automation Engineering companies in Bratislava Slovakia
+[2026-09-23 19:03:26] [Q36] SITE   'Top 20 Industrial Engineering Companies ' | https://aeroleads.com/list/top-industrial-engineering-compan | emails=7 new_rows=6
+[2026-09-23 19:03:27] [Q36] SITE   'Top Mechanical Or Industrial Engineering' | https://aeroleads.com/list/top-mechanical-or-industrial-engi | emails=7 new_rows=6
+[2026-09-23 19:03:28] [Q37] [DDG] ddgs package returned 8 results
+[2026-09-23 19:03:28] [Q37] SERP   8 URLs (target up to 50)
+[2026-09-23 19:03:28] [Q36] SITE   '100 Top Companies in Bratislava · Septem' | https://www.f6s.com/companies/slovakia/bratislava/lo | emails=1 new_rows=0
+[2026-09-23 19:03:28] [Q25] DONE   results=0 companies+=0 emails+=0
+[2026-09-23 19:03:28] [Q39] START  Robotics companies in Bratislava Slovakia
+[2026-09-23 19:03:31] [Q36] DONE   results=9 companies+=2 emails+=12
+[2026-09-23 19:03:31] [Q40] START  Industrial Automation companies in Bratislava Slovakia
+[2026-09-23 19:03:32] [Q38] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:03:36] [Q39] [DDG] ddgs package returned 7 results
+[2026-09-23 19:03:36] [Q39] SERP   7 URLs (target up to 50)
+[2026-09-23 19:03:36] [Q37] SITE   'Engineering Services - Experienced Engin' | https://www.bing.com/aclick?ld=e8tjkBJ8EHpeETv7ZQE5rpAzVUCUw | emails=1 new_rows=0
+[2026-09-23 19:03:36] [Q37] SITE   'Top 50 Manufacturing Companies in Bratis' | https://aeroleads.com/list/top-manufacturing-companies-in-br | emails=13 new_rows=12
+[2026-09-23 19:03:36] [Q39] SITE   'Top 28 Robotics Companies in Slovakia (2' | https://ensun.io/search/robotics/slovakia | emails=3 new_rows=3
+[2026-09-23 19:03:37] [Q37] SITE   'Top 50 Manufacturing Companies in Slovak' | https://aeroleads.com/list/top-manufacturing-companies-in-sl | emails=18 new_rows=5
+[2026-09-23 19:03:37] [Q37] SITE   '6 Top Manufacturing Companies in Bratisl' | https://www.f6s.com/companies/manufacturing/slovakia/bratisl | emails=1 new_rows=0
+[2026-09-23 19:03:38] [Q39] SITE   'Top 20 Industrial robotics companies bas' | https://revenuebase.ai/companies/industrial-robotics-compani | emails=1 new_rows=0
+[2026-09-23 19:03:38] [Q37] SITE   'Top Mechanical Engineering Companies in ' | https://ensun.io/search/mechanical-engineering/slovakia/regi | emails=14 new_rows=14
+[2026-09-23 19:03:38] [Q40] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:03:38] [Q31] [DDG] HTML returned 0 results
+[2026-09-23 19:03:38] [Q31] SERP   0 URLs (target up to 50)
+[2026-09-23 19:03:38] [Q37] SITE   'Top 10 Manufacturing Companies in Slovak' | https://ensun.io/search/manufacturing/slovakia | emails=4 new_rows=4
+[2026-09-23 19:03:39] [Q37] SITE   '12 Top Manufacturing Companies in Slovak' | https://www.f6s.com/companies/manufacturing/slovakia/co | emails=1 new_rows=0
+[2026-09-23 19:03:39] [Q39] SITE   'Top 8 Robotics Companies in Bratislava -' | https://aeroleads.com/list/top-robotics-companies-in-bratisl | emails=6 new_rows=5
+[2026-09-23 19:03:41] [Q31] DONE   results=0 companies+=0 emails+=0
+[2026-09-23 19:03:41] [Q41] START  Control Systems companies in Bratislava Slovakia
+[2026-09-23 19:03:41] [Q37] DONE   results=8 companies+=0 emails+=35
+[2026-09-23 19:03:41] [Q42] START  Instrumentation companies in Bratislava Slovakia
+[2026-09-23 19:03:42] [Q39] SITE   'Top Robotic Engineering Companies in Slo' | https://ensun.io/search/robotic-engineering/slovakia | emails=8 new_rows=4
+[2026-09-23 19:03:43] [Q39] SITE   'Top 12 Advanced robotics companies based' | https://revenuebase.ai/companies/advanced-robotics-companies | emails=1 new_rows=0
+[2026-09-23 19:03:47] [Q41] [DDG] ddgs package returned 7 results
+[2026-09-23 19:03:47] [Q41] SERP   7 URLs (target up to 50)
+[2026-09-23 19:03:47] [Q39] DONE   results=7 companies+=0 emails+=12
+[2026-09-23 19:03:47] [Q43] START  Engineering Consultancy companies in Bratislava Slovakia
+[2026-09-23 19:03:47] [Q42] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:03:48] [Q41] SITE   'Top 14 Industrial control systems provid' | https://revenuebase.ai/companies/industrial-control-systems- | emails=1 new_rows=0
+[2026-09-23 19:03:49] [Q41] SITE   'Top 15 Automation Companies in Slovakia ' | https://ensun.io/search/automation/slovakia | emails=1 new_rows=0
+[2026-09-23 19:03:49] [Q33] [DDG] HTML returned 0 results
+[2026-09-23 19:03:49] [Q33] SERP   0 URLs (target up to 50)
+[2026-09-23 19:03:49] [Q32] [DDG] HTML returned 0 results
+[2026-09-23 19:03:49] [Q32] SERP   0 URLs (target up to 50)
+[2026-09-23 19:03:50] [Q41] SITE   'Top Industrial Automation Companies In S' | https://aeroleads.com/list/top-industrial-automation-compani | emails=11 new_rows=6
+[2026-09-23 19:03:50] [Q41] SITE   'Top 25 Factory Automation Companies in S' | https://ensun.io/search/factory-automation/slovakia | emails=1 new_rows=0
+[2026-09-23 19:03:51] [Q33] DONE   results=0 companies+=0 emails+=0
+[2026-09-23 19:03:51] [Q44] START  Product Design companies in Bratislava Slovakia
+[2026-09-23 19:03:52] [Q35] [DDG] HTML returned 0 results
+[2026-09-23 19:03:52] [Q35] SERP   0 URLs (target up to 50)
+[2026-09-23 19:03:53] [Q32] DONE   results=0 companies+=0 emails+=0
+[2026-09-23 19:03:53] [Q45] START  Industrial Design companies in Bratislava Slovakia
+[2026-09-23 19:03:53] [Q43] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:03:54] [Q41] SITE   'Hlavná stránka | ControlSystem s.r.o. - ' | https://www.controlsystem.sk/ | emails=1 new_rows=1
+[2026-09-23 19:03:55] [Q35] DONE   results=0 companies+=0 emails+=0
+[2026-09-23 19:03:55] [Q46] START  3D Printing companies in Bratislava Slovakia
+[2026-09-23 19:03:56] [Q45] [DDG] ddgs package returned 8 results
+[2026-09-23 19:03:56] [Q45] SERP   8 URLs (target up to 50)
+[2026-09-23 19:03:56] [Q41] DONE   results=7 companies+=1 emails+=7
+[2026-09-23 19:03:56] [Q47] START  Precision Engineering companies in Bratislava Slovakia
+[2026-09-23 19:03:57] [Q44] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:03:58] [Q45] SITE   'Top 9 Industrial design firms based in S' | https://revenuebase.ai/companies/industrial-design-firms/slo | emails=1 new_rows=0
+[2026-09-23 19:04:00] [Q45] SITE   'Top Industrial Design Companies In Slova' | https://aeroleads.com/list/top-industrial-design-companies-i | emails=2 new_rows=1
+[2026-09-23 19:04:01] [Q46] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:04:02] [Q47] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:04:02] [Q45] SITE   'Top 10 Industrial design agencies based ' | https://revenuebase.ai/companies/industrial-design-agencies/ | emails=1 new_rows=0
+[2026-09-23 19:04:02] [Q45] SITE   'Top 8 Industrial Design Companies in Slo' | https://ensun.io/search/industrial-design/slovakia | emails=15 new_rows=12
+[2026-09-23 19:04:04] [Q45] SITE   'Top 50 Design Companies in Bratislava - ' | https://aeroleads.com/list/top-design-companies-in-bratislav | emails=6 new_rows=5
+[2026-09-23 19:04:04] [Q45] SITE   'Top 10 Product Design Companies in Slova' | https://ensun.io/search/product-design/slovakia | emails=9 new_rows=5
+[2026-09-23 19:04:07] [Q45] DONE   results=8 companies+=0 emails+=23
+[2026-09-23 19:04:07] [Q48] START  Tool Manufacturing companies in Bratislava Slovakia
+[2026-09-23 19:04:13] [Q48] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:04:22] [Q38] [DDG] HTML returned 0 results
+[2026-09-23 19:04:22] [Q38] SERP   0 URLs (target up to 50)
+[2026-09-23 19:04:25] [Q38] DONE   results=0 companies+=0 emails+=0
+[2026-09-23 19:04:25] [Q49] START  Machine Manufacturing companies in Bratislava Slovakia
+[2026-09-23 19:04:28] [Q40] [DDG] HTML returned 0 results
+[2026-09-23 19:04:28] [Q40] SERP   0 URLs (target up to 50)
+[2026-09-23 19:04:31] [Q40] DONE   results=0 companies+=0 emails+=0
+[2026-09-23 19:04:31] [Q50] START  Industrial Equipment companies in Bratislava Slovakia
+[2026-09-23 19:04:33] [Q49] [DDG] ddgs package returned 5 results
+[2026-09-23 19:04:33] [Q49] SERP   5 URLs (target up to 50)
+[2026-09-23 19:04:35] [Q49] SITE   '6 Top Manufacturing Companies in Bratisl' | https://www.f6s.com/companies/manufacturing/slovakia/bratisl | emails=1 new_rows=0
+[2026-09-23 19:04:36] [Q49] SITE   'Top 50 Manufacturing Companies in Bratis' | https://aeroleads.com/list/top-manufacturing-companies-in-br | emails=13 new_rows=0
+[2026-09-23 19:04:37] [Q42] [DDG] HTML returned 0 results
+[2026-09-23 19:04:37] [Q42] SERP   0 URLs (target up to 50)
+[2026-09-23 19:04:38] [Q50] [DDG] ddgs package returned 5 results
+[2026-09-23 19:04:38] [Q50] SERP   5 URLs (target up to 50)
+[2026-09-23 19:04:38] [Q49] SITE   'Top 25 Machinery Manufacturing Companies' | https://aeroleads.com/list/top-machinery-manufacturing-compa | emails=4 new_rows=1
+[2026-09-23 19:04:38] [Q49] SITE   '12 Top Manufacturing Companies in Slovak' | https://www.f6s.com/companies/manufacturing/slovakia/co | emails=1 new_rows=0
+[2026-09-23 19:04:39] [Q50] SITE   'Top 15 Industrial Companies in Bratislav' | https://aeroleads.com/list/top-industrial-companies-in-brati | emails=6 new_rows=5
+[2026-09-23 19:04:41] [Q42] DONE   results=0 companies+=0 emails+=0
+[2026-09-23 19:04:41] [Q51] START  Automotive Manufacturing companies in Bratislava Slovakia
+[2026-09-23 19:04:41] [Q49] DONE   results=5 companies+=0 emails+=1
+[2026-09-23 19:04:41] [Q52] START  Auto Components companies in Bratislava Slovakia
+[2026-09-23 19:04:41] [Q50] SITE   'Top 10 Industrial equipment installation' | https://revenuebase.ai/companies/industrial-equipment-instal | emails=1 new_rows=0
+[2026-09-23 19:04:41] [Q50] SITE   'Top 50 Industrial Companies in Slovakia ' | https://aeroleads.com/list/top-industrial-companies-in-slova | emails=12 new_rows=5
+[2026-09-23 19:04:43] [Q43] [DDG] HTML returned 0 results
+[2026-09-23 19:04:43] [Q43] SERP   0 URLs (target up to 50)
+[2026-09-23 19:04:46] [Q50] SITE   'Bratislava Industrial Companies - Find B' | https://www.findinindustry.com/bratislava | emails=2 new_rows=2
+[2026-09-23 19:04:47] [Q43] DONE   results=0 companies+=0 emails+=0
+[2026-09-23 19:04:47] [Q53] START  Electric Vehicles companies in Bratislava Slovakia
+[2026-09-23 19:04:47] [Q51] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:04:47] [Q52] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:04:47] [Q44] [DDG] HTML returned 0 results
+[2026-09-23 19:04:47] [Q44] SERP   0 URLs (target up to 50)
+[2026-09-23 19:04:50] [Q50] DONE   results=5 companies+=1 emails+=12
+[2026-09-23 19:04:50] [Q54] START  Battery Manufacturing companies in Bratislava Slovakia
+[2026-09-23 19:04:51] [Q44] DONE   results=0 companies+=0 emails+=0
+[2026-09-23 19:04:51] [Q55] START  Aerospace Manufacturing companies in Bratislava Slovakia
+[2026-09-23 19:04:51] [Q46] [DDG] HTML returned 0 results
+[2026-09-23 19:04:51] [Q46] SERP   0 URLs (target up to 50)
+[2026-09-23 19:04:52] [Q47] [DDG] HTML returned 0 results
+[2026-09-23 19:04:52] [Q47] SERP   0 URLs (target up to 50)
+[2026-09-23 19:04:54] [Q47] DONE   results=0 companies+=0 emails+=0
+[2026-09-23 19:04:54] [Q56] START  Aircraft Components companies in Bratislava Slovakia
+[2026-09-23 19:04:54] [Q46] DONE   results=0 companies+=0 emails+=0
+[2026-09-23 19:04:54] [Q57] START  Defence Manufacturing companies in Bratislava Slovakia
+[2026-09-23 19:04:54] [Q53] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:04:56] [Q54] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:04:58] [Q57] [DDG] ddgs package returned 6 results
+[2026-09-23 19:04:58] [Q57] SERP   6 URLs (target up to 50)
+[2026-09-23 19:04:58] [Q55] [DDG] ddgs package returned 6 results
+[2026-09-23 19:04:58] [Q55] SERP   6 URLs (target up to 50)
+[2026-09-23 19:04:59] [Q55] SITE   'Top 16 Aviation And Aerospace Companies ' | https://aeroleads.com/list/top-aviation-&-aerospace-companie | emails=2 new_rows=0
+[2026-09-23 19:05:00] [Q55] SITE   'Top Aerospace Manufacturing Companies in' | https://ensun.io/search/aerospace-manufacturing/slovakia | emails=6 new_rows=6
+[2026-09-23 19:05:00] [Q57] SITE   'Slovak defence companies | Defence compa' | https://www.defencejobs.org/companies/country/slovakia | emails=1 new_rows=1
+[2026-09-23 19:05:01] [Q55] SITE   'Top 9 Aerospace Companies in Slovakia (2' | https://ensun.io/search/aerospace/slovakia | emails=11 new_rows=8
+[2026-09-23 19:05:02] [Q56] [DDG] ddgs package returned 6 results
+[2026-09-23 19:05:02] [Q56] SERP   6 URLs (target up to 50)
+[2026-09-23 19:05:02] [Q55] SITE   '5 Top Aerospace Companies in Slovakia · ' | https://www.f6s.com/companies/aerospace/slovakia/co | emails=1 new_rows=0
+[2026-09-23 19:05:02] [Q57] SITE   'Top 8 Defense Equipment Manufacturing Co' | https://ensun.io/search/defense-equipment-manufacturing/slov | emails=5 new_rows=1
+[2026-09-23 19:05:02] [Q56] SITE   'Top 16 Aviation And Aerospace Companies ' | https://aeroleads.com/list/top-aviation-&-aerospace-companie | emails=2 new_rows=0
+[2026-09-23 19:05:03] [Q56] SITE   'Top Aerospace Manufacturing Companies in' | https://ensun.io/search/aerospace-manufacturing/slovakia | emails=6 new_rows=0
+[2026-09-23 19:05:03] [Q48] [DDG] HTML returned 0 results
+[2026-09-23 19:05:03] [Q48] SERP   0 URLs (target up to 50)
+[2026-09-23 19:05:04] [Q56] SITE   'AviaMate | Aircraft Services' | https://www.aviamate.com/ | emails=1 new_rows=1
+[2026-09-23 19:05:05] [Q56] SITE   'Top 9 Aerospace Companies in Slovakia (2' | https://ensun.io/search/aerospace/slovakia | emails=11 new_rows=0
+[2026-09-23 19:05:06] [Q55] DONE   results=6 companies+=1 emails+=14
+[2026-09-23 19:05:06] [Q58] START  Electronics Manufacturing companies in Bratislava Slovakia
+[2026-09-23 19:05:06] [Q57] SITE   'Domov - DELTA DEFENCE' | https://deltadefence.sk/en/ | emails=1 new_rows=1
+[2026-09-23 19:05:06] [Q56] SITE   'FACC | Beyond horizons' | https://www.facc.com/en/ | emails=1 new_rows=1
+[2026-09-23 19:05:07] [Q48] DONE   results=0 companies+=0 emails+=0
+[2026-09-23 19:05:07] [Q59] START  Semiconductor Manufacturing companies in Bratislava Slovakia
+[2026-09-23 19:05:07] [Q57] SITE   'O nás - DELTA DEFENce' | https://deltadefence.sk/en/o-nas/ | emails=1 new_rows=0
+[2026-09-23 19:05:08] [Q57] SITE   'Top 8 Aerospace Defense Companies in Slo' | https://ensun.io/search/aerospace-defense/slovakia | emails=7 new_rows=2
+[2026-09-23 19:05:08] [Q56] DONE   results=6 companies+=2 emails+=2
+[2026-09-23 19:05:08] [Q60] START  Electrical Equipment Manufacturing companies in Bratislava Slovakia
+[2026-09-23 19:05:10] [Q59] [DDG] ddgs package returned 7 results
+[2026-09-23 19:05:10] [Q59] SERP   7 URLs (target up to 50)
+[2026-09-23 19:05:10] [Q59] SITE   'Top 15 Semiconductor Manufacturing Compa' | https://ensun.io/search/semiconductor-manufacturing/slovakia | emails=3 new_rows=1
+[2026-09-23 19:05:11] [Q57] DONE   results=6 companies+=3 emails+=5
+[2026-09-23 19:05:11] [Q61] START  Consumer Electronics companies in Bratislava Slovakia
+[2026-09-23 19:05:11] [Q59] SITE   'Top 18 Semiconductor Companies in Slovak' | https://ensun.io/search/semiconductor/slovakia | emails=5 new_rows=4
+[2026-09-23 19:05:12] [Q59] SITE   '7 Top Electronics Companies in Slovakia ' | https://www.f6s.com/companies/electronics/slovakia/co | emails=1 new_rows=0
+[2026-09-23 19:05:12] [Q58] [DDG] ddgs package returned 5 results
+[2026-09-23 19:05:12] [Q58] SERP   5 URLs (target up to 50)
+[2026-09-23 19:05:13] [Q58] SITE   'Top Electronics Manufacturing Companies ' | https://ensun.io/search/electronics-manufacturing/slovakia | emails=8 new_rows=5
+[2026-09-23 19:05:13] [Q58] SITE   '7 Top Electronics Companies in Slovakia ' | https://www.f6s.com/companies/electronics/slovakia/co | emails=1 new_rows=0
+[2026-09-23 19:05:15] [Q60] [DDG] ddgs package returned 8 results
+[2026-09-23 19:05:15] [Q60] SERP   8 URLs (target up to 50)
+[2026-09-23 19:05:16] [Q58] SITE   'Top 45 Electronics Companies in Bratisla' | https://aeroleads.com/list/top-electronics-companies-in-brat | emails=15 new_rows=12
+[2026-09-23 19:05:16] [Q58] SITE   'Top Electrical Electronic Manufacturing ' | https://aeroleads.com/list/top-electrical-electronic-manufac | emails=5 new_rows=2
+[2026-09-23 19:05:17] [Q61] [DDG] ddgs package returned 5 results
+[2026-09-23 19:05:17] [Q61] SERP   5 URLs (target up to 50)
+[2026-09-23 19:05:18] [Q58] SITE   'Top 10 Best Electronics Manufacturers in' | https://enests.co/blog/top-10-best-electronics-manufacturers | emails=1 new_rows=0
+[2026-09-23 19:05:19] [Q61] SITE   'Top Consumer Electronics Companies In Br' | https://aeroleads.com/list/top-consumer-electronics-companie | emails=7 new_rows=2
+[2026-09-23 19:05:20] [Q61] SITE   'Top 14 Consumer Electronics Companies in' | https://ensun.io/search/consumer-electronics/slovakia | emails=3 new_rows=1
+[2026-09-23 19:05:20] [Q61] SITE   '7 Top Electronics Companies in Slovakia ' | https://www.f6s.com/companies/electronics/slovakia/co | emails=1 new_rows=0
+[2026-09-23 19:05:21] [Q61] SITE   'Top 45 Electronics Companies in Bratisla' | https://aeroleads.com/list/top-electronics-companies-in-brat | emails=15 new_rows=0
+[2026-09-23 19:05:22] [Q58] DONE   results=5 companies+=0 emails+=19
+[2026-09-23 19:05:22] [Q62] START  Medical Device Manufacturing companies in Bratislava Slovakia
+[2026-09-23 19:05:23] [Q59] SITE   'Slovak Semiconductor Centre - SK CHIPS C' | https://www.skchipscompetencecentre.sk/ | emails=1 new_rows=1
+[2026-09-23 19:05:24] [Q61] DONE   results=5 companies+=0 emails+=3
+[2026-09-23 19:05:24] [Q63] START  Pharmaceutical Manufacturing companies in Bratislava Slovakia
+[2026-09-23 19:05:25] [Q59] DONE   results=7 companies+=2 emails+=6
+[2026-09-23 19:05:25] [Q64] START  Chemical Manufacturing companies in Bratislava Slovakia
+[2026-09-23 19:05:28] [Q60] SITE   'Top Electronics Manufacturing Companies ' | https://ensun.io/search/electronics-manufacturing/slovakia | emails=8 new_rows=0
+[2026-09-23 19:05:30] [Q60] SITE   '6 Top Manufacturing Companies in Bratisl' | https://www.f6s.com/companies/manufacturing/slovakia/bratisl | emails=1 new_rows=0
+[2026-09-23 19:05:31] [Q63] [DDG] ddgs package returned 7 results
+[2026-09-23 19:05:31] [Q63] SERP   7 URLs (target up to 50)
+[2026-09-23 19:05:31] [Q64] [DDG] ddgs package returned 7 results
+[2026-09-23 19:05:31] [Q64] SERP   7 URLs (target up to 50)
+[2026-09-23 19:05:32] [Q62] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:05:33] [Q64] SITE   'Top 33 Chemicals Companies in Slovakia -' | https://aeroleads.com/list/top-chemicals-companies-in-slovak | emails=4 new_rows=2
+[2026-09-23 19:05:34] [Q63] SITE   'Full List of Pharmaceutical Companies in' | https://pharmchoices.com/full-list-of-pharmaceutical-compani | emails=19 new_rows=19
+[2026-09-23 19:05:35] [Q64] SITE   'Top 6 Chemical Companies in Bratislava -' | https://aeroleads.com/list/top-chemical-companies-in-bratisl | emails=1 new_rows=0
+[2026-09-23 19:05:35] [Q60] DONE   results=8 companies+=2 emails+=0
+[2026-09-23 19:05:35] [Q65] START  Plastics Manufacturing companies in Bratislava Slovakia
+[2026-09-23 19:05:37] [Q51] [DDG] HTML returned 0 results
+[2026-09-23 19:05:37] [Q51] SERP   0 URLs (target up to 50)
+[2026-09-23 19:05:37] [Q52] [DDG] HTML returned 0 results
+[2026-09-23 19:05:37] [Q52] SERP   0 URLs (target up to 50)
+[2026-09-23 19:05:40] [Q64] SITE   'Top Chemical Manufacturing Companies in ' | https://ensun.io/search/chemical-manufacturing/slovakia | emails=8 new_rows=8
+[2026-09-23 19:05:41] [Q51] DONE   results=0 companies+=0 emails+=0
+[2026-09-23 19:05:41] [Q66] START  Rubber Manufacturing companies in Bratislava Slovakia
+[2026-09-23 19:05:41] [Q52] DONE   results=0 companies+=0 emails+=0
+[2026-09-23 19:05:41] [Q67] START  Textile Manufacturing companies in Bratislava Slovakia
+[2026-09-23 19:05:41] [Q65] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:05:43] [Q64] DONE   results=7 companies+=1 emails+=10
+[2026-09-23 19:05:43] [Q68] START  Garment Manufacturing companies in Bratislava Slovakia
+[2026-09-23 19:05:44] [Q53] [DDG] HTML returned 0 results
+[2026-09-23 19:05:44] [Q53] SERP   0 URLs (target up to 50)
+[2026-09-23 19:05:45] [Q63] SITE   'Top Pharmaceutical Manufacturing Compani' | https://ensun.io/search/pharmaceutical-manufacturing/slovaki | emails=14 new_rows=12
+[2026-09-23 19:05:45] [Q63] SITE   'Top 11 Pharmaceutical Companies in Slova' | https://ensun.io/search/pharmaceutical/slovakia | emails=17 new_rows=5
+[2026-09-23 19:05:46] [Q54] [DDG] HTML returned 0 results
+[2026-09-23 19:05:46] [Q54] SERP   0 URLs (target up to 50)
+[2026-09-23 19:05:46] [Q66] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:05:47] [Q67] [DDG] ddgs package returned 7 results
+[2026-09-23 19:05:47] [Q67] SERP   7 URLs (target up to 50)
+[2026-09-23 19:05:47] [Q63] SITE   'Top Pharmaceuticals Companies In Slovaki' | https://aeroleads.com/list/top-pharmaceuticals-companies-in- | emails=4 new_rows=2
+[2026-09-23 19:05:48] [Q67] SITE   'Top 22 Textiles Companies in Slovakia - ' | https://aeroleads.com/list/top-textiles-companies-in-slovaki | emails=2 new_rows=0
+[2026-09-23 19:05:48] [Q53] DONE   results=0 companies+=0 emails+=0
+[2026-09-23 19:05:48] [Q69] START  Leather Manufacturing companies in Bratislava Slovakia
+[2026-09-23 19:05:49] [Q67] SITE   'Top Textiles Companies In Bratislava In ' | https://aeroleads.com/list/top-textiles-companies-in-bratisl | emails=1 new_rows=0
+[2026-09-23 19:05:50] [Q68] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:05:50] [Q63] SITE   'Full List of Pharmaceutical Companies in' | https://pharmchoices.com/full-list-of-pharmaceutical-compani | emails=20 new_rows=18
+[2026-09-23 19:05:50] [Q54] DONE   results=0 companies+=0 emails+=0
+[2026-09-23 19:05:50] [Q70] START  Footwear Manufacturing companies in Bratislava Slovakia
+[2026-09-23 19:05:52] [Q63] DONE   results=7 companies+=2 emails+=56
+[2026-09-23 19:05:52] [Q71] START  Furniture Manufacturing companies in Bratislava Slovakia
+[2026-09-23 19:05:52] [Q67] SITE   'Top 10 Best Textile Manufacturers in Slo' | https://enests.co/blog/top-10-best-textile-manufacturers-in- | emails=1 new_rows=0
+[2026-09-23 19:05:53] [Q67] SITE   'Top 16 Technical Textile Companies in Sl' | https://ensun.io/search/technical-textile/slovakia | emails=16 new_rows=15
+[2026-09-23 19:05:54] [Q69] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:05:58] [Q70] [DDG] ddgs unavailable/empty — trying HTML pagination
+[2026-09-23 19:05:58] [Q67] SITE   'Textile and apparel companies in Slovaki' | https://www.infobelpro.com/companies/slovakia/textile-and-ap | emails=1 new_rows=1
+[2026-09-23 19:05:58] [Q71] [DDG] ddgs unavailable/empty — trying HTML pagination

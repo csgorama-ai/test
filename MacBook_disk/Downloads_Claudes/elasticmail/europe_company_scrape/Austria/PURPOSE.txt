@@ -1,0 +1,20 @@
+SCRAPE ONLY in this folder (scrape.py / Run_Scrape_Austria.command).
+SEND GCC is separate: elasticmail/Austria/  (or ./Run_Send_GCC.command here).
+
+Campaign: Scrape Austria companies + contact emails (DuckDuckGo).
+No email sending in this folder.
+
+Flow:
+  1. Build queries = every city × industry (shared/industries.json)
+  2. DuckDuckGo search up to 5 pages × ~10 results each
+  3. Open each company website; crawl homepage + contact/about for emails
+  4. Store in data/companies_austria.db
+
+Workers: config.workers (default 8). Resume-safe.
+Lid closed: Run_Scrape_Austria.command uses caffeinate.
+
+Commands:
+  python3 scrape.py --init-only
+  python3 scrape.py --status
+  python3 scrape.py
+  Double-click Run_Scrape_Austria.command

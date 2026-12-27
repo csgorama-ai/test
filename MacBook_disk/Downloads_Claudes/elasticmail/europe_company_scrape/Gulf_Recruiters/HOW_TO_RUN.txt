@@ -1,0 +1,12 @@
+SCRAPE Gulf recruiters (this folder)
+   ./Run_Scrape_Gulf_Recruiters.command
+   or:  python3 scrape.py
+
+   Writes companies + emails into:
+     data/recruiters_gulf.db
+
+   Check progress:  python3 scrape.py --status
+   Stop any time (Ctrl+C / close window) - the next run resumes where it stopped.
+
+   Export (company, website, email, city) to CSV:
+     sqlite3 -header -csv data/recruiters_gulf.db "SELECT c.name AS company, c.website, e.email, c.city FROM companies c JOIN emails e ON e.company_id = c.id ORDER BY c.city, c.name" > data/recruiters_gulf.csv

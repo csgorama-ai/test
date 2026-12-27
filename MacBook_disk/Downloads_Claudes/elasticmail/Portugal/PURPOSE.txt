@@ -1,0 +1,8 @@
+Campaign: India GCC / delivery capability outreach to Portugal employers.
+Same stack as Poland / Gulf / international (verify-then-send, GCC template).
+Source: /Users/sandeepjain/Downloads/Claudes/elasticmail/europe_company_scrape/Portugal/data/companies_portugal.db
+HQ placeholder: {{hq_country}} = Portugal
+Multi-email per company OK; role locals not pre-filtered (Elastic verify gates).
+Tracking: portugal_gcc_sent.db
+Launcher: Run_Portugal_Employers_Full.command
+List: python3 send_emails.py --list-sources

@@ -1,0 +1,12 @@
+Campaign: India GCC / delivery capability outreach to Poland employers (international-style).
+Same stack as employers_international / US-UK / Gulf (Elastic Email verify-then-send, GCC template).
+Source: europe_company_scrape/Poland/data/companies_poland.db (companies.name + emails.email)
+HQ placeholder: {{hq_country}} = Poland
+All company emails are queued (multi-email per company OK). Role/generic locals
+are NOT pre-filtered — Elastic verify gates sends (single-verify by default).
+Tracking: poland_gcc_sent.db (local; also uses shared_do_not_email.db)
+Launcher: Run_Poland_Employers_Full.command (cycle_limit 0 = all pending)
+List source: python3 send_emails.py --list-sources
+
+Note: Separate from Jobs/GovData_Poland (that DB is also covered by employers_international).
+This campaign uses the city×industry DuckDuckGo scrape DB.

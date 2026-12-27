@@ -1,0 +1,9 @@
+SCRAPE United States (this folder)
+   ./Run_Scrape_United_States.command
+   or:  python3 scrape.py
+
+   Writes companies + emails into:
+     data/companies_united_states.db
+
+   Check progress:  python3 scrape.py --status
+   Stop any time (Ctrl+C / close window) - the next run resumes where it stopped.

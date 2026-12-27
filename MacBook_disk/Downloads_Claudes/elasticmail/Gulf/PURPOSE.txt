@@ -1,0 +1,9 @@
+Campaign: India GCC / delivery capability outreach to Gulf employers (international-style).
+Same stack as employers_international / US-UK sponsors (Elastic Email verify-then-send, GCC template).
+Source: CRM/Companies/Gulf/companies_gulf.db (companies.name + emails.email)
+HQ placeholder: {{hq_country}} = Gulf
+All company emails are queued (multi-email per company OK). Role/generic locals
+(info@, sales@, etc.) are NOT filtered — only hard junk + Elastic verify gate.
+Tracking: gulf_gcc_sent.db (local; also uses shared_do_not_email.db)
+Launcher: Run_Gulf_Employers_Full.command (cycle_limit 0 = all pending)
+List source: python3 send_emails.py --list-sources

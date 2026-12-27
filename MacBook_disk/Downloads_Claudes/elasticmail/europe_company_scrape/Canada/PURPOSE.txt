@@ -1,0 +1,21 @@
+SCRAPE ONLY in this folder (scrape.py / Run_Scrape_Canada.command).
+No send script yet for Canada.
+
+Campaign: Scrape Canada companies + contact emails.
+No email sending in this folder.
+
+Flow:
+  1. Build queries = every city x industry (shared/industries.json)
+  2. Search (Seznam / Brave / Mojeek) up to 5 pages x ~10 results each
+  3. Open each company website; crawl homepage + contact/about for emails
+  4. Store in data/companies_canada.db
+
+Workers: config.workers (default 8). Resume-safe.
+Lid closed: Run_Scrape_Canada.command uses caffeinate.
+Run one scrape at a time (all countries share the same search engines).
+
+Commands:
+  python3 scrape.py --init-only
+  python3 scrape.py --status
+  python3 scrape.py
+  Double-click Run_Scrape_Canada.command

@@ -1,0 +1,12 @@
+Campaign: email employers to hire interns from InternSafari.
+Sources (India only — no international/regional):
+  - India (Naukri): CRM/Companies/India/companies_india.db
+  - India (Companies): CRM/databases/companies/india/companies_india.db
+  - India (Startups): CRM/databases/companies/india/nasscom_companies.db
+  - India Employers for Internsafar: europe_company_scrape/India/data/companies_india.db
+Launchers:
+  - Run_Hire_Interns_Batch_100.command (100 per run)
+  - Run_Hire_Interns_Batch_1000.command (1000 per run)
+  - Run_Hire_Interns_Batch_10000.command (10000 per run)
+Tracking: hire_interns_sent.db (local; does not write into source CRM DBs)
+Set campaign.calendar_link in mail_config.json before live sends.

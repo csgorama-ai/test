@@ -1,0 +1,18 @@
+LinkedIn International Employers — name-based outreach
+
+Source: linkedin_data.db (employees + companies with domains).
+Unlike web-scraped generic inboxes, each row is a named person.
+We guess work emails from first/last name + company domain, verify with
+Elastic Email, and send only when Result = Valid.
+
+Four guess formats (see email_guess.py / mail_config.email_formats):
+  firstname.lastname@domain
+  firstname@domain
+  firstinitial.lastname@domain
+  firstnamelastname@domain   (no separator — covers "dot or not")
+
+Send script: send_emails.py
+GCC resume column on employees: gcc_email_sent (stores the address sent).
+  Prior email_attempts / pool_campaign_sent_at are ignored for this campaign.
+Detail log: linkedin_sent.db
+Template: templates/email_draft.html (Dear {{first_name}})

@@ -1,0 +1,16 @@
+Two separate scripts for Spain:
+
+1) SCRAPE (this folder)
+   ./Run_Scrape_Spain.command
+   or:  python3 scrape.py
+
+   Writes companies + emails into:
+     data/companies_spain.db
+
+2) SEND GCC emails (different folder)
+   ./Run_Send_GCC.command   (shortcut from this folder)
+   or open:
+     /Users/sandeepjain/Downloads/Claudes/elasticmail/Spain/Run_Spain_Employers_Full.command
+
+   Reads the scrape DB above and sends via Elastic Email.
+   Run send only after scrape has produced emails.

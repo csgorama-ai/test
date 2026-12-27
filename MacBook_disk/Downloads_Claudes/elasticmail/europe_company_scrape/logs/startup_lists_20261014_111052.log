@@ -1,0 +1,22 @@
+========================================================================
+ Startup LIST scrape (Bing first, then Yandex / Brave API / Seznam / Brave / Mojeek)
+ Started  : 2026-10-14 05:40:58 UTC
+ Countries: India
+========================================================================
+
+[2026-10-14 05:40:58 UTC] START India | list queries=1238 | cities=Bengaluru, Mumbai, Delhi, Gurugram, Noida, Hyderabad, Pune, Chennai, Kolkata, Ahmedabad, Jaipur, Kochi, Chandigarh, Indore, Coimbatore, Thiruvananthapuram, Navi Mumbai, Thane, Nagpur, Lucknow, Bhubaneswar, Vadodara, Surat, Mysuru, Visakhapatnam, Mohali, Bhopal, Goa, Mangaluru, Nashik, Kanpur, Agra, Varanasi, Meerut, Ghaziabad, Faridabad, Greater Noida, Dehradun, Ludhiana, Amritsar, Jalandhar, Jodhpur, Udaipur, Rajkot, Gandhinagar, Aurangabad, Kolhapur, Raipur, Jabalpur, Gwalior, Patna, Ranchi, Jamshedpur, Guwahati, Siliguri, Durgapur, Cuttack, Vijayawada, Warangal, Tiruchirappalli, Madurai, Salem, Tiruppur, Hosur, Hubballi, Belagavi, Kozhikode, Thrissur, Puducherry, Mysore
+======================================================================
+[2026-10-14 11:10:58] Europe scrape — India
+[2026-10-14 11:10:58] Cities=30 industries=200 queries=1238 (newly seeded=0)
+[2026-10-14 11:10:58] DB=/Users/sandeepjain/Downloads/Claudes/elasticmail/europe_company_scrape/India/data/companies_india.db
+[2026-10-14 11:10:58] Queue: {'done': 1237, 'failed': 1}
+[2026-10-14 11:10:58] Workers=2 | search: seznam, brave, mojeek (no Google/Bing/DuckDuckGo), up to 20 results/query
+======================================================================
+[2026-10-14 11:10:58] macOS caffeinate active (lid can stay closed on AC power)
+======================================================================
+[2026-10-14 11:10:58] Linked lists done. Looking up 19773 name-only list entries (skipping 33630 company names already in DB)
+======================================================================
+[2026-10-14 11:10:58] [NAME] [Search] seznam: ConnectionError — seznam paused 10 min
+[2026-10-14 11:10:59] [NAME] [Search] brave: DDGSException: DNSError: DNSError('error sending request for url (https://search.brave.com/search?q=What+We+Evaluated+India&source=web) > error resolving DNS > DNS error: error response: Server Failure') — brave paused 1 min (network error)
+[2026-10-14 11:11:18] [NAME] [Search] mojeek: 3 empty in a row — paused 15 min
+[2026-10-14 11:12:10] [NAME] [Search] brave: 3 empty in a row — paused 5 min

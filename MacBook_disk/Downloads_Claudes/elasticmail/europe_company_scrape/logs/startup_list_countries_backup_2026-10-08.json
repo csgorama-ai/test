@@ -1,0 +1,208 @@
+{
+  "country_templates": [
+    "list of startups in {place}",
+    "list of start-ups in {place}",
+    "top startups in {place}",
+    "best startups in {place}",
+    "{demonym} startups to watch",
+    "{demonym} startups list",
+    "hottest {demonym} startups",
+    "{demonym} scaleups list",
+    "list of tech companies in {place}",
+    "{demonym} tech startups directory",
+    "{place} startup ecosystem map",
+    "{place} startup accelerator portfolio companies",
+    "{place} startup incubator companies",
+    "{place} startup awards finalists",
+    "{demonym} startups that raised funding",
+    "{demonym} university spin-out companies list",
+    "emerging companies in {place} list",
+    "{demonym} software companies list",
+    "{demonym} SaaS startups list",
+    "{demonym} fintech startups list",
+    "{demonym} AI startups list",
+    "{demonym} edtech startups list",
+    "{demonym} healthtech startups list",
+    "{demonym} deep tech startups list",
+    "{demonym} B2B startups list",
+    "{place} startups exhibitor list"
+  ],
+  "city_templates": [
+    "list of startups in {place}",
+    "top startups in {place}",
+    "{place} startups to watch",
+    "{place} tech companies list",
+    "{place} startup ecosystem",
+    "best startups in {place}"
+  ],
+  "countries": {
+    "Australia": {
+      "place": "Australia", "demonym": "Australian", "cities": 8,
+      "region": "au-en", "tld": ".au",
+      "mention": ["australia", "australian"],
+      "local_queries": ["list of Australian startups", "Australian scaleups list", "top Australian startups to watch"],
+      "local_city_templates": []
+    },
+    "Austria": {
+      "place": "Austria", "demonym": "Austrian", "cities": 5,
+      "region": "at-de", "tld": ".at",
+      "mention": ["austria", "austrian", "österreich"],
+      "local_queries": ["Liste Startups Österreich", "Top Startups Österreich", "österreichische Startups Liste"],
+      "local_city_templates": ["Startups in {city} Liste"]
+    },
+    "Belgium": {
+      "place": "Belgium", "demonym": "Belgian", "cities": 5,
+      "region": "be-nl", "tld": ".be",
+      "mention": ["belgium", "belgian", "belgië", "belgique"],
+      "local_queries": ["lijst startups België", "liste des startups en Belgique", "Belgische startups lijst"],
+      "local_city_templates": ["startups {city} lijst"]
+    },
+    "Canada": {
+      "place": "Canada", "demonym": "Canadian", "cities": 10,
+      "region": "ca-en", "tld": ".ca",
+      "mention": ["canada", "canadian"],
+      "local_queries": ["liste des startups au Québec", "startups québécoises liste"],
+      "local_city_templates": []
+    },
+    "Czechia": {
+      "place": "Czech Republic", "demonym": "Czech", "cities": 4,
+      "region": "cz-cs", "tld": ".cz",
+      "mention": ["czech", "czechia", "česk"],
+      "local_queries": ["seznam českých startupů", "nejlepší české startupy", "české startupy přehled"],
+      "local_city_templates": ["startupy {city}"]
+    },
+    "Denmark": {
+      "place": "Denmark", "demonym": "Danish", "cities": 4,
+      "region": "dk-da", "tld": ".dk",
+      "mention": ["denmark", "danish", "danmark", "dansk"],
+      "local_queries": ["liste over danske startups", "danske startups oversigt", "bedste danske startups"],
+      "local_city_templates": ["startups i {city}"]
+    },
+    "Finland": {
+      "place": "Finland", "demonym": "Finnish", "cities": 4,
+      "region": "fi-fi", "tld": ".fi",
+      "mention": ["finland", "finnish", "suomi", "suomalai"],
+      "local_queries": ["suomalaiset startupit lista", "suomalaiset kasvuyritykset lista"],
+      "local_city_templates": ["startupit {city}"]
+    },
+    "France": {
+      "place": "France", "demonym": "French", "cities": 12,
+      "region": "fr-fr", "tld": ".fr",
+      "mention": ["france", "french", "français", "française"],
+      "local_queries": ["liste des startups françaises", "top startups françaises", "startups françaises à suivre", "liste startups French Tech"],
+      "local_city_templates": ["startups à {city}", "liste des startups {city}"]
+    },
+    "Germany": {
+      "place": "Germany", "demonym": "German", "cities": 15, "extra_cities": ["Karlsruhe"],
+      "region": "de-de", "tld": ".de",
+      "mention": ["germany", "german", "deutschland", "deutsch"],
+      "local_queries": ["Liste der Startups in Deutschland", "Top Startups Deutschland", "deutsche Startups Liste", "Startups Deutschland Übersicht"],
+      "local_city_templates": ["Startups in {city} Liste", "Top Startups {city}"]
+    },
+    "Hungary": {
+      "place": "Hungary", "demonym": "Hungarian", "cities": 3,
+      "region": "hu-hu", "tld": ".hu",
+      "mention": ["hungary", "hungarian", "magyar"],
+      "local_queries": ["magyar startupok listája", "legjobb magyar startupok"],
+      "local_city_templates": ["startupok {city}"]
+    },
+    "Ireland": {
+      "place": "Ireland", "demonym": "Irish", "cities": 5,
+      "region": "ie-en", "tld": ".ie",
+      "mention": ["ireland", "irish"],
+      "local_queries": ["Hot 100 Irish start-ups", "Irish start-ups to watch", "Enterprise Ireland high potential start-ups list"],
+      "local_city_templates": []
+    },
+    "Italy": {
+      "place": "Italy", "demonym": "Italian", "cities": 10,
+      "region": "it-it", "tld": ".it",
+      "mention": ["italy", "italian", "italia", "italian"],
+      "local_queries": ["elenco startup italiane", "migliori startup italiane", "startup innovative elenco", "startup italiane da seguire"],
+      "local_city_templates": ["startup a {city}", "startup {city} elenco"]
+    },
+    "Netherlands": {
+      "place": "the Netherlands", "demonym": "Dutch", "cities": 8, "extra_cities": ["Delft"],
+      "region": "nl-nl", "tld": ".nl",
+      "mention": ["netherlands", "dutch", "nederland", "holland"],
+      "local_queries": ["lijst Nederlandse startups", "beste Nederlandse startups", "Nederlandse scale-ups lijst"],
+      "local_city_templates": ["startups {city} lijst"]
+    },
+    "Norway": {
+      "place": "Norway", "demonym": "Norwegian", "cities": 6,
+      "region": "no-no", "tld": ".no",
+      "mention": ["norway", "norwegian", "norge", "norsk"],
+      "local_queries": ["liste over norske startups", "norske oppstartsselskaper", "beste norske startups"],
+      "local_city_templates": ["startups i {city}"]
+    },
+    "Poland": {
+      "place": "Poland", "demonym": "Polish", "cities": 8,
+      "region": "pl-pl", "tld": ".pl",
+      "mention": ["poland", "polish", "polska", "polsk"],
+      "local_queries": ["lista polskich startupów", "najlepsze polskie startupy", "polskie startupy ranking"],
+      "local_city_templates": ["startupy {city}"]
+    },
+    "Portugal": {
+      "place": "Portugal", "demonym": "Portuguese", "cities": 4,
+      "region": "pt-pt", "tld": ".pt",
+      "mention": ["portugal", "portuguese", "portugues"],
+      "local_queries": ["lista de startups portuguesas", "melhores startups portuguesas"],
+      "local_city_templates": ["startups em {city}"]
+    },
+    "Romania": {
+      "place": "Romania", "demonym": "Romanian", "cities": 4,
+      "region": "ro-ro", "tld": ".ro",
+      "mention": ["romania", "romanian", "românia", "român"],
+      "local_queries": ["lista startup-uri românești", "cele mai bune startup-uri din România"],
+      "local_city_templates": ["startup-uri {city}"]
+    },
+    "Singapore": {
+      "place": "Singapore", "demonym": "Singaporean", "cities": 1,
+      "region": "sg-en", "tld": ".sg",
+      "mention": ["singapore"],
+      "local_queries": ["list of Singapore startups", "top Singapore startups to watch", "Singapore scaleups list", "Singapore SaaS startups list", "Singapore fintech startups list"],
+      "local_city_templates": []
+    },
+    "Slovakia": {
+      "place": "Slovakia", "demonym": "Slovak", "cities": 3,
+      "region": "sk-sk", "tld": ".sk",
+      "mention": ["slovakia", "slovak", "slovensk"],
+      "local_queries": ["zoznam slovenských startupov", "najlepšie slovenské startupy"],
+      "local_city_templates": ["startupy {city}"]
+    },
+    "Spain": {
+      "place": "Spain", "demonym": "Spanish", "cities": 10,
+      "region": "es-es", "tld": ".es",
+      "mention": ["spain", "spanish", "españa", "español"],
+      "local_queries": ["lista de startups españolas", "mejores startups españolas", "startups españolas a seguir"],
+      "local_city_templates": ["startups en {city}", "lista de startups {city}"]
+    },
+    "Sweden": {
+      "place": "Sweden", "demonym": "Swedish", "cities": 8,
+      "region": "se-sv", "tld": ".se",
+      "mention": ["sweden", "swedish", "sverige", "svensk"],
+      "local_queries": ["lista över svenska startups", "svenska startups att hålla koll på", "bästa svenska startupbolag"],
+      "local_city_templates": ["startups i {city}"]
+    },
+    "Switzerland": {
+      "place": "Switzerland", "demonym": "Swiss", "cities": 6, "extra_cities": ["Zug"],
+      "region": "ch-de", "tld": ".ch",
+      "mention": ["switzerland", "swiss", "schweiz", "suisse", "svizzera"],
+      "local_queries": ["Liste Schweizer Startups", "Top 100 Swiss Startups", "liste des startups suisses"],
+      "local_city_templates": ["Startups {city} Liste"]
+    },
+    "United_Kingdom": {
+      "place": "the UK", "demonym": "British", "cities": 15, "extra_cities": ["Cambridge", "Oxford"],
+      "region": "uk-en", "tld": ".uk",
+      "mention": ["united kingdom", " uk ", "uk-based", "british", "england", "scotland", "wales"],
+      "local_queries": ["list of UK startups", "top UK startups to watch", "UK scaleups list"],
+      "local_city_templates": []
+    },
+    "United_States": {
+      "place": "the USA", "demonym": "American", "cities": 20, "extra_cities": ["Pittsburgh", "Salt Lake City", "Detroit", "Silicon Valley", "Oakland", "Irvine", "Sacramento", "Portland", "Las Vegas", "Boulder", "Provo", "Nashville", "Columbus", "Indianapolis", "Kansas City", "St. Louis", "Cincinnati", "Cleveland", "Milwaukee", "Ann Arbor", "Madison", "Durham", "Baltimore", "Orlando", "Tampa", "New Orleans", "San Antonio", "Fort Worth", "Jacksonville", "Fort Lauderdale", "Scottsdale", "Tempe", "Tucson", "Albuquerque", "Boise", "Bellevue", "Santa Monica", "Santa Barbara", "Palo Alto", "Mountain View", "Cambridge Massachusetts", "Brooklyn", "Northern Virginia", "Richmond", "Louisville", "Buffalo", "Rochester", "Hartford", "Providence", "Stamford", "Birmingham Alabama", "Memphis", "Oklahoma City", "Tulsa", "Omaha", "Des Moines", "Chattanooga", "Charleston", "Honolulu"],
+      "region": "us-en", "tld": "",
+      "mention": ["united states", "usa", "u.s.", "america"],
+      "local_queries": ["list of US startups", "top US startups to watch"],
+      "local_city_templates": []
+    }
+  }
+}

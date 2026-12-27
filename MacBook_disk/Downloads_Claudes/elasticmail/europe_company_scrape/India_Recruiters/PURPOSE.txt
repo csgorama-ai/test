@@ -1,0 +1,13 @@
+SCRAPE ONLY: India recruitment agencies, placement consultants and headhunters.
+Cities: cities.json (20 commercial centres).
+
+Flow:
+  1. List queries first ("top placement consultants in Pune" ...): every agency
+     website linked from those pages (city = the list's city)
+  2. City x keyword searches (shared/recruiter_keywords_india.json, "headhunters in Bengaluru")
+  3. Crawl each website (homepage + contact/about) for emails
+  4. Names listed without a link are looked up after all queries
+
+Job boards / directories (Naukri, foundit, Shine, Justdial ...) are skipped: config.search.skip_sites.
+DB: data/recruiters_india.db  companies(name, website, city, industry=keyword) + emails
+Workers 2. Resume-safe. Run one scrape at a time (all scrapes share the search engines).

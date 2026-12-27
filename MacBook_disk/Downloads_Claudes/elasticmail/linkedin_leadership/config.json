@@ -1,0 +1,67 @@
+{
+  "scrape_root": "/Users/sandeepjain/Downloads/Claudes/elasticmail/europe_company_scrape",
+  "output_db": "data/leadership.db",
+  "countries": [
+    "United_States",
+    "United_Kingdom",
+    "Germany",
+    "France",
+    "Netherlands",
+    "Ireland",
+    "Belgium",
+    "Austria",
+    "Switzerland",
+    "Spain",
+    "Italy",
+    "Portugal",
+    "Poland",
+    "Czechia",
+    "Slovakia",
+    "Hungary",
+    "Romania",
+    "Denmark",
+    "Finland",
+    "Canada"
+  ],
+  "title_terms": [
+    "CEO",
+    "Managing Director",
+    "COO",
+    "CTO",
+    "VP",
+    "Director",
+    "Founder",
+    "Head of"
+  ],
+  "max_results_per_company": 15,
+  "default_company_limit": 4500,
+  "pause_seconds": [8, 14],
+  "brightdata": {
+    "enabled": false,
+    "zone": "cli_unlocker",
+    "engine": "bing",
+    "engines": ["bing", "yandex", "duckduckgo", "yahoo", "baidu", "naver"],
+    "country": "us",
+    "calls_per_key": 4500,
+    "api_key_files": [
+      "brightdataapicsgorama.json",
+      "brightdata_api_key_2.json"
+    ],
+    "fallback_to_ddgs": false
+  },
+  "engine_cooldown": {
+    "engines": ["bing", "brave", "duckduckgo", "mojeek", "yahoo"],
+    "min_interval_seconds": 10,
+    "cooldown_base_seconds": 300,
+    "cooldown_max_seconds": 3600,
+    "transient_cooldown_seconds": 60,
+    "empty_streak_block": 12,
+    "max_wait_seconds": 1200
+  },
+  "email_formats": [
+    "firstname.lastname",
+    "firstname",
+    "firstinitial.lastname",
+    "firstnamelastname"
+  ]
+}

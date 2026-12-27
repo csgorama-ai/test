@@ -1,0 +1,12 @@
+Campaign: email colleges / TPOs about InternSafari / PlacementHub.
+DB: CRM/databases/colleges/india/faculty_emails.db (one email per college)
+Active: campaign_6 (BIZATHON invitation) — templates/campaign_6/email_draft.html
+Launcher: Run_Colleges_Campaign6_10000.command (10000 per run; --no-verify)
+Do-not-email: shared college block list via do_not_email.refresh_and_load_college_block()
+Set campaign.calendar_link in mail_config.json before live sends (older campaigns).
+
+Campaign 7 (2026-12-17): GPT GURU AI problem-solving contest invite - templates/campaign_7/email_draft.html,
+poster attached (templates/campaign_7/GPT_Guru_Poster.png), reply-to support@placementhub.online, registration =
+reply by 2 Jan 2027. Launcher: Run_Colleges_Campaign7_GPTGuru_5000.command (5000 per run, --no-verify; run again
+for the next 5000). Test mail to csgorama@gmail.com first; first live email of each run BCC csgorama.
+send_emails.py: campaign "attachments" (list of files) supported since 2026-12-16 (API + SMTP).

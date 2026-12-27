@@ -1,0 +1,12 @@
+Europe company workflow — two separate scripts per country
+
+1) SCRAPE  →  europe_company_scrape/<Country>/
+     Run_Scrape_<Country>.command   or   python3 scrape.py
+     Fills data/companies_*.db (name, website, emails)
+
+2) SEND    →  elasticmail/<Country>/
+     Run_<Country>_Employers_Full.command   or   python3 send_emails.py
+     (Also: europe_company_scrape/<Country>/Run_Send_GCC.command shortcut)
+
+Do not confuse with employers_sponsors / employers_international
+(those use GovData DBs, not these DuckDuckGo scrape DBs).

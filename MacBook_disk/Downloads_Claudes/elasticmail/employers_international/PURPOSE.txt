@@ -1,0 +1,10 @@
+Campaign: India GCC outreach to international employers (multi-country, one script).
+Auto-discovers Jobs/GovData_*/data/*.db
+Excluded: US H1B, UK, Indonesia, Nepal, Pakistan, Bangladesh, Sri Lanka (and India keyword).
+Included examples: Norway, Finland, Germany, Australia, Canada, Netherlands, Singapore, etc.
+Launcher: Run_International_Employers_Full.command (FULL run — all country DBs; verify then send; pauses every 100)
+Role/generic mailbox locals (info@, sales@, etc.) are not pre-filtered — Elastic verify gates sends.
+cycle_limit: 0 means unlimited (all pending). Use --limit N only if you want a capped test.
+List DBs: Run_List_Sources.command  OR  python3 send_emails.py --list-sources
+Tracking: international_sent.db (also skips emails already marked sent inside each country DB)
+Template: same GCC draft as employers_sponsors ({{company_name}}, {{hq_country}})

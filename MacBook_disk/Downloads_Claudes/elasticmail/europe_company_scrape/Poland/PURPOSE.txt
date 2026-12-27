@@ -1,0 +1,21 @@
+SCRAPE ONLY in this folder (scrape.py / Run_Scrape_Poland.command).
+SEND GCC is separate: elasticmail/Poland/  (or ./Run_Send_GCC.command here).
+
+Campaign: Scrape Polish companies + contact emails (DuckDuckGo).
+No email sending in this folder.
+
+Flow:
+  1. Build queries = every city × industry (config + cities.json + shared/industries.json)
+  2. DuckDuckGo search up to 5 pages × ~10 results each
+  3. Open each company website; crawl homepage + contact/about for emails
+  4. Store in data/companies_poland.db (companies + emails + search_queries)
+
+Workers: config.workers (default 8). Resume-safe (pending/running/done queue).
+Lid closed: Run_Scrape_Poland.command uses caffeinate; script also starts caffeinate.
+
+Commands:
+  python3 scrape.py --init-only     # seed queries only
+  python3 scrape.py --status        # counts
+  python3 scrape.py                 # full scrape
+  python3 scrape.py --workers 12
+  Double-click Run_Scrape_Poland.command

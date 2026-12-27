@@ -1,0 +1,6 @@
+Campaign: email Indonesia employers to hire interns from InternSafari.
+Sources:
+  - Indonesia (Companies DB): /Users/sandeepjain/Downloads/Claudes/CRM/databases/companies/indonesia/companies_indonesia.db
+  - Indonesia (Companies CRM): /Users/sandeepjain/Downloads/Claudes/CRM/Companies/Indonesia/companies_indonesia.db
+Flow: verify 1000 -> send Valid, until cycle cap
+Launchers: Run_Hire_Interns_Batch_100/1000/10000.command

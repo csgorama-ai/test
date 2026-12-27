@@ -1,0 +1,144 @@
+Employer email audit
+Totals: {'ok': 31297, 'blocked': 609, 'suspect': 40, 'invalid': 73}
+
+Top blocked domains:
+      63  example.com
+      43  email.com
+      38  company.com
+      37  sentry.wixpress.com
+      27  domain.com
+      14  sentry.io
+      10  yourdomain.com
+       9  gmail.com
+       9  yourcompany.com
+       6  sentry-next.wixpress.com
+       5  mail.com
+       4  youremail.com
+       4  abc.com
+       4  thetrignometry.com.whoisproxy.org
+       3  business.com
+       3  website.com
+       3  o71740.ingest.us.sentry.io
+       2  unq.gbl.spaces
+       2  work.com
+       2  orientelectric.com
+       2  dolby.com
+       2  o37417.ingest.sentry.io
+       2  test.com
+       2  hearst.com
+       2  google.com
+       2  sentry-new.myshopline.com
+       2  startup.com
+       2  companyname.com
+       2  o1109393.ingest.us.sentry.io
+       1  capgemini.com
+       1  o168728.ingest.sentry.io
+       1  identity.oci.oraclecloud.com
+       1  xyz.com
+       1  o71740.ingest.sentry.io
+       1  abc.abc
+       1  aeriestechnology.com
+       1  mail.in.uniqlo.com
+       1  o4504991346720768.ingest.sentry.io
+       1  o477720.ingest.sentry.io
+       1  mittalalliance.com
+
+Top suspect reason prefixes:
+      20  segmented_local
+      17  numeric_local
+       2  high_entropy_local
+       1  tech_looking_domain
+
+Blocked samples:
+  ('India (Naukri)', 'Capgemini', 'name@capgemini.com', 'placeholder_local')
+  ('India (Naukri)', 'Capgemini', 'name@example.com', 'blocked_domain:example.com,placeholder_local')
+  ('India (Naukri)', 'Sparix Global', 'john@company.com', 'blocked_domain:company.com')
+  ('India (Naukri)', 'Coderound Ai', 'arjun@company.com', 'blocked_domain:company.com')
+  ('India (Naukri)', 'Chetu', 'you@example.com', 'blocked_domain:example.com,placeholder_local')
+  ('India (Naukri)', 'Idam Natural Wellness', 'john@example.com', 'blocked_domain:example.com')
+  ('India (Naukri)', 'Idam Natural Wellness', 'name@company.com', 'blocked_domain:company.com,placeholder_local')
+  ('India (Naukri)', 'Genuine Innovations Pvt ltd', 'your-email@example.com', 'blocked_domain:example.com,placeholder_local')
+  ('India (Naukri)', 'Urbanvana Spaces', 'your@email.com', 'blocked_domain:email.com,placeholder_local')
+  ('India (Naukri)', 'Cambium Networks', 'user@example.com', 'blocked_domain:example.com,placeholder_local')
+  ('India (Naukri)', 'Kristalball Smart Solutions', '9a65e97ebe8141fca0c4fd686f70996b@sentry.wixpress.com', 'blocked_domain:wix,blocked_domain:wixpress,blocked_domain:sentry,hex_hash_local,uuid_like_local')
+  ('India (Naukri)', 'Kristalball Smart Solutions', '605a7baede844d278b89dc95ae0a9123@sentry-next.wixpress.com', 'blocked_domain:wix,blocked_domain:wixpress,blocked_domain:sentry,hex_hash_local,uuid_like_local')
+  ('India (Naukri)', 'Kristalball Smart Solutions', '271e9fa3230b4eec94b02bf95780f5f2@sentry.wixpress.com', 'blocked_domain:wix,blocked_domain:wixpress,blocked_domain:sentry,hex_hash_local,uuid_like_local')
+  ('India (Naukri)', 'Kristalball Smart Solutions', 'ed436f5053144538958ad06a5005e99a@sentry.wixpress.com', 'blocked_domain:wix,blocked_domain:wixpress,blocked_domain:sentry,hex_hash_local,uuid_like_local')
+  ('India (Naukri)', 'Kristalball Smart Solutions', '460ff4620fa44cba8df530afde949785@sentry.wixpress.com', 'blocked_domain:wix,blocked_domain:wixpress,blocked_domain:sentry,hex_hash_local,uuid_like_local')
+  ('India (Naukri)', 'Kristalball Smart Solutions', '1eeb89147c984dc6bc3ffafd9e6cd089@sentry.wixpress.com', 'blocked_domain:wix,blocked_domain:wixpress,blocked_domain:sentry,hex_hash_local,uuid_like_local')
+  ('India (Naukri)', 'Kristalball Smart Solutions', '8c4075d5481d476e945486754f783364@sentry.io', 'blocked_domain:sentry,blocked_domain:sentry.io,hex_hash_local,uuid_like_local')
+  ('India (Naukri)', 'Kristalball Smart Solutions', '2062d0a4929b45348643784b5cb39c36@sentry.wixpress.com', 'blocked_domain:wix,blocked_domain:wixpress,blocked_domain:sentry,hex_hash_local,uuid_like_local')
+  ('India (Naukri)', 'Achyutam International', 'dd0a55ccb8124b9c9d938e3acf41f8aa@sentry.wixpress.com', 'blocked_domain:wix,blocked_domain:wixpress,blocked_domain:sentry,hex_hash_local,uuid_like_local')
+  ('India (Naukri)', 'Achyutam International', 'c183baa23371454f99f417f6616b724d@sentry.wixpress.com', 'blocked_domain:wix,blocked_domain:wixpress,blocked_domain:sentry,hex_hash_local,uuid_like_local')
+  ('India (Naukri)', 'Achyutam International', '8eb368c655b84e029ed79ad7a5c1718e@sentry.wixpress.com', 'blocked_domain:wix,blocked_domain:wixpress,blocked_domain:sentry,hex_hash_local,uuid_like_local')
+  ('India (Naukri)', 'AtkinsRéalis', 'example@example.com', 'blocked_domain:example.com')
+  ('India (Naukri)', 'Moshi Moshi', '79baaa8e09c746d2b7401643b99792e0@sentry.wixpress.com', 'blocked_domain:wix,blocked_domain:wixpress,blocked_domain:sentry,hex_hash_local,uuid_like_local')
+  ('India (Naukri)', 'Moshi Moshi', '18d2f96d279149989b95faf0a4b41882@sentry-next.wixpress.com', 'blocked_domain:wix,blocked_domain:wixpress,blocked_domain:sentry,hex_hash_local,uuid_like_local')
+  ('India (Naukri)', 'Moshi Moshi', '5d1795a2db124a268f1e1bd88f503500@sentry.wixpress.com', 'blocked_domain:wix,blocked_domain:wixpress,blocked_domain:sentry,hex_hash_local,uuid_like_local')
+  ('India (Naukri)', 'Bharat Software Solutions', 'you@company.com', 'blocked_domain:company.com,placeholder_local')
+  ('India (Naukri)', 'Verifitech', 'john.doe@email.com', 'blocked_domain:email.com')
+  ('India (Naukri)', 'Zillow', 'a0dfc4d25bb843acb944ff1d115fd1b2@o168728.ingest.sentry.io', 'blocked_domain:sentry,blocked_domain:sentry.io,hex_hash_local,uuid_like_local')
+  ('India (Naukri)', 'Konrad Technologies', 'jdoe@email.com', 'blocked_domain:email.com')
+  ('India (Naukri)', 'Falca E Solutions', 'bfb679c754744c58a7374ee6e25cfc13@sentry.wixpress.com', 'blocked_domain:wix,blocked_domain:wixpress,blocked_domain:sentry,hex_hash_local,uuid_like_local')
+  ('India (Naukri)', 'Falca E Solutions', 'example@email.com', 'blocked_domain:email.com')
+  ('India (Naukri)', 'Oracle', 'no-reply@identity.oci.oraclecloud.com', 'skip_local:no-reply')
+  ('India (Naukri)', 'Smart Work Consultants', '0e6a29e4756740a8a63493e912ba2174@sentry.wixpress.com', 'blocked_domain:wix,blocked_domain:wixpress,blocked_domain:sentry,hex_hash_local,uuid_like_local')
+  ('India (Naukri)', 'Smart Work Consultants', 'baf30a2b91654c5a840931f0137bed30@sentry.wixpress.com', 'blocked_domain:wix,blocked_domain:wixpress,blocked_domain:sentry,hex_hash_local,uuid_like_local')
+  ('India (Naukri)', 'MIT', 'you@email.com', 'blocked_domain:email.com,placeholder_local')
+  ('India (Naukri)', 'Bricksguru Realty', 'ravi@example.com', 'blocked_domain:example.com')
+  ('India (Naukri)', 'Exxpertscm', '8c30b2581acc426badc414e8a5dc04ef@sentry.wixpress.com', 'blocked_domain:wix,blocked_domain:wixpress,blocked_domain:sentry,hex_hash_local,uuid_like_local')
+  ('India (Naukri)', 'Eclat Hospitality', 'user@domain.com', 'blocked_domain:domain.com,placeholder_local')
+  ('India (Naukri)', 'A Client of Ventures HRD Centre Pvt Ltd', '78f7996315bc402f9dcb8a2f974b82d1@sentry.wixpress.com', 'blocked_domain:wix,blocked_domain:wixpress,blocked_domain:sentry,hex_hash_local,uuid_like_local')
+  ('India (Naukri)', 'Ugaoo Agritech', 'abc@xyz.com', 'placeholder_local')
+  ('India (Naukri)', 'Teltonika Networks', '88170cb0c9d64f94b5821ca7fd2d55a4@sentry-next.wixpress.com', 'blocked_domain:wix,blocked_domain:wixpress,blocked_domain:sentry,hex_hash_local,uuid_like_local')
+  ('India (Naukri)', 'PERSOL', 'name@email.com', 'blocked_domain:email.com,placeholder_local')
+  ('India (Naukri)', 'Lenskart', 'johndoe@domain.com', 'blocked_domain:domain.com')
+  ('India (Naukri)', 'Stack Digital', '3bf253eee92641789b5f905ff366df63@o71740.ingest.sentry.io', 'blocked_domain:sentry,blocked_domain:sentry.io,hex_hash_local,uuid_like_local')
+  ('India (Naukri)', 'Singhi Advisors', 'abc@abc.abc', 'placeholder_local')
+  ('India (Naukri)', 'Mid Source Tech', 'needhelp@example.com', 'blocked_domain:example.com')
+  ('India (Naukri)', 'Dexcel Electronics Designs', 'c098db2425c540d3982e073ae7fc4c9a@sentry.wixpress.com', 'blocked_domain:wix,blocked_domain:wixpress,blocked_domain:sentry,hex_hash_local,uuid_like_local')
+  ('India (Naukri)', 'Loyalty Juggernaut', 'jane@company.com', 'blocked_domain:company.com')
+  ('India (Naukri)', 'Stripe', 'jane@example.com', 'blocked_domain:example.com')
+  ('India (Naukri)', 'Stripe', 'taro.yamada@example.com', 'blocked_domain:example.com')
+
+Suspect samples (currently still sendable — review & blocklist):
+  ('India (Naukri)', 'Sodexo', 'career.opportunities.in.apac@sodexo.com', 'segmented_local')
+  ('India (Naukri)', 'Mackrel Technology', '1026@gmail.com', 'numeric_local')
+  ('India (Naukri)', 'Lenskart', '1234567899@lenskartomni.com', 'numeric_local')
+  ('India (Naukri)', 'VCare', 'aghanjar.healthcare.pvt.ltd@gmail.com', 'segmented_local')
+  ('India (Companies)', 'Atlantaalimited', '344@gmail.com', 'numeric_local')
+  ('India (Companies)', 'Jnj', 'ra-visap-jjsv-apac-c@its.jnj.com', 'segmented_local')
+  ('India (Companies)', 'Sealmax', 'sanjiv-gandhi-managing-director-91-98211-52367-sanjivgandhi@sealmax.net', 'segmented_local')
+  ('India (Companies)', 'Ai', 'labs-google-fx-data-export@google.com', 'segmented_local')
+  ('India (Companies)', 'Ai', 'ai-test-kitchen-data-export@google.com', 'segmented_local')
+  ('India (Companies)', 'Dsci', '7@omcbrbi.jnxs', 'numeric_local')
+  ('India (Companies)', 'Nice', '15-10-01.445-1920x1080@30fps.webm', 'segmented_local')
+  ('India (Companies)', 'Citykart', '-choice-ho-sirf-citykart@wamiqagabbi-is-suggesting-the-newes.mp', 'segmented_local')
+  ('India (Companies)', 'Pasupatiacrylon', '2@pasupatiacrylon.com', 'numeric_local')
+  ('India (Companies)', 'Pasupatiacrylon', '1@pasupatiacrylon.comcppsales', 'numeric_local')
+  ('India (Companies)', 'Gfreshagrotech', 'gfreshagrotechpvtltd@gmail.com', 'high_entropy_local(entropy=3.68,vowels=0.20)')
+  ('India (Companies)', 'Webseoindia', 'u.fuko.p.u.w20@gmail.com', 'segmented_local')
+  ('India (Companies)', 'Thewaltdisneycompany', 'corp.communications.ltam.twdc@disney.com', 'segmented_local')
+  ('India (Companies)', 'Esutta', '382955834@qq.com', 'numeric_local')
+  ('India (Companies)', 'Chennee', '78@gmail.com', 'numeric_local')
+  ('India (Companies)', 'Pm-Ebus-Sewa', 'pm-ebus-sewa-mohua@mohua.gov.in', 'segmented_local')
+  ('India (Companies)', 'Pm-Ebus-Sewa', 'pm-ebus-sewa-mohua@gov.in', 'segmented_local')
+  ('India (Companies)', 'Resistom', '1121640@members.sk.ru', 'numeric_local')
+  ('India (Companies)', 'Jobs', 'sh-hr-data-requests-snow@ubs.com', 'segmented_local')
+  ('India (Companies)', 'Dckhrconsultant', 'dckhrconsultant1@gmail.com', 'high_entropy_local(entropy=3.62,vowels=0.20)')
+  ('India (Companies)', 'Dataeximit', '92-65637864+1-332-282-6008dataeximitsales@dataeximit.com', 'segmented_local')
+  ('India (Companies)', 'Penoles', '7@i.hh', 'numeric_local')
+  ('India (Companies)', 'Penoles', '76@dq8i1v4lrrwf.ju', 'numeric_local')
+  ('India (Companies)', 'Linde', 'px.customercare.lg.in@linde.com', 'segmented_local')
+  ('India (Companies)', 'Visionrxlab', 'vision.rx.lab.canada@vrxlab.ca', 'segmented_local')
+  ('India (Companies)', 'Ec21', '614130197@qq.com', 'numeric_local')
+  ('India (Companies)', 'China', '3199443256@qq.com', 'numeric_local')
+  ('India (Companies)', 'China', '2264346608@qq.com', 'numeric_local')
+  ('India (Companies)', 'Thoughtworks', 'shared-services-americas-people-support@thoughtworks.com', 'segmented_local')
+  ('India (Companies)', 'Phoenixengg', '364436449@qq.com', 'numeric_local')
+  ('India (Companies)', 'Expressclinics', '9191@expressclinics.in', 'numeric_local')
+  ('India (Companies)', 'Kraftpowercon', '18041976@i.ua', 'numeric_local')
+  ('India (Nasscom)', 'ibm.com', 'ibm.india.grievance.officer@ibm.com', 'segmented_local')
+  ('India (Nasscom)', 'jio.com', 'myjiost@ic.cdn.jio.com', 'tech_looking_domain')
+  ('India (Nasscom)', 'michelin.com', 'compte-fonction.accueil-michelin-competition@michelin.com', 'segmented_local')
+  ('India (Nasscom)', 'michelin.com', 'groupe-michelin.service-de-presse@michelin.com', 'segmented_local')

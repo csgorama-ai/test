@@ -1,0 +1,26 @@
+Program Manager / Senior Technology Leadership - job outreach
+Subject: Program Manager / Senior Technology Leadership Opportunities
+Audience: employers / recruiters in India and the Middle East (Qatar, UAE)
+Letter: templates/email_draft.html (Dear Sir/Madam; footer = GCC campaign footer)
+
+Database
+  data/program_manager_companies.db
+    companies(id, name, name_key, website, domain_core, source_file, source_note)
+    emails(id, company_id, email, matches_domain, source_file)
+  program_manager_sent.db   - send tracking (sent / failed / invalid)
+
+Add more recipients
+  Add rows to data/recipients.csv (company, website, emails), then
+  Run_Import_Companies.command   (or: python3 import_companies.py --file new.csv)
+  Re-running is safe: existing companies/emails are not duplicated.
+
+Send
+  Run_Program_Manager_Send.command
+    1. block_already_sent_gcc.py  (skip anyone already emailed by any GCC campaign)
+    2. send_emails.py --no-prompt (verify -> send Valid only)
+  Only emails on the company's own domain are sent (campaign.require_company_domain).
+  Max 5 emails per company (campaign.max_emails_per_company).
+
+Useful
+  python3 send_emails.py --list-sources
+  python3 send_emails.py --test-to csgorama@gmail.com

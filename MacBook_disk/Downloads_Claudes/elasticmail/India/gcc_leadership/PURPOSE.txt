@@ -1,0 +1,26 @@
+India GCC - Senior Leadership outreach
+Subject: Senior Role – India Technology & GCC Operations
+Audience: companies that already have an India presence (tech, delivery, GCC)
+
+Database
+  data/gcc_companies_india.db
+    companies(id, name, name_key, website, domain_core, source_file, source_note)
+    emails(id, company_id, email, matches_domain, source_file)
+  india_leadership_gcc_sent.db   - send tracking (sent / failed / invalid)
+
+Add more companies
+  Run_Import_Companies.command   (or: python3 import_companies.py --file new.xlsx)
+  xlsx/csv columns: company (or company_name / name), website, emails, note
+  Re-running is safe: existing companies/emails are not duplicated.
+
+Send
+  Run_India_GCC_Leadership_Send.command
+    1. block_already_sent_gcc.py  (skip anyone already emailed by any GCC campaign)
+    2. send_emails.py --no-prompt (verify 1000 -> send Valid only)
+  Only emails on the company's own domain are sent (campaign.require_company_domain).
+  Max 5 emails per company (campaign.max_emails_per_company).
+
+Useful
+  python3 send_emails.py --list-sources
+  python3 send_emails.py --test-to csgorama@gmail.com
+  Letter: templates/email_draft.html  ({{company_name}} = company name)
