@@ -17,3 +17,13 @@ python3 clear_bot_chat.py --span 600   # look at most 600 message ids back
 - Not scheduled; run by hand when asked.
 
 History: 25 Dec 2026 first run - ids 490-589 cleared (the last 48 h); ids up to 489 are older (app: Clear history).
+
+## Daily: messages older than 24 hours (user 2026-12-26)
+`clear_old_messages.py`, daily **09:30** (`Launchers/scheduled_bot_cleanup.sh`, launchd
+`com.sandeep.telegram.botcleanup.daily0930`, hard stop 15 min) deletes every bot-chat message older than 24 h
+(the bot's and Sandeep's, also the Windows PC's). `shared/ntfy_gate.py` notes the id + time of each message the
+scripts send (`~/Downloads/Claudes/telegram_sent_ids.jsonl`, kept 3 days); ids in a chat only go up, so all ids up to
+the newest one that is older than 24 h are deleted. Telegram allows a bot to delete only messages < 48 h old, so each
+message is caught by one daily run. No Telegram about it (only FAILED on an error). State: `data/clear_state.json`.
+Read anything important (ACTION lines, credentials) within 24 h. First effective run: 28 Dec (the id log starts 26 Dec).
+`clear_bot_chat.py` (by hand, everything < 48 h) stays as before.
