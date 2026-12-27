@@ -298,3 +298,17 @@ def record_sent_link(kind: str, account: str, handle: str, url: str):
                                  "account": account, "handle": handle, "url": url}) + "\n")
     except Exception:
         pass
+
+
+def record_comment_url(conn, post_url, comment_url):
+    """2026-12-26 (user): keep the direct link to our comment (Instagram '/c/<id>/' permalink) next to the post."""
+    if not conn or not comment_url:
+        return
+    try:
+        cols = {r[1] for r in conn.execute("PRAGMA table_info(college_comments)")}
+        if "comment_url" not in cols:
+            conn.execute("ALTER TABLE college_comments ADD COLUMN comment_url TEXT")
+        conn.execute("UPDATE college_comments SET comment_url=? WHERE post_url=?", (comment_url, post_url))
+        conn.commit()
+    except Exception as e:
+        logger.warning(f"  ⚠️  Could not record the comment link: {e}")

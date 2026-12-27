@@ -632,6 +632,40 @@ def ig_post_comment(driver, text: str, target_username: str, post_n: int) -> boo
     return True
 
 
+
+MY_COMMENT_LINK_JS = """
+const uname = arguments[0].toLowerCase(), snippet = arguments[1].toLowerCase();
+const links = Array.from(document.querySelectorAll('a[href*="/c/"]'));
+let best = '';
+for (const a of links) {
+  const href = a.getAttribute('href') || '';
+  if (!/\\/(p|reel)\\/[^/]+\\/c\\/\\d+/.test(href)) continue;
+  let node = a, ok = false;
+  for (let d = 0; node && d < 10; d++, node = node.parentElement) {
+    const t = (node.innerText || '').toLowerCase();
+    if (t.includes(uname) && t.includes(snippet)) { ok = true; break; }
+  }
+  if (ok) { best = new URL(href, location.origin).href; break; }
+}
+return best;"""
+
+
+def find_my_comment_url(driver, username: str, comment_text: str) -> str:
+    """2026-12-26 (user): the direct link to the comment just posted (its timestamp link, '/p/<code>/c/<id>/').
+    '' if Instagram does not show it yet."""
+    if not username:
+        return ""
+    snippet = " ".join((comment_text or "").split())[:40]
+    for _ in range(3):
+        try:
+            url = driver.execute_script(MY_COMMENT_LINK_JS, username, snippet) or ""
+            if url:
+                return url
+        except Exception:
+            pass
+        time.sleep(3)
+    return ""
+
 def ig_post_poster_comment(driver, target_username: str, post_n: int) -> bool:
     """Second comment on the same post: the campaign poster image (campaign.json -> "poster"; nothing hard-coded).
     Uses the comment box's own photo/image attach control. If Instagram's web comment box has no such control,
@@ -845,7 +879,11 @@ def ig_comment_on_college_post(driver, conn, college: dict, post_url: str, post_
         record_comment(conn, handle, college["college_name"], post_url, comment_text, source, plan["style"], caption)
         from college_db import record_sent_link
         record_sent_link("comment", college_config.IG_MY_USERNAME or BROWSER_KEY, handle, post_url)
-        logger.info(f"  🔗 Comment link: {post_url}")
+        comment_url = find_my_comment_url(driver, college_config.IG_MY_USERNAME, comment_text)   # 2026-12-26
+        if comment_url:
+            from college_db import record_comment_url
+            record_comment_url(conn, post_url, comment_url)
+        logger.info(f"  🔗 Comment link: {comment_url or post_url}")
         try:
             driver.save_screenshot(os.path.join(LOG_DIR, f"ig_college_comment_{handle}_p{post_n}.png"))
         except Exception:

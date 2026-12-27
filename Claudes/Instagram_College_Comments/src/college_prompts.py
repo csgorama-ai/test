@@ -713,12 +713,14 @@ def _generate_event_opening(recent_bodies, caption: str) -> tuple[str, str, dict
         "Write exactly two parts, as plain text:\n"
         "1. One or two warm, specific sentences reacting to THIS post (mention what it is about). If the caption "
         "is empty, a notice, a timetable or unclear, keep it short, friendly and neutral; never invent details.\n"
-        f"2. On a new paragraph (blank line), one bridge sentence that leads naturally to this event: {ev.get('event', '')}. "
-        "End the bridge sentence with a colon, because the event details follow it.\n\n"
+        + (f"2. On a new paragraph (blank line), {ev['bridge']}\n\n" if ev.get("bridge") else   # 2026-12-26: campaign's own bridge
+           f"2. On a new paragraph (blank line), one bridge sentence that leads naturally to this event: {ev.get('event', '')}. "
+           "End the bridge sentence with a colon, because the event details follow it.\n\n") +
         "Never joke about or dwell on silly, crude or off-topic content (bodily functions, memes, pranks, gossip), "
         "politics, religion or tragedies: for such posts write one short neutral line about the college or its students instead.\n"
         "Rules: total 25-60 words; English; at most one emoji; no hashtags, no @mentions, no links, no brand names, "
         "no event venue, date or artist names (those come right after); no quotation marks; no preamble."
+        + (f"\n{ev['extra_rules']}" if ev.get("extra_rules") else "")          # 2026-12-26: campaign's own rules
     )
     reject = ""
     for attempt in range(1, MAX_COMMENT_GENERATION_ATTEMPTS + 1):
