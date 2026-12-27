@@ -156,3 +156,13 @@ Same script, account and 22:15 run (`post_msedcl_complaint.py`, @AppKiAawaz, Bra
 To @PMCPune @CPPuneCity: vehicles parked / encroaching at the crossroad near Hadapsar railway station make it very
 narrow; two cars crossing each other get into a deadlock. Redrafted by DeepSeek for EVERY post (angle rotates, checked
 against earlier tweets of this topic), date added at the end. Test: `--topic pmc_parking --dry-run`.
+
+## @bangles65 likes (user 2026-12-26)
+`Python_Scripts/like_founders.py`, daily **23:10** (`Launchers/scheduled_bangles_likes.sh`, launchd
+`com.sandeep.twitter.bangleslikes.daily2310`, hard stop 25 min): at most 3 likes on X posts about builders / founders /
+investors / funding / grants / accelerators / startups (one keyword group per day, Latest tab, lang:en, min 5 likes,
+crypto / giveaway / politics filtered). Never the same post twice (`Database/bangles_likes.db`). A like counts only when
+X shows "Liked". Telegram: status line every run; FAILED on any error, NOT run if the login is wrong.
+Also 26 Dec: InternSafar tweets weekly (Mon 12:16), MP replies 1 per run on alternate days (06:00 + 13:50).
+
+- 2026-12-26 (user): after the likes, ONE short appreciative reply (DeepSeek, 6-22 words, no links / hashtags / @mentions, skips sensitive posts, not similar to the last 10) under each liked post, 60-150 s apart; stored in `Database/bangles_likes.db` (comment, comment_result). Hard stop 40 min. Telegram: 'N like(s), M reply(ies)'.
