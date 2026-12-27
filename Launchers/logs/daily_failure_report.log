@@ -1328,3 +1328,101 @@ Last line: 05:20:09 [preflight] OK: internet up, 2 browser profile(s) free
 - 2026-12-22T18:04 98*****028 failed Harsh . and Internship Cell, Shivaji College
 
 Report: /Volumes/Seagate/Launchers/logs/failure_reports/failures_20261226_0900.txt
+Scheduled-job failures, last 24 h (26 Dec 09:00 - 27 Dec 09:00)
+
+## MAJOR failures (whole run failed)
+
+### cleanup.caches.daily0400
+27 Dec 04:00 scheduled run did not start (nothing in scheduled_cleanup_caches.log - Mac asleep, Seagate not connected, or schedule off).
+
+### instagram.designer.daily1200
+26 Dec 12:00 run - designer comment:
+- 2026-12-26 12:00:36 designer comment finished, exit 1
+
+### instagram.weekly.sun1220
+26 Dec 22:50 scheduled run did not start (nothing in scheduled_weekly_instagram_comments.log - Mac asleep, Seagate not connected, or schedule off).
+
+### Naukri apply, Sandeep - jain35 (08:30)
+27 Dec 00:15 run - scheduled sandeep run:
+- 2026-12-27 00:45:19 sandeep run finished, exit code 143
+
+### twitter.mpreplies.daily0600
+26 Dec 22:50 scheduled run did not start (nothing in scheduled_mp_replies.log - Mac asleep, Seagate not connected, or schedule off).
+
+### whatsapp.posters.6xdaily
+26 Dec 11:35 run - WhatsApp posters (1 recipients, end by 12:15):
+- 2026-12-26 11:44:47 WhatsApp posters finished, exit 1
+Last line: 13:08:07 [preflight] OK: internet up, 1 browser profile(s) free
+
+### whatsapp.posters.6xdaily
+26 Dec 17:45 run - WhatsApp posters (1 recipients, end by 18:25):
+- 2026-12-26 17:54:27 WhatsApp posters finished, exit 1
+Last line: 08:30:06 [preflight] OK: internet up, 1 browser profile(s) free
+
+## Minor failures (single items)
+
+### gmail.archive.daily2130
+26 Dec 21:30 run - Gmail: archive job-application mails:
+- 2026-12-26 21:30:19 [archive] NVIDIA key25.json failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b  (x8)
+- 2026-12-26 21:30:53 [archive] NVIDIA key32.json failed: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authorization failed'}
+
+### instagram.college.daily1405
+27 Dec 02:05 run - Instagram campaign gpt_guru: 6 comments per account, 0 DMs:
+- 03:01 not enough time left for comments internsafar - skipped
+
+### instagram.college.daily1915
+27 Dec 04:15 run - Instagram campaign gpt_guru: 7 comments per account, 0 DMs:
+- 05:11 not enough time left for comments internsafar - skipped
+
+### Instagram college comments, evening, @jain35 + @internsafar2026 (22:30)
+27 Dec 00:50 run - Instagram campaign gpt_guru: 6 comments per account, 0 DMs:
+- 01:48 not enough time left for comments internsafar - skipped
+
+### Naukri apply, Gomathy (15:30, alternate days)
+27 Dec 03:10 run - scheduled gomathy run:
+- 2026-12-27 03:29:28,999 - ERROR - Failed during execution: Message: Failed to decode response from marionette  (x2)
+- [+00:18:16] Traceback (most recent call last):  (x2)
+- [+00:18:16] selenium.common.exceptions.WebDriverException: Message: Failed to decode response from marionette  (x2)
+
+### pumble.digest.daily0545
+27 Dec 05:45 run - Pumble team digest (last 14 days, hard stop 90 min):
+- skipped #general (no messages since the start date)
+- skipped #random (no messages since the start date)
+- skipped #uiuxbp (no messages since the start date)
+- skipped #credentials (excluded in team.json)
+- skipped #newfeatures (no messages since the start date)
+- skipped #aws (no messages since the start date)
+- skipped #calling-college (no messages since the start date)
+
+### whatsapp.posters.6xdaily
+26 Dec 10:03 run - WhatsApp posters (1 recipients, end by 10:43):
+- 2026-12-22T18:04 98*****028 failed Harsh . and Internship Cell, Shivaji College
+
+### whatsapp.posters.6xdaily
+26 Dec 11:35 run - WhatsApp posters (1 recipients, end by 12:15):
+- 11:44:46 DONE: 1 sent, 1 failed
+- 2026-12-22T18:04 98*****028 failed Harsh . and Internship Cell, Shivaji College
+
+### whatsapp.posters.6xdaily
+26 Dec 13:08 run - WhatsApp posters (1 recipients, end by 13:48):
+- 2026-12-22T18:04 98*****028 failed Harsh . and Internship Cell, Shivaji College
+
+### whatsapp.posters.6xdaily
+26 Dec 14:40 run - WhatsApp posters (1 recipients, end by 15:20):
+- 2026-12-22T18:04 98*****028 failed Harsh . and Internship Cell, Shivaji College
+
+### whatsapp.posters.6xdaily
+26 Dec 16:13 run - WhatsApp posters (1 recipients, end by 16:53):
+- 2026-12-22T18:04 98*****028 failed Harsh . and Internship Cell, Shivaji College
+
+### whatsapp.posters.6xdaily
+26 Dec 17:45 run - WhatsApp posters (1 recipients, end by 18:25):
+- 17:46:45 DRAFT_LEFT: text only; text: an old draft in the message box could not be cleared - not sent - draft of 806 chars LEFT in the chat for a manual send (not retried)
+- 17:54:26 DONE: 1 sent, 1 failed
+- 2026-12-22T18:04 98*****028 failed Harsh . and Internship Cell, Shivaji College
+
+### whatsapp.posters.6xdaily
+27 Dec 08:30 run - WhatsApp posters (1 recipients, end by 09:10):
+- 2026-12-22T18:04 98*****028 failed Harsh . and Internship Cell, Shivaji College
+
+Report: /Volumes/Seagate/Launchers/logs/failure_reports/failures_20261227_0900.txt
