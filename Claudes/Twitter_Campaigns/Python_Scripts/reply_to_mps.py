@@ -44,8 +44,11 @@ MAX_PROFILES_PER_RUN = 25          # human pace: at most this many MP profiles o
 MAX_CHARS = 320           # @bangles65 is verified (long posts allowed); keep replies short
 SIMILAR = 0.70
 GAP_MIN, GAP_MAX = 8 * 60, 14 * 60
-BLOCK_RE = re.compile(r"rate limit|something went wrong|try again later|too many requests|temporarily locked|"
-                      r"account (is )?(locked|suspended)|unusual activity|automated", re.I)
+# 2026-12-26: only X's notices about OUR account. "Account suspended" / "automated" also appear in other people's
+# posts and in X's label for a suspended account's reply - that stopped the 25 Dec run although @bangles65 was fine.
+BLOCK_RE = re.compile(r"rate limit|try again later|too many requests|temporarily locked|"
+                      r"your account (is|has been) (locked|suspended|temporarily (locked|restricted))|"
+                      r"we.ve temporarily limited|unusual activity (from|on) (this|your) account|automated (behavior|activity)", re.I)
 SENSITIVE_RE = re.compile(
     r"condolence|rip\b|rest in peace|passed away|demise|death|died|killed|tragic|tragedy|accident|mishap|disaster|"
     r"flood|earthquake|cyclone|landslide|stampede|terror|attack|martyr|shraddhanjali|श्रद्धांजलि|निधन|"
