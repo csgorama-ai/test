@@ -136,6 +136,22 @@ TG_TOKEN = Path.home() / "Downloads" / "Claudes" / "telegram_token.txt"
 TG_CHAT = Path.home() / "Downloads" / "Claudes" / "telegram_chat_id.txt"
 
 
+
+TG_SENT_IDS = Path.home() / "Downloads" / "Claudes" / "telegram_sent_ids.jsonl"   # 2026-12-26: for the daily cleanup
+
+
+def _note_sent(raw: bytes) -> None:
+    """Remember message_id + time of a message the bot sent (Telegram_Bot_Cleanup/clear_old_messages.py uses it).
+    Never raises."""
+    try:
+        r = json.loads(raw)
+        mid = (r.get("result") or {}).get("message_id")
+        if mid:
+            with open(TG_SENT_IDS, "a", encoding="utf-8") as f:
+                f.write(json.dumps({"id": int(mid), "at": int(time.time())}) + "\n")
+    except Exception:
+        pass
+
 def _telegram(title: str, body: str) -> bool:
     """Same combined message to Telegram (@SandeepMacbot, user 2026-12-11). Never raises."""
     try:
@@ -149,6 +165,7 @@ def _telegram(title: str, body: str) -> bool:
                                            "disable_web_page_preview": "true"}).encode()
             with urllib.request.urlopen(f"https://api.telegram.org/bot{tok}/sendMessage", data=data, timeout=20) as r:
                 ok = ok and r.status == 200
+                _note_sent(r.read())
         return ok
     except Exception as e:
         print(f"   (telegram send failed: {type(e).__name__})")
@@ -170,7 +187,9 @@ def telegram_document(path: str, caption: str = "", mime: str = "application/oct
         req = urllib.request.Request(f"https://api.telegram.org/bot{tok}/sendDocument", data=b"".join(parts),
                                      headers={"Content-Type": f"multipart/form-data; boundary={b}"})
         with urllib.request.urlopen(req, timeout=60) as r:
-            return r.status == 200
+            _ok = r.status == 200
+            _note_sent(r.read())
+            return _ok
     except Exception as e:
         print(f"   (telegram document failed: {type(e).__name__})")
         return False
@@ -191,7 +210,9 @@ def telegram_photo(path: str, caption: str = "") -> bool:
         req = urllib.request.Request(f"https://api.telegram.org/bot{tok}/sendDocument", data=b"".join(parts),
                                      headers={"Content-Type": f"multipart/form-data; boundary={b}"})
         with urllib.request.urlopen(req, timeout=60) as r:
-            return r.status == 200
+            _ok = r.status == 200
+            _note_sent(r.read())
+            return _ok
     except Exception as e:
         print(f"   (telegram photo failed: {type(e).__name__})")
         return False
