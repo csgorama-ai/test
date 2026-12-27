@@ -130,3 +130,17 @@ campus related). Nothing from the control search is saved.
   post text and comments behind it are read (25 Dec: 20 of 20 posts had their content).
 - The Telegram message (CSV caption and the FAILED message) ends with "Public IP of this run: <ip>". The on-demand
   launcher passes the IP it saw at the start (`CAMPUS_PUBLIC_IP`); otherwise it is looked up at the end.
+- 2026-12-26 (user): 1-2 min between searches (`QUERY_GAP = (60, 120)`, was 20-45 s); an empty page is no longer
+  reloaded and not loaded a second time - one control search 6-15 s later decides "empty" or "blocked".
+
+## Daily 19:00 reminder (user 2026-12-26)
+launchd `com.sandeep.campus.reminder.daily1900` -> `~/Downloads/Claudes/helper_scripts/campus_reminder_daily1900.command`
+sends a Telegram "ACTION - Campus Script on mobile data" with the steps and the Terminal command. The run itself is
+always started by Sandeep. No reminder when a mobile-data run is already going. Log: `Launchers/logs/campus_reminder.log`.
+
+## The CSV also goes by email (user 2026-12-26)
+After the Telegram step, `run_full_automation.py` (`email_csv()`) emails `csv/campus_contacts_clean.csv` to
+**placementhub.support@gmail.com** (subject "Campus hiring drive contacts - <date>", the Telegram caption as text).
+Sender: jainsandeep729@gmail.com with its Gmail app password (`ATS/email_config729.json`, never printed) - until a
+separate Google app password exists. If the email fails, a Telegram says so (the CSV is still on Telegram).
+First use: the next Campus run.
