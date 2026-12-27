@@ -1,0 +1,28 @@
+{
+  "steps": [
+    "form_ready",
+    "email=jainsandeep729@gmail.com checkbox=True",
+    "clicked [data-automation-id=\"click_filter\"][aria-label=\"Create Account\"]",
+    "on_application_form"
+  ],
+  "registered": true,
+  "applied": false,
+  "blocker": {
+    "captcha": false,
+    "email_selector": "[data-automation-id=email] type=text",
+    "submit_blocker": "div[data-automation-id=click_filter][aria-label=\"Create Account\"] intercepts pointer events over button[data-automation-id=createAccountSubmitButton]",
+    "consent_checkbox": "[data-automation-id=createAccountCheckbox] must be checked",
+    "wrong_field_mapping_history": "OTP/text blind-fill overwrote type=text email with digits like 44444"
+  },
+  "errors": [
+    "* Indicates a required field"
+  ],
+  "email_value": "jainsandeep729@gmail.com",
+  "checkbox": true,
+  "after_create_url": "https://hpe.wd5.myworkdayjobs.com/en-US/ACJobSite/job/Software-Engineer_1215279/apply/applyManually",
+  "still_create": false,
+  "verify_prompt": false,
+  "screenshot": "/Users/sandeepjain/Downloads/Claudes/ATS_JobApply_Sandeep/logs/workday_click_filter_fix.png",
+  "final_url": "https://hpe.wd5.myworkdayjobs.com/en-US/ACJobSite/job/Software-Engineer_1215279/apply/applyManually",
+  "final_title": "Software Engineer"
+}

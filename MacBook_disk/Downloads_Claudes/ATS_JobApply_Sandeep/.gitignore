@@ -1,0 +1,56 @@
+# Secrets and env
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+*secret*
+*password*
+config/settings.local.json
+config/applicant.local.json
+**/email_config*.json
+!config/*.example.json
+
+# Browser / session profiles
+profiles/
+**/profiles/
+chrome_profile/
+firefox_profile/
+*.profile/
+
+# Personal / resume material
+CV/
+**/CV/
+*.pdf
+*.docx
+Profile_*.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Logs and local data
+logs/
+*.log
+data/
+!data/.gitkeep
+*.sqlite
+*.sqlite3
+
+# Screenshots / captures
+screenshots/
+**/jobs_page_screenshots/
