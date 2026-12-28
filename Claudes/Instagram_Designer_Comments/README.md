@@ -9,7 +9,7 @@ run at a time (`shared/ig_run.lock`).
 | Script | What | Schedule |
 |---|---|---|
 | `comment_designer.py` | ONE comment a day on **@soul__n__souk** (designer: handmade jewellery, corporate gifts; old name sparklebysalika) - newest post / reel not commented yet, appreciating the item shown | daily **12:00**: `com.sandeep.instagram.designer.daily1200` -> `Launchers/scheduled_designer_comment.sh` (hard stop 20 min) |
-| `comment_weekly.py` | ONE comment per account per week on the 12 accounts in `weekly_accounts.txt` (friends / small businesses; the Instagram_Automation list) | **Sunday 12:20**: `com.sandeep.instagram.weekly.sun1220` -> `Launchers/scheduled_weekly_instagram_comments.sh` (hard stop 90 min) |
+| `comment_weekly.py` | ONE comment per account per week on the 12 accounts in `weekly_accounts.txt` (friends / small businesses; the Instagram_Automation list) | **Sunday 20:05** (27 Dec; was Sun 22:50, before that Sun 12:20): `com.sandeep.instagram.weekly.sun1220` -> `Launchers/scheduled_weekly_instagram_comments.sh` (hard stop 80 min, ends before the 21:30 Suneel run) |
 
 Data: `data/designer.db` and `data/weekly.db` (a post is never commented twice). Logs: `logs/`. Telegram after each run.
 By hand: `python3 comment_designer.py --dry-run` / `python3 comment_weekly.py --dry-run [--only handle]` (writes the
@@ -24,6 +24,6 @@ Own database `data/suneelcoach.db` (never two comments on one post, at most one 
 Kimi (DeepInfra, sees the picture + caption) replies to the idea / tip of the post (communication, executive presence,
 listening, leadership), 12-30 words, no links / hashtags / @mentions / promotion. Telegram "Daily comment (@suneelcoach)"
 with the comment text and the link to the comment (the post link if Instagram does not show it).
-Schedule: daily **22:40** (moved from 10:50 on 26 Dec, user: at night; after the 21:30-22:30 Suneel campaign) (`com.sandeep.instagram.suneelcoach.daily1050` -> `helper_scripts/suneelcoach_comment_daily1050.command`
--> `Launchers/scheduled_suneelcoach_comment.sh`, hard stop 20 min). @soul__n__souk is unchanged (default target, 12:00).
+Schedule: daily **22:02** (27 Dec: moved from 22:40, after the 21:30-22:00 Suneel campaign and before the 22:10 GPT Guru run; was 10:50 until 26 Dec) (`com.sandeep.instagram.suneelcoach.daily1050` -> `helper_scripts/suneelcoach_comment_daily1050.command`
+-> `Launchers/scheduled_suneelcoach_comment.sh`, hard stop 7 min - a run takes ~1.5 min; was 20 min). @soul__n__souk is unchanged (default target, 12:00).
 Dry run 26 Dec 15:54 on the "Merry Christmas!" reel: "A lovely reminder that leadership also means sharing joy ..." (not posted).
