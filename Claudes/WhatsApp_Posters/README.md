@@ -34,7 +34,17 @@ Campus Script's cleaned CSV. Sandeep sends the poster himself. Started 2026-12-2
 - The log shows the greeting used for each message; `sent.message_file` records which template was used.
 - The college name is not added to the text (user 25 Dec: Professor + name only).
 
-## A failed send keeps its draft (user 2026-12-25)
+## A failed send is RETRIED in a later cycle, no draft is kept (user 2026-12-27)
+User: a draft does not help - it cannot be sent from the phone, and the Edge is closed when Sandeep is back. Now a
+failed send clears its draft and stays `failed`, so a later cycle tries the number again (at most 3 tries per number;
+`failed_draft` rows, caused by the draft bug, do not count). No more `draft_left` and no "draft left" Telegram.
+If an old draft cannot be cleared (27 Dec, Arpit Upadhyay: the whole draft was selected, but Backspace is dropped while
+Edge is not the front window), the script types over the selected draft (`Input.insertText` arrives even then). The
+typed-text check still has to match before Enter is pressed.
+27 Dec: Arpit Upadhyay (CSJM University) and Aditya Kumar (IIIT Una) put back in the queue (Aditya first, Arpit second).
+Backups: `send_posters.py.bak_20261227_draft`, `data/sent.db.bak_20261227_draft`.
+
+## Until 27 Dec: a failed send kept its draft (user 2026-12-25)
 When a message fails after typing has started, the typed text is **left in the chat** (WhatsApp shows "Draft:" in the
 chat list) so Sandeep can check it and send it by hand. The row gets status **`draft_left`**, and that number is
 **never retried** by the script (no double message after a manual send). A Telegram ACTION line says a draft was left.

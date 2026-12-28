@@ -679,9 +679,21 @@ def send_text(d, text: str, preview: bool = False) -> tuple[str, str]:
     if not box:
         return "failed", "no message box for the text"
     pause(0.6, 1.8); safe_click(d, box); pause(0.6, 1.2)
+    overwrite = False
     if norm(box.get_attribute("innerText") or "") and not cdp_clear(d, box):
+        # 2026-12-27: the old draft is selected but Backspace (a key event) is dropped when Edge is not in front
+        # (27 Dec, Arpit: whole draft highlighted, still there). Input.insertText does arrive: with the whole box
+        # selected, the first typed character replaces the old draft. The typed-text check below still decides.
         shot(d, "draft_not_cleared")
-        return "failed", "an old draft in the message box could not be cleared - not sent"
+        try:
+            d.execute_script("""const b = arguments[0]; b.focus();
+                const r = document.createRange(); r.selectNodeContents(b);
+                const s = window.getSelection(); s.removeAllRanges(); s.addRange(r);""", box)
+            time.sleep(0.4)
+            overwrite = True
+            log("   old draft could not be cleared - typing over it (selected)")
+        except Exception:
+            return "failed", "an old draft in the message box could not be cleared - not sent"
     # 2026-12-23: at 18:00 other jobs open Chrome windows; keys sent to an Edge tab that is not in front are dropped
     # (22 Dec: 9 of 12 failed with 0-1008 of 1171 chars). Tab to the front + focus before every line, one retry.
     def front():
@@ -694,7 +706,8 @@ def send_text(d, text: str, preview: bool = False) -> tuple[str, str]:
     lines = text.split("\n")
     for attempt in (1, 2):
         for i, line in enumerate(lines):
-            front()
+            if not (overwrite and attempt == 1 and i == 0):   # keep the selection: the first character replaces it
+                front()
             for ch in line:
                 cdp_type_char(d, ch)
                 time.sleep(random.uniform(0.06, 0.14))
@@ -710,7 +723,7 @@ def send_text(d, text: str, preview: bool = False) -> tuple[str, str]:
         cdp_clear(d, box); pause(1, 2)
     if squash(text) != squash(typed):
         s = shot(d, "text_mismatch")
-        # 2026-12-25 user: do NOT delete the draft - Sandeep sends it by hand later (status becomes 'draft_left')
+        # 2026-12-27 user: the draft is cleared by the caller and the number is retried in a later cycle (no 'draft_left')
         return "failed", f"the typed text does not match the message ({len(typed)}/{len(norm(text))} chars) - not sent ({s.name})"
     if preview:              # give WhatsApp time to build the link preview card (an image appears above the box)
         for i in range(15):
@@ -1146,15 +1159,18 @@ def main() -> int:
                 status, detail, d = deliver(d, t, text, a)
             except Exception as e:                   # never crash with a half-made message on screen
                 status, detail = "failed", f"script error: {str(e).splitlines()[0][:160]}"
-            if status == "failed":                       # 2026-12-25 user: a typed draft stays for a manual send
+            if status == "failed":
+                # 2026-12-27 user: a draft left in the chat does not help (it cannot be sent from the phone and the
+                # Edge is closed when Sandeep is back) - clear it if possible and RETRY the number in a later cycle
+                # (status stays 'failed'; at most 3 tries per number). Was 'draft_left' (never retried) since 25 Dec.
                 try:
-                    left = d.execute_script("const b = document.querySelector('footer div[contenteditable=\"true\"]');"
-                                            " return b ? (b.innerText || '').trim().length : 0;") or 0
+                    b = d.find_element("css selector", 'footer div[contenteditable="true"]')
+                    if norm(b.get_attribute("innerText") or ""):
+                        cleared = cdp_clear(d, b)
+                        detail += " - draft in the chat " + ("cleared" if cleared else "NOT cleared (the next try types over it)")
                 except Exception:
-                    left = 0
-                if left:
-                    status = "draft_left"
-                    detail += f" - draft of {left} chars LEFT in the chat for a manual send (not retried)"
+                    pass
+                detail += " - will be retried in a later cycle"
             s = shot(d, f"after_{status}")
             con.execute("insert into sent (at, phone, name, college, poster, status, detail, test, email, profile_url, message_file)"
                         " values (?,?,?,?,?,?,?,?,?,?,?)",
@@ -1173,10 +1189,6 @@ def main() -> int:
                         log(f"   contact: NOT saved (script error: {str(e).splitlines()[0][:120]})")
             else:
                 failed += 1
-                if status == "draft_left":
-                    telegram("WhatsApp: message not sent - draft left",
-                             "ACTION - open the WhatsApp Edge on the Mac (drafts are not on the phone): the chat shows 'Draft:'. Check the text and send it by hand "
-                             "(the script will not retry this number).", s)
                 if status in ("logged_out", "unknown_popup", "unsure"):
                     telegram(f"WhatsApp: {status}", f"{detail}\nACTION - see the screenshot.", s)
                     break
