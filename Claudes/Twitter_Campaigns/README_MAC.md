@@ -166,3 +166,4 @@ X shows "Liked". Telegram: status line every run; FAILED on any error, NOT run i
 Also 26 Dec: InternSafar tweets weekly (Mon 12:16), MP replies 1 per run on alternate days (06:00 + 13:50).
 
 - 2026-12-26 (user): after the likes, ONE short appreciative reply (DeepSeek, 6-22 words, no links / hashtags / @mentions, skips sensitive posts, not similar to the last 10) under each liked post, 60-150 s apart; stored in `Database/bangles_likes.db` (comment, comment_result). Hard stop 40 min. Telegram: 'N like(s), M reply(ies)'.
+- 2026-12-27 (user): the likes trust X's search - the top results of the day's search are liked (no own keyword check). Still skipped: ads, replies, already liked, crypto / politics spam. AI (DeepSeek) is used only for the replies.

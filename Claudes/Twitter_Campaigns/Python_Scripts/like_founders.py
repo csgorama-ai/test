@@ -2,8 +2,8 @@
 """@bangles65 likes up to 3 posts a day about builders, founders, investors, funding and grants (user 2026-12-26),
 and replies to each liked post with ONE short appreciative DeepSeek comment (60-150 s apart).
 
-One run a day (night). Search X (Latest tab) for one keyword group (rotates daily), keep only original posts whose text
-really contains one of the keywords (KEYWORD_RE), skip ads, replies, already-liked posts and anything liked before
+One run a day (night). Search X (Latest tab) for one keyword group (rotates daily) and like the TOP results (user
+2026-12-27: trust the search, no own keyword check); skip ads, replies, already-liked posts and anything liked before
 (Database/bangles_likes.db), and like at most --max (default 3). Human pace: 6-15 s page loads, 3-7 s scrolls,
 0.6-1.8 s before a click, 60-150 s between likes. A like counts only when X shows the post as "Liked"; one unconfirmed
 like stops the run. Same Firefox session as the MP replies (profile Twitter_Campaigns/firefox_profile, port 2830).
@@ -51,7 +51,8 @@ KEYWORD_RE = re.compile(
     r"raised|seed( round| funding| stage)?|pre-? ?seed|preseed|series [abc]|grant(s)?|non-dilutive|accelerator(s)?|incubator(s)?|"
     r"angel (investor|investing|round|check)s?|business angel(s)?|vc-backed|venture (capital|fund|funding)|"
     r"y ?combinator|yc|demo day|startup(s)?|entrepreneur(s|ship)?)\b", re.I)
-SKIP_RE = re.compile(r"crypto|airdrop|giveaway|nft|memecoin|presale|forex|casino|betting|onlyfans|18\+|politic|"
+SKIP_RE = re.compile(r"crypto|airdrop|giveaway|nft|memecoin|presale|forex|casino|betting|onlyfans|18\+|politic|senate|congress|"
+                     r"trump|vance|modi|bjp|election|\$[A-Z]{2,6}\b|\btoken(s)?\b|pi network|web3|defi|blockchain|"
                      r"election|riot|war\b|killed|died|rip\b", re.I)
 BLOCK_RE = re.compile(r"rate limit|try again later|too many requests|temporarily locked|"
                       r"your account (is|has been) (locked|suspended|temporarily (locked|restricted))|"
@@ -71,7 +72,7 @@ for (const art of document.querySelectorAll('article')) {
   const liked = btns.some(b => /Liked$/.test(label(b)) || b.getAttribute('data-testid') === 'unlike');
   const txtEl = art.querySelector('[data-testid="tweetText"]');
   const head = (art.innerText || '').slice(0, 300);
-  out.push({status: a, author: a.split('/')[1], text: txtEl ? txtEl.innerText : '', liked: liked,
+  out.push({status: a, author: a.split('/')[1], text: (txtEl && txtEl.innerText.trim()) ? txtEl.innerText : (art.innerText || ''), liked: liked,
             ad: /\bAd\b|Promoted/.test(head), reply: /Replying to/.test(head), btn: like || null});
 }
 return out;"""
@@ -219,6 +220,8 @@ def main() -> int:
         log("logged in as @" + me)
         goto(d, "https://x.com/search?q=" + urllib.parse.quote(query) + "&src=typed_query&f=live")
         seen = set()
+        why = {"liked already": 0, "ad": 0, "reply": 0, "no like button": 0, "own post": 0, "no keyword": 0,
+               "spam / sensitive": 0, "liked before": 0}  # (no "no keyword": the search decides)
         for _ in range(12):                                # screens to look at
             stop = blocked(d)
             if stop:
@@ -229,11 +232,13 @@ def main() -> int:
                     continue
                 seen.add(s)
                 txt = " ".join((p.get("text") or "").split())
-                if p["liked"] or p["ad"] or p["reply"] or not p.get("btn") or p["author"].lower() == ACCOUNT:
-                    continue
-                if not KEYWORD_RE.search(txt) or SKIP_RE.search(txt):
-                    continue
-                if con.execute("select 1 from likes where status=?", (s,)).fetchone():
+                reason = ("liked already" if p["liked"] else "ad" if p["ad"] else "reply" if p["reply"] else
+                          "no like button" if not p.get("btn") else "own post" if p["author"].lower() == ACCOUNT else
+                          # 2026-12-27 (user): trust X's search - like the top results; no own keyword check
+                          "spam / sensitive" if SKIP_RE.search(txt) else
+                          "liked before" if con.execute("select 1 from likes where status=?", (s,)).fetchone() else "")
+                if reason:
+                    why[reason] += 1
                     continue
                 log(f"  candidate {s}: {txt[:110]!r}")
                 if DRY:
@@ -266,6 +271,15 @@ def main() -> int:
                 break
             d.execute_script("window.scrollBy({top: arguments[0], behavior: 'smooth'});", random.randint(500, 900))
             pause(3, 7)
+        n_art = d.execute_script("return document.querySelectorAll('article').length")
+        log(f"  looked at {len(seen)} post(s) ({n_art} on the page now); skipped: " +
+            ", ".join(f"{k} {v}" for k, v in why.items() if v) + (f"; url {d.current_url[:90]}" if not seen else ""))
+        if liked == 0:
+            try:
+                shot = os.path.join(LOGS_DIR, f"like_founders_nothing_{time.strftime('%Y%m%d_%H%M%S')}.png")
+                d.save_screenshot(shot); log("  screenshot:", shot)
+            except Exception:  # noqa: BLE001
+                pass
         # 2026-12-26 (user): a short appreciative reply under each liked post (not after an X notice)
         if to_comment and not DRY and not (stop and stop != "like not confirmed"):
             try:
