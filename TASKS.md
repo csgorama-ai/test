@@ -25,14 +25,14 @@ out of this list (and gets "DONE" in its numbered entry below). Older "Pending" 
 - [WAITING FOR SANDEEP] P2. Disable the 2 old one-off launchd jobs `resume.other.once` (18 Dec) and `resume.jobs.once`
   (20 Dec): done long ago, but still loaded - they would run again next December. (telegram.cleanup.long.once was
   moved to _disabled on 26 Dec, user.)
-- [WAITING FOR SANDEEP] P3. Campus Telegram: also say whether the public IP is NEW or the same as an earlier day
+- [DONE 27 Dec] P3. Campus Telegram: warning when the public IP is the same as yesterday (entry 122)
   (offered 26 Dec, user testing whether mobile data gives a new IP each day).
 - [WAITING FOR SANDEEP] P4. Move the 4 nightly GPT Guru Instagram runs (~6 h a day) to the Windows laptop - suggested
   26 Dec as the most time-consuming Mac job; would free the Mac's night (then all 4 LinkedIn waves could go to the night).
 - [WAITING FOR SANDEEP] P5. GitHub repository size: the MacBook-disk copy adds ~2.8 GB (repo ~6 GB; GitHub recommends
   < 5 GB). Option: leave out more data folders (elasticmail, CRM data ...). First push 27 Dec 11:00.
-- [CHECK] P8. First runs to check (27 Dec): 00:50-05:20 Instagram with the new geckodriver; 22:40 @suneelcoach comment;
-  21:30 Suneel campaign comment links; 23:10 X likes + replies; 23:50 / 03:10 Easy Apply single waves; 05:12 LinkedIn
+- [CHECK] P8. First runs to check (27 Dec): 00:50-05:20 Instagram with the new geckodriver; @jain35 / @internsafar2026 half-time split; new GPT Guru runs 09:12, 16:55, 20:05, 22:10; 22:02 @suneelcoach comment (was 22:40); tonight (Sun 27 Dec) 20:05 weekly comments, first at the new time;
+  21:30 Suneel campaign comment links; 23:10 X likes + replies (27 Dec: first run trusting the search - check the posts liked, not mission-critical); 23:50 / 03:10 Easy Apply single waves; 05:12 LinkedIn
   likes; 11:00 GitHub push incl. MacBook_disk; Wed 30 Dec 04:00 first weekly log cleanup (~2.2 GB).
 
 ## In progress
@@ -1353,3 +1353,99 @@ out of this list (and gets "DONE" in its numbered entry below). Older "Pending" 
 ### 112. Campus: email the clean CSV to placementhub.support@gmail.com (user 2026-12-26) - DONE, first use next run
 - run_full_automation.py email_csv() after the Telegram (from jainsandeep729 via its app password, ATS/email_config729.json;
   user: use it until another Google app password exists). Telegram if the email fails. Backup *.bak_20261226_email.
+### 113. X @bangles65 likes: 0 likes on 26 Dec 23:10 - FIXED 27 Dec 15:13
+- Cause: POSTS_JS read the text only from [data-testid="tweetText"], which X does not give in this layout -> every post
+  "no keyword" (dry run: 16 of 17). Fix: fall back to the article's own text. Dry run after the fix: 3 candidates.
+- Added: per-run counts of skip reasons + a screenshot when nothing is liked; SKIP_RE also politics names and crypto
+  ($TICKER, token, Pi Network, web3, DeFi, blockchain). Backup like_founders.py.bak_20261227_diag. Next real run: 23:10.
+- Same 26 Dec: @AppKiAawaz 3 likes (3 x "like not confirmed" on the timeline, then OK from profiles), 0 follows (all
+  already followed); MP replies 26 + 27 Dec 13:50 posted 1 each - fine.
+- 27 Dec (user): Hiredly password sent to the bot chat, password only (title "Hiredly"). Hiredly has its OWN saved
+  password (my.hiredly.com in ATS/data/ats_credentials.json - in the Windows zip). The daily 09:30 cleanup deletes it after 24-48 h.
+- 27 Dec (user): X likes trust the search - like the TOP 3 results of the day's search; own keyword check dropped
+  (it used no AI tokens - only the 3 replies use DeepSeek). Still skipped: ads, replies, already liked / liked before,
+  own posts, crypto / politics spam. Backup like_founders.py.bak_20261227_trust. Sandeep checks later if the search is accurate.
+- 27 Dec (user: "only one comment for Suneel coach"): Suneel campaign 8 -> ONE comment a day on a college post (with his
+  handle), stop 22:30 -> 22:00 (helper instagram_suneel_daily2030.command, backup *.bak_20261227_one). Plus the ONE daily
+  comment on @suneelcoach's own post (22:40, unchanged) = 2 Suneel comments a day. READMEs + COMMANDS.md updated.
+### 114. Instagram: @internsafar2026 got no time in the GPT Guru runs (user 2026-12-27) - FIXED, from tonight 00:50
+- 27 Dec: @jain35 26 comments, @internsafar2026 1 (skipped "not enough time left" in the 00:50 / 02:05 / 04:15 runs).
+- scheduled_instagram.sh: step() takes an own end; @jain35 stops at the half of the run's window (normal end), then
+  @internsafar2026 gets the rest. Backup *.bak_20261227_split. Bizathon (placementhub_bcc_2026) not running since
+  23 Dec (replaced by GPT Guru) - asked Sandeep whether to bring it back.
+- 27 Dec (user: two accounts -> more cycles): 2 extra GPT Guru Instagram runs, both accounts (half time each):
+  09:12 (5 each, stop 10:00) and 16:55 (5 each, stop 17:42) - in the free gaps between WhatsApp cycles.
+  plists instagram.college.daily0912 / .daily1655, helpers instagram_scheduled_daily0912/1655.command. 6 GPT Guru runs a day now.
+### 115. Evening window for the Campus Script: 19:00-21:00 only (user 2026-12-27) - DONE
+- 26 Dec run (mobile IP 223.228.32.188 - a new IP vs 25 Dec 106.195.11.135): 19:09-19:23, 14 min; searches 2 saved,
+  6 genuinely empty, 0 Google blocks; CSV 230 contacts (6 new) on Telegram.
+- Reserved window shortened 19:00-24:00 -> 19:00-21:00 (central README, launcher comment). 21:00-24:00 free again for
+  scheduled jobs (now there: 21:05 reply-needed, 21:30 Gmail archive + Suneel campaign, 22:40 @suneelcoach, 22:50 MP
+  replies / Sun weekly, 23:10 X likes, 23:50 Easy Apply wave 4). The mobile-data flag still makes jobs skip while a run is on.
+### 116. Campus window 19:00-20:00, 20:00-24:00 for more Instagram cycles (user 2026-12-27) - DONE
+- User: "allocate 1 hour, 7 to 8"; "8 to 12 for the increased number of Instagram cycles".
+- Campus launcher hard stop 75 -> 60 min (`Run_Campus_Script_OnDemand.command`).
+- New GPT Guru runs, both accounts, half time each: 20:05 Mon-Sat (6 each, stop 21:25, plist instagram.college.daily2005)
+  and 22:10 daily (8 each, stop 23:40, plist instagram.college.daily2210). 8 GPT Guru runs a day (7 on Sundays).
+- @suneelcoach comment 22:40 -> 22:02, hard stop 20 -> 7 min (a run takes ~1.5 min), so it ends before 22:10.
+- Weekly Instagram comments Sun 22:50 -> Sun 20:05, hard stop 90 -> 80 min (ends before the 21:30 Suneel run);
+  the 20:05 GPT Guru run skips Sundays so the two never meet. Weekly days rule unchanged (Mon / Wed / Sun).
+- Evening now: 19:00-20:00 Campus, 20:05-21:25 GPT Guru (Sun: weekly), 21:30-22:00 Suneel, 22:02 @suneelcoach,
+  22:10-23:40 GPT Guru, 23:50 Easy Apply wave 4. X jobs 22:50 / 23:10 use another browser (no Instagram overlap).
+- Central README section 4, COMMANDS.md, Campus / Instagram_College_Comments / Instagram_Designer_Comments READMEs updated.
+  Backups *.bak_20261227(b). First runs to check 28 Dec (P8).
+### 117. WhatsApp: no drafts, retry in a later cycle (user 2026-12-27) - DONE
+- 17:45 run: Arpit Upadhyay - Edge connection dropped twice while typing; the half-typed draft was selected but
+  Backspace was dropped (Edge not in front) -> draft_left. User: a draft does not help, retry in a future cycle.
+- send_posters.py: a failed send clears its draft and stays 'failed' (retried, max 3 tries); 'draft_left' and its
+  Telegram removed; a draft that cannot be cleared is typed over (whole box selected + Input.insertText).
+- DB: Arpit row 79 -> failed; Aditya row 71 -> failed_draft (2 of his 3 failures were the draft bug). Queue now:
+  Aditya 1st, Arpit 2nd -> the 08:30 run on 28 Dec. Check that run (P8).
+### 118. Instagram night runs merged - option C2 (user 2026-12-27) - DONE
+- Why: @internsafar2026 rarely finished a comment (a comment takes ~10 min at human speed; short runs split in half).
+- Night 1: 00:50-03:05, 8 per account (plist instagram.college.daily2230; merged with the 02:05 run).
+- Night 2: 03:55-08:25, 14 per account (plist instagram.college.daily1915, moved from 04:15; merged with the 05:20 run).
+- instagram.college.daily1405 and .daily0520 moved to LaunchAgents/_disabled.
+- LinkedIn likes 05:12 -> 03:42; Telegram joined-chat cleanup 04:11 -> 03:50.
+- scheduled_instagram.sh busy(): also waits for like_founder_posts.py. If Naukri Gomathy/Milind (hard stop 04:10) is
+  still running at 03:55, Instagram waits for it (no overlap; less Instagram time that night).
+- Backups /tmp/c2_bak, scheduled_instagram.sh.bak_20261227_c2, README.md.bak_20261227_c2. Check 28 Dec runs (P8).
+### 119. LinkedIn Easy Apply: 3 waves instead of 4 (user 2026-12-27) - DONE
+- Wave 4 (23:50, plist linkedin.easyapply.wave4) moved to LaunchAgents/_disabled. Waves now 03:10, 10:45, 18:30.
+- Central README (rows + stopped list) and LinkedIn README_MAC.md updated.
+- Free now: 23:40-00:15 (offered to Sandeep: let the 22:10 Instagram run go on to 00:10).
+### 120. Naukri hard stops shorter (user 2026-12-27) - DONE
+- Launchers/scheduled_naukri.sh: Gomathy / Milind 60 -> 30 min (03:10-03:40), jain35 30 -> 20 min (00:15-00:35).
+- Gomathy / Milind now always end before the 03:55 Instagram run (removes the C2 overlap risk). Backup *.bak_20261227.
+- Recent runs: Gomathy 27 Dec 18 min (done); Gomathy/Milind hit 60 min on 22-25 Dec; jain35 hit 30 min on 27 Dec.
+  Progress is saved per page, so a stopped run continues next time.
+### 121. Naukri (jain35, Gomathy, Milind) export for the Windows 10 laptop (user 2026-12-27) - DONE, waiting for the move
+- Zip on the Seagate: /Volumes/Seagate/Naukri_Win10_2026-12-27.zip (4,956,222 bytes, 193 files,
+  SHA-256 846df4b585ce542a2900fff4e17577469795d297133de5c92c25f7661e4eca6f). Build folder /Volumes/Seagate/Naukri_Win10_build.
+  Both are in .gitignore (credentials inside - never on GitHub).
+- Contents: the 3 projects (code, config, data, CVs) + shared\ with everything from outside the folders
+  (LinkedIn_JobsAutomation helpers + keywords + FAQ db, CRM configs + exclusions + companies db, profile docx,
+  DeepSeek deepseek_key.json + api_keys.json, NVIDIA keys, email1001.json, Telegram token / chat id, ntfy code,
+  summary-email helper, Mac wrappers + plists for reference) + make_links.cmd (junctions) + README_WINDOWS.md for the vendor.
+- Credentials included (user): 3 Naukri passwords, DeepSeek, NVIDIA, Gmail app password, Telegram bot.
+- README has the step to change the machine name in Telegram / ntfy / email to "[Windows Laptop]" (section 5).
+- Left out: browser profiles (fresh Naukri sign-in per account), logs, backups, .git_local_history.
+- Mac schedules stay ON until the laptop has had one good run per account; then move the 3 naukri.* plists to _disabled
+  and give the freed 00:15-00:35 / 03:10-03:40 to Instagram / WhatsApp / X.
+### 122. Campus Script: warn when the public IP is the same as yesterday (user 2026-12-27) - DONE
+- Run_Campus_Script_OnDemand.command: at the start, this run's IP vs the last run on an earlier day (campus log
+  "on demand, public IP" lines). Same -> Telegram WARNING + ACTION (mobile data / flight mode off-on, start again);
+  the run continues. Tested: logic for new / same / unreadable IP; one TEST message sent to Telegram (delivered).
+### 123. Suneel campaign: comment only on serious posts (user 2026-12-27) - DONE
+- 21:30 run: the comment with @suneelcoach went on a meme reel (@kdc_efx, reel Ct_EBUCAGVC, "When 1st years girls
+  come to clg 😂😂"). Comment link https://www.instagram.com/p/Ct_EBUCAGVC/c/18065857016545965/ (still online - asked
+  Sandeep whether to delete it).
+- campaign.json serious_posts_only=true; college_prompts.is_serious_post() (no caption -> skip; meme words -> skip;
+  DeepSeek SERIOUS/NOT); college_suite.py skips and tries another post. GPT Guru not changed.
+- Test: meme, fun reel, empty, condolence -> skipped; pharmacy rally, placement drive, Christmas greeting -> serious.
+  Backups *.bak_20261227_serious. First real use: tomorrow 21:30.
+### 124. Instagram: block student-run college handles in all campaigns (user 2026-12-27) - DONE
+- data/blocked_handles.txt (+ load_blocked_handles / block_handle in src/college_utils.py); load_colleges() drops them
+  for every campaign. Auto-add when the serious-post check finds a meme / fun / casual post (college_suite.py).
+- First entry kdc_efx. Tested: kdc_efx no longer in the list (2047 colleges); auto-add works once (test entry removed).
+  Backups college_utils.py.bak_20261227_block (original from git), college_suite.py.bak_20261227_serious.

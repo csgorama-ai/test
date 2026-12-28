@@ -1,0 +1,127 @@
+# Backup of the whole Seagate disk to github.com/csgorama-ai/test (public; user 2026-12-20, task 46).
+# Rule (Sandeep): everything is uploaded EXCEPT keys, passwords and credentials.
+# Keys / passwords live in the files and folders below, never inside scripts.
+
+# --- keys, passwords, credentials ---
+.env
+.env.*
+*.env
+!.env.example
+*credential*
+*Credential*
+*secret*
+*Secret*
+*password*
+*Password*
+*token*.json
+*token*.txt
+*_token
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+.netrc
+keysai/
+nvidia_keys/
+nvidia keys2/
+email_config*.json
+mail_config*.json
+mail_config*.json.bak*
+/Claudes/shared/secrets/
+/Launchers/secrets/
+keys.json
+keys_*.json
+*_keys.json
+email[0-9]*.json
+naukri_credentials.json
+naukri_config.json.bak*
+# KimiStudio (2026-12-21): NVIDIA + DeepSeek key files; Microsoft fonts (licensed with Windows, keep private)
+/Claudes/KimiStudio/keys/
+/Claudes/KimiStudio/shared/fonts/
+/Claudes/KimiStudio/.venv/
+/Claudes/KimiStudio/data/_last_reply.json
+*.bak_20261220_cred
+
+# --- saved web pages from logged-in sessions (they carry the site's session tokens) ---
+page_at_stop.html
+/Claudes/FacebookComment/debug_*.html
+/Claudes/ATS/Survey/saved_searches/
+/Claudes/ATS/Workday/downloaded/*.html
+/Claudes/ATS/LinkedIn-Post*.html
+/Claudes/ATS/Eightfold/logs/**/form.html
+/Claudes/Script_to_run_all_LinkedIn_Instagram_scripts/logs_and_reports/jobs_failure.html
+*_files/
+
+# --- logged-in browser sessions (cookies = credentials) ---
+*profile*/
+*Profile*/
+user_data*/
+*_user_data/
+*user_data_*/
+.chrome_*/
+
+# --- old per-project Git history (may hold old keys) ---
+.git_local_history/
+
+# --- system / cache files ---
+._*
+.DS_Store
+.fseventsd/
+.Spotlight-V100/
+.Trashes/
+$RECYCLE.BIN/
+System Volume Information/
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.pytest_cache/
+
+# --- temporary copy from 20 Dec (to be deleted) ---
+/GitHub_Backup/
+
+# --- files over GitHub's 100 MB limit (added by the backup script) ---
+
+# --- flagged by the key scan (gitleaks); not uploaded ---
+/MacBook_disk/Downloads_Claudes/Brevo/Your SMTP Settings.txt
+/MacBook_disk/Downloads_Claudes/CRM/Colleges/India/FacultyScraper/configmailgun/mailgun_config.json
+/MacBook_disk/Downloads_Claudes/CRM/Companies/India/NasscomScraper/debug/page.html
+/MacBook_disk/Downloads_Claudes/CRM/Companies/India/NasscomScraper/logs/scrape_emails_2026-08-08_04-52-53.log
+/MacBook_disk/Downloads_Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/shared/LinkedIn_JobsAutomation/suite_scripts/logs_and_reports/jobs_failure.html
+/MacBook_disk/Downloads_Claudes/zeroclone/provider_config.json
+/Claudes/Campus_Hiring_Drive_LinkedIn/07_Automated_Search_Launcher/downloads/Verify it’s you To help keep your account safe, Google wants to make sure it’s really you trying to sign in. Learn more (25_12_2026 19：04：42).html
+/Claudes/Campus_Hiring_Drive_LinkedIn/07_Automated_Search_Launcher/downloads/https：_www.google.com_search？q=site％3Alinkedin.com％2Fposts％2F＋％22CONNECTING＋WITH＋COLLEGES％22＋after％3A2026-12-20＋before％3A2026-12-25 (25_12_2026 19：52：13).html
+/Claudes/Campus_Hiring_Drive_LinkedIn/07_Automated_Search_Launcher/downloads/https：_www.google.com_search？q=site％3Alinkedin.com％2Fposts％2F＋％22Calling＋All＋TPOs％22＋after％3A2026-12-20＋before％3A2026-12-25 (25_12_2026 19：46：46).html
+/Claudes/Campus_Hiring_Drive_LinkedIn/07_Automated_Search_Launcher/downloads/https：_www.google.com_search？q=site％3Alinkedin.com％2Fposts％2F＋％22Campus＋Hiring＋Drive＋2026％22＋after％3A2026-12-20＋before％3A2026-12-25 (25_12_2026 19：35：39).html
+/Claudes/Campus_Hiring_Drive_LinkedIn/07_Automated_Search_Launcher/downloads/https：_www.google.com_search？q=site％3Alinkedin.com％2Fposts％2F＋％22Campus＋Hiring＋Drive＋2027％22＋after％3A2026-12-20＋before％3A2026-12-25 (25_12_2026 19：41：16).html
+/Claudes/Campus_Hiring_Drive_LinkedIn/07_Automated_Search_Launcher/downloads/https：_www.google.com_search？q=site％3Alinkedin.com％2Fposts％2F＋％22We％27re＋Hiring＋Through＋Campus＋Placements％22＋after％3A2026-12-20＋before％3A2026-12-25 (2….html
+/Claudes/Campus_Hiring_Drive_LinkedIn/processed/site：linkedin.com_posts_ ＂CAMPUS HIRING DRIVE＂ after：2026-12-20 before：2026-12-25 - Google Search (25_12_2026 19：33：37).html
+/Claudes/Campus_Hiring_Drive_LinkedIn/processed/site：linkedin.com_posts_ ＂Campus Hiring Drive 2026＂ after：2026-12-20 before：2026-12-25 - Google Search (25_12_2026 19：35：32).html
+/Claudes/Campus_Hiring_Drive_LinkedIn/processed/site：linkedin.com_posts_ ＂Campus Hiring Drive 2027＂ after：2026-12-20 before：2026-12-25 - Google Search (25_12_2026 19：05：37).html
+/Claudes/Campus_Hiring_Drive_LinkedIn/processed/site：linkedin.com_posts_ ＂Campus Placement Drive Opportunity＂ after：2026-12-20 before：2026-12-25 - Google Search (25_12_2026 19：34：05).html
+/Claudes/Campus_Hiring_Drive_LinkedIn/processed/site：linkedin.com_posts_ ＂Campus Placement Drive Opportunity＂ after：2026-12-20 before：2026-12-25 - Google Search (25_12_2026 19：34：10).html
+/Claudes/Campus_Hiring_Drive_LinkedIn/processed/site：linkedin.com_posts_ ＂Campus Placement Drive Opportunity＂ after：2026-12-20 before：2026-12-25 - Google Search (25_12_2026 19：34：14).html
+/Claudes/Campus_Hiring_Drive_LinkedIn/processed/site：linkedin.com_posts_ ＂Hiring Through Campus Placements＂ after：2026-12-20 before：2026-12-25 - Google Search (25_12_2026 19：34：45).html
+/Claudes/Campus_Hiring_Drive_LinkedIn/processed/site：linkedin.com_posts_ ＂Hiring Through Campus Placements＂ after：2026-12-20 before：2026-12-25 - Google Search (25_12_2026 19：34：51).html
+/Claudes/Campus_Hiring_Drive_LinkedIn/processed/site：linkedin.com_posts_ ＂Hiring Through Campus Placements＂ after：2026-12-20 before：2026-12-25 - Google Search (25_12_2026 19：34：55).html
+/Claudes/Campus_Hiring_Drive_LinkedIn/processed/site：linkedin.com_posts_ ＂We're Hiring Through Campus Placements＂ after：2026-12-20 before：2026-12-25 - Google Search (25_12_2026 19：58：06).html
+/Claudes/Campus_Hiring_Drive_LinkedIn/processed/site：linkedin.com_posts_ ＂campus placement＂ after：2026-12-20 before：2026-12-25 - Google Search (25_12_2026 19：34：12).html
+/Claudes/Campus_Hiring_Drive_LinkedIn/processed/site：linkedin.com_posts_ ＂campus placement＂ after：2026-12-20 before：2026-12-25 - Google Search (25_12_2026 19：34：54).html
+/Claudes/Campus_Hiring_Drive_LinkedIn/saved_linkedin_posts/7540463083257958400.html
+/Launchers/logs/scheduled_email_actions.log
+
+# PumbleDigest (2026-12-22): keys and private team chats never go to the public repo
+/Claudes/PumbleDigest/.env
+/Claudes/PumbleDigest/api_keys.json
+/Claudes/PumbleDigest/deepseek.json
+/Claudes/PumbleDigest/raw/
+/Claudes/PumbleDigest/output/
+/Claudes/PumbleDigest/.git_local_history/
+/Claudes/PumbleDigest/.venv/
+/Claudes/PumbleDigest/logs/
+# 2026-12-25 ATS Windows package: contains the Gmail app password and AI keys - never push
+/ATS_Windows.zip
+/ATS_Win10_*.zip
