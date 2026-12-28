@@ -133,6 +133,16 @@ campus related). Nothing from the control search is saved.
 - 2026-12-26 (user): 1-2 min between searches (`QUERY_GAP = (60, 120)`, was 20-45 s); an empty page is no longer
   reloaded and not loaded a second time - one control search 6-15 s later decides "empty" or "blocked".
 
+## Time window 19:00-20:00, hard stop 60 min (user 2026-12-27)
+The Campus Script owns 19:00-20:00 (was 19:00-21:00; the 26 Dec run took 14 min). `Run_Campus_Script_OnDemand.command`
+stops the run 60 min after it starts (was 75). From 20:05 the evening Instagram runs use the time after it.
+
+## Same IP as yesterday -> Telegram warning (user 2026-12-27)
+At the start, `Run_Campus_Script_OnDemand.command` compares this run's public IP with the IP of the last run on an
+earlier day (the `on demand, public IP` lines in `Launchers/logs/scheduled_campus_hiring.log`). Same IP -> Telegram
+"WARNING - Campus Script: same IP as yesterday" with the ACTION to switch the phone's mobile data (or flight mode)
+off and on and start again. The run is not stopped. A new IP is only noted in the Terminal; an unreadable IP is not compared.
+
 ## Daily 19:00 reminder (user 2026-12-26)
 launchd `com.sandeep.campus.reminder.daily1900` -> `~/Downloads/Claudes/helper_scripts/campus_reminder_daily1900.command`
 sends a Telegram "ACTION - Campus Script on mobile data" with the steps and the Terminal command. The run itself is
