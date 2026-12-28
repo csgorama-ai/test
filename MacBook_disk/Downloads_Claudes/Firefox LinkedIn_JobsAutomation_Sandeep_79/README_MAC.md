@@ -107,6 +107,10 @@ launchctl print gui/$(id -u)/com.sandeep.linkedin.easyapply.daily0700 | head -40
 
 One-shot overnight wait (optional; LaunchAgent is the durable path): `src/arm_double_prove_overnight.sh` waits until 07:00 IST then runs the same double-prove script.
 
+## 2026-12-27 (user): 3 waves a day
+Easy Apply now runs **3 waves**: **03:10**, **10:45**, **18:30**. The 23:50 wave 4 (`com.sandeep.linkedin.easyapply.wave4`)
+is stopped (plist in `~/Library/LaunchAgents/_disabled/`). Likes moved to **03:42** (after wave 1).
+
 ## 2026-12-26 (user): waves spread over the day, plus a 2-like job
 - The 4 Easy Apply waves are now **4 separate scheduled runs**, each ONE wave (~18-22 min, own hard stop), hours apart:
   **08:10** (wave 1, force-apply, waits for the morning Instagram run), **10:45**, **18:30**, **23:50**

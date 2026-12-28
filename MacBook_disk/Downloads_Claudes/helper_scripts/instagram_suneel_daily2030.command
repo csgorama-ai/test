@@ -1,6 +1,6 @@
 #!/bin/zsh
 # Evening Instagram run (22:30, user 2026-12-16): 6 comments per account, hard stop 00:10. Started by launchd via Terminal.
-IG_CAMPAIGN=suneel /bin/zsh /Volumes/Seagate/Launchers/scheduled_instagram.sh 8 0 22:30   # 2026-12-26 user: Suneel Agarwal campaign, @jain35 only
+IG_CAMPAIGN=suneel /bin/zsh /Volumes/Seagate/Launchers/scheduled_instagram.sh 1 0 22:00   # 2026-12-27 user: ONE comment a day (was 8), @jain35 only
 rc=$?
 # Close this script's own Terminal window when it ends (user 2026-12-12: no "[Process completed]" windows left).
 MYTTY="$(tty)"
