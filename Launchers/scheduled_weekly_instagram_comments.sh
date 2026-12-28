@@ -9,7 +9,7 @@ source /Volumes/Seagate/Launchers/preflight.sh
 preflight "Weekly Instagram comments (12 accounts)" "/Volumes/Seagate/Claudes/shared/firefox_profile_jain35" || exit 0
 echo "================ $(date '+%Y-%m-%d %H:%M:%S') weekly Instagram comments"
 cd /Volumes/Seagate/Claudes/Instagram_Designer_Comments || { echo "ERROR: project not found (Seagate connected?)"; exit 1; }
-source /Volumes/Seagate/Launchers/hard_stop.sh; hard_stop_watchdog 90
+source /Volumes/Seagate/Launchers/hard_stop.sh; hard_stop_watchdog 80
 caffeinate -i python3 -u -X utf8 comment_weekly.py < /dev/null
 rc=$?
 echo "$(date '+%Y-%m-%d %H:%M:%S') weekly Instagram comments finished, exit $rc"

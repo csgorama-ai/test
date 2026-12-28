@@ -47,7 +47,7 @@ busy() {
   pgrep -f 'pull_adp_jobs.py|apply_adp_job.py|followup_incomplete.py' >/dev/null && { echo "an ADP run"; return 0; }
   pgrep -f 'pull_breezy_jobs.py|apply_breezy_job.py|verify_breezy_applications.py' >/dev/null && { echo "a Breezy run"; return 0; }
   pgrep -f 'run_full_pipeline.py|apply_workday_jobs.py' >/dev/null && { echo "the Workday run"; return 0; }
-  pgrep -f 'run_easy_apply_firefox.py|run_double_prove_cycles.sh' >/dev/null && { echo "LinkedIn"; return 0; }
+  pgrep -f 'run_easy_apply_firefox.py|run_double_prove_cycles.sh|like_founder_posts.py' >/dev/null && { echo "LinkedIn"; return 0; }   # 2026-12-27: + LinkedIn likes (03:42)
   pgrep -f 'src/naukri_apply_jobs.py' >/dev/null && { echo "a Naukri run"; return 0; }
   pgrep -f 'run_other_states_campaign.py' >/dev/null && { echo "Twitter"; return 0; }
   pgrep -f 'apply_teamtailor_job.py|apply_manatal_job.py|apply_zoho_job.py|apply_phenom_job.py' >/dev/null && { echo "a guest ATS run"; return 0; }
@@ -102,16 +102,18 @@ stop_new_drivers() {
   return 0
 }
 
-step() {  # $1 = launcher, $2 = max, $3 = label. Runs it with a time limit (the deadline).
-  local left=$(( deadline - $(date +%s) ))
+step() {  # $1 = launcher, $2 = max, $3 = label, $4 = optional own end (epoch). Runs it with a time limit.
+  local stop_at=${4:-$deadline}
+  [ "$stop_at" -gt "$deadline" ] && stop_at=$deadline
+  local left=$(( stop_at - $(date +%s) ))
   if [ "$left" -lt 600 ]; then echo "$(date '+%H:%M') not enough time left for $3 - skipped"; return 9; fi
   echo "$(date '+%H:%M:%S') START $3 (max $2, ${left}s left)"
   DRIVERS_BEFORE=" $(pgrep -f 'geckodriver|chromedriver' | tr '\n' ' ') "     # 2026-12-26: drivers already running
   zsh "$L/$1" --max "$2" < /dev/null &
   local pid=$!
   while kill -0 $pid 2>/dev/null; do
-    if [ $(date +%s) -ge $deadline ]; then
-      echo "$(date '+%H:%M') hard stop reached during $3 - stopping it"
+    if [ $(date +%s) -ge $stop_at ]; then
+      echo "$(date '+%H:%M') $([ "$stop_at" -lt "$deadline" ] && echo "this account's half of the time" || echo "hard stop") reached during $3 - stopping it"
       pkill -TERM -P $pid 2>/dev/null; kill -TERM $pid 2>/dev/null; sleep 5
       pkill -f -- "-profile /Volumes/Seagate/Claudes/shared/firefox_profile_jain35" 2>/dev/null
       pkill -f -- "--user-data-dir=$HOME/Downloads/Claudes/Instagram_Internsafar/brave_profile" 2>/dev/null
@@ -133,7 +135,11 @@ if [ "$IG_CAMPAIGN" = "suneel" ]; then
   c_mid=$(sqlite3 "$DB" "select count(*) from college_comments" 2>/dev/null || echo 0)
   DMS=0
 elif [ "$COMMENTS_EACH" -gt 0 ]; then
-  step 01_College_Comments_PlacementHub.command "$COMMENTS_EACH" "comments jain35"; rc1=$?
+  # 2026-12-27 (user): @internsafar2026 got no time (1 comment vs 26 on 27 Dec) - @jain35 gets the FIRST HALF of the
+  # run's time, @internsafar2026 the rest (after the 90 s pause). Stopping at the half is a normal end (code 8).
+  half_at=$(( $(date +%s) + (deadline - $(date +%s) - 90) / 2 ))
+  step 01_College_Comments_PlacementHub.command "$COMMENTS_EACH" "comments jain35" "$half_at"; rc1=$?
+  [ "$rc1" -eq 8 ] && [ "$(date +%s)" -lt "$deadline" ] && rc1=0      # half time used up = normal end
   c_mid=$(sqlite3 "$DB" "select count(*) from college_comments" 2>/dev/null || echo 0)
   [ "$rc1" -eq 2 ] && echo "Instagram block on jain35 - remaining steps skipped (45 min cool-down)"
   if [ "$rc1" -ne 2 ]; then

@@ -10,7 +10,7 @@ source /Volumes/Seagate/Launchers/preflight.sh
 preflight "Daily comment (@suneelcoach)" "/Volumes/Seagate/Claudes/shared/firefox_profile_jain35" || exit 0
 echo "================ $(date '+%Y-%m-%d %H:%M:%S') daily comment @suneelcoach"
 cd /Volumes/Seagate/Claudes/Instagram_Designer_Comments || { echo "ERROR: project not found (Seagate connected?)"; exit 1; }
-source /Volumes/Seagate/Launchers/hard_stop.sh; hard_stop_watchdog 20
+source /Volumes/Seagate/Launchers/hard_stop.sh; hard_stop_watchdog 7
 caffeinate -i python3 -u -X utf8 comment_designer.py --target suneelcoach < /dev/null
 rc=$?
 echo "$(date '+%Y-%m-%d %H:%M:%S') suneelcoach comment finished, exit $rc"

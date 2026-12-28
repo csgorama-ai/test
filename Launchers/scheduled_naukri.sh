@@ -67,7 +67,7 @@ done
 
 # 2026-12-17 user: hard stop - Milind and Gomathy 60 min, Sandeep / jain35 75 min (Milind took ~3 h 10 min and pushed
 # the 17:35 ADP run out).
-case "$WHO" in milind|gomathy) HARD_STOP_MIN=60 ;; sandeep) HARD_STOP_MIN=30 ;; *) HARD_STOP_MIN=0 ;; esac   # 2026-12-26 user: jain35 30 min   # user 2026-12-17; jain35 75 -> 60 min user 2026-12-23
+case "$WHO" in milind|gomathy) HARD_STOP_MIN=30 ;; sandeep) HARD_STOP_MIN=20 ;; *) HARD_STOP_MIN=0 ;; esac   # 2026-12-27 user: shorter - Gomathy/Milind 60 -> 30, jain35 30 -> 20; 2026-12-26 user: jain35 30 min   # user 2026-12-17; jain35 75 -> 60 min user 2026-12-23
 kill_tree() {  # $1 = pid: the process and everything it started
   local c
   for c in $(pgrep -P "$1" 2>/dev/null); do kill_tree "$c"; done
