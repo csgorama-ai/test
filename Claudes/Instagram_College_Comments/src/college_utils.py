@@ -40,6 +40,35 @@ def normalize_ig_handle(raw: str) -> str:
     return h.lstrip("@").strip().lower()
 
 
+# 2026-12-27 (user): handles that look run by students (memes, fun reels) instead of a proper social media team are
+# BLOCKED for every campaign. One handle per line; "#" starts a note. Added by hand or automatically when a post
+# fails the serious-post check for meme / fun reasons (block_handle()).
+BLOCKED_HANDLES_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "blocked_handles.txt")
+
+
+def load_blocked_handles() -> set:
+    try:
+        with open(BLOCKED_HANDLES_FILE, encoding="utf-8") as f:
+            return {normalize_ig_handle(ln.split("#", 1)[0]) for ln in f if ln.split("#", 1)[0].strip()}
+    except FileNotFoundError:
+        return set()
+
+
+def block_handle(handle: str, reason: str) -> bool:
+    """Add a handle to blocked_handles.txt (once). Never raises. True when newly added."""
+    h = normalize_ig_handle(handle)
+    if not h or h in load_blocked_handles():
+        return False
+    try:
+        with open(BLOCKED_HANDLES_FILE, "a", encoding="utf-8") as f:
+            f.write(f"{h}  # {time.strftime('%Y-%m-%d')} auto: {reason[:120]}\n")
+        logger.info(f"  ⛔ @{h} added to the blocked handles (no more comments in any campaign): {reason[:80]}")
+        return True
+    except Exception as e:
+        logger.warning(f"  ⚠  could not block @{h}: {e}")
+        return False
+
+
 def load_colleges(csv_path=COLLEGES_CSV):
     """
     Read the college list CSV. Returns a list of dicts:
@@ -58,7 +87,9 @@ def load_colleges(csv_path=COLLEGES_CSV):
         f_csv = open(csv_path, 'r', encoding='cp1252')
 
     colleges, seen = [], set()
-    dropped = {"inactive": 0, "not primary": 0, "low match score": 0, "no handle": 0, "duplicate handle": 0}
+    blocked = load_blocked_handles()
+    dropped = {"inactive": 0, "not primary": 0, "low match score": 0, "no handle": 0, "duplicate handle": 0,
+               "blocked (student-run)": 0}
     with f_csv as f:
         reader = csv.DictReader(f)
         for row in reader:
@@ -82,6 +113,9 @@ def load_colleges(csv_path=COLLEGES_CSV):
                 continue
             if handle in seen:
                 dropped["duplicate handle"] += 1
+                continue
+            if handle in blocked:
+                dropped["blocked (student-run)"] += 1
                 continue
             seen.add(handle)
             colleges.append({

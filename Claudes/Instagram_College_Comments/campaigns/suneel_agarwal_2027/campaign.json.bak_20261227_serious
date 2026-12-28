@@ -1,0 +1,58 @@
+{
+  "id": "suneel_agarwal_2027",
+  "name": "Suneel Agarwal - communication skills for students",
+  "brand": "Suneel Agarwal",
+  "mode": "event",
+  "shuffle": false,
+  "recomment_days": 36500,
+  "_recomment_note": "user 2026-12-26: own database - every college gets this comment once; colleges already commented in gpt_guru_2027 may get it too",
+  "input_csv": "college_instagram_handles.csv",
+  "comments_per_run": 60,
+  "primary_handles_only": true,
+  "min_match_score": 0.8,
+  "about": "encouraging colleges to develop their students' communication skills (beyond spoken English: articulating thoughts, structured communication, active listening, executive presence, professional conversations), and to follow Suneel Agarwal on LinkedIn for his insights.",
+  "_source_note": "user 2026-12-26 via the bot: LinkedIn https://www.linkedin.com/in/suneelagarwal, 6 key points (communication beyond English, executive presence, listening skills, structured communication, communication as a force multiplier, professional conversations), the draft text and WhatsApp +91 98210 37546",
+  "event_prompt": {
+    "event": "a short note (it follows) on a skill area that matters for their students' careers - this is NOT an event, do not name the skill",
+    "forbidden_words": [
+      "Suneel",
+      "Agarwal",
+      "LinkedIn",
+      "linkedin",
+      "PlacementHub",
+      "GPT Guru",
+      "InternSafar",
+      "communication",
+      "English",
+      "event",
+      "upcoming",
+      "contest",
+      "competition",
+      "register",
+      "hosting",
+      "we are",
+      "we're",
+      "join us",
+      "session"
+    ],
+    "bridge": "one bridge sentence that says, in your own words, that one skill area deserves special attention for students' careers, and ends with a colon because a short note on it follows. Do not name the skill.",
+    "extra_rules": "You are a visitor commenting on the college's post, NOT the college and NOT an organiser: never write 'our students', 'we', 'we are hosting' or 'join us'; write 'your students' or 'students'. Nothing is being organised: no event, programme, session or registration."
+  },
+  "fallbacks": [
+    "What a lovely glimpse of campus life!\n\nA thought on preparing students for the professional world:",
+    "Wonderful to see this from your campus!\n\nOne area that matters a lot for students' careers:"
+  ],
+  "body": "",
+  "footer": "An important area that colleges need to pay much greater attention to is the development of communication skills.\n\nIt goes beyond spoken English. Students need to learn how to articulate their thoughts, present ideas logically, listen actively, engage in meaningful conversations and communicate their knowledge with confidence.\n\nI would encourage college management, faculty members and students to follow Suneel Agarwal on LinkedIn. His perspectives on communication, executive presence, listening skills, professional interactions and leadership offer some valuable insights.\n\nA good starting point for colleges looking to prepare students for the professional world.\n\nConnect with him and explore his posts: Suneel Agarwal on LinkedIn - linkedin.com/in/suneelagarwal\nWhatsApp: +91 98210 37546\nInstagram: @suneelcoach",
+  "second_comment": "",
+  "_second_comment_note": "user 2026-12-26: only ONE comment per post",
+  "poster": {
+    "enabled": false,
+    "attach_to": [
+      "dm"
+    ]
+  },
+  "second_comment_first": false,
+  "_instagram_handle_note": "user 2026-12-26 13:47 via the bot: https://www.instagram.com/suneelcoach/ -> 'Instagram: @suneelcoach' added under the WhatsApp line",
+  "last_run_date": "2026-12-27"
+}

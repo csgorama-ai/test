@@ -85,6 +85,13 @@ While an event campaign runs, the scheduled job exits with "not run today: Insta
 - 05:20 daily (launchd `com.sandeep.instagram.college.daily0520`): `scheduled_instagram.sh 10 0` = up to 10 comments from
   jain35, 90 s pause, up to 10 from internsafar2026, no DMs. Hard stop 08:25. It waits for other automations first and
   skips (with a Telegram alert) if less than 1 hour is left. One Telegram message at the end with the counts.
+- All GPT Guru runs (both accounts, @jain35 gets the first half of the time, @internsafar2026 the rest):
+  00:50 (8 each, stop 03:05), 03:55 (14 each, stop 08:25), 09:12 (5, 10:00), 16:55 (5, 17:42),
+  [27 Dec, user option C2: the 4 night runs merged into 2 longer ones, so @internsafar2026 gets 65-135 min per run;
+  02:05 `daily1405` and 05:20 `daily0520` plists moved to `_disabled/`; 04:15 `daily1915` now runs 03:55]
+  20:05 Mon-Sat (6, 21:25; plist `instagram.college.daily2005`, added 27 Dec), 22:10 daily (8, 23:40; plist
+  `instagram.college.daily2210`, added 27 Dec). 19:00-20:00 stays free for the Campus Script (mobile data).
+- Suneel Agarwal campaign: 21:30, 1 comment, stop 22:00 (@jain35 only).
 - DM run at 21:00: stopped, plist in `~/Library/LaunchAgents/_disabled/`.
 - Event campaigns: no schedule, started by hand.
 ## History
@@ -126,14 +133,14 @@ copy of the same Mozilla release (v0.37.1) fixed it - old file kept as `~/.wdm/g
 
 ## Suneel Agarwal campaign (user 2026-12-26)
 Promotes Suneel Agarwal's communication-skills work instead of PlacementHub / InternSafar. **@jain35 only, ONE comment per
-post**, daily **21:30**, 8 comments, stop 22:30 (moved from 20:30 on 26 Dec).
+post**, daily **21:30**, **1 comment a day** (user 27 Dec; was 8), stop 22:00.
 - Campaign: `campaigns/suneel_agarwal_2027/campaign.json` (own database `data/college_comments.db`: every college gets it
   once; colleges already commented for GPT Guru may get it too - user OK). Mode `event`: DeepSeek writes 1-2 sentences
   about the post + a bridge line (it may not name the skill, Suneel or LinkedIn), then the fixed text = Sandeep's draft +
   "Suneel Agarwal on LinkedIn - linkedin.com/in/suneelagarwal" + "WhatsApp: +91 98210 37546".
 - Instagram handle: to be added later by Sandeep (line "Instagram: @<handle>" under the WhatsApp line).
 - Run chain: launchd `com.sandeep.instagram.suneel.daily2030` -> `helper_scripts/instagram_suneel_daily2030.command`
-  -> `IG_CAMPAIGN=suneel Launchers/scheduled_instagram.sh 8 0 22:30` -> `launchers/05_College_Comments_Suneel_jain35.command`
+  -> `IG_CAMPAIGN=suneel Launchers/scheduled_instagram.sh 1 0 22:00` -> `launchers/05_College_Comments_Suneel_jain35.command`
   -> `src/college_suite_suneel.py` (settings `config/run_settings_suneel.json`).
 - Preview one comment without posting: `cd src && python3 _preview_suneel.py`.
 - 2026-12-26 also fixed: the wrapper counted comments in the old placementhub_bcc_2026 database, so the GPT Guru
@@ -145,3 +152,27 @@ post**, daily **21:30**, 8 comments, stop 22:30 (moved from 20:30 on 26 Dec).
 - 2026-12-26 (user): after posting, `find_my_comment_url()` reads the direct link of OUR comment (its timestamp link,
   `.../p|reel/<code>/c/<id>/`) and stores it in `college_comments.comment_url` (`record_comment_url()`, column added
   automatically). The Suneel Telegram lists that comment link (the post link only if Instagram did not show it).
+- 2026-12-27 (user): each GPT Guru run splits its time - @jain35 gets the FIRST HALF of the window (then it is stopped,
+  a normal end), @internsafar2026 the rest after the 90 s pause. Before, @jain35 used nearly all of it and
+  @internsafar2026 was skipped in 3 of 4 runs (27 Dec: 26 vs 1 comments). `Launchers/scheduled_instagram.sh` (`half_at`).
+
+## Suneel campaign: serious posts only (user 2026-12-27)
+The 27 Dec Suneel comment (with @suneelcoach) went on a 2023 meme reel of @kdc_efx ("When 1st years girls come to
+clg 😂😂 wait till end"). Campaigns with `"serious_posts_only": true` in campaign.json (now `suneel_agarwal_2027`)
+check every post before commenting (`is_serious_post()` in `src/college_prompts.py`):
+1. no caption text -> skipped (cannot be judged);
+2. word check: laughing emojis, meme / funny / prank / troll, "wait till end", "when 1st years", clg, crush ... -> skipped;
+3. DeepSeek decides SERIOUS (academics, placements, seminars, achievements, formal events and greetings) or NOT
+   (memes, fun reels, gossip, personal, tragedy). An AI error counts as NOT.
+A skipped post logs "🚫 Not a serious post" and the next post of the college is tried (at most 3 per college).
+The GPT Guru campaign is not changed (flag not set). Tested 27 Dec on 7 sample captions: all as expected.
+
+## Blocked handles: student-run accounts (user 2026-12-27)
+`data/blocked_handles.txt` lists handles that are never commented on (or DMed) again, in **every** campaign
+(GPT Guru, Suneel, any new one): accounts that look run by students (memes, fun reels) rather than a proper social
+media team. `load_colleges()` (`src/college_utils.py`) drops them when the list is read ("blocked (student-run)" in the log).
+- By hand: add one handle per line (`#` starts a note).
+- Automatic: when the serious-post check (Suneel campaign) finds a meme / fun / casual post, the handle is added
+  (`block_handle()`, log line "⛔ ... added to the blocked handles") and no other post of it is tried. Not blocked for:
+  no caption, condolence / tragedy, AI error.
+- First entry: `kdc_efx` (Kuppam Degree College, the 27 Dec meme reel).

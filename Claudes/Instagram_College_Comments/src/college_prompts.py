@@ -751,6 +751,48 @@ def _generate_event_opening(recent_bodies, caption: str) -> tuple[str, str, dict
     return body, "fallback", plan
 
 
+# 2026-12-27 (user): the Suneel Agarwal comment (it tags @suneelcoach) went on a meme reel ("When 1st years girls come
+# to clg 😂😂 wait till end"). Campaigns with campaign.json "serious_posts_only": true comment only on SERIOUS posts:
+# quick word check first, then the AI decides. No caption text = cannot be judged = not commented.
+_NOT_SERIOUS_RE = re.compile(
+    r"😂|🤣|😆|😜|🤪|\bmeme\b|\bmemes\b|\bfunny\b|\bcomedy\b|\bprank\b|\btroll|\blol\b|\blmao\b|wait till (the )?end|"
+    r"\bwhen (1st|first|2nd|second|3rd|final)[- ]?years?\b|\bclg\b|\bcrush\b|\bgirlfriend\b|\bboyfriend\b|"
+    r"\bbunk|\bbackbench|\brelatable\b|#fun\b|#memes?\b|#comedy\b|#funny\b|#trending\b|#viral\b",
+    re.I)
+
+def is_serious_post(caption: str, other_comments=None) -> tuple[bool, str]:
+    """True when the post is serious enough to carry a professional campaign comment (academics, placements,
+    seminars, workshops, achievements, events, admissions, official notices). Never raises: on an AI error the
+    post counts as NOT serious (safe side)."""
+    cap = (caption or "").strip()
+    if not caption_has_text(cap):
+        return False, "no caption text - cannot check that it is a serious post"
+    m = _NOT_SERIOUS_RE.search(cap)
+    if m:
+        return False, f"looks like a fun / meme post ('{m.group(0)}')"
+    prompt = (
+        "An Instagram post from an Indian college account. Decide if it is a SERIOUS post on which a professional "
+        "comment about students' communication skills and careers fits well.\n"
+        "SERIOUS: academics, placements, internships, seminars, workshops, guest lectures, conferences, "
+        "competitions, achievements, awards, admissions, official notices, college events and celebrations "
+        "presented formally (e.g. national days, annual day, sports day, convocation).\n"
+        "NOT SERIOUS: memes, jokes, comedy or 'relatable' reels, pranks, trends, music / dance reels made for fun, "
+        "student gossip, romance, personal photos, promotions of unrelated products, and anything about death, "
+        "illness, accidents or tragedy.\n"
+        f"Caption: \"{cap[:700]}\"\n"
+        + (f"Some comments: {' | '.join(c[:80] for c in (other_comments or [])[:4])}\n" if other_comments else "")
+        + "Answer with one word, SERIOUS or NOT, then a dash and at most 8 words of reason."
+    )
+    try:
+        raw, _key = suite_nvidia_chat(prompt, max_tokens=30, temperature=0.0)
+    except Exception as e:
+        return False, f"AI check failed ({str(e)[:60]}) - skipped to be safe"
+    ans = (raw or "").strip()
+    if re.match(r"^\W*serious\b", ans, re.I):
+        return True, ans[:80]
+    return False, f"AI: {ans[:80] or 'no answer'}"
+
+
 def get_next_comment(recent_comments=None, caption: str = "", recent_styles=None,
                      other_comments=None) -> tuple[str, str, dict]:
     """

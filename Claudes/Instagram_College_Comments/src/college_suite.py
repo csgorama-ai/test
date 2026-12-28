@@ -29,7 +29,7 @@ from ig_human_pace import (   # shared/scripts/ig_human_pace.py: human-speed pac
     check_blocked, guard_start,
 )
 from college_utils import (
-    get_browser_for_task, close_browser, human_delay, speak_text, send_report_email, load_colleges,
+    get_browser_for_task, close_browser, human_delay, speak_text, send_report_email, load_colleges, block_handle,
     wait_for_human_check, ig_click_save_login_info, is_instagram_onetap_page, get_logged_in_username,
     HUMAN_CHECKS
 )
@@ -41,7 +41,7 @@ from college_db import (
 from college_prompts import (
     log_ai_provider_config, generate_comment_variant, get_next_comment, mark_comment_posted,
     variants_used_count, variants_used_list, strip_footer, caption_matches, caption_has_text, pick_tagline,
-    build_footer
+    build_footer, is_serious_post
 )
 
 
@@ -827,6 +827,18 @@ def ig_comment_on_college_post(driver, conn, college: dict, post_url: str, post_
     if caption_matches(" ".join([caption] + other_comments), SENSITIVE_CAPTION_KEYWORDS):
         logger.info(f"  🕯️ Condolence / tribute post on @{handle} post #{post_n} — not commenting, trying another post")
         return (False, False, "", "", "", "")
+    if (_cc.CAMPAIGN or {}).get("serious_posts_only"):          # 2026-12-27 user: Suneel campaign - serious posts only
+        ok, why = is_serious_post(caption, other_comments)
+        if not ok:
+            logger.info(f"  🚫 Not a serious post on @{handle} post #{post_n} ({why}) — not commenting, trying another post")
+            # 2026-12-27 user: a meme / fun post means the handle is run by students -> blocked for every campaign
+            # (not for: no caption, tragedy, AI error)
+            if re.search(r"meme|joke|fun\b|funny|comedy|prank|troll|relatable|gossip|romance|trend|casual|vibe",
+                         why, re.I) and not re.search(r"death|tragedy|condolence|illness|AI check failed", why, re.I):
+                block_handle(handle, why)
+                return (False, False, "", "", "", "blocked")
+            return (False, False, "", "", "", "")
+        logger.info(f"  ✔ Serious post ({why})")
 
     context_caption = caption if caption_has_text(caption) else ""
     if not context_caption and not other_comments:
@@ -1047,6 +1059,10 @@ def run_task_college_comments(driver, conn, colleges):
                 interacted_last = interacted_last or liked or commented
                 if liked:
                     summary_stats["liked"] += 1
+                if post_skip == "blocked":                 # 2026-12-27: student-run handle - no more posts tried
+                    skipped["blocked (student-run)"] = skipped.get("blocked (student-run)", 0) + 1
+                    _result(college, "skipped — blocked (student-run handle)")
+                    break
                 if post_skip == "comments limited":
                     comments_limited_hits += 1
                     if comments_limited_hits >= 2:
