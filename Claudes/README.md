@@ -25,7 +25,7 @@ Last updated: 2026-12-14.
 
 | I want to ... | Project | How |
 |---|---|---|
-| Apply to LinkedIn Easy Apply jobs | `LinkedIn_JobsAutomation` | 4 waves: 03:10, 10:45, 18:30, 23:50 (+ 2 likes at 05:12) |
+| Apply to LinkedIn Easy Apply jobs | `LinkedIn_JobsAutomation` | 3 waves: 03:10, 10:45, 18:30 (23:50 wave stopped 27 Dec, user) (+ 2 likes at 03:42) |
 | Apply on Naukri (Sandeep / Gomathy / Milind) | `Naukri_Automation_37`, `Chrome Gomathy_72`, `Milind_62` | jain35 00:15 daily (30 min); Gomathy / Milind alternate at 03:10 |
 | Apply on company career sites (ATS) | `ATS/` (see `ATS/ATS_RESEARCH_README.md`) | moved to the Windows 10 laptop 2026-12-25 (not scheduled on the Mac); setup: `/Volumes/Seagate/README_WINDOWS.md` |
 | Apply on job portals (NaukriGulf, Hiredly, Bayt) | `ATS/JobPortals` | Windows laptop (not on the Mac) |
@@ -34,7 +34,7 @@ Last updated: 2026-12-14.
 | See which emails need my reply | `ATS/EmailActions` | scheduled 08:00 / 20:30 |
 | Handle replies to my job applications (interview / recruiter drafts in Gmail, questionnaires, rejections) | `ATS/ResponseHandler` (README there) | every 2 hours at :10, summary 20:10 |
 | Get questions only I can answer (Telegram + email) | `ATS/shared/ask_user.py` | runs after the email check |
-| Comment on college Instagram posts (competition campaign) | `Instagram_College_Comments` | scheduled 00:50, 02:05, 04:15, 05:20 (GPT Guru); 21:30 Suneel Agarwal campaign (@jain35) |
+| Comment on college Instagram posts (competition campaign) | `Instagram_College_Comments` | scheduled 00:50-03:05, 03:55-08:25, 09:12, 16:55, 20:05 (Mon-Sat), 22:10 (GPT Guru, both accounts); 21:30 Suneel Agarwal campaign (@jain35) |
 | Run an Instagram event campaign for one city | `Instagram_College_Comments` -> `launchers/Run_Event_Campaign.command` | on request only (ask the agent) |
 | Delete one of our Instagram comments | `Instagram_College_Comments/src/delete_my_comment.py` | by hand |
 | Post certificates (one image per post) on Instagram @internsafar2026 | `Instagram_Certificates`: put images in `input/`, double-click `Post_Certificates.command` (README there) | on demand only |
@@ -58,7 +58,7 @@ Last updated: 2026-12-14.
 ## 2a. On demand on MOBILE DATA (Google searches for LinkedIn posts) - ask the agent by these names
 Rule (user 2026-12-24): Google blocks the home Wi-Fi IP, so the projects that search Google for LinkedIn posts run ONLY
 on demand, after Sandeep switches the computer to MOBILE DATA (phone hotspot; its IP changes often, fewer blocks).
-Never scheduled. Best time 19:00-24:00 - this window is kept free of other heavy jobs. Everything else stays on the
+Never scheduled. Time 19:00-20:00 (user 27 Dec: 1 hour, launcher hard stop 60 min - the 26 Dec run took 14 min) - this window is kept free of other heavy jobs. Everything else stays on the
 home Wi-Fi. Switch back to Wi-Fi when the run is done.
 
 | Name (say this to the agent) | Project | Where | How to run |
@@ -148,47 +148,48 @@ home Wi-Fi. Switch back to Wi-Fi when the run is done.
 ## 4. Scheduled jobs (daily, IST) - the master list
 Rule (user 2026-12-15): this table is the list of scheduled jobs. Whenever a schedule is added, changed, stopped or
 removed, this table is updated in the same step, so the list is read here (no `launchctl` needed). Checked against
-launchd: 2026-12-26 16:55 (37 loaded jobs, conflict check done, table rebuilt after the ATS move). Before that (2026-12-15) added: MSEDCL tweet 22:15, cache cleanup 04:00, Instagram evening 22:30, RCS phone 2 08:15 / 13:15 / 18:15, Gmail archive 21:30.
+launchd: 2026-12-27 15:40 (40 loaded jobs, table rebuilt after the ATS move). Before that (2026-12-15) added: MSEDCL tweet 22:15, cache cleanup 04:00, Instagram evening 22:30, RCS phone 2 08:15 / 13:15 / 18:15, Gmail archive 21:30.
 
-Evening window (user 2026-12-24): 19:00-24:00 is kept for the on-demand Google-search projects on mobile data
+Evening window (user 2026-12-24, shortened 2026-12-27 to 19:00-20:00; 20:00-24:00 is used for extra Instagram runs): 19:00-20:00 is kept for the on-demand Google-search projects on mobile data
 (section 2a). Heavy jobs were moved out of it; the small checks still scheduled there (email check 20:30, reply needed
 21:05, Gmail archive 21:30, responses / WhatsApp check every 2 h, hourly status / Telegram retry) and every other job
 SKIP their run while `/Volumes/Seagate/Launchers/MOBILE_DATA_RUN.flag` is set by a running on-demand launcher.
 
 | Time (IST) | Job | Project / script | launchd label (`com.sandeep.` + ...) |
 |---|---|---|---|
-| 00:15 | Naukri apply, Sandeep (jain35), hard stop 30 min (user 26 Dec; was 08:10 / 60 min) | `Naukri_Automation_37` | `naukri.jain35.daily0830` (runs 00:15) |
-| 00:50 | Instagram college comments, night run: 6 per account, stop 01:55 | `Instagram_College_Comments` (`scheduled_instagram.sh 6 0 01:55`) | `instagram.college.daily2230` (runs 00:50) |
-| 02:05 | Instagram college comments, 6 per account, stop 03:00 (was 13:12 until 25 Dec) | `Instagram_College_Comments` (`scheduled_instagram.sh 6 0 03:00`) | `instagram.college.daily1405` (runs 02:05) |
-| 03:10 | Naukri apply, Gomathy OR Milind - they ALTERNATE (Gomathy 17, 19, 21 Dec ...; Milind 18, 20, 22 Dec ...); hard stop 60 min (was 14:57 until 25 Dec) | `Chrome Gomathy_72`, `Milind_62` | `naukri.gomathy.daily1030`, `naukri.milind.daily1530` (both run 03:10) |
-| 03:10 | LinkedIn Easy Apply WAVE 1 of 4 (~20 min, force-apply; with Naukri Gomathy / Milind, own Firefox; was 08:10, then 09:12 until 26 Dec) | `LinkedIn_JobsAutomation` (`src/run_single_wave.sh 1`) | `linkedin.easyapply.daily0700` (runs 03:10) |
+| 00:15 | Naukri apply, Sandeep (jain35), hard stop 20 min (user 27 Dec; was 30, before 26 Dec 08:10 / 60 min) | `Naukri_Automation_37` | `naukri.jain35.daily0830` (runs 00:15) |
+| 00:50 | Instagram college comments (GPT Guru), NIGHT RUN 1: 8 per account, stop 03:05 (27 Dec, user option C2: the 00:50 and 02:05 runs merged into one; @jain35 first half, @internsafar2026 the rest) | `Instagram_College_Comments` (`scheduled_instagram.sh 8 0 03:05`) | `instagram.college.daily2230` (runs 00:50) |
+| 03:10 | Naukri apply, Gomathy OR Milind - they ALTERNATE (Gomathy 17, 19, 21 Dec ...; Milind 18, 20, 22 Dec ...); hard stop 30 min (was 60 until 27 Dec; ends by 03:40, before the 03:55 Instagram run) (was 14:57 until 25 Dec) | `Chrome Gomathy_72`, `Milind_62` | `naukri.gomathy.daily1030`, `naukri.milind.daily1530` (both run 03:10) |
+| 03:10 | LinkedIn Easy Apply WAVE 1 of 3 (~20 min, force-apply; with Naukri Gomathy / Milind, own Firefox; was 08:10, then 09:12 until 26 Dec) | `LinkedIn_JobsAutomation` (`src/run_single_wave.sh 1`) | `linkedin.easyapply.daily0700` (runs 03:10) |
+| 03:42 | LinkedIn likes: at most 2 posts about investment / founders / builders / grants / startups / incubation / accelerators (random 1-2 search words; Easy Apply account), HARD STOP 5 min (was 05:12 until 27 Dec; waits for Easy Apply wave 1) | `LinkedIn_JobsAutomation` (`src/like_founder_posts.py`, `Launchers/scheduled_linkedin_likes.sh`) | `linkedin.likes.daily0315` (runs 03:42) |
+| 03:50 | Telegram joined-chat cleanup (~2 min; was 04:11 until 27 Dec) | `Telegram_Joined_Cleanup` | `telegram.cleanup.daily2200` (runs 03:50) |
+| 03:55 | Instagram college comments (GPT Guru), NIGHT RUN 2: 14 per account, stop 08:25 (27 Dec, user option C2: the 04:15 and 05:20 runs merged into one; @jain35 first half, @internsafar2026 the rest) | `Instagram_College_Comments` (`scheduled_instagram.sh 14 0 08:25`) | `instagram.college.daily1915` (runs 03:55) |
 | 04:00 (Wednesdays) | WEEKLY cache / temporary-file cleanup (was daily 04:00 + 15:00 until 26 Dec), every project folder on BOTH disks (browser caches, `__pycache__`, `._*`, old `*.tmp`; never logins, databases, code). Also LOG cleanup (`cleanup_logs.py`, user 26 Dec): log files and log-folder screenshots older than 14 days deleted, growing logs over 5 MB cut to their last 2 MB | `/Volumes/Seagate/Launchers/cleanup_caches.py` (each folder: `Cleanup_Cache_Temp.command`) | `cleanup.caches.daily0400` (runs Wed 04:00) |
-| 04:11 | Telegram joined-chat cleanup (~2 min; was 07:30 until 26 Dec) | `Telegram_Joined_Cleanup` | `telegram.cleanup.daily2200` (runs 04:11) |
-| 04:15 | Instagram college comments (GPT Guru, 2 comments per college), 7 per account, stop 05:10 (was 16:42 until 25 Dec) | `Instagram_College_Comments` (`scheduled_instagram.sh 7 0 05:10`) | `instagram.college.daily1915` (runs 04:15) |
-| 05:12 | LinkedIn likes: at most 2 posts about investment / founders / builders / grants / startups / incubation / accelerators (random 1-2 search words; Easy Apply account), HARD STOP 5 min (was 03:15) | `LinkedIn_JobsAutomation` (`src/like_founder_posts.py`, `Launchers/scheduled_linkedin_likes.sh`) | `linkedin.likes.daily0315` (runs 05:12) |
-| 05:20 | Instagram college comments (jain35 Firefox, then internsafar2026 Brave, 10 each), stop 08:25 | `Instagram_College_Comments` | `instagram.college.daily0520` |
 | 05:45 | Pumble team digest (5 open-action CSVs) | `PumbleDigest` | `pumble.digest.daily0545` |
 | 08:00 | Email check + questions for Sandeep | `ATS/EmailActions`, `ATS/shared/ask_user.py` | `email.actions.twicedaily` |
 | 09:00 | Failure report: MAJOR + Minor Telegrams | `/Volumes/Seagate/Launchers/daily_failure_report.py` | `failure.report.daily0900` |
+| 09:12 | Instagram GPT Guru comments, extra daytime run (user 27 Dec): 5 per account, stop 10:00; @jain35 first half of the time, @internsafar2026 the rest | `Instagram_College_Comments` (`scheduled_instagram.sh 5 0 10:00`) | `instagram.college.daily0912` |
 | 09:30 | Telegram bot chat: delete messages older than 24 h (bot + Sandeep + Windows PC; a bot can only delete < 48 h), hard stop 15 min, no Telegram unless FAILED | `Telegram_Bot_Cleanup` (`clear_old_messages.py`, `Launchers/scheduled_bot_cleanup.sh`) | `telegram.botcleanup.daily0930` |
 | 10:30 | Inbox Hiring Emailer | `LinkedIn_Inbox_Hiring_Emailer_PublicLI_68` | `inbox.hiring.daily1630` (runs 10:30) |
-| 10:45 | LinkedIn Easy Apply WAVE 2 of 4 (~20 min) | `LinkedIn_JobsAutomation` (`src/run_single_wave.sh 2`) | `linkedin.easyapply.wave2` |
+| 10:45 | LinkedIn Easy Apply WAVE 2 of 3 (~20 min) | `LinkedIn_JobsAutomation` (`src/run_single_wave.sh 2`) | `linkedin.easyapply.wave2` |
 | 11:00 | GitHub backup of the whole Seagate disk to csgorama-ai/test (only changes; keys / passwords left out; Telegram only on failure) | `Launchers/github_backup` | `github.backup.daily1100` |
 | 12:00 | Designer comment: ONE comment on the newest post of @soul__n__souk (jain35) | `Instagram_Designer_Comments` | `instagram.designer.daily1200` |
 | 12:16 (Mondays) | X @bangles65: InternSafar campaign (10 tweets), WEEKLY since 26 Dec (was twice a day) | `Twitter_Campaigns` (`scheduled_twitter.sh 12:16`) | `twitter.internsafar.daily1230` (runs Mon 12:16) |
 | 13:50 | X @bangles65: MP replies, ONE reply - ALTERNATE days only (27, 29, 31 Dec ...) | `Twitter_Campaigns` (`scheduled_mp_replies.sh 13:50`) | `twitter.mpreplies.daily1230` (runs 13:50) |
 | 15:22 | X engagement @AppKiAawaz: 3 cycles x (3 likes + 1 follow), hard stop 45 min (was 14:57 / 60 min until 25 Dec) | `Twitter_AppKiAawaz_Engage` | `twitter.appkiaawaz.engage.daily2215` (runs 15:22) |
-| 18:30 | LinkedIn Easy Apply WAVE 3 of 4 (~20 min) | `LinkedIn_JobsAutomation` (`src/run_single_wave.sh 3`) | `linkedin.easyapply.wave3` |
+| 16:55 | Instagram GPT Guru comments, extra daytime run (user 27 Dec): 5 per account, stop 17:42; @jain35 first half, @internsafar2026 the rest | `Instagram_College_Comments` (`scheduled_instagram.sh 5 0 17:42`) | `instagram.college.daily1655` |
+| 18:30 | LinkedIn Easy Apply WAVE 3 of 3 (~20 min) | `LinkedIn_JobsAutomation` (`src/run_single_wave.sh 3`) | `linkedin.easyapply.wave3` |
 | 19:00 | Telegram reminder: ACTION - start the Campus Script on mobile data by hand (steps + Terminal command; not sent while a mobile-data run is already going) | `helper_scripts/campus_reminder_daily1900.command` | `campus.reminder.daily1900` |
+| 20:05 (Mon-Sat) | Instagram GPT Guru comments, evening run (user 27 Dec): 6 per account, stop 21:25; @jain35 first half, @internsafar2026 the rest | `Instagram_College_Comments` (`scheduled_instagram.sh 6 0 21:25`) | `instagram.college.daily2005` (Mon-Sat) |
+| 20:05 (Sundays) | Weekly comments: one per account on the 12 accounts in `weekly_accounts.txt`, hard stop 80 min (was Sun 22:50 until 27 Dec) | `Instagram_Designer_Comments` (`comment_weekly.py`) | `instagram.weekly.sun1220` (runs Sun 20:05) |
 | 20:30 | Email check + questions for Sandeep | `ATS/EmailActions`, `ATS/shared/ask_user.py` | `email.actions.twicedaily` |
 | 21:05 | "Email reply needed" Telegram | `ATS/ResponseHandler/email_reply_needed.py` | `responses.emailreply.daily2105` |
-| 21:30 | Instagram Suneel Agarwal campaign (communication skills; @jain35 only, ONE comment per post, 8 comments, stop 22:30; skips while a mobile-data run is on; Telegram lists the comment links) | `Instagram_College_Comments` (`IG_CAMPAIGN=suneel scheduled_instagram.sh 8 0 22:30`) | `instagram.suneel.daily2030` (runs 21:30) |
+| 21:30 | Instagram Suneel Agarwal campaign (communication skills; @jain35 only, ONE comment a day (was 8 until 27 Dec), with his LinkedIn / WhatsApp / Instagram @suneelcoach, stop 22:00; skips while a mobile-data run is on; Telegram lists the comment links) | `Instagram_College_Comments` (`IG_CAMPAIGN=suneel scheduled_instagram.sh 1 0 22:00`) | `instagram.suneel.daily2030` (runs 21:30) |
 | 21:30 | Gmail clean-up: job mails that need nothing -> label `ApplicationReceived` + archived; AI decides per mail | `ATS/ResponseHandler/archive_confirmations.py` (`scheduled_archive_job_mails.sh`) | `gmail.archive.daily2130` |
-| 22:40 | Daily comment: ONE comment on the newest post of @suneelcoach (Suneel Agarwal, communication coach; jain35; Kimi writes a reply to the post's idea) | `Instagram_Designer_Comments` (`comment_designer.py --target suneelcoach`) | `instagram.suneelcoach.daily1050` (runs 22:40) |
+| 22:02 | Daily comment: ONE comment on the newest post of @suneelcoach (Suneel Agarwal, communication coach; jain35; Kimi writes a reply to the post's idea), hard stop 7 min (a run takes ~1.5 min) - was 22:40 until 27 Dec | `Instagram_Designer_Comments` (`comment_designer.py --target suneelcoach`) | `instagram.suneelcoach.daily1050` (runs 22:02) |
+| 22:10 | Instagram GPT Guru comments, late evening run (user 27 Dec): 8 per account, stop 23:40; @jain35 first half, @internsafar2026 the rest | `Instagram_College_Comments` (`scheduled_instagram.sh 8 0 23:40`) | `instagram.college.daily2210` |
 | 22:50 | X @bangles65: MP replies, ONE reply - ALTERNATE days only (was 06:00 until 26 Dec) | `Twitter_Campaigns` (`scheduled_mp_replies.sh 22:50`) | `twitter.mpreplies.daily0600` (runs 22:50) |
-| 22:50 (Sundays) | Weekly comments: one per account on the 12 accounts in `weekly_accounts.txt` (was Sun 12:20 until 26 Dec) | `Instagram_Designer_Comments` (`comment_weekly.py`) | `instagram.weekly.sun1220` (runs Sun 22:50) |
 | 23:10 | X @bangles65 likes: at most 3 posts about builders / founders / investors / funding / grants (keyword group rotates daily, spam filtered) + ONE short appreciative DeepSeek reply under each liked post (60-150 s apart), hard stop 40 min; Telegram status, FAILED on any error | `Twitter_Campaigns` (`Python_Scripts/like_founders.py`, `Launchers/scheduled_bangles_likes.sh`) | `twitter.bangleslikes.daily2310` |
-| 23:50 | LinkedIn Easy Apply WAVE 4 of 4 (~20 min) | `LinkedIn_JobsAutomation` (`src/run_single_wave.sh 4`) | `linkedin.easyapply.wave4` |
 
 WhatsApp has no conflict (user 2026-12-25): the 7 WhatsApp runs (08:30, 10:03, 11:35, 13:08, 14:40, 16:13, 17:45; each at
 most 40 min) have their windows free of other browser jobs, with no exception since 26 Dec (Easy Apply wave 1 03:10,
@@ -212,7 +213,7 @@ One-time jobs (remove themselves after running; delete the row once done). None 
 | When | Job | Script | launchd label |
 |---|---|---|---|
 
-Stopped (plist in `~/Library/LaunchAgents/_disabled/`): Instagram DMs 21:00 (`instagram.dm.daily2100`, since 2026-12-12); Campus hiring drive 16:35 (`campus.hiring.daily1635`, since 2026-12-24: on demand on mobile data, section 2a); InternSafar tweets 06:00 (`twitter.internsafar.daily0600`, since 26 Dec: the tweets are weekly, Mon 12:16); RCS campaigns (`rcs.bizathon.4xdaily`, `rcs.gptguru.phone2.3xdaily`, `rcs.cleanup.daily0630`); MSEDCL complaint tweets 22:15 (`twitter.msedcl.daily2215`, paused 21 Dec); **all ATS jobs** (Workday, ADP, Breezy, guest ATS, job portals, Naukri external links: the 10 `ats.*`, `jobportals.daily1230`, `naukri.external.daily0015` plists, since 2026-12-25: ATS now runs on the Windows 10 laptop, `/Volumes/Seagate/README_WINDOWS.md`; ADP follow-up and Breezy verify stopped with them); 
+Stopped (plist in `~/Library/LaunchAgents/_disabled/`): LinkedIn Easy Apply wave 4 23:50 (`linkedin.easyapply.wave4`, since 2026-12-27: 3 waves a day are enough, user); Instagram 02:05 / 05:20 (`instagram.college.daily1405` / `.daily0520`, merged into the 00:50 and 03:55 runs on 2026-12-27); Instagram DMs 21:00 (`instagram.dm.daily2100`, since 2026-12-12); Campus hiring drive 16:35 (`campus.hiring.daily1635`, since 2026-12-24: on demand on mobile data, section 2a); InternSafar tweets 06:00 (`twitter.internsafar.daily0600`, since 26 Dec: the tweets are weekly, Mon 12:16); RCS campaigns (`rcs.bizathon.4xdaily`, `rcs.gptguru.phone2.3xdaily`, `rcs.cleanup.daily0630`); MSEDCL complaint tweets 22:15 (`twitter.msedcl.daily2215`, paused 21 Dec); **all ATS jobs** (Workday, ADP, Breezy, guest ATS, job portals, Naukri external links: the 10 `ats.*`, `jobportals.daily1230`, `naukri.external.daily0015` plists, since 2026-12-25: ATS now runs on the Windows 10 laptop, `/Volumes/Seagate/README_WINDOWS.md`; ADP follow-up and Breezy verify stopped with them); 
 Run scripts, waits and logs per job: `/Volumes/Seagate/Launchers/README.md`.
 
 ## 5. Rules every project follows
@@ -221,7 +222,7 @@ Run scripts, waits and logs per job: `/Volumes/Seagate/Launchers/README.md`.
   page loads, 3-7 s per form step, typing key by key; at most 4 sign-ins per site per hour; on "too many attempts",
   HTTP 429 or a block page: stop that site for 45 minutes. Captchas are never solved.
 - **Hard stop on every job** (user 2026-12-26): every scheduled job stops itself after a fixed time (`Launchers/hard_stop.sh` watchdog, started when the real work begins, or the job's own deadline). Only `keepawake.onac` runs without one (it is meant to run all the time). The Campus Script stops after 75 min.
-- **Weekly jobs on different days** (user 2026-12-26): never two weekly jobs on the same weekday. Now: Monday = InternSafar tweets (12:16), Wednesday = cache + log cleanup (04:00), Sunday = weekly Instagram comments (22:50). Free: Tue, Thu, Fri, Sat.
+- **Weekly jobs on different days** (user 2026-12-26): never two weekly jobs on the same weekday. Now: Monday = InternSafar tweets (12:16), Wednesday = cache + log cleanup (04:00), Sunday = weekly Instagram comments (20:05; the Mon-Sat 20:05 GPT Guru run does not run on Sundays). Free: Tue, Thu, Fri, Sat.
 - **One automation at a time**: every scheduled script waits for the others (the rule is there to stop two jobs clashing on the
   same browser, profile or phone). Exception, user 2026-12-16, TRIAL: the two RCS phones run together, phone 2
   15 min after phone 1 - separate browsers (Chrome / Edge), profiles and phones; risk accepted because RCS is the

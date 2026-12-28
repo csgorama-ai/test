@@ -8,7 +8,7 @@ another job on the same site / browser is running. When a project or schedule ch
 ## On demand (no schedule)
 | What | Command |
 |---|---|
-| **Campus Script** (Google searches for campus / TPO LinkedIn posts; switch to MOBILE DATA first, close any Campus Edge window; the CSV comes on Telegram and by email to placementhub.support@gmail.com) | `cd /Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn && ./Run_Campus_Script_OnDemand.command` |
+| **Campus Script** (Google searches for campus / TPO LinkedIn posts; switch to MOBILE DATA first, close any Campus Edge window; the CSV comes on Telegram and by email to placementhub.support@gmail.com; time 19:00-20:00, the launcher stops itself after 60 min) | `cd /Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn && ./Run_Campus_Script_OnDemand.command` |
 | Campus: retry all 8 searches for the same days (reset the session state) | `rm /Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn/09_Full_Automation/run_state.json` |
 | Campus: open its Edge (e.g. to sign in to Google / fix SingleFile) | `"/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge" --user-data-dir="$HOME/Downloads/Claudes/Campus_Hiring_Drive/edge_profile" --remote-debugging-port=9333 --no-first-run &` |
 | Campus: rebuild the clean contacts CSV only | `cd /Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn/10_Clean_Contacts_CSV && python3 clean_contacts.py` |
@@ -38,7 +38,7 @@ another job on the same site / browser is running. When a project or schedule ch
 | WhatsApp message to one college contact (`whatsapp.posters.6xdaily`) | `/bin/zsh /Volumes/Seagate/Launchers/scheduled_whatsapp_posters.sh` |
 | WhatsApp new-message check (`whatsapp.alerts.hourly`) | `/bin/zsh "/Volumes/Seagate/Claudes/WhatsApp_New_Message_Alerts/Check_WhatsApp_New_Messages.command"` |
 | Instagram GPT Guru comments, both accounts (`instagram.college.*`) | `/bin/zsh /Volumes/Seagate/Launchers/scheduled_instagram.sh <comments each> 0 <stop HH:MM>` e.g. `... 6 0 03:00` |
-| Instagram Suneel campaign, @jain35 (`instagram.suneel.daily2030`) | `IG_CAMPAIGN=suneel /bin/zsh /Volumes/Seagate/Launchers/scheduled_instagram.sh 8 0 22:30` |
+| Instagram Suneel campaign, @jain35 (`instagram.suneel.daily2030`) | `IG_CAMPAIGN=suneel /bin/zsh /Volumes/Seagate/Launchers/scheduled_instagram.sh 1 0 22:00` |
 | Instagram @suneelcoach daily comment (`instagram.suneelcoach.daily1050`) | `/bin/zsh /Volumes/Seagate/Launchers/scheduled_suneelcoach_comment.sh` |
 | Instagram @soul__n__souk daily comment (`instagram.designer.daily1200`) | `/bin/zsh /Volumes/Seagate/Launchers/scheduled_designer_comment.sh` |
 | Instagram weekly comments, 12 accounts (`instagram.weekly.sun1220`) | `/bin/zsh /Volumes/Seagate/Launchers/scheduled_weekly_instagram_comments.sh` |
