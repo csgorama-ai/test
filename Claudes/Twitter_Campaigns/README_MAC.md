@@ -167,3 +167,17 @@ Also 26 Dec: InternSafar tweets weekly (Mon 12:16), MP replies 1 per run on alte
 
 - 2026-12-26 (user): after the likes, ONE short appreciative reply (DeepSeek, 6-22 words, no links / hashtags / @mentions, skips sensitive posts, not similar to the last 10) under each liked post, 60-150 s apart; stored in `Database/bangles_likes.db` (comment, comment_result). Hard stop 40 min. Telegram: 'N like(s), M reply(ies)'.
 - 2026-12-27 (user): the likes trust X's search - the top results of the day's search are liked (no own keyword check). Still skipped: ads, replies, already liked, crypto / politics spam. AI (DeepSeek) is used only for the replies.
+
+## X likes: "not confirmed" fixed (2026-12-28)
+like_founders.py checked the like in the wrong place on X's new layout (the post link also exists outside the post), so every
+real like was reported "not confirmed" and the run stopped after one like. Now the check uses the post (article) that
+contains the link; liked = label ends "Liked", testid "unlike" or aria-pressed=true. Tested 28 Dec: 3 search likes
+confirmed and in the Likes list. Test script: `Python_Scripts/_probe_like_bangles.py [--skip-a] [--n N]`.
+
+## @bangles65 likes: Sandeep's search keywords (2026-12-28)
+`config/x_com_search_keywords.txt` (sent by Sandeep on Telegram, 177 keywords in 10 sections: investment, funding,
+grants, accelerators, AI, crypto / Web3, investor intent, sectors, India). `like_founders.py` searches ONE keyword per
+night, exactly as written, on X's Top tab (as Sandeep tested), in list order from 28 Dec ("investment"), then starts
+again. Sandeep: use them even when the results are not perfect. Crypto / Web3 / token words are no longer skipped;
+still skipped: adult, gambling, giveaways, politics, tragedy. To change the words, edit the file (a blank line + a
+section title starts a new section; section titles are not searched).

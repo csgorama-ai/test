@@ -2,11 +2,12 @@
 """@bangles65 likes up to 3 posts a day about builders, founders, investors, funding and grants (user 2026-12-26),
 and replies to each liked post with ONE short appreciative DeepSeek comment (60-150 s apart).
 
-One run a day (night). Search X (Latest tab) for one keyword group (rotates daily) and like the TOP results (user
+One run a day (night). 2026-12-28: search X (Top tab) for ONE keyword of Sandeep's list config/x_com_search_keywords.txt
+(177 keywords, the next one each day from 28 Dec) and like the TOP results (user
 2026-12-27: trust the search, no own keyword check); skip ads, replies, already-liked posts and anything liked before
 (Database/bangles_likes.db), and like at most --max (default 3). Human pace: 6-15 s page loads, 3-7 s scrolls,
 0.6-1.8 s before a click, 60-150 s between likes. A like counts only when X shows the post as "Liked"; one unconfirmed
-like stops the run. Same Firefox session as the MP replies (profile Twitter_Campaigns/firefox_profile, port 2830).
+like goes on to the next post (2026-12-28). Same Firefox session as the MP replies (profile Twitter_Campaigns/firefox_profile, port 2830).
     python3 like_founders.py [--max 3] [--dry-run]     # dry run: finds the posts, likes nothing
 """
 from __future__ import annotations
@@ -51,9 +52,31 @@ KEYWORD_RE = re.compile(
     r"raised|seed( round| funding| stage)?|pre-? ?seed|preseed|series [abc]|grant(s)?|non-dilutive|accelerator(s)?|incubator(s)?|"
     r"angel (investor|investing|round|check)s?|business angel(s)?|vc-backed|venture (capital|fund|funding)|"
     r"y ?combinator|yc|demo day|startup(s)?|entrepreneur(s|ship)?)\b", re.I)
-SKIP_RE = re.compile(r"crypto|airdrop|giveaway|nft|memecoin|presale|forex|casino|betting|onlyfans|18\+|politic|senate|congress|"
-                     r"trump|vance|modi|bjp|election|\$[A-Z]{2,6}\b|\btoken(s)?\b|pi network|web3|defi|blockchain|"
-                     r"election|riot|war\b|killed|died|rip\b", re.I)
+# 2026-12-28 (user): Sandeep's keyword list includes crypto / Web3 / token searches, so those words are no longer
+# skipped. Still skipped (safety): adult, gambling, giveaways, politics, tragedy.
+SKIP_RE = re.compile(r"giveaway|casino|betting|onlyfans|18\+|politic|senate|congress|"
+                     r"trump|vance|modi|bjp|election|riot|war\b|killed|died|rip\b", re.I)
+
+# 2026-12-28 (user): the search words are Sandeep's list (config/x_com_search_keywords.txt, sent on Telegram).
+# One keyword per run, in list order, the next one each day. The keyword is searched exactly as written (Top tab,
+# as Sandeep tested it) - no extra operators. "Even if it doesn't give the correct results, continue to use them."
+KEYWORDS_FILE = os.path.join(ROOT_DIR, "config", "x_com_search_keywords.txt")
+
+
+def load_keywords() -> list[str]:
+    """Blocks separated by blank lines; the first line of each block is a section title (the very first block also
+    has the file title), the rest are keywords. Duplicates are dropped, order is kept."""
+    try:
+        text = open(KEYWORDS_FILE, encoding="utf-8-sig").read()
+    except OSError:
+        return []
+    out, seen = [], set()
+    for i, block in enumerate(re.split(r"\n\s*\n", text.strip())):
+        lines = [ln.strip() for ln in block.splitlines() if ln.strip()]
+        for kw in lines[(2 if i == 0 else 1):]:
+            if kw.lower() not in seen:
+                seen.add(kw.lower()); out.append(kw)
+    return out
 BLOCK_RE = re.compile(r"rate limit|try again later|too many requests|temporarily locked|"
                       r"your account (is|has been) (locked|suspended|temporarily (locked|restricted))|"
                       r"we.ve temporarily limited|unusual activity (from|on) (this|your) account|automated (behavior|activity)", re.I)
@@ -76,12 +99,16 @@ for (const art of document.querySelectorAll('article')) {
             ad: /\bAd\b|Promoted/.test(head), reply: /Replying to/.test(head), btn: like || null});
 }
 return out;"""
+# 2026-12-28: the post is found as the ARTICLE that contains the link (X's new layout has the same link outside the
+# post too, so document.querySelector found that one -> every like counted as "not confirmed" although X showed it).
+# Liked = label ends with "Liked", testid "unlike", or aria-pressed=true on the like button.
 CONFIRM_JS = r"""
-const a = document.querySelector('a[href="' + arguments[0] + '"]');
-const art = a ? a.closest('article') : null;
+const art = [...document.querySelectorAll('article')].find(x => x.querySelector('a[href="' + arguments[0] + '"]'));
 if (!art) return false;
-return [...art.querySelectorAll('button, [role=button]')].some(b =>
-  /Liked$/.test(b.getAttribute('aria-label') || '') || b.getAttribute('data-testid') === 'unlike');"""
+return [...art.querySelectorAll('button, [role=button]')].some(b => {
+  const l = (b.getAttribute('aria-label') || '').trim(), t = b.getAttribute('data-testid') || '';
+  return /Liked$/.test(l) || t === 'unlike' || (b.getAttribute('aria-pressed') === 'true' && /like/i.test(l + ' ' + t));
+});"""
 HANDLE_JS = r"""
 const pl = document.querySelector('header a[aria-label="Profile"], nav a[aria-label="Profile"]');
 if (pl && pl.getAttribute('href')) return pl.getAttribute('href');
@@ -198,8 +225,15 @@ def main() -> int:
         log("another @bangles65 job is running - not run"); return 0
     con = db()
     day = dt.date.today()
-    group = GROUPS[day.toordinal() % len(GROUPS)]
-    query = f"{group} lang:en -filter:replies min_faves:5 {NOISE}"
+    keywords = load_keywords()
+    if keywords:                                   # 2026-12-28 user: Sandeep's list, one keyword per day
+        group = keywords[(day - dt.date(2026, 12, 28)).days % len(keywords)]   # 28 Dec = 1st keyword, then in order
+        query = group
+        search_url = "https://x.com/search?q=" + urllib.parse.quote(query) + "&src=typed_query"
+    else:                                          # list missing: old groups (Latest tab)
+        group = GROUPS[day.toordinal() % len(GROUPS)]
+        query = f"{group} lang:en -filter:replies min_faves:5 {NOISE}"
+        search_url = "https://x.com/search?q=" + urllib.parse.quote(query) + "&src=typed_query&f=live"
     log(f"=== run (max {MAX_LIKES}{', DRY RUN' if DRY else ''}) query: {query}")
     d = x_poster.get_driver()
     if d is None:
@@ -218,7 +252,7 @@ def main() -> int:
             telegram("X likes (@bangles65): NOT run", f"Logged-in account is {me or 'none'}.\nACTION - sign in as @bangles65 in the campaign Firefox")
             return 1
         log("logged in as @" + me)
-        goto(d, "https://x.com/search?q=" + urllib.parse.quote(query) + "&src=typed_query&f=live")
+        goto(d, search_url)
         seen = set()
         why = {"liked already": 0, "ad": 0, "reply": 0, "no like button": 0, "own post": 0, "no keyword": 0,
                "spam / sensitive": 0, "liked before": 0}  # (no "no keyword": the search decides)
@@ -246,9 +280,24 @@ def main() -> int:
                 else:
                     if liked:
                         pause(60, 150)                     # human pace between two likes
-                    click_like(d, p["btn"])
-                    pause(2, 4)
-                    if not d.execute_script(CONFIRM_JS, s):
+                    # 2026-12-28: find the button again right before the click - during the 1-2 min pause X re-draws
+                    # the timeline and the old button element can be gone (the click then misses or raises)
+                    fresh = next((x for x in (d.execute_script(POSTS_JS) or []) if x["status"] == s), None)
+                    if not fresh or fresh["liked"] or not fresh.get("btn"):
+                        log(f"  {s} no longer on screen / already liked - next post")
+                        continue
+                    try:
+                        click_like(d, fresh["btn"])
+                    except Exception as e:  # noqa: BLE001
+                        log(f"  click on {s} failed ({str(e).splitlines()[0][:80]}) - next post")
+                        continue
+                    ok = False
+                    for _ in range(3):                     # X can take a few seconds to show the pink heart
+                        pause(2, 3)
+                        if d.execute_script(CONFIRM_JS, s):
+                            ok = True
+                            break
+                    if not ok:
                         failed += 1
                         con.execute("insert or ignore into likes (at, status, author, query, text, result) values (?,?,?,?,?,?)",
                                     (dt.datetime.now().isoformat(timespec="seconds"), s, p["author"], group, txt[:500], "not confirmed"))
