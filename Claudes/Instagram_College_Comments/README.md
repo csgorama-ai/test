@@ -176,3 +176,11 @@ media team. `load_colleges()` (`src/college_utils.py`) drops them when the list 
   (`block_handle()`, log line "⛔ ... added to the blocked handles") and no other post of it is tried. Not blocked for:
   no caption, condolence / tragedy, AI error.
 - First entry: `kdc_efx` (Kuppam Degree College, the 27 Dec meme reel).
+
+## Restart after a lost browser connection (user 2026-12-29)
+29 Dec 02:09: Selenium lost the Brave browser while @internsafar2026 typed its first comment; the step ended and 55 min
+were unused, and the summary said "0 comments - OK". Now `Launchers/scheduled_instagram.sh` (`step()`) reads what the
+step wrote: an error -> the account's status is FAILED; a lost connection ("invalid session id", "browser has closed
+the connection", "no such window" ...) -> the browser is closed and the step starts again after 30-60 s, at most 2
+restarts and only with at least 10 min left before the step's end. Works for both accounts. Sandeep chose this over
+moving @internsafar2026 to Firefox (no new sign-in wanted). Backup `scheduled_instagram.sh.bak_20261229_restart`.
