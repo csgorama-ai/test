@@ -102,6 +102,14 @@ def go(d, url):
 def human_click(d, el):
     """Click like a person: tab in front, pointer moves to the button, press, release (CDP mouse events at the button's
     centre). 23 Dec: element.click() and Selenium ActionChains were ignored by X; this way the Like registered."""
+    # 2026-12-28: the Edge APP to the front first (macOS). Test 21:12: the same click worked with Edge in front;
+    # in the scheduled run (Edge behind other windows) X ignored the clicks ("like not confirmed").
+    try:
+        import subprocess
+        subprocess.run(["osascript", "-e", 'tell application "Microsoft Edge" to activate'], capture_output=True, timeout=5)
+        time.sleep(random.uniform(0.6, 1.2))
+    except Exception:
+        pass
     try:
         d.execute_cdp_cmd("Page.bringToFront", {})
     except Exception:
