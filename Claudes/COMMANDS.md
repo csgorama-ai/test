@@ -8,6 +8,7 @@ another job on the same site / browser is running. When a project or schedule ch
 ## On demand (no schedule)
 | What | Command |
 |---|---|
+| Wi-Fi: switch HOME broadband <-> MOBILE hotspot (double-click = the other one; checks the internet, shows the new public IP) | `/Volumes/Seagate/Launchers/Switch_WiFi.command` (or `... home` / `... mobile` / `... status`) |
 | **Campus Script** (Google searches for campus / TPO LinkedIn posts; switch to MOBILE DATA first, close any Campus Edge window; the CSV comes on Telegram and by email to placementhub.support@gmail.com; time 19:00-20:00, the launcher stops itself after 60 min) | `cd /Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn && ./Run_Campus_Script_OnDemand.command` |
 | Campus: retry all 8 searches for the same days (reset the session state) | `rm /Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn/09_Full_Automation/run_state.json` |
 | Campus: open its Edge (e.g. to sign in to Google / fix SingleFile) | `"/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge" --user-data-dir="$HOME/Downloads/Claudes/Campus_Hiring_Drive/edge_profile" --remote-debugging-port=9333 --no-first-run &` |
@@ -57,6 +58,7 @@ another job on the same site / browser is running. When a project or schedule ch
 | Pumble digest (`pumble.digest.daily0545`) | `/bin/zsh /Volumes/Seagate/Launchers/scheduled_pumble_digest.sh` |
 | Telegram joined-chat cleanup (`telegram.cleanup.daily2200`) | `/bin/zsh /Volumes/Seagate/Launchers/scheduled_telegram_cleanup.sh` |
 | Telegram bot chat: messages older than 24 h (`telegram.botcleanup.daily0930`) | `/bin/zsh /Volumes/Seagate/Launchers/scheduled_bot_cleanup.sh` |
+| Browser performance report, last 24 h (`browser.report.daily0905`; `--dry-run` = print only, `--hours N`) | `python3 /Volumes/Seagate/Launchers/browser_report_daily.py --dry-run` |
 | Cache + log cleanup, weekly (`cleanup.caches.daily0400`) | `/bin/zsh /Volumes/Seagate/Launchers/cleanup_caches_daily.sh` |
 | GitHub backup (`github.backup.daily1100`) | see "GitHub backup now" above |
 | Failure report (`failure.report.daily0900`) | `python3 /Volumes/Seagate/Launchers/daily_failure_report.py` |

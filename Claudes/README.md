@@ -26,7 +26,7 @@ Last updated: 2026-12-14.
 | I want to ... | Project | How |
 |---|---|---|
 | Apply to LinkedIn Easy Apply jobs | `LinkedIn_JobsAutomation` | 3 waves: 03:10, 10:45, 18:30 (23:50 wave stopped 27 Dec, user) (+ 2 likes at 03:42) |
-| Apply on Naukri (Sandeep / Gomathy / Milind) | `Naukri_Automation_37`, `Chrome Gomathy_72`, `Milind_62` | jain35 00:15 daily (30 min); Gomathy / Milind alternate at 03:10 |
+| Apply on Naukri (Sandeep / Gomathy / Milind) | `Naukri_Automation_37`, `Chrome Gomathy_72`, `Milind_62` | Windows laptop (not on the Mac since 27 Dec) |
 | Apply on company career sites (ATS) | `ATS/` (see `ATS/ATS_RESEARCH_README.md`) | moved to the Windows 10 laptop 2026-12-25 (not scheduled on the Mac); setup: `/Volumes/Seagate/README_WINDOWS.md` |
 | Apply on job portals (NaukriGulf, Hiredly, Bayt) | `ATS/JobPortals` | Windows laptop (not on the Mac) |
 | Apply to Naukri jobs that link to a company site | `ATS/JobPortals` (`naukri_external_links.py`) | Windows laptop (not on the Mac) |
@@ -72,10 +72,10 @@ home Wi-Fi. Switch back to Wi-Fi when the run is done.
 | Project | What it does | Status | README |
 |---|---|---|---|
 | `LinkedIn_JobsAutomation` | LinkedIn Easy Apply for Sandeep (Firefox, Marionette 2828); 18-minute waves | live, 07:00 | yes |
-| `Naukri_Automation_37` | Naukri auto-apply for Sandeep (jain35), Firefox 2828, AI chatbot answers | live, 00:15 (30 min) | yes |
-| `Chrome Gomathy_72` | Naukri auto-apply for Gomathy, Firefox 2829 (Chrome fallback) | live, 03:10 (alternate days with Milind) | yes |
+| `Naukri_Automation_37` | Naukri auto-apply for Sandeep (jain35), Firefox 2828, AI chatbot answers | moved to the Windows laptop 27 Dec (not scheduled on the Mac) | yes |
+| `Chrome Gomathy_72` | Naukri auto-apply for Gomathy, Firefox 2829 (Chrome fallback) | moved to the Windows laptop 27 Dec (not scheduled on the Mac) | yes |
 | `Chrome Amatullah_73` | Naukri auto-apply for Amatullah | not scheduled on the Mac | yes |
-| `Milind_62` | Naukri auto-apply for Milind Bhore (HR leadership), Firefox 2832; report email to Milind | live, 03:10 (alternate days with Gomathy; ported 2026-12-12) | yes (Windows text, to update) |
+| `Milind_62` | Naukri auto-apply for Milind Bhore (HR leadership), Firefox 2832; report email to Milind | moved to the Windows laptop 27 Dec (not scheduled on the Mac) | yes (Windows text, to update) |
 | `Naukri_Scripts_70_71` | Windows .bat suites only (reference) | not used on the Mac | no |
 | `LinkedIn_Inbox_Hiring_Emailer_PublicLI_68` | Reads "Jobs" emails in jainsandeep729 Gmail, opens the LinkedIn posts logged-out (Edge), emails CV applications (Gmail / Brevo) | live, 21:15 (was 16:30; ported 2026-12-12) | AGENTS.md only |
 | `_archived_hiring_emailers` | `Zhiring_*` modules + settings used by the Inbox Hiring Emailer | support code | no |
@@ -157,9 +157,7 @@ SKIP their run while `/Volumes/Seagate/Launchers/MOBILE_DATA_RUN.flag` is set by
 
 | Time (IST) | Job | Project / script | launchd label (`com.sandeep.` + ...) |
 |---|---|---|---|
-| 00:15 | Naukri apply, Sandeep (jain35), hard stop 20 min (user 27 Dec; was 30, before 26 Dec 08:10 / 60 min) | `Naukri_Automation_37` | `naukri.jain35.daily0830` (runs 00:15) |
 | 00:50 | Instagram college comments (GPT Guru), NIGHT RUN 1: 8 per account, stop 03:05 (27 Dec, user option C2: the 00:50 and 02:05 runs merged into one; @jain35 first half, @internsafar2026 the rest) | `Instagram_College_Comments` (`scheduled_instagram.sh 8 0 03:05`) | `instagram.college.daily2230` (runs 00:50) |
-| 03:10 | Naukri apply, Gomathy OR Milind - they ALTERNATE (Gomathy 17, 19, 21 Dec ...; Milind 18, 20, 22 Dec ...); hard stop 30 min (was 60 until 27 Dec; ends by 03:40, before the 03:55 Instagram run) (was 14:57 until 25 Dec) | `Chrome Gomathy_72`, `Milind_62` | `naukri.gomathy.daily1030`, `naukri.milind.daily1530` (both run 03:10) |
 | 03:10 | LinkedIn Easy Apply WAVE 1 of 3 (~20 min, force-apply; with Naukri Gomathy / Milind, own Firefox; was 08:10, then 09:12 until 26 Dec) | `LinkedIn_JobsAutomation` (`src/run_single_wave.sh 1`) | `linkedin.easyapply.daily0700` (runs 03:10) |
 | 03:42 | LinkedIn likes: at most 2 posts about investment / founders / builders / grants / startups / incubation / accelerators (random 1-2 search words; Easy Apply account), HARD STOP 5 min (was 05:12 until 27 Dec; waits for Easy Apply wave 1) | `LinkedIn_JobsAutomation` (`src/like_founder_posts.py`, `Launchers/scheduled_linkedin_likes.sh`) | `linkedin.likes.daily0315` (runs 03:42) |
 | 03:50 | Telegram joined-chat cleanup (~2 min; was 04:11 until 27 Dec) | `Telegram_Joined_Cleanup` | `telegram.cleanup.daily2200` (runs 03:50) |
@@ -168,6 +166,7 @@ SKIP their run while `/Volumes/Seagate/Launchers/MOBILE_DATA_RUN.flag` is set by
 | 05:45 | Pumble team digest (5 open-action CSVs) | `PumbleDigest` | `pumble.digest.daily0545` |
 | 08:00 | Email check + questions for Sandeep | `ATS/EmailActions`, `ATS/shared/ask_user.py` | `email.actions.twicedaily` |
 | 09:00 | Failure report: MAJOR + Minor Telegrams | `/Volumes/Seagate/Launchers/daily_failure_report.py` | `failure.report.daily0900` |
+| 09:05 | Browser performance report on Telegram (user 29 Dec): per browser (Firefox, Edge, Brave, Chrome) the runs of the last 24 h, how many OK, connection drops (Selenium lost the browser) and which jobs; reads logs only, no browser; hard stop 5 min | `/Volumes/Seagate/Launchers/browser_report_daily.py` | `browser.report.daily0905` |
 | 09:12 | Instagram GPT Guru comments, extra daytime run (user 27 Dec): 5 per account, stop 10:00; @jain35 first half of the time, @internsafar2026 the rest | `Instagram_College_Comments` (`scheduled_instagram.sh 5 0 10:00`) | `instagram.college.daily0912` |
 | 09:30 | Telegram bot chat: delete messages older than 24 h (bot + Sandeep + Windows PC; a bot can only delete < 48 h), hard stop 15 min, no Telegram unless FAILED | `Telegram_Bot_Cleanup` (`clear_old_messages.py`, `Launchers/scheduled_bot_cleanup.sh`) | `telegram.botcleanup.daily0930` |
 | 10:30 | Inbox Hiring Emailer | `LinkedIn_Inbox_Hiring_Emailer_PublicLI_68` | `inbox.hiring.daily1630` (runs 10:30) |
@@ -175,7 +174,8 @@ SKIP their run while `/Volumes/Seagate/Launchers/MOBILE_DATA_RUN.flag` is set by
 | 11:00 | GitHub backup of the whole Seagate disk to csgorama-ai/test (only changes; keys / passwords left out; Telegram only on failure) | `Launchers/github_backup` | `github.backup.daily1100` |
 | 12:00 | Designer comment: ONE comment on the newest post of @soul__n__souk (jain35) | `Instagram_Designer_Comments` | `instagram.designer.daily1200` |
 | 12:16 (Mondays) | X @bangles65: InternSafar campaign (10 tweets), WEEKLY since 26 Dec (was twice a day) | `Twitter_Campaigns` (`scheduled_twitter.sh 12:16`) | `twitter.internsafar.daily1230` (runs Mon 12:16) |
-| 13:50 | X @bangles65: MP replies, ONE reply - ALTERNATE days only (27, 29, 31 Dec ...) | `Twitter_Campaigns` (`scheduled_mp_replies.sh 13:50`) | `twitter.mpreplies.daily1230` (runs 13:50) |
+| 13:50 | X @bangles65: MP replies, ONE reply - ALTERNATE days only (27, 29, 31 Dec ...); own window 13:50-14:10 | `Twitter_Campaigns` (`scheduled_mp_replies.sh 13:50 14:10`) | `twitter.mpreplies.daily1230` (runs 13:50) |
+| 14:12 | X @bangles65 likes: 3 posts from Sandeep's keyword list (`config/x_com_search_keywords.txt`, one keyword a day, Top tab) + ONE short DeepSeek reply under each liked post; own window 14:12-14:37, before WhatsApp 14:40 (was 23:10 until 28 Dec) | `Twitter_Campaigns` (`like_founders.py`, `scheduled_bangles_likes.sh 14:12 14:37`) | `twitter.bangleslikes.daily2310` (runs 14:12) |
 | 15:22 | X engagement @AppKiAawaz: 3 cycles x (3 likes + 1 follow), hard stop 45 min (was 14:57 / 60 min until 25 Dec) | `Twitter_AppKiAawaz_Engage` | `twitter.appkiaawaz.engage.daily2215` (runs 15:22) |
 | 16:55 | Instagram GPT Guru comments, extra daytime run (user 27 Dec): 5 per account, stop 17:42; @jain35 first half, @internsafar2026 the rest | `Instagram_College_Comments` (`scheduled_instagram.sh 5 0 17:42`) | `instagram.college.daily1655` |
 | 18:30 | LinkedIn Easy Apply WAVE 3 of 3 (~20 min) | `LinkedIn_JobsAutomation` (`src/run_single_wave.sh 3`) | `linkedin.easyapply.wave3` |
@@ -188,8 +188,7 @@ SKIP their run while `/Volumes/Seagate/Launchers/MOBILE_DATA_RUN.flag` is set by
 | 21:30 | Gmail clean-up: job mails that need nothing -> label `ApplicationReceived` + archived; AI decides per mail | `ATS/ResponseHandler/archive_confirmations.py` (`scheduled_archive_job_mails.sh`) | `gmail.archive.daily2130` |
 | 22:02 | Daily comment: ONE comment on the newest post of @suneelcoach (Suneel Agarwal, communication coach; jain35; Kimi writes a reply to the post's idea), hard stop 7 min (a run takes ~1.5 min) - was 22:40 until 27 Dec | `Instagram_Designer_Comments` (`comment_designer.py --target suneelcoach`) | `instagram.suneelcoach.daily1050` (runs 22:02) |
 | 22:10 | Instagram GPT Guru comments, late evening run (user 27 Dec): 8 per account, stop 23:40; @jain35 first half, @internsafar2026 the rest | `Instagram_College_Comments` (`scheduled_instagram.sh 8 0 23:40`) | `instagram.college.daily2210` |
-| 22:50 | X @bangles65: MP replies, ONE reply - ALTERNATE days only (was 06:00 until 26 Dec) | `Twitter_Campaigns` (`scheduled_mp_replies.sh 22:50`) | `twitter.mpreplies.daily0600` (runs 22:50) |
-| 23:10 | X @bangles65 likes: at most 3 posts about builders / founders / investors / funding / grants (keyword group rotates daily, spam filtered) + ONE short appreciative DeepSeek reply under each liked post (60-150 s apart), hard stop 40 min; Telegram status, FAILED on any error | `Twitter_Campaigns` (`Python_Scripts/like_founders.py`, `Launchers/scheduled_bangles_likes.sh`) | `twitter.bangleslikes.daily2310` |
+| 23:42 | X @bangles65: MP replies, ONE reply - ALTERNATE days only; own window 23:42-00:05 (was 22:50 until 28 Dec, inside the 22:10 Instagram run) | `Twitter_Campaigns` (`scheduled_mp_replies.sh 23:42 00:05`) | `twitter.mpreplies.daily0600` (runs 23:42) |
 
 WhatsApp has no conflict (user 2026-12-25): the 7 WhatsApp runs (08:30, 10:03, 11:35, 13:08, 14:40, 16:13, 17:45; each at
 most 40 min) have their windows free of other browser jobs, with no exception since 26 Dec (Easy Apply wave 1 03:10,
@@ -213,7 +212,7 @@ One-time jobs (remove themselves after running; delete the row once done). None 
 | When | Job | Script | launchd label |
 |---|---|---|---|
 
-Stopped (plist in `~/Library/LaunchAgents/_disabled/`): LinkedIn Easy Apply wave 4 23:50 (`linkedin.easyapply.wave4`, since 2026-12-27: 3 waves a day are enough, user); Instagram 02:05 / 05:20 (`instagram.college.daily1405` / `.daily0520`, merged into the 00:50 and 03:55 runs on 2026-12-27); Instagram DMs 21:00 (`instagram.dm.daily2100`, since 2026-12-12); Campus hiring drive 16:35 (`campus.hiring.daily1635`, since 2026-12-24: on demand on mobile data, section 2a); InternSafar tweets 06:00 (`twitter.internsafar.daily0600`, since 26 Dec: the tweets are weekly, Mon 12:16); RCS campaigns (`rcs.bizathon.4xdaily`, `rcs.gptguru.phone2.3xdaily`, `rcs.cleanup.daily0630`); MSEDCL complaint tweets 22:15 (`twitter.msedcl.daily2215`, paused 21 Dec); **all ATS jobs** (Workday, ADP, Breezy, guest ATS, job portals, Naukri external links: the 10 `ats.*`, `jobportals.daily1230`, `naukri.external.daily0015` plists, since 2026-12-25: ATS now runs on the Windows 10 laptop, `/Volumes/Seagate/README_WINDOWS.md`; ADP follow-up and Breezy verify stopped with them); 
+Stopped (plist in `~/Library/LaunchAgents/_disabled/`): **Naukri jain35 / Gomathy / Milind** (`naukri.jain35.daily0830`, `naukri.gomathy.daily1030`, `naukri.milind.daily1530`, since 2026-12-27: moved to the Windows 10 laptop, zip `/Volumes/Seagate/Naukri_Win10_2026-12-27.zip`); LinkedIn Easy Apply wave 4 23:50 (`linkedin.easyapply.wave4`, since 2026-12-27: 3 waves a day are enough, user); Instagram 02:05 / 05:20 (`instagram.college.daily1405` / `.daily0520`, merged into the 00:50 and 03:55 runs on 2026-12-27); Instagram DMs 21:00 (`instagram.dm.daily2100`, since 2026-12-12); Campus hiring drive 16:35 (`campus.hiring.daily1635`, since 2026-12-24: on demand on mobile data, section 2a); InternSafar tweets 06:00 (`twitter.internsafar.daily0600`, since 26 Dec: the tweets are weekly, Mon 12:16); RCS campaigns (`rcs.bizathon.4xdaily`, `rcs.gptguru.phone2.3xdaily`, `rcs.cleanup.daily0630`); MSEDCL complaint tweets 22:15 (`twitter.msedcl.daily2215`, paused 21 Dec); **all ATS jobs** (Workday, ADP, Breezy, guest ATS, job portals, Naukri external links: the 10 `ats.*`, `jobportals.daily1230`, `naukri.external.daily0015` plists, since 2026-12-25: ATS now runs on the Windows 10 laptop, `/Volumes/Seagate/README_WINDOWS.md`; ADP follow-up and Breezy verify stopped with them); 
 Run scripts, waits and logs per job: `/Volumes/Seagate/Launchers/README.md`.
 
 ## 5. Rules every project follows
@@ -222,6 +221,7 @@ Run scripts, waits and logs per job: `/Volumes/Seagate/Launchers/README.md`.
   page loads, 3-7 s per form step, typing key by key; at most 4 sign-ins per site per hour; on "too many attempts",
   HTTP 429 or a block page: stop that site for 45 minutes. Captchas are never solved.
 - **Hard stop on every job** (user 2026-12-26): every scheduled job stops itself after a fixed time (`Launchers/hard_stop.sh` watchdog, started when the real work begins, or the job's own deadline). Only `keepawake.onac` runs without one (it is meant to run all the time). The Campus Script stops after 75 min.
+- **X (x.com) in its own windows** (user 2026-12-28): no X job shares time with another browser job. Mon 12:16-13:06 InternSafar tweets; 13:50-14:10 MP replies; 14:12-14:37 @bangles65 likes; 15:22-16:07 @AppKiAawaz; 23:42-00:05 MP replies. MP replies / likes get a window end (2nd argument): a late start never runs past it.
 - **Weekly jobs on different days** (user 2026-12-26): never two weekly jobs on the same weekday. Now: Monday = InternSafar tweets (12:16), Wednesday = cache + log cleanup (04:00), Sunday = weekly Instagram comments (20:05; the Mon-Sat 20:05 GPT Guru run does not run on Sundays). Free: Tue, Thu, Fri, Sat.
 - **One automation at a time**: every scheduled script waits for the others (the rule is there to stop two jobs clashing on the
   same browser, profile or phone). Exception, user 2026-12-16, TRIAL: the two RCS phones run together, phone 2
