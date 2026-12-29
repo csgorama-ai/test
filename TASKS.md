@@ -1449,3 +1449,90 @@ out of this list (and gets "DONE" in its numbered entry below). Older "Pending" 
   for every campaign. Auto-add when the serious-post check finds a meme / fun / casual post (college_suite.py).
 - First entry kdc_efx. Tested: kdc_efx no longer in the list (2047 colleges); auto-add works once (test entry removed).
   Backups college_utils.py.bak_20261227_block (original from git), college_suite.py.bak_20261227_serious.
+### 125. Naukri moved to Windows - Mac schedules stopped (user 2026-12-27) - DONE
+- naukri.jain35.daily0830, naukri.gomathy.daily1030, naukri.milind.daily1530 unloaded and moved to LaunchAgents/_disabled.
+- Freed on the Mac: 00:15-00:35 and 03:10-03:40 (offered to Sandeep for Instagram / WhatsApp / X).
+- 27 Dec user: keep both windows FREE for now (no job moved into them).
+- Project folders stay on the Seagate untouched (reference / fallback).
+### 126. X likes not working on both accounts (user 2026-12-28) - IN PROGRESS
+- 28 Dec: @AppKiAawaz 0 likes (3 cycles, "like not confirmed"); @bangles65 27 Dec 23:10 0 likes (never had a confirmed like).
+- Read-only probe 20:36 (Twitter_AppKiAawaz_Engage/_probe_like_dom.py, 1 page load, screenshot logs/_probe_likes_tab.png):
+  the account's Likes list (now X "History > Likes") ends with the last confirmed like of 27 Dec 15:49; today's clicks
+  are not there -> X did not register them (check is correct). X UI changed (Likes under History, new like button).
+- Outcome sent on Telegram. Next (waiting for Sandeep's OK): ONE test like on @AppKiAawaz with before/after button
+  details + screenshot; then @bangles65.
+- 28 Dec 20:40-20:53 @bangles65 test (_probe_like_bangles.py, logs/_probe_like_bangles/): 1 home-timeline like +
+  3 search likes, all registered (2 confirmed in the Likes list). CAUSE: CONFIRM_JS used document.querySelector for the
+  post link; X's new layout has the link outside the post too -> button never found -> "not confirmed" on real likes.
+  FIXED in like_founders.py (article that contains the link; Liked / unlike / aria-pressed). Backup *.bak_20261228_confirm.
+- Second bug: Launchers/scheduled_instagram.sh stop_new_drivers() killed every geckodriver/chromedriver started during
+  the step (killed the test at 20:44:37; could hit X 22:50 / 23:10). FIXED: only orphans or drivers under the step's
+  process (_is_ours, tested). Swapped in by rename while the 20:05 run was active. Backup *.bak_20261228_drivers.
+- @AppKiAawaz: check is correct (article-based, "Liked$"); X did not register today's CDP clicks in Edge -> next test.
+- Outcome sent on Telegram (2 messages).
+- 28 Dec user: @AppKiAawaz likes NOT a priority - ignore for now. @bangles65 is the important one.
+  Check the 23:10 run (first with the fix; first time the DeepSeek replies under liked posts actually run).
+- 28 Dec user: do NOT change the @bangles65 search words / filter - Sandeep refines the search himself.
+  Check the 23:10 run (first with the fix; first time the DeepSeek replies under liked posts actually run).
+- 28 Dec user: @AppKiAawaz likes NOT a priority - ignore. @bangles65 is the important one.
+- 28 Dec user: do NOT worry about / change the search words - Sandeep refines the search himself. Priority: the like works.
+- like_founders.py (20:54): button found again right before each click (X re-draws during the 1-2 min pause), a failed
+  click goes to the next post instead of stopping, and the check waits up to ~9 s for the pink heart. Compiled.
+  First scheduled run with all fixes: tonight 23:10 - check likes in the Likes list.
+- 28 Dec 21:1x (user): @bangles65 likes now use Sandeep's keyword list (Telegram file x_com_search_keywords.txt ->
+  Twitter_Campaigns/config/). 177 keywords, one per night in order from 28 Dec ("investment"), searched exactly as
+  written on the Top tab. Crypto / Web3 / token no longer skipped (they are in his list). Backup *.bak_20261228_keywords.
+### 127. X (x.com) in its own time windows, no clash with other jobs (user 2026-12-28) - DONE
+- Before: MP replies 22:50 and @bangles65 likes 23:10 ran inside the 22:10-23:40 Instagram run.
+- Now: Mon 12:16-13:06 InternSafar tweets | 13:50-14:10 MP replies | 14:12-14:37 @bangles65 likes (was 23:10) |
+  15:22-16:07 @AppKiAawaz | 23:42-00:05 MP replies (was 22:50). Each ends before the next WhatsApp / Instagram run.
+- hard_stop.sh minutes_until(); scheduled_mp_replies.sh / scheduled_bangles_likes.sh take a window end (2nd arg):
+  a late start never runs past it (skip if < 8 / 12 min left; hard stop = time left). Helpers + plists updated.
+  Checked: hourly WhatsApp check reads the Mac app database (no browser), 14:10 responses = Gmail API only.
+- @AppKiAawaz (user: not a priority, but it works -> change it): engage_x.py brings the Edge app to the front before
+  each click (live test 21:12: script click worked with Edge in front). Backup engage_x.py.bak_20261228_front.
+- Tonight's 23:10 likes run no longer happens; first run with the keyword list + fixes: 29 Dec 14:12.
+  @AppKiAawaz first run with the fix: 29 Dec 15:22. Check both (P8).
+- 28/29 Dec one-time X runs (user): @bangles65 23:46-23:56 keyword "investment": 3 liked + 3 DeepSeek replies, all
+  confirmed (fix works). @AppKiAawaz 23:58-00:37 (Launchers/one_time_x_sequence_20261228.sh, delete after 29 Dec):
+  7 likes, 1 follow; summary said 3 (cycle 2 restarted 3x after "Selenium lost the Edge connection" and reset its count);
+  timeline likes "not confirmed" (profile likes OK). Not a priority (user). Telegram sent.
+### 128. Browsers: which one works best + daily browser report (user 2026-12-29) - DONE
+- Findings (logs since 10 Dec): Firefox no Selenium connection drops (X @bangles65, Easy Apply, LinkedIn likes,
+  Instagram @jain35 after the 26 Dec geckodriver fix). Edge drops: WhatsApp 11 in 7 runs, X @AppKiAawaz 9 in 4 runs,
+  Campus 24/25 Dec. Brave (Instagram @internsafar2026) drops 10-22 Dec + typing hangs.
+- Chrome: no scheduled Mac job now. Until 25 Dec the ATS jobs used Chrome via Playwright (Playwright starts its own
+  Chrome, no attach): Workday 16 runs, ADP 30, guest ATS 26, portals 13 - 0 browser-closed errors; Breezy 39 errors,
+  all in ONE run (14 Dec, browser closed, every later page failed); Naukri external links 1. Very stable.
+- Daily report: Launchers/browser_report_daily.py (logs only), launchd browser.report.daily0905 -> helper
+  browser_report_daily0905.command, hard stop 5 min. Per browser: runs / OK / problems / drops; a run that achieved
+  nothing (0 likes / 0 sent) counts as a problem. Copies in Launchers/logs/browser_reports/. First report sent 29 Dec 01:08.
+### 129. Investor list export by email (user 2026-12-29) - DONE
+- ~/Downloads/Claudes/elasticmail/investor_scrape/investors_outreach.csv (159 KB; 918 emails, 709 organisations,
+  46 countries; 602 investors, 316 incubators) emailed to csgorama@gmail.com from jainsandeep729@gmail.com.
+- 29 Dec (user): the daily browser report now also lists INTERMITTENT problems per browser, with job and times:
+  connection drop / re-attach, action not confirmed, typing problem, timeout / hang (run may still end OK).
+  Ranking = (drops + intermittent problems) per run. Not sent now (user): first report with this 30 Dec 09:05.
+  Edge: no fix (user) - @AppKiAawaz may move to Firefox later, after the reports. Backup browser_report_daily.py.bak_20261229_v1.
+### 130. Script to switch Wi-Fi home broadband <-> mobile hotspot (user 2026-12-29) - DONE, names to confirm
+- /Volumes/Seagate/Launchers/Switch_WiFi.command [home|mobile|status]; double-click = toggle. Uses the saved Keychain
+  passwords; tells home from hotspot by the router (home = 192.168.1.1, macOS hides Wi-Fi names); waits for the
+  internet; shows the public IP. Assumed names: home "Cookie", mobile "Cookie Mobile " (trailing space) - ASKED Sandeep.
+- Only "status" tested (home, 103.133.159.156): no real switch while the 00:50 Instagram run is on.
+### 131. Instagram: restart a step after a lost browser connection (user 2026-12-29) - DONE
+- 29 Dec 00:50 run: @internsafar2026 (Brave) 0 comments - "invalid session id" at 02:09 while typing, step ended,
+  55 min unused, summary said OK. User: quick fix (restart), NOT a move to Firefox (no new sign-in).
+- scheduled_instagram.sh step(): error in the step output -> rc 1 (FAILED); lost connection -> close browser, 30-60 s,
+  start again (max 2 restarts, >= 10 min left). Tested with a fake step: drop once -> restart -> OK; drop every time ->
+  2 restarts -> FAILED. First real use: 29 Dec 03:55 run.
+### 132. Investor scrape: more results WITHOUT the hotspot - TRIAL running (user 2026-12-29)
+- Analysis: 12-16 Dec run had no search-engine blocks (Seznam / Brave / Mojeek, 2,432 searches, ~14 results each);
+  the limit is the funnel (14,498 orgs -> 2,274 real investors / incubators -> 709 with an email). Hotspot only useful
+  for Google (offered, not chosen).
+- Trial: India, 10 new phrases (from Sandeep's X keywords: angel investors, seed investors, startup funding, early stage
+  investors, invest in startups, venture funding, EdTech investment, startup grants, Startup India seed fund, startup
+  accelerator applications open) x 10 cities = 100 new searches, same engines, home Wi-Fi, human pace, 1 worker.
+  Run_India_Trial_20261229.command (config_trial_20261229.json, cities_trial_20261229.json,
+  shared/investor_types_trial_20261229.json); then DeepSeek sorting, second pass, outreach list rebuilt; Telegram at
+  the end. Hard stop 6 h. Started 02:59; first searches 12-19 results, 3-8 new orgs each.
+  Backups: investors_india.db / investors_master.db / investors_outreach.csv .bak_20261229.
