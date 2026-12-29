@@ -39,3 +39,13 @@ hard_stop_left_min() {   # minutes left before the hard stop (0 when past)
   [ "$left" -lt 0 ] && left=0
   echo "$left"
 }
+minutes_until() {   # $1 = HH:MM (today; tomorrow when already past by more than 12 h) -> minutes from now (0 when past)
+  # 2026-12-28 (user): X jobs run only inside their own time window - the hard stop never goes past the window end.
+  local now end
+  now=$(date +%s)
+  end=$(date -j -f "%Y-%m-%d %H:%M:%S" "$(date '+%Y-%m-%d') $1:00" +%s 2>/dev/null) || { echo 0; return; }
+  [ $((now - end)) -gt 43200 ] && end=$((end + 86400))
+  local m=$(( (end - now) / 60 ))
+  [ "$m" -lt 0 ] && m=0
+  echo "$m"
+}

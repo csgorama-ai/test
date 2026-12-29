@@ -92,10 +92,25 @@ ntfy "$TITLE started" "Accounts: $ACCOUNTS. $COMMENTS_EACH comments each. Hard s
 # 2026-12-26 (user): stop the browser drivers (geckodriver for jain35 / Firefox, chromedriver for internsafar2026 /
 # Brave) that THIS step started - they stayed running after every run (4 geckodrivers and 2 chromedrivers on 26 Dec).
 # Drivers that were already running before the step (other projects) are left alone.
+_is_ours() {   # 2026-12-28: driver $1 is an orphan (parent 1) or runs under this step's process $2
+  local q pp
+  pp=$(ps -o ppid= -p "$1" 2>/dev/null | tr -d ' ')
+  [ "$pp" = "1" ] && return 0                       # orphan: its run is gone
+  [ -z "$2" ] && return 1
+  q=$pp
+  while [ -n "$q" ] && [ "$q" -gt 1 ]; do           # is the step process one of its ancestors?
+    [ "$q" = "$2" ] && return 0
+    q=$(ps -o ppid= -p "$q" 2>/dev/null | tr -d ' ')
+  done
+  return 1
+}
 stop_new_drivers() {
+  # 2026-12-28: only drivers of THIS step (orphans or under its process). Before, every driver that started during
+  # the step was stopped - at 20:44 that killed the driver of an X @bangles65 run (other job, own Firefox).
   local p n=0
   for p in $(pgrep -f 'geckodriver|chromedriver'); do
     [[ "$DRIVERS_BEFORE" == *" $p "* ]] && continue
+    _is_ours "$p" "$pid" || continue
     kill -TERM "$p" 2>/dev/null && n=$((n + 1))
   done
   [ "$n" -gt 0 ] && echo "$(date '+%H:%M:%S') stopped $n browser driver(s) left by this step"
@@ -107,7 +122,10 @@ step() {  # $1 = launcher, $2 = max, $3 = label, $4 = optional own end (epoch). 
   [ "$stop_at" -gt "$deadline" ] && stop_at=$deadline
   local left=$(( stop_at - $(date +%s) ))
   if [ "$left" -lt 600 ]; then echo "$(date '+%H:%M') not enough time left for $3 - skipped"; return 9; fi
+  local tries=0 rc
+  while :; do                                   # 2026-12-29 (user): restart after a lost browser connection
   echo "$(date '+%H:%M:%S') START $3 (max $2, ${left}s left)"
+  local log_mark=$(wc -c < "$LOG_DIR/scheduled_instagram.log" 2>/dev/null | tr -d ' ')
   DRIVERS_BEFORE=" $(pgrep -f 'geckodriver|chromedriver' | tr '\n' ' ') "     # 2026-12-26: drivers already running
   zsh "$L/$1" --max "$2" < /dev/null &
   local pid=$!
@@ -123,9 +141,32 @@ step() {  # $1 = launcher, $2 = max, $3 = label, $4 = optional own end (epoch). 
     fi
     sleep 20
   done
-  wait $pid; local rc=$?
+  wait $pid; rc=$?
   stop_new_drivers
   echo "$(date '+%H:%M:%S') END $3 exit $rc"
+  # 2026-12-29 (user): the Python script prints the error but exits 0 ("0 comments - OK" on 29 Dec 02:10).
+  # Read what this step wrote: an error -> FAILED; a lost browser connection -> start the step again
+  # (at most 2 restarts, only with at least 10 min left before its end).
+  local out="$(tail -c +$((log_mark + 1)) "$LOG_DIR/scheduled_instagram.log" 2>/dev/null)"
+  if [ "$rc" -eq 0 ] && print -r -- "$out" | grep -q "College comments task error"; then
+    rc=1
+    if print -r -- "$out" | grep -qE "invalid session id|session deleted|browser has closed the connection|no such window|not connected to DevTools|chrome not reachable"; then
+      left=$(( stop_at - $(date +%s) ))
+      if [ "$tries" -lt 2 ] && [ "$left" -ge 600 ]; then
+        tries=$((tries + 1))
+        echo "$(date '+%H:%M:%S') lost the browser connection during $3 - closing it and starting again (restart $tries of 2, ${left}s left)"
+        pkill -f -- "--user-data-dir=$HOME/Downloads/Claudes/Instagram_Internsafar/brave_profile" 2>/dev/null
+        pkill -f -- "-profile /Volumes/Seagate/Claudes/shared/firefox_profile_jain35" 2>/dev/null
+        rm -f /Volumes/Seagate/Claudes/shared/ig_run.lock
+        sleep $(( RANDOM % 31 + 30 ))          # 30-60 s, human pace before the next page load
+        left=$(( stop_at - $(date +%s) ))
+        [ "$left" -ge 600 ] && continue
+      fi
+      echo "$(date '+%H:%M:%S') lost the browser connection during $3 - no restart (${tries} restart(s) done, ${left}s left)"
+    fi
+  fi
+  break
+  done
   return $rc
 }
 

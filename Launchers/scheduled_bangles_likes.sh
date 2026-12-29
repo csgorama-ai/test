@@ -3,6 +3,7 @@
 # Night run (launchd com.sandeep.twitter.bangleslikes.daily2310). Same campaign Firefox (port 2830) as the MP replies.
 # Waits for the other @bangles65 jobs; hard stop 25 min. Telegram: one status line (likes count).
 PROJECT="/Volumes/Seagate/Claudes/Twitter_Campaigns"
+END_BY="${2:-}"   # 2026-12-28 user: own time window - never runs past this HH:MM
 RUN_LABEL="${1:-23:10}"
 export PATH="/Library/Frameworks/Python.framework/Versions/3.13/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin${PATH:+:$PATH}"
 LOG_DIR="/Volumes/Seagate/Launchers/logs"
@@ -21,7 +22,11 @@ busy() {
   return 1
 }
 waited=0
+source /Volumes/Seagate/Launchers/hard_stop.sh
 while what="$(busy)"; do
+  if [ -n "$END_BY" ] && [ "$(minutes_until $END_BY)" -lt 12 ]; then
+    echo "SKIPPED: $what still running and less than 12 min left before $END_BY (window end)."; exit 0
+  fi
   if [ "$waited" -ge 120 ]; then
     echo "SKIPPED: $what still running after 120 min."
     python3 -c "import sys; sys.path.insert(0, '/Volumes/Seagate/Claudes/shared'); from ntfy_gate import _telegram; _telegram('X likes (@bangles65): FAILED', 'The $RUN_LABEL run did not start: $what was still running after 2 hours.')"
@@ -31,7 +36,10 @@ while what="$(busy)"; do
   sleep 60; waited=$((waited + 1))
 done
 cd "$PROJECT/Python_Scripts" || { echo "ERROR: $PROJECT not found (Seagate connected?)"; exit 1; }
-source /Volumes/Seagate/Launchers/hard_stop.sh; hard_stop_watchdog 40   # 2026-12-26: likes + up to 3 replies (was 25)
+HS=25   # 2026-12-28: 25 min, never past the window end
+if [ -n "$END_BY" ]; then left=$(minutes_until $END_BY); [ "$left" -lt 12 ] && { echo "SKIPPED: less than 12 min left before $END_BY."; exit 0; }; [ "$left" -lt "$HS" ] && HS=$left; fi
+echo "$(date '+%H:%M') hard stop in $HS min${END_BY:+ (window ends $END_BY)}"
+hard_stop_watchdog "$HS"
 caffeinate -i python3 -u like_founders.py --max 3 < /dev/null
 rc=$?
 pkill -f -- "-profile $PROJECT/firefox_profile" 2>/dev/null          # browser closed when the job is over

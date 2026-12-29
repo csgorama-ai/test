@@ -4,6 +4,7 @@
 # @bangles65 in the campaign Firefox (port 2830). No Telegram unless the run FAILS (reply_to_mps.py sends it).
 # Waits for the same jobs as scheduled_twitter.sh (one automation on that Firefox at a time), max 120 min.
 PROJECT="/Volumes/Seagate/Claudes/Twitter_Campaigns"
+END_BY="${2:-}"   # 2026-12-28 user: own time window - never runs past this HH:MM
 RUN_LABEL="${1:-12:30}"
 export PATH="/Library/Frameworks/Python.framework/Versions/3.13/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin${PATH:+:$PATH}"
 LOG_DIR="/Volumes/Seagate/Launchers/logs"
@@ -29,7 +30,11 @@ busy() {
   return 1
 }
 waited=0
+source /Volumes/Seagate/Launchers/hard_stop.sh
 while what="$(busy)"; do
+  if [ -n "$END_BY" ] && [ "$(minutes_until $END_BY)" -lt 8 ]; then
+    echo "SKIPPED: $what still running and less than 8 min left before $END_BY (window end)."; exit 0
+  fi
   if [ "$waited" -ge 120 ]; then
     echo "SKIPPED: $what still running after 120 min."
     python3 -c "import sys; sys.path.insert(0, '/Volumes/Seagate/Claudes/shared'); from ntfy_gate import _telegram; _telegram('MP replies (@bangles65): FAILED', 'The $RUN_LABEL run did not start: $what was still running after 2 hours.')"
@@ -39,7 +44,10 @@ while what="$(busy)"; do
   sleep 60; waited=$((waited + 1))
 done
 cd "$PROJECT/Python_Scripts" || { echo "ERROR: $PROJECT not found (Seagate connected?)"; exit 1; }
-source /Volumes/Seagate/Launchers/hard_stop.sh; hard_stop_watchdog 20   # 2026-12-26 user: every process has a hard stop
+HS=20   # 2026-12-28: 20 min, never past the window end
+if [ -n "$END_BY" ]; then left=$(minutes_until $END_BY); [ "$left" -lt 8 ] && { echo "SKIPPED: less than 8 min left before $END_BY."; exit 0; }; [ "$left" -lt "$HS" ] && HS=$left; fi
+echo "$(date '+%H:%M') hard stop in $HS min${END_BY:+ (window ends $END_BY)}"
+hard_stop_watchdog "$HS"
 caffeinate -dims python3 -u reply_to_mps.py --max 1   # 2026-12-25 user: ONE reply per run after the X suspension (was 5)
 rc=$?
 pkill -f -- "-profile $PROJECT/firefox_profile" 2>/dev/null          # browser closed when the job is over
