@@ -63,3 +63,7 @@ project: sending is a separate step that needs Sandeep's pitch text and sender a
 - 2026-12-12: India first pass (8 types x 15 cities), own DB, separate from employer / startup data.
 - 2026-12-13: 16 more countries; DeepSeek cleanup; outreach list v1; second-pass crawler; expanded to 46 countries,
   16 investor types, more cities; finish alert renamed "investor scrape".
+
+## 2026-12-29 India trial (more phrases, no hotspot)
+10 new phrases x 10 India cities = 100 new searches (`Run_India_Trial_20261229.command`, `India/config_trial_20261229.json`).
+Same DB (only new searches), then sorting, second pass and list rebuild; Telegram summary at the end.
