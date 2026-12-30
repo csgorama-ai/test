@@ -24,6 +24,6 @@ Own database `data/suneelcoach.db` (never two comments on one post, at most one 
 Kimi (DeepInfra, sees the picture + caption) replies to the idea / tip of the post (communication, executive presence,
 listening, leadership), 12-30 words, no links / hashtags / @mentions / promotion. Telegram "Daily comment (@suneelcoach)"
 with the comment text and the link to the comment (the post link if Instagram does not show it).
-Schedule: daily **22:02** (27 Dec: moved from 22:40, after the 21:30-22:00 Suneel campaign and before the 22:10 GPT Guru run; was 10:50 until 26 Dec) (`com.sandeep.instagram.suneelcoach.daily1050` -> `helper_scripts/suneelcoach_comment_daily1050.command`
+Schedule: daily **19:02** (29 Dec: moved from 22:02, Campus now 22:00-23:00; 27 Dec: moved from 22:40, after the 21:30-22:00 Suneel campaign and before the 22:10 GPT Guru run; was 10:50 until 26 Dec) (`com.sandeep.instagram.suneelcoach.daily1050` -> `helper_scripts/suneelcoach_comment_daily1050.command`
 -> `Launchers/scheduled_suneelcoach_comment.sh`, hard stop 7 min - a run takes ~1.5 min; was 20 min). @soul__n__souk is unchanged (default target, 12:00).
 Dry run 26 Dec 15:54 on the "Merry Christmas!" reel: "A lovely reminder that leadership also means sharing joy ..." (not posted).
