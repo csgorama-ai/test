@@ -1,5 +1,5 @@
 #!/bin/zsh
-# 2026-12-26 (user): daily 19:00 Telegram reminder to start the Campus Script on mobile data (by hand).
+# 2026-12-29 (user): daily 21:55 Telegram reminder (Campus run 22:00-23:00; was 19:00) to start the Campus Script on mobile data (by hand).
 # Started by launchd via Terminal (Terminal has access to the Seagate disk); closes its own window at the end.
 # No reminder when a mobile-data run is already going.
 LOG=/Volumes/Seagate/Launchers/logs/campus_reminder.log
@@ -14,12 +14,12 @@ import sys, time
 sys.path.insert(0, "/Volumes/Seagate/Claudes/shared")
 from ntfy_gate import _telegram
 _telegram("ACTION - Campus Script on mobile data",
-          "1. Switch the Mac to the phone hotspot.\n"
+          "1. Turn ON the phone hotspot 'Cookie' (the script switches the Mac to it and back to Misty_5G by itself).\n"
           "2. Close any Campus Edge window.\n"
           "3. In Terminal:\n"
           "cd /Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn\n"
           "./Run_Campus_Script_OnDemand.command\n"
-          "Takes under 1 hour. Switch back to the home Wi-Fi when it is done.")
+          "Time: 22:00-23:00 (takes under 1 hour). You get a Telegram at each Wi-Fi switch.")
 print(time.strftime("%Y-%m-%d %H:%M:%S"), "reminder sent")
 PY
 fi
