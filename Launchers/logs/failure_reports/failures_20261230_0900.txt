@@ -1,0 +1,119 @@
+Scheduled-job failures, last 24 h (29 Dec 09:00 - 30 Dec 09:00)
+
+## MAJOR failures (whole run failed)
+
+### Email check + questions for Sandeep (08:00 / 20:30)
+29 Dec 20:30 scheduled run did not start (nothing in scheduled_email_actions.log - Mac asleep, Seagate not connected, or schedule off).
+
+### instagram.college.daily0912
+29 Dec 09:12 run - Instagram campaign gpt_guru: 5 comments per account, 0 DMs:
+- 2026-12-29 09:12:12 - INFO - 📄 Rows filtered out — not primary: 2484, low match score: 204, duplicate handle: 126, blocked (student-run): 1 (primary_handles_only=True, min_match_score=0.8)  (x2)
+Last line: 16:55:06 [preflight] OK: internet up, 2 browser profile(s) free
+
+### instagram.college.daily1655
+29 Dec 16:55 run - Instagram campaign gpt_guru: 5 comments per account, 0 DMs:
+- 2026-12-29 16:55:11 - INFO - 📄 Rows filtered out — not primary: 2484, low match score: 204, duplicate handle: 126, blocked (student-run): 1 (primary_handles_only=True, min_match_score=0.8)  (x2)
+Last line: 20:57:03 [preflight] OK: internet up, 2 browser profile(s) free
+
+### instagram.college.daily1915
+30 Dec 03:55 run - Instagram campaign gpt_guru: 14 comments per account, 0 DMs:
+- 2026-12-30 03:55:10 - INFO - 📄 Rows filtered out — not primary: 2484, low match score: 204, duplicate handle: 126, blocked (student-run): 2 (primary_handles_only=True, min_match_score=0.8)  (x2)
+Last line: @internsafar2026: 6 comments - STOPPED (hard stop 08:25 reached)
+
+### instagram.college.daily2005
+29 Dec 20:05 scheduled run did not start (nothing in scheduled_instagram.log - Mac asleep, Seagate not connected, or schedule off).
+
+### instagram.college.daily2005
+29 Dec 20:05 scheduled run did not start (nothing in scheduled_instagram.log - Mac asleep, Seagate not connected, or schedule off).
+
+### instagram.college.daily2005
+29 Dec 20:05 scheduled run did not start (nothing in scheduled_instagram.log - Mac asleep, Seagate not connected, or schedule off).
+
+### instagram.college.daily2005
+29 Dec 20:05 scheduled run did not start (nothing in scheduled_instagram.log - Mac asleep, Seagate not connected, or schedule off).
+
+### instagram.college.daily2005
+29 Dec 20:05 scheduled run did not start (nothing in scheduled_instagram.log - Mac asleep, Seagate not connected, or schedule off).
+
+### instagram.college.daily2005
+29 Dec 20:05 scheduled run did not start (nothing in scheduled_instagram.log - Mac asleep, Seagate not connected, or schedule off).
+
+### Instagram college comments, evening, @jain35 + @internsafar2026 (22:30)
+30 Dec 00:50 run - Instagram campaign gpt_guru: 8 comments per account, 0 DMs:
+- 2026-12-30 00:50:12 - INFO - 📄 Rows filtered out — not primary: 2484, low match score: 204, duplicate handle: 126, blocked (student-run): 2 (primary_handles_only=True, min_match_score=0.8)  (x2)
+Last line: 03:55:04 [preflight] OK: internet up, 2 browser profile(s) free
+
+### instagram.suneel.daily2030
+29 Dec 21:30 run - Instagram campaign suneel: 1 comments per account, 0 DMs:
+- 2026-12-29 21:30:05 - INFO - 📄 Rows filtered out — not primary: 2484, low match score: 204, duplicate handle: 126, blocked (student-run): 1 (primary_handles_only=True, min_match_score=0.8)
+- 2026-12-29 21:31:48 - INFO - 🚫 Not a serious post on post #1 (AI: NOT — fun facts and student life hashtags suggest casual content.) — not commenting, trying another post
+- 2026-12-29 21:31:49 - INFO - ⛔ added to the blocked handles (no more comments in any campaign): AI: NOT — fun facts and student life hashtags suggest casual content.
+Last line: 00:50:06 [preflight] OK: internet up, 2 browser profile(s) free
+
+### instagram.weekly.sun1220
+29 Dec 20:05 scheduled run did not start (nothing in scheduled_weekly_instagram_comments.log - Mac asleep, Seagate not connected, or schedule off).
+
+### Job-application responses (every 2 hours)
+29 Dec 20:10 scheduled run did not start (nothing in scheduled_responses.log - Mac asleep, Seagate not connected, or schedule off).
+
+### Twitter/X InternSafar campaign (12:30)
+29 Dec 12:16 scheduled run did not start (nothing in scheduled_twitter.log - Mac asleep, Seagate not connected, or schedule off).
+
+### WhatsApp new-message check (every 2 hours)
+29 Dec 20:05 scheduled run did not start (nothing in scheduled_whatsapp_alerts.log - Mac asleep, Seagate not connected, or schedule off).
+
+## Minor failures (single items)
+
+### gmail.archive.daily2130
+29 Dec 21:30 run - Gmail: archive job-application mails:
+- 2026-12-29 21:30:14 [archive] NVIDIA key27.json failed: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': "Function 'ee47df99-c92b  (x7)
+- 2026-12-29 21:30:29 [archive] NVIDIA key39.json failed: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authorization failed'}  (x2)
+
+### pumble.digest.daily0545
+30 Dec 05:45 run - Pumble team digest (last 14 days, hard stop 90 min):
+- skipped #general (no messages since the start date)
+- skipped #random (no messages since the start date)
+- skipped #uiuxbp (no messages since the start date)
+- skipped #credentials (excluded in team.json)
+- skipped #newfeatures (no messages since the start date)
+- skipped #aws (no messages since the start date)
+- skipped #calling-college (no messages since the start date)
+
+### Job-application responses (every 2 hours)
+29 Dec 14:10 run - job responses:
+- 2026-12-29 14:11:36 classify failed: all LLM providers failed: Error code: 403 - {'status': 403, 'title': 'Forbidden', 'detail': 'Authori
+
+### twitter.bangleslikes.daily2310
+29 Dec 14:12 run - X likes @bangles65 run 14:12 (max 3):
+- 2026-12-29 14:17:49 looked at 3 post(s) (11 on the page now); skipped:
+- 2026-12-29 14:20:15 REPLIED on /davj/status/2137639742996971771: 'Love that you turned four failed co-founder tries into a resource for solo builders.'
+
+### whatsapp.posters.6xdaily
+29 Dec 10:03 run - WhatsApp posters (1 recipients, end by 10:43):
+- 2026-12-22T18:04 98*****028 failed Harsh . and Internship Cell, Shivaji College
+
+### whatsapp.posters.6xdaily
+29 Dec 11:35 run - WhatsApp posters (1 recipients, end by 12:15):
+- 11:40:46 old draft could not be cleared - typing over it (selected)
+- 2026-12-22T18:04 98*****028 failed Harsh . and Internship Cell, Shivaji College
+
+### whatsapp.posters.6xdaily
+29 Dec 13:08 run - WhatsApp posters (1 recipients, end by 13:48):
+- 13:12:47 wording: original text (DeepSeek error: Request timed out.)
+- 2026-12-22T18:04 98*****028 failed Harsh . and Internship Cell, Shivaji College
+
+### whatsapp.posters.6xdaily
+29 Dec 14:40 run - WhatsApp posters (1 recipients, end by 15:20):
+- 2026-12-22T18:04 98*****028 failed Harsh . and Internship Cell, Shivaji College
+
+### whatsapp.posters.6xdaily
+29 Dec 16:13 run - WhatsApp posters (1 recipients, end by 16:53):
+- 2026-12-22T18:04 98*****028 failed Harsh . and Internship Cell, Shivaji College
+
+### whatsapp.posters.6xdaily
+29 Dec 17:45 run - WhatsApp posters (1 recipients, end by 18:25):
+- 2026-12-22T18:04 98*****028 failed Harsh . and Internship Cell, Shivaji College
+
+### whatsapp.posters.6xdaily
+30 Dec 08:30 run - WhatsApp posters (1 recipients, end by 09:10):
+- 2026-12-22T18:04 98*****028 failed Harsh . and Internship Cell, Shivaji College

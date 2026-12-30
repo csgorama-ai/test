@@ -1,0 +1,47 @@
+// 2026-12-29: tiny app that switches the Wi-Fi (macOS 14.4+ shows Wi-Fi names only to apps with Location
+// permission; a plain Terminal command cannot even ask for it).
+// Usage (from a script):  open -W -n WiFiSwitch.app --args <SSID> <result file>
+// First run: macOS asks "WiFiSwitch would like to use your location" -> Allow (once).
+// It then runs `networksetup -setairportnetwork en0 <SSID>` (password from the Mac's saved Wi-Fi networks) and
+// writes "rc=<n>" plus networksetup's message to the result file.
+import CoreLocation
+import Foundation
+
+let args = CommandLine.arguments
+let ssid = args.count > 1 ? args[1] : ""
+let resultFile = args.count > 2 ? args[2] : "/tmp/wifiswitch_result.txt"
+
+func finish(_ rc: Int32, _ msg: String) -> Never {
+    try? "rc=\(rc)\n\(msg)\n".write(toFile: resultFile, atomically: true, encoding: .utf8)
+    exit(rc)
+}
+
+func switchNow() -> Never {
+    if ssid.isEmpty { finish(0, "permission check only - no network given") }
+    let p = Process()
+    p.executableURL = URL(fileURLWithPath: "/usr/sbin/networksetup")
+    p.arguments = ["-setairportnetwork", "en0", ssid]
+    let pipe = Pipe(); p.standardOutput = pipe; p.standardError = pipe
+    do { try p.run() } catch { finish(3, "networksetup could not start: \(error)") }
+    p.waitUntilExit()
+    let out = String(data: pipe.fileHandleForReading.readDataToEndOfFile(), encoding: .utf8) ?? ""
+    finish(out.isEmpty ? 0 : 1, out.trimmingCharacters(in: .whitespacesAndNewlines))
+}
+
+final class Delegate: NSObject, CLLocationManagerDelegate {
+    func locationManagerDidChangeAuthorization(_ m: CLLocationManager) {
+        switch m.authorizationStatus {
+        case .authorizedAlways, .authorized: switchNow()
+        case .denied, .restricted:
+            finish(4, "Location is DENIED for WiFiSwitch: System Settings > Privacy & Security > Location Services > WiFiSwitch = on")
+        default: break                                   // waiting for the user's answer
+        }
+    }
+}
+
+let manager = CLLocationManager()
+let delegate = Delegate()
+manager.delegate = delegate
+manager.requestAlwaysAuthorization()
+RunLoop.main.run(until: Date().addingTimeInterval(120))
+finish(5, "no answer to the Location question within 2 minutes")
