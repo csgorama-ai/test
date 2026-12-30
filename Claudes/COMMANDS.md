@@ -9,7 +9,7 @@ another job on the same site / browser is running. When a project or schedule ch
 | What | Command |
 |---|---|
 | Wi-Fi: switch HOME broadband <-> MOBILE hotspot (double-click = the other one; checks the internet, shows the new public IP) | `/Volumes/Seagate/Launchers/Switch_WiFi.command` (or `... home` / `... mobile` / `... status`) |
-| **Campus Script** (Google searches for campus / TPO LinkedIn posts; switch to MOBILE DATA first, close any Campus Edge window; the CSV comes on Telegram and by email to placementhub.support@gmail.com; time 19:00-20:00, the launcher stops itself after 60 min) | `cd /Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn && ./Run_Campus_Script_OnDemand.command` |
+| **Campus Script** (Google searches for campus / TPO LinkedIn posts; turn the phone hotspot 'Cookie' ON first - the script switches the Wi-Fi to it and back to Misty_5G itself; close any Campus Edge window; the CSV comes on Telegram and by email to placementhub.support@gmail.com; time 22:00-23:00, the launcher stops itself after 60 min) | `cd /Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn && ./Run_Campus_Script_OnDemand.command` |
 | Campus: retry all 8 searches for the same days (reset the session state) | `rm /Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn/09_Full_Automation/run_state.json` |
 | Campus: open its Edge (e.g. to sign in to Google / fix SingleFile) | `"/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge" --user-data-dir="$HOME/Downloads/Claudes/Campus_Hiring_Drive/edge_profile" --remote-debugging-port=9333 --no-first-run &` |
 | Campus: rebuild the clean contacts CSV only | `cd /Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn/10_Clean_Contacts_CSV && python3 clean_contacts.py` |
@@ -64,7 +64,7 @@ another job on the same site / browser is running. When a project or schedule ch
 | Failure report (`failure.report.daily0900`) | `python3 /Volumes/Seagate/Launchers/daily_failure_report.py` |
 | Status (`status.halfhourly`) | `python3 /Volumes/Seagate/Launchers/half_hourly_status.py` |
 | Telegram retry queue (`ntfy.queue.hourly`) | `python3 /Volumes/Seagate/Claudes/shared/ntfy_gate.py` |
-| 19:00 Campus reminder (`campus.reminder.daily1900`) | `/bin/zsh ~/Downloads/Claudes/helper_scripts/campus_reminder_daily1900.command` |
+| 21:55 Campus reminder (`campus.reminder.daily1900`) | `/bin/zsh ~/Downloads/Claudes/helper_scripts/campus_reminder_daily1900.command` |
 
 ## Windows laptop (not run from the Mac)
 ATS (Workday, ADP, Breezy, guest ATS, job portals, Naukri external links) and the LinkedIn Job Search via Google run on

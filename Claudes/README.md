@@ -34,7 +34,7 @@ Last updated: 2026-12-14.
 | See which emails need my reply | `ATS/EmailActions` | scheduled 08:00 / 20:30 |
 | Handle replies to my job applications (interview / recruiter drafts in Gmail, questionnaires, rejections) | `ATS/ResponseHandler` (README there) | every 2 hours at :10, summary 20:10 |
 | Get questions only I can answer (Telegram + email) | `ATS/shared/ask_user.py` | runs after the email check |
-| Comment on college Instagram posts (competition campaign) | `Instagram_College_Comments` | scheduled 00:50-03:05, 03:55-08:25, 09:12, 16:55, 20:05 (Mon-Sat), 22:10 (GPT Guru, both accounts); 21:30 Suneel Agarwal campaign (@jain35) |
+| Comment on college Instagram posts (competition campaign) | `Instagram_College_Comments` | scheduled 00:50-03:05, 03:55-08:25, 09:12, 16:55, 19:10, 20:05 (Mon-Sat) (GPT Guru, both accounts); 21:30 Suneel Agarwal campaign (@jain35) |
 | Run an Instagram event campaign for one city | `Instagram_College_Comments` -> `launchers/Run_Event_Campaign.command` | on request only (ask the agent) |
 | Delete one of our Instagram comments | `Instagram_College_Comments/src/delete_my_comment.py` | by hand |
 | Post certificates (one image per post) on Instagram @internsafar2026 | `Instagram_Certificates`: put images in `input/`, double-click `Post_Certificates.command` (README there) | on demand only |
@@ -58,7 +58,7 @@ Last updated: 2026-12-14.
 ## 2a. On demand on MOBILE DATA (Google searches for LinkedIn posts) - ask the agent by these names
 Rule (user 2026-12-24): Google blocks the home Wi-Fi IP, so the projects that search Google for LinkedIn posts run ONLY
 on demand, after Sandeep switches the computer to MOBILE DATA (phone hotspot; its IP changes often, fewer blocks).
-Never scheduled. Time 19:00-20:00 (user 27 Dec: 1 hour, launcher hard stop 60 min - the 26 Dec run took 14 min) - this window is kept free of other heavy jobs. Everything else stays on the
+Never scheduled. Time 22:00-23:00 (user 29 Dec, was 19:00-20:00; 1 hour, launcher hard stop 60 min; the launcher switches the Wi-Fi to the hotspot and back itself) - this window is kept free of other heavy jobs. Everything else stays on the
 home Wi-Fi. Switch back to Wi-Fi when the run is done.
 
 | Name (say this to the agent) | Project | Where | How to run |
@@ -150,7 +150,7 @@ Rule (user 2026-12-15): this table is the list of scheduled jobs. Whenever a sch
 removed, this table is updated in the same step, so the list is read here (no `launchctl` needed). Checked against
 launchd: 2026-12-27 15:40 (40 loaded jobs, table rebuilt after the ATS move). Before that (2026-12-15) added: MSEDCL tweet 22:15, cache cleanup 04:00, Instagram evening 22:30, RCS phone 2 08:15 / 13:15 / 18:15, Gmail archive 21:30.
 
-Evening window (user 2026-12-24, shortened 2026-12-27 to 19:00-20:00; 20:00-24:00 is used for extra Instagram runs): 19:00-20:00 is kept for the on-demand Google-search projects on mobile data
+Evening window (user 2026-12-24, moved 2026-12-29 to 22:00-23:00; 19:00-22:00 is used for Instagram runs): 22:00-23:00 is kept for the on-demand Google-search projects on mobile data
 (section 2a). Heavy jobs were moved out of it; the small checks still scheduled there (email check 20:30, reply needed
 21:05, Gmail archive 21:30, responses / WhatsApp check every 2 h, hourly status / Telegram retry) and every other job
 SKIP their run while `/Volumes/Seagate/Launchers/MOBILE_DATA_RUN.flag` is set by a running on-demand launcher.
@@ -179,15 +179,15 @@ SKIP their run while `/Volumes/Seagate/Launchers/MOBILE_DATA_RUN.flag` is set by
 | 15:22 | X engagement @AppKiAawaz: 3 cycles x (3 likes + 1 follow), hard stop 45 min (was 14:57 / 60 min until 25 Dec) | `Twitter_AppKiAawaz_Engage` | `twitter.appkiaawaz.engage.daily2215` (runs 15:22) |
 | 16:55 | Instagram GPT Guru comments, extra daytime run (user 27 Dec): 5 per account, stop 17:42; @jain35 first half, @internsafar2026 the rest | `Instagram_College_Comments` (`scheduled_instagram.sh 5 0 17:42`) | `instagram.college.daily1655` |
 | 18:30 | LinkedIn Easy Apply WAVE 3 of 3 (~20 min) | `LinkedIn_JobsAutomation` (`src/run_single_wave.sh 3`) | `linkedin.easyapply.wave3` |
-| 19:00 | Telegram reminder: ACTION - start the Campus Script on mobile data by hand (steps + Terminal command; not sent while a mobile-data run is already going) | `helper_scripts/campus_reminder_daily1900.command` | `campus.reminder.daily1900` |
+| 19:02 | Daily comment: ONE comment on the newest post of @suneelcoach (Suneel Agarwal, communication coach; jain35; Kimi writes a reply to the post's idea), hard stop 7 min - moved 29 Dec from 22:02 (Campus now 22:00-23:00) | `Instagram_Designer_Comments` (`comment_designer.py --target suneelcoach`) | `instagram.suneelcoach.daily1050` (runs 19:02) |
+| 19:10 | Instagram GPT Guru comments, early evening run: 5 per account, stop 20:00; @jain35 first half, @internsafar2026 the rest - moved 29 Dec from 22:10-23:40 (Campus now 22:00-23:00) | `Instagram_College_Comments` (`scheduled_instagram.sh 5 0 20:00`) | `instagram.college.daily2210` (runs 19:10) |
 | 20:05 (Mon-Sat) | Instagram GPT Guru comments, evening run (user 27 Dec): 6 per account, stop 21:25; @jain35 first half, @internsafar2026 the rest | `Instagram_College_Comments` (`scheduled_instagram.sh 6 0 21:25`) | `instagram.college.daily2005` (Mon-Sat) |
 | 20:05 (Sundays) | Weekly comments: one per account on the 12 accounts in `weekly_accounts.txt`, hard stop 80 min (was Sun 22:50 until 27 Dec) | `Instagram_Designer_Comments` (`comment_weekly.py`) | `instagram.weekly.sun1220` (runs Sun 20:05) |
 | 20:30 | Email check + questions for Sandeep | `ATS/EmailActions`, `ATS/shared/ask_user.py` | `email.actions.twicedaily` |
 | 21:05 | "Email reply needed" Telegram | `ATS/ResponseHandler/email_reply_needed.py` | `responses.emailreply.daily2105` |
 | 21:30 | Instagram Suneel Agarwal campaign (communication skills; @jain35 only, ONE comment a day (was 8 until 27 Dec), with his LinkedIn / WhatsApp / Instagram @suneelcoach, stop 22:00; skips while a mobile-data run is on; Telegram lists the comment links) | `Instagram_College_Comments` (`IG_CAMPAIGN=suneel scheduled_instagram.sh 1 0 22:00`) | `instagram.suneel.daily2030` (runs 21:30) |
 | 21:30 | Gmail clean-up: job mails that need nothing -> label `ApplicationReceived` + archived; AI decides per mail | `ATS/ResponseHandler/archive_confirmations.py` (`scheduled_archive_job_mails.sh`) | `gmail.archive.daily2130` |
-| 22:02 | Daily comment: ONE comment on the newest post of @suneelcoach (Suneel Agarwal, communication coach; jain35; Kimi writes a reply to the post's idea), hard stop 7 min (a run takes ~1.5 min) - was 22:40 until 27 Dec | `Instagram_Designer_Comments` (`comment_designer.py --target suneelcoach`) | `instagram.suneelcoach.daily1050` (runs 22:02) |
-| 22:10 | Instagram GPT Guru comments, late evening run (user 27 Dec): 8 per account, stop 23:40; @jain35 first half, @internsafar2026 the rest | `Instagram_College_Comments` (`scheduled_instagram.sh 8 0 23:40`) | `instagram.college.daily2210` |
+| 21:55 | Telegram reminder: ACTION - turn the phone hotspot on and start the Campus Script (22:00-23:00; the script switches the Wi-Fi itself; not sent while a mobile-data run is going) - was 19:00 until 29 Dec | `helper_scripts/campus_reminder_daily1900.command` | `campus.reminder.daily1900` (runs 21:55) |
 | 23:42 | X @bangles65: MP replies, ONE reply - ALTERNATE days only; own window 23:42-00:05 (was 22:50 until 28 Dec, inside the 22:10 Instagram run) | `Twitter_Campaigns` (`scheduled_mp_replies.sh 23:42 00:05`) | `twitter.mpreplies.daily0600` (runs 23:42) |
 
 WhatsApp has no conflict (user 2026-12-25): the 7 WhatsApp runs (08:30, 10:03, 11:35, 13:08, 14:40, 16:13, 17:45; each at
