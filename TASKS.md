@@ -35,6 +35,13 @@ out of this list (and gets "DONE" in its numbered entry below). Older "Pending" 
   21:30 Suneel campaign comment links; 23:10 X likes + replies (27 Dec: first run trusting the search - check the posts liked, not mission-critical); 23:50 / 03:10 Easy Apply single waves; 05:12 LinkedIn
   likes; 11:00 GitHub push incl. MacBook_disk; Wed 30 Dec 04:00 first weekly log cleanup (~2.2 GB).
 
+- [WAITING] P9. Browser move (user 2026-12-29, no immediate action): if the daily browser reports (first full one
+  30 Dec 09:05) confirm Firefox > Edge, move scripts to Firefox. Order: first jobs WITHOUT saved logins; X.com and
+  Instagram wait until Sandeep can save the logins. Two accounts on one platform (X: @bangles65 + @AppKiAawaz;
+  Instagram: @jain35 + @internsafar2026): not both on Firefox - the second one goes to CHROME, done with Sandeep at
+  the Mac (agent opens the Chrome session, Sandeep signs in once). Candidates: Campus Script (Edge, no login, but
+  needs SingleFile in the new browser); WhatsApp (Edge) needs a new QR link from the phone.
+
 ## In progress
 
 ### 11. Close the browser when a job ends (user 2026-12-16)
@@ -1536,3 +1543,41 @@ out of this list (and gets "DONE" in its numbered entry below). Older "Pending" 
   shared/investor_types_trial_20261229.json); then DeepSeek sorting, second pass, outreach list rebuilt; Telegram at
   the end. Hard stop 6 h. Started 02:59; first searches 12-19 results, 3-8 new orgs each.
   Backups: investors_india.db / investors_master.db / investors_outreach.csv .bak_20261229.
+### 133. WhatsApp: contact names not saved (user 2026-12-29) - DONE
+- Cause: 5 contacts (28 Dec 16:13 - 29 Dec 11:35) had no College in the campus CSV -> "not saved (no college name)".
+- Fix send_posters.py: fallback name = person / page name + (email domain); typing focuses the box first and types
+  over a pre-filled name. Backfill 12:22-12:33: BITS Warangal Campus Placement Drive for 2027 B.Tech; Prof. KS Londhe
+  (Suyash) (dpu.edu.in); SBS Prospects; Training And Placement Cell USCT (ipu.ac.in); Vijay Kumar S (dsu.edu.in) - all saved.
+### 134. Campus Script switches the Wi-Fi itself (user 2026-12-29) - DONE, first real run = next Campus run
+- Names: hotspot "Cookie", home broadband "Misty_5G" (Switch_WiFi.command updated; exit 1 when not switched).
+- Run_Campus_Script_OnDemand.command: start -> hotspot (not found = no run + Telegram ACTION, Mac back on Misty_5G);
+  end via EXIT trap (normal end, Ctrl+C, hard stop) -> Misty_5G; Telegram at both switches (with public IP), WARNING if
+  it cannot switch back. 19:00 reminder text: only "turn the hotspot on and start". Backups *.bak_20261229(_wifi).
+- Not tested live (phone hotspot needed). Home is told by the router 192.168.1.1 - if Cookie ever gives the same
+  router address, the check must change (watch the first run).
+- 29 Dec 19:54 (user, Campus run now): paused until 21:00 - instagram.college.daily2005, whatsapp.alerts.hourly,
+  responses.every2h, email.actions.twicedaily (20:30), status.halfhourly, ntfy.queue.hourly. Reloaded at 21:00 by
+  Launchers/resume_after_campus_20261229.sh (one-time, Telegram). Dry run 19:52: "Failed to join network Cookie"
+  (hotspot off?) -> Campus Script did not start, Mac stayed on Misty_5G (as designed).
+- 29 Dec 20:00: "Could not find network Cookie" although the hotspot was on and joins by hand. CAUSE: macOS 14.4+
+  hides Wi-Fi names (<redacted>) from Terminal without Location permission. Helper:
+  Launchers/wifi_location_permission/request_location (Swift) - run ONCE in Terminal, click Allow. Switch_WiFi.command
+  now prints this hint. Waiting for Sandeep to allow it.
+- 29 Dec 20:22 DONE: Wi-Fi switching works. ~/Applications/WiFiSwitch.app (Location allowed by Sandeep; CoreWLAN join
+  with passwords from ~/.wifi_passwords/, owner-only, not in GitHub). Switch_WiFi.command uses it. Tested both ways
+  twice + Campus dry run (Telegrams). Docs: Launchers/wifi_location_permission/README.md.
+- 29 Dec 20:24 Campus run: launcher started TWICE (2 networksetup calls at 20:24:28). Copy 2 skipped ("profile in
+  use" -> the "did not run" Telegram) and its EXIT trap switched the Wi-Fi back to Misty_5G during copy 1's run ->
+  searches on the home IP from ~20:25, Google CAPTCHA 20:31. 20:35: switched back to Cookie by hand (IP 27.59.108.11).
+  Fix: single-copy lock (/tmp/campus_launcher.lock) BEFORE any Wi-Fi switch; prepared as *.new_with_lock and swapped
+  in automatically when the running copy (pid 78931) ends (editing a running zsh script is unsafe).
+- 29 Dec 20:5x (user): Campus launcher checks there is no instance already running: lock + process check (other
+  Campus scripts), both before any Wi-Fi switch. Swapped in after the run ended (20:54). Tested both cases.
+### 135. Campus window 19:00-20:00 -> 22:00-23:00 (user 2026-12-29) - DONE
+- Moved into 19:00-20:00: @suneelcoach comment 22:02 -> 19:02 (7 min); GPT Guru run 22:10-23:40 (8 each) ->
+  19:10-20:00 (5 each; 19:05 would overlap @suneelcoach - same @jain35 Firefox). Reminder 19:00 -> 21:55.
+- 22:00-23:00 now: only the Campus Script (+ API-only checks 22:05 / 22:10 that skip while the run's flag is set).
+  Free now: 23:05-23:40 (offered for more Instagram). Backups *.bak_20261229_swap.
+- Missed runs while paused (19:54-20:56) started by hand 20:57: responses, email check, WhatsApp check, Instagram 20:05
+  run (stop 21:25).
+- 29 Dec 21:57 (user): today's 21:55 Campus reminder skipped (ran on demand at 20:24); schedule loaded again at 22:05 -> next reminder 30 Dec 21:55, run from 22:00.
