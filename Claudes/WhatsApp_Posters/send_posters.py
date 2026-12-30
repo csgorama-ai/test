@@ -63,7 +63,15 @@ def contact_name(t: dict) -> tuple[str, str]:
     college = re.sub(r"\s+", " ", (t.get("college") or "")).strip(" ,.-")
     college = re.sub(r"^(and|&|of|the)\s+", "", college, flags=re.I).strip(" ,.-")   # "and Internship Cell, ..." fragment
     if not college or college.lower() in ("not clear", "unknown", "-"):
-        return "", ""
+        # 2026-12-29 (user): contacts without a college name were not saved at all. Now: First name = the person /
+        # page name from the CSV, Last name = (email domain), e.g. "Vijay Kumar S" "(dsu.edu.in)".
+        who = re.sub(r"\s+", " ", (t.get("name") or "")).strip(" ,.-").replace("...", "").strip(" ,.-")
+        if not who:
+            return "", ""
+        mail = (t.get("email") or "").strip().lower()
+        dom = mail.split("@", 1)[1] if "@" in mail else ""
+        dom = "" if dom in ("gmail.com", "yahoo.com", "yahoo.co.in", "outlook.com", "hotmail.com", "rediffmail.com") else dom
+        return who[:60], (f"({dom})" if dom else "")
     person = person_name(t.get("name", ""))
     return college[:60], (f"({person})" if person else "")
 
@@ -115,8 +123,22 @@ def save_contact(d, t: dict) -> str:
         if not box:
             return False
         safe_click(d, box); pause(0.6, 1.2)
-        if norm(box.get_attribute("innerText") or "") and not cdp_clear(d, box):
+        # 2026-12-29: the click did not always move the cursor (29 Dec: the last name was typed into the First name
+        # box) - focus the box itself and check it has the focus before typing.
+        for _ in range(3):
+            d.execute_script("arguments[0].focus();", box)
+            if d.execute_script("return document.activeElement === arguments[0] || arguments[0].contains(document.activeElement);", box):
+                break
+            safe_click(d, box); pause(0.6, 1.2)
+        else:
             return False
+        if norm(box.get_attribute("innerText") or "") and not cdp_clear(d, box):
+            # 2026-12-29: WhatsApp pre-fills the person's own profile name (29 Dec: in Telugu) and Backspace is dropped;
+            # select the whole box - the first typed character replaces the old text (same fix as the message drafts)
+            d.execute_script("""const b = arguments[0]; b.focus();
+                const r = document.createRange(); r.selectNodeContents(b);
+                const s = window.getSelection(); s.removeAllRanges(); s.addRange(r);""", box)
+            time.sleep(0.4)
         for ch in value:                                  # key by key, human speed
             cdp_type_char(d, ch); time.sleep(random.uniform(0.06, 0.14))
         pause(0.8, 1.5)

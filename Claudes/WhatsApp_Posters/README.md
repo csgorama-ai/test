@@ -95,3 +95,11 @@ presses Backspace (probe `_probe/_probe_focus.py`: 798 chars -> 0).
 - 24 Dec: 11:30 session had never run (wrong helper file name in its plist) - fixed; 18:00 session moved to 17:00
   (19:00-24:00 kept for the on-demand mobile-data runs); re-attach to Edge between messages (a dropped connection
   ended the run after 1 message).
+
+## Contacts without a college name (fixed 2026-12-29)
+From 28 Dec 16:13 five contacts were messaged but not saved ("no college name": the CSV row had no College).
+`contact_name()` now falls back to: First name = the person / page name, Last name = (email domain), e.g.
+"Vijay Kumar S (dsu.edu.in)"; no domain for gmail / yahoo / outlook. The name typing also (1) focuses the box and
+checks it has the cursor (the last name had gone into the First name box), (2) types over a pre-filled profile name
+that cannot be deleted (WhatsApp filled one in Telugu). The 5 missed contacts were saved by
+`_backfill_contacts_20261229.py` (29 Dec 12:22-12:33, all confirmed, synced to the phone). Backup `send_posters.py.bak_20261229_contact`.
