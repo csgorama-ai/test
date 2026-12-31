@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+  <defs>
+    <pattern id="paper" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M5 12l9-1m20 25 8 1M18 50l5-1" fill="none" stroke="#806E50" stroke-width=".7" stroke-opacity=".055"/>
+      <circle cx="27" cy="15" r=".8" fill="#9A8561" opacity=".07"/>
+      <circle cx="9" cy="39" r=".55" fill="#9A8561" opacity=".06"/>
+      <circle cx="48" cy="49" r=".65" fill="#9A8561" opacity=".05"/>
+    </pattern>
+    <radialGradient id="topGlow" cx="50%" cy="0%" r="78%">
+      <stop offset="0" stop-color="#FF9933" stop-opacity=".18"/>
+      <stop offset=".52" stop-color="#FF9933" stop-opacity=".045"/>
+      <stop offset="1" stop-color="#FF9933" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bottomGlow" cx="50%" cy="100%" r="76%">
+      <stop offset="0" stop-color="#138808" stop-opacity=".13"/>
+      <stop offset=".55" stop-color="#138808" stop-opacity=".035"/>
+      <stop offset="1" stop-color="#138808" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="halo">
+      <stop offset=".55" stop-color="#000080" stop-opacity="0"/>
+      <stop offset=".8" stop-color="#000080" stop-opacity=".045"/>
+      <stop offset="1" stop-color="#000080" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="saffronRibbon" x1="0" y1="0" x2="1" y2=".25">
+      <stop offset="0" stop-color="#FF9933"/>
+      <stop offset=".5" stop-color="#FFB15F"/>
+      <stop offset="1" stop-color="#FF9933"/>
+    </linearGradient>
+    <linearGradient id="whiteRibbon" x1="0" y1="0" x2="1" y2=".2">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset=".52" stop-color="#F3EDE2"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="greenRibbon" x1="0" y1="0" x2="1" y2=".2">
+      <stop offset="0" stop-color="#138808"/>
+      <stop offset=".52" stop-color="#2B9C3B"/>
+      <stop offset="1" stop-color="#138808"/>
+    </linearGradient>
+    <linearGradient id="capTop" x1=".15" y1="0" x2=".85" y2="1">
+      <stop offset="0" stop-color="#183663"/>
+      <stop offset=".48" stop-color="#0B1F4D"/>
+      <stop offset="1" stop-color="#06152F"/>
+    </linearGradient>
+    <linearGradient id="capBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#122D59"/>
+      <stop offset="1" stop-color="#07162F"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-30%" width="140%" height="170%">
+      <feDropShadow dx="0" dy="7" stdDeviation="9" flood-color="#0B1F4D" flood-opacity=".11"/>
+    </filter>
+    <filter id="pillShadow" x="-25%" y="-40%" width="150%" height="190%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#3D0066" flood-opacity=".14"/>
+    </filter>
+    <symbol id="spoke" viewBox="-2 -183 4 163">
+      <path d="M0-181V-23" fill="none" stroke="#000080" stroke-width="1.65" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="book" viewBox="-46 -30 92 60">
+      <path d="M0 23C-13 14-27 12-41 16V-13C-26-17-11-11 0-3C11-11 26-17 41-13V16C27 12 13 14 0 23Z" fill="currentColor" stroke="#0B1F4D" stroke-opacity=".38" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M0 17C-11 10-24 7-35 10V-8C-23-10-10-5 0 2C10-5 23-10 35-8V10C24 7 11 10 0 17Z" fill="#FFFBF2"/>
+      <path d="M0-3V23M-29-2L-8 5M29-2L8 5" fill="none" stroke="#0B1F4D" stroke-opacity=".34" stroke-width="1.3" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+
+  <rect width="1080" height="1350" fill="#FFFBF2"/>
+  <rect width="1080" height="690" fill="url(#topGlow)"/>
+  <rect y="650" width="1080" height="700" fill="url(#bottomGlow)"/>
+  <rect width="1080" height="1350" fill="url(#paper)"/>
+
+  <text x="540" y="76" text-anchor="middle" fill="#3D0066" font-family="Avenir Next, Helvetica, sans-serif" font-size="18" font-weight="600" letter-spacing="4">PLACEMENTHUB WISHES YOU</text>
+  <text x="540" y="164" text-anchor="middle" fill="#0B1F4D" font-family="Didot, Georgia, serif" font-size="78" font-weight="700">Happy Republic Day</text>
+  <text x="540" y="216" text-anchor="middle" fill="#FF9933" font-family="Avenir Next, Helvetica, sans-serif" font-size="26" font-weight="600" letter-spacing="2">26 January 2027</text>
+
+  <circle cx="540" cy="464" r="228" fill="url(#halo)"/>
+
+  <g filter="url(#softShadow)">
+    <path d="M96 603C228 548 336 637 459 607C581 577 666 578 806 633L794 668C656 615 585 613 468 643C328 681 234 591 105 640Z" fill="url(#saffronRibbon)"/>
+    <path d="M105 640C234 591 328 681 468 643C585 613 656 615 794 668L782 703C648 652 590 648 477 679C336 721 241 631 114 677Z" fill="url(#whiteRibbon)" stroke="#E7DFD2" stroke-width=".8"/>
+    <path d="M114 677C241 631 336 721 477 679C590 648 648 652 782 703L770 738C640 688 594 683 486 715C344 761 248 671 123 714Z" fill="url(#greenRibbon)"/>
+  </g>
+
+  <g transform="translate(540 464)" fill="none" stroke="#000080">
+    <circle r="194" stroke-width="3.2"/>
+    <circle r="186" stroke-width="1.15" opacity=".85"/>
+    <use href="#spoke" x="-2" y="-183" width="4" height="163"/>
+    <use href="#spoke" x="-2" y="-183" width="4" height="163" transform="rotate(15)"/>
+    <use href="#spoke" x="-2" y="-183" width="4" height="163" transform="rotate(30)"/>
+    <use href="#spoke" x="-2" y="-183" width="4" height="163" transform="rotate(45)"/>
+    <use href="#spoke" x="-2" y="-183" width="4" height="163" transform="rotate(60)"/>
+    <use href="#spoke" x="-2" y="-183" width="4" height="163" transform="rotate(75)"/>
+    <use href="#spoke" x="-2" y="-183" width="4" height="163" transform="rotate(90)"/>
+    <use href="#spoke" x="-2" y="-183" width="4" height="163" transform="rotate(105)"/>
+    <use href="#spoke" x="-2" y="-183" width="4" height="163" transform="rotate(120)"/>
+    <use href="#spoke" x="-2" y="-183" width="4" height="163" transform="rotate(135)"/>
+    <use href="#spoke" x="-2" y="-183" width="4" height="163" transform="rotate(150)"/>
+    <use href="#spoke" x="-2" y="-183" width="4" height="163" transform="rotate(165)"/>
+    <use href="#spoke" x="-2" y="-183" width="4" height="163" transform="rotate(180)"/>
+    <use href="#spoke" x="-2" y="-183" width="4" height="163" transform="rotate(195)"/>
+    <use href="#spoke" x="-2" y="-183" width="4" height="163" transform="rotate(210)"/>
+    <use href="#spoke" x="-2" y="-183" width="4" height="163" transform="rotate(225)"/>
+    <use href="#spoke" x="-2" y="-183" width="4" height="163" transform="rotate(240)"/>
+    <use href="#spoke" x="-2" y="-183" width="4" height="163" transform="rotate(255)"/>
+    <use href="#spoke" x="-2" y="-183" width="4" height="163" transform="rotate(270)"/>
+    <use href="#spoke" x="-2" y="-183" width="4" height="163" transform="rotate(285)"/>
+    <use href="#spoke" x="-2" y="-183" width="4" height="163" transform="rotate(300)"/>
+    <use href="#spoke" x="-2" y="-183" width="4" height="163" transform="rotate(315)"/>
+    <use href="#spoke" x="-2" y="-183" width="4" height="163" transform="rotate(330)"/>
+    <use href="#spoke" x="-2" y="-183" width="4" height="163" transform="rotate(345)"/>
+    <circle r="20" fill="#FFFBF2" stroke-width="2.4"/>
+    <circle r="7.5" fill="#000080" stroke="none"/>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <use href="#book" x="-46" y="-30" width="92" height="60" transform="translate(800 728) rotate(-12) scale(.88)" color="#138808"/>
+    <use href="#book" x="-46" y="-30" width="92" height="60" transform="translate(842 688) rotate(-8) scale(.82)" color="#FFFFFF"/>
+    <use href="#book" x="-46" y="-30" width="92" height="60" transform="translate(881 648) rotate(-3) scale(.77)" color="#FF9933"/>
+    <use href="#book" x="-46" y="-30" width="92" height="60" transform="translate(916 608) rotate(2) scale(.72)" color="#138808"/>
+    <use href="#book" x="-46" y="-30" width="92" height="60" transform="translate(946 570) rotate(7) scale(.67)" color="#FFFFFF"/>
+    <use href="#book" x="-46" y="-30" width="92" height="60" transform="translate(972 534) rotate(11) scale(.62)" color="#FF9933"/>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <path d="M439 510L540 554L641 510L632 582Q540 634 448 582Z" fill="url(#capBody)"/>
+    <path d="M448 582Q540 622 632 582" fill="none" stroke="#35517C" stroke-width="2" opacity=".55"/>
+    <path d="M540 390L710 480L540 570L370 480Z" fill="url(#capTop)" stroke="#06152F" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M370 480L540 562L710 480" fill="none" stroke="#46618A" stroke-width="1.6" opacity=".5"/>
+    <circle cx="540" cy="480" r="8" fill="#25446F" stroke="#60789A" stroke-width="1"/>
+  </g>
+
+  <path d="M540 480C598 462 650 460 686 480C720 499 738 525 722 552C714 564 719 578 728 590" fill="none" stroke="#07162F" stroke-width="6" stroke-linecap="round"/>
+  <path d="M540 479C600 463 650 462 684 481" fill="none" stroke="#385577" stroke-width="1.6" stroke-linecap="round" opacity=".75"/>
+  <circle cx="728" cy="590" r="10" fill="#0B1F4D"/>
+  <g fill="none" stroke-width="7.5" stroke-linecap="round" filter="url(#softShadow)">
+    <path d="M728 594C728 610 728 622 728 636C728 650 728 664 728 678L728 706" stroke="#FFFFFF"/>
+    <path d="M728 594C748 608 708 622 728 636C748 650 708 664 728 678L736 702" stroke="#138808"/>
+    <path d="M728 594C708 608 748 622 728 636C708 650 748 664 728 678L720 702" stroke="#FF9933"/>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <rect x="90" y="858" width="900" height="242" rx="28" fill="#FFFFFF" fill-opacity=".84" stroke="#E8DFD1" stroke-width="1.2"/>
+  </g>
+  <path d="M118 859H390" stroke="#FF9933" stroke-width="4"/>
+  <path d="M390 859H690" stroke="#FFFFFF" stroke-width="4"/>
+  <path d="M690 859H962" stroke="#138808" stroke-width="4"/>
+
+  <text x="540" text-anchor="middle" fill="#0B1F4D" font-family="Didot, Georgia, serif" font-size="32" font-style="italic">
+    <tspan x="540" y="925">We, the students of India, give to ourselves</tspan>
+    <tspan x="540" y="970">knowledge, skill and character - and pledge</tspan>
+    <tspan x="540" y="1015">them to build the nation.</tspan>
+  </text>
+  <text x="540" y="1062" text-anchor="middle" fill="#3D0066" opacity=".8" font-family="Avenir Next, Helvetica, sans-serif" font-size="18">- inspired by the Preamble to the Constitution of India</text>
+
+  <g filter="url(#pillShadow)">
+    <rect x="390" y="1136" width="300" height="112" rx="56" fill="#FFFFFF" fill-opacity=".96" stroke="#3D0066" stroke-opacity=".12"/>
+  </g>
+  <image href="LOGO" x="430" y="1152" width="220" height="80" preserveAspectRatio="xMidYMid meet"/>
+  <text x="540" y="1288" text-anchor="middle" fill="#3D0066" font-family="Avenir Next, Helvetica, sans-serif" font-size="23" font-weight="600" letter-spacing="2.2">placementhub.online</text>
+</svg>
