@@ -20,6 +20,8 @@ LOG=/Volumes/Seagate/Launchers/logs/half_hourly_status.log
 mkdir -p /Volumes/Seagate/Launchers/logs 2>/dev/null
 echo "================ $(date '+%Y-%m-%d %H:%M:%S') half-hourly status" >> "$LOG" 2>/dev/null
 source /Volumes/Seagate/Launchers/hard_stop.sh; hard_stop_watchdog 10   # 2026-12-26 user: every process has a hard stop
+# 2026-12-30: safety net for the Campus rescheduling - schedules held by a Campus run whose runner is gone come back on
+/usr/bin/python3 /Volumes/Seagate/Launchers/campus_reschedule.py failsafe >/dev/null 2>&1
 /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 /Volumes/Seagate/Launchers/half_hourly_status.py < /dev/null >> "$LOG" 2>&1
 rc=$?
 MYTTY="$(tty)"

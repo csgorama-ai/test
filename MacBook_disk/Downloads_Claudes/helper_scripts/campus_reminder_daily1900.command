@@ -1,5 +1,5 @@
 #!/bin/zsh
-# 2026-12-29 (user): daily 21:55 Telegram reminder (Campus run 22:00-23:00; was 19:00) to start the Campus Script on mobile data (by hand).
+# 2026-12-30 (user): daily 19:00 Telegram reminder - start the Campus Script any time 19:00-22:00 (dynamic rescheduling) to start the Campus Script on mobile data (by hand).
 # Started by launchd via Terminal (Terminal has access to the Seagate disk); closes its own window at the end.
 # No reminder when a mobile-data run is already going.
 LOG=/Volumes/Seagate/Launchers/logs/campus_reminder.log
@@ -19,7 +19,7 @@ _telegram("ACTION - Campus Script on mobile data",
           "3. In Terminal:\n"
           "cd /Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn\n"
           "./Run_Campus_Script_OnDemand.command\n"
-          "Time: 22:00-23:00 (takes under 1 hour). You get a Telegram at each Wi-Fi switch.")
+          "Start it any time between 19:00 and 22:00: the jobs due after that wait 45 min (today only). You get a Telegram at each step.")
 print(time.strftime("%Y-%m-%d %H:%M:%S"), "reminder sent")
 PY
 fi
