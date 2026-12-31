@@ -35,7 +35,7 @@ out of this list (and gets "DONE" in its numbered entry below). Older "Pending" 
   21:30 Suneel campaign comment links; 23:10 X likes + replies (27 Dec: first run trusting the search - check the posts liked, not mission-critical); 23:50 / 03:10 Easy Apply single waves; 05:12 LinkedIn
   likes; 11:00 GitHub push incl. MacBook_disk; Wed 30 Dec 04:00 first weekly log cleanup (~2.2 GB).
 
-- [WAITING] P9. Browser move (user 2026-12-29, no immediate action): if the daily browser reports (first full one
+- [PART DONE 30 Dec: X @AppKiAawaz on Firefox] P9. Browser move (user 2026-12-29, no immediate action): if the daily browser reports (first full one
   30 Dec 09:05) confirm Firefox > Edge, move scripts to Firefox. Order: first jobs WITHOUT saved logins; X.com and
   Instagram wait until Sandeep can save the logins. Two accounts on one platform (X: @bangles65 + @AppKiAawaz;
   Instagram: @jain35 + @internsafar2026): not both on Firefox - the second one goes to CHROME, done with Sandeep at
@@ -1581,3 +1581,57 @@ out of this list (and gets "DONE" in its numbered entry below). Older "Pending" 
 - Missed runs while paused (19:54-20:56) started by hand 20:57: responses, email check, WhatsApp check, Instagram 20:05
   run (stop 21:25).
 - 29 Dec 21:57 (user): today's 21:55 Campus reminder skipped (ran on demand at 20:24); schedule loaded again at 22:05 -> next reminder 30 Dec 21:55, run from 22:00.
+### 136. Sundays: no GPT Guru on @jain35 (weekly comments day) (user 2026-12-30) - DONE
+- scheduled_instagram.sh: Sunday (date +%u = 7) -> @jain35 GPT Guru step skipped (status 10 "not run (Sunday: weekly
+  comments day)"), @internsafar2026 gets the whole run, no 90 s pause. Suneel / @suneelcoach / designer unchanged.
+  First Sunday: 3 Jan. Backup *.bak_20261230_sunday.
+### 137. Weekly Instagram comments twice as long (user 2026-12-30) - DONE
+- comment_weekly.py: 20-56 words, 2-3 sentences (was 10-28); check 12-70 (was 4-40). Dry run @bakingbros.co: 43 words.
+  Hard stop 80 min still enough (27 Dec run took 22 min). First real run Sun 3 Jan 20:05.
+- 30 Dec 17:3x (user): @AppKiAawaz to Firefox (Edge keeps failing). New profile
+  ~/Downloads/Claudes/Twitter_AppKiAawaz/firefox_profile opened on the X login page; Sandeep signs in. Planned port
+  2833 (2830 = @bangles65 / LinkedIn, 2831 = Instagram @jain35). Next: switch engage_x.py to it, test, keep 15:22-16:07.
+### 138. X @AppKiAawaz moved from Edge to Firefox (user 2026-12-30) - DONE
+- New profile ~/Downloads/Claudes/Twitter_AppKiAawaz/firefox_profile (Sandeep signed in), Marionette port 2833.
+- engage_x.py: ff_driver() (own attach, port 2833 only), Firefox pointer click, close_driver(); ENGAGE_BROWSER=edge
+  = old way. scheduled_x_engage.sh uses the Firefox profile. Browser report counts it as Firefox now.
+- Test 17:33-17:35: logged in as @AppkiAawaz, 1 like confirmed (PTI_News), Firefox closed. Next: 31 Dec 15:22 run.
+- 30 Dec (user): @bangles65 likes 3 -> 6 a day, replies stay 3 (--max 6 --max-replies 3). First run 31 Dec 14:12. Backups *.bak_20261230_6likes.
+- 30 Dec (user): @AppKiAawaz cycle = 3 likes straight away, then scroll 1-2 min without liking, then follow. First run with it: 31 Dec 15:22 (tonight's one-time run still uses the old order).
+- 30 Dec 17:54 (user): one more @AppKiAawaz cycle with the NEW order after the running run (one_time_x_engage_20261230_b.sh); Easy Apply wave 3 held back and started right after it.
+### 139. Campus Script: dynamic rescheduling 19:00-22:00 (user 2026-12-30, option A) - DONE
+- Launchers/campus_reschedule.py (plan / hold / release / run-held / failsafe). Launcher: hold all jobs due until
+  midnight -> wait for running jobs (max 100 min) -> hotspot + run -> back home -> release: each held job at its time
+  + max(45 min, real time since start), loaded again + started by a background runner. Instagram stop and MP replies
+  window shifted via shift_next_run.txt (MP parity uses the day it was due). Failsafe in half_hourly_status.command.
+  Reminder 21:55 -> 19:00. Tested with a dummy job (20:10 -> 20:12, schedule back on) and the end-time shift.
+- scheduled_instagram.sh shift change swapped in automatically after the 20:05 run (21:25). 22:00-23:00 is now free.
+- Backups *.bak_20261230_resched / _shift.
+### 140. Instagram GPT Guru / Bizathon: tag the college's own handle too (user 2026-12-30) - DONE
+- campaign.json tag_college_handle=true (gpt_guru_2027, placementhub_bcc_2026); college_suite.py appends @<handle> after
+  @placementhubofficial. Suneel, weekly, @suneelcoach, @soul__n__souk unchanged. First use: next GPT Guru step (tonight).
+- 30 Dec ~21:40: Sandeep's Campus click did nothing. CAUSE: my 29 Dec guard test left a stuck process
+  (".../T/tmp.../search_unattended.py", state UE, cannot be killed until a restart); the "already running" check
+  matched it and the launcher stopped silently. FIX: check only Campus-folder processes + its wrapper, ignore exiting
+  (state E) processes; Telegram whenever a start is refused. Backup *.bak_20261230_check.
+### 141. X special run @bangles65: 1 like per keyword, keywords 1-100 (user 2026-12-30) - RUNNING
+- Goal (user): train X's algorithm toward investment posts to reach investors (not on LinkedIn - too sensitive).
+- Python_Scripts/x_investor_likes_special.py: likes only (no replies, no reposts); per keyword search Top -> like the top
+  suitable post -> ~2 min home-timeline scrolling without likes; Firefox closed every 30 min for a 10-min break; ANY X
+  warning or 2 unconfirmed likes in a row = stop + Telegram; Telegram start / hourly / end.
+- Launchers/x_special_run_20261230.sh: 8-h pause of every job due until ~06:18 (except Pumble digest) + Campus-held jobs;
+  afterwards schedules back on and Instagram night run 2 started for its remaining time. Started 22:18; first like
+  22:18:47 (keyword "investment"). Keywords 101-177 later, depending on the result.
+- 30 Dec 22:47 (user): special run restarted from keyword 13: search TYPED into X's search box (key by key), NO scrolling in the 2-min gap (1 like per keyword = top result). 1-12 liked before the restart. The 8-h wrapper keeps running (schedules back 06:18).
+- 30 Dec 22:52 (user): special run likes the TOPMOST post (no reading, no content filter; only already-liked / own skipped). Restarted from keyword 15.
+- 31 Dec 03:18: special run FINISHED - 99 liked for keywords 1-100 (12 + 2 + 85), 1 keyword without a likeable top post
+  (#21 "seeking investment opportunities": no likeable post on its results page), 0 unconfirmed, no X warning. 22:18-03:18 (5 h, 5 breaks).
+  8-h pause still on until 06:18 (wrapper), then schedules back + Instagram night run 2 to 08:25. Next: 101-177 (Sandeep decides).
+### 142. X investor finder (user 2026-12-31) - RUNNING
+- Twitter_Campaigns/Python_Scripts/x_find_investors.py (README_x_find_investors.md): X People search (typed, human
+  pace) for 25 investor terms x 14 places (terms alone first), DeepSeek classifies bios -> Database/x_investors.csv.
+  No Google, no hotspot needed. Test 04:05: 2 searches, 70 accounts, 26 yes / 25 maybe.
+- Fixed on the way: X dropped data-testid labels (rows read via Follow buttons); Firefox self-restart dropped
+  -marionette (MOZ_MARIONETTE=1 in x_poster.py + engage_x.py).
+- Run 1: 04:09 -> 06:10 (inside the 8-h pause). ~350 searches in total = several more windows; Sandeep to choose them.
+- 31 Dec 08:2x (user): x_investors.csv (198 rows: 81 yes / 117 maybe; 69 of 350 searches) emailed to csgorama@gmail.com.
