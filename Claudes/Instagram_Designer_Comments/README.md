@@ -27,3 +27,8 @@ with the comment text and the link to the comment (the post link if Instagram do
 Schedule: daily **19:02** (29 Dec: moved from 22:02, Campus now 22:00-23:00; 27 Dec: moved from 22:40, after the 21:30-22:00 Suneel campaign and before the 22:10 GPT Guru run; was 10:50 until 26 Dec) (`com.sandeep.instagram.suneelcoach.daily1050` -> `helper_scripts/suneelcoach_comment_daily1050.command`
 -> `Launchers/scheduled_suneelcoach_comment.sh`, hard stop 7 min - a run takes ~1.5 min; was 20 min). @soul__n__souk is unchanged (default target, 12:00).
 Dry run 26 Dec 15:54 on the "Merry Christmas!" reel: "A lovely reminder that leadership also means sharing joy ..." (not posted).
+
+## Weekly comments twice as long (user 2026-12-30)
+`comment_weekly.py`: Kimi writes 20-56 words in 2-3 sentences (was 10-28); the length check is 12-70 words (was 4-40).
+Sunday 27 Dec comments were 17-24 words. Dry run 30 Dec on @bakingbros.co: 43 words, nothing posted.
+Backup `comment_weekly.py.bak_20261230_len`. First real run: Sunday 3 Jan 20:05.

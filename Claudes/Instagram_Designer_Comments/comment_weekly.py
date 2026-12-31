@@ -65,7 +65,7 @@ def ask_kimi(account: str, caption: str, image_url: str) -> str:
         f"You write ONE short Instagram comment from a friendly acquaintance under a post of @{account}. Look at the "
         "picture and the caption and react warmly and specifically to what the post shows (the person, the moment, "
         "the place, the product, the food, the photo or the craft) - mention one concrete detail you can actually "
-        "see or read. Natural and kind, like a real friend; 10-28 words; at most one emoji; English; no hashtags, no "
+        "see or read. Natural and kind, like a real friend; 20-56 words (2-3 sentences; user 2026-12-30: twice as long as before); at most one emoji; English; no hashtags, no "
         "@mentions, no links, no promotion, no questions about price. If the post is sad (loss, illness, tribute) "
         "write a short respectful line instead. Do not invent details. Output ONLY the comment text.\n\n"
         f"Caption: {caption[:800] or '(no caption)'}")
@@ -108,7 +108,7 @@ def one_account(cs, pace_action, driver, con, account: str, week: str) -> tuple[
                                       "return m ? m.content : '';") or ""
         text = ask_kimi(account, caption, image)
         log(f"   {post}\n      caption: {caption[:100]!r}\n      comment: {text}")
-        if not 4 <= len(text.split()) <= 40:
+        if not 12 <= len(text.split()) <= 70:   # 2026-12-30: doubled (was 4-40)
             return "failed", "comment length out of range"
         if DRY:
             return "dry", text
