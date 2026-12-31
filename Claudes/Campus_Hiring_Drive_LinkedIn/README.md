@@ -137,6 +137,21 @@ campus related). Nothing from the control search is saved.
 The Campus Script owns 19:00-20:00 (was 19:00-21:00; the 26 Dec run took 14 min). `Run_Campus_Script_OnDemand.command`
 stops the run 60 min after it starts (was 75). From 20:05 the evening Instagram runs use the time after it.
 
+## Dynamic rescheduling - start any time 19:00-22:00 (user 2026-12-30, option A)
+The Campus Script has no fixed time. When Sandeep starts `Run_Campus_Script_OnDemand.command` between 19:00 and 22:00:
+1. Every scheduled job due from that moment until midnight is HELD (today only) - `Launchers/campus_reschedule.py hold`.
+2. A job that is already running is allowed to finish (up to 100 min); the hotspot switch and the searches wait for it.
+3. The Campus run (hotspot -> searches -> CSV -> back to Misty_5G).
+4. Every held job runs again at its normal time + the delay: 45 min, or the real time since the start when longer
+   (same delay for all, so the evening keeps its order - option A). A background runner loads each schedule again
+   and starts the job at its new time; from the next day every schedule is normal. Fixed end times move too
+   (Instagram stop, MP replies window) via `Launchers/shift_next_run.txt`.
+5. Telegrams: at the start (what is postponed, what it waits for), at both Wi-Fi switches, at the end (new times).
+Started before 19:00 or after 22:00: nothing is moved. Safety net: the half-hourly status job runs
+`campus_reschedule.py failsafe` (held schedules come back if the runner is gone). Preview: `campus_reschedule.py plan --at 19:30`.
+Past runs (22-29 Dec): 3, 39, 45, 45, 14, 27, 29 min - 45 min fits most; the hard stop stays 60 min.
+Reminder: 19:00 (was 21:55). Tested 30 Dec with a dummy job (held at 20:10, started 20:12 with a 2-min test delay).
+
 ## Wi-Fi switch built in (user 2026-12-29)
 `Run_Campus_Script_OnDemand.command` switches the Wi-Fi itself (`/Volumes/Seagate/Launchers/Switch_WiFi.command`):
 - START: to the phone hotspot **Cookie**. If it is not found or has no internet, the Campus Script does NOT run
@@ -152,7 +167,7 @@ earlier day (the `on demand, public IP` lines in `Launchers/logs/scheduled_campu
 "WARNING - Campus Script: same IP as yesterday" with the ACTION to switch the phone's mobile data (or flight mode)
 off and on and start again. The run is not stopped. A new IP is only noted in the Terminal; an unreadable IP is not compared.
 
-## Daily 21:55 reminder (user 2026-12-29; was 19:00)
+## Daily 19:00 reminder (user 2026-12-30; was 21:55 on 29 Dec)
 launchd `com.sandeep.campus.reminder.daily1900` -> `~/Downloads/Claudes/helper_scripts/campus_reminder_daily1900.command`
 sends a Telegram "ACTION - Campus Script on mobile data" with the steps and the Terminal command. The run itself is
 always started by Sandeep. No reminder when a mobile-data run is already going. Log: `Launchers/logs/campus_reminder.log`.
