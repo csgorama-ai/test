@@ -12,7 +12,7 @@ exec >> "$LOG_DIR/scheduled_bangles_likes.log" 2>&1
 # 2026-12-23 (user): wait for the internet; skip this run if its browser profile is already in use
 source /Volumes/Seagate/Launchers/preflight.sh
 preflight "X likes (@bangles65)" "/Volumes/Seagate/Claudes/Twitter_Campaigns/firefox_profile" || exit 0
-echo "================ $(date '+%Y-%m-%d %H:%M:%S') X likes @bangles65 run $RUN_LABEL (max 3)"
+echo "================ $(date '+%Y-%m-%d %H:%M:%S') X likes @bangles65 run $RUN_LABEL (max 6 likes, 3 replies)"
 busy() {
   pgrep -f 'send_posters.py' >/dev/null && { echo "a WhatsApp send"; return 0; }   # 2026-12-25 user: WhatsApp never in conflict
   pgrep -f 'college_suite_karwaan.py|college_suite_event.py' >/dev/null && { echo "an Instagram event campaign"; return 0; }
@@ -36,11 +36,11 @@ while what="$(busy)"; do
   sleep 60; waited=$((waited + 1))
 done
 cd "$PROJECT/Python_Scripts" || { echo "ERROR: $PROJECT not found (Seagate connected?)"; exit 1; }
-HS=25   # 2026-12-28: 25 min, never past the window end
+HS=25   # 2026-12-30: 6 likes + 3 replies take about 17-20 min; never past the window end (14:37)
 if [ -n "$END_BY" ]; then left=$(minutes_until $END_BY); [ "$left" -lt 12 ] && { echo "SKIPPED: less than 12 min left before $END_BY."; exit 0; }; [ "$left" -lt "$HS" ] && HS=$left; fi
 echo "$(date '+%H:%M') hard stop in $HS min${END_BY:+ (window ends $END_BY)}"
 hard_stop_watchdog "$HS"
-caffeinate -i python3 -u like_founders.py --max 3 < /dev/null
+caffeinate -i python3 -u like_founders.py --max 6 --max-replies 3 < /dev/null   # 2026-12-30 user: 6 likes, replies stay 3
 rc=$?
 pkill -f -- "-profile $PROJECT/firefox_profile" 2>/dev/null          # browser closed when the job is over
 pkill -f "geckodriver.*--marionette-port 2830" 2>/dev/null

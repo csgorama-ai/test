@@ -6,13 +6,21 @@
 PROJECT="/Volumes/Seagate/Claudes/Twitter_Campaigns"
 END_BY="${2:-}"   # 2026-12-28 user: own time window - never runs past this HH:MM
 RUN_LABEL="${1:-12:30}"
+# 2026-12-30 (user): a job postponed by the Campus Script (campus_reschedule.py) - the same delay on the end time.
+SHIFT_MIN=0; SHIFT_DAY=""
+if [ -f /Volumes/Seagate/Launchers/shift_next_run.txt ]; then
+  read -r _sm _sd _se < /Volumes/Seagate/Launchers/shift_next_run.txt
+  if [ -n "$_se" ] && [ $(( $(date +%s) - _se )) -le 180 ]; then SHIFT_MIN=$_sm; SHIFT_DAY=$_sd; rm -f /Volumes/Seagate/Launchers/shift_next_run.txt; fi
+fi
+shift_hhmm() { [ "$SHIFT_MIN" -gt 0 ] && [ -n "$1" ] && date -j -v+"${SHIFT_MIN}"M -f "%H:%M" "$1" "+%H:%M" || echo "$1"; }
+[ "$SHIFT_MIN" -gt 0 ] && { END_BY="$(shift_hhmm "$END_BY")"; echo "$(date '+%H:%M') postponed by the Campus Script: +$SHIFT_MIN min, window ends $END_BY"; }
 export PATH="/Library/Frameworks/Python.framework/Versions/3.13/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin${PATH:+:$PATH}"
 LOG_DIR="/Volumes/Seagate/Launchers/logs"
 mkdir -p "$LOG_DIR"
 exec >> "$LOG_DIR/scheduled_mp_replies.log" 2>&1
 # 2026-12-26 (user): MP replies on ALTERNATE days only (1 reply per run). Runs on the days with the parity of
 # 27 Dec 2026 (27, 29, 31 Dec ...); on the other days both runs (06:00, 13:50) exit here at once.
-day_no=$(( $(date -j -f "%Y-%m-%d %H:%M:%S" "$(date '+%Y-%m-%d') 12:00:00" +%s) / 86400 ))
+day_no=$(( $(date -j -f "%Y-%m-%d %H:%M:%S" "${SHIFT_DAY:-$(date '+%Y-%m-%d')} 12:00:00" +%s) / 86400 ))   # postponed past midnight: the day it was due
 ref_no=$(( $(date -j -f "%Y-%m-%d %H:%M:%S" "2026-12-27 12:00:00" +%s) / 86400 ))
 if [ $(( (day_no - ref_no) % 2 )) -ne 0 ]; then
   echo "$(date '+%Y-%m-%d %H:%M') MP replies $RUN_LABEL: not run - alternate days only (next run tomorrow)"; exit 0

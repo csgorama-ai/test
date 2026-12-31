@@ -16,6 +16,14 @@
 COMMENTS_EACH="${1:-10}"
 DMS="${2:-10}"
 DEADLINE_HHMM="${3:-08:25}"
+# 2026-12-30 (user): a job postponed by the Campus Script (campus_reschedule.py) - the same delay on the end time.
+SHIFT_MIN=0; SHIFT_DAY=""
+if [ -f /Volumes/Seagate/Launchers/shift_next_run.txt ]; then
+  read -r _sm _sd _se < /Volumes/Seagate/Launchers/shift_next_run.txt
+  if [ -n "$_se" ] && [ $(( $(date +%s) - _se )) -le 180 ]; then SHIFT_MIN=$_sm; SHIFT_DAY=$_sd; rm -f /Volumes/Seagate/Launchers/shift_next_run.txt; fi
+fi
+shift_hhmm() { [ "$SHIFT_MIN" -gt 0 ] && [ -n "$1" ] && date -j -v+"${SHIFT_MIN}"M -f "%H:%M" "$1" "+%H:%M" || echo "$1"; }
+[ "$SHIFT_MIN" -gt 0 ] && { DEADLINE_HHMM="$(shift_hhmm "$DEADLINE_HHMM")"; echo "$(date '+%H:%M') postponed by the Campus Script: +$SHIFT_MIN min, stop now $DEADLINE_HHMM"; }
 IG="/Volumes/Seagate/Claudes/Instagram_College_Comments"
 L="$IG/launchers"
 ATS="/Volumes/Seagate/Claudes/ATS"
@@ -178,13 +186,21 @@ if [ "$IG_CAMPAIGN" = "suneel" ]; then
 elif [ "$COMMENTS_EACH" -gt 0 ]; then
   # 2026-12-27 (user): @internsafar2026 got no time (1 comment vs 26 on 27 Dec) - @jain35 gets the FIRST HALF of the
   # run's time, @internsafar2026 the rest (after the 90 s pause). Stopping at the half is a normal end (code 8).
+  # 2026-12-30 (user): on the day of the weekly comments (Sunday, ~12 accounts from @jain35) @jain35 does NO GPT Guru
+  # comments; @internsafar2026 gets the whole run. GPT_GURU_JAIN35_SUNDAY=1 turns this off for a test.
+  if [ "$(date +%u)" = "7" ] && [ -z "$GPT_GURU_JAIN35_SUNDAY" ]; then
+    echo "$(date '+%H:%M') Sunday = weekly-comments day: @jain35 does no GPT Guru comments today - @internsafar2026 gets the whole run"
+    rc1=10
+    c_mid=$(sqlite3 "$DB" "select count(*) from college_comments" 2>/dev/null || echo 0)
+  else
   half_at=$(( $(date +%s) + (deadline - $(date +%s) - 90) / 2 ))
   step 01_College_Comments_PlacementHub.command "$COMMENTS_EACH" "comments jain35" "$half_at"; rc1=$?
   [ "$rc1" -eq 8 ] && [ "$(date +%s)" -lt "$deadline" ] && rc1=0      # half time used up = normal end
   c_mid=$(sqlite3 "$DB" "select count(*) from college_comments" 2>/dev/null || echo 0)
   [ "$rc1" -eq 2 ] && echo "Instagram block on jain35 - remaining steps skipped (45 min cool-down)"
+  fi
   if [ "$rc1" -ne 2 ]; then
-    sleep 90
+    [ "$rc1" -ne 10 ] && sleep 90
     step 03_College_Competition_Internsafar.command "$COMMENTS_EACH" "comments internsafar"; rc2=$?
     c_mid2=$(sqlite3 "$DB" "select count(*) from college_comments" 2>/dev/null || echo 0)
   fi
@@ -202,7 +218,8 @@ co_after=$(sqlite3 "$DB" "select count(*) from college_dm_steps where competitio
 # 2026-12-15 user: no short forms (IG, DMs), and name the account for every number.
 status() {  # $1 = exit code -> words
   case "$1" in 0) echo "OK";; 1) echo "FAILED (error)";; 2) echo "STOPPED (Instagram block, 45 min pause)";;
-    8) echo "STOPPED (hard stop $DEADLINE_HHMM reached)";; 9) echo "SKIPPED (not enough time left)";; "") echo "not run";; *) echo "exit $1";; esac
+    8) echo "STOPPED (hard stop $DEADLINE_HHMM reached)";; 9) echo "SKIPPED (not enough time left)";;
+    10) echo "not run (Sunday: weekly comments day)";; "") echo "not run";; *) echo "exit $1";; esac
 }
 n_jain=$(( ${c_mid:-$c_before} - c_before )); n_isf=$(( ${c_mid2:-${c_mid:-$c_before}} - ${c_mid:-$c_before} ))
 total=$((c_after - c_before))

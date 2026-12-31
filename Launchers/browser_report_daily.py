@@ -57,7 +57,7 @@ JOBS = {
     "scheduled_suneelcoach_comment.log": ("Firefox", "Instagram @suneelcoach comment"),
     "scheduled_weekly_instagram_comments.log": ("Firefox", "Instagram weekly comments"),
     "scheduled_whatsapp_posters.log": ("Edge", "WhatsApp messages"),
-    "scheduled_x_engage.log": ("Edge", "X @AppKiAawaz"),
+    "scheduled_x_engage.log": ("Firefox", "X @AppKiAawaz"),   # 2026-12-30: moved from Edge
     "scheduled_campus_hiring.log": ("Edge", "Campus Script"),
 }
 BROWSERS = ["Firefox", "Edge", "Brave", "Chrome"]
