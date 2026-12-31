@@ -350,7 +350,10 @@ def open_mac_firefox_profile() -> bool:
         with open(user_js, "w", encoding="utf-8") as f:
             f.write("\n".join(kept + [line]) + "\n")
     diag_log(f"Launching Firefox profile {FIREFOX_PROFILE_DIR} (Marionette {MARIONETTE_PORT})")
-    subprocess.Popen([exe, "-marionette", "-no-remote", "-profile", FIREFOX_PROFILE_DIR, "https://x.com/home"])
+    # 2026-12-31: Firefox can restart itself right after launch (e.g. after a forced close) and the restarted copy
+    # drops "-marionette"; the environment variable survives the restart, so the automation port still opens.
+    subprocess.Popen([exe, "-marionette", "-no-remote", "-profile", FIREFOX_PROFILE_DIR, "https://x.com/home"],
+                     env={**os.environ, "MOZ_MARIONETTE": "1"})
     time.sleep(3)
     return True
 

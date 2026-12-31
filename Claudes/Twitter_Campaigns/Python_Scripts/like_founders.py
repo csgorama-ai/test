@@ -28,6 +28,8 @@ import x_poster
 ACCOUNT = "bangles65"
 DRY = "--dry-run" in sys.argv
 MAX_LIKES = int(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else 3
+# 2026-12-30 (user): 6 likes a day, but the DeepSeek replies stay at 3 (under the first 3 liked posts)
+MAX_REPLIES = int(sys.argv[sys.argv.index("--max-replies") + 1]) if "--max-replies" in sys.argv else 3
 DB = os.path.join(ROOT_DIR, "Database", "bangles_likes.db")
 LOG = os.path.join(LOGS_DIR, "like_founders.log")
 
@@ -339,7 +341,7 @@ def main() -> int:
                 log(f"  DeepSeek not available - no replies ({str(e)[:80]})")
             earlier = [r[0] for r in con.execute("select comment from likes where comment is not null and comment != '' "
                                                  "order by id desc limit 10")]
-            for s, txt in to_comment if client else []:
+            for s, txt in (to_comment[:MAX_REPLIES] if client else []):
                 pause(60, 150)                         # human pace between two actions on X
                 text = write_comment(client, model, txt, earlier)
                 if not text:

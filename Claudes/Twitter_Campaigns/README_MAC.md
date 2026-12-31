@@ -181,3 +181,10 @@ night, exactly as written, on X's Top tab (as Sandeep tested), in list order fro
 again. Sandeep: use them even when the results are not perfect. Crypto / Web3 / token words are no longer skipped;
 still skipped: adult, gambling, giveaways, politics, tragedy. To change the words, edit the file (a blank line + a
 section title starts a new section; section titles are not searched).
+
+## 6 likes, 3 replies (user 2026-12-30)
+`scheduled_bangles_likes.sh` runs `like_founders.py --max 6 --max-replies 3`: up to 6 likes a day (60-150 s apart), DeepSeek
+replies only under the first 3 liked posts. Takes about 16-20 min; the 14:12-14:37 window and 25-min hard stop still apply.
+
+## X special run: one like per keyword (2026-12-30)
+See `README_x_investor_likes_special.md` (likes only, @bangles65, keywords 1-100 on 30 Dec; 101-177 later).
