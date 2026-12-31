@@ -58,7 +58,7 @@ Last updated: 2026-12-14.
 ## 2a. On demand on MOBILE DATA (Google searches for LinkedIn posts) - ask the agent by these names
 Rule (user 2026-12-24): Google blocks the home Wi-Fi IP, so the projects that search Google for LinkedIn posts run ONLY
 on demand, after Sandeep switches the computer to MOBILE DATA (phone hotspot; its IP changes often, fewer blocks).
-Never scheduled. Time 22:00-23:00 (user 29 Dec, was 19:00-20:00; 1 hour, launcher hard stop 60 min; the launcher switches the Wi-Fi to the hotspot and back itself) - this window is kept free of other heavy jobs. Everything else stays on the
+Never scheduled. Start it any time 19:00-22:00 (user 30 Dec): the jobs due from then until midnight are postponed by 45 min (today only; dynamic rescheduling, `Launchers/campus_reschedule.py`); hard stop 60 min; the launcher switches the Wi-Fi to the hotspot and back itself - this window is kept free of other heavy jobs. Everything else stays on the
 home Wi-Fi. Switch back to Wi-Fi when the run is done.
 
 | Name (say this to the agent) | Project | Where | How to run |
@@ -175,7 +175,7 @@ SKIP their run while `/Volumes/Seagate/Launchers/MOBILE_DATA_RUN.flag` is set by
 | 12:00 | Designer comment: ONE comment on the newest post of @soul__n__souk (jain35) | `Instagram_Designer_Comments` | `instagram.designer.daily1200` |
 | 12:16 (Mondays) | X @bangles65: InternSafar campaign (10 tweets), WEEKLY since 26 Dec (was twice a day) | `Twitter_Campaigns` (`scheduled_twitter.sh 12:16`) | `twitter.internsafar.daily1230` (runs Mon 12:16) |
 | 13:50 | X @bangles65: MP replies, ONE reply - ALTERNATE days only (27, 29, 31 Dec ...); own window 13:50-14:10 | `Twitter_Campaigns` (`scheduled_mp_replies.sh 13:50 14:10`) | `twitter.mpreplies.daily1230` (runs 13:50) |
-| 14:12 | X @bangles65 likes: 3 posts from Sandeep's keyword list (`config/x_com_search_keywords.txt`, one keyword a day, Top tab) + ONE short DeepSeek reply under each liked post; own window 14:12-14:37, before WhatsApp 14:40 (was 23:10 until 28 Dec) | `Twitter_Campaigns` (`like_founders.py`, `scheduled_bangles_likes.sh 14:12 14:37`) | `twitter.bangleslikes.daily2310` (runs 14:12) |
+| 14:12 | X @bangles65 likes: 6 posts (user 30 Dec; was 3) from Sandeep's keyword list (`config/x_com_search_keywords.txt`, one keyword a day, Top tab) + ONE short DeepSeek reply under each of the first 3 liked posts (replies stay 3); own window 14:12-14:37, before WhatsApp 14:40 (was 23:10 until 28 Dec) | `Twitter_Campaigns` (`like_founders.py`, `scheduled_bangles_likes.sh 14:12 14:37`) | `twitter.bangleslikes.daily2310` (runs 14:12) |
 | 15:22 | X engagement @AppKiAawaz: 3 cycles x (3 likes + 1 follow), hard stop 45 min (was 14:57 / 60 min until 25 Dec) | `Twitter_AppKiAawaz_Engage` | `twitter.appkiaawaz.engage.daily2215` (runs 15:22) |
 | 16:55 | Instagram GPT Guru comments, extra daytime run (user 27 Dec): 5 per account, stop 17:42; @jain35 first half, @internsafar2026 the rest | `Instagram_College_Comments` (`scheduled_instagram.sh 5 0 17:42`) | `instagram.college.daily1655` |
 | 18:30 | LinkedIn Easy Apply WAVE 3 of 3 (~20 min) | `LinkedIn_JobsAutomation` (`src/run_single_wave.sh 3`) | `linkedin.easyapply.wave3` |
@@ -187,7 +187,9 @@ SKIP their run while `/Volumes/Seagate/Launchers/MOBILE_DATA_RUN.flag` is set by
 | 21:05 | "Email reply needed" Telegram | `ATS/ResponseHandler/email_reply_needed.py` | `responses.emailreply.daily2105` |
 | 21:30 | Instagram Suneel Agarwal campaign (communication skills; @jain35 only, ONE comment a day (was 8 until 27 Dec), with his LinkedIn / WhatsApp / Instagram @suneelcoach, stop 22:00; skips while a mobile-data run is on; Telegram lists the comment links) | `Instagram_College_Comments` (`IG_CAMPAIGN=suneel scheduled_instagram.sh 1 0 22:00`) | `instagram.suneel.daily2030` (runs 21:30) |
 | 21:30 | Gmail clean-up: job mails that need nothing -> label `ApplicationReceived` + archived; AI decides per mail | `ATS/ResponseHandler/archive_confirmations.py` (`scheduled_archive_job_mails.sh`) | `gmail.archive.daily2130` |
-| 21:55 | Telegram reminder: ACTION - turn the phone hotspot on and start the Campus Script (22:00-23:00; the script switches the Wi-Fi itself; not sent while a mobile-data run is going) - was 19:00 until 29 Dec | `helper_scripts/campus_reminder_daily1900.command` | `campus.reminder.daily1900` (runs 21:55) |
+| 19:00 | Telegram reminder: ACTION - turn the phone hotspot on and start the Campus Script (any time 19:00-22:00, the jobs after it wait 45 min; the script switches the Wi-Fi itself; not sent while a mobile-data run is going) - 21:55 on 29 Dec | `helper_scripts/campus_reminder_daily1900.command` | `campus.reminder.daily1900` (runs 19:00) |
+| X special run (one-off, by the agent): @bangles65 likes ONE post per search keyword, likes only, ~2.5 min per keyword, 10-min break every 30 min, stops on any X warning (30 Dec: keywords 1-100) | `Twitter_Campaigns` (`Python_Scripts/x_investor_likes_special.py`, README `README_x_investor_likes_special.md`) | not scheduled |
+| X investor finder (by the agent, in free windows): X People search for investor terms x places, DeepSeek sorts the bios -> `Database/x_investors.csv` | `Twitter_Campaigns` (`Python_Scripts/x_find_investors.py`, `README_x_find_investors.md`) | not scheduled |
 | 23:42 | X @bangles65: MP replies, ONE reply - ALTERNATE days only; own window 23:42-00:05 (was 22:50 until 28 Dec, inside the 22:10 Instagram run) | `Twitter_Campaigns` (`scheduled_mp_replies.sh 23:42 00:05`) | `twitter.mpreplies.daily0600` (runs 23:42) |
 
 WhatsApp has no conflict (user 2026-12-25): the 7 WhatsApp runs (08:30, 10:03, 11:35, 13:08, 14:40, 16:13, 17:45; each at
@@ -222,7 +224,7 @@ Run scripts, waits and logs per job: `/Volumes/Seagate/Launchers/README.md`.
   HTTP 429 or a block page: stop that site for 45 minutes. Captchas are never solved.
 - **Hard stop on every job** (user 2026-12-26): every scheduled job stops itself after a fixed time (`Launchers/hard_stop.sh` watchdog, started when the real work begins, or the job's own deadline). Only `keepawake.onac` runs without one (it is meant to run all the time). The Campus Script stops after 75 min.
 - **X (x.com) in its own windows** (user 2026-12-28): no X job shares time with another browser job. Mon 12:16-13:06 InternSafar tweets; 13:50-14:10 MP replies; 14:12-14:37 @bangles65 likes; 15:22-16:07 @AppKiAawaz; 23:42-00:05 MP replies. MP replies / likes get a window end (2nd argument): a late start never runs past it.
-- **Weekly jobs on different days** (user 2026-12-26): never two weekly jobs on the same weekday. Now: Monday = InternSafar tweets (12:16), Wednesday = cache + log cleanup (04:00), Sunday = weekly Instagram comments (20:05; the Mon-Sat 20:05 GPT Guru run does not run on Sundays). Free: Tue, Thu, Fri, Sat.
+- **Weekly jobs on different days** (user 2026-12-26): never two weekly jobs on the same weekday. Now: Monday = InternSafar tweets (12:16), Wednesday = cache + log cleanup (04:00), Sunday = weekly Instagram comments (20:05; the Mon-Sat 20:05 GPT Guru run does not run on Sundays, and on Sundays no GPT Guru run uses @jain35 - user 30 Dec). Free: Tue, Thu, Fri, Sat.
 - **One automation at a time**: every scheduled script waits for the others (the rule is there to stop two jobs clashing on the
   same browser, profile or phone). Exception, user 2026-12-16, TRIAL: the two RCS phones run together, phone 2
   15 min after phone 1 - separate browsers (Chrome / Edge), profiles and phones; risk accepted because RCS is the
