@@ -99,7 +99,103 @@ def go(d, url):
     return state(d)
 
 
+# 2026-12-30 (user): @AppKiAawaz moved from Edge to its OWN Firefox profile (Edge kept losing the Selenium link).
+# Marionette port 2833 (2830 = @bangles65 / LinkedIn, 2831 = Instagram @jain35). ENGAGE_BROWSER=edge = old Edge way.
+USE_FIREFOX = os.environ.get("ENGAGE_BROWSER", "firefox").lower() != "edge"
+FF_PROFILE = os.path.expanduser("~/Downloads/Claudes/Twitter_AppKiAawaz/firefox_profile")
+FF_PORT = 2833
+FF_EXE = "/Applications/Firefox.app/Contents/MacOS/firefox"
+HANDLE_JS = r"""
+const pl = document.querySelector('header a[aria-label="Profile"], nav a[aria-label="Profile"]');
+if (pl && pl.getAttribute('href')) return pl.getAttribute('href');
+const p = document.querySelector('[data-testid="AppTabBar_Profile_Link"]');
+return p && p.getAttribute('href') ? p.getAttribute('href') : '';"""
+
+
+def ff_driver():
+    """Open (or attach to) the @AppKiAawaz Firefox; None when it does not open or the account is not signed in."""
+    import socket, subprocess
+    pass
+    def port_open():
+        try:
+            with socket.create_connection(("127.0.0.1", FF_PORT), timeout=1):
+                return True
+        except OSError:
+            return False
+    if not port_open():
+        log(f"launching Firefox (profile firefox_profile, port {FF_PORT})")
+        subprocess.Popen([FF_EXE, "-marionette", "-no-remote", "-profile", FF_PROFILE, "https://x.com/home"],
+                         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+                         env={**os.environ, "MOZ_MARIONETTE": "1"})   # 2026-12-31: survives a Firefox self-restart
+        for _ in range(40):
+            time.sleep(1)
+            if port_open():
+                break
+        pause(6, 10)
+    # own connect, ONLY port 2833 (x_poster's helper falls back to other ports / the @bangles65 Firefox)
+    import glob
+    from selenium import webdriver
+    from selenium.webdriver.firefox.options import Options
+    from selenium.webdriver.firefox.service import Service
+    gecko = sorted(glob.glob(os.path.expanduser("~/.wdm/drivers/geckodriver/mac-arm64/*/geckodriver")))
+    if not gecko or not port_open():
+        log(f"[STOP] Firefox automation port {FF_PORT} not up or no geckodriver")
+        return None
+    try:
+        d = webdriver.Firefox(service=Service(gecko[-1], service_args=["--marionette-port", str(FF_PORT), "--connect-existing"]),
+                              options=Options())
+    except Exception as e:
+        log(f"[STOP] could not attach to the @AppKiAawaz Firefox: {str(e).splitlines()[0][:100]}")
+        return None
+    go(d, "https://x.com/home")
+    h = ""
+    for _ in range(12):
+        h = (d.execute_script(HANDLE_JS) or "").strip("/").split("/")[0]
+        if h:
+            break
+        time.sleep(1.5)
+    if h.lower() != ACCOUNT.lower():
+        log(f"[STOP] logged-in account is {h or 'none'}, expected @{ACCOUNT}")
+        return None
+    log(f"logged in as @{h}")
+    return d
+
+
+def open_driver():
+    return ff_driver() if USE_FIREFOX else xb.brave_driver()
+
+
+def close_driver(d):
+    if not USE_FIREFOX:
+        return xb.close_brave(d)
+    import subprocess
+    try:
+        d.quit()
+    except Exception:
+        pass
+    time.sleep(2)
+    subprocess.run(["pkill", "-f", "--", f"-profile {FF_PROFILE}"], capture_output=True)
+
+
 def human_click(d, el):
+    if USE_FIREFOX:                          # Firefox: real pointer click (as @bangles65, works since 28 Dec)
+        from selenium.webdriver.common.action_chains import ActionChains
+        import subprocess
+        try:
+            subprocess.run(["osascript", "-e", 'tell application "Firefox" to activate'], capture_output=True, timeout=5)
+        except Exception:
+            pass
+        d.execute_script("arguments[0].scrollIntoView({block: 'center'});", el)
+        pause(0.8, 1.6)
+        try:
+            ActionChains(d).move_to_element(el).pause(random.uniform(0.6, 1.8)).click().perform()
+        except Exception:
+            el.click()
+        return
+    _edge_click(d, el)
+
+
+def _edge_click(d, el):
     """Click like a person: tab in front, pointer moves to the button, press, release (CDP mouse events at the button's
     centre). 23 Dec: element.click() and Selenium ActionChains were ignored by X; this way the Like registered."""
     # 2026-12-28: the Edge APP to the front first (macOS). Test 21:12: the same click worked with Edge in front;
@@ -185,7 +281,8 @@ def like_visible(d, con, want, where) -> int:
             log(f"   liked https://x.com{p['status']} ({where})")
             if got < want:
                 pause(20, 60)
-        scroll_around(d, random.uniform(8, 15))
+        d.execute_script("window.scrollBy({top: arguments[0], behavior: 'smooth'});", random.randint(500, 800))
+        pause(3, 6)                          # 2026-12-30: just bring new posts on screen; the reading scroll comes after
     return got
 
 
@@ -227,12 +324,14 @@ def cycle(d, con, n, likes, follows) -> tuple[int, int, str]:
     st = go(d, "https://x.com/home")
     if st != "OK":
         return 0, 0, st
-    scroll_around(d, random.uniform(40, 90))                 # read the timeline first
-    d.execute_script("window.scrollTo({top: 0, behavior: 'smooth'});"); pause(2, 4)
-    timeline_likes = max(0, likes - 1)                       # most likes on the timeline, one on a profile
-    got = like_visible(d, con, timeline_likes, "timeline")
+    # 2026-12-30 (user): liking and scrolling SEPARATE - first ALL the cycle's likes straight away on the timeline
+    # (no reading scroll before), THEN scroll / read for a while without liking, then the profiles for the follow.
+    pause(3, 6)
+    got = like_visible(d, con, likes, "timeline")
     if got < 0:
         return 0, 0, state(d) or "BLOCK"
+    log(f"   {got} like(s) done - now scrolling the timeline without liking")
+    scroll_around(d, random.uniform(60, 120))
     # authors seen on the timeline -> open a few profiles
     authors = []
     for p in d.execute_script(POSTS_JS.replace("if (r.bottom < 80 || r.top > window.innerHeight - 80) continue;", "")) or []:
@@ -279,10 +378,10 @@ def main() -> int:
     except Exception:
         pass
     con = db()
-    d = xb.brave_driver()
+    d = open_driver()
     if not d:
-        telegram("X engagement (@AppKiAawaz): NOT run", "Edge did not open or the account is not logged in.\n"
-                 "ACTION - open Edge with the AppKiAawaz profile and sign in to x.com")
+        telegram("X engagement (@AppKiAawaz): NOT run", "Firefox did not open or the account is not logged in.\n"
+                 "ACTION - open the AppKiAawaz Firefox (~/Downloads/Claudes/Twitter_AppKiAawaz/firefox_profile) and sign in to x.com")
         return 1
     tl = tf = 0
     stop = ""
@@ -293,13 +392,13 @@ def main() -> int:
                 try:
                     l, f, st = cycle(d, con, n, a.likes, a.follows)
                     break
-                except Exception as e:      # the Selenium link to Edge drops now and then; Edge itself stays open
+                except Exception as e:      # the Selenium link to the browser can drop; the browser itself stays open
                     if "invalid session id" not in str(e) or reattach >= 3:
                         raise
                     reattach += 1
                     log(f"   Selenium lost the Edge connection - re-attaching ({reattach}/3), cycle {n} again")
                     pause(6, 15)
-                    d = xb.brave_driver()
+                    d = open_driver()
                     if not d:
                         raise RuntimeError("could not re-attach to Edge")
             tl += l; tf += f
@@ -313,7 +412,7 @@ def main() -> int:
         stop = f"error: {str(e).splitlines()[0][:120]}"
         log(stop)
     last = shot(d, "end")
-    xb.close_brave(d)
+    close_driver(d)
     summary = f"{tl} like(s), {tf} follow(s) in {a.cycles} cycle(s)"
     if stop == "BLOCK":
         BLOCK_FILE.write_text(str(time.time() + 45 * 60))
@@ -321,7 +420,7 @@ def main() -> int:
                  "once, no X from this script for 45 min.\nACTION - check the account on x.com", last)
     elif stop == "LOGGED_OUT":
         telegram("X engagement (@AppKiAawaz): STOPPED", f"{summary}. x.com is logged out.\n"
-                 "ACTION - sign in again in the AppKiAawaz Edge profile", last)
+                 "ACTION - sign in again in the AppKiAawaz Firefox profile", last)
     elif stop:
         telegram("X engagement (@AppKiAawaz): FAILED", f"{summary}. {stop}", last)
     else:
