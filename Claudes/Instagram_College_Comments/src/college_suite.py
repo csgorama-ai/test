@@ -855,6 +855,13 @@ def ig_comment_on_college_post(driver, conn, college: dict, post_url: str, post_
         get_recent_comment_styles(conn, COMMENT_RECENT_STYLES_TO_AVOID),
         other_comments,
     )
+    # 2026-12-30 (user): GPT Guru / Bizathon - also tag the college whose post we comment on (campaign.json
+    # "tag_college_handle": true). Right after the existing @placementhubofficial tag, else on a new last line.
+    if (_cc.CAMPAIGN or {}).get("tag_college_handle") and handle and f"@{handle}".lower() not in comment_text.lower():
+        if comment_text.rstrip().endswith("@placementhubofficial"):
+            comment_text = comment_text.rstrip() + f" @{handle}"
+        else:
+            comment_text = comment_text.rstrip() + f"\n@{handle}"
     logger.info(f"  📝 Comment (source: {source}, style: {plan['style_label']}):\n{comment_text}")
 
     if college_commented_recently(conn, handle, COLLEGE_RECOMMENT_DAYS):

@@ -184,3 +184,16 @@ step wrote: an error -> the account's status is FAILED; a lost connection ("inva
 the connection", "no such window" ...) -> the browser is closed and the step starts again after 30-60 s, at most 2
 restarts and only with at least 10 min left before the step's end. Works for both accounts. Sandeep chose this over
 moving @internsafar2026 to Firefox (no new sign-in wanted). Backup `scheduled_instagram.sh.bak_20261229_restart`.
+
+## Sundays: no GPT Guru comments from @jain35 (user 2026-12-30)
+Sunday is the day of the weekly comments (~12 accounts, `Instagram_Designer_Comments/comment_weekly.py`, 20:05, from
+@jain35). On Sundays every GPT Guru run skips the @jain35 step; @internsafar2026 gets the whole run time.
+Telegram: "@jain35: 0 comments - not run (Sunday: weekly comments day)". In `Launchers/scheduled_instagram.sh`;
+`GPT_GURU_JAIN35_SUNDAY=1` turns it off for one run. Not affected: the Suneel campaign (21:30), @suneelcoach and
+@soul__n__souk comments. Backup `scheduled_instagram.sh.bak_20261230_sunday`.
+
+## The college's own handle is tagged too (user 2026-12-30)
+GPT Guru (`gpt_guru_2027`) and Bizathon (`placementhub_bcc_2026`) comments also tag the college whose post gets the
+comment: campaign.json `"tag_college_handle": true`; `src/college_suite.py` adds `@<handle>` right after the existing
+`@placementhubofficial` (GPT Guru), or as a new last line (Bizathon has no tag yet). The Suneel campaign is unchanged.
+Not affected: weekly comments, @suneelcoach, @soul__n__souk (Instagram_Designer_Comments). Backups `*.bak_20261230_tag`.
