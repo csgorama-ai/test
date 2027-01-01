@@ -1635,3 +1635,7 @@ out of this list (and gets "DONE" in its numbered entry below). Older "Pending" 
   -marionette (MOZ_MARIONETTE=1 in x_poster.py + engage_x.py).
 - Run 1: 04:09 -> 06:10 (inside the 8-h pause). ~350 searches in total = several more windows; Sandeep to choose them.
 - 31 Dec 08:2x (user): x_investors.csv (198 rows: 81 yes / 117 maybe; 69 of 350 searches) emailed to csgorama@gmail.com.
+### 143. X: follow the investors found (user 2026-12-31) - RUNNING
+- x_follow_investors.py (198 = 81 yes + 117 maybe, best first; human pace ~2 min apart, 10-min break / 30 min, stop on any
+  warning or 2 unconfirmed). Everything else paused for today (20 schedules, Launchers/x_follow_day_20261231.sh),
+  back on at 23:59 (Telegram). Started 11:53; ~10 h expected (ends ~22:00).
