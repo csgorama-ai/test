@@ -115,7 +115,7 @@ return p && p.getAttribute('href') ? p.getAttribute('href') : '';"""
 def ff_driver():
     """Open (or attach to) the @AppKiAawaz Firefox; None when it does not open or the account is not signed in."""
     import socket, subprocess
-    pass
+    import x_poster
     def port_open():
         try:
             with socket.create_connection(("127.0.0.1", FF_PORT), timeout=1):
@@ -125,8 +125,7 @@ def ff_driver():
     if not port_open():
         log(f"launching Firefox (profile firefox_profile, port {FF_PORT})")
         subprocess.Popen([FF_EXE, "-marionette", "-no-remote", "-profile", FF_PROFILE, "https://x.com/home"],
-                         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
-                         env={**os.environ, "MOZ_MARIONETTE": "1"})   # 2026-12-31: survives a Firefox self-restart
+                         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         for _ in range(40):
             time.sleep(1)
             if port_open():
@@ -281,8 +280,7 @@ def like_visible(d, con, want, where) -> int:
             log(f"   liked https://x.com{p['status']} ({where})")
             if got < want:
                 pause(20, 60)
-        d.execute_script("window.scrollBy({top: arguments[0], behavior: 'smooth'});", random.randint(500, 800))
-        pause(3, 6)                          # 2026-12-30: just bring new posts on screen; the reading scroll comes after
+        scroll_around(d, random.uniform(8, 15))
     return got
 
 
@@ -378,10 +376,10 @@ def main() -> int:
     except Exception:
         pass
     con = db()
-    d = open_driver()
+    d = xb.brave_driver()
     if not d:
-        telegram("X engagement (@AppKiAawaz): NOT run", "Firefox did not open or the account is not logged in.\n"
-                 "ACTION - open the AppKiAawaz Firefox (~/Downloads/Claudes/Twitter_AppKiAawaz/firefox_profile) and sign in to x.com")
+        telegram("X engagement (@AppKiAawaz): NOT run", "Edge did not open or the account is not logged in.\n"
+                 "ACTION - open Edge with the AppKiAawaz profile and sign in to x.com")
         return 1
     tl = tf = 0
     stop = ""
@@ -392,13 +390,13 @@ def main() -> int:
                 try:
                     l, f, st = cycle(d, con, n, a.likes, a.follows)
                     break
-                except Exception as e:      # the Selenium link to the browser can drop; the browser itself stays open
+                except Exception as e:      # the Selenium link to Edge drops now and then; Edge itself stays open
                     if "invalid session id" not in str(e) or reattach >= 3:
                         raise
                     reattach += 1
                     log(f"   Selenium lost the Edge connection - re-attaching ({reattach}/3), cycle {n} again")
                     pause(6, 15)
-                    d = open_driver()
+                    d = xb.brave_driver()
                     if not d:
                         raise RuntimeError("could not re-attach to Edge")
             tl += l; tf += f
@@ -412,7 +410,7 @@ def main() -> int:
         stop = f"error: {str(e).splitlines()[0][:120]}"
         log(stop)
     last = shot(d, "end")
-    close_driver(d)
+    xb.close_brave(d)
     summary = f"{tl} like(s), {tf} follow(s) in {a.cycles} cycle(s)"
     if stop == "BLOCK":
         BLOCK_FILE.write_text(str(time.time() + 45 * 60))
@@ -420,7 +418,7 @@ def main() -> int:
                  "once, no X from this script for 45 min.\nACTION - check the account on x.com", last)
     elif stop == "LOGGED_OUT":
         telegram("X engagement (@AppKiAawaz): STOPPED", f"{summary}. x.com is logged out.\n"
-                 "ACTION - sign in again in the AppKiAawaz Firefox profile", last)
+                 "ACTION - sign in again in the AppKiAawaz Edge profile", last)
     elif stop:
         telegram("X engagement (@AppKiAawaz): FAILED", f"{summary}. {stop}", last)
     else:
