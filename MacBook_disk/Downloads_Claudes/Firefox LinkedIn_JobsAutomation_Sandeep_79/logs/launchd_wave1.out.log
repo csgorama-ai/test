@@ -17741,3 +17741,95 @@ Cycle 1: 1/4 waves clean — W1/4 OK=5. Total Easy Applies: 5. Outcome: wave 1/4
 2026-12-30 03:31:28 [+00:21:24] - INFO - Cycle 1 cumulative: Cycle 1: 1/4 waves clean — W1/4 OK=5. Total Easy Applies: 5. Outcome: wave 1/4 (separate scheduled run): 5 Easy Apply(s).
 
 SINGLE_WAVE_DONE wave=1 code=0 2026-12-30 03:31:29 IST
+03:10:04 [preflight] stopped 2 leftover browser driver(s) of finished runs
+03:10:05 [preflight] OK: internet up, 1 browser profile(s) free
+SINGLE_WAVE_START wave=1 2027-01-01 03:10:05 IST
+
+======== SINGLE WAVE 1/4 START (run limit 19.1 min) ========
+
+2027-01-01 03:10:06 [INFO] easy_apply_sandeep_firefox: Easy Apply (Sandeep / Firefox) run log: /Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/logs_and_reports/easy_apply_firefox_20270101_031006.log
+Wave 1/4: hard stop armed (19.1 minutes / 1149s).
+2027-01-01 03:10:06 [INFO] easy_apply_sandeep_firefox: Wave 1/4: hard stop armed (19.1 min, 1149s)
+Browser: Firefox
+Account: sandeepjain200019@gmail.com
+Firefox profile: /Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/firefox_user_data
+Account config: /Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/config/account_firefox.json
+Run log: /Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/logs_and_reports/easy_apply_firefox_20270101_031006.log
+2027-01-01 03:10:06 [INFO] easy_apply_sandeep_firefox: Firefox Easy Apply Account=sandeepjain200019@gmail.com profile=/Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/firefox_user_data
+Shared jobs database: /Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/shared/LinkedIn_JobsAutomation/data/linkedin_jobs.db
+2027-01-01 03:10:06 [INFO] easy_apply_sandeep_firefox: Shared jobs database: /Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/shared/LinkedIn_JobsAutomation/data/linkedin_jobs.db
+[+00:00:00] Shared Easy Apply cursor: page 4, VP Operations, set by sandeepjain200019.
+2027-01-01 03:10:06 [INFO] easy_apply_sandeep_firefox: Shared Easy Apply cursor: page 4, VP Operations, set by sandeepjain200019.
+2027-01-01 03:10:06 [+00:00:00] - INFO - Shared Easy Apply cursor: page 4, VP Operations, set by sandeepjain200019.
+
+2027-01-01 03:10:06 [INFO] easy_apply_sandeep_firefox: Application email override: jainsandeep729@gmail.com
+2027-01-01 03:10:06 [+00:00:00] - INFO - Application email override: jainsandeep729@gmail.com
+
+2027-01-01 03:10:06 [INFO] easy_apply_sandeep_firefox: Jobs search URL: https://www.linkedin.com/jobs/search/?f_LF=f_AL&geoId=102713980&sortBy=DD
+2027-01-01 03:10:06 [+00:00:00] - INFO - Jobs search URL: https://www.linkedin.com/jobs/search/?f_LF=f_AL&geoId=102713980&sortBy=DD
+
+[+00:00:00] Opening LinkedIn in Firefox for sandeepjain200019@gmail.com...
+[+00:00:00] Firefox profile: /Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/firefox_user_data
+2027-01-01 03:10:17 [INFO] WDM: ====== WebDriver manager ======
+2027-01-01 03:10:17 [+00:00:10] - INFO - ====== WebDriver manager ======
+
+2027-01-01 03:10:18 [INFO] WDM: Get LATEST geckodriver version for 162.0 firefox
+2027-01-01 03:10:18 [+00:00:11] - INFO - Get LATEST geckodriver version for 162.0 firefox
+
+2027-01-01 03:10:19 [INFO] WDM: Get LATEST geckodriver version for 162.0 firefox
+2027-01-01 03:10:19 [+00:00:12] - INFO - Get LATEST geckodriver version for 162.0 firefox
+
+2027-01-01 03:10:19 [INFO] WDM: Getting latest mozilla release info for v0.37.1
+2027-01-01 03:10:19 [+00:00:12] - INFO - Getting latest mozilla release info for v0.37.1
+
+2027-01-01 03:10:19 [INFO] WDM: About to download new driver from https://github.com/mozilla/geckodriver/releases/download/v0.37.1/geckodriver-v0.37.1-macos-aarch64.tar.gz
+2027-01-01 03:10:19 [+00:00:12] - INFO - About to download new driver from https://github.com/mozilla/geckodriver/releases/download/v0.37.1/geckodriver-v0.37.1-macos-aarch64.tar.gz
+
+2027-01-01 03:10:20 [INFO] WDM: Driver downloading response is 200
+2027-01-01 03:10:20 [+00:00:13] - INFO - Driver downloading response is 200
+
+2027-01-01 03:10:20 [INFO] WDM: Driver has been saved in cache [/Users/sandeepjain/.wdm/drivers/geckodriver/mac-arm64/v0.37.1]
+2027-01-01 03:10:20 [+00:00:13] - INFO - Driver has been saved in cache [/Users/sandeepjain/.wdm/drivers/geckodriver/mac-arm64/v0.37.1]
+
+[+00:00:13] Traceback (most recent call last):
+[+00:00:13]   File "/Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/src/run_easy_apply_firefox.py", line 349, in main
+    driver = start_firefox(account, jobs_url)
+[+00:00:13]   File "/Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/src/firefox_session.py", line 404, in start_firefox
+    raise RuntimeError(
+        f"Firefox stayed open but automation could not attach. Details: {log_path}"
+    )
+[+00:00:13] RuntimeError: Firefox stayed open but automation could not attach. Details: /Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/logs/firefox_launch.log
+[+00:00:13] Firefox attach on port 2830 failed: Message: Service /Users/sandeepjain/.wdm/drivers/geckodriver/mac-arm64/v0.37.1/geckodriver unexpectedly exited. Status code was: -9
+
+[+00:00:13] LinkedIn was not left under automation.
+2027-01-01 03:10:20 [ERROR] easy_apply_sandeep_firefox: Failed to start/attach Firefox
+[+00:00:13] Traceback (most recent call last):
+[+00:00:13]   File "/Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/src/run_easy_apply_firefox.py", line 349, in main
+    driver = start_firefox(account, jobs_url)
+[+00:00:13]   File "/Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/src/firefox_session.py", line 404, in start_firefox
+    raise RuntimeError(
+        f"Firefox stayed open but automation could not attach. Details: {log_path}"
+    )
+[+00:00:13] RuntimeError: Firefox stayed open but automation could not attach. Details: /Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/logs/firefox_launch.log
+2027-01-01 03:10:20 [+00:00:13] - ERROR - Failed to start/attach Firefox
+[+00:00:13] Traceback (most recent call last):
+[+00:00:13]   File "/Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/src/run_easy_apply_firefox.py", line 349, in main
+    driver = start_firefox(account, jobs_url)
+[+00:00:13]   File "/Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/src/firefox_session.py", line 404, in start_firefox
+    raise RuntimeError(
+        f"Firefox stayed open but automation could not attach. Details: {log_path}"
+    )
+[+00:00:13] RuntimeError: Firefox stayed open but automation could not attach. Details: /Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/logs/firefox_launch.log
+[+00:00:13] Closing Firefox (cycle end)...
+[+00:00:13] Closed Firefox after Easy Apply cycle.
+
+[+00:00:13] ======== SINGLE WAVE 1/4 END (code=1, applied=0) ========
+
+
+[+00:00:13] ======== CYCLE 1 CUMULATIVE ========
+Cycle 1: 0/4 waves clean — W1/4 FAIL=0. Total Easy Applies: 0. Outcome: wave 1/4 (separate scheduled run) FAILED (code=1).
+
+2027-01-01 03:10:20 [INFO] easy_apply_sandeep_firefox: Cycle 1 cumulative: Cycle 1: 0/4 waves clean — W1/4 FAIL=0. Total Easy Applies: 0. Outcome: wave 1/4 (separate scheduled run) FAILED (code=1).
+2027-01-01 03:10:20 [+00:00:13] - INFO - Cycle 1 cumulative: Cycle 1: 0/4 waves clean — W1/4 FAIL=0. Total Easy Applies: 0. Outcome: wave 1/4 (separate scheduled run) FAILED (code=1).
+
+SINGLE_WAVE_DONE wave=1 code=1 2027-01-01 03:10:21 IST

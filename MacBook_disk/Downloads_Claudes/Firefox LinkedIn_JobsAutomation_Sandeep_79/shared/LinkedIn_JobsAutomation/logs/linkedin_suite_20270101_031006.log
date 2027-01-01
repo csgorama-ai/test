@@ -1,0 +1,31 @@
+2027-01-01 03:10:06 [+00:00:00] - INFO - Shared Easy Apply cursor: page 4, VP Operations, set by sandeepjain200019.
+
+2027-01-01 03:10:06 [+00:00:00] - INFO - Application email override: jainsandeep729@gmail.com
+
+2027-01-01 03:10:06 [+00:00:00] - INFO - Jobs search URL: https://www.linkedin.com/jobs/search/?f_LF=f_AL&geoId=102713980&sortBy=DD
+
+2027-01-01 03:10:17 [+00:00:10] - INFO - ====== WebDriver manager ======
+
+2027-01-01 03:10:18 [+00:00:11] - INFO - Get LATEST geckodriver version for 162.0 firefox
+
+2027-01-01 03:10:19 [+00:00:12] - INFO - Get LATEST geckodriver version for 162.0 firefox
+
+2027-01-01 03:10:19 [+00:00:12] - INFO - Getting latest mozilla release info for v0.37.1
+
+2027-01-01 03:10:19 [+00:00:12] - INFO - About to download new driver from https://github.com/mozilla/geckodriver/releases/download/v0.37.1/geckodriver-v0.37.1-macos-aarch64.tar.gz
+
+2027-01-01 03:10:20 [+00:00:13] - INFO - Driver downloading response is 200
+
+2027-01-01 03:10:20 [+00:00:13] - INFO - Driver has been saved in cache [/Users/sandeepjain/.wdm/drivers/geckodriver/mac-arm64/v0.37.1]
+
+2027-01-01 03:10:20 [+00:00:13] - ERROR - Failed to start/attach Firefox
+[+00:00:13] Traceback (most recent call last):
+[+00:00:13]   File "/Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/src/run_easy_apply_firefox.py", line 349, in main
+    driver = start_firefox(account, jobs_url)
+[+00:00:13]   File "/Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/src/firefox_session.py", line 404, in start_firefox
+    raise RuntimeError(
+        f"Firefox stayed open but automation could not attach. Details: {log_path}"
+    )
+[+00:00:13] RuntimeError: Firefox stayed open but automation could not attach. Details: /Users/sandeepjain/Downloads/Claudes/Firefox LinkedIn_JobsAutomation_Sandeep_79/logs/firefox_launch.log
+2027-01-01 03:10:20 [+00:00:13] - INFO - Cycle 1 cumulative: Cycle 1: 0/4 waves clean — W1/4 FAIL=0. Total Easy Applies: 0. Outcome: wave 1/4 (separate scheduled run) FAILED (code=1).
+
