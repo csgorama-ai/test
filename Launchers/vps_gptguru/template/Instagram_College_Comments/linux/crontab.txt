@@ -1,0 +1,11 @@
+# GPT Guru on the VPS - the same windows as on the Mac (VPS clock in IST: sudo timedatectl set-timezone Asia/Kolkata)
+# Install:  crontab -l 2>/dev/null | cat - crontab.txt | crontab -     (after replacing CLAUDES below)
+# Each line: comments per account (max 5 = 10 per cycle; the accounts run one after the other), end time.
+# A run that cannot start (another one still going) is skipped.
+CLAUDES=/home/USER/Claudes
+50 0 * * *    bash $CLAUDES/Instagram_College_Comments/linux/run_gptguru.sh 5 03:05
+55 3 * * *    bash $CLAUDES/Instagram_College_Comments/linux/run_gptguru.sh 5 08:25
+12 9 * * *    bash $CLAUDES/Instagram_College_Comments/linux/run_gptguru.sh 5 10:00
+55 16 * * *   bash $CLAUDES/Instagram_College_Comments/linux/run_gptguru.sh 5 17:42
+10 19 * * *   bash $CLAUDES/Instagram_College_Comments/linux/run_gptguru.sh 5 20:00
+5 20 * * 1-6  bash $CLAUDES/Instagram_College_Comments/linux/run_gptguru.sh 5 21:25
