@@ -201,6 +201,42 @@ def send_csv_on_telegram(r: "Runner", started: float, results: list) -> None:
                   "ACTION - check the Gmail app password (ATS/email_config729.json)")
 
 
+SWITCH_WIFI = "/Volumes/Seagate/Launchers/Switch_WiFi.command"
+HOME_SWITCHED_MARK = "/tmp/campus_home_switched"     # tells the launcher the Wi-Fi is already back on Misty_5G
+
+
+def wifi_home_after_google(r: "Runner") -> None:
+    """2026-12-31 (user): only the Google searches (Step 1) need the phone hotspot. As soon as they are done the Mac
+    goes back to the home broadband (Misty_5G); the LinkedIn part (Step 2) and the report run on it.
+    Only when the on-demand launcher asks for it (CAMPUS_HOME_AFTER_GOOGLE=1). A failed switch is not fatal: the run
+    goes on over the hotspot and the launcher tries again at the end."""
+    if os.environ.get("CAMPUS_HOME_AFTER_GOOGLE") != "1":
+        return
+    r.say("Google searches done - switching the Wi-Fi back to the home broadband (Misty_5G) for the LinkedIn part")
+    try:
+        p = subprocess.run(["/bin/zsh", SWITCH_WIFI, "home"], capture_output=True, text=True, timeout=180)
+        ok, out = p.returncode == 0, (p.stdout + p.stderr).strip()
+    except Exception as e:  # noqa: BLE001
+        ok, out = False, f"{type(e).__name__}: {e}"
+    for line in out.splitlines()[-4:]:
+        r.say("   " + line)
+    try:
+        sys.path.insert(0, "/Volumes/Seagate/Claudes/shared")
+        from ntfy_gate import _telegram
+        if ok:
+            Path(HOME_SWITCHED_MARK).write_text(str(time.time()))
+            ip = next((l.split(":", 1)[1].strip() for l in out.splitlines() if l.startswith("Public IP:")), "?")
+            _telegram("Internet switched: home broadband",
+                      f"Campus Script: Google searches done, the Mac is back on the home broadband 'Misty_5G' "
+                      f"(public IP {ip}). The LinkedIn part runs on it now.")
+        else:
+            _telegram("⚠️ Internet NOT switched back yet",
+                      "Campus Script: Google searches done, but the switch to the home broadband 'Misty_5G' failed. "
+                      "The LinkedIn part goes on over the hotspot; the launcher tries again at the end.")
+    except Exception as e:  # noqa: BLE001
+        r.say(f"Telegram not sent: {e}")
+
+
 def notify_failure(body: str) -> None:
     """Failure notification (user 2026-12-22): the run or one of its steps was aborted."""
     try:
@@ -254,8 +290,10 @@ def _main() -> int:
     r.say(f"Campus full automation started ({len(steps)} step(s)). Log: {r.log_path}")
     results = []
     try:
-        for step in steps:
+        for i, step in enumerate(steps):
             results.append((step.name, r.run_step(step)))
+            if i == 0 and not dry:
+                wifi_home_after_google(r)                # 2026-12-31 user: hotspot only for the Google searches
     except KeyboardInterrupt:
         r.say("stopped by you (Ctrl+C).")
         notify_failure("The run was stopped (Ctrl+C) before it finished.")

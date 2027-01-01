@@ -5,7 +5,8 @@
 # Same steps as the old 16:35 schedule (Launchers/scheduled_campus_hiring.sh, now with on-demand times).
 # 2026-12-29 (user): the launcher switches the Wi-Fi itself: START -> phone hotspot "Cookie" (no hotspot found = the
 # Campus Script does NOT run), END (also after Ctrl+C / hard stop) -> home broadband "Misty_5G". A Telegram at both
-# switches. Switching: /Volumes/Seagate/Launchers/Switch_WiFi.command (saved passwords, waits for the internet).
+# switches. 2026-12-31 (user): the switch back to Misty_5G now happens as soon as the Google searches (Step 1) are
+# done; the LinkedIn part (Step 2) and the report run on the home broadband. The end switch stays as the safety net. Switching: /Volumes/Seagate/Launchers/Switch_WiFi.command (saved passwords, waits for the internet).
 # 2026-12-29: ONE copy only. On 29 Dec 20:24 the launcher started twice; the second copy skipped and, on its way
 # out, switched the Wi-Fi back to Misty_5G in the middle of the first copy's run (Google CAPTCHA at 20:31).
 # A second copy now stops here - before any Wi-Fi switch, Telegram or trap.
@@ -91,6 +92,8 @@ if [ -n "$CAMPUS_DRY_RUN" ]; then   # 2026-12-29: test of the Wi-Fi switches onl
   exit 0
 fi
 export CAMPUS_PUBLIC_IP="$IP"
+export CAMPUS_HOME_AFTER_GOOGLE=1   # 2026-12-31 user: back to Misty_5G as soon as the Google searches are done
+HOME_MARK=/tmp/campus_home_switched; rm -f "$HOME_MARK"
 export MOBILE_RUN_SELF=1       # this run's own jobs ignore the flag below (other scheduled jobs still skip)
 FLAG=/Volumes/Seagate/Launchers/MOBILE_DATA_RUN.flag      # every other scheduled job skips while this exists
 printf '%s\nCampus Script\n' $$ > "$FLAG"
@@ -102,6 +105,14 @@ if [ -n "$EMAIL_PIDS" ]; then
 fi
 resume_email() { [ -n "$EMAIL_PIDS" ] && kill -CONT ${=EMAIL_PIDS} 2>/dev/null && echo "Email campaign RESUMED (pid $EMAIL_PIDS)."; }
 back_home() {   # 2026-12-29 (user): end of the run (also Ctrl+C / hard stop) -> home broadband + Telegram
+  # 2026-12-31 (user): run_full_automation.py already switches to Misty_5G right after the Google searches
+  # (CAMPUS_HOME_AFTER_GOOGLE=1); then the end only checks it is still there (no second Telegram).
+  if [ -f "$HOME_MARK" ]; then
+    rm -f "$HOME_MARK"
+    if /bin/zsh "$SWITCH" home >/dev/null 2>&1; then
+      echo "Already back on the home broadband (switched after the Google searches)."; return 0
+    fi
+  fi
   echo "Switching the Wi-Fi back to the home broadband (Misty_5G) ..."
   if /bin/zsh "$SWITCH" home; then
     tg "Internet switched: home broadband" "Campus Script finished: the Mac is back on the home broadband 'Misty_5G' (public IP $(/usr/bin/curl -s -m 8 https://api.ipify.org || echo '?'))."

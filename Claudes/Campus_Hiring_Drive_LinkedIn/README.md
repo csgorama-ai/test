@@ -156,7 +156,12 @@ Reminder: 19:00 (was 21:55). Tested 30 Dec with a dummy job (held at 20:10, star
 `Run_Campus_Script_OnDemand.command` switches the Wi-Fi itself (`/Volumes/Seagate/Launchers/Switch_WiFi.command`):
 - START: to the phone hotspot **Cookie**. If it is not found or has no internet, the Campus Script does NOT run
   (the Mac stays on the home broadband) and a Telegram says so with the ACTION to turn the hotspot on.
-- END (also after Ctrl+C or the 60-min hard stop): back to the home broadband **Misty_5G**.
+- AFTER THE GOOGLE SEARCHES (user 2026-12-31): as soon as Step 1 (`search_unattended.py`) is done,
+  `run_full_automation.py` switches back to **Misty_5G**. The LinkedIn part (Step 2), the report, the CSV Telegram
+  and the email run on the home broadband. Only the launcher turns this on (`CAMPUS_HOME_AFTER_GOOGLE=1`). If the
+  switch fails, the run goes on over the hotspot.
+- END (also after Ctrl+C or the 60-min hard stop): back to **Misty_5G** if it is not there already (the safety net;
+  no second Telegram when the early switch worked).
 - A Telegram at both switches ("Internet switched: phone hotspot" / "... home broadband", with the public IP);
   a WARNING if it cannot switch back.
 Sandeep only turns the phone hotspot on and starts the script. The 19:00 reminder says so.
