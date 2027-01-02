@@ -35,11 +35,44 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import post_classify as pc   # noqa: E402  DeepSeek type / organisation / country + the post's date (2027-01-01)
 ROOT = HERE.parent
 CSV_DIR = ROOT / "csv"
 OUT = CSV_DIR / "campus_contacts_clean.csv"
 OUT_UNCLEAR = CSV_DIR / "campus_contacts_unclear.csv"
+# 2027-01-01 (user): separate files for colleges and corporates, posts not from India left out, the post's own date.
+OUT_COLLEGES = CSV_DIR / "campus_contacts_colleges.csv"
+OUT_CORPORATES = CSV_DIR / "campus_contacts_corporates.csv"
+OUT_NOT_INDIA = CSV_DIR / "campus_contacts_not_india.csv"
+OUT_NOT_HIRING = CSV_DIR / "campus_contacts_not_hiring.csv"   # 2027-01-01: not a hiring post
+POST_COLS = ["Post Date", "Organisation", "Post Country"]
+# Corporates file (user 2027-01-01): for the website - the company and its post, no phone / email / phone status /
+# Status / Found in / Source file / Post IDs / Saved Profile.
+CORP_FIELDS = ["Record Type", "Corporate Name", "Name", "Profile URL", "Post Date", "Post URL", "Poster / Title",
+               "Text", "Post Country", "Extracted on", "Last seen on", "Notes"]
+NOT_INDIA_ROWS: list[dict] = []
+NOT_HIRING_ROWS: list[dict] = []
 OVERRIDES = HERE / "overrides.csv"
+# 2027-01-01 (user): hand-made hiring decisions for single posts - win over DeepSeek. Columns: Post (link or the
+# 19-digit post ID), Decision ("hiring" / "not hiring"), Reason. Add a line, then rebuild.
+MANUAL_HIRING = HERE / "manual_hiring.csv"
+
+
+def load_manual_hiring() -> dict[str, tuple[str, str]]:
+    """{post key: ("yes"|"no", reason)} from manual_hiring.csv."""
+    out: dict[str, tuple[str, str]] = {}
+    if not MANUAL_HIRING.exists():
+        return out
+    with MANUAL_HIRING.open(encoding="utf-8-sig", newline="") as fh:
+        for r in csv.DictReader(fh):
+            post, dec = (r.get("Post") or "").strip(), (r.get("Decision") or "").strip().lower()
+            if not post or post.startswith("#") or dec not in ("hiring", "not hiring"):
+                continue
+            key = pc.post_key(post, post)
+            if key:
+                out[key] = ("yes" if dec == "hiring" else "no", (r.get("Reason") or "").strip())
+    return out
 NOT_CLEAR = "not clear"
 FRONT = ["Record Type", "Name", "College", "Salutation", "Email 1", "Email 2", "Phone 1", "Phone 2", "Phone 3",
          "Phone Status", "Profile URL", "Original likely type", "Notes"]
@@ -297,12 +330,21 @@ def raw_files(extra: list[Path] | None = None) -> list[Path]:
     return sorted(fs + (extra or []), key=lambda f: f.stat().st_mtime)
 
 
-def build(files: list[Path]) -> tuple[list[dict], list[dict], list[str]]:
+def build(files: list[Path], classify: bool = True) -> tuple[list[dict], list[dict], list[str]]:
+    """classify=False: the old rules only (no DeepSeek, no India filter) - used by --check."""
     groups: dict[str, dict] = {}
     cols: list[str] = []
+    posts_seen: list[dict] = []
     for f in files:
         with f.open(encoding="utf-8-sig", newline="") as fh:
             for r in csv.DictReader(fh):
+                # 2027-01-01: rows made from macOS "._" companion files (exFAT disk) are no real posts
+                if (r.get("Post URL") or "").startswith("file:._") or (r.get("Source file") or "").startswith("._"):
+                    continue
+                if classify and "post" in (r.get("Found in") or "").lower():
+                    posts_seen.append({"key": pc.post_key(r.get("Post URL", ""), r.get("Post IDs", "")),
+                                       "post_url": r.get("Post URL", ""), "text": r.get("Text", ""),
+                                       "author": r.get("Name", "")})
                 for c in r:
                     if c and c not in cols:
                         cols.append(c)
@@ -333,8 +375,15 @@ def build(files: list[Path]) -> tuple[list[dict], list[dict], list[str]]:
             t["row"] = {c: (t["row"].get(c) or g["row"].get(c) or "") for c in set(t["row"]) | set(g["row"])}
             t["emails"] += [e for e in g["emails"] if e not in t["emails"]]
             t["phones"] += [p for p in g["phones"] if p not in t["phones"]]
-    rest = [c for c in cols if c not in FRONT and c not in DROP]
+    rest = [c for c in cols if c not in FRONT and c not in DROP and c not in POST_COLS]
     overrides = load_overrides()
+    classes = pc.ensure(posts_seen) if classify else {}
+    if classify:
+        for key, (hiring, reason) in load_manual_hiring().items():   # 2027-01-01 user: hand decisions win
+            classes.setdefault(key, {})
+            classes[key] = {**classes[key], "hiring": hiring, "manual": reason or "manual decision"}
+    NOT_INDIA_ROWS.clear()
+    NOT_HIRING_ROWS.clear()
     out_main, out_unclear = [], []
     for g in groups.values():
         r = g["row"]
@@ -347,6 +396,16 @@ def build(files: list[Path]) -> tuple[list[dict], list[dict], list[str]]:
             r["Text"] = ""
             notes.append("Post text not captured (LinkedIn sign-in page)")
         rtype, why = record_type({**r, "Text": text}, college, g["emails"])
+        pkey = pc.post_key(r.get("Post URL", ""), r.get("Post IDs", ""))
+        info = classes.get(pkey, {})
+        is_poster = "post" in (r.get("Found in") or "").lower()
+        if is_poster and info.get("type") in ("College", "Corporate"):
+            if info["type"] != rtype:
+                notes.append(f"Type from DeepSeek (first 200 characters of the post): {info['type']}; rules said {rtype}")
+            rtype = info["type"]
+        if is_poster and rtype == "College" and college in ("", NOT_CLEAR) and info.get("organisation"):
+            college = info["organisation"]
+            notes.append("College name from the post (DeepSeek)")
         phones = g["phones"]
         row = {c: r.get(c, "") for c in rest}
         row.update({
@@ -356,6 +415,8 @@ def build(files: list[Path]) -> tuple[list[dict], list[dict], list[str]]:
             "Phone 1": fmt(phones[0]) if phones else "", "Phone 2": fmt(phones[1]) if len(phones) > 1 else "",
             "Phone 3": fmt(phones[2]) if len(phones) > 2 else "", "Phone Status": phone_status(phones),
             "Profile URL": r.get("Profile URL", ""), "Original likely type": r.get("Likely type", ""),
+            "Post Date": info.get("date") or pc.date_from_id(pkey), "Organisation": info.get("organisation", ""),
+            "Post Country": info.get("country", "") or "Unknown",
         })
         if len(g["emails"]) > 2:
             notes.append("more emails: " + ", ".join(g["emails"][2:]))
@@ -369,12 +430,96 @@ def build(files: list[Path]) -> tuple[list[dict], list[dict], list[str]]:
                     row["Phone Status"] = phone_status(nums)
                 if (o.get("Reason") or "").strip():
                     notes.append(o["Reason"].strip())
+        row["Corporate Name"] = corporate_name(row, info, is_poster, g["emails"]) if row["Record Type"] == "Corporate" else ""
         row["Notes"] = " | ".join(dict.fromkeys(notes))
+        if info.get("hiring") == "no":                         # 2027-01-01 user: DeepSeek - not a hiring post
+            NOT_HIRING_ROWS.append(row)
+            continue
+        if row["Post Country"] in ("", "Unknown") and is_poster:   # the poster's location from Google (profile lookup)
+            gl = google_profile(row.get("Profile URL", ""))
+            ctry = country_of_location(gl.get("location", ""))
+            if ctry:
+                row["Post Country"] = ctry
+                notes.append(f"Country from the poster's Google profile result ({gl['location']})")
+                row["Notes"] = " | ".join(dict.fromkeys(notes))
+                if ctry != "India" and not pc.india_signal(text):
+                    NOT_INDIA_ROWS.append(row)
+                    continue
+        if info.get("india") == "no":                          # DeepSeek: another country, and no sign of India
+            NOT_INDIA_ROWS.append(row)
+            continue
         (out_unclear if row["Record Type"] == "Unclear" else out_main).append(row)
     order = {"College": 0, "Corporate": 1}
     out_main.sort(key=lambda x: (order.get(x["Record Type"], 9), x["College"].lower(), x["Name"].lower()))
     out_unclear.sort(key=lambda x: x["Name"].lower())
-    return out_main, out_unclear, FRONT + rest
+    return out_main, out_unclear, FRONT + POST_COLS + rest
+
+
+def corporate_name(row: dict, info: dict, is_poster: bool, emails: list[str]) -> str:
+    """The company of a Corporate row: the post's organisation (DeepSeek) for the poster; else the company email
+    domain; else the poster name when it is a company page."""
+    if is_poster and info.get("organisation"):
+        return info["organisation"]
+    company = pc.profile_company(row.get("Profile URL", ""))   # 2027-01-01 user: the poster's latest organisation
+    if company:
+        return company
+    company = google_profile(row.get("Profile URL", "")).get("company", "")   # from Google's result (approximate)
+    if company:
+        return company
+    for e in emails:
+        d = domain(e)
+        if d and d not in FREE_MAIL and not EDU_DOMAIN.search(d):
+            return d
+    if is_poster and (COMPANY_NAME.search(row["Name"]) or TRAINING.search(row["Name"])):
+        return row["Name"]
+    return ""
+
+
+PROFILE_LOOKUP_DB = ROOT / "data" / "profile_lookup.db"
+_GP_CACHE: dict[str, dict] = {}
+
+
+def google_profile(url: str) -> dict:
+    """{company, location} of a LinkedIn profile from Google's result (09_Full_Automation/google_profile_lookup.py)."""
+    m = re.search(r"linkedin\.com/in/([^/?#\s]+)", url or "")
+    if not m or not PROFILE_LOOKUP_DB.exists():
+        return {}
+    if not _GP_CACHE:
+        import sqlite3
+        con = sqlite3.connect(PROFILE_LOOKUP_DB)
+        for slug, company, loc in con.execute("select slug, company, location from profiles"):
+            _GP_CACHE[slug.lower()] = {"company": company or "", "location": loc or ""}
+        con.close()
+        _GP_CACHE.setdefault("", {})
+    return _GP_CACHE.get(m.group(1).strip("/").lower(), {})
+
+
+def country_of_location(loc: str) -> str:
+    """'Pune, Maharashtra, India' / 'Bengaluru' -> India; 'Austin, Texas, United States' -> United States."""
+    if not loc:
+        return ""
+    if pc.india_signal(loc) or re.search(r"\bindia\b", loc, re.I):
+        return "India"
+    for name in pc.PREFIX_COUNTRY.values():
+        if re.search(rf"\b{re.escape(name)}\b", loc, re.I):
+            return name
+    return ""
+
+
+def write_all(main_rows: list[dict], unclear: list[dict], fields: list[str]) -> dict:
+    """All output files. campus_contacts_clean.csv keeps its name and columns (WhatsApp_Posters reads it)."""
+    colleges = [r for r in main_rows if r["Record Type"] == "College"]
+    corporates = sorted([r for r in main_rows if r["Record Type"] == "Corporate"],
+                        key=lambda x: (x["Corporate Name"].lower() or "~", x["Name"].lower()))
+    write(OUT, fields, main_rows)
+    write(OUT_COLLEGES, fields, colleges)
+    write(OUT_CORPORATES, CORP_FIELDS, corporates)
+    write(OUT_UNCLEAR, fields, unclear)
+    write(OUT_NOT_INDIA, fields + ["Corporate Name"], NOT_INDIA_ROWS)
+    write(OUT_NOT_HIRING, fields + ["Corporate Name"], NOT_HIRING_ROWS)
+    return {"colleges": (OUT_COLLEGES, len(colleges)), "corporates": (OUT_CORPORATES, len(corporates)),
+            "unclear": (OUT_UNCLEAR, len(unclear)), "not_india": (OUT_NOT_INDIA, len(NOT_INDIA_ROWS)),
+            "not_hiring": (OUT_NOT_HIRING, len(NOT_HIRING_ROWS))}
 
 
 SAL = [(r"^(dr|doctor)\b\.?", "Dr."), (r"^(prof|professor)\b\.?", "Prof."), (r"^mr\b\.?", "Mr."),
@@ -410,7 +555,7 @@ def main() -> int:
     if "--check" in sys.argv:                         # compare the rules with a hand-cleaned file
         ref = Path(sys.argv[sys.argv.index("--check") + 1])
         raw = CSV_DIR / ref.name.replace("_clean", "")
-        main_rows, unclear, _ = build([raw])
+        main_rows, unclear, _ = build([raw], classify=False)
         mine = {r["Profile URL"].rstrip("/").lower() or r["Name"].lower(): r for r in main_rows + unclear}
         with ref.open(encoding="utf-8-sig", newline="") as fh:
             hand = list(csv.DictReader(fh))
@@ -431,12 +576,9 @@ def main() -> int:
         print("\n".join(rows[:40]))
         return 0
     main_rows, unclear, fields = build(raw_files())
-    write(OUT, fields, main_rows)
-    write(OUT_UNCLEAR, fields, unclear)
-    col = sum(r["Record Type"] == "College" for r in main_rows)
-    print(f"clean: {OUT.name} - {len(main_rows)} contacts (College {col}, Corporate {len(main_rows) - col}); "
-          f"{OUT_UNCLEAR.name} - {len(unclear)} Unclear; "
-          f"{sum(r['Phone Status'] != 'not available' for r in main_rows)} with a phone")
+    files = write_all(main_rows, unclear, fields)
+    print(f"clean: {OUT.name} - {len(main_rows)} contacts; " + "; ".join(f"{p.name} {n}" for p, n in files.values()) +
+          f"; {sum(r['Phone Status'] != 'not available' for r in main_rows)} with a phone")
     return 0
 
 

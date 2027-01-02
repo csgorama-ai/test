@@ -191,3 +191,43 @@ is taken over), (2) no Campus process running (`scheduled_campus_hiring.sh`, `ru
 `search_unattended.py`, `move_and_extract.py`), e.g. one started some other way. Either one -> "ALREADY running -
 this copy stops now (no Wi-Fi switch)". Reason: 29 Dec 20:24 a second copy switched the Wi-Fi back to Misty_5G in
 the middle of the first copy's run (Google CAPTCHA). Tested: both cases stop at once, the Wi-Fi is not touched.
+
+## Colleges and corporates in separate files, India only, post date (user 2027-01-01)
+Every run (and `python3 10_Clean_Contacts_CSV/clean_contacts.py`) now writes:
+
+| File | What |
+|---|---|
+| `csv/campus_contacts_colleges.csv` | College contacts (all columns, plus Post Date / Organisation / Post Country). Sent on Telegram and by email |
+| `csv/campus_contacts_corporates.csv` | Corporate contacts for the website: Corporate Name, Name, Profile URL, Post Date, Post URL, Poster / Title, Text, Post Country, Extracted on, Last seen on, Notes. **No phones, emails, phone status, Status, Found in, Source file, Post IDs or Saved Profile.** Sent on Telegram and by email |
+| `csv/campus_contacts_clean.csv` | Both together, with the same name and columns as before (plus the 3 post columns). WhatsApp_Posters reads it |
+| `csv/campus_contacts_unclear.csv` | Unclear contacts, as before |
+| `csv/campus_contacts_not_india.csv` | Left out: posts from another country (kept for checking) |
+
+- **College / Corporate:** DeepSeek reads the FIRST 200 CHARACTERS of the post (all of it when shorter) and the poster's
+  name (`10_Clean_Contacts_CSV/post_classify.py`). It decides the type of the POSTER's row. Commenters keep the old
+  rules. When DeepSeek says "Unclear", the old rules decide. `overrides.csv` still wins over both.
+- **Corporate Name:** the organisation DeepSeek names for the post. For a corporate commenter it is the company email domain.
+- **India:** a post is left out only when DeepSeek names another country AND nothing in the post points to India
+  (+91 or an Indian mobile, a .in domain, Indian states or cities, Rs / LPA / lakh ...). Country "Unknown" is kept.
+- **Post Date:** the date LinkedIn published the post (JSON-LD `datePublished` of the saved page, else decoded from the
+  activity id in the post URL). "Extracted on" stays the date we found it.
+- **DeepSeek pace:** 15 posts per request, 6-15 s apart. Each post is classified once (cache `data/post_classes.db`).
+- **Sign-in pop-up:** the LinkedIn "Sign in to view more content" pop-up is now closed (Dismiss button) on every post page.
+- Backups of the changed files: `*.bak_20270101_split` (clean_contacts.py, run_full_automation.py) and
+  `move_and_extract.py.bak_20270101_modal`.
+
+### Update 1 Jan 2027 evening (user)
+- **Hiring check:** DeepSeek now reads the FIRST 300 CHARACTERS (was 200) and also answers "is this a hiring post?".
+  Posts that are not about hiring (opinions, news, tips, selling to colleges, year-end posts ...) are left out, into
+  `csv/campus_contacts_not_hiring.csv`. A post shorter than 60 characters is never left out (too little to judge).
+- **Company and country of the poster from Google (Step 1b, `09_Full_Automation/google_profile_lookup.py`):**
+  LinkedIn shows logged-out visitors a sign-up page for most profiles, so they are not opened. On the hotspot, right
+  after the post searches, Google is searched for each poster's profile link. The result title "Name - Title -
+  Company | LinkedIn" and its snippet ("Experience: ..." / "Location: ...") give the company and the location. This
+  is approximate by design (user: correct it over the next days). Up to 20 profiles per run, 45-90 s apart. The cache
+  is `data/profile_lookup.db`.
+- **Country fallbacks:** the LinkedIn link prefix (`in.linkedin.com` = India), then DeepSeek on the organisation name,
+  then the Google location.
+- **Live progress:** the Campus window shows each step with an overall percentage (`09_Full_Automation/campus_progress.py`).
+- **Second run on the same day:** `touch /Volumes/Seagate/Launchers/campus_force_once.flag` before starting. The run
+  then searches the covered days again (`--force`), and the flag removes itself.

@@ -173,7 +173,7 @@ def collect_downloads_into_inbox() -> int:
         sources.extend(mac_dl.glob("*.html"))
     moved = 0
     for src in sources:
-        if not src.is_file():
+        if not src.is_file() or src.name.startswith("._"):   # 2027-01-01: macOS "._" companion files are no pages
             continue
         if not looks_campus(src):
             continue
@@ -884,7 +884,9 @@ DM_RE = re.compile(r"\bdm\b|direct message|comment|inbox me|message me|reach out
 # Step 1: import, Step 2: open posts
 # =====================================================================================
 def import_inbox(db: Database) -> list[Path]:
-    files = sorted(p for p in INBOX.iterdir() if p.is_file() and p.suffix.lower() == ".html")
+    # 2027-01-01: skip macOS "._" companion files (exFAT disk) - they were imported as 16 fake "posts"
+    files = sorted(p for p in INBOX.iterdir()
+                   if p.is_file() and p.suffix.lower() == ".html" and not p.name.startswith("._"))
     for path in files:
         new_posts = seen_before = new_contacts = 0
         for item in items_from_file(path):
@@ -1215,6 +1217,27 @@ def post_needs_open(post: dict, rescrape: bool) -> bool:
     return post.get("Scrape status") == "scraped"
 
 
+DISMISS_JS = """
+const vis = e => !!(e && (e.offsetWidth || e.offsetHeight || e.getClientRects().length));
+const sel = ['.contextual-sign-in-modal button.modal__dismiss', 'button.contextual-sign-in-modal__modal-dismiss',
+             '[role=dialog] button[aria-label="Dismiss"]', 'button.modal__dismiss', 'button[aria-label="Dismiss"]'];
+for (const s of sel) { const b = [...document.querySelectorAll(s)].find(vis); if (b) { b.click(); return s; } }
+return '';"""
+
+
+def dismiss_signin_popup(driver) -> bool:
+    """2027-01-01 (user): LinkedIn's "Sign in to view more content" pop-up is closed (its Dismiss button) instead of
+    being left on the page. Human pace: 0.6-1.8 s before the click. Never raises."""
+    try:
+        time.sleep(random.uniform(0.6, 1.8))
+        hit = driver.execute_script(DISMISS_JS)
+        if hit:
+            time.sleep(random.uniform(0.8, 1.5))
+        return bool(hit)
+    except Exception:  # noqa: BLE001
+        return False
+
+
 def open_posts(db: Database, limit: int, rescrape: bool) -> None:
     todo = [p for p in db.posts.values() if post_needs_open(p, rescrape)]
     if limit:
@@ -1281,6 +1304,8 @@ def open_posts(db: Database, limit: int, rescrape: bool) -> None:
                     except Exception:  # noqa: BLE001 - a load timeout still leaves readable text
                         pass
                     time.sleep(WAIT_SECONDS)
+                    if dismiss_signin_popup(driver):                   # 2027-01-01 user: close the login pop-up
+                        print(f"  [{i}/{len(need_browser)}] sign-in pop-up closed")
                     body = driver.find_element("tag name", "body").text
                     html = driver.page_source or ""
                 except Exception as exc:  # noqa: BLE001
@@ -1330,6 +1355,18 @@ def save_missing_profiles(db: Database, driver=None) -> int:
             seen.add(url)
             needed.append(url)
     missing = [u for u in needed if not saved_profile_path(u).exists()]
+    # 2027-01-01 (user): the company of a corporate poster comes from their profile, opened WITHOUT logging in.
+    # CAMPUS_PROFILE_TARGETS = a file with the profile links still missing a company (written by
+    # run_full_automation.py). Only those are opened (at most CAMPUS_PROFILE_MAX, default 30), also when an earlier
+    # save was a sign-in wall.
+    tfile = os.environ.get("CAMPUS_PROFILE_TARGETS", "")
+    if tfile and os.path.isfile(tfile):
+        targets = [normalize_profile_url(l.strip()) for l in open(tfile, encoding="utf-8") if l.strip()]
+        targets = [t for t in dict.fromkeys(targets) if t]
+        missing = [t for t in targets if not saved_profile_path(t).exists()
+                   or not saved_html_is_usable(saved_profile_path(t))][:int(os.environ.get("CAMPUS_PROFILE_MAX", "30"))]
+        needed = list(dict.fromkeys(needed + targets))
+        print(f"Profiles: {len(targets)} corporate poster(s) without a company; opening {len(missing)} (logged out)")
     # Refresh CSV columns from files already on disk
     for url in needed:
         path = saved_profile_path(url)
@@ -1374,6 +1411,7 @@ def save_missing_profiles(db: Database, driver=None) -> int:
                 except Exception:  # noqa: BLE001
                     pass
                 time.sleep(WAIT_SECONDS)
+                dismiss_signin_popup(driver)                           # 2027-01-01 user: close the login pop-up
                 path = save_profile_singlefile(driver, url)
             except Exception as exc:  # noqa: BLE001
                 print(f"  [profile {i}/{len(missing)}] FAILED {exc.__class__.__name__} | {url}")
@@ -1418,7 +1456,7 @@ def reuse_saved_html(db: Database, only_missing: bool = False) -> int:
     if not SAVED_POSTS.is_dir():
         return 0
     n = 0
-    for path in sorted(SAVED_POSTS.glob("*.html")):
+    for path in sorted(p for p in SAVED_POSTS.glob("*.html") if not p.name.startswith("._")):
         url = _header_url(path)
         key = find_post(db.posts, url) if url else None
         if not key:
@@ -1574,6 +1612,8 @@ def quarantine_bad_saved_html() -> int:
     if not SAVED_POSTS.is_dir():
         return 0
     for path in list(SAVED_POSTS.glob("*.html")):
+        if path.name.startswith("._"):      # 2027-01-01: macOS companion file, not a saved page
+            continue
         if saved_html_is_usable(path):
             continue
         bad_dir.mkdir(parents=True, exist_ok=True)

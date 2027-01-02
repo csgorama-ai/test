@@ -186,10 +186,47 @@ class Searcher:
         self.reopen_pending = False
 
     # ---- browser ------------------------------------------------------------------------------------
+    @staticmethod
+    def _ensure_open_page() -> None:
+        """2027-01-01: Edge can be running (debug port up) with NO open page, e.g. after the previous step closed its
+        last tab. selenium then fails ("unable to discover open pages") or window_handles is empty. Open one blank tab
+        through the debug port first."""
+        import urllib.request
+        base = f"http://127.0.0.1:{c7.DEBUG_PORT}"
+        for _ in range(5):
+            try:
+                with urllib.request.urlopen(base + "/json/list", timeout=5) as r:
+                    pages = [t for t in json.loads(r.read().decode("utf-8")) if t.get("type") == "page"]
+                if pages:
+                    return
+                req = urllib.request.Request(base + "/json/new?about:blank", method="PUT")
+                with urllib.request.urlopen(req, timeout=5):
+                    pass
+                log("   Edge had no open window - opened a blank tab")
+            except Exception:  # noqa: BLE001
+                pass
+            time.sleep(1.5)
+
     def start(self) -> None:
         c7.start_edge()
-        self.driver = c7.attach()
+        self._ensure_open_page()
+        last_exc: Exception | None = None
+        for _ in range(3):
+            try:
+                self.driver = c7.attach()
+                break
+            except Exception as exc:  # noqa: BLE001  (e.g. SessionNotCreatedException right after a tab change)
+                last_exc = exc
+                time.sleep(3)
+                self._ensure_open_page()
+        else:
+            raise last_exc  # type: ignore[misc]
         d = self.driver
+        if not d.window_handles:
+            try:
+                d.switch_to.new_window("tab")
+            except Exception:  # noqa: BLE001
+                d.execute_cdp_cmd("Target.createTarget", {"url": "about:blank"})
         handles = list(d.window_handles)
         for h in handles[1:]:
             try:

@@ -1,0 +1,202 @@
+"""Post-level facts for the Campus contacts (user 2027-01-01): who posted it (College / Corporate), the organisation's
+name, whether it is from India, and the date the post was PUBLISHED on LinkedIn.
+
+- Post date: JSON-LD "datePublished" in saved_linkedin_posts/<id>.html; else decoded from the LinkedIn activity id in
+  the post URL (id >> 22 = milliseconds since 1970). Empty when neither exists (e.g. a Google-snippet-only row).
+- College / Corporate + organisation name + country: DeepSeek reads the FIRST 200 CHARACTERS of the post text (the
+  whole text when it is shorter) and the poster's name. 15 posts per request, 6-15 s between requests (human pace).
+- India: kept when DeepSeek says India, or the full post text / its emails / phones show India (+91 or an Indian mobile,
+  .in domain, India / Indian states and cities, Rs / LPA / lakh ...). DROPPED when DeepSeek names another country and
+  nothing in the post points to India. "Unknown" with no signal is kept (marked "Unknown").
+- Cache: data/post_classes.db - every post is sent to DeepSeek once. Without a key / on an API error the post stays
+  unclassified (the old rules decide, country "Unknown") and is tried again on the next run.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import html as _html
+import json
+import random
+import re
+import sqlite3
+import time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SAVED = ROOT / "saved_linkedin_posts"
+DB = ROOT / "data" / "post_classes.db"
+KEY = Path("/Volumes/Seagate/Claudes/keysai/deepseek_key.json")
+HEAD_CHARS = 200
+BATCH = 15
+GAP = (6, 15)
+
+ACT_RE = re.compile(r"(?:activity|share|ugcPost)[-:](\d{15,20})")
+INDIA_RE = re.compile(
+    r"\b(india|indian|bharat|aicte|naac|nirf|ugc|iit|iim|nit|iiit|vtu|aktu|anna university|mumbai|delhi|new delhi|"
+    r"bengaluru|bangalore|hyderabad|chennai|kolkata|pune|ahmedabad|jaipur|lucknow|noida|gurugram|gurgaon|indore|bhopal|"
+    r"nagpur|chandigarh|coimbatore|kochi|thiruvananthapuram|visakhapatnam|vijayawada|patna|ranchi|bhubaneswar|guwahati|"
+    r"dehradun|kanpur|varanasi|mysuru|mysore|surat|vadodara|nashik|aurangabad|madurai|trichy|tiruchirappalli|mangalore|"
+    r"maharashtra|karnataka|tamil nadu|kerala|telangana|andhra pradesh|uttar pradesh|madhya pradesh|rajasthan|gujarat|"
+    r"west bengal|bihar|odisha|punjab|haryana|uttarakhand|jharkhand|chhattisgarh|assam|goa|lpa|lakh|lakhs|crore|inr)\b"
+    r"|₹|\+91|\brs\.?\s?\d", re.I)
+IN_MOBILE_RE = re.compile(r"(?<!\d)(?:\+?91[\s-]?)?[6-9]\d{4}[\s-]?\d{5}(?!\d)")
+IN_DOMAIN_RE = re.compile(r"@[\w.-]+\.in\b", re.I)
+
+
+def _db() -> sqlite3.Connection:
+    DB.parent.mkdir(parents=True, exist_ok=True)
+    c = sqlite3.connect(DB, timeout=30)
+    c.execute("""create table if not exists posts (key text primary key, post_url text, post_date text, head text,
+                 author text, type text, organisation text, country text, india text, reason text, classified_at text)""")
+    c.commit()
+    return c
+
+
+def post_key(post_url: str, post_ids: str = "") -> str:
+    m = ACT_RE.search(post_url or "") or re.search(r"(?<!\d)(\d{19})(?!\d)", post_ids or "")
+    if m:
+        return m.group(1)
+    u = (post_url or "").strip()
+    return "url:" + u if u.startswith("http") else ""
+
+
+def date_from_id(key: str) -> str:
+    if not key.isdigit():
+        return ""
+    try:
+        d = dt.datetime.fromtimestamp((int(key) >> 22) / 1000, dt.timezone.utc)
+        return d.date().isoformat() if 2015 <= d.year <= dt.date.today().year + 1 else ""
+    except (ValueError, OverflowError, OSError):
+        return ""
+
+
+def from_saved_html(key: str) -> dict:
+    """{text, date, author} from the saved post page (JSON-LD), or {}."""
+    p = SAVED / f"{key}.html"
+    if not key.isdigit() or not p.exists():
+        return {}
+    h = p.read_text(encoding="utf-8", errors="ignore")
+    for m in re.finditer(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', h, re.S | re.I):
+        try:
+            data = json.loads(_html.unescape(m.group(1)))
+        except Exception:  # noqa: BLE001
+            continue
+        for d in (data if isinstance(data, list) else [data]):
+            if not isinstance(d, dict) or "articleBody" not in d and "datePublished" not in d:
+                continue
+            a = d.get("author") or {}
+            a = a[0] if isinstance(a, list) and a else a
+            return {"text": d.get("articleBody") or d.get("text") or "",
+                    "date": (d.get("datePublished") or d.get("uploadDate") or "")[:10],
+                    "author": (a.get("name") if isinstance(a, dict) else "") or ""}
+    return {}
+
+
+def india_signal(text: str) -> bool:
+    t = text or ""
+    return bool(INDIA_RE.search(t) or IN_MOBILE_RE.search(t) or IN_DOMAIN_RE.search(t))
+
+
+def _deepseek_client():
+    try:
+        k = json.loads(KEY.read_text(encoding="utf-8-sig"))
+        from openai import OpenAI
+        return (OpenAI(api_key=k["api_key"], base_url=(k.get("base_url") or "https://api.deepseek.com/v1"),
+                       timeout=60.0, max_retries=1), k.get("model") or "deepseek-chat")
+    except Exception as e:  # noqa: BLE001
+        print(f"   (DeepSeek not available: {type(e).__name__}) - posts stay unclassified this run")
+        return None, None
+
+
+PROMPT = """You classify LinkedIn posts about campus hiring / placements. For each post you get the poster's name and
+ONLY the first 200 characters of the post. Decide:
+- "type": "College" if the post is made by (or on behalf of) a college, university, school, institute or its
+  placement / training cell / faculty / students; "Corporate" if made by (or on behalf of) a company, startup,
+  recruiter, HR / talent team or staffing / training company; "Unclear" if you cannot tell.
+- "organisation": the name of the college or the company the post is from (short official name), or "" if unknown.
+- "country": the country the post is from ("India", another country name, or "Unknown").
+Answer ONLY with a JSON array, one object per post, in the same order:
+[{"n": 1, "type": "...", "organisation": "...", "country": "..."}, ...]
+
+Posts:
+"""
+
+
+def _classify_batch(client, model, items: list[dict]) -> list[dict]:
+    lines = [f'{i}. poster: {it["author"] or "?"} | first 200 characters: {json.dumps(it["head"], ensure_ascii=False)}'
+             for i, it in enumerate(items, 1)]
+    r = client.chat.completions.create(model=model, temperature=0, max_tokens=1800,
+                                       messages=[{"role": "user", "content": PROMPT + "\n".join(lines)}])
+    txt = (r.choices[0].message.content or "").strip()
+    txt = txt[txt.find("["): txt.rfind("]") + 1]
+    out = json.loads(txt)
+    return out if isinstance(out, list) else []
+
+
+def ensure(posts: list[dict], log=print) -> dict[str, dict]:
+    """posts: [{key, post_url, text, author}] -> {key: {date, type, organisation, country, india}} (from the cache;
+    posts not classified yet are sent to DeepSeek first)."""
+    con = _db()
+    known = {r[0]: r for r in con.execute("select key, post_date, type, organisation, country, india from posts "
+                                          "where type is not null")}
+    todo, seen = [], set()
+    for p in posts:
+        k = p["key"]
+        if not k or k in known or k in seen:
+            continue
+        seen.add(k)
+        s = from_saved_html(k)
+        text = (s.get("text") or p.get("text") or "").strip()
+        author = s.get("author") or p.get("author") or ""
+        date = s.get("date") or date_from_id(k)
+        head = re.sub(r"\s+", " ", text)[:HEAD_CHARS]          # first 200 CHARACTERS (all of it when shorter)
+        con.execute("insert or ignore into posts(key, post_url, post_date, head, author) values (?,?,?,?,?)",
+                    (k, p.get("post_url", ""), date, head, author))
+        con.execute("update posts set post_date=coalesce(nullif(post_date,''), ?), head=?, author=? where key=?",
+                    (date, head, author, k))
+        todo.append({"key": k, "head": head, "author": author, "full": text})
+    con.commit()
+    todo = [t for t in todo if t["head"]]
+    if todo:
+        client, model = _deepseek_client()
+        if client:
+            log(f"   DeepSeek: classifying {len(todo)} new post(s), {BATCH} per request, {GAP[0]}-{GAP[1]} s apart")
+            for b in range(0, len(todo), BATCH):
+                chunk = todo[b: b + BATCH]
+                if b:
+                    time.sleep(random.uniform(*GAP))
+                try:
+                    res = _classify_batch(client, model, chunk)
+                except Exception as e:  # noqa: BLE001
+                    log(f"   DeepSeek request failed ({type(e).__name__}: {str(e)[:80]}) - these stay unclassified")
+                    continue
+                for i, it in enumerate(chunk):
+                    a = next((x for x in res if isinstance(x, dict) and int(x.get("n", -1) or -1) == i + 1), None) \
+                        or (res[i] if i < len(res) and isinstance(res[i], dict) else None)
+                    if not a:
+                        continue
+                    typ = a.get("type") if a.get("type") in ("College", "Corporate", "Unclear") else "Unclear"
+                    country = (a.get("country") or "Unknown").strip() or "Unknown"
+                    if country.lower() == "india" or india_signal(it["full"] + " " + it["author"]):
+                        india = "yes"
+                    elif country.lower() in ("unknown", ""):
+                        india = "unknown"
+                    else:
+                        india = "no"
+                    con.execute("update posts set type=?, organisation=?, country=?, india=?, reason=?, classified_at=? "
+                                "where key=?", (typ, (a.get("organisation") or "").strip()[:120], country, india,
+                                                "deepseek first 200 characters",
+                                                dt.datetime.now().isoformat(timespec="seconds"), it["key"]))
+                con.commit()
+    out = {}
+    for r in con.execute("select key, post_date, type, organisation, country, india from posts"):
+        out[r[0]] = {"date": r[1] or "", "type": r[2] or "", "organisation": r[3] or "", "country": r[4] or "",
+                     "india": r[5] or ""}
+    con.close()
+    return out
+
+
+if __name__ == "__main__":      # python3 post_classify.py  -> show the cache
+    c = _db()
+    for row in c.execute("select type, india, count(*) from posts group by 1, 2 order by 3 desc"):
+        print(row)

@@ -142,8 +142,15 @@ else
   echo "IP check: new public IP $IP (last run ${PREV_DAY:-none}: ${PREV_IP:-none})."
 fi
 echo "$(date '+%Y-%m-%d %H:%M:%S') on demand, public IP $IP" >> "$CLOG"
-/bin/zsh /Volumes/Seagate/Launchers/scheduled_campus_hiring.sh "$END" "$LATEST"
+# 2027-01-01 (user): progress also in this window, with a percentage (the run itself writes to the log)
+/bin/zsh /Volumes/Seagate/Launchers/scheduled_campus_hiring.sh "$END" "$LATEST" &
+RUN_PID=$!
+trap 'pkill -TERM -P $RUN_PID 2>/dev/null; kill -TERM $RUN_PID 2>/dev/null; kill $PROG_PID 2>/dev/null; exit 130' INT TERM HUP
+/usr/bin/python3 -u /Volumes/Seagate/Claudes/Campus_Hiring_Drive_LinkedIn/09_Full_Automation/campus_progress.py "$CLOG" "$RUN_PID" &
+PROG_PID=$!
+wait $RUN_PID
 rc=$?
+sleep 2; kill $PROG_PID 2>/dev/null
 tail -5 /Volumes/Seagate/Launchers/logs/scheduled_campus_hiring.log
 echo "Finished (exit $rc). You can switch the Mac back to the home Wi-Fi."
 exit $rc

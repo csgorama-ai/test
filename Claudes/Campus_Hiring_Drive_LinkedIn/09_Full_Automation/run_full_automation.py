@@ -135,7 +135,7 @@ CSV_EMAIL_TO = "placementhub.support@gmail.com"                     # user 2026-
 EMAIL_CONFIG = Path("/Volumes/Seagate/Claudes/ATS/email_config729.json")  # Gmail app password (jainsandeep729) - never printed
 
 
-def email_csv(path, caption: str) -> bool:
+def email_csv(path, caption: str) -> bool:   # path = one file or a list of files (2027-01-01: colleges + corporates)
     """2026-12-26 (user): also email the clean CSV to placementhub.support@gmail.com, from jainsandeep729@gmail.com
     (its app password, until another Google app password is set up). Never raises."""
     try:
@@ -145,9 +145,10 @@ def email_csv(path, caption: str) -> bool:
         msg = EmailMessage()
         msg["From"], msg["To"] = addr, CSV_EMAIL_TO
         msg["Subject"] = f"Campus hiring drive contacts - {date.today():%d %b %Y}"
-        msg.set_content(caption + "\n\nThe clean contacts CSV is attached (all runs merged, one row per person).\n"
-                        "Sent automatically by the Campus Script.")
-        msg.add_attachment(Path(path).read_bytes(), maintype="text", subtype="csv", filename=Path(path).name)
+        msg.set_content(caption + "\n\nAttached: the colleges file and the corporates file (all runs merged, posts from "
+                        "India only, with the date of each post).\nSent automatically by the Campus Script.")
+        for f in (path if isinstance(path, (list, tuple)) else [path]):
+            msg.add_attachment(Path(f).read_bytes(), maintype="text", subtype="csv", filename=Path(f).name)
         with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=60) as smtp:
             smtp.login(addr, pw)
             smtp.send_message(msg)
@@ -177,8 +178,7 @@ def send_csv_on_telegram(r: "Runner", started: float, results: list) -> None:
             with cc.OUT.open(encoding="utf-8-sig", newline="") as fh:
                 old = {x["Profile URL"] or x["Name"] for x in _csv.DictReader(fh)}
         main_rows, unclear, fields = cc.build(cc.raw_files())
-        cc.write(cc.OUT, fields, main_rows)
-        cc.write(cc.OUT_UNCLEAR, fields, unclear)
+        files = cc.write_all(main_rows, unclear, fields)   # 2027-01-01 user: colleges / corporates files, India only
     except Exception as e:  # noqa: BLE001
         r.say(f"cleanup step failed: {e}")
         _telegram("❗ IMPORTANT\nCampus hiring drive: FAILED", f"The cleanup step (Script 10) failed ({e}).\n"
@@ -191,11 +191,17 @@ def send_csv_on_telegram(r: "Runner", started: float, results: list) -> None:
     caption = (f"Campus hiring drive {date.today():%d %b}: {len(main_rows)} contacts ({new} new) - College {col}, "
                f"Corporate {len(main_rows) - col}; {phones} with a phone. {len(unclear)} Unclear kept separately."
                + (f" Problems: {', '.join(skipped)} (see the log)." if skipped else ""))
+    caption += (f" Left out: {files['not_india'][1]} from posts outside India, "
+                f"{files['not_hiring'][1]} from posts that are not about hiring.")
     caption += f" Public IP of this run: {public_ip()}."              # user 2026-12-25
-    ok = telegram_document(str(cc.OUT), "❗ IMPORTANT\n" + caption, "text/csv")   # user 2026-12-24
-    r.say(f"Telegram: {'sent' if ok else 'FAILED to send'} {cc.OUT.name} ({len(main_rows)} contacts, {new} new)")
-    sent = email_csv(cc.OUT, caption)                                  # 2026-12-26 user: CSV by email too
-    r.say(f"Email: {'sent' if sent else 'FAILED'} {cc.OUT.name} to {CSV_EMAIL_TO}")
+    ok = True
+    for key in ("colleges", "corporates"):                             # 2027-01-01 user: two files
+        fpath, n = files[key]
+        ok = telegram_document(str(fpath), f"❗ IMPORTANT\n{key.title()}: {n} contacts\n" + caption, "text/csv") and ok
+    r.say(f"Telegram: {'sent' if ok else 'FAILED to send'} {files['colleges'][0].name} + {files['corporates'][0].name} "
+          f"({len(main_rows)} contacts, {new} new)")
+    sent = email_csv([files["colleges"][0], files["corporates"][0]], caption)                                  # 2026-12-26 user: CSV by email too
+    r.say(f"Email: {'sent' if sent else 'FAILED'} colleges + corporates files to {CSV_EMAIL_TO}")
     if not sent:
         _telegram("Campus hiring drive: CSV email FAILED", f"The CSV could not be emailed to {CSV_EMAIL_TO} (it was sent on Telegram).\n"
                   "ACTION - check the Gmail app password (ATS/email_config729.json)")
@@ -235,6 +241,35 @@ def wifi_home_after_google(r: "Runner") -> None:
                       "The LinkedIn part goes on over the hotspot; the launcher tries again at the end.")
     except Exception as e:  # noqa: BLE001
         r.say(f"Telegram not sent: {e}")
+
+
+PROFILE_TARGETS = ROOT / "csv" / "profile_targets.txt"
+
+
+def write_profile_targets(r: "Runner") -> None:
+    """2027-01-01 (user): the company of a corporate poster should be their latest organisation, and the country should
+    be known. LinkedIn shows logged-out visitors a sign-up page instead of most profiles (14 of 16 on 1 Jan), so the
+    profiles are NOT opened; Step 1b reads Google's result for each profile instead (google_profile_lookup.py).
+    Written: profile links of corporate posters without a company and of posters whose country is Unknown."""
+    import csv as _csv
+    try:
+        urls = []
+        f = ROOT / "csv" / "campus_contacts_corporates.csv"
+        if f.exists():
+            with f.open(encoding="utf-8-sig", newline="") as fh:
+                urls += [x["Profile URL"] for x in _csv.DictReader(fh)
+                         if not (x.get("Corporate Name") or "").strip() and "/in/" in (x.get("Profile URL") or "")]
+        f = ROOT / "csv" / "campus_contacts_clean.csv"
+        if f.exists():
+            with f.open(encoding="utf-8-sig", newline="") as fh:
+                urls += [x["Profile URL"] for x in _csv.DictReader(fh)
+                         if (x.get("Post Country") or "Unknown") == "Unknown" and "post" in (x.get("Found in") or "").lower()
+                         and "/in/" in (x.get("Profile URL") or "")]
+        PROFILE_TARGETS.write_text("\n".join(dict.fromkeys(urls)) + "\n", encoding="utf-8")
+        os.environ.pop("CAMPUS_OPEN_PROFILES", None)     # no LinkedIn profile pages (sign-up wall)
+        r.say(f"profile targets: {len(set(urls))} poster(s) without a company / country - looked up on Google (Step 1b)")
+    except Exception as e:  # noqa: BLE001
+        r.say(f"profile targets not written: {e}")
 
 
 def notify_failure(body: str) -> None:
@@ -287,12 +322,18 @@ def _main() -> int:
                  hang_minutes=5),
         ]
     run_started = time.time()
+    if not dry:
+        write_profile_targets(r)          # 2027-01-01 user: open corporate posters' profiles (logged out) for the company
     r.say(f"Campus full automation started ({len(steps)} step(s)). Log: {r.log_path}")
     results = []
     try:
         for i, step in enumerate(steps):
             results.append((step.name, r.run_step(step)))
             if i == 0 and not dry:
+                # 2027-01-01 user: the posters' company / location from Google (still on the hotspot), then home Wi-Fi
+                results.append(("Step 1b: poster profiles on Google",
+                                r.run_step(Step("Step 1b: poster profiles on Google (company / location)",
+                                                [*py, str(HERE / "google_profile_lookup.py")], hang_minutes=10))))
                 wifi_home_after_google(r)                # 2026-12-31 user: hotspot only for the Google searches
     except KeyboardInterrupt:
         r.say("stopped by you (Ctrl+C).")
