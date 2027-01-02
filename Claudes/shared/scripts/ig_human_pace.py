@@ -177,7 +177,13 @@ def type_human(element, text: str, refind=None) -> None:
         out.append(ch)
         line = "" if ch == "\n" else line + ch
     text = "".join(out)
+    prev = ""
     for ch in text:
+        # 2027-01-01: the space alone was not enough - the line break typed 0.1 s later still went into Instagram's
+        # mention list ("...placementhub.online WhatsApplacementhubonline..."). Wait for the list to close first.
+        if ch == "\n" and prev == " ":
+            time.sleep(random.uniform(1.2, 2.0))
+        prev = ch
         for attempt in range(2):
             try:
                 drv = getattr(element, "parent", None)
