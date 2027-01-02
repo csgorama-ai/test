@@ -17,7 +17,8 @@ echo "================ $(date '+%Y-%m-%d %H:%M:%S') X unfollow @bangles65 run $R
 busy() {
   pgrep -f 'run_easy_apply_firefox.py|run_double_prove_cycles.sh' >/dev/null && { echo "LinkedIn daily job"; return 0; }
   pgrep -f 'run_other_states_campaign.py|reply_to_mps.py|delete_tweets_once.py|like_founders.py' >/dev/null && { echo "another Twitter run"; return 0; }
-  pgrep -f 'x_follow_investors.py|x_find_investors.py|x_investor_likes_special.py|x_unfollow_below_marker.py' >/dev/null && { echo "another @bangles65 X run"; return 0; }
+  pgrep -f 'x_follow_investors.py|x_find_investors.py|x_investor_likes_special.py|x_unfollow_below_marker.py|x_add_to_list.py' >/dev/null && { echo "another @bangles65 X run"; return 0; }
+  pgrep -f 'engage_x.py|scheduled_x_engage.sh' >/dev/null && { echo "the @AppKiAawaz X run (one X activity at a time)"; return 0; }
   return 1
 }
 source /Volumes/Seagate/Launchers/hard_stop.sh

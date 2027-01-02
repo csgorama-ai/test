@@ -2,7 +2,8 @@
 # Shared start-up checks for scheduled jobs (user 2026-12-23).
 #   1. Internet down at start -> WAIT for it (check every 30 s, up to PREFLIGHT_NET_WAIT_MIN, default 60 min).
 #      Still down -> the schedule is SKIPPED for this time.
-#   2. The job's own browser profile already in use (someone else / another run has that browser open) -> SKIPPED.
+#   2. The job's own browser profile already open (leftover / overrun / hung run) -> CLOSED, then the job starts
+#      (2027-01-01 user). SKIPPED only when it cannot be closed.
 #      "In use" = a running process has the profile path on its command line, or the profile's Firefox / Chromium
 #      lock file is held by a live process. Profiles that do not exist yet count as free.
 # Use in a wrapper, after its log redirect:
@@ -80,6 +81,41 @@ pf_profile_user() {   # $1 = profile dir. Prints "pid command" of the process us
   return 1
 }
 
+# 2027-01-01 (user): every project has its OWN browser profile, so a browser that already holds the job's profile
+# when the job starts is a leftover, an overrun or a hung run - it is CLOSED and the job starts with a fresh browser.
+# Closed: every process with the profile path on its command line (the browser, its helpers, a wrapper) and the
+# browser driver on the profile's Marionette port (Firefox) or remote-debugging port (Chromium).
+# The job is SKIPPED only when the browser cannot be closed. Returns 0 when the profile is free.
+pf_close_profile() {   # $1 = profile dir
+  local dir="${1%/}" p port who
+  who="$(pf_profile_user "$dir")" || return 0
+  port=""
+  [ -f "$dir/user.js" ] && port="$(sed -n 's/.*"marionette.port", *\([0-9]*\).*/\1/p' "$dir/user.js" | tail -1)"
+  [ -z "$port" ] && port="$(ps -o command= -p "${who%% *}" 2>/dev/null | sed -n 's/.*--remote-debugging-port=\([0-9]*\).*/\1/p')"
+  echo "$(_pf_now) [preflight] profile ${dir:h:t}/${dir:t} is open (pid ${who[1,110]}) - closing it (leftover / overrun / hung run)"
+  for p in $(pgrep -f -- "$dir" 2>/dev/null); do
+    [ "$p" -eq $$ ] && continue
+    case "$(ps -o command= -p "$p" 2>/dev/null)" in *preflight*|*pgrep*|"") continue ;; esac
+    kill -TERM "$p" 2>/dev/null
+  done
+  for p in $(seq 1 20); do pf_profile_user "$dir" >/dev/null || break; sleep 1; done
+  if who="$(pf_profile_user "$dir")"; then                    # still open after 20 s: force it
+    kill -KILL "${who%% *}" 2>/dev/null
+    pkill -KILL -f -- "$dir" 2>/dev/null
+    sleep 3
+  fi
+  if [ -n "$port" ]; then
+    pkill -TERM -f "(geckodriver|chromedriver|msedgedriver).*(--marionette-port |--port=|debuggerAddress.*:)$port( |$)" 2>/dev/null
+  fi
+  # a Firefox killed hard leaves its lock files; they only count when a live process holds them
+  if who="$(pf_profile_user "$dir")"; then
+    echo "$(_pf_now) [preflight] could NOT close the browser on ${dir:t} (pid ${who%% *})"
+    return 1
+  fi
+  echo "$(_pf_now) [preflight] closed - ${dir:t} is free, the job starts with a fresh browser"
+  return 0
+}
+
 # 2026-12-26 (user): browser drivers (geckodriver / chromedriver / msedgedriver) left behind by finished scripts are
 # stopped at the start of every scheduled job. A leftover has launchd (pid 1) as its parent: the script that started it
 # has ended. A driver of a running script has that script as its parent and is never touched.
@@ -114,9 +150,10 @@ preflight() {   # $1 = label, $2... = browser profile dirs this job uses (none =
   fi
   for p in "$@"; do
     [ -z "$p" ] && continue
+    pf_close_profile "$p"                                     # 2027-01-01 user: close it, then start fresh
     if who="$(pf_profile_user "$p")"; then
-      echo "$(_pf_now) [preflight] SKIPPED $label: its browser profile is in use - $p (pid ${who})"
-      pf_tg "$label: SKIPPED" "Its browser is already in use (${p:h:t}/${p:t}, pid ${who%% *}), so this run did not start. The next scheduled run tries again."
+      echo "$(_pf_now) [preflight] SKIPPED $label: its browser profile could not be closed - $p (pid ${who})"
+      pf_tg "$label: SKIPPED" "Its browser (${p:h:t}/${p:t}, pid ${who%% *}) was open and could not be closed, so this run did not start. The next scheduled run tries again."
       return 1
     fi
   done

@@ -51,7 +51,14 @@ cd "$PROJECT" || { echo "ERROR: $PROJECT not found (Seagate connected?)"; fail_t
 minutes=$(( (end_at - $(date +%s)) / 60 ))
 echo "$(date '+%H:%M') running with a hard stop in ${minutes} min ($END_HHMM)"
 source /Volumes/Seagate/Launchers/hard_stop.sh; hard_stop_watchdog "$minutes"
-caffeinate -i python3 -u 09_Full_Automation/run_full_automation.py < /dev/null
+# 2027-01-01 (user): a second run on the same day - the days are already covered, so this run searches them again
+# (--force: full 5-day window, nothing recorded). One-time: the flag file is removed as it is used.
+CAMPUS_ARGS=()
+if [ -f /Volumes/Seagate/Launchers/campus_force_once.flag ]; then
+  CAMPUS_ARGS=(--force); rm -f /Volumes/Seagate/Launchers/campus_force_once.flag
+  echo "$(date '+%H:%M') one-time --force: searching the covered days again (second run today)"
+fi
+caffeinate -i python3 -u 09_Full_Automation/run_full_automation.py "${CAMPUS_ARGS[@]}" < /dev/null
 rc=$?
 pkill -f -- "--user-data-dir=$HOME/Downloads/Claudes/Campus_Hiring_Drive/edge_profile" 2>/dev/null   # its Edge closed after the job
 if [ "$rc" -ne 0 ] && [ "$rc" -ne 1 ]; then   # 1 = python already sent the failure message
