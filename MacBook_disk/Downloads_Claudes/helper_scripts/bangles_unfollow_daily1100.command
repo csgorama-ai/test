@@ -1,6 +1,6 @@
 #!/bin/zsh
 # Started by launchd via Terminal (Terminal has access to the Seagate disk; background jobs do not).
-/bin/zsh /Volumes/Seagate/Launchers/scheduled_bangles_unfollow.sh 11:00 11:50 25   # 2026-12-31 user: cycle 1 of 2 (25 + 25 = 50 a day), below @AAPKarnataka
+/bin/zsh /Volumes/Seagate/Launchers/scheduled_bangles_unfollow.sh 11:08 11:50 25   # 2026-12-31 user: cycle 1 of 2 (25 + 25 = 50 a day), below @AAPKarnataka
 rc=$?
 # Close this script's own Terminal window when it ends (user 2026-12-12: no "[Process completed]" windows left).
 MYTTY="$(tty)"
