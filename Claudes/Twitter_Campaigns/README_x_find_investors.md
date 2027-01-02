@@ -61,10 +61,12 @@ two did not confirm and it stopped at 18:21 (X limiting). Not retried that day.
 **Daily since 1 Jan 2027, 2 cycles of 25 = 50 a day** (user 31 Dec 20:30; was one cycle of 30):
 | Cycle | launchd | Command file | Call |
 |---|---|---|---|
-| 1 | `com.sandeep.twitter.bangles.unfollow.daily1100` | `helper_scripts/bangles_unfollow_daily1100.command` | `Launchers/scheduled_bangles_unfollow.sh 11:00 11:50 25` |
-| 2 | `com.sandeep.twitter.bangles.unfollow.daily1600` | `helper_scripts/bangles_unfollow_daily1600.command` | `Launchers/scheduled_bangles_unfollow.sh 16:00 16:50 25` |
+| 1 | `com.sandeep.twitter.bangles.unfollow.daily1100` | `helper_scripts/bangles_unfollow_daily1100.command` | `Launchers/scheduled_bangles_unfollow.sh 11:08 11:50 25` |
+| 2 | `com.sandeep.twitter.bangles.unfollow.daily1600` | `helper_scripts/bangles_unfollow_daily1600.command` | `Launchers/scheduled_bangles_unfollow.sh 16:15 17:05 25` |
 
-Each cycle: at most 25 unfollows, 25-45 s apart, 3-min pause every 15, ends by its window end. Both windows are free
+Windows **11:08-11:50 and 16:15-17:05**. (1 Jan: the 11:00 cycle did not start because the daily1100 plist named a
+command file that did not exist - `bangles_unfollow.daily1100.command`; fixed 16:48. Since 1 Jan no two schedules
+start less than 5 min apart.) Each cycle: at most 25 unfollows, 25-45 s apart, 3-min pause every 15, ends by its window end. Both windows are free
 of the other @bangles65 X jobs (MP replies 13:50 / 23:42, likes 14:12, Monday tweet 12:16); it waits if one runs.
 Log: `Launchers/logs/scheduled_bangles_unfollow.log`. When the log says "end of the Following list", the job is
 done: `launchctl unload` both plists (`...unfollow.daily1100.plist` and `...unfollow.daily1600.plist`).
@@ -79,3 +81,16 @@ follows. These schedules are in `~/Library/LaunchAgents/_disabled/` (unloaded; a
 @AppKiAawaz (own Firefox) is not affected: `com.sandeep.twitter.appkiaawaz.engage.daily2215` stays on.
 Turn them back on (only when the user asks) - per plist:
 `mv ~/Library/LaunchAgents/_disabled/<name>.plist ~/Library/LaunchAgents/ && launchctl load ~/Library/LaunchAgents/<name>.plist`
+
+## X List "Investors" instead of unfollowing (user 2027-01-01 18:10)
+`Python_Scripts/x_add_to_list.py`: adds the investor accounts (`x_investors.db`, yes / maybe; followed ones first) to
+@bangles65's List **Investors**. This is the user's manual way: on the profile, open the "..." (More) menu of their first
+OWN post (reposts are skipped; with no post, the profile's own "..."), choose "Add/remove from Lists", click **Add** on
+the "Investors" row, check that it turned into **Remove**, then close the picker. Each account is done once (columns
+`listed_at`, `list_result`). Human pace: 0.6-1.8 s before clicks, 60-100 s between accounts. Any X warning, or 2 unconfirmed adds in a
+row, stops it. Telegram: start and end. Test 1 Jan 18:21: @AIAngelInvestor LISTED.
+**6 cycles of 10 a day:** launchd `com.sandeep.twitter.bangles.list.0720 / 1000 / 1250 / 1620 / 1855 / 2220` ->
+`helper_scripts/bangles_list_<HHMM>.command` -> `Launchers/scheduled_bangles_list.sh <start> <end> 10` (35-min windows;
+it waits for any other X run). Log: `Launchers/logs/scheduled_bangles_list.log`. Status: `python3 x_add_to_list.py --status`.
+**Unfollow suspended** meanwhile: `com.sandeep.twitter.bangles.unfollow.daily1100` and `...daily1600` are in
+`~/Library/LaunchAgents/_disabled/` (51 unfollowed on 1 Jan, 84 in total).
