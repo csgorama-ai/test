@@ -89,9 +89,11 @@ While an event campaign runs, the scheduled job exits with "not run today: Insta
   00:50 (8 each, stop 03:05), 03:55 (14 each, stop 08:25), 09:12 (5, 10:00), 16:55 (5, 17:42),
   [27 Dec, user option C2: the 4 night runs merged into 2 longer ones, so @internsafar2026 gets 65-135 min per run;
   02:05 `daily1405` and 05:20 `daily0520` plists moved to `_disabled/`; 04:15 `daily1915` now runs 03:55]
-  19:10 daily (5, 20:00; plist `instagram.college.daily2210`, moved 29 Dec from 22:10-23:40), 20:05 Mon-Sat (6, 21:25;
+  19:10 daily (5, 20:00; plist `instagram.college.daily2210`, moved 29 Dec from 22:10-23:40), 20:15 Mon-Sat (6, 21:25;
   plist `instagram.college.daily2005`). 22:00-23:00 stays free for the Campus Script (hotspot).
-- Suneel Agarwal campaign: 21:30, 1 comment, stop 22:00 (@jain35 only).
+- Suneel Agarwal campaign: 21:45, 1 comment, stop 22:00 (@jain35 only).
+- 1 Jan 2027 (user): no two schedules start less than 5 min apart - 20:05 -> 20:15 (college Mon-Sat + Sunday weekly),
+  21:30 -> 21:45 (Suneel), 19:02 -> 18:50 (@suneelcoach), 12:00 -> 12:15 (@soul__n__souk). Old plists: ~/Library/LaunchAgents/_bak_20270101_times/.
 - DM run at 21:00: stopped, plist in `~/Library/LaunchAgents/_disabled/`.
 - Event campaigns: no schedule, started by hand.
 ## History

@@ -537,6 +537,51 @@ def _ig_type_multiline(driver, text: str) -> bool:
     return True
 
 
+def _ig_box_text(driver):
+    """What the comment box holds now (None when it cannot be read)."""
+    box = _ig_find_comment_box(driver)
+    if not box:
+        return None
+    try:
+        return driver.execute_script("return arguments[0].value !== undefined ? arguments[0].value : arguments[0].innerText;", box)
+    except Exception:
+        return None
+
+
+def _norm_comment(t: str) -> list[str]:
+    return [" ".join(l.split()) for l in (t or "").replace("\r", "").split("\n")]
+
+
+def _same_comment(typed: str, intended: str) -> bool:
+    """Same lines (spaces at the line ends / doubled spaces ignored)."""
+    return _norm_comment(typed) == _norm_comment(intended)
+
+
+def _first_difference(typed: str, intended: str) -> str:
+    a, b = _norm_comment(typed), _norm_comment(intended)
+    for i in range(max(len(a), len(b))):
+        x, y = (a[i] if i < len(a) else "<missing>"), (b[i] if i < len(b) else "<missing>")
+        if x != y:
+            return f"line {i + 1}: typed '{x[:70]}' instead of '{y[:70]}' ({len(a)} lines typed, {len(b)} intended)"
+    return "no difference"
+
+
+def _ig_clear_box(driver) -> bool:
+    """Empty the comment box (select all + delete, key presses). True when it is empty."""
+    box = _ig_find_comment_box(driver)
+    if not box:
+        return False
+    try:
+        mod = Keys.COMMAND if sys.platform == "darwin" else Keys.CONTROL
+        box.send_keys(mod, "a")
+        human_delay(0.4, 0.8)
+        box.send_keys(Keys.BACKSPACE)
+        human_delay(0.8, 1.2)
+        return not (_ig_box_text(driver) or "").strip()
+    except Exception:
+        return False
+
+
 def _ig_open_comment_box(driver):
     """Reels / some posts show the comment box only after the comment (speech bubble) icon is clicked."""
     box = _ig_find_comment_box(driver)
@@ -595,6 +640,22 @@ def ig_post_comment(driver, text: str, target_username: str, post_n: int) -> boo
         logger.warning("  ⚠️  Could not type the comment")
         return False
     form_pause()   # 3-7 s after the form step
+    # 2027-01-01 (user): never post a garbled comment (line breaks / "WhatsApp: +91..." lost in the @mention list).
+    # Read back the box; on a difference clear it and type once more; still different -> not posted.
+    for attempt in (1, 2):
+        typed = _ig_box_text(driver)
+        if typed is None or _same_comment(typed, text):
+            break
+        logger.warning(f"  ⚠️  The comment box does not hold the intended text (try {attempt}): "
+                       f"{_first_difference(typed, text)}")
+        if attempt == 2 or not _ig_clear_box(driver):
+            logger.warning("  ⛔ Comment NOT posted (the typed text was wrong) - box cleared, next college")
+            _ig_clear_box(driver)
+            return False
+        human_delay(1.5, 2.5)
+        if not _ig_type_multiline(driver, text):
+            return False
+        form_pause()
 
     posted = False
     try:
